@@ -22,6 +22,7 @@ Türkiye, Pakistan ve Suudi Arabistan 7 Ağustos 2026'da Mekke'de ortak savunma 
 | 2026-11-26 | Suudi Enerji Bakanlığı | Cizan rafinerisine mermi isabeti: 1 işçi öldü, bazı operasyonlar durdu; koalisyon Husileri sorumlu tuttu | yardım talebi baskısı ↑ | bedelli (kayıp, üretim) | orta | Al Jazeera, Arab News |
 | 2026-10 | AKP milletvekili (Reuters aktarımı) | Suudi'ye personel için tezkere istenebileceğini söyledi | tezkere ↑ | bedelsiz (söz) | zayıf | JPost, Breitbart (tek kaynak zinciri) |
 | 2026-10-08 | Dışişleri Bakanı Fidan | Destek savunma amaçlı olur, başka ülke topraklarından saldırı yok, Yemen'e girilmez | tezkere kapsamı ↓ | bedelsiz (söz) | orta | Euronews TR, MEE |
+| 2026-11-28 | Türkiye–Pakistan–Suudi Arabistan (Mekke komitesi) | İslamabad'da Husi saldırılarını kınama, Krallığa destek sözü; somut önlem yok | tezkere yönünde değil | bedelsiz | zayıf | Al Jazeera, Arab News |
 
 ## Denge
 Hukuki çerçeve tamamlandı ve Suudi altyapısına saldırılar sürüyor (tezkere yönünde bedelli sinyal); buna karşılık TBMM'ye sunulmuş tezkere, Suudi resmî talebi ya da hükümet açıklaması yok, Dışişleri sınırları çizdi ve saldırgan devlet dışı aktör (tezkere aleyhine). Denge şimdilik 'hazır çerçeve, kullanım yok' yönünde: %11.
