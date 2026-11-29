@@ -26,6 +26,7 @@ Brent, Orta Doğu ihracatının toparlanmasıyla Kasım'da üç hafta üst üste
 | 25.11.2026 | Petrol piyasası | Brent ≈87,5 $ (23.11 kapanışı 31 Ağustos'tan beri en düşük); Libya Şarara hattı yeniden açıldı, Orta Doğu ihracatı arttı; 29 Kasım OPEC+ toplantısı | aşağı | bedelli (fiyat) | yüksek | CNBC, Reuters |
 | 26.11 | Suudi koalisyonu / Husiler | Riyad'a 2 balistik füze ve Doğu Eyaleti'nde 2 İHA düşürüldü; hasar yok. Ras Tanura iddiası teyitsiz (izleme) | arz riski ↑ (zayıf) | bedelli (fiilî saldırı) | zayıf | AA, Al Arabiya |
 | 2026-11-26 | Husiler | Suudi rafinerilerine art arda iki saldırı (Ras Tanura 25.11, Cizan 26.11), hasar açıklanmadı; Brent ≈94 $ | yukarı | bedelli | orta | kuwaittimes.com/article/54416, jpost.com/middle-east/article-916252 |
+| 2026-11-29 | OPEC+ | 29.11 bakanlar toplantısı: kaynaklara göre 1Ç 2027 hedefleri sabit kalacak (ilke olarak uzlaşı); 2027 ülke referansları ilk bağımsız kapasite denetimine dayanacak, Irak ve Kazakistan rakamlara itiraz ediyor; Reuters'a göre Irak kotası artmazsa OPEC'ten ayrılabilir. Brent 27.11 ≈94–95 $, Kasım'ın ilk haftalık yükselişi | nötr (beklenen) | bedelsiz (kaynak beyanı) | orta | Reuters (3 kaynak; Oman Observer/Business Recorder), Bloomberg (2 delege), AA |
 
 ## Denge
 Kısa vadede aşağı yönlü (arz toparlanıyor) ama vergi takvimi pompa fiyatını yukarı itiyor; Türkiye için belirleyici olan Brent'ten çok ÖTV ve kur.

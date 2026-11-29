@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "sorular": [
   {
    "id": "risk-catisma",
@@ -2200,7 +2200,7 @@
     "enerji"
    ],
    "on_otopsi": "Yanılırsak: Hürmüz/ABD–İran tarafında beklenmedik ateşkes ya da tersine arz kesintisi.",
-   "motor": 59.0,
+   "motor": 35.0,
    "p": 33,
    "ilk_p": 42,
    "durum": "acik",
@@ -3040,6 +3040,37 @@
      "neden": "açılış"
     }
    ]
+  },
+  {
+   "id": "pk-2026-11-29-opec-artis",
+   "kanal": "news",
+   "tur": "surec",
+   "q": "OPEC+ 31 Mart 2027'ye kadar grubun üretim hedeflerini yükselten bir karar açıklar mı?",
+   "acilis": "2026-11-29",
+   "deadline": "2027-03-31",
+   "kriter": "29.11.2026–31.03.2027 arasında OPEC+ (ya da gönüllü kesinti uygulayan çekirdek grup) herhangi bir ay için toplam üretim hedefini bir önceki hedefin üstüne çıkaran bir karar açıklarsa EVET. Yalnız referans/kapasite rakamlarının değişmesi, tek bir ülkeye tanınan istisna ya da mevcut hedefin uzatılması sayılmaz.",
+   "kaynak_cozum": "OPEC resmî basın açıklaması (opec.org) + Reuters ya da Bloomberg",
+   "taban": "Tabanı yok (koşullar emsalsiz: Körfez savaşı ve üyelerin hedefin altında üretmesi). Motor %25: Reuters'a konuşan üç kaynak 1Ç 2027 hedeflerinin sabit kalacağını söylüyor; Bloomberg delegeleri mevcut kotaların uzatılabileceğini belirtiyor; Rystad 2027 için günde ≈5 milyon varil arz fazlası öngörüyor. Artış için en erken pencere Mart başındaki 2Ç kararı. Claude −3: arz fazlası öngörüsü ve Irak–Kazakistan kapasite anlaşmazlığı yeni hedef kararını zorlaştırıyor.",
+   "mercekler": [
+    "Enerji ekonomisi: 2027 arz fazlası öngörüsü artışa zemin bırakmıyor, aşağı",
+    "Kartel siyaseti: Irak'ın ayrılma tehdidi ve BAE'nin çıkışı sonrası pazar payı baskısı, yukarı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: Körfez arzının toparlanması ve fiyatın yüksek kalmasıyla grubun pazar payı için Mart'ta hedef artışına gitmesi (EVET).",
+   "motor": 25,
+   "p": 22,
+   "ilk_p": 22,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-11-29",
+     "p": 22,
+     "motor": 25,
+     "neden": "açılış"
+    }
+   ],
+   "bagli": "risk-enerji"
   }
  ]
 }

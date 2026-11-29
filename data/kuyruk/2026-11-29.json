@@ -1,0 +1,31 @@
+[
+ {
+  "saat": "11:00",
+  "tur": "olay-cevap",
+  "klasor": "posts/2026-11-29-opec-kota",
+  "baslik": "OPEC+ bugün toplanıyor: 2027 kotaları masada",
+  "onem": 2.07,
+  "onem_eski": 0,
+  "haber_puani": 5,
+  "durum": "hazir",
+  "editor": "DÜZELT (1. tur) → düzeltildi",
+  "not": "Toplantı öncesi önizleme: OPEC+ kararı yayından ÖNCE açıklanmışsa yayın turu bu içeriği yayınlamaz; öğle turu sonucu işler ve 1. sayfa + senaryo sayfası yeniden yazılır."
+ },
+ {
+  "saat": "13:00",
+  "tur": "olay-cevap-reel",
+  "klasor": "posts/2026-11-29-opec-kota",
+  "dosya": "reel.mp4",
+  "onem": 2.07,
+  "durum": "hazir",
+  "not": "Ana gönderiyle aynı koşul (karar açıklandıysa bekletilir)."
+ },
+ {
+  "saat": "21:00",
+  "tur": "dosya",
+  "klasor": "posts/2026-11-29-gunun-dosyasi",
+  "onem": 0,
+  "durum": "akşam turu üretir",
+  "not": "Sabah maddeleri data/dosya/2026-11-29.json (OpenAI–Apple, Rusya–Ukrayna). Akşam turu İspanya seçim sonucunu ve OPEC+ kararını ekler, investidura sorusunu günceller."
+ }
+]

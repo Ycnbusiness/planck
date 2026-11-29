@@ -1,0 +1,112 @@
+{
+ "date": "29 KASIM 2026",
+ "tag": "Enerji",
+ "haber": {
+  "title": "OPEC+ bugün toplanıyor: 2027 kotaları masada",
+  "text": "OPEC+ bakanları bugün çevrim içi toplantılarda 2027'nin ilk çeyreği için üretim hedeflerini ve ülke kotalarının dayanağı olacak kapasite rakamlarını görüşüyor. Reuters'a konuşan üç kaynak, hedeflerin değişmeden kalmasında ilke olarak uzlaşıldığını söyledi. Bloomberg'e konuşan iki delege de mevcut kotaların ocak ayına uzatılabileceğini belirtti. Brent cuma günü varil başına yaklaşık 95 dolardaydı ve Kasım'daki ilk haftalık yükselişini kaydetti.",
+  "kaynak": "Reuters, Bloomberg (Oman Observer ve AFP aktarımıyla), Anadolu Ajansı"
+ },
+ "neden": {
+  "text": "Kotalar, petrolün fiyatını ve dolayısıyla pompadaki akaryakıtı belirleyen arz tavanı. Bu toplantının asıl konusu, ülke kotalarının ilk kez bağımsız bir kapasite denetimine göre yeniden yazılması. Körfez'deki savaş ise bazı üyelerin hedeflerinin altında üretmesine yol açıyor.",
+  "taraflar": [
+   [
+    "Grup çoğunluğu",
+    "Kaynaklara göre ilk çeyrekte hedefleri değiştirmemekten yana. Rusya Başbakan Yardımcısı Novak, kapasite incelemesinin yıl sonuna kadar biteceğini söyledi."
+   ],
+   [
+    "Irak",
+    "Kapasitesinin denetim rakamından yüksek olduğunu savunuyor. Reuters'a göre kotası artmazsa OPEC'ten ayrılabileceğini dile getirdi."
+   ],
+   [
+    "Kazakistan",
+    "Kendi kapasite tahmininin de yükseltilmesini istiyor."
+   ],
+   [
+    "Piyasa",
+    "Rystad 2027 için günde yaklaşık 5 milyon varil arz fazlası öngörüyor. Körfez'deki saldırılar ise fiyatı yukarı itiyor."
+   ]
+  ]
+ },
+ "neolur": [
+  {
+   "q": "OPEC+ 31 Mart 2027'ye kadar grubun üretim hedeflerini yükselten bir karar açıklar mı?",
+   "p": 22,
+   "from": 22,
+   "deadline": "31.03.2027"
+  },
+  {
+   "q": "Brent petrolün 31 Aralık 2026 kapanış fiyatı varil başına 90 doların altında mı olacak?",
+   "p": 33,
+   "from": 33,
+   "deadline": "31.12.2026"
+  },
+  {
+   "q": "Peki biz? İstanbul'da motorin litre fiyatı 31 Ocak 2027'de 90 TL'nin altında olur mu?",
+   "p": 38,
+   "from": 38,
+   "deadline": "31.01.2027"
+  }
+ ],
+ "olasilik": {
+  "q": "İstanbul'da motorin litre fiyatı 31 Ocak 2027'de 90 TL'nin altında olur mu?",
+  "motor": 42,
+  "ayar": -4,
+  "ayar_neden": "Motor %42: bugünkü ürün fiyatı ve vergi takvimiyle (motorin ÖTV'si 1 Aralık'ta 12 TL'ye, 1 Ocak'ta 13,90 TL'ye çıkıyor) 31 Ocak tahmini yaklaşık 90,5 TL, yani eşiğin hemen üstü. Claude −4: Körfez'deki saldırıların fiyatı yukarı itme riski. Toplantıdan sabit hedef çıkması zaten bekleniyor; bu yüzden sayıyı değiştirmiyoruz.",
+  "p": 38,
+  "frekans": "Tabanı yok: bu tür eşik sorusu fiyat oynaklığından hesaplanır. 100'de 62 durumda motorin 31 Ocak'ta 90 TL ve üstünde olur."
+ },
+ "senaryolar": {
+  "baslik": "Bugünkü toplantı: üç yol",
+  "dallar": [
+   {
+    "ad": "Hedefler sabit, kotalar ertelenir",
+    "p": 60,
+    "kosul": "Irak ve Kazakistan'ın kapasite itirazı bugün çözülmez.",
+    "olursa": "İlk çeyrek hedefleri aynen kalır; ülke kotaları sonraki toplantılara kalır. Fiyata etkisi sınırlı olur.",
+    "emsal": "Temmuz 2021: BAE'nin referans itirazı grubu iki hafta kilitledi, sonunda BAE'ye daha yüksek referans verildi.",
+    "iz": "Toplantı sonrası açıklamada kapasite ve referans konusunun bir tarihe bağlanıp bağlanmadığı."
+   },
+   {
+    "ad": "Hedefler sabit, 2027 kotaları onaylanır",
+    "p": 28,
+    "kosul": "Üyeler denetim rakamları üzerinde uzlaşır.",
+    "olursa": "Ülke kotaları ilk kez bağımsız denetime bağlanır. Irak rakamı yetersiz bulursa grup içi çatlak derinleşir.",
+    "emsal": "Emsal yok: bağımsız kapasite denetimine dayalı kota ilk kez.",
+    "iz": "Irak Petrol Bakanlığı'nın toplantı sonrası açıklaması."
+   },
+   {
+    "ad": "Sürpriz: kesinti, artış ya da kopuş",
+    "p": 12,
+    "kosul": "Fiyat düşüşü kaygısı ağır basar ya da Irak ayrılma tehdidini işletir.",
+    "olursa": "Kesinti Brent'i yukarı iter; artış ya da kopuş fiyat rekabetini gündeme getirir.",
+    "emsal": "Mart 2020: Rusya ek kesintiye karşı çıktı, ardından Suudi Arabistan fiyat savaşı başlattı. BAE 2026'da gruptan ayrıldı.",
+    "iz": "Brent'in pazartesi açılışı."
+   }
+  ]
+ },
+ "uzman": {
+  "baslik": "Bu toplantıyı iki uzman nasıl okur?",
+  "mercekler": [
+   {
+    "kim": "Enerji ekonomisti",
+    "bakar": "Gerçek üretimle hedef arasındaki farka: savaş yüzünden hedefin altında üreten üyeler için kota kâğıt üstünde kalır.",
+    "bekler": "2027'de arz fazlası beklendiği için grubun hedef artırmaktan kaçınacağını, fiyatı Körfez'deki saldırıların ve Hürmüz trafiğinin belirleyeceğini düşünür.",
+    "izler": "Aralık başında yayımlanacak OPEC ve IEA aylık petrol raporlarındaki arz–talep dengesi."
+   },
+   {
+    "kim": "Uluslararası ilişkiler uzmanı",
+    "bakar": "Kartelin uyumuna: bir üyenin ayrılması ötekilere kendi pazar payını koruma gerekçesi verir.",
+    "bekler": "BAE'nin çıkışından sonra Irak'ın tehdidinin pazarlık gücü taşıdığını, grubun kopuşu önlemek için Irak'a daha yüksek kapasite tanıyabileceğini düşünür.",
+    "izler": "Irak hükümetinin toplantı sonrası açıklaması ve Suudi Arabistan'ın Irak'a yanıtı."
+   }
+  ],
+  "ayrisma": "Ekonomist fiyatı arz fazlasının, siyaset uzmanı kartelin dağılma riskinin belirleyeceğini öne çıkarır. Pompa fiyatını kısa vadede vergi takvimi ve kur belirler."
+ },
+ "karne": {
+  "konu": "Motorin soruları 1 Aralık'ta kapanıyor (100 TL eşiği %3, 95 TL eşiği %5).",
+  "genel": "Toplam kapanış sayısı az; 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "Toplantı sonrası OPEC+ açıklaması; 1 Aralık ÖTV artışı sonrası pompa fiyatı; Brent'in 100 dolar eşiği.",
+  "eylem": "Yakıt bütçesi yapanlar motorinde 1 Aralık ve 1 Ocak vergi artışlarını hesaba katabilir. OPEC+ kararı pompaya haftalar içinde, vergi artışı aynı gün yansır."
+ },
+ "question": "Sizce petrol üreticileri fiyatı mı korur, pazar payını mı?"
+}

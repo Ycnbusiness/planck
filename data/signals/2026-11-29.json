@@ -1,0 +1,184 @@
+{
+ "date": "2026-11-29",
+ "scan_window": "2026-11-28 sabah → 2026-11-29 sabah TSİ",
+ "yontem": "Yöntem v2.2 (TARAMA.md), olaycevap2 + senaryo + uzman sayfası. Görev metnindeki eski önem formülü 'onem_eski' alanında.",
+ "hakem": {
+  "vadesi_gelen": [],
+  "kapanan": [],
+  "not": "Bugün vadesi gelen soru yok; motorin-95/100 soruları 1 Aralık'ta kapanır. Sicil düzeltmesi: pk-2026-11-18-brent-90-yilsonu motor alanı 59→35 (26.11 düzeltmesiyle tutarlı; editör bulgusu)."
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 1,
+  "yesil": 3,
+  "zayif": 1,
+  "not": "Pazar. Ana akış: OPEC+ 2027 kota toplantısı (önem S×K 2,07; yeni soru pk-2026-11-29-opec-artis %22). Dosya adayları: OpenAI–Apple karşı dava (olasılıksız), Rusya–Ukrayna enerji saldırıları; İspanya seçim sonucu akşam turunda. 2031 olasılıkları değişmedi."
+ },
+ "events": [
+  {
+   "id": "opec-2027-kota-toplantisi",
+   "class": "SARI",
+   "risk": "enerji",
+   "delta": 0,
+   "from": 72,
+   "to": 72,
+   "sorular": {
+    "pk-2026-11-29-opec-artis": [
+     null,
+     22
+    ],
+    "pb-2026-11-11-motorin-90": [
+     38,
+     38
+    ],
+    "pk-2026-11-18-brent-90-yilsonu": [
+     33,
+     33
+    ]
+   },
+   "lr": 1.0,
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.69,
+   "K": 3,
+   "onem": 2.07,
+   "turkiye_bagi": 2,
+   "onem_eski": "|Δ 0| × TR 2 × etki 3 = 0 (görev metni formülü; v2'de geçersiz)",
+   "event": "OPEC+ bakanları 29.11'de çevrim içi toplanıyor: 1Ç 2027 hedefleri ve ilk bağımsız kapasite denetimine (DeGolyer & MacNaughton) dayalı 2027 ülke referansları. Reuters (3 kaynak): hedefler sabit, ilke olarak uzlaşı. Bloomberg (2 delege): mevcut kotalar ocağa uzatılabilir. Irak kapasite rakamına itiraz ediyor (4,9'a karşı 5,2 mb/g) ve Reuters'a göre kotası artmazsa OPEC'ten ayrılabileceğini söyledi; Kazakistan da itirazlı. Brent 27.11 ≈95,4 $ (Kasım'ın ilk haftalık yükselişi).",
+   "rationale": "Haber puanı 5. Beklenen sonuç (sabit hedef) fiyatlı → mevcut sorularda LR 1. Yeni süreç sorusu açıldı (%22) → S = 0,69 (asgari), K 3 (akaryakıt, 1 Aralık ÖTV) → 2,07 ≥ 1,4 ana akış. 2031 enerji riski değişmedi. Toplantı sonucu öğle/akşam turunda işlenir.",
+   "sources": [
+    "https://www.omanobserver.om/article/1200297/business/opec-set-to-keep-oil-production-targets-steady",
+    "https://www.brecorder.com/news/40451030/opec-set-to-keep-oil-production-targets-steady-sources-say",
+    "https://www.freemalaysiatoday.com/category/business/2026/11/29/opec-braces-for-difficult-2027-oil-output-talks",
+    "https://www.bloomberg.com/news/articles/2026-11-26/opec-considers-sticking-with-current-oil-quotas-delegates-say",
+    "https://www.aa.com.tr/en/economy/oil-gas-prices-fall-as-brent-trims-weekly-gains-ahead-of-opec-meeting/4140823",
+    "https://tr.tradingeconomics.com/commodity/brent-crude-oil/news/585143"
+   ],
+   "yonlendirme": "Olay ve Cevap 11:00 + Reel 13:00 (posts/2026-11-29-opec-kota)",
+   "editor": "DÜZELT (1. tur) → düzeltildi (kaynak satırı, Brent ≈95 $, emsal cümlesi)"
+  },
+  {
+   "id": "rusya-ukrayna-enerji-saldirilari-28kasim",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "from": 91,
+   "to": 91,
+   "sorular": {
+    "on-catisma-rusya-ateskes": [
+     12,
+     12
+    ]
+   },
+   "lr": 1.0,
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "28.11: Rus İHA saldırılarında en az 10 sivil öldü (Nijin 7), Kiev'de kritik tesis vuruldu; Zaporijya'ya 24 saatte 700+ İHA. Ukrayna Novoşahtinsk rafinerisi ile Samara ve Başkurdistan'daki pompa istasyonlarını vurduğunu açıkladı; Rusya 1.246 İHA düşürdüğünü söyledi.",
+   "rationale": "Süren karşılıklı enerji saldırısı örüntüsü; yeni kırılma yok, ateşkes sorusu değişmedi. Haber kapısı 2 → Dosya için zayıf; Karadeniz ateşkes önerisi bağlamında Dosya maddesi olarak önerildi (akşam turu karar verir).",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10",
+    "https://kyivindependent.com/explosions-reported-at-power-plant-synthetic-rubber-factory-in-russias-tula-oblast-following-drone-attack/"
+   ],
+   "yonlendirme": "Günün Dosyası adayı (akşam turu)"
+  },
+  {
+   "id": "openai-apple-karsi-dava",
+   "class": "YEŞİL",
+   "risk": "yz-issizlik",
+   "delta": 0,
+   "from": 51,
+   "to": 51,
+   "sorular": {},
+   "lr": 1.0,
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "27.11: OpenAI, Apple'ın Temmuz'da açtığı ticari sır davasına San Jose federal mahkemesinde karşı dava açtı; Apple'ı ticari sır hırsızlığı ve tedarikçileri baskıyla tehdit etmekle suçluyor. Apple yanıt vermedi; duruşma 19.07.2027.",
+   "rationale": "Haber puanı 4 (dünyanın en büyük iki teknoloji şirketi, yapay zekâ donanımı rekabeti). Süren dava → olasılık yazılmaz (kırmızı çizgi 7); olasılıksız Dosya maddesi.",
+   "sources": [
+    "https://www.cnn.com/2026/11/27/tech/openai-apple-countersuit",
+    "https://stockanalysis.com/news/openai-countersues-apple-trade-secrets/",
+    "https://interestingengineering.com/culture/openai-sues-apple-trade-secrets-supplier-dispute"
+   ],
+   "yonlendirme": "Günün Dosyası 21:00 (olasılıksız)"
+  },
+  {
+   "id": "centcom-iran-iddialari-ret",
+   "class": "ZAYIF",
+   "risk": "enerji",
+   "delta": 0,
+   "from": 72,
+   "to": 72,
+   "sorular": {},
+   "lr": 1.0,
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "28.11: CENTCOM, İranlı bir komutanın USS Abraham Lincoln'ü vurduklarını, el konulan iki tankeri geri aldıklarını ve ABD'nin Hürmüz geçişi için ücret aldığını öne süren iddialarını reddetti. İran ordusu Hürmüz üzerinde bir keşif İHA'sı düşürdüğünü açıkladı (teyitsiz).",
+   "rationale": "İddia–yalanlama; olgu yok. İzlemedeki iran-tanker-geri-alma-iddiasi için CENTCOM yalanlaması not edildi.",
+   "sources": [
+    "https://gulfnews.com/world/mena/middle-east-tensions-saudi-arabia-pakistan-and-turkey-strengthen-defence-ties-us-blockade-and-iran-claims-1.500763810",
+    "https://thebostonreport.com/2026/11/28/centcom-rejects-iran-claims-uss-abraham-lincoln-hormuz-toll"
+   ],
+   "yonlendirme": "Zayıf Sinyal Defteri"
+  },
+  {
+   "id": "ispanya-secim-gunu",
+   "class": "YEŞİL",
+   "risk": "avrupa",
+   "delta": 0,
+   "from": 67,
+   "to": 67,
+   "sorular": {
+    "pk-2026-11-28-ispanya-guvenoyu": [
+     42,
+     42
+    ]
+   },
+   "lr": 1.0,
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "İspanya bugün erken genel seçimde oy veriyor; sonuçlar gece.",
+   "rationale": "Sonuç akşam turunda; investidura sorusu sonuçlara göre güncellenir. Günün Dosyası'nın ana maddesi adayı.",
+   "sources": [
+    "https://www.khaleejtimes.com/europe/spain-pm-pedro-sanchez-early-elections-november-29-2026",
+    "https://aljazeera.com/news/2026/10/5/spanish-prime-minister-pedro-sanchez-announces-snap-election"
+   ],
+   "yonlendirme": "Akşam turu: sonuç + Dosya"
+  }
+ ]
+}

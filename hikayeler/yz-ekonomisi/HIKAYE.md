@@ -23,6 +23,7 @@ Kasım'ın ikinci yarısında yapay zekâ yatırım dalgasına dair şüphe piya
 | 2026-11-20 | ABD Başkanı | Yurt dışında veri merkezi kuranlara "çok ağır vergi" tehdidi; belge yok | ± | düşük | düşük | RTÉ, Yahoo News |
 | 2026-11-23 | Nvidia kurulu | Huang'ı geri getirdi; hisse açılış öncesi +%27 | + | yüksek | orta | Nvidia 8-K, CNN |
 | 2026-11-25 | Piyasa | Asya'da satış yeniden: Kospi −%6,2, Taiex −%5 | − | yüksek | orta | BNN Bloomberg, Al Jazeera |
+| 2026-11-27 | OpenAI / Apple | OpenAI, Apple'ın açtığı ticari sır davasına San Jose federal mahkemesinde karşı dava açtı: Apple'ı ticari sır hırsızlığı ve tedarikçileri baskıyla tehdit etmekle suçluyor. Apple yanıt vermedi; dava 19.07.2027'de duruşmaya çıkacak | rekabet sertleşiyor | bedelli (dava) | zayıf | FT, Reuters, CNN |
 
 ## Denge
 Piyasa sinyalleri olumsuz, şirket sinyalleri henüz değil: büyük bulut şirketlerinden hiçbiri yatırım planını düşürmedi (bedelli sinyal yok). Bu yüzden bulut-capex-kesinti sorusu %13'te kalıyor; ilk resmî kesinti açıklaması dengeyi değiştirir.
