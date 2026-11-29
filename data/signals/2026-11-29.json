@@ -333,5 +333,150 @@
    }
   ],
   "kuyruga_eklenen": []
+ },
+ "aksam_dosya": {
+  "scan_window": "2026-11-29 08:00 → 20:30 TSİ",
+  "yontem": "Yöntem v2.2; akşam Dosya görevi",
+  "events": [
+   {
+    "id": "pakistan-suudi-asker-29kasim",
+    "class": "YEŞİL",
+    "risk": "catisma",
+    "delta": 0,
+    "from": 91,
+    "to": 91,
+    "sorular": {
+     "pk-2026-11-27-tbmm-suudi-tezkere": [
+      11,
+      13
+     ]
+    },
+    "lr": 1.25,
+    "haber_kapisi": {
+     "olcek": 2,
+     "yenilik": 1,
+     "acik_uc": 2,
+     "puan": 5
+    },
+    "S": 0.19,
+    "K": 3,
+    "onem": 0.57,
+    "turkiye_bagi": 2,
+    "event": "Pakistan ordusu (ISPR) 29.11'de Mekke savunma anlaşması çerçevesinde Suudi Arabistan'a asker konuşlandırdığını açıkladı; uğurlama töreni 28.11 (Savunma Bakanı Asif, Suudi büyükelçi). Sayı, süre, görev açıklanmadı.",
+    "rationale": "Üç ortaktan biri sahaya asker gönderdi; Türkiye'de tezkere ya da Suudi resmî talebi yok → zayıf LR 1,25. 2031 çatışma riski değişmedi.",
+    "sources": [
+     "https://www.aa.com.tr/en/asia-pacific/pakistan-deploys-troops-to-saudi-arabia-in-face-of-growing-attacks-by-houthis/4141780",
+     "https://www.arabnews.com/saudi-arabia/pakistan-deploys-troops-to-saudi-arabia-amid-heightened-regional-security-concerns-3014460",
+     "https://gulfnews.com/uae/middle-east-war-5-things-uae-residents-need-to-know-today-nov-29-2026-1.500765207"
+    ],
+    "yonlendirme": "Günün Dosyası 21:00"
+   },
+   {
+    "id": "opec-2027-kota-sonuc",
+    "class": "YEŞİL",
+    "risk": "enerji",
+    "delta": 0,
+    "from": 72,
+    "to": 72,
+    "sorular": {
+     "pk-2026-11-29-opec-artis": [
+      22,
+      22
+     ],
+     "pb-2026-11-11-motorin-90": [
+      38,
+      38
+     ]
+    },
+    "lr": 1.0,
+    "haber_kapisi": {
+     "olcek": 2,
+     "yenilik": 1,
+     "acik_uc": 2,
+     "puan": 5
+    },
+    "S": 0,
+    "K": 3,
+    "onem": 0,
+    "turkiye_bagi": 2,
+    "event": "Yedi OPEC+ üyesinin 29.11 açıklamasında 2027 hedefi yok (Reuters). Kaynaklara göre 1Ç 2027 hedefleri sabit (Reuters, Bloomberg); Irak ve Kazakistan kapasite değerlendirmesine itiraz ediyor. Tam OPEC+ toplantısının resmî kararı 20:30 itibarıyla görülmedi.",
+    "rationale": "Beklenen sonuç, sabahki %22'de fiyatlıydı → LR 1.",
+    "sources": [
+     "https://www.dailysabah.com/business/energy/7-opec-nations-skip-to-mention-any-2027-quotas-after-meeting",
+     "https://www.al-monitor.com/originals/2026/11/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist",
+     "https://pollar.news/en/event/opec-freezes-oil-quotas"
+    ],
+    "yonlendirme": "Günün Dosyası 21:00"
+   },
+   {
+    "id": "ispanya-secim-aksam",
+    "class": "YEŞİL",
+    "risk": "avrupa",
+    "delta": 0,
+    "from": 67,
+    "to": 67,
+    "sorular": {
+     "pk-2026-11-28-ispanya-guvenoyu": [
+      42,
+      42
+     ]
+    },
+    "lr": 1.0,
+    "S": 0,
+    "K": 1,
+    "onem": 0,
+    "turkiye_bagi": 0,
+    "event": "Seçim sürüyor; sandıklar 20:00 Madrid (22:00 TSİ) kapanıyor. Sonuç bu görev penceresinde yok.",
+    "rationale": "Sonuç gelince investidura sorusu güncellenir (yayın turu ya da ertesi sabah taraması).",
+    "sources": [
+     "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
+     "https://www.riotimesonline.com/spain-election-29-november-2026-polls-markets/"
+    ],
+    "yonlendirme": "Günün Dosyası 21:00 (sonuçsuz)"
+   },
+   {
+    "id": "husi-suudi-liman-tehdidi-29kasim",
+    "class": "ZAYIF",
+    "risk": "enerji",
+    "delta": 0,
+    "sorular": {},
+    "S": 0,
+    "K": 2,
+    "onem": 0,
+    "event": "Husiler Ras İsa'ya saldırı sonrası Cidde dahil Suudi Kızıldeniz limanlarını tehdit etti; koalisyon askerî karşılık verdiğini doğruladı, Ras İsa'yı vurduğunu teyit etmedi (Gulf News/Reuters).",
+    "rationale": "Tek bağımsız okunabilir kaynak → Dosya'ya girmedi; sabah taraması izler.",
+    "sources": [
+     "https://gulfnews.com/uae/middle-east-war-5-things-uae-residents-need-to-know-today-nov-29-2026-1.500765207"
+    ],
+    "yonlendirme": "Zayıf Sinyal / izleme"
+   },
+   {
+    "id": "iran-hurmuz-mayin-iddiasi",
+    "class": "ZAYIF",
+    "risk": "enerji",
+    "delta": 0,
+    "sorular": {},
+    "S": 0,
+    "K": 2,
+    "onem": 0,
+    "event": "İran Devrim Muhafızları Donanması Hürmüz civarında tankerlerin mayına çarptığını iddia etti (AP via Gulf News); bağımsız doğrulama yok, sayı/kimlik çelişkili.",
+    "rationale": "İddia; olgu yok.",
+    "sources": [
+     "https://gulfnews.com/uae/middle-east-war-5-things-uae-residents-need-to-know-today-nov-29-2026-1.500765207",
+     "https://unishka.substack.com/p/irans-navy-says-tanker-caught-fire"
+    ],
+    "yonlendirme": "Zayıf Sinyal"
+   }
+  ],
+  "dosya": "posts/2026-11-29-gunun-dosyasi (4 madde; Rusya–Ukrayna haber kapısı 2 → çıkarıldı)",
+  "olay_ve_cevap_12plus": [],
+  "sicil_guncelleme": [
+   [
+    "pk-2026-11-27-tbmm-suudi-tezkere",
+    11,
+    13
+   ]
+  ],
+  "risk_degisimi": "yok (2031 olasılıkları değişmedi)"
  }
 }
