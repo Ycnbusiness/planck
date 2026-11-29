@@ -179,6 +179,159 @@
     "https://aljazeera.com/news/2026/10/5/spanish-prime-minister-pedro-sanchez-announces-snap-election"
    ],
    "yonlendirme": "Akşam turu: sonuç + Dosya"
+  },
+  {
+   "id": "israil-netanyahu-eisenkot-rotasyon",
+   "ogle": true,
+   "class": "KIRMIZI ÇİZGİ",
+   "risk": null,
+   "delta": 0,
+   "sorular": {},
+   "lr": 1.0,
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "28.11 akşam: Netanyahu, Yaşar lideri Gadi Eisenkot ile kurulacak bir birlik hükümetinde rotasyonun ikinci sırasını kabul edebileceğini açıkladı; Ynet'e göre koşulu, İran'la olası bir güvenlik olayı süresince görevde kalmak, Eisenkot bu koşulu reddetti. İkili 29.11 sabahı görüştü; sonuç açıklanmadı.",
+   "rationale": "Haber puanı 5. Kırmızı çizgi — olasılık yok (§9-3: siyasetçinin görevi; kim başbakan olur sorusu açılamaz; süreç kapısı 15.12'den sonra). Üstelik şimdilik tek kaynak (Times of Israel, Ynet aktarımı); WaPo 28.11 haberi okunamadı. İzlemeye alındı; iki bağımsız kaynakla doğrulanırsa akşam Dosyası'na olasılıksız madde.",
+   "sources": [
+    "https://www.timesofisrael.com/liveblog-november-29-2026/",
+    "https://washingtonpost.com/world/2026/11/28/benjamin-netanyahu-offers-let-gadi-eisenkot-lead-first-unity-government"
+   ],
+   "yonlendirme": "kırmızı çizgi — olasılık yok · izleme (bitiş 2026-12-01) · Ses ve İz aday listesi"
+  },
+  {
+   "id": "husi-riyad-dogu-bolge-29kasim",
+   "ogle": true,
+   "class": "ZAYIF",
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-11-18-brent-90-yilsonu": [
+     33,
+     33
+    ]
+   },
+   "lr": 1.0,
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "29.11 ~02:30 (Riyad/TSİ): Suudi hava savunması Riyad'a yönelen bir Husi balistik füzesini, Doğu Bölgesi'ne (Abkaik/Ahsa) yönelen iki füzeyi düşürdü; koalisyon Saada'da bir rampayı vurduğunu açıkladı. Husiler Riyad havalimanı ve enerji tesislerini vurduğunu iddia etti; resmî kaynakta hasar yok. Cizan rafinerisi saldırısı (26.11, 1 ölü) zaten işlenmişti.",
+   "rationale": "Süren karşılıklı saldırı örüntüsü; resmî hasar ya da üretim kaybı yok. LR<1,2 → Zayıf Sinyal. (Olay 04:00 öncesi ama sabah taramasında yoktu.)",
+   "sources": [
+    "https://www.arabnews.com/saudi-arabia/saudi-arabia-intercepts-missiles-as-houthis-target-riyadh-energy-sites-3014443",
+    "https://kuwaittimes.com/article/54574/world/coalition-intercepts-houthi-missiles-fired-at-riyadh-eastern-province-strikes-launch-pad/",
+    "https://www.brecorder.com/news/40451235/saudi-arabia-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites?v=-q-SbAPnJKBM0GGJBOjs9wis"
+   ],
+   "yonlendirme": "Zayıf Sinyal Defteri"
+  },
+  {
+   "id": "iran-hatami-hurmuz-kapali",
+   "ogle": true,
+   "class": "ZAYIF",
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-11-18-hurmuz-acilis": [
+     18,
+     18
+    ]
+   },
+   "lr": 1.0,
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "29.11: İran Genelkurmay/ordu komutanı Hatami, Hürmüz Boğazı'nın Tahran'ın koşulları karşılanana kadar kapalı kalacağını söyledi.",
+   "rationale": "Bilinen tutumun yinelenmesi; yeni olgu yok. Hürmüz açılış sorusu değişmedi.",
+   "sources": [
+    "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697",
+    "https://straits.live/"
+   ],
+   "yonlendirme": "Zayıf Sinyal Defteri"
+  },
+  {
+   "id": "rusya-ukrayna-29kasim-iha",
+   "ogle": true,
+   "class": "ZAYIF",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "on-catisma-rusya-ateskes": [
+     12,
+     12
+    ]
+   },
+   "lr": 1.0,
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 0,
+    "puan": 1
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "28–29.11 gecesi: Rusya 140 İHA fırlattı, Ukrayna 101'ini düşürdüğünü açıkladı; Odesa'da 1 ölü, 5 yaralı; Fastiv'de pazar yeri yandı. Rusya yine 1.000'i aşkın Ukrayna İHA'sı düşürdüğünü söyledi.",
+   "rationale": "Sabah işlenen karşılıklı saldırı örüntüsünün devamı; ateşkes sorusu değişmedi.",
+   "sources": [
+    "https://www.ukrinform.net/rubric-ato/4189702-air-defences-down-101-of-140-russian-drones-launched-against-ukraine.html",
+    "https://kyivindependent.com/elderly-woman-killed-others-injured-in-russian-attack-on-odesa/"
+   ],
+   "yonlendirme": "Zayıf Sinyal Defteri"
   }
- ]
+ ],
+ "ogle_taramasi": {
+  "date": "2026-11-29",
+  "ogle": true,
+  "scan_window": "2026-11-29 04:00 → 12:40 (TSİ)",
+  "yontem": "Öğle taraması, Yöntem v2.2. Sabah işlenenler (OPEC+ önizleme, OpenAI–Apple, Rusya–Ukrayna 28.11, CENTCOM, İspanya seçimi) tekrar işlenmedi.",
+  "summary": {
+   "kirmizi": 0,
+   "ana_akis": 0,
+   "dosya": 0,
+   "story": 0,
+   "zayif": 3,
+   "izleme": 1,
+   "kirmizi_cizgi": 1,
+   "not": "Pazar öğlesi; 04:00 sonrası haber kapısını geçen doğrulanmış yeni olay yok. OPEC+ toplantısının sonucu 12:40 itibarıyla açıklanmadı (Reuters/Bloomberg ön haberleri: 1Ç 2027 hedefleri sabit) → akşam turu işler; karar 12:35 gönderisinden sonra beklenenden farklı çıkarsa pk-2026-11-29-opec-artis ve Brent soruları akşam güncellenir. İsrail'de Netanyahu–Eisenkot rotasyon görüşmesi: kırmızı çizgi (siyasetçinin görevi) ve tek kaynak → izleme. Akaryakıt: 1 Aralık ÖTV artışı beklentisi (benzin +4,15, motorin +3,60 TL; Habertürk, sektör kaynakları) zaten sicildeki motorin sorularında (Motor, RG 13.08 ÖTV takvimi) fiyatlı; değişiklik yok."
+  },
+  "sicil_guncelleme": [],
+  "zayif": [
+   "husi-riyad-dogu-bolge-29kasim",
+   "iran-hatami-hurmuz-kapali",
+   "rusya-ukrayna-29kasim-iha"
+  ],
+  "izleme": [
+   "israil-netanyahu-eisenkot-rotasyon"
+  ],
+  "kirmizi_cizgi": [
+   {
+    "id": "israil-netanyahu-eisenkot-rotasyon",
+    "ogle": true,
+    "not": "kırmızı çizgi — olasılık yok (siyasetçinin görevi, §9-3)."
+   }
+  ],
+  "kuyruga_eklenen": []
+ }
 }
