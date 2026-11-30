@@ -29,6 +29,7 @@ Kasım'da iki hat birlikte ilerledi: masada ABD arabuluculuğunda Abu Dabi gör�
 | 2026-11-26 | Rusya / Ukrayna | Rusya balistik füze ve 113 İHA ile saldırdı (Harkiv'de 3 ölü, Kiev'de 7 yaralı); Ukrayna Nevinnomıssk'te kimya ve enerji tesisini vurdu; Trump Putin'le görüştüğünü söyledi | ateşkes ↓ | bedelli | zayıf | Euronews, Washington Times/AP |
 | 2026-11-27 | Ukrayna Dışişleri | Karadeniz'de tarım ürünleri için ateşkes önerisini ortaklara ilettiğini, Rusya'nın petrol ihracatını da pakete eklemek istediğini söyledi; Türkiye, Hindistan, Mısır'a arabuluculuk için teşekkür etti | ± | düşük (beyan) | orta | Ukrinform, Xinhua, Business Standard |
 | 2026-11-28 | Rusya / Ukrayna | Karşılıklı enerji saldırıları: Rus İHA'ları en az 10 sivili öldürdü (Nijin 7), Kiev'de kritik tesis vuruldu; Zaporijya'ya 24 saatte 700+ İHA. Ukrayna Novoşahtinsk rafinerisi ile Samara ve Başkurdistan'daki pompa istasyonlarını vurdu. Rusya 1.246 İHA düşürdüğünü açıkladı | ateşkesten uzak | bedelli (fiilî saldırı) | orta | Al Jazeera (Reuters, AP), Kyiv Independent |
+| 2026-11-30 | Kremlin (Peskov) | Yeni üçlü (Ukrayna–ABD–Rusya) turun yıl sonuna kadar beklendiğini, tarih belirlenmediğini söyledi | 0 | düşük | düşük | h.ua, Censor.net |
 
 ## Denge
 Olumsuz ağır basıyor. Bedelli sinyallerin tamamı (büyük saldırılar, altyapı hedefleri, savaşın Baltık ve Akdeniz'e taşması) tırmanma yönünde; olumlu sinyaller (Abu Dabi, Şenzhen) düşük bedelli ve sonuçsuz. Esir takası tek somut adım.

@@ -175,6 +175,88 @@
     "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697"
    ],
    "yonlendirme": "İzleme (bitiş 01.12)"
+  },
+  {
+   "id": "israil-isf-gazze-pilot-onay",
+   "ogle": true,
+   "class": "YEŞİL",
+   "saat": "29.11 akşam (İsrail saati); sabah taramasında işlenmemişti, geriye dönük",
+   "risk": "catisma",
+   "delta": 0,
+   "from": null,
+   "to": null,
+   "sorular": {
+    "pk-2026-11-30-isf-gazze-konuslanma": [
+     null,
+     48
+    ]
+   },
+   "lr": "yeni soru (açılış); Motor 40, Claude +8 (Güç Okuma)",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.69,
+   "S_not": "yeni soru, açılış belirsizliği asgari 0,69 (|logit 0,48 − logit 0,40| = 0,32)",
+   "K": 1,
+   "onem": 0.69,
+   "turkiye_bagi": 1,
+   "event": "İsrail güvenlik kabinesi 29.11 akşamı, BMGK 2803 kararıyla kurulan Uluslararası İstikrar Gücü'nün (ISF) Gazze'ye ilk pilot girişine onay verdi (Ben-Gvir tek ret). İsrail'e göre pilotun tek görevi Hamas'ın silahsızlandırılması; silahsızlanmadan yeniden yapılanma yok. Barış Kurulu temsilcisi Mladenov, İsrail'in ISF ile Kuvvetler Statüsü Anlaşması imzaladığını açıkladı. Hamas ateşkese bağlılığını yineledi. Temmuz 2026 onayı birkaç hafta içinde askıya alınmıştı.",
+   "rationale": "Haber puanı 4 (sicilde soru yoktu → v2.2 gereği soru açıldı). S×K 0,69 → Dosya bandı; ayrıca günün Olay ve Cevap'ı (İspanya) dolu. Güç Okuma ayrı çalıştırmada yapıldı (hikayeler/gazze-ateskes). Kırmızı çizgi yok: soru şiddetin kendisi değil, konuşlanma süreci.",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas",
+    "https://en.yenisafak.com/world/israel-approves-trial-deployment-of-international-stabilization-force-in-gaza-3726158",
+    "https://www.arabnews.com/middle-east/israel-approves-pilot-deployment-of-gaza-stabilization-force-3014525",
+    "https://www.al-monitor.com/originals/2026/11/israel-approves-limited-international-stabilization-force-mission-enter-gaza",
+    "https://www.dawn.com/news/2048092/israel-approves-pilot-deployment-of-gaza-stabilisation-force",
+    "https://www.jns.org/news/israel-news/board-of-peace-envoy-welcomes-israels-signing-of-gaza-stabilization-force-agreement"
+   ],
+   "yonlendirme": "Günün Dosyası 21:00 (öğle eki)",
+   "editor": "DÜZELT (1. tur: 'tek görev' ifadesi, iki sınıflı frekans cümlesi, Güç Okuma eksik) → YAYINLA (2. tur)"
   }
- ]
+ ],
+ "zayif": [
+  {
+   "id": "kremlin-yil-sonu-uclu-tur",
+   "ogle": true,
+   "olay": "Peskov (30.11): yeni Ukrayna–ABD–Rusya turunun yıl sonuna kadar beklendiğini, tarih belirlenmediğini söyledi.",
+   "neden": "Bilinen tutumun tekrarı, tarih yok; LR <1,2. Ateşkes soruları değişmedi.",
+   "sources": [
+    "https://en.h.ua/2026/11/30/kremlin-expects-new-ukraine-us-russia-talks",
+    "https://censor.net/en/news/4036195/kremlin-expects-new-talks-on-ukraine-by-end-of-year"
+   ]
+  },
+  {
+   "id": "iran-arakci-iki-gunluk-oneri-tekrar",
+   "ogle": true,
+   "olay": "Arakçi, Hürmüz'ü iki günde açma önerisinin masada olduğunu, ABD'yle yeni gelişme olmadığını yineledi; Rezai (CNN) savaş yeniden başlarsa bölgedeki ABD bağlantılı yapay zekâ veri merkezlerinin hedef olacağını söyledi.",
+   "neden": "Tekrar edilen tutum ve tehdit (Ekim'de de dile getirildi); yeni bedelli sinyal yok. Hürmüz soruları değişmedi.",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says",
+    "https://gulfnews.com/uae/uae-residents-update-petrol-prices-fall-iran-warns-us-hormuz-crisis-deepens-1.500765880"
+   ]
+  }
+ ],
+ "ogle_taramasi": {
+  "date": "2026-11-30",
+  "ogle": true,
+  "scan_window": "2026-11-30 04:00 → ~13:30 (TSİ); sabahta kaçan 29.11 akşam olayı geriye dönük",
+  "yontem": "Öğle taraması, Yöntem v2.2. Sabahta işlenen olaylar (İspanya, Kim–Çin, Rusya–Ukrayna, Hürmüz iki tanker iddiası, Netanyahu–Eisenkot) tekrar işlenmedi. Hakem adımı bu görevin işi değil.",
+  "summary": {
+   "kirmizi": 0,
+   "ana_akis": 0,
+   "dosya": 1,
+   "story": 0,
+   "zayif": 2,
+   "izleme": 1,
+   "kirmizi_cizgi": 0,
+   "not": "04:00 sonrası haber kapısını geçen yeni olay yok (Çin PMI, TÜİK Ekim verileri takvimli/rutin; Peskov ve Arakçi açıklamaları tekrar). Sabahta kaçan İsrail'in ISF pilot onayı (29.11 akşam) işlendi: yeni soru pk-2026-11-30-isf-gazze-konuslanma %48, S×K 0,69 → Günün Dosyası maddesi; editör 2. turda YAYINLA. IRGC'nin üçüncü tanker iddiası izleme kaydına not düşüldü (teyit yok)."
+  },
+  "zayif": [
+   "kremlin-yil-sonu-uclu-tur",
+   "iran-arakci-iki-gunluk-oneri-tekrar"
+  ]
+ }
 }

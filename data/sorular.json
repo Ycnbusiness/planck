@@ -3116,6 +3116,45 @@
    "bagli": [
     "risk-avrupa"
    ]
+  },
+  {
+   "id": "pk-2026-11-30-isf-gazze-konuslanma",
+   "kanal": "news",
+   "tur": "surec",
+   "q": "Uluslararası İstikrar Gücü'ne (ISF) bağlı yabancı askerler 28 Şubat 2027'ye kadar Gazze Şeridi'nde konuşlanır mı?",
+   "acilis": "2026-11-30",
+   "deadline": "2027-02-28",
+   "kriter": "28.02.2027 23:59 (TSİ) öncesinde, BMGK 2803 sayılı kararıyla yetkilendirilen Uluslararası İstikrar Gücü (ISF) çerçevesinde en az bir yabancı ülkenin askerî birliği Gazze Şeridi sınırları içinde konuşlanmışsa (giriş yapıp görev başlatmışsa) EVET. Yalnız onay, plan, Mısır'da eğitim, Gazze dışındaki üs ya da ABD'nin Gazze dışındaki koordinasyon merkezi sayılmaz.",
+   "kaynak_cozum": "ISF/Barış Kurulu ya da İsrail hükümetinin resmî açıklaması + Reuters ya da AP haberi",
+   "taban": "İki referans sınıfı ayrışıyor. (1) Bu sürecin kendi geçmişi: İsrail'in Temmuz 2026 onayı birkaç hafta içinde geri çekildi; 1 onayın 0'ı konuşlanmaya döndü (az örnek, ≈%15). (2) BM Güvenlik Konseyi yetkili, ana tarafın onayını almış çok uluslu güçlerin ilk unsurlarının 90 gün içinde sahaya girmesi: hızlı örnekler (UNIFIL takviyesi 2006) ve yavaş örnekler (Haiti MSS 2023–24, ~8 ay) karışık, ≈%60. Motor %40 (iki sınıfın ortası, ilk sınıf daha ilgili olduğu için aşağı yuvarlandı).",
+   "mercekler": [
+    "Uluslararası ilişkiler (taahhüt ve caydırıcılık): ABD baskısı, küçük pilot (yaklaşık 200 asker, Rafah'ta İsrail denetimindeki bölge) ve Barış Kurulu'nun desteği girişi kolaylaştırıyor, yukarı",
+    "Siyaset bilimi (koalisyon ve veto oyuncuları): kararı geçici hükümet aldı, her birlik için ayrı İsrail onayı gerekiyor, hükümet kurma pazarlığı sürüyor ve Temmuz onayı aynı baskıyla geri alınmıştı, aşağı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: İsrail'deki hükümet kurma pazarlığında onayın yeniden geri çekilmesi ya da asker gönderecek ülkelerin (Endonezya'nın Mart'taki gibi) katkıyı askıya alması (HAYIR); ya da ABD baskısıyla pilotun haftalar içinde başlaması (EVET).",
+   "motor": 40.0,
+   "p": 48,
+   "ilk_p": 45,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-11-30",
+     "p": 45,
+     "motor": 40,
+     "neden": "açılış"
+    },
+    {
+     "t": "2026-11-30",
+     "p": 48,
+     "motor": 40.0,
+     "neden": "Güç Okuma (ayrı çalıştırma, yayın öncesi, aynı gün): imzalı ISF Kuvvetler Statüsü Anlaşması (Mladenov; Reuters, AFP), ABD baskısı, Fas ve Uganda taahhüdü sürüyor; buna karşı birlik bazında İsrail onayı ve geçici hükümet. Claude ayarı +8 (Motor 40)."
+    }
+   ],
+   "bagli": [
+    "risk-catisma"
+   ]
   }
  ]
 }

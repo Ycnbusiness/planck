@@ -55,6 +55,41 @@
     "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village",
     "https://www.wfiwradio.com/2026/11/29/russia-and-ukraine-trade-massive-drone-barrages-killing-4-as-us-peace-talks-continue/"
    ]
+  },
+  {
+   "tag": "Gazze",
+   "title": "İsrail, Gazze'ye uluslararası gücün ilk girişini onayladı",
+   "text": "İsrail kabinesi 29 Kasım akşamı, BM kararıyla kurulan Uluslararası İstikrar Gücü'nün Gazze'ye ilk pilot girişine izin verdi. İsrail'e göre pilot birliğin tek görevi Hamas'ın silahsızlandırılması; BM kararı ise güce yardımın ulaştırılması ve polis eğitimi gibi başka görevler de veriyor. İsrail, Hamas silahsızlanmadan yeniden yapılanmanın başlamayacağını söyledi; Hamas ateşkese bağlı olduğunu yineledi. İsrail benzer bir onayı Temmuz'da vermiş, birkaç hafta içinde askıya almıştı; bu kez Barış Kurulu'nun Gazze temsilcisi, İsrail'in güçle Kuvvetler Statüsü Anlaşması imzaladığını açıkladı.",
+   "risk": "ISF'ye bağlı yabancı askerler 28 Şubat 2027'ye kadar Gazze'de konuşlanır mı?",
+   "from": null,
+   "to": 48,
+   "deadline": "28.02.2027",
+   "pq": null,
+   "pp": null,
+   "pdo": "Neden önemli: ateşkesin ikinci aşaması (silahsızlanma, yeniden yapılanma, yardım) bu gücün sahaya girmesine bağlı. Tabanı zayıf ve ikiye ayrılıyor: bu süreçte verilen 1 onayın 0'ı konuşlanmaya döndü (az örnek); BM yetkili çok uluslu güçlerde ilk birliğin 90 gün içinde sahaya girmesi ise karışık seyrediyor: bazen hızlı, bazen aylar sürüyor. Bireysel olarak yapılacak yok; izlenecek gösterge: Rafah'a ilk birliğin girişi ve her birlik için verilecek ayrı İsrail onayı.",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.69,
+   "S_not": "yeni soru, açılış belirsizliği asgari 0,69 (|logit 0,48 − logit 0,40| = 0,32)",
+   "K": 1,
+   "onem": 0.69,
+   "turkiye_bagi": 1,
+   "soru": "pk-2026-11-30-isf-gazze-konuslanma",
+   "kaynaklar": [
+    "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas",
+    "https://en.yenisafak.com/world/israel-approves-trial-deployment-of-international-stabilization-force-in-gaza-3726158",
+    "https://www.arabnews.com/middle-east/israel-approves-pilot-deployment-of-gaza-stabilization-force-3014525",
+    "https://www.al-monitor.com/originals/2026/11/israel-approves-limited-international-stabilization-force-mission-enter-gaza",
+    "https://www.dawn.com/news/2048092/israel-approves-pilot-deployment-of-gaza-stabilisation-force",
+    "https://www.jns.org/news/israel-news/board-of-peace-envoy-welcomes-israels-signing-of-gaza-stabilization-force-agreement"
+   ],
+   "ogle": true,
+   "guc_okuma": "hikayeler/gazze-ateskes/HIKAYE.md (Aktörler, Rüzgâr, Denge; 30.11 öğle)",
+   "editor": "DÜZELT (1. tur: 'tek görev' ifadesi, iki sınıflı frekans cümlesi, Güç Okuma eksik) → YAYINLA (2. tur)"
   }
  ]
 }
