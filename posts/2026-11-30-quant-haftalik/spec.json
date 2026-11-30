@@ -1,0 +1,41 @@
+{
+ "range": "23–30 KASIM 2026",
+ "title": "Sekiz Tahmin Bu Hafta Değişmedi",
+ "lede": "Piyasa kapanışları bu hafta kaynaklı doğrulanamadı; yalnız Fed fiyatlaması güncellendi. Girdi yenilenmeyen tahminler 23 Kasım değerinde bırakıldı.",
+ "baseLabel": "23 Kasım 2026 kaydına göre",
+ "order": [
+  ["tcmb-aralik","tr-tufe-30","usdtry-60","fed-artirim"],
+  ["abd-resesyon","brent-110","altin-4500","nasdaq-25"]
+ ],
+ "groups": ["Türkiye ve Fed","Küresel Riskler ve Piyasalar"],
+ "tableNote": "Δ: 23 Kasım kaydına göre, puan",
+ "changedTitle": "Girdi Geldi, Olasılık Sabit Kaldı.",
+ "changed": [
+  {"id":"fed-artirim","text":"CME FedWatch'ta Aralık artırımı %99,9'a çıktı; motor tavan sınırında %100'de, yayınlanan olasılık %97'de kaldı. FOMC kararı 9 Aralık."},
+  {"id":"tcmb-aralik","text":"Kasım katılımcı anketinde Aralık PPK beklentisi %35 çıktı, politika faizi %36; tek kaynak olduğundan motora işlenmedi. PPK 10 Aralık."},
+  {"id":"brent-110","text":"Brent için 27 Kasım'a ait tek kaynaklı değer var, resmi kapanış teyidi yok; motor 23 Kasım girdisiyle %69'da kaldı. OVX güncellenemedi."}
+ ],
+ "note": "Δ sıfır: girdi yenilenmediği için motor ve Claude ayarı değişmedi.",
+ "quiet": [
+  "BIST 100, 26 Kasım'da yüzde 0,82 artışla 10.743,11'de kapandı; 19 Kasım kapanışı 11.400,09 idi.",
+  "CME FedWatch'ta Aralık artırımı %99,9; Fed sorusu %97'de, motor %100.",
+  "ABD işsizlik oranı Ekim'de %4,1; resesyon sorusu %33'te kaldı.",
+  "Dolar/TL, altın, Brent, VIX için 27 ve 30 Kasım kapanışı kaynaklı bulunamadı; değer yazılmadı.",
+  "TCMB yıl sonu enflasyon sorusu için yeni anket yok; %40'ta kaldı."
+ ],
+ "cal": [
+  ["3 Aralık","TÜİK Kasım TÜFE","10:00; tarih TÜİK'ten doğrulanmadı"],
+  ["4 Aralık","ABD Kasım istihdam raporu","Tarih doğrulanmadı"],
+  ["7 Aralık","İlk Quant Karnesi","Ayın ilk pazartesisi"],
+  ["9 Aralık","Fed FOMC kararı","TSİ 21:00"],
+  ["10 Aralık","TCMB PPK kararı","14:00"]
+ ],
+ "calNote": "ABD TÜFE ve OPEC+ için kaynaklı tarih bulunamadı",
+ "closingTitle": "Hesap Açık, Karne Yolda.",
+ "closingText": "Veri yoksa rakam da yok: yenilenemeyen girdi açıkça yazılır, olasılık eski değerinde bırakılır. İlk Quant Karnesi 7 Aralık'ta.",
+ "method": [
+  ["Motor","Veriden kurallı hesap: taban oran, piyasa fiyatlaması, oynaklık. Aynı veriyle aynı sonuç."],
+  ["Claude ayarı","Motorun görmediği bağlam: ton, kurum davranışı, olaylar arası bağ. Puan ve gerekçeyle yazılır."]
+ ],
+ "closing": "Sizce Fed Aralık'ta faiz artırır mı?"
+}

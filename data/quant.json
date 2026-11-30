@@ -1,9 +1,9 @@
 {
  "brand": "Planck Quant",
  "handle": "@planck.quant",
- "updated": "2026-11-23T08:30:00+03:00",
+ "updated": "2026-11-30T09:00:00+03:00",
  "snapshot": {
-  "_not": "23 Kasım 2026 sabahı. TR ve emtia: 19 Kasım kapanışı (BloombergHT, data/quant/gunluk/2026-11-23.json); ABD (VIX, S&P, Nasdaq, getiriler, WTI): 18 Kasım kapanışı (Cappnotes). 20 Kasım seansı kaynaklı bulunamadı. OVX, GVZ, usdtry_vol, FedWatch (%100, 12 Kasım), TCMB anketleri güncellenemedi; önceki değerler korundu.",
+  "_not": "30 Kasım 2026 sabahı. Yalnız Fed Aralık fiyatlaması güncellendi (iki kaynak). Diğer tüm girdiler 23 Kasım değerleriyle aynı; 27 ve 30 Kasım piyasa kapanışı kaynaklı bulunamadı, uydurulmadı.",
   "tcmb_politika_faizi": 36.0,
   "tr_tufe_yillik_ekim": 29.77,
   "tr_tufe_aylik_ekim": 2.58,
@@ -42,8 +42,8 @@
   "fed_hedef": "3,75–4,00",
   "fed_son_artirim": "16 Eylül 2026, 25 bp, oy birliği",
   "fed_ekim_oylama": "10–2; iki üye artırım yönünde",
-  "fedwatch_aralik_artirim": 100,
-  "fedwatch_kaynak": "CME FedWatch: Aralık'ta artırım %100 (25 bp ağırlıklı; 50 bp olasılığı %13,2) — Seoul Economic Daily 12 Kasım; Cappnotes 11 Kasım 'tam fiyatlandı'; sondakika 11 Kasım: %87 (25 bp)",
+  "fedwatch_aralik_artirim": 99.9,
+  "fedwatch_kaynak": "CME FedWatch: Aralık'ta 25 bp artırım %99,9 — fxbrokertrust 30 Kasım; Motley Fool 29 Kasım '%99+'",
   "fed_sonraki_artirim_kosullu_taban": 35,
   "abd_tufe_eylul": 3.7,
   "abd_cekirdek_tufe_eylul": 2.6,
@@ -81,7 +81,8 @@
    "bitcoin 9 Kasım kapanışı (74.952); 10 Kasım sabah değeri teyit edilemedi",
    "12 Kasım: tr_yil_sonu_tufe_anket_medyan motorda 29,8 bırakıldı (farklı anket); Takvim'deki beklenti 29,5. Nasdaq 11 Kasım Composite kapanışı; VIX 17,49 → motor tabanı %24 devrede. Euro/TL kaynaklar arası 55,70–55,89 (orta 55,74).",
    "16 Kasım: OVX (60,29), GVZ (25,83), usdtry_vol (%10), tcmb_aralik_anket (7/3), abd_issizlik ve fedwatch (%100) güncellenemedi, önceki değerler korundu; wti_ytd_degisim 88,56/50,8 üzerinden.",
-   "23 Kasım: S&P zirveden düşüş 7.561,67'nin %2,6 altındaki zirveden (≈7.764) türetildi; wti_ytd 83,26/50,8; OVX/GVZ/vol/FedWatch/anketler değişmedi."
+   "23 Kasım: S&P zirveden düşüş 7.561,67'nin %2,6 altındaki zirveden (≈7.764) türetildi; wti_ytd 83,26/50,8; OVX/GVZ/vol/FedWatch/anketler değişmedi.",
+   "30 Kasım: yalnız fedwatch_aralik_artirim 99,9 işlendi (motor 100'de kaldı). BIST, kur, altın, Brent, VIX, OVX, GVZ, anketler güncellenemedi; motor ve ayarlar 23 Kasım ile aynı."
   ],
   "bist100_gunluk": 0.04,
   "brent_gunluk": 1.39,
