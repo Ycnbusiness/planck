@@ -1,17 +1,17 @@
 {
  "season": "2026-27",
- "guncelleme": "2026-11-23",
+ "guncelleme": "2026-11-30",
  "gercek": [
   {
    "hafta": 12,
    "dosya": "data/sports/karne/hafta12.json",
-   "mac": 14,
-   "motor": 0.4985,
-   "planck": 0.5099,
+   "mac": 15,
+   "motor": 0.4893,
+   "planck": 0.4999,
    "superlig": {
-    "mac": 8,
-    "motor": 0.4506,
-    "planck": 0.4777
+    "mac": 9,
+    "motor": 0.4406,
+    "planck": 0.4647
    },
    "avrupa": {
     "mac": 6,
@@ -19,26 +19,59 @@
     "planck": 0.5528
    },
    "en_buyuk_surpriz": "Amedspor–Rizespor",
+   "kismi": false,
+   "not": "Hafta Sonu Haritası (20 Kasım) üretildi, data/sports/launched yayın onayı bekliyor diyor; published/ altında kayıt yok.",
+   "tamamlandi": "2026-11-27 (Başakşehir 4-2 Çorum FK)"
+  },
+  {
+   "hafta": 13,
+   "dosya": "data/sports/karne/hafta13.json",
+   "mac": 12,
+   "motor": 0.6358,
+   "planck": 0.6307,
+   "superlig": {
+    "mac": 7,
+    "motor": 0.4759,
+    "planck": 0.4807
+   },
+   "avrupa": {
+    "mac": 5,
+    "motor": 0.8597,
+    "planck": 0.8406
+   },
+   "beraberlik": {
+    "mac": 2,
+    "motor": 0.8175,
+    "planck": 0.7942
+   },
+   "en_buyuk_surpriz": "Real Madrid–Alavés",
+   "en_isabetli": "Fenerbahçe–Erzurumspor",
    "kismi": true,
-   "not": "Hafta Sonu Haritası (20 Kasım) üretildi, data/sports/launched yayın onayı bekliyor diyor; published/ altında kayıt yok."
+   "not": "Göztepe–Trabzonspor ve Beşiktaş–Galatasaray 30 Kasım akşamı; sonraki karnede eklenecek."
   }
  ],
  "deneme": [
   {
    "hafta": 12,
    "dosya": "data/sports/karne/deneme-week12-motor.json",
-   "mac": 8,
-   "motor": 0.4631
+   "mac": 9,
+   "motor": 0.4663,
+   "tamamlandi": "2026-11-30"
   }
  ],
  "bekleyen": [
   {
-   "dosya": "data/sports/karne/hafta12.json",
-   "mac": "Başakşehir–Çorum FK",
-   "durum": "23 Kasım 20:00, sonraki karnede eklenecek"
+   "dosya": "data/sports/karne/hafta13.json",
+   "mac": "Göztepe–Trabzonspor",
+   "durum": "30 Kasım akşamı, sonraki karnede eklenecek"
+  },
+  {
+   "dosya": "data/sports/karne/hafta13.json",
+   "mac": "Beşiktaş–Galatasaray",
+   "durum": "30 Kasım akşamı, sonraki karnede eklenecek"
   }
  ],
- "not": "23 Kasım 2026: 12. hafta karnesi (14/15 maç) ve week12-motor deneme karnesi (8/9 maç) puanlandı. Başakşehir–Çorum FK 23 Kasım akşamı oynanacak.",
+ "not": "30 Kasım 2026: 12. hafta tamamlandı (15/15); 13. hafta karnesi 12/14 maç puanlandı; week12-motor deneme karnesi tamamlandı (9/9). Yeni puanlanmamış motor dosyası yok.",
  "kayit": [
   {
    "tarih": "2026-11-16",
@@ -49,6 +82,16 @@
    "tarih": "2026-11-23",
    "hafta_araligi": "2026-11-20/2026-11-23",
    "durum": "53 maç sonucu toplandı (Süper Lig 8, PL 9, La Liga 9, Serie A 9, Bundesliga 9, Ligue 1 9); 4 pazartesi maçı bekliyor."
+  },
+  {
+   "tarih": "2026-11-30",
+   "hafta_araligi": "2026-11-27/2026-11-30",
+   "durum": "52 maç sonucu toplandı (Süper Lig 7, PL 10, La Liga 9, Serie A 8, Bundesliga 9, Ligue 1 9); 5 pazartesi maçı bekliyor (Göztepe–Trabzonspor, Beşiktaş–Galatasaray, Espanyol–Getafe, Lecce–Atalanta, Cagliari–Milan)."
   }
- ]
+ ],
+ "toplam": {
+  "mac": 27,
+  "motor": 0.5544,
+  "planck": 0.558
+ }
 }

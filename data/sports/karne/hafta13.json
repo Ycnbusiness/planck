@@ -31,7 +31,15 @@
     0.93
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    1,
+    2
+   ],
+   "brier_motor": 0.8286,
+   "brier_planck": 0.8286,
+   "gerceklesen": "deplasman",
+   "p_gerceklesen_planck": 26,
+   "p_gerceklesen_motor": 26
   },
   {
    "lig": "Süper Lig",
@@ -59,7 +67,15 @@
     1.26
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    3,
+    2
+   ],
+   "brier_motor": 0.635,
+   "brier_planck": 0.635,
+   "gerceklesen": "ev",
+   "p_gerceklesen_planck": 35,
+   "p_gerceklesen_motor": 35
   },
   {
    "lig": "Süper Lig",
@@ -87,7 +103,15 @@
     1.45
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    3,
+    1
+   ],
+   "brier_motor": 0.5798,
+   "brier_planck": 0.5798,
+   "gerceklesen": "ev",
+   "p_gerceklesen_planck": 38,
+   "p_gerceklesen_motor": 38
   },
   {
    "lig": "Süper Lig",
@@ -115,7 +139,15 @@
     1.86
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    1,
+    2
+   ],
+   "brier_motor": 0.3458,
+   "brier_planck": 0.3458,
+   "gerceklesen": "deplasman",
+   "p_gerceklesen_planck": 52,
+   "p_gerceklesen_motor": 52
   },
   {
    "lig": "Süper Lig",
@@ -143,7 +175,15 @@
     1.45
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    0,
+    1
+   ],
+   "brier_motor": 0.6606,
+   "brier_planck": 0.6606,
+   "gerceklesen": "deplasman",
+   "p_gerceklesen_planck": 34,
+   "p_gerceklesen_motor": 34
   },
   {
    "lig": "Süper Lig",
@@ -171,7 +211,15 @@
     2.18
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    1,
+    5
+   ],
+   "brier_motor": 0.1766,
+   "brier_planck": 0.1766,
+   "gerceklesen": "deplasman",
+   "p_gerceklesen_planck": 66,
+   "p_gerceklesen_motor": 66
   },
   {
    "lig": "Süper Lig",
@@ -199,7 +247,15 @@
     0.77
    ],
    "claude_notu": "Fenerbahçe Çarşamba Şampiyonlar Ligi'nde oynadı; Asensio ve Aké sakat, Skriniar'ın durumu belirsiz, rotasyon bekleniyor.",
-   "sonuc": null
+   "sonuc": [
+    3,
+    0
+   ],
+   "brier_motor": 0.1046,
+   "brier_planck": 0.1382,
+   "gerceklesen": "ev",
+   "p_gerceklesen_planck": 70,
+   "p_gerceklesen_motor": 74
   },
   {
    "lig": "Süper Lig",
@@ -283,7 +339,15 @@
     1.32
    ],
    "claude_notu": "Liverpool'da Gakpo ve Gravenberch yok, takım Çarşamba Şampiyonlar Ligi'nde oynadı; Merseyside derbisi.",
-   "sonuc": null
+   "sonuc": [
+    1,
+    1
+   ],
+   "brier_motor": 0.7848,
+   "brier_planck": 0.7382,
+   "gerceklesen": "beraberlik",
+   "p_gerceklesen_planck": 30,
+   "p_gerceklesen_motor": 28
   },
   {
    "lig": "Premier League",
@@ -311,7 +375,15 @@
     1.06
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    2,
+    2
+   ],
+   "brier_motor": 0.8502,
+   "brier_planck": 0.8502,
+   "gerceklesen": "beraberlik",
+   "p_gerceklesen_planck": 26,
+   "p_gerceklesen_motor": 26
   },
   {
    "lig": "La Liga",
@@ -339,7 +411,15 @@
     0.92
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    1,
+    2
+   ],
+   "brier_motor": 1.2866,
+   "brier_planck": 1.2866,
+   "gerceklesen": "deplasman",
+   "p_gerceklesen_planck": 12,
+   "p_gerceklesen_motor": 12
   },
   {
    "lig": "Serie A",
@@ -367,7 +447,15 @@
     0.94
    ],
    "claude_notu": "Juventus'ta Kenan Yıldız ameliyat sonrası yok; Locatelli, Thuram, González ve Milik de eksik, takım Perşembe Avrupa Ligi'nde oynadı.",
-   "sonuc": null
+   "sonuc": [
+    3,
+    0
+   ],
+   "brier_motor": 0.4712,
+   "brier_planck": 0.4226,
+   "gerceklesen": "ev",
+   "p_gerceklesen_planck": 47,
+   "p_gerceklesen_motor": 44
   },
   {
    "lig": "Bundesliga",
@@ -395,7 +483,67 @@
     1.23
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    1,
+    2
+   ],
+   "brier_motor": 0.9056,
+   "brier_planck": 0.9056,
+   "gerceklesen": "deplasman",
+   "p_gerceklesen_planck": 24,
+   "p_gerceklesen_motor": 24
   }
- ]
+ ],
+ "results": {
+  "puanlandi": "2026-11-30",
+  "mac_sayisi": 12,
+  "toplam_mac": 14,
+  "bekleyen": [
+   "Göztepe–Trabzonspor",
+   "Beşiktaş–Galatasaray"
+  ],
+  "ort_brier_motor": 0.6358,
+  "ort_brier_planck": 0.6307,
+  "superlig": {
+   "mac": 7,
+   "motor": 0.4759,
+   "planck": 0.4807
+  },
+  "avrupa": {
+   "mac": 5,
+   "motor": 0.8597,
+   "planck": 0.8406
+  },
+  "beraberlik": {
+   "mac": 2,
+   "motor": 0.8175,
+   "planck": 0.7942
+  },
+  "claude_ayarli": {
+   "mac": 3,
+   "motor": 0.4535,
+   "planck": 0.433
+  },
+  "en_isabetli": {
+   "mac": "Fenerbahçe–Erzurumspor",
+   "skor": [
+    3,
+    0
+   ],
+   "brier_planck": 0.1382
+  },
+  "en_buyuk_surpriz": {
+   "mac": "Real Madrid–Alavés",
+   "skor": [
+    1,
+    2
+   ],
+   "gerceklesen": "deplasman",
+   "p_planck": 12,
+   "p_motor": 12
+  },
+  "referans": "Her sonuca %33 vermek 0.667; lig ortalaması oranları 0.639–0.660 (sports/EGITIM.md).",
+  "kaynak": "data/sports/sonuclar/2026-11-30-*.json",
+  "kismi": true
+ }
 }
