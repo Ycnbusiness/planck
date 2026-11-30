@@ -18,9 +18,12 @@ Başbakan, Kongre'nin iki konut kararnamesini reddetmesi üzerine 5 Ekim'de erke
 | Tarih | Kim | Ne (kendi cümlemizle) | Yön | Bedel | Ağırlık | Kaynak |
 |---|---|---|---|---|---|---|
 | 2026-11-27 | Anket ortalamaları | Yayın yasağı öncesi son ortalamalar sağ bloku 176 eşiğinin üstünde gösterdi (poll.graphics 186, Rio Times ~191); Başbakan sol çoğunluk beklediğini söyledi | taban | — | orta (2023'te anketler sağı abarttı) | poll.graphics, Rio Times, Reuters |
+| 2026-11-29 | Seçmen | Sayımın %99'unda PP birinci, Vox 52 sandalyeyle üçüncü; Vox 33'ten 52 sandalyeye çıktı; PP ile Vox'un toplamı 176 eşiğinin açıkça üstünde (ACN'ye göre UPN dahil 187; PP sayısı kaynaklarda 132–135) | + | yüksek (sandık sonucu) | belirleyici | AP (PBS), ABC Australia (AP/Reuters), Catalan News (ACN) |
+| 2026-11-29 | Başbakan Sánchez | Yenilgiyi kabul etti ve PP liderini kutladı | + | orta (engelleme kampanyası beklenmiyor) | orta | AP (PBS), EFE (ABC) |
+| 2026-11-29 | PP lideri | Herkes için yönetmeye çalışacaklarını söyledi; Vox'un hükümetteki rolü pazarlık konusu, ortaklık mı dışarıdan destek mi belirsiz | ± | düşük | orta: hız pazarlığa bağlı | AP (PBS), ABC Australia, Reuters (Al Jazeera) |
 
 ## Denge
-Taban (7 seçimin 3'ünde 63 gün içinde güvenoyu) ile anketlerdeki sağ blok çoğunluğu (hızlandırıcı) ve iki partili ortaklık pazarlığı + Aralık sonu Kongre takvimi (yavaşlatıcı) birbirini dengeliyor; 2023'te anketlerin sağı abartması nedeniyle hafif aşağı. Açılış %42.
+Sandık sonucu tabanı değiştirdi: PP ile Vox'un toplamı 176 eşiğinin açıkça üstünde, Sánchez yenilgiyi kabul etti; engelleyici azınlık kalmadı. Olumlu sinyaller ağır basıyor. Tek fren, iki partinin ortaklık biçimi (kabine mi, dışarıdan destek mi) üzerindeki pazarlık ve Aralık sonu–yılbaşı takvimi. Güvenoyu %42 → %80 (motor yenilemesi); birden fazla partili kabine %48 (açılış).
 
 ## Yarışan açıklamalar (2–3 hipotez; hangisi güçleniyor)
 

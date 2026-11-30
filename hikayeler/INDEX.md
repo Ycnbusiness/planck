@@ -13,7 +13,7 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 | [Süper El Niño ve gıda fiyatları](el-nino-gida/HIKAYE.md) | iklim | 2 açık / 2 | 0 | 2026-11-23 |
 | [Fransa'da bütçe ve hükümet krizi](fransa-siyaset/HIKAYE.md) | göç ve toplum | 2 açık / 2 | 0 | 2026-11-27 |
 | [İklim: COP31 Antalya ve küresel müzakereler](iklim-cop31/HIKAYE.md) | iklim | 0 açık / 0 | 2 | 2026-11-23 |
-| [İspanya: 29 Kasım erken seçimi ve hükümet kurma](ispanya-siyaset/HIKAYE.md) | avrupa | 1 açık / 1 | 1 | 2026-11-28 |
+| [İspanya: 29 Kasım erken seçimi ve hükümet kurma](ispanya-siyaset/HIKAYE.md) | avrupa | 2 açık / 2 | 2 | 2026-11-30 |
 | [Mekke Ortak Savunma Anlaşması: Türkiye, Pakistan, Suudi Arabistan](mekke-savunma-pakti/HIKAYE.md) | jeopolitik | 1 açık / 1 | 1 | 2026-11-28 |
 | [Nvidia: Huang'ın ayrılışı ve dönüşü](nvidia-huang/HIKAYE.md) | şirketler | 4 açık / 8 | 4 | 2026-11-28 |
 | [Otonom silahlar için uluslararası kural süreci](otonom-silahlar/HIKAYE.md) | teknoloji | 0 açık / 0 | 1 | 2026-11-23 |

@@ -1,0 +1,107 @@
+{
+ "date": "30 KASIM 2026",
+ "tag": "Avrupa",
+ "haber": {
+  "title": "İspanya'da sağ blok çoğunluğu aldı",
+  "text": "İspanya'daki 29 Kasım erken genel seçiminde Halk Partisi (PP) birinci parti oldu. Vox üçüncü parti kaldı; sandalyesi 33'ten 52'ye çıktı. Sayımın yüzde 98'i tamamlandığında PP ile Vox'un toplamı, 350 sandalyelik Kongre'deki 176'lık çoğunluk eşiğinin açıkça üstündeydi. Başbakan Pedro Sánchez yenilgiyi kabul etti ve PP lideri Alberto Núñez Feijóo'yu kutladı. Yeni Kongre Aralık'ta toplanacak.",
+  "kaynak": "AP, ABC Australia (AP/Reuters/EFE), Katalan Haber Ajansı (ACN); analist görüşü: Reuters"
+ },
+ "neden": {
+  "text": "Seçim, Kongre'nin hükümetin konut kararnamelerini reddetmesi üzerine öne alındı. Sağ blok sayıca çoğunlukta; ancak yeni hükümetin biçimi iki partinin pazarlığına bağlı. Vox kabineye girerse bu, 1975'ten bu yana aşırı sağ bir partinin İspanya'da ilk kez hükümette yer alması olur.",
+  "taraflar": [
+   [
+    "PP",
+    "Lideri, oy veren vermeyen bütün İspanyollar için yönetmeye çalışacaklarını söyledi. Vox'la ortaklık biçimini henüz açıklamadı."
+   ],
+   [
+    "Vox",
+    "Sandalye sayısını artırdı; PP'nin çoğunluğu için desteği gerekiyor. Kabinede yer mi, dışarıdan destek mi isteyeceği belirsiz."
+   ],
+   [
+    "PSOE",
+    "Sánchez yenilgiyi kabul etti ve kazananı kutladı; sol blok çoğunluğa ulaşamadı."
+   ],
+   [
+    "Analistler",
+    "Reuters'a konuşan analistlere göre Vox, bakanlık almadan bir azınlık hükümetini dışarıdan da destekleyebilir."
+   ]
+  ]
+ },
+ "neolur": [
+  {
+   "q": "İspanya'da Kongre 31 Ocak 2027'ye kadar bir başbakan adayına güvenoyu verir mi?",
+   "p": 80,
+   "from": 42,
+   "deadline": "31.01.2027"
+  },
+  {
+   "q": "31 Ocak 2027'ye kadar göreve başlayan yeni hükümette birden fazla partiden bakan yer alır mı?",
+   "p": 48,
+   "from": null,
+   "deadline": "31.01.2027"
+  }
+ ],
+ "olasilik": {
+  "q": "İspanya'da Kongre 31 Ocak 2027'ye kadar bir başbakan adayına güvenoyu verir mi?",
+  "motor": 85,
+  "ayar": -5,
+  "ayar_neden": "Motor %85: seçimden net bir blok çoğunluğu çıktığında (ör. 2011) güvenoyu yaklaşık bir ayda verildi. Claude −5: çoğunluk iki partiye dayanıyor; ortaklık pazarlığı ve yılbaşı takvimi süreyi uzatabilir. Seçim öncesi sayımız %42'ydi; sandıktan çoğunluk çıkması onu güçlü biçimde yükseltti.",
+  "p": 80,
+  "frekans": "Seçimden çoğunluğa yakın bir parti ya da blok çıkan 1996, 2000, 2008 ve 2011 seçimlerinin dördünde de güvenoyu 63 gün içinde verildi; örnek az. 100'de 20 durumda 31 Ocak'a kadar güvenoyu çıkmaz.",
+  "aralik": "%72 · %80 · %82 (medyan %80)"
+ },
+ "senaryolar": {
+  "baslik": "Hükümet nasıl kurulur: üç yol",
+  "dallar": [
+   {
+    "ad": "Ortak hükümet, Ocak'a kadar güvenoyu",
+    "p": 48,
+    "kosul": "İki parti kabinede yer paylaşımında anlaşır.",
+    "olursa": "İspanya'da 1975'ten bu yana ilk kez aşırı sağ bir parti bakanlık alır. Göç ve konut politikası ilk gündem olur.",
+    "emsal": "2023: PP ve Vox, Valensiya, Aragon, Extremadura ve Murcia'da ortak bölge hükümetleri kurdu; Vox bu hükümetlerden 2024'te çekildi.",
+    "iz": "Aralık'taki Kongre başkanlık oylamasında iki partinin ortak aday çıkarıp çıkarmadığı."
+   },
+   {
+    "ad": "Dışarıdan destekli azınlık hükümeti, Ocak'a kadar",
+    "p": 32,
+    "kosul": "Vox bakanlık yerine program anlaşmasını kabul eder.",
+    "olursa": "PP tek başına hükümet kurar; her yasa için Vox'un oyuna ihtiyaç duyar. Hükümet daha kırılgan olur.",
+    "emsal": "1996: PP, bölgesel partilerin dışarıdan desteğiyle azınlık hükümeti kurdu; güvenoyu seçimden 62 gün sonra geldi.",
+    "iz": "İki partinin yayımlayacağı yazılı anlaşmada bakanlık geçip geçmediği."
+   },
+   {
+    "ad": "Pazarlık uzar, 31 Ocak geçer",
+    "p": 20,
+    "kosul": "Kabine ya da program pazarlığı tıkanır.",
+    "olursa": "Sánchez hükümeti vekâleten sürer; bütçe ve yasa takvimi ertelenir.",
+    "emsal": "2023: Seçimden iki ay sonra yapılan ilk güvenoyu oylaması başarısız oldu; hükümet ancak Kasım'da kuruldu.",
+    "iz": "Kral'ın aday görüşmelerinin tarihi ve ilk güvenoyu oturumunun takvime bağlanması."
+   }
+  ]
+ },
+ "uzman": {
+  "baslik": "Bu sonucu iki uzman nasıl okur?",
+  "mercekler": [
+   {
+    "kim": "Siyaset bilimci",
+    "bakar": "Çoğunluğu tamamlayan küçük ortağın pazarlık gücüne: Vox'un oyu olmadan hükümet kurulamıyor.",
+    "bekler": "Vox'un oyu vazgeçilmez olduğu için kabinede yer ya da ağır bir program talebiyle pazarlığı uzatacağını, PP'nin ise merkez seçmeni kaçırmamak için bakanlık vermeyi sınırlamak isteyeceğini düşünür.",
+    "izler": "Aralık'ta Kongre başkanlık divanı oylamasında iki partinin oy birliği."
+   },
+   {
+    "kim": "AB siyaseti uzmanı",
+    "bakar": "AB Konseyi'ndeki dengeye: büyük üye devletlerde sağ ve aşırı sağ ortaklı hükümetlerin sayısı artıyor.",
+    "bekler": "Yeni İspanya hükümetinin göç ve sınır politikasında Brüksel'de daha sert çizgideki hükümetlere yaklaşacağını, bunun AB göç paktının uygulanmasında pazarlık dengesini değiştirebileceğini düşünür.",
+    "izler": "Yeni hükümetin AB zirvelerindeki ilk göç pozisyonu ve İçişleri Bakanlığı'na kimin atanacağı."
+   }
+  ],
+  "ayrisma": "Siyaset bilimci hükümetin ne kadar hızlı ve hangi biçimde kurulacağına, AB uzmanı kurulduktan sonra Avrupa'daki dengeye bakar. Güvenoyu sorusunu ilk bakış belirler."
+ },
+ "karne": {
+  "konu": "İspanya güvenoyu sorusunu 28 Kasım'da %42'yle açtık; seçim sonucu sayıyı %80'e çıkardı.",
+  "genel": "Toplam 6 kapanış; az örnek. 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "Aralık'taki ilk Kongre oturumu; Kral'ın aday görüşmeleri; iki partinin yazılı anlaşması.",
+  "eylem": "Bireysel olarak yapılacak bir şey yok. İspanya'da yaşayanlar için izlenecek gösterge yeni hükümetin konut ve göç programı."
+ },
+ "question": "Sizce ortak hükümet mi kurulur, dışarıdan destekli azınlık hükümeti mi?"
+}

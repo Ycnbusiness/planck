@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "sorular": [
   {
    "id": "risk-catisma",
@@ -3032,8 +3032,8 @@
     "Anayasa hukuku/süreç: Kongre seçimden sonra en geç 25 gün içinde toplanır; yılbaşı tatili takvimi sıkıştırır, aşağı"
    ],
    "on_otopsi": "Yanılırsak en olası sebep: seçim gecesi net çoğunluk çıkması ve ortaklığın hızlı kurulması (EVET) ya da çoğunluğun çıkmaması ve tıkanma (HAYIR, bu durumda %42 yüksek kalmış olur).",
-   "motor": 43,
-   "p": 42,
+   "motor": 85.0,
+   "p": 80,
    "ilk_p": 42,
    "durum": "acik",
    "sonuc": null,
@@ -3044,6 +3044,12 @@
      "p": 42,
      "motor": 43,
      "neden": "açılış"
+    },
+    {
+     "t": "2026-11-30",
+     "p": 80,
+     "motor": 85.0,
+     "neden": "Motor yeniden hesabı (kesin girdi: sandık sonucu, 29.11). PP+Vox 176 eşiğinin açıkça üstünde; Sánchez yenilgiyi kabul etti. Koşullu taban: çoğunluğa yakın parti/blok çıkan 1996, 2000, 2008, 2011 seçimlerinin 4'ünde de güvenoyu 63 gün içinde → Motor 85; Claude −5 (iki partili pazarlık, yılbaşı takvimi). Üç bağımsız hesap 72/80/82, medyan 80. Tek olay ±15 sınırı LR güncellemesi içindir; bu kesin girdiyle motor yenilemesi (editör notu: Yusuf teyidi istendi)."
     }
    ]
   },
@@ -3077,6 +3083,39 @@
     }
    ],
    "bagli": "risk-enerji"
+  },
+  {
+   "id": "pk-2026-11-30-ispanya-ortak-hukumet",
+   "kanal": "news",
+   "tur": "surec",
+   "q": "İspanya'da 31 Ocak 2027'ye kadar göreve başlayan yeni hükümette birden fazla partiden bakan yer alır mı?",
+   "acilis": "2026-11-30",
+   "deadline": "2027-01-31",
+   "kriter": "29 Kasım 2026 seçiminden sonra 31.01.2027 23:59 (Madrid) öncesinde yemin ederek göreve başlayan Bakanlar Kurulu'nda en az iki ayrı partiden (seçime ayrı listeyle giren) bakan varsa EVET. Hükümet bu tarihe kadar göreve başlamazsa ya da tek parti hükümeti kurulursa HAYIR. Bağımsız bakanlar parti sayılmaz.",
+   "kaynak_cozum": "BOE (İspanya Resmî Gazetesi) atama kararnameleri + Reuters ya da AFP",
+   "taban": "Motor %52: güvenoyu olasılığı %80 × blok çoğunluğu için ikinci partiye ihtiyaç duyulan 2023 bölgesel hükümet pazarlıklarında ortaklık oranı (5 bölgenin 4'ünde ortak hükümet kuruldu, ≈%65). Claude −4: ulusal düzeyde büyük partinin dışarıdan destekle azınlık hükümeti tercihi daha sık; Reuters'a konuşan analistler dışarıdan destek seçeneğini öne çıkarıyor.",
+   "mercekler": [
+    "Siyaset bilimi (koalisyon teorisi): ikinci partinin pazarlık gücü yüksek, kabinede yer talep eder, yukarı",
+    "Seçim siyaseti: büyük parti merkez seçmeni kaybetmemek için dışarıdan desteği tercih edebilir, aşağı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: ortaklığın kabinede yer yerine program anlaşmasıyla kurulması (HAYIR) ya da hızlı bir koalisyon protokolü (EVET).",
+   "motor": 52,
+   "p": 48,
+   "ilk_p": 48,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-11-30",
+     "p": 48,
+     "motor": 52,
+     "neden": "açılış"
+    }
+   ],
+   "bagli": [
+    "risk-avrupa"
+   ]
   }
  ]
 }

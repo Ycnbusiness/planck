@@ -1,0 +1,180 @@
+{
+ "date": "2026-11-30",
+ "scan_window": "2026-11-29 akşam → 2026-11-30 sabah TSİ",
+ "yontem": "Yöntem v2.2 (TARAMA.md), olaycevap2 + senaryo + uzman sayfası. Görev metnindeki eski önem formülü 'onem_eski' alanında.",
+ "hakem": {
+  "vadesi_gelen": [],
+  "kapanan": [],
+  "not": "Bugün vadesi gelen soru yok. Yarın (1 Aralık) motorin-95 ve motorin-100 soruları kapanır; 3 Aralık TÜFE Kasım."
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 0,
+  "yesil": 3,
+  "zayif": 2,
+  "not": "Pazartesi. Ana akış: İspanya seçim sonucu (S×K 2,39; güvenoyu %42→%80, yeni soru ortak hükümet %48; editör 2. turda YAYINLA). 2031 Avrupa riski 67→69. Dosya: Kim'in Çin ziyareti, Rusya–Ukrayna. Hürmüz mayın iddiası tek taraflı → izleme. 08:30 haftalık Reel'e ayrıldı."
+ },
+ "events": [
+  {
+   "id": "ispanya-secim-sonucu",
+   "class": "YEŞİL",
+   "risk": "avrupa",
+   "delta": 2,
+   "from": 67,
+   "to": 69,
+   "sorular": {
+    "pk-2026-11-28-ispanya-guvenoyu": [
+     42,
+     80
+    ],
+    "pk-2026-11-30-ispanya-ortak-hukumet": [
+     null,
+     48
+    ]
+   },
+   "lr": "motor yenilemesi (kesin girdi: sandık sonucu)",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 2.39,
+   "S_not": "güvenoyu |Δlogit| 1,70 + yeni soru asgari 0,69",
+   "K": 1,
+   "onem": 2.39,
+   "turkiye_bagi": 1,
+   "onem_eski": "|Δ 2| × TR 1 × etki 2 = 4 (görev metni formülü; v2'de geçersiz)",
+   "uc_hesap": [
+    72,
+    80,
+    82
+   ],
+   "event": "29.11 İspanya erken genel seçimi: PP birinci; Vox 33'ten 52 sandalyeye (üçüncü). PP+Vox 176 eşiğinin açıkça üstünde (AP: %98 sayımda 'well over 176'; ACN: UPN dahil 187; PP sayısı kaynaklarda 132–135). Sánchez yenilgiyi kabul etti, Feijóo'yu kutladı. Yeni Kongre Aralık'ta toplanacak; Vox'un kabinede yer alıp almayacağı pazarlık konusu.",
+   "rationale": "Haber puanı 5. Sandık sonucu güvenoyu sorusunun tabanını değiştirdi: koşullu taban (1996, 2000, 2008, 2011'de 63 gün içinde güvenoyu) → Motor 85, Claude −5 → %80. Yeni süreç sorusu: birden fazla partili kabine %48. 2031 Avrupa siyasi parçalanma riski +2 (aşırı sağın büyük bir AB ekonomisinde hükümete yaklaşması). Türkiye bağı zayıf → 'Neden önemli' yolu, Peki Biz yazılmadı.",
+   "sources": [
+    "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains",
+    "https://www.abc.net.au/news/2026-11-30/right-wing-parties-lead-incumbent-pedro-s%C3%A1nchez/107441054",
+    "https://www.catalannews.com/politics/item/spanish-election-results-november-29-2026",
+    "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority"
+   ],
+   "yonlendirme": "Olay ve Cevap 11:00 + Reel 13:00 (posts/2026-11-30-ispanya-secim); günlük taban: bugün haber kapısını geçen tek ana akış adayı",
+   "editor": "DÜZELT (1. tur, 9 madde) → YAYINLA (2. tur)"
+  },
+  {
+   "id": "kim-cin-devlet-ziyareti",
+   "class": "YEŞİL",
+   "risk": "tayvan",
+   "delta": 0,
+   "from": 13,
+   "to": 13,
+   "sorular": {},
+   "lr": 1.0,
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "30.11: KCNA ve Xinhua, Kuzey Kore lideri Kim Jong Un'un Xi Jinping'in daveti üzerine Çin'e devlet ziyareti yapacağını duyurdu; tarih açıklanmadı. Xi Haziran 2026'da Pyongyang'ı ziyaret etmişti.",
+   "rationale": "Resmî duyuru (A katmanı) + Reuters/Bloomberg/AA. Mevcut sorulara dokunmuyor; olasılıksız Dosya maddesi.",
+   "sources": [
+    "https://www.aa.com.tr/en/asia-pacific/north-korean-leader-kim-jong-un-to-pay-state-visit-to-china/4142424",
+    "https://www.usnews.com/news/world/articles/2026-11-29/north-koreas-kim-jong-un-to-visit-china-at-xis-invitation",
+    "https://www.bloomberg.com/news/articles/2026-11-30/north-korea-s-kim-to-visit-china-for-possible-meeting-with-xi",
+    "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/kim-china-trip-xi-meeting/"
+   ],
+   "yonlendirme": "Günün Dosyası 21:00"
+  },
+  {
+   "id": "rusya-ukrayna-29kasim-ateskes-hatti",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "from": 91,
+   "to": 91,
+   "sorular": {
+    "on-catisma-rusya-ateskes": [
+     12,
+     12
+    ]
+   },
+   "lr": 1.0,
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 2,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "29.11: Rus saldırılarında Odesa, Zaporijya ve Kremençuk'ta en az 3–4 kişi öldü; Rusya 1.017 Ukrayna İHA'sı düşürdüğünü ve Kolomiytsi köyünü aldığını açıkladı. Zelenski, Ukrayna'nın temas hattında ateşkese hazır olduğunu ama ilhakı tanımayacağını yineledi; ABD arabuluculuğundaki görüşmeler sürüyor.",
+   "rationale": "Bilinen tutumun tekrarı ve süren saldırı örüntüsü; ateşkes sorusu değişmedi. Dosya maddesi (akşam turu karar verir).",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village",
+    "https://www.wfiwradio.com/2026/11/29/russia-and-ukraine-trade-massive-drone-barrages-killing-4-as-us-peace-talks-continue/"
+   ],
+   "yonlendirme": "Günün Dosyası adayı"
+  },
+  {
+   "id": "hurmuz-iki-tanker-mayin-iddiasi",
+   "class": "ZAYIF",
+   "risk": "enerji",
+   "delta": 0,
+   "from": 72,
+   "to": 72,
+   "sorular": {},
+   "lr": 1.0,
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 3,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "event": "29.11: İran Devrim Muhafızları donanması, Hürmüz'de 'kuralları ihlal eden' iki petrol tankerinin mayına çarparak patladığını açıkladı; İran basınına göre biri Hasab açığında 2 milyon varilden fazla yük taşıyan bir süper tanker. Gemi adı, UKMTO/armatör teyidi yok.",
+   "rationale": "Tek taraflı iddia; tüm haberler Devrim Muhafızları açıklamasına dayanıyor. Olgu olarak kullanılmaz; izleme listesine alındı (bitiş 02.12).",
+   "sources": [
+    "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648",
+    "https://www.turkiyetoday.com/region/irans-revolutionary-guards-say-2-violating-tankers-hit-mines-in-strait-of-hormuz-3233461",
+    "https://en.mehrnews.com/news/249713/Two-oil-tankers-explode-in-Strait-of-Hormuz"
+   ],
+   "yonlendirme": "İzleme + Zayıf Sinyal Defteri"
+  },
+  {
+   "id": "israil-netanyahu-eisenkot-gorusme-basladi",
+   "class": "KIRMIZI ÇİZGİ",
+   "risk": "catisma",
+   "delta": 0,
+   "from": 91,
+   "to": 91,
+   "sorular": {},
+   "lr": 1.0,
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "29.11: Eisenkot'un partisine göre Netanyahu ile Eisenkot Tel Aviv'de birlik hükümeti görüşmelerine başladı.",
+   "rationale": "Siyasetçinin görevi → olasılık yok. Tek kaynak (Gulf News, parti açıklaması aktarımı); izleme öğesi güncellendi.",
+   "sources": [
+    "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697"
+   ],
+   "yonlendirme": "İzleme (bitiş 01.12)"
+  }
+ ]
+}
