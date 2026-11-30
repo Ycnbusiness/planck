@@ -1,0 +1,128 @@
+{
+ "date": "30 KASIM 2026",
+ "lede": "İsrail Gazze'ye uluslararası gücün ilk girişini onayladı, ABD Hürmüz'de mayın döşemeye çalışan bir İran teknesini vurdu; Kim Çin'e gidiyor.",
+ "items": [
+  {
+   "tag": "Gazze",
+   "title": "İsrail, Gazze'ye uluslararası gücün ilk girişini onayladı",
+   "text": "İsrail kabinesi, BM kararıyla kurulan Uluslararası İstikrar Gücü'nün Gazze'ye ilk pilot girişine izin verdi; Barış Kurulu temsilcisi, İsrail'in güçle Kuvvetler Statüsü Anlaşması imzaladığını açıkladı. İsrail benzer bir onayı Temmuz'da vermiş, birkaç hafta içinde askıya almıştı.",
+   "risk": "ISF'ye bağlı yabancı askerler 28 Şubat 2027'ye kadar Gazze'de konuşlanır mı?",
+   "from": null,
+   "to": 48,
+   "deadline": "28.02.2027",
+   "pq": null,
+   "pp": null,
+   "pdo": "Neden önemli: ateşkesin ikinci aşaması (silahsızlanma, yeniden yapılanma) bu gücün sahaya girmesine bağlı; izlenecek gösterge Rafah'a ilk birliğin girişi.",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.69,
+   "S_not": "yeni soru, açılış belirsizliği asgari 0,69 (|logit 0,48 − logit 0,40| = 0,32)",
+   "K": 1,
+   "onem": 0.69,
+   "turkiye_bagi": 1,
+   "soru": "pk-2026-11-30-isf-gazze-konuslanma",
+   "kaynaklar": [
+    "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas",
+    "https://en.yenisafak.com/world/israel-approves-trial-deployment-of-international-stabilization-force-in-gaza-3726158",
+    "https://www.arabnews.com/middle-east/israel-approves-pilot-deployment-of-gaza-stabilization-force-3014525",
+    "https://www.al-monitor.com/originals/2026/11/israel-approves-limited-international-stabilization-force-mission-enter-gaza",
+    "https://www.dawn.com/news/2048092/israel-approves-pilot-deployment-of-gaza-stabilisation-force",
+    "https://www.jns.org/news/israel-news/board-of-peace-envoy-welcomes-israels-signing-of-gaza-stabilization-force-agreement"
+   ],
+   "ogle": true,
+   "guc_okuma": "hikayeler/gazze-ateskes/HIKAYE.md (Aktörler, Rüzgâr, Denge; 30.11 öğle)",
+   "editor": "DÜZELT (1. tur: 'tek görev' ifadesi, iki sınıflı frekans cümlesi, Güç Okuma eksik) → YAYINLA (2. tur)",
+   "pdo_uzun": "Neden önemli: ateşkesin ikinci aşaması (silahsızlanma, yeniden yapılanma, yardım) bu gücün sahaya girmesine bağlı. Tabanı zayıf ve ikiye ayrılıyor: bu süreçte verilen 1 onayın 0'ı konuşlanmaya döndü (az örnek); BM yetkili çok uluslu güçlerde ilk birliğin 90 gün içinde sahaya girmesi ise karışık seyrediyor: bazen hızlı, bazen aylar sürüyor. Bireysel olarak yapılacak yok; izlenecek gösterge: Rafah'a ilk birliğin girişi ve her birlik için verilecek ayrı İsrail onayı."
+  },
+  {
+   "tag": "Hürmüz",
+   "title": "ABD, Hürmüz'de mayın döşemeye çalışan İran teknesini vurdu",
+   "text": "ABD, 29 Kasım gecesi Devrim Muhafızları'na ait insansız bir teknenin mayın bırakamadan vurulduğunu ve ana geçiş hatlarında mayın olmadığını açıkladı. Tankerlerin mayına çarptığı yönündeki İran iddiası bağımsız olarak doğrulanmadı.",
+   "risk": "Hürmüz'den günlük tanker geçişi 31 Mart 2027'ye kadar savaş öncesinin yarısına döner mi?",
+   "from": 22,
+   "to": 22,
+   "deadline": "31.03.2027",
+   "pq": "İstanbul'da motorin 31 Ocak 2027'de litre 90 TL'nin altında olur mu?",
+   "pp": 38,
+   "pdo": "Boğazdaki fiilî kapanma sürüyor, sayılar değişmedi; izlenecek UKMTO'nun bağımsız mayın teyidi ve günlük geçiş sayısı.",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 3,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "soru": "on-enerji-hurmuz-gecis",
+   "pq_soru": "pb-2026-11-11-motorin-90",
+   "kaynaklar": [
+    "https://maritime-executive.com/article/u-s-strikes-unmanned-vessel-laying-mines-in-the-strait-of-hormuz",
+    "https://www.jpost.com/middle-east/iran-news/article-916548",
+    "https://www.ynetnews.com/article/symr5p91ql",
+    "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/"
+   ],
+   "aksam": true
+  },
+  {
+   "tag": "Rusya–Ukrayna",
+   "title": "Zelenski temas hattında ateşkes tutumunu yineledi",
+   "text": "Ukrayna, Rus saldırılarında en az üç kişinin öldüğünü açıkladı; Rusya da tek gecede binden fazla Ukrayna İHA'sı düşürdüğünü söyledi. Zelenski, ilhakı tanımadan mevcut cephe hattında ateşkese hazır olduklarını yineledi.",
+   "risk": "Rusya ile Ukrayna 30 Nisan 2027'ye kadar genel ateşkes ilan eder mi?",
+   "from": 12,
+   "to": 12,
+   "deadline": "30.04.2027",
+   "pq": "Rusya–Ukrayna görüşmelerinin bir turu 31 Mart 2027'ye kadar Türkiye'de yapılır mı?",
+   "pp": 20,
+   "pdo": "ABD arabuluculuğundaki görüşmeler sürüyor; yeni bir tur ya da Rusya'nın yanıtı izlenecek.",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 2,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "soru": "on-catisma-rusya-ateskes",
+   "kaynaklar": [
+    "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village",
+    "https://www.wfiwradio.com/2026/11/29/russia-and-ukraine-trade-massive-drone-barrages-killing-4-as-us-peace-talks-continue/"
+   ]
+  },
+  {
+   "tag": "Kuzey Kore–Çin",
+   "title": "Kim Jong Un Çin'e devlet ziyareti yapacak",
+   "text": "Kuzey Kore ve Çin resmî ajansları, Kim Jong Un'un Xi Jinping'in daveti üzerine Çin'e devlet ziyareti yapacağını duyurdu; tarih açıklanmadı. Xi, Haziran'da Pyongyang'ı ziyaret etmişti.",
+   "risk": null,
+   "from": null,
+   "to": null,
+   "pq": null,
+   "pp": null,
+   "pdo": "Neden önemli: Kuzey Kore'nin Rusya'yla yakınlaşmasından sonra Çin'le ilişkiyi yeniden ısıtması, Kore Yarımadası ve Rusya–Ukrayna savaşı için dengeleri etkiler. İzlenecek: ziyaretin tarihi ve ortak açıklama.",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "kaynaklar": [
+    "https://www.aa.com.tr/en/asia-pacific/north-korean-leader-kim-jong-un-to-pay-state-visit-to-china/4142424",
+    "https://www.usnews.com/news/world/articles/2026-11-29/north-koreas-kim-jong-un-to-visit-china-at-xis-invitation",
+    "https://www.bloomberg.com/news/articles/2026-11-30/north-korea-s-kim-to-visit-china-for-possible-meeting-with-xi",
+    "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/kim-china-trip-xi-meeting/"
+   ]
+  }
+ ],
+ "question": "Sizce uluslararası güç bu kez Gazze'ye girebilecek mi?"
+}

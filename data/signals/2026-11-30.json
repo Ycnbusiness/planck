@@ -215,6 +215,40 @@
    ],
    "yonlendirme": "Günün Dosyası 21:00 (öğle eki)",
    "editor": "DÜZELT (1. tur: 'tek görev' ifadesi, iki sınıflı frekans cümlesi, Güç Okuma eksik) → YAYINLA (2. tur)"
+  },
+  {
+   "id": "abd-hurmuz-mayin-teknesi-vuruldu",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "from": 72,
+   "to": 72,
+   "sorular": {
+    "on-enerji-hurmuz-gecis": [
+     22,
+     22
+    ]
+   },
+   "lr": 1.0,
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 3,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "event": "29.11 gece: CENTCOM, IRGC'nin denize indirdiği insansız bir teknenin mayın bırakamadan ABD uçağınca vurulduğunu, ana geçiş hatlarının mayınsız olduğunu açıkladı. IRGC'nin tankerlerin mayına çarptığı iddiası (29–30.11) bağımsız teyitsiz.",
+   "rationale": "Süren abluka/kapanma örüntüsünün parçası; geçiş ve açılış sorularında LR≈1. Sabah taramasında işlenmemişti. Dosya maddesi; Peki Biz motorin-90 (%38).",
+   "sources": [
+    "https://maritime-executive.com/article/u-s-strikes-unmanned-vessel-laying-mines-in-the-strait-of-hormuz",
+    "https://www.jpost.com/middle-east/iran-news/article-916548",
+    "https://www.ynetnews.com/article/symr5p91ql"
+   ],
+   "yonlendirme": "Günün Dosyası 21:00"
   }
  ],
  "zayif": [
@@ -237,6 +271,16 @@
     "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says",
     "https://gulfnews.com/uae/uae-residents-update-petrol-prices-fall-iran-warns-us-hormuz-crisis-deepens-1.500765880"
    ]
+  },
+  {
+   "id": "isvec-kristersson-ikinci-donem",
+   "aksam": true,
+   "olay": "30.11: İsveç parlamentosu, Merkez Parti'nin blok değiştirmesinin ardından Kristersson'u ikinci dönem başbakan seçti.",
+   "neden": "Haber kapısı 2 (beklenen oylama); Avrupa riski değişmedi.",
+   "sources": [
+    "https://www.euronews.com/2026/11/30/swedish-lawmakers-elect-ulf-kristersson-to-second-term-as-prime-minister",
+    "https://abcnews.com/International/wireStory/swedens-parliament-hands-kristersson-new-term-after-center-138529854"
+   ]
   }
  ],
  "ogle_taramasi": {
@@ -258,5 +302,16 @@
    "kremlin-yil-sonu-uclu-tur",
    "iran-arakci-iki-gunluk-oneri-tekrar"
   ]
+ },
+ "aksam_taramasi": {
+  "scan_window": "2026-11-30 ~08:00 → ~20:30 TSİ",
+  "summary": {
+   "yeni_olay": 1,
+   "dosya": 1,
+   "zayif": 1,
+   "kirmizi": 0,
+   "ana_akis": 0
+  },
+  "not": "Yeni: ABD'nin Hürmüz'de mayın teknesini vurması (Δ0, Dosya). İsveç başbakan oylaması zayıf sinyal. Duterte UCM davası (süren dava), İsrail idam talebi (kırmızı çizgi), Netanyahu–Eisenkot görüşmelerinin çökmesi (siyasetçi görevi) yayın dışı. ABD gümrük vergisi planı 25–26.11 tarihli, yeni değil. Risk ve sicilde değişiklik yok. Dosya 4 madde, 21:00."
  }
 }
