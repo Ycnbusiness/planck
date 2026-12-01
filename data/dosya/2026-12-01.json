@@ -1,18 +1,18 @@
 {
  "date": "1 ARALIK 2026",
- "durum": "sabah taraması: 3 aday madde; kart akşam turunda (posts/2026-12-01-gunun-dosyasi)",
+ "durum": "akşam turu: 3 madde, kart posts/2026-12-01-gunun-dosyasi (21:00)",
  "items": [
   {
    "tag": "Akaryakıt",
    "title": "Akaryakıtta planlı ÖTV adımı pompaya yansıdı",
-   "text": "1 Aralık'ta motorinde ÖTV litre başına 9 liradan 12 liraya çıktı; İstanbul Avrupa yakasında motorin yaklaşık 88,20–88,30, benzin 72,55–72,60 liraya yükseldi. Aynı gün Brent'te ön ay kontratı Şubat'a geçti ve fiyat 90 doların hemen üstüne indi.",
+   "text": "1 Aralık'ta motorinde ÖTV litre başına 9 liradan 12 liraya çıktı; İstanbul Avrupa yakasında motorin yaklaşık 88,25, benzin 72,55 liraya yükseldi. Aynı gün Brent'te ön ay kontratı Şubat'a geçti.",
    "risk": "İstanbul'da motorin 31 Ocak 2027'de litre 90 TL'nin altında olur mu?",
    "from": 38,
    "to": 38,
    "deadline": "31.01.2027",
    "pq": "Brent petrol 31 Aralık 2026'ya kadar herhangi bir günde 100 doların üstünde kapanır mı?",
    "pp": 35,
-   "pdo": "Dedik / Oldu: 1 Aralık'ta motorinin 95 TL'yi aşmasına %5, 100 TL'yi aşmasına %3 demiştik; ikisi de olmadı. Ocak'taki planlı ÖTV adımı (13,90 TL) bugünkü ürün fiyatıyla motorini yaklaşık 90,5 TL'ye taşır. Bireysel olarak yapılacak yok; izlenecek gösterge Brent ve kur.",
+   "pdo": "Dedik / Oldu: motorinin Aralık'ta 95 ve 100 TL'yi aşmasına %5 ve %3 demiştik, olmadı. Ocak'taki planlı ÖTV adımı bugünkü fiyatla motorini 90 TL civarına taşır; izlenecek Brent ve kur.",
    "haber_kapisi": {
     "olcek": 1,
     "yenilik": 0,
@@ -35,36 +35,6 @@
     "https://www.sehrivangazetesi.com/aralik-ayinin-ilk-zammi-geldi-benzin-ve-motorine-dev-otv-zammi-geldi-iste-yeni-fiyatlar",
     "https://rallies.ai/news/oil-falls-and-marks-first-monthly-loss-since-june-on-middle-east-exports-05a4e0860fbacbd9",
     "https://piqmarkets.com/story/brent-crude-rises-0-24-to-90-66-as-hormuz-attacks-offset-supply"
-   ]
-  },
-  {
-   "tag": "Nvidia",
-   "title": "Huang, Kongre'de üç günlük ifade haftasına başlıyor",
-   "text": "Temsilciler Meclisi'nin üç komitesi Huang'ı 1 Aralık'ta kapalı oturumda dinleyecek; Huang 3 Aralık'ta Senato Bankacılık Komitesi'nde açık oturumda ifade verecek. Konu, Singapur'daki bir alıcı üzerinden Çin'e çip akışı iddiaları ve ihracat denetimi.",
-   "risk": "Huang 31 Aralık 2026'ya kadar Kongre'ye bilgi verir mi?",
-   "from": 65,
-   "to": 80,
-   "deadline": "31.12.2026",
-   "pq": "ABD 31 Mart 2027'ye kadar Çin'e yapay zekâ çipi satışına yeni kısıtlama getirir mi?",
-   "pp": 45,
-   "pdo": "Neden önemli: dünyanın en büyük çip şirketlerinden birinin ihracat denetimi, ABD–Çin teknoloji ayrışmasının hızını belirliyor; izlenecek gösterge 3 Aralık açık oturumu.",
-   "haber_kapisi": {
-    "olcek": 2,
-    "yenilik": 1,
-    "acik_uc": 2,
-    "puan": 5
-   },
-   "S": 0,
-   "K": 2,
-   "onem": 0,
-   "turkiye_bagi": 0,
-   "soru": "nv-0",
-   "pq_soru": "nv-3",
-   "not": "nv-0 akşam turunda iki ajansla kapanabilir; kapanırsa madde 'Dedik %80 · Oldu' olarak güncellenir. Bloomberg başlığındaki İstihbarat Komitesi çelişkisi doğrulanmalı.",
-   "kaynaklar": [
-    "https://foreignaffairs.house.gov/news/press-releases/jensen-huang-and-nvidia-agree-to-appear-before-congress",
-    "https://startupfortune.com/jensen-huang-testifies-to-congress-this-week-as-nvidias-china-risk-grows/",
-    "https://news.sbs.co.kr/english/article.do?news_id=N1008871888"
    ]
   },
   {
@@ -95,6 +65,40 @@
     "https://www.defconalerts.com/p/ukmto-time-late-warnings-of-tanker",
     "https://houseofsaud.com/dorra-tug-struck-hormuz/",
     "https://rallies.ai/news/oil-falls-and-marks-first-monthly-loss-since-june-on-middle-east-exports-05a4e0860fbacbd9"
+   ]
+  },
+  {
+   "tag": "Çip",
+   "title": "Huang, Kongre'de kapalı oturumda soruları yanıtladı",
+   "text": "Nvidia CEO'su Jensen Huang 1 Aralık'ta Temsilciler Meclisi Dış İlişkiler ve Çin Özel komitelerinin başkan ve kıdemli üyelerine kapalı oturumda bilgi verdi; konu, Singapur üzerinden Çin'e çip akışı iddiaları. 3 Aralık'ta Senato Bankacılık Komitesi'nde açık oturum var.",
+   "risk": "ABD 31 Mart 2027'ye kadar Çin'e yapay zekâ çipi satışına yeni kısıtlama getirir mi?",
+   "from": 45,
+   "to": 45,
+   "deadline": "31.03.2027",
+   "pq": null,
+   "pp": null,
+   "pdo": "Dedik %80 · Oldu: Huang Kongre'ye bilgi verdi. İhracat denetiminin sertleşip sertleşmeyeceği ABD–Çin çip ayrışmasının hızını belirliyor; izlenecek gösterge 3 Aralık açık oturumu.",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "soru": "nv-3",
+   "pq_soru": null,
+   "not": "Akşam: nv-0 kapandı (evet). nv-3 değişmedi (45): kapalı oturumdan yeni kural sinyali yok.",
+   "kaynaklar": [
+    "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/",
+    "https://www.yahoo.com/news/politics/live/nvidia-ceo-jensen-huang-says-he-did-not-give-sensitive-or-confidential-information-to-alleged-chinese-spy-as-he-faces-questions-from-congress--follow-live-updates-143451891.html",
+    "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+    "https://foreignaffairs.house.gov/news/press-releases/media-advisory-jensen-huang-to-appear-before-house-foreign-affairs-and-select-committee-on-ccp"
+   ],
+   "kapanan": [
+    "nv-0"
    ]
   }
  ]
