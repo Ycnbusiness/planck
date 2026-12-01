@@ -41,3 +41,4 @@ Kısa vadede aşağı yönlü (arz toparlanıyor) ama vergi takvimi pompa fiyat�
 
 ## Analist notu
 23.11 (geriye dönük doldurma): 1 Aralık'ta motorin-95 ve motorin-100 kapanıyor; ÖTV artışı Motor yeniden hesabıyla işlenmeli (Anayasa v2.1).
+| 2026-12-01 | Hazine (ÖTV) | Motorinde planlı ÖTV adımı litre başına 9 TL'den 12 TL'ye; İstanbul Avrupa yakasında motorin ~88,25, benzin ~72,55 TL; Brent ön ay Şubat'a geçti | pompa ↑ | bedelli (yürürlükte vergi) | orta | Politikam, Şehrivan Gazetesi |

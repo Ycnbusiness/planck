@@ -34,4 +34,6 @@ Kısıtlama yönü güçleniyor (bedelli kural + kaçakçılık bulgusu), ama Ba
 - **Yapısal:** [[tayvan-siyaset]] (çip üretim merkezi).
 
 ## Analist notu (en son akşam turu)
+01.12: Kapalı oturum yapıldı, içerik açıklanmadı. nv-3 %45 değişmedi; belirleyici 3 Aralık Senato Bankacılık açık oturumu ve tutanakların yayımlanıp yayımlanmaması.
 28.11: Kritik tarih 3 Aralık Senato ifadesi. Bloomberg bulgusu ikinci bağımsız kaynakla teyit edilirse on-abdcin-h200-iptal LR ile yeniden değerlendirilir.
+| 2026-12-01 | Jensen Huang (Nvidia'nın eski CEO'su) | Temsilciler Meclisi Dış İlişkiler ve Çin Özel komitelerine kapalı, tutanaklı görüşmede bilgi verdi; konu Singapur üzerinden Çin'e çip akışı iddiaları | kısıtlama baskısı ↑ | bedelli (Kongre süreci) | orta | ABD Temsilciler Meclisi Dış İlişkiler Komitesi, CNBC, Euronews |
