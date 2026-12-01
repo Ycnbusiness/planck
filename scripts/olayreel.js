@@ -29,8 +29,8 @@ function draw(t){bg(t);hud(t);
   const ly=wrap(S.title,96,740,96,880,104,INK,a1,700);if(S.text)wrap(S.text,96,ly+110,38,880,54,'#c9d0db',a1*seg(t,1.2,.6),400);}
  // 2) Risk 4.8–9.6
  const a2=seg(t,4.8,.5)*(1-seg(t,9.4,.4));if(a2>0){T(S.rl||'ETKİLENEN RİSK',96,600,28,MUT,a2,500,true,4);wrap(S.risk,96,700,60,880,70,INK,a2,700);
-  const pr=E(seg(t,5.4,1.6)),v=Math.round(S.from+(S.to-S.from)*pr);T('%'+v,96,1080,240,BLUE,a2,500,true,-6);
-  T('%'+S.from+' → %'+S.to+(S.yuz?"  ·  100'de "+S.to:''),96,1170,34,MUT,a2,500,true,2);if(S.kunye)wrap(S.kunye,96,1700,24,880,34,MUT,a2,400);if(S.why)wrap(S.why,96,1270,36,880,50,'#c9d0db',a2*seg(t,6.4,.6),400);}
+  const F0=(S.from==null?0:S.from),pr=E(seg(t,5.4,1.6)),v=Math.round(F0+(S.to-F0)*pr);T('%'+v,96,1080,240,BLUE,a2,500,true,-6);
+  T((S.from==null?'AÇILIŞ %'+S.to:'%'+S.from+' → %'+S.to)+(S.yuz?"  ·  100'de "+S.to:''),96,1170,34,MUT,a2,500,true,2);if(S.kunye)wrap(S.kunye,96,1700,24,880,34,MUT,a2,400);if(S.why)wrap(S.why,96,1270,36,880,50,'#c9d0db',a2*seg(t,6.4,.6),400);}
  // 3) Peki Biz 9.8–13.6
  const a3=seg(t,9.8,.5)*(1-seg(t,13.4,.4));if(a3>0){T(S.pl||'PEKİ BİZ?',96,600,30,BLUE,a3,500,true,4);
   const ly=wrap(S.pq,96,720,58,880,70,INK,a3,700);if(S.pp!=null){T('%'+Math.round(S.pp*E(seg(t,10.3,1.2))),96,ly+260,220,BLUE,a3,500,true,-6);if(S.pd)T(S.pd,96,ly+340,34,MUT,a3,500,true,2);}}

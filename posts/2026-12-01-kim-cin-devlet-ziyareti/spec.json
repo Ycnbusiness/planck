@@ -1,0 +1,107 @@
+{
+ "date": "1 ARALIK 2026",
+ "tag": "Kore",
+ "haber": {
+  "title": "Kim, 44 yıl sonra ilk devlet ziyareti için Çin'de",
+  "text": "Kuzey Kore lideri Kim Jong Un, Çin Devlet Başkanı Xi Jinping'in daveti üzerine 30 Kasım akşamı trenle Pyongyang'dan ayrıldı. Bu, Kim'in iktidara geldiğinden beri yedinci Çin ziyareti; ama 1982'den bu yana bir Kuzey Kore liderinin ilk devlet ziyareti. Xi Haziran'da Pyongyang'ı ziyaret etmişti. Çin karşılama töreni, görüşme ve resmî yemek planlandığını açıkladı; Güney Kore istihbaratına göre görüşmeler iki gün sürecek.",
+  "kaynak": "KCNA, XINHUA; BLOOMBERG (TAIPEI TIMES), KOREA JOONGANG DAILY, SBS"
+ },
+ "neden": {
+  "text": "Ziyaret, ABD ile Çin liderlerinin 14–15 Aralık'ta Miami'deki G20'de yeniden görüşmesinden iki hafta önceye denk geliyor. İki taraf da gündemi açıklamadı; Güney Kore istihbaratı ekonomik iş birliği ve Washington'a verilecek mesajın konuşulmasını bekliyor.",
+  "taraflar": [
+   [
+    "Çin",
+    "Ziyareti en üst protokolle, önceden duyurdu; görüşme konularını açıklamadı."
+   ],
+   [
+    "Kuzey Kore",
+    "Kim Yo Jong Kasım'da ABD'yle görüşmeyi zorunluluk değil, seçeneklerden biri olarak nitelendirdi; nükleer silahsızlanmayı konu eden görüşmeyi reddediyor."
+   ],
+   [
+    "ABD",
+    "Başkan, Kim'le yeniden görüşmek istediğini birçok kez söyledi; 2026'da görüşme olmadı."
+   ],
+   [
+    "Güney Kore",
+    "Cumhurbaşkanı Lee, Xi–Kim görüşmesini memnuniyetle karşılayacaklarını ve gerilimin azalmasının önemli olduğunu söyledi."
+   ]
+  ]
+ },
+ "neolur": [
+  {
+   "q": "Kuzey Kore 3–20 Aralık 2026 arasında balistik füze fırlatır mı?",
+   "p": 55,
+   "from": null,
+   "deadline": "20.12.2026"
+  },
+  {
+   "q": "ABD Başkanı ile Kim Jong Un 31 Mart 2027'ye kadar yüz yüze görüşür mü?",
+   "p": 18,
+   "from": null,
+   "deadline": "31.03.2027"
+  }
+ ],
+ "olasilik": {
+  "q": "Kuzey Kore 3–20 Aralık 2026 arasında balistik füze fırlatır mı?",
+  "motor": 64,
+  "ayar": -9,
+  "ayar_neden": "Motor %64: Kuzey Kore 2026'da 29 Ekim'e kadar 17 balistik fırlatma gerçekleştirdi, ortalama 18 günde bir; bu sıklıkla 18 günlük pencerede en az bir fırlatma olasılığı %64. Son fırlatma 4 Kasım'daydı (KCNA'ya göre hava savunma ve seyir füzesi); son balistik fırlatma 29 Ekim. Claude −9: devlet ziyaretinin dönüşü ve G20'deki ABD–Çin görüşmesi fırlatmanın bedelini artırıyor; ama Kuzey Kore Ocak'ta Güney Kore liderinin Çin gezisinden saatler önce ve Xi'nin Haziran ziyaretinden sonra da fırlatma yaptı, bu yüzden ayar sınırlı.",
+  "p": 55,
+  "frekans": "2026'da 29 Ekim'e kadar 17 balistik fırlatma olayı oldu, ortalama 18 günde bir. Diplomatik takvim bu sıklığı bozabilir. 100'de 45 durumda bu aralıkta fırlatma olmaz.",
+  "aralik": "%40 · %55 · %64 (medyan %55; belirsizlik yüksek)"
+ },
+ "senaryolar": {
+  "baslik": "Pekin ziyareti nereye varır: üç yol",
+  "dallar": [
+   {
+    "ad": "Ekonomik yakınlaşma, ABD'yle mesafe",
+    "p": 52,
+    "kosul": "Çin ticaret ve yardımı artırır; Kuzey Kore nükleer tutumunu değiştirmez.",
+    "olursa": "Kuzey Kore'nin Rusya'ya bağımlılığı azalır; yaptırımların uygulanması gevşer, ABD'yle görüşme gündeme gelmez. Rutin kısa menzilli denemeler sürebilir.",
+    "emsal": "Haziran 2026: Xi'nin Pyongyang devlet ziyareti ekonomik iş birliği vaadiyle bitti; resmî açıklamalarda nükleer silahsızlanma geçmedi.",
+    "iz": "Çin gümrük verisinde Kuzey Kore ticareti ve yeni ekonomik anlaşma duyurusu."
+   },
+   {
+    "ad": "Güç gösterisine dönüş",
+    "p": 30,
+    "kosul": "G20'de Kore konusu silahsızlanma ekseninde gündeme gelir ya da ABD–Güney Kore tatbikatı yapılır.",
+    "olursa": "Fırlatmalar sıklaşır ve menzil büyür; Çin'in arabuluculuk alanı daralır.",
+    "emsal": "Ekim 2026: DMZ'deki mayın patlaması tartışması sürerken Kuzey Kore 3, 12 ve 29 Ekim'de balistik füze fırlattı.",
+    "iz": "Güney Kore Genelkurmayı'nın fırlatma açıklamaları."
+   },
+   {
+    "ad": "Çin kanalıyla ABD'ye açılım",
+    "p": 18,
+    "kosul": "Pekin, Pyongyang'ın mesajını G20'de Washington'a taşır; ABD silahsızlanmayı ön şart yapmaz.",
+    "olursa": "2019'dan bu yana ilk ABD–Kuzey Kore liderler görüşmesi gündeme girer.",
+    "emsal": "2018: Kim'in Mart'taki ilk Pekin ziyaretini Haziran'da Singapur zirvesi izledi.",
+    "iz": "G20 sonrası Beyaz Saray ya da KCNA'dan görüşme duyurusu."
+   }
+  ]
+ },
+ "uzman": {
+  "baslik": "Bu ziyareti iki uzman nasıl okur?",
+  "mercekler": [
+   {
+    "kim": "Uluslararası ilişkiler uzmanı",
+    "bakar": "Çin'in, ABD'yle pazarlıkta Kuzey Kore'yi bir koz olarak kullanıp kullanmayacağına.",
+    "bekler": "Pekin'in G20 öncesinde bölgesel istikrarın anahtarı olduğunu göstermek istediğini, bu yüzden Pyongyang'dan birkaç hafta sükûnet isteyeceğini, ama 2026'da Pyongyang'ın bu tür isteklere her zaman uymadığını düşünür.",
+    "izler": "14–15 Aralık G20'de ABD–Çin görüşmesinin açıklamasında Kore'nin geçip geçmediği."
+   },
+   {
+    "kim": "Ekonomist",
+    "bakar": "Yaptırımlar altındaki Kuzey Kore ekonomisinin dış kaynağına: Rusya mı, Çin mi?",
+    "bekler": "Rusya'yla askerî iş birliğinin getirisi azalırken Çin ticaretinin yeniden büyüyeceğini, bunun halkın gıda ve yakıt erişimini kolaylaştırıp yaptırımların etkisini zayıflatacağını düşünür.",
+    "izler": "Çin gümrüğünün Aralık ve Ocak Kuzey Kore ticaret verisi."
+   }
+  ],
+  "ayrisma": "Uluslararası ilişkiler uzmanı ziyareti ABD–Çin pazarlığının parçası olarak, ekonomist Kuzey Kore'nin geçim kaynağı olarak okur. Füze sorusunda Pekin'in frenine bakan uluslararası ilişkiler bakışı belirleyici; ama 2026 örnekleri bu frenin zayıf olduğunu gösteriyor."
+ },
+ "karne": {
+  "konu": "Kore yarımadasıyla ilgili ilk sorularımızı bugün açtık; bu konuda henüz kapanış yok.",
+  "genel": "Toplam 8 kapanış; az örnek. 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "Görüşmelerin ardından yayımlanacak ortak açıklama; G20'de ABD–Çin görüşmesi; Güney Kore Genelkurmayı açıklamaları.",
+  "eylem": "Bireysel olarak yapılacak bir şey yok. Güney Kore ve Japonya'da yaşayanlar için izlenecek gösterge resmî fırlatma uyarıları."
+ },
+ "question": "Sizce Pekin ziyareti Kuzey Kore'yi ABD'yle masaya yaklaştırır mı, yoksa uzaklaştırır mı?"
+}

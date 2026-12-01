@@ -36,6 +36,7 @@ ABD ile İran arasındaki savaş Nisan 2026 ateşkesine rağmen düşük yoğunl
 | 2026-11-26/27 | ABD (CENTCOM, Başkan) | Abluka yarmaya çalışan Pacific Archer'ı vurup durdurdu (6. gemi); Başkan çatışma yeniden başlarsa Natanz yakınındaki yeraltı tesisinin vurulacağını söyledi; İran ablukayı kırma sözü verdi | tırmanma − | orta | orta | CENTCOM, Maritime Executive, Iran International, SBS |
 | 2026-11-28 | İran Deniz K.K. | el konan iki tankerin geri alındığını iddia etti; ABD yalanladı | gerilim ↑ (iddia) | bedelsiz | zayıf | Diyalog/AA (öğle) |
 | 2026-11-29/30 | İran (Arakçi; IRGC) | İki günlük Hürmüz açılış önerisinin masada olduğu, ABD'yle yeni gelişme olmadığı; IRGC üçüncü tankerin mayına çarptığını iddia etti (bağımsız teyit yok) | 0 | düşük | düşük | Al Jazeera (IRNA), House of Saud |
+| 2026-11-28/30 | UKMTO | Hürmüz çıkışında Limah (Umman) açığında bir tanker ve Dibba açığında bir römorkör 'kimliği belirsiz mermi' ile vuruldu; yaralı yok; güvenlik şirketleri tankeri Suudi bayraklı VLCC Dorra olarak adlandırdı (resmî teyit yok); Brent yine de Kasım'ı ≈%19 düşüşle kapattı | tırmanma | bedelli (saldırı) | zayıf | UKMTO 226-26/227-26 (Defcon Alerts, House of Saud), Gulf News (CENTCOM) |
 
 ## Denge
 Olumsuz sinyaller ağır basıyor: iki taraf da sahada bedelli adımlar atıyor (saldırılar), olumlu sinyaller yalnız sözlü (10 Kasım 'savaş bitti' beyanı). Ateşkes sorusu 18→15'e indi; bu yön Ocak'a kadar değişmez görünüyor, ta ki arabulucudan tarih gelene kadar.

@@ -1,0 +1,253 @@
+{
+ "date": "2026-12-01",
+ "scan_window": "2026-11-30 akşam → 2026-12-01 sabah TSİ",
+ "yontem": "Yöntem v2.2 (TARAMA.md), olaycevap2 + senaryo + uzman sayfası. Görev metnindeki eski önem formülü 'onem_eski' alanında.",
+ "hakem": {
+  "vadesi_gelen": [
+   "pk-2026-11-18-motorin-100-aralik",
+   "pk-2026-11-20-motorin-95-aralik"
+  ],
+  "kapanan": [
+   {
+    "id": "pk-2026-11-18-motorin-100-aralik",
+    "sonuc": "hayir",
+    "son_p": 3,
+    "ilk_p": 42
+   },
+   {
+    "id": "pk-2026-11-20-motorin-95-aralik",
+    "sonuc": "hayir",
+    "son_p": 5,
+    "ilk_p": 25
+   }
+  ],
+  "not": "1 Aralık ÖTV sonrası İstanbul Avrupa motorin ≈88,20–88,30 TL (Politikam, Şehrivan; Haber34/Demokrat Haber öngörüsüyle tutarlı). Dedik/Oldu taslakları posts/2026-12-01-kapandi-*. Karne: 10 kapanış. Akşam turu: Huang'ın 1 Aralık kapalı ifadesi iki ajansla bildirilirse nv-0 kapatılsın (evet). 3 Aralık TÜFE Kasım (pk-2026-11-18-tufe-kasim-30)."
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 0,
+  "yesil": 4,
+  "zayif": 2,
+  "not": "Salı. Ana akış (günlük taban): Kim'in Çin'e devlet ziyareti, haber kapısı 5, S×K 1,38; iki yeni soru (füze %55, Trump–Kim %18); editör 2 tur DÜZELT → 3. tur. Dosya: akaryakıt ÖTV + Brent vade devri, Nvidia Kongre haftası, Hürmüz. Sicil: 2 kapanış, Brent soruları vade devriyle Motor yeniden hesabı (100 $ dokunma 69→35, 90 altı 33→35), nv-0 65→80."
+ },
+ "events": [
+  {
+   "id": "kim-cin-devlet-ziyareti-yola-cikti",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "from": 91,
+   "to": 91,
+   "sorular": {
+    "pk-2026-12-01-kore-fuze-aralik": [
+     null,
+     55
+    ],
+    "pk-2026-12-01-trump-kim-gorusme": [
+     null,
+     18
+    ]
+   },
+   "lr": "yeni sorular (Motor + ayar)",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 5
+   },
+   "yenilik_not": "30.11'de yalnız duyuru vardı (Dosya maddesi, S×K 0). Bugün fiilî hareket (tren 1 Aralık 01:00 civarı Dandong'dan geçti), 1982'den beri ilk devlet ziyareti formatı ve iki yeni analitik soru.",
+   "S": 1.38,
+   "S_not": "iki yeni soru, her biri asgari 0,69 (|logit 0,55 − logit 0,64| = 0,37; |logit 0,18 − logit 0,14| = 0,30)",
+   "K": 1,
+   "onem": 1.38,
+   "turkiye_bagi": 0,
+   "onem_eski": "|Δ 0| × TR 0 × etki 2 = 0 (görev metni formülü; v2'de geçersiz)",
+   "uc_hesap": [
+    40,
+    55,
+    64
+   ],
+   "event": "Kim Jong Un, Xi'nin daveti üzerine 30 Kasım akşamı trenle Pyongyang'dan ayrıldı; özel treni 1 Aralık 01:00 civarı Dandong'dan Çin'e geçti (KCNA, FNN). 1982'den beri bir Kuzey Kore liderinin ilk Çin devlet ziyareti; Kim'in iktidardaki yedinci Çin ziyareti. Çin Dışişleri sözcüsü karşılama töreni, görüşme ve resmî yemek programını açıkladı. NIS: iki gün görüşme, 3 Aralık dönüş. Xi–ABD Başkanı görüşmesi 14–15 Aralık Miami G20.",
+   "rationale": "Günlük taban: ana akış eşiğini (S×K ≥ 1,4) geçen olay yok; haber puanı en yüksek olay (5). Türkiye bağı 0 → 'Neden önemli' yolu, Peki Biz yazılmadı. Gün içinde S×K ≥ 1,4 ya da haber puanı daha yüksek olay çıkarsa bu gönderi Dosya'ya iner.",
+   "sources": [
+    "https://www.taipeitimes.com/News/world/archives/2026/12/01/2003868690",
+    "https://www.koreajoongangdaily.com/korea/kim-jonguns-private-train-crosses-border-into-china-for-state-visit-report/12998908",
+    "https://news.sbs.co.kr/english/article.do?news_id=N1008871888",
+    "https://www.rfa.org/english/korea/2026/11/30/north-korea-kim-jong-un-china-visit/",
+    "https://www.hngn.com/articles/274000/20261130/kim-makes-first-china-state-visit-before-xi-trump-summit.htm",
+    "https://www.latintimes.com/north-korea-fires-missiles-sea-japan-600679"
+   ],
+   "yonlendirme": "Olay ve Cevap 11:00 + Reel 13:00 (posts/2026-12-01-kim-cin-devlet-ziyareti)",
+   "hikaye": "kore-yarimadasi"
+  },
+  {
+   "id": "akaryakit-otv-1-aralik",
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "from": 72,
+   "to": 72,
+   "sorular": {
+    "pk-2026-11-18-motorin-100-aralik": [
+     3,
+     "kapandı: hayır"
+    ],
+    "pk-2026-11-20-motorin-95-aralik": [
+     5,
+     "kapandı: hayır"
+    ],
+    "pb-2026-11-11-motorin-90": [
+     38,
+     38
+    ]
+   },
+   "lr": "kesin girdi (beklenen ÖTV adımı; Motor 25.11 hesabıyla tutarlı, değişiklik yok)",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 2,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 3,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "onem_eski": "|Δ 0| × TR 2 × etki 2 = 0",
+   "event": "1 Aralık 00:00'dan itibaren motorinde ÖTV 9→12 TL/l, benzinde 11,36→14,83 TL/l. İstanbul Avrupa yakası motorin 84,60→≈88,20–88,30 TL, benzin 68,40→≈72,55–72,60 TL (kaynaklar 3,60/3,70 ve 4,15/4,20 TL artış veriyor). LPG etkilenmedi.",
+   "rationale": "Takvimli, beklenen adım; haber kapısı 3. Hakem kapanışı ve Ocak 13,90 TL adımı nedeniyle Dosya'da 'Dedik/Oldu' + izlenecek gösterge olarak yer alır (akşam turu kararı).",
+   "sources": [
+    "https://www.politikam.com/1-aralik-2026-akaryakit-zammi-geldi-benzin-ve-motorin-fiyatlari-ne-kadar-oldu",
+    "https://www.sehrivangazetesi.com/aralik-ayinin-ilk-zammi-geldi-benzin-ve-motorine-dev-otv-zammi-geldi-iste-yeni-fiyatlar",
+    "https://www.haber34.com/akaryakit-zammi-1-aralik-2026.html"
+   ],
+   "yonlendirme": "Günün Dosyası (aday)",
+   "hikaye": "petrol-akaryakit"
+  },
+  {
+   "id": "brent-kasim-kapanisi-vade-devri",
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "from": 72,
+   "to": 72,
+   "sorular": {
+    "pk-2026-11-18-brent-100-dokunma": [
+     69,
+     35
+    ],
+    "pk-2026-11-18-brent-90-yilsonu": [
+     33,
+     35
+    ]
+   },
+   "lr": "kesin girdi: Motor yeniden hesabı (ön ay devri)",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "S_not": "Sicildeki büyük sayı değişimi (100 $ sorusu 69→35) habere değil Ocak kontratının vadesini doldurup ön ayın Şubat'a geçmesine dayanır; 30.11 günlük hareket −%0,4. Sürpriz ölçüsü 0 sayıldı.",
+   "K": 3,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "event": "Ocak Brent kontratı 30.11'de 95,66 $'dan uzlaşıp vadesini doldurdu; ön ay Şubat 90,44 $ (1 Aralık sabah 90,66 $). Brent Kasım'ı yaklaşık %19, WTI %21 düşüşle kapattı; Haziran'dan beri ilk aylık kayıp. Körfez ham petrol ihracatı 27 Kasım haftasında 12,5 milyon varil/gün (ANZ).",
+   "sources": [
+    "https://rallies.ai/news/oil-falls-and-marks-first-monthly-loss-since-june-on-middle-east-exports-05a4e0860fbacbd9",
+    "https://piqmarkets.com/story/brent-crude-rises-0-24-to-90-66-as-hormuz-attacks-offset-supply",
+    "https://www.angelone.in/news/commodities/crude-oil-prices-edge-higher-as-strait-of-hormuz-attacks-offset-supply-glut-concerns-december-1-2026",
+    "https://www.cnbc.com/amp/2026/11/30/oil-middle-east-exports-wti-brent-hormuz.html"
+   ],
+   "yonlendirme": "Günün Dosyası (akaryakıt maddesiyle birlikte)",
+   "hikaye": "petrol-akaryakit"
+  },
+  {
+   "id": "nvidia-huang-kongre-haftasi",
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "from": 63,
+   "to": 63,
+   "sorular": {
+    "nv-0": [
+     65,
+     80
+    ]
+   },
+   "lr": 4,
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0,
+   "S_not": "nv-0 güncellemesi (|Δlogit| 0,77) 17.11 Temsilciler Meclisi açıklamasının gecikmiş işlenmesidir; bugünün yeni kanıtı değil. İfade bugün 17:00 TSİ'de; akşam turu kapanışa bakar.",
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Huang 1 Aralık'ta Temsilciler Meclisi Dış İlişkiler, İstihbarat ve Çin seçilmiş komitelerine kapalı tutanaklı görüşmede, şirketin hukuk müşaviri 2 Aralık'ta, Huang 3 Aralık'ta Senato Bankacılık Komitesi'nde açık oturumda ifade veriyor. Konu: Singapur merkezli bir alıcı (Megaspeed) üzerinden Çin'e çip akışı iddiaları ve ihracat denetimi.",
+   "sources": [
+    "https://foreignaffairs.house.gov/news/press-releases/jensen-huang-and-nvidia-agree-to-appear-before-congress",
+    "https://startupfortune.com/jensen-huang-testifies-to-congress-this-week-as-nvidias-china-risk-grows/",
+    "https://news.sbs.co.kr/english/article.do?news_id=N1008871888",
+    "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-ceo-to-avoid-intelligence-committee-scrutiny-in-hearing"
+   ],
+   "not": "Bloomberg başlığı İstihbarat Komitesi'nin sorgudan kaçınacağını ima ediyor; Meclis açıklamasıyla çelişki, okunamadı → akşam turu doğrulasın.",
+   "yonlendirme": "Günün Dosyası",
+   "hikaye": "nvidia-huang"
+  },
+  {
+   "id": "hurmuz-dorra-romorkor-ukmto",
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "from": 72,
+   "to": 72,
+   "sorular": {},
+   "lr": 1.0,
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 3,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "event": "UKMTO (226-26, 227-26; 30.11 geç bildirim): 28 Kasım akşamı Limah (Umman) açığında bir tanker ve Dibba (BAE) açığında bir römorkör iskele tarafından kimliği belirsiz mermiyle vuruldu; yaralı yok. Güvenlik şirketleri tankeri Suudi bayraklı VLCC Dorra (Bahri) olarak adlandırdı; resmî teyit yok. IRGC'nin üçüncü tanker mayın iddiası bağımsız teyitsiz.",
+   "rationale": "Süren örüntü; Hürmüz soruları değişmedi. Dosya'ya kısa madde olarak girebilir.",
+   "sources": [
+    "https://www.defconalerts.com/p/ukmto-time-late-warnings-of-tanker",
+    "https://houseofsaud.com/dorra-tug-struck-hormuz/",
+    "https://gsmglobalnews.com/article/d20261130-hormuzukmto1.html",
+    "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
+   ],
+   "yonlendirme": "Günün Dosyası (kısa) ya da yalnız sicil",
+   "hikaye": "abd-iran-savasi"
+  }
+ ],
+ "zayif": [
+  {
+   "id": "rusya-ukrayna-kiev-guvenlik-garantisi",
+   "olay": "30.11: Kiev'de Ukrayna, NATO ve AB heyetleri güvenlik garantilerini görüştü; Zelenski önümüzdeki haftalarda üst düzey ABD görüşmesi hazırlandığını söyledi. Ateşkes soruları değişmedi.",
+   "neden": "Bilinen süreç; tarih yok, iki bağımsız B katmanı kaynak bulunamadı (h.ua, Worthy News).",
+   "sources": [
+    "https://en.h.ua/index.php/2026/11/30/zelensky-meets-eu-nato-officials-kyiv-security-guarantees",
+    "https://www.worthynews.com/119492-ukraine-ceasefire-zelenskyy-front-line-peace-talks"
+   ]
+  },
+  {
+   "id": "fda-gecici-baskan",
+   "olay": "30.11: ABD'de FDA'ya geçici başkan atandı (PBS, STAT).",
+   "neden": "Haber kapısı 2; sağlık sorularına dokunmuyor.",
+   "sources": [
+    "https://dailydigest.com/archive/2026/12/01/",
+    "https://newsprisma.com/en/archive/2026-12-01/"
+   ]
+  }
+ ],
+ "sessiz_alanlar": "Tayvan, siber, YZ-istihdam, Avrupa siyaseti, demokratik kurumlar: son 24 saatte iki kaynaklı yeni gelişme bulunamadı (tarama sınırlı: birçok ajans sayfası okunamadı)."
+}

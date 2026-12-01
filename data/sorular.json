@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "sorular": [
   {
    "id": "risk-catisma",
@@ -758,7 +758,7 @@
    "mercekler": [],
    "on_otopsi": "Süreç yazılı yanıtla ya da avukatlar üzerinden yürür.",
    "motor": null,
-   "p": 65,
+   "p": 80,
    "ilk_p": 65,
    "durum": "acik",
    "sonuc": null,
@@ -769,6 +769,12 @@
      "p": 65,
      "motor": null,
      "neden": "göç: nvidia-2026-11"
+    },
+    {
+     "t": "2026-12-01",
+     "p": 80,
+     "motor": null,
+     "neden": "01.12: Temsilciler Meclisi Dış İlişkiler Komitesi 17.11 açıklaması ve önizleme haberlerine göre Huang 1 Aralık'ta üç komiteye kapalı tutanaklı görüşmede, 3 Aralık'ta Senato Bankacılık Komitesi'nde açık oturumda ifade verecek (foreignaffairs.house.gov; Startup Fortune; SBS). Takvimli taahhüt, LR 4 → %88; tek olay sınırı ±15 → %80. Hakem: ifade iki ajansla bildirilince kapat (evet)."
     }
    ]
   },
@@ -2200,8 +2206,8 @@
     "enerji"
    ],
    "on_otopsi": "Yanılırsak: Hürmüz/ABD–İran tarafında beklenmedik ateşkes ya da tersine arz kesintisi.",
-   "motor": 35.0,
-   "p": 33,
+   "motor": 37.0,
+   "p": 35,
    "ilk_p": 42,
    "durum": "acik",
    "sonuc": null,
@@ -2236,6 +2242,12 @@
      "p": 33,
      "motor": 59.0,
      "neden": "DÜZELTME (26.11 akşam turu): 25.11 güncellemesindeki 'Brent ≈87,5 $' yanlıştı; Brent 25.11'de 94,61 $'dan kapandı (CNBC, Nation Thailand), 26.11 gün içi ≈95,6 $ (FinanceFeeds). Kesin girdi istisnası (Anayasa §3): Motor yeniden hesabı spot 95,6, σ %50, 35 gün → %35; Claude −2 (Husi–Suudi saldırı dizisi, 29.11 OPEC+) → %33. Eski sayılar (57, 55) kayıtta kalır ve puanlanır."
+    },
+    {
+     "t": "2026-12-01",
+     "p": 35,
+     "motor": 37.0,
+     "neden": "01.12 Motor yeniden hesabı (kesin girdi: vade devri). Ön ay Şubat kontratı 30.11'de 90,44 $ (Rallies/USO), 01.12 sabah 90,66 $ (PiQ, Angel One). σ %50, 30 gün → Motor %37; Claude −2 (Hürmüz saldırıları yukarı çarpıklık)."
     }
    ]
   },
@@ -2354,9 +2366,13 @@
    "motor": 3.0,
    "p": 3,
    "ilk_p": 42,
-   "durum": "acik",
-   "sonuc": null,
-   "kapanis": null,
+   "durum": "kapandi",
+   "sonuc": 0,
+   "kapanis": {
+    "t": "2026-12-01",
+    "kaynak": "https://www.sehrivangazetesi.com/aralik-ayinin-ilk-zammi-geldi-benzin-ve-motorine-dev-otv-zammi-geldi-iste-yeni-fiyatlar",
+    "not": "1 Aralık ÖTV sonrası İstanbul Avrupa motorin 88,30 TL (Şehrivan) / 84,60+3,60=88,20 TL (Politikam 01.12 00:47; Haber34, Demokrat Haber). Eşik 100 TL aşılmadı."
+   },
    "gecmis": [
     {
      "t": "2026-11-18",
@@ -2584,8 +2600,8 @@
     "enerji"
    ],
    "on_otopsi": "Yanılırsak: oynaklık varsayımı yanlış (savaş primi sönümlendiyse düşük, yeni arz şokunda yüksek).",
-   "motor": 25.0,
-   "p": 69,
+   "motor": 32.0,
+   "p": 35,
    "ilk_p": 52,
    "durum": "acik",
    "sonuc": null,
@@ -2620,6 +2636,12 @@
      "p": 69,
      "motor": 25.0,
      "neden": "DÜZELTME (26.11 akşam turu): 25.11'deki 'Brent ≈87,5 $' yanlıştı; 25.11 kapanış 94,61 $, 26.11 ≈95,6 $ (eşik +%4,6). Motor yeniden hesabı: σ %40, 35 gün, bariyer + günlük kapanış düzeltmesi → ≈%66; Claude +3 (Hürmüz/Husi saldırıları, OPEC+) → %69. Kesin girdi istisnası."
+    },
+    {
+     "t": "2026-12-01",
+     "p": 35,
+     "motor": 32.0,
+     "neden": "01.12 Motor yeniden hesabı (kesin girdi: vade devri). Ocak Brent kontratı 30.11'de 95,66 $'dan uzlaşıp vadesini doldurdu; ön ay artık Şubat, 30.11 uzlaşması 90,44 $ (Rallies/USO; 01.12 sabah 90,66 $, PiQ/Angel One). Eşik +%10,6, 30 gün, σ %40, bariyer + günlük kapanış düzeltmesi → Motor %32; Claude +3 (Hürmüz'de süren saldırılar: UKMTO 28.11 tanker ve römorkör). Kasım'da Brent ≈%19 düştü."
     }
    ]
   },
@@ -2641,9 +2663,13 @@
    "motor": 5.0,
    "p": 5,
    "ilk_p": 25,
-   "durum": "acik",
-   "sonuc": null,
-   "kapanis": null,
+   "durum": "kapandi",
+   "sonuc": 0,
+   "kapanis": {
+    "t": "2026-12-01",
+    "kaynak": "https://www.politikam.com/1-aralik-2026-akaryakit-zammi-geldi-benzin-ve-motorin-fiyatlari-ne-kadar-oldu",
+    "not": "1 Aralık ÖTV sonrası İstanbul Avrupa motorin ≈88,20–88,30 TL (Politikam, Şehrivan). Eşik 95 TL aşılmadı."
+   },
    "gecmis": [
     {
      "t": "2026-11-20",
@@ -3150,6 +3176,72 @@
      "p": 48,
      "motor": 40.0,
      "neden": "Güç Okuma (ayrı çalıştırma, yayın öncesi, aynı gün): imzalı ISF Kuvvetler Statüsü Anlaşması (Mladenov; Reuters, AFP), ABD baskısı, Fas ve Uganda taahhüdü sürüyor; buna karşı birlik bazında İsrail onayı ve geçici hükümet. Claude ayarı +8 (Motor 40)."
+    }
+   ],
+   "bagli": [
+    "risk-catisma"
+   ]
+  },
+  {
+   "id": "pk-2026-12-01-trump-kim-gorusme",
+   "kanal": "news",
+   "tur": "surec",
+   "q": "ABD Başkanı ile Kuzey Kore lideri Kim Jong Un 31 Mart 2027'ye kadar yüz yüze görüşür mü?",
+   "acilis": "2026-12-01",
+   "deadline": "2027-03-31",
+   "kriter": "1 Aralık 2026 – 31 Mart 2027 arasında ABD Başkanı ile Kim Jong Un'un aynı yerde bir araya geldiği (kısa karşılaşmalar dahil, ör. 2019 DMZ) iki ajansça (Reuters, AP, AFP, Yonhap) ya da iki hükümetin resmî açıklamasıyla bildirilirse EVET. Mektup, telefon ve temsilci görüşmesi sayılmaz.",
+   "kaynak_cozum": "Beyaz Saray / KCNA açıklaması + Reuters ve AP",
+   "taban": "Motor %14: ABD Başkanı 2025 başından beri görüşme isteğini defalarca dile getirdi; geçen yaklaşık 7 çeyrekte 0 görüşme (Laplace tahmini çeyrek başına ≈%11, 4 aylık pencere ≈%14). Claude +4: Pekin'in arabuluculuğa açık devlet ziyareti, 14–15 Aralık Miami G20'de ABD–Çin zirvesi ve Kim Yo Jong'un ABD'yle görüşmeyi zorunluluk değil seçeneklerden biri olarak nitelendirmesi.",
+   "mercekler": [
+    "Uluslararası ilişkiler: Pyongyang nükleer silahsızlanmayı gündem dışı tutan bir görüşmeye açık; Çin bu kanalı kolaylaştırabilir, yukarı",
+    "Oyun teorisi: Kuzey Kore için zirve, Rusya ve Çin desteği sürerken acil değil; beklemenin bedeli düşük, aşağı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: Pekin ziyaretinde ABD'ye iletilen mesajın G20 sonrasında hızlı bir sınır hattı (DMZ) görüşmesine dönmesi.",
+   "motor": 14,
+   "p": 18,
+   "ilk_p": 18,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-12-01",
+     "p": 18,
+     "motor": 14,
+     "neden": "açılış"
+    }
+   ],
+   "bagli": [
+    "risk-catisma"
+   ]
+  },
+  {
+   "id": "pk-2026-12-01-kore-fuze-aralik",
+   "kanal": "news",
+   "tur": "surec",
+   "q": "Kuzey Kore 3–20 Aralık 2026 arasında balistik füze fırlatır mı?",
+   "acilis": "2026-12-01",
+   "deadline": "2026-12-20",
+   "kriter": "3 Aralık 2026 00:00 – 20 Aralık 2026 23:59 (Seul saati) arasında Güney Kore Genelkurmay Başkanlığı ya da Japonya Savunma Bakanlığı Kuzey Kore'nin en az bir balistik füze fırlattığını açıklarsa EVET. Seyir füzesi, topçu atışı ve uydu fırlatma girişimi sayılmaz.",
+   "kaynak_cozum": "Güney Kore Genelkurmayı / Japonya Savunma Bakanlığı açıklaması + Yonhap ve Reuters/AP",
+   "taban": "Motor %64: 2026'da 29 Ekim'e kadar 17 balistik fırlatma olayı (≈302 günde; olay başına ortalama 18 gün) → 18 günlük pencerede Poisson ile en az bir fırlatma ≈%64. 4 Kasım'daki fırlatma KCNA'ya göre hava savunma ve seyir füzesiydi, tabana girmez. Claude −9: Çin'e devlet ziyareti dönüşü ve 14–15 Aralık G20'deki ABD–Çin görüşmesi fırlatmanın bedelini artırır; ancak Ocak 2026'da Güney Kore liderinin Çin gezisinden saatler önce ve Xi'nin Haziran ziyaretinden sonra da fırlatma oldu. Üç geçiş: dış 64 · iç 55 · karşı 40 → medyan 55; aralık 24 puan, belirsizlik yüksek.",
+   "mercekler": [
+    "Uluslararası ilişkiler: büyük Çin diplomasisi fırlatmanın siyasi bedelini artırır, ama 2026 örnekleri (Ocak, Haziran sonrası) bu frenin zayıf olduğunu gösteriyor; hafif aşağı",
+    "Askerî takvim: kış tatbikat dönemi ve ABD–Güney Kore ortak tatbikatlarına tepki fırlatmaları yukarı çeker"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: G20'de Kore konusunun gündeme alınmasına ya da ABD–Güney Kore tatbikatına tepki olarak kısa menzilli bir fırlatma.",
+   "motor": 64,
+   "p": 55,
+   "ilk_p": 55,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-12-01",
+     "p": 55,
+     "motor": 64,
+     "neden": "açılış: Kim'in Çin'e devlet ziyareti (editör 1. tur düzeltmesiyle: 4 Kasım fırlatması seyir/hava savunma, ayar −15→−9)"
     }
    ],
    "bagli": [

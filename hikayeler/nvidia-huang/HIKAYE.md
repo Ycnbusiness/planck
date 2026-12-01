@@ -29,6 +29,7 @@ Jensen Huang 12 Kasım'da, ABD yetkililerinin Çin istihbaratıyla bağlantılı
 | 2026-11-21/22 | ABD Başkanı | Kurulun Huang'ı geri alması gerektiğini yazdı, "ikinci şans" dedi | + | yüksek | yüksek | Reason |
 | 2026-11-23 | Kurul | Hükümetle görüşüp "ulusal güvenlik riski yok" dedi; oybirliğiyle iade; hisse açılış öncesi +%27 | sonuç | — | — | Nvidia 8-K, CNN, TechCrunch |
 | 2026-11-27 | Nvidia | Blackwell'in Çin'de bulunması üzerine yanıt vermedi; Huang daha önce bu boy sunucunun kaçırılamayacağını savunmuştu | − | düşük (sessizlik) | orta | Engadget, JoongAng |
+| 2026-12-01/03 | ABD Kongresi / Huang | Huang 1 Aralık'ta üç Temsilciler Meclisi komitesine kapalı tutanaklı görüşmede, 3 Aralık'ta Senato Bankacılık Komitesi'nde açık oturumda ifade veriyor; konu Megaspeed üzerinden Çin'e çip akışı ve ihracat denetimi | belirsiz | bedelli (yeminli ifade) | orta | foreignaffairs.house.gov, Startup Fortune, SBS |
 
 ## Denge
 17 Kasım'dan sonra olumlu sinyaller ağır bastı: engeli kaldırabilecek tek merci (ABD hükümeti) açıkça dönüşten yanaydı, karar vericinin çıkarı (hisse) aynı yöndeydi, kurulun "niyet yok" açıklaması bedelsizdi. Biz %15 dedik; bu okumayla 20 Kasım'da en az %45–55 olmalıydı (Neden Yanıldık #2).
