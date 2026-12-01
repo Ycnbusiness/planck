@@ -249,5 +249,66 @@
    ]
   }
  ],
- "sessiz_alanlar": "Tayvan, siber, YZ-istihdam, Avrupa siyaseti, demokratik kurumlar: son 24 saatte iki kaynaklı yeni gelişme bulunamadı (tarama sınırlı: birçok ajans sayfası okunamadı)."
+ "sessiz_alanlar": "Tayvan, siber, YZ-istihdam, Avrupa siyaseti, demokratik kurumlar: son 24 saatte iki kaynaklı yeni gelişme bulunamadı (tarama sınırlı: birçok ajans sayfası okunamadı).",
+ "ogle_taramasi": {
+  "date": "2026-12-01",
+  "ogle": true,
+  "scan_window": "2026-12-01 04:00 → ~12:45 (TSİ)",
+  "yontem": "Öğle taraması, Yöntem v2.2. Sabahta işlenen olaylar (Kim–Çin, akaryakıt ÖTV/Brent devri, Nvidia Kongre, Hürmüz) yeniden işlenmedi. Hakem adımı bu görevin işi değil.",
+  "summary": {
+   "kirmizi": 0,
+   "ana_akis": 0,
+   "dosya": 0,
+   "story": 0,
+   "zayif": 3,
+   "izleme": 0,
+   "izleme_notu": 1,
+   "kirmizi_cizgi": 0,
+   "not": "04:00 sonrası haber kapısını geçen yeni olay yok. TÜİK 3. çeyrek GSYH (yıllık %3, beklenti %2,7; çeyreklik %0,6, beklenti %0,8) ve İSO imalat PMI (Kasım 46,8, Nisan'dan beri en düşük) karışık/beklenen veriler: TCMB Aralık sorularına LR<1,2 → Zayıf Sinyal. Kim'in Pekin'e varışı sabah olayının beklenen devamı (görüşme ve ortak açıklama henüz yok); sayı oynamadı. IRGC'nin 'iki tanker mayına çarptı' iddiası 1 Aralık'ta yeniden servis edildi; bağımsız teyit yok, mevcut izleme kaydına not düşüldü. Brent ~%2 artışla ~92 $ (Quant alanı, haber sorusu oynamadı). Kuyruğa ekleme yok."
+  },
+  "zayif": [
+   "tr-gsyh-3ceyrek-2026",
+   "tr-iso-pmi-kasim-2026",
+   "iran-rezai-veri-merkezi-tekrar"
+  ],
+  "olaylar": [
+   {
+    "id": "kim-pekin-varis",
+    "ogle": true,
+    "saat": "1.12 ~14:00 Pekin (~09:00 TSİ)",
+    "bagli_sabah": "kim-cin-devlet-ziyareti-yola-cikti",
+    "event": "Kim Jong Un'un treni Pekin'e ulaştı; CCTV varışı doğruladı. Heyette Dışişleri Bakanı Choe Son Hui. Xi ile görüşme ve resmî tören bekleniyor; ortak açıklama ya da füze denemesi haberi yok.",
+    "lr": "yok — beklenen adım (Anayasa §3: aynı olgunun devamı yeni kanıt değil)",
+    "sorular": {
+     "pk-2026-12-01-kore-fuze-aralik": [
+      55,
+      55
+     ],
+     "pk-2026-12-01-trump-kim-gorusme": [
+      18,
+      18
+     ]
+    },
+    "S": 0,
+    "yonlendirme": "Sabahki 11:00 Olay ve Cevap kapsıyor; yayın turu varış ve görüşme bilgisini doğrulayıp metni güncelleyebilir.",
+    "sources": [
+     "https://koreatimes.co.kr/foreignaffairs/northkorea/20261201/kim-jong-un-arrives-in-beijing-for-1st-state-visit-to-china",
+     "https://www.dawn.com/news/2048311/north-koreas-kim-jong-un-arrives-in-beijing-for-meeting-with-xi",
+     "https://www.koreajoongangdaily.com/korea/kim-jonguns-train-reaches-beijing-for-his-first-state-visit-to-china/13000382"
+    ]
+   },
+   {
+    "id": "hurmuz-iki-tanker-iddiasi-yeniden",
+    "ogle": true,
+    "event": "IRGC Donanması'nın Musandam/Hasab kuzeyinde iki tankerin mayına çarptığı iddiası 1 Aralık sabahı yeniden servis edildi (Tribune/Reuters-AA aktarımı 08:00 UTC, TASS). ABD 'hemen yorum yok'; UKMTO, CENTCOM, Umman ya da armatör teyidi yok; gemi adı yok. Brent 07:30 GMT ~%2 artışla 92,21 $.",
+    "durum": "izleme — data/izleme.json hurmuz-iki-tanker-mayin-29kasim kaydına not",
+    "lr": "yok (tek kaynaklı iddia olasılık oynatmaz)",
+    "sources": [
+     "https://tribune.com.pk/story/2643292/iran-condemns-bessents-remarks-accuses-us-of-economic-terrorism",
+     "https://tass.com/world/2227281",
+     "https://grafa.com/en/news/united-states/oil-prices-rise-hormuz-shipping-attacks-december-2026"
+    ]
+   }
+  ]
+ }
 }
