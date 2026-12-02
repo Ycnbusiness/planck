@@ -30,3 +30,4 @@ Sözlü sinyaller iki başkentte de olumlu ama bedelli adım (resmî devir karar
 ## Bağlar (kanıtlı / çelişkili / yapısal)
 
 ## Analist notu (en son akşam turu)
+02.12 akşam: Bedelli sinyal Washington'dan geldi (Başkan açıkça söyledi), Ankara'dan henüz gelmedi: Erdoğan olumlu ama S-400'ün akıbetine dair söz yok. Güç Okuma: karar Ankara'da; Rusya ile ilişki maliyeti ve iç kamuoyu frenleyici, F-35 ve CAATSA kazancı itici. Belirleyici iz: S-400'ün depolanması/devri için resmî metin ya da ABD Kongresi'nin F-35 bildirimi. pk-2026-12-02-s400-resmi-devir %25, CAATSA kalkması %15 (28.02.2027).

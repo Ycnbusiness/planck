@@ -26,3 +26,4 @@ Siyasi irade bedelli bir belgeyle (şart ve başkanlık kararı) ortaya kondu; a
 ## Bağlar (kanıtlı / çelişkili / yapısal)
 
 ## Analist notu (en son akşam turu)
+02.12 akşam: 907. Madde'de yıllık muafiyet döngüsü başkanlık kararıyla bitti, yasa yerinde (Kongre). Ermenistan basını 'pratikte bir şey değişmez' diyor (Armenpress). Asıl test silah satışı: pk-2026-12-02-azerbaycan-fms %18 (28.02.2027). İz: DSCA bildirimi ve TRIPP güzergâhında inşaat başlangıcı. Türkiye açısından bölgedeki müttefik ekseni güçleniyor.
