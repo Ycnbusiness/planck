@@ -56,3 +56,4 @@ Olumsuz sinyaller ağır basıyor: iki taraf da sahada bedelli adımlar atıyor 
 ## Analist notu
 23.11 (geriye dönük doldurma): Güç Okuma ile yeniden bakılmalı: ABD Başkanı'nın 'Ocak' süresi bedelli bir sinyal mi, pazarlık mı? Umman kanalında tarih çıkarsa ateşkes dalı en az ikiye katlanır.
 | 2026-11-28 | UKMTO | Umman ve BAE açıklarında bir tanker ve bir römorkör kimliği belirsiz mermiyle vuruldu; yaralı yok | Hürmüz riski ↑ | bedelli (fiilî saldırı) | orta | UKMTO (DefconAlerts), CBS News |
+| 2026-12-01 | ABD Başkanı / İran Meclis Başkanı | ABD 'anlaşma aramıyoruz', abluka sürecek; İran: abluka kalkmadan boğaz açılmaz; IRGC üç tankerin mayına çarptığını iddia etti (teyitsiz) | çatışma uzar | bedelli (açık taahhüt) | orta | Al Jazeera, Middle East Eye, OANN |
