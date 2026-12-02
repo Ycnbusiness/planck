@@ -20,6 +20,7 @@ Türkiye 2019'da Rus S-400'lerini aldığı için F-35 programından çıkarıld
 | 2026-11-30 | Savunma Bakanı Güler (MSB) | Pentagon'da Hegseth'le görüştü; S-400 mülkiyetinden çıkmaya hazır olduklarını, F-35'e dönüşü (100 uçak hedefi) ve CAATSA'nın kalkmasını istediklerini söyledi | S-400 devri ↑ | yarı bedelli (kamuya açık bakan beyanı) | orta | Karar (02.12), Air & Space Forces |
 | 2026-12-01 | ABD Başkanı | Oval Ofis'te Türkiye'nin S-400'den vazgeçmeyi kabul ettiğini, F-35'leri vereceklerini söyledi | F-35 satışı ↑ | bedelsiz (sözlü) | zayıf | Al Jazeera, The National, TASS |
 | 2026-12-01 | ABD Savunma Bakanı Hegseth | S-400'lerin taşındığını Dışişleriyle birlikte doğrulamaları gerektiğini, F-35 kararının bundan sonra geleceğini söyledi | koşul (hız ↓) | bedelsiz | orta | The National, Air & Space Forces |
+| 2026-12-02 | Erdoğan | ABD Başkanı'nın F-35 sözlerini olumlu karşıladı, S-400 ayrıntısı vermedi | uzlaşma → | bedelsiz | zayıf | Karar, CNBC-e |
 
 ## Denge
 Sözlü sinyaller iki başkentte de olumlu ama bedelli adım (resmî devir kararı, üçüncü ülke anlaşması, ABD feragat bildirimi) henüz yok; doğrulama şartı ve Ocak'taki Kongre değişimi hızı düşürüyor. Bu yüzden resmî devir kararı %25, CAATSA'nın kalkması %15 ile açıldı (02.12 öğle).

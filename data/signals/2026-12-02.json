@@ -288,11 +288,112 @@
    "sources": [
     "https://www.karar.com/guncel-haberler/yeni-kongreye-s-400-mesaji-2087419"
    ]
+  },
+  {
+   "id": "hurmuz-mayin-iddia-2",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "from": 73,
+   "to": 73,
+   "sorular": {
+    "pk-2026-11-18-brent-100-dokunma": [
+     52,
+     57
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.2,
+   "K": 3,
+   "onem": 0.6,
+   "turkiye_bagi": 2,
+   "event": "IRGC 2 Aralık'ta iki tankerin daha (1 Aralık gecesi) mayına çarptığını açıkladı; iddia edilen toplam 5, bağımsız teyit yok. İran donanması doğu boğazda bir tankerde yangın bildirdi. Şubat Brent gün içi ≈96,2 $ (+%1,5).",
+   "rationale": "Enerji riski sabah 72→73 işlendi; ek Δ yok. Brent-100 Motor yeniden hesabı → Dosya bandı (0,60).",
+   "sources": [
+    "https://english.news.cn/20261202/ac2f1eb1562e4bf0a0d85e8e0c4cb242/c.html",
+    "https://en.mehrnews.com/news/249854/Two-oil-tankers-catch-fire-after-hitting-mines-in-Hormuz",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-two-oil-tankers-ablaze-after-hitting-naval-mines-hormuz",
+    "https://piqmarkets.com/story/iran-says-two-more-tankers-struck-hormuz-mines-brent-at-96-20",
+    "https://finscans.com/news/2026/12/02/brent-crude-hits-96-as-iran-reports-new-tanker-mine-strikes"
+   ],
+   "yonlendirme": "Günün Dosyası (akşam)",
+   "hikaye": "abd-iran-savasi"
+  },
+  {
+   "id": "erdogan-f35-yanit",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "from": 91,
+   "to": 91,
+   "sorular": {
+    "pk-2026-12-02-s400-resmi-devir": [
+     25,
+     25
+    ]
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "event": "Erdoğan 2 Aralık'ta gazetecilere ABD Başkanı'nın F-35 sözlerini olumlu karşıladığını söyledi; S-400'lerin akıbetine dair ayrıntı vermedi.",
+   "rationale": "Bedelsiz sinyal; resmî karar yok → sayı sabit. Dosya'daki S-400 maddesi güncellendi.",
+   "sources": [
+    "https://www.karar.com/guncel-haberler/erdogandan-trumpin-f-35-aciklamasina-cevap-hayirli-olsun-verecegim-dedi-2087603",
+    "https://www.cnbce.com/haberler/cumhurbaskani-erdogandan-trumpin-f-35-sozlerine-ilk-yanit-h43130",
+    "https://www.habergazetesi.com.tr/turkiye-f-35-alacak-mi-trumpin-aciklamasina-erdogandan-ilk-yanit-s-400ler-ne-olacak"
+   ],
+   "yonlendirme": "Dosya maddesi güncellemesi",
+   "hikaye": "turkiye-abd-savunma"
+  },
+  {
+   "id": "bae-sudan-dortlu",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "from": 91,
+   "to": 91,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "kuresel_onem": 0,
+   "event": "BAE 2 Aralık'ta Sudan Dörtlüsü'nden derhâl çekildiğini, rolünü insani yardımla sınırlayacağını açıkladı; ABD ateşkes çağrısını yineledi.",
+   "rationale": "Türkiye bağı 0; Δ 0 → küresel önem 0 < 2 → Dosya dışı. İzleme.",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan",
+    "https://www.thenationalnews.com/news/2026/12/02/uae-withdraws-from-sudan-negotiating-quad/",
+    "https://english.alarabiya.net/News/middle-east/2026/12/02/uae-withdraws-from-sudan-quad-with-immediate-effect-limits-role-to-humanitarian-aid",
+    "https://www.cnbcafrica.com/2026/uae-withdraws-from-quad-grouping-set-up-to-end-war-in-sudan"
+   ],
+   "yonlendirme": "İzleme",
+   "hikaye": null
   }
  ],
  "taranan_sessiz": "Tayvan, siber, YZ-istihdam, Avrupa (İspanya sonrası yeni gelişme yok), gıda: son 24 saatte iki kaynakla yeni olay bulunmadı. RSA-2048 kırıldı söylentisi: doğrulanmamış, kullanılmadı.",
  "ogle": {
   "tarama": "2026-12-02 04:00 → 13:30 TSİ",
   "not": "Öğle taraması: S-400/F-35 (sabahın kaçırdığı 1 Aralık akşam açıklaması) → Dosya; Azerbaycan maddesine soru; Brent ve Nvidia zayıf sinyal; Suudi S-400 iddiası izlemede. Yeni kırmızı yok. 2.12 gündemi (Erdoğan grup toplantısı 12:00, Fidan NATO Dışişleri, Bayraktar LNG Zirvesi) öğleye kadar iki kaynaklı yeni olgu üretmedi; Meksika 6,8 deprem başlığı yalnız manşette görüldü, doğrulanmadı."
+ },
+ "aksam": {
+  "scan_window": "2026-12-02 08:00 → 20:00 TSİ",
+  "dosya": "3 madde, kuyruk 21:00",
+  "yeni_pekibiz": 0,
+  "not": "Yeni Peki Biz? sorusu açılmadı (Hürmüz maddesi mevcut pb-2026-11-11-motorin-90'ı kullanıyor). Risk endeksinde Δ yok; risks.json/history.json değişmedi. Tek kaynaklı WSJ (Rusya–İran ICBM motoru) iddiası alınmadı."
  }
 }

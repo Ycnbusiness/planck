@@ -2640,8 +2640,8 @@
     "enerji"
    ],
    "on_otopsi": "Yanılırsak: oynaklık varsayımı yanlış (savaş primi sönümlendiyse düşük, yeni arz şokunda yüksek).",
-   "motor": 58.0,
-   "p": 52,
+   "motor": 63.0,
+   "p": 57,
    "ilk_p": 52,
    "durum": "acik",
    "sonuc": null,
@@ -2688,6 +2688,12 @@
      "p": 52,
      "motor": 58.0,
      "neden": "02.12: Brent Şubat vadesi 1 Aralık'ta ≈%5 yükselişle 94,79 $ kapandı (Reuters/GV Wire, Euronext; Trading Economics 2 Aralık ≈94,9 $). Eşik +%5,5, 29 gün. Motor oynaklık duyarlılığı σ %40/45/50 → %55/58/61 (bariyer + günlük kapanış düzeltmesi), medyan 58; Claude −6 (Kasım'da ≈%19 düşüş ve arz fazlası beklentisi; IRGC mayın iddiaları doğrulanmadı). Motor yeniden hesabı (kesin girdi: 1 Aralık uzlaşma fiyatı). Üç geçiş: dış görünüm 58 (Motor), iç görünüm 52 (Motor − 6), karşı görüş 46 (ayrı çalıştırma) → medyan 52."
+    },
+    {
+     "t": "2026-12-02",
+     "p": 57,
+     "motor": 63.0,
+     "neden": "02.12 akşam: İran Devrim Muhafızları 1 Aralık gecesi iki tankerin daha mayına çarptığını açıkladı (iddia; toplam 5, bağımsız teyit yok); İran donanması doğu boğazda bir tankerde yangın bildirdi. Şubat Brent gün içi ≈96,2 $ (+%1,5; PiQ/Reuters, FinScans, Xinhua, Mehr). Motor σ %40, 29 gün, bariyer + günlük kapanış düzeltmesi, gün içi fiyat → ≈%63; Claude −6 (gün içi fiyat, uzlaşma değil; iddiaların teyitsizliği)."
     }
    ]
   },

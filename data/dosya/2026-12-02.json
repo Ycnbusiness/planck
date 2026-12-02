@@ -1,7 +1,82 @@
 {
  "date": "2 ARALIK 2026",
- "durum": "öğle taraması: 2 madde, editör DÜZELT sonrası düzeltildi; akşam turu kontrol eder",
+ "durum": "akşam turu: 3 madde (S-400 güncellendi, Hürmüz mayın iddiaları + Brent eklendi, Azerbaycan)",
  "items": [
+  {
+   "tag": "Savunma",
+   "title": "ABD Başkanı: Ankara <span style=\"white-space:nowrap\">S-400'ü</span> bırakacak",
+   "text": "ABD Başkanı 1 Aralık'ta Türkiye'nin S-400'lerden vazgeçmeyi kabul ettiğini ve F-35'lerin verileceğini söyledi; Savunma Bakanı Güler bir gün önce Pentagon'da mülkiyetten çıkmaya hazır olduklarını açıklamıştı. Cumhurbaşkanı Erdoğan 2 Aralık'ta açıklamayı olumlu karşıladı ama S-400'lerin akıbetine dair ayrıntı vermedi; resmî karar yok.",
+   "risk": "Türkiye 28 Şubat 2027'ye kadar S-400'lerin devri için resmî karar ya da anlaşma açıklar mı?",
+   "from": null,
+   "to": 25,
+   "deadline": "28.02.2027",
+   "pq": "",
+   "pp": null,
+   "pdo": "Tabanı yok. Düğüm 2019'dan beri hava kuvvetlerinin geleceğini belirliyor. ABD'nin CAATSA yaptırımlarını 28 Şubat'a kadar kaldırmasına %15 · 100'de 15 diyoruz; 100'de 85 durumda kalkmaz. Bireysel olarak yapılacak yok; izlenecek gösterge: Ankara'nın resmî kararı.",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 1.38,
+   "S_not": "iki yeni soru, taban yok → her biri en az 0,69",
+   "K": 2,
+   "onem": 2.76,
+   "turkiye_bagi": 2,
+   "yonlendirme_not": "S×K 2,76 ana akış eşiğini geçiyor; bugün ana akışta Hürmüz Olay ve Cevap var ve olay kırmızı değil → EDITOR m.21 gereği Dosya.",
+   "soru": "pk-2026-12-02-s400-resmi-devir",
+   "pq_soru": "pk-2026-12-02-caatsa-ssb-kalkar",
+   "hikaye": "turkiye-abd-savunma",
+   "ogle": true,
+   "kaynaklar": [
+    "https://www.al-monitor.com/originals/2026/12/trump-says-turkey-agreed-get-rid-russian-s-400-defenses",
+    "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s",
+    "https://www.thenationalnews.com/news/us/2026/12/01/trump-turkey-f-35-russia/",
+    "https://www.airandspaceforces.com/trump-turkey-buy-f-35s-get-rid-of-s-400s/",
+    "https://www.karar.com/guncel-haberler/yeni-kongreye-s-400-mesaji-2087419",
+    "https://www.karar.com/guncel-haberler/erdogandan-trumpin-f-35-aciklamasina-cevap-hayirli-olsun-verecegim-dedi-2087603",
+    "https://www.cnbce.com/haberler/cumhurbaskani-erdogandan-trumpin-f-35-sozlerine-ilk-yanit-h43130",
+    "https://www.habergazetesi.com.tr/turkiye-f-35-alacak-mi-trumpin-aciklamasina-erdogandan-ilk-yanit-s-400ler-ne-olacak"
+   ],
+   "title_duz": "ABD Başkanı: Ankara S-400'ü bırakacak",
+   "aksam_not": "Akşam: Erdoğan'ın 2 Aralık yanıtı eklendi; resmî devir kararı olmadığı için sayı %25'te kaldı (Δ0)."
+  },
+  {
+   "tag": "Enerji",
+   "title": "Hürmüz'de mayın iddiaları sürüyor, Brent 96 doları aştı",
+   "text": "İran Devrim Muhafızları 2 Aralık'ta iki tankerin daha mayına çarptığını açıkladı; böylece iddia edilen vaka sayısı beşe çıktı, bağımsız teyit yok. Şubat vadeli Brent gün içinde %1,5 artışla 96 doların üzerine çıktı.",
+   "risk": "Brent petrol, 31 Aralık 2026'ya kadar herhangi bir günde 100 doların üstünde kapanır mı?",
+   "from": 52,
+   "to": 57,
+   "deadline": "31.12.2026",
+   "pq": "İstanbul'da motorin 31 Ocak 2027'de litre 90 TL'nin altında olur mu?",
+   "pp": 33,
+   "pdo": "Petroldeki her artış pompaya gecikmeli yansır; zam beklentisinde depoyu öne çekmek küçük bir tasarruf sağlayabilir, izlenecek gösterge Brent'in 100 dolar eşiği.",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.2,
+   "S_not": "|logit(0,57) − logit(0,52)| = 0,20",
+   "K": 3,
+   "onem": 0.6,
+   "turkiye_bagi": 2,
+   "onem_eski": "|Δ 0| (enerji sabah 72→73 işlendi) — v2: S 0,20 × K 3 = 0,60 → Dosya bandı",
+   "hikaye": "abd-iran-savasi",
+   "soru": "pk-2026-11-18-brent-100-dokunma",
+   "pq_soru": "pb-2026-11-11-motorin-90",
+   "aksam": true,
+   "kaynaklar": [
+    "https://english.news.cn/20261202/ac2f1eb1562e4bf0a0d85e8e0c4cb242/c.html",
+    "https://en.mehrnews.com/news/249854/Two-oil-tankers-catch-fire-after-hitting-mines-in-Hormuz",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-two-oil-tankers-ablaze-after-hitting-naval-mines-hormuz",
+    "https://piqmarkets.com/story/iran-says-two-more-tankers-struck-hormuz-mines-brent-at-96-20",
+    "https://finscans.com/news/2026/12/02/brent-crude-hits-96-as-iran-reports-new-tanker-mine-strikes"
+   ]
+  },
   {
    "tag": "Kafkasya",
    "title": "ABD, Azerbaycan'a 907. Madde kısıtlamalarını başkanlık kararıyla askıya aldı",
@@ -32,42 +107,6 @@
    ],
    "deadline": "28.02.2027",
    "soru": "pk-2026-12-02-azerbaycan-fms"
-  },
-  {
-   "tag": "Savunma",
-   "title": "ABD Başkanı: Ankara <span style=\"white-space:nowrap\">S-400'ü</span> bırakacak",
-   "text": "ABD Başkanı 1 Aralık'ta Türkiye'nin S-400'lerden vazgeçmeyi kabul ettiğini ve F-35'lerin verileceğini söyledi. Savunma Bakanı Güler bir gün önce Pentagon'da S-400 mülkiyetinden çıkmaya hazır olduklarını açıklamıştı. ABD Savunma Bakanı, taşınmayı önce Dışişleriyle birlikte doğrulamaları gerektiğini ekledi; Ankara'dan resmî karar yok.",
-   "risk": "Türkiye 28 Şubat 2027'ye kadar S-400'lerin devri için resmî karar ya da anlaşma açıklar mı?",
-   "from": null,
-   "to": 25,
-   "deadline": "28.02.2027",
-   "pq": "",
-   "pp": null,
-   "pdo": "Tabanı yok. Düğüm 2019'dan beri hava kuvvetlerinin geleceğini belirliyor. ABD'nin CAATSA yaptırımlarını 28 Şubat'a kadar kaldırmasına %15 · 100'de 15 diyoruz; 100'de 85 durumda kalkmaz. Bireysel olarak yapılacak yok; izlenecek gösterge: Ankara'nın resmî kararı.",
-   "haber_kapisi": {
-    "olcek": 1,
-    "yenilik": 2,
-    "acik_uc": 2,
-    "puan": 5
-   },
-   "S": 1.38,
-   "S_not": "iki yeni soru, taban yok → her biri en az 0,69",
-   "K": 2,
-   "onem": 2.76,
-   "turkiye_bagi": 2,
-   "yonlendirme_not": "S×K 2,76 ana akış eşiğini geçiyor; bugün ana akışta Hürmüz Olay ve Cevap var ve olay kırmızı değil → EDITOR m.21 gereği Dosya.",
-   "soru": "pk-2026-12-02-s400-resmi-devir",
-   "pq_soru": "pk-2026-12-02-caatsa-ssb-kalkar",
-   "hikaye": "turkiye-abd-savunma",
-   "ogle": true,
-   "kaynaklar": [
-    "https://www.al-monitor.com/originals/2026/12/trump-says-turkey-agreed-get-rid-russian-s-400-defenses",
-    "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s",
-    "https://www.thenationalnews.com/news/us/2026/12/01/trump-turkey-f-35-russia/",
-    "https://www.airandspaceforces.com/trump-turkey-buy-f-35s-get-rid-of-s-400s/",
-    "https://www.karar.com/guncel-haberler/yeni-kongreye-s-400-mesaji-2087419"
-   ],
-   "title_duz": "ABD Başkanı: Ankara S-400'ü bırakacak"
   }
  ],
  "disarida": [
@@ -78,8 +117,17 @@
   {
    "olay": "İsrail'de Eisenkot, Bennett'in partisiyle koalisyon anlaşması imzaladı; hükümet kurma süresi 6 Aralık (ABC/Reuters, HuffPost, Washington Post).",
    "neden": "Hükümet henüz kurulmadı; siyasetçinin görevi olasılık konusu yapılamaz. Hükümet Knesset'te onaylanırsa Dosya adayı."
+  },
+  {
+   "olay": "BAE 2 Aralık'ta Sudan Dörtlüsü'nden (ABD, Suudi Arabistan, Mısır) derhâl çekildiğini, rolünü insani yardımla sınırlayacağını açıkladı (Al Jazeera, The National, Al Arabiya, Reuters/CNBC Africa).",
+   "neden": "Türkiye bağı 0; çatışma riskinde Δ 0 → küresel önem 0 < 2 (görev kuralı). Haber kapısı 5; Sudan hikâyesi açılırsa izlenecek."
+  },
+  {
+   "olay": "WSJ: Rus mühendislerin İran'a kıtalararası füze motoru teknolojisinde yardım ettiği iddiası.",
+   "neden": "Tek kaynak; ikinci bağımsız kaynak bulunamadı."
   }
  ],
- "question": "Sizce Ankara S-400 için resmî bir karar açıklar mı?",
- "editor": "YAYINLA (3. bakış, öğle 02.12): 1. tur DÜZELT (%null görseli, Azerbaycan sorusu, 907 ifadesi, kaynaklar), 2. tur DÜZELT (03.png taşma); hepsi giderildi."
+ "question": "Sizce Brent yıl bitmeden 100 doları görür mü?",
+ "editor": "YAYINLA (3. bakış, öğle 02.12): 1. tur DÜZELT (%null görseli, Azerbaycan sorusu, 907 ifadesi, kaynaklar), 2. tur DÜZELT (03.png taşma); hepsi giderildi.",
+ "lede": "Erdoğan F-35 açıklamasını olumlu karşıladı ama S-400 için karar yok; Hürmüz'de mayın iddiaları Brent'i 96 dolara taşıdı; ABD Azerbaycan'a kapıyı araladı."
 }
