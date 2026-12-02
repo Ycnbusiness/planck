@@ -1,0 +1,93 @@
+{
+ "date": "2 ARALIK 2026",
+ "tag": "Hürmüz",
+ "haber": {
+  "title": "ABD anlaşma aramıyor, Hürmüz kapalı kalıyor",
+  "text": "ABD Başkanı 1 Aralık'ta İran'la bir anlaşma aramadıklarını, deniz ablukasını gerektiği kadar sürdüreceklerini söyledi. Aynı gün İran Meclis Başkanı, ABD ablukası kalkmadan Hürmüz Boğazı'nın açılmayacağını yineledi. Brent petrolün Şubat vadesi günü yaklaşık yüzde 5 yükselişle 94,79 dolardan kapattı.",
+  "kaynak": "CBS NEWS, GRAY MEDIA (WSAZ), ISRAEL NATIONAL NEWS, TASNIM; REUTERS (EURONEXT), TRADING ECONOMICS"
+ },
+ "neden": {
+  "text": "İki taraf da geri adımı önce karşı taraftan bekliyor. Petrol fiyatındaki yükselişi, ABD'nin açıklamasına ek olarak Devrim Muhafızları'nın, Hürmüz çıkışında üç tankerin mayına çarptığı yönündeki iddiası da besledi; bu iddia bağımsız olarak doğrulanmadı.",
+  "taraflar": [
+   [
+    "ABD",
+    "Anlaşma aramadığını, ablukayı gerektiği kadar süreceğini ve Kongre ek savaş bütçesi vermese de sorun olmayacağını söyledi."
+   ],
+   [
+    "İran",
+    "Meclis Başkanı, boğazın abluka kalkmadan açılmayacağını söyledi. Devrim Muhafızları üç tankerin mayına çarptığını açıkladı; gemi adı vermedi."
+   ],
+   [
+    "Katar",
+    "ABD–İran görüşmelerini yeniden başlatma çabasının sürdüğünü açıkladı."
+   ],
+   [
+    "Bağımsız teyit",
+    "Mayın iddialarını UKMTO ya da ABD ordusu henüz doğrulamadı. ABD ordusu 29 Kasım'da mayın döşemeye hazırlanan bir İran insansız teknesini, mayın döşenmeden imha ettiğini açıklamıştı."
+   ]
+  ]
+ },
+ "senaryolar": {
+  "baslik": "Ocak sonuna kadar petrol nereye gider: üç yol",
+  "dallar": [
+   {
+    "ad": "Uzayan bekleyiş",
+    "p": 50,
+    "kosul": "Abluka ve kapalı boğaz sürer; saldırılar ara ara devam eder, ama Körfez ihracatı alternatif rotalardan artmaya devam eder.",
+    "olursa": "Brent 90–105 dolar arasında dalgalanır, 100'ü kısa süre aşabilir; Türkiye'de Ocak ÖTV adımıyla motorin 90 TL civarında kalır.",
+    "emsal": "Ekim–Kasım 2026: boğaz kapalıyken Brent Kasım'ı yaklaşık yüzde 19 düşüşle kapattı.",
+    "iz": "UKMTO uyarıları ve Körfez'den günlük ihracat."
+   },
+   {
+    "ad": "Tırmanma",
+    "p": 40,
+    "kosul": "Mayın ya da saldırılar doğrulanır, alternatif rotalardaki sevkiyat aksar ya da Suudi tesislerine saldırılar artar.",
+    "olursa": "Brent 100 doları aşar; akaryakıt ve navlun maliyeti yükselir.",
+    "emsal": "Nisan 2026: boğazın kapanmasıyla petrol fiyatları sert yükseldi.",
+    "iz": "CENTCOM ya da UKMTO'dan mayın teyidi; Suudi koalisyonunun saldırı açıklamaları."
+   },
+   {
+    "ad": "Arabuluculukla ateşkes",
+    "p": 10,
+    "kosul": "Katar ya da Umman kanalında ABD ve İran ateşkese varır; abluka gevşer.",
+    "olursa": "Boğaz kademeli açılır, savaş primi hızla söner.",
+    "emsal": "Nisan 2026: ateşkes ilan edildi, ama boğaz kalıcı olarak açılmadı.",
+    "iz": "Katar ve Umman açıklamaları; ABD'nin abluka kararı."
+   }
+  ]
+ },
+ "uzman": {
+  "baslik": "Bu açıklamaları iki uzman nasıl okur?",
+  "mercekler": [
+   {
+    "kim": "Enerji ekonomisti",
+    "bakar": "Hürmüz'den geçemeyen petrolün ne kadarının boru hatları ve alternatif limanlardan çıkabildiğine.",
+    "bekler": "Kasım'daki düşüşün arz fazlası beklentisinden geldiğini, bu yüzden yeni bir fiziksel kesinti doğrulanmadıkça fiyat sıçramalarının kısa ömürlü olacağını düşünür.",
+    "izler": "Körfez ihracat verisi ve 2027 için arz fazlası tahminleri."
+   },
+   {
+    "kim": "Uluslararası ilişkiler uzmanı",
+    "bakar": "Tarafların bekleme maliyetine: abluka İran ekonomisini, yüksek petrol ise ABD'yi ne kadar zorluyor?",
+    "bekler": "Her iki tarafın da bedeli karşı tarafın daha önce ödeyeceğini varsaydığını, bu yüzden kısa vadede ateşkes yerine yıpratma döneminin süreceğini düşünür.",
+    "izler": "Katar ve Umman arabuluculuk turları; ABD Kongresi'nin savaş bütçesi kararı."
+   }
+  ],
+  "ayrisma": "Ekonomist fiyatın fiziksel arza, siyaset uzmanı tarafların bekleme gücüne bağlı olduğunu söyler. Brent sorusunda ekonomistin bakışı, ateşkes sorusunda siyaset uzmanının bakışı belirleyici."
+ },
+ "olasilik": {
+  "q": "Brent petrol 31 Aralık 2026'ya kadar herhangi bir günde 100 doların üstünde kapanır mı?",
+  "motor": 58,
+  "ayar": -6,
+  "ayar_neden": "Motor: 1 Aralık kapanışı 94,79 dolar, eşik yüzde 5,5 yukarıda, 29 gün; üç oynaklık varsayımıyla %55, %58, %61. Claude −6: Kasım'daki keskin düşüş ve arz fazlası beklentisi; mayın iddiaları doğrulanmadı.",
+  "p": 52,
+  "frekans": "Üç ayrı hesap: piyasa oynaklığına dayalı dış görünüm %58, bu olaya özgü iç görünüm %52, karşı görüş %46; yayınlanan medyan. Önceki sayımız %35'ti. 100'de 48 durumda Brent yıl sonuna kadar 100 doları görmez.",
+  "aralik": "%46 · %52 · %58"
+ },
+ "karne": {
+  "konu": "Motorin konusunda 3 kapanış: 30 Kasım'a kadar 95 TL'nin altına inmesine %85 demiştik, oldu; Aralık'ta 95 ve 100 lirayı aşmasına %5 ve %3 demiştik, ikisi de olmadı.",
+  "genel": "Toplam 9 kapanış; az örnek. 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "UKMTO uyarıları, Brent'in günlük kapanışı, Katar ve Umman açıklamaları. Peki Biz? İstanbul'da motorinin 31 Ocak 2027'de 90 TL'nin altında olmasına %33 diyoruz (önce %38).",
+  "eylem": "Yakıt ve navlun giderini bütçesine yazanlar Ocak ÖTV adımını ve Brent'i birlikte hesaba katabilir; bireysel yatırım önerisi değildir."
+ },
+ "question": "Sizce beklemenin bedelini önce hangi taraf öder?"
+}

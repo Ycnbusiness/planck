@@ -1,0 +1,189 @@
+{
+ "date": "2026-12-02",
+ "scan_window": "2026-12-01 sabah → 2026-12-02 sabah TSİ",
+ "yontem": "Yöntem v2.2 (TARAMA.md), olaycevap2 + senaryo + uzman sayfası. Görev metnindeki eski önem formülü 'onem_eski' alanında.",
+ "hakem": {
+  "vadesi_gelen": [],
+  "not": "Bugün vadesi gelen soru yok. 3 Aralık: pk-2026-11-18-tufe-kasim-30 (TÜİK Kasım TÜFE) — yarınki tarama kapatır."
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 1,
+  "yesil": 4,
+  "not": "Ana akış: ABD'nin İran'la anlaşma aramadığını açıklaması + Brent ≈%5 yükseliş (S 1,63 × K 3 = 4,9). Editör 2. turda YAYINLA. Dosya adayı: ABD–Azerbaycan stratejik şartı. Buffett ölümü ve İsrail koalisyonu Dosya dışı (gerekçe dosya JSON'unda). enerji 72→73."
+ },
+ "events": [
+  {
+   "id": "hurmuz-anlasma-yok-brent",
+   "class": "SARI",
+   "risk": "enerji",
+   "delta": 1,
+   "from": 72,
+   "to": 73,
+   "sorular": {
+    "pk-2026-11-18-brent-100-dokunma": [
+     35,
+     52
+    ],
+    "pb-2026-11-11-motorin-90": [
+     38,
+     33
+    ],
+    "pk-2026-11-18-abd-iran-ateskes": [
+     15,
+     12
+    ],
+    "on-catisma-abd-iran-anlasma": [
+     24,
+     20
+    ],
+    "pk-2026-11-18-hurmuz-acilis": [
+     18,
+     15
+    ],
+    "pk-2026-11-18-brent-90-yilsonu": [
+     35,
+     35
+    ]
+   },
+   "lr": "Brent: kesin girdi (Motor yeniden hesabı); diğerleri LR 0,8",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 1.63,
+   "S_not": "0,70 (Brent-100) + 0,26 + 0,24 + 0,22 + 0,22",
+   "K": 3,
+   "onem": 4.9,
+   "turkiye_bagi": 2,
+   "onem_eski": "|Δ 1| × TR 2 × etki 3 = 6 (görev metni formülü: Story bandı; v2'de ana akış)",
+   "uc_hesap": [
+    46,
+    52,
+    58
+   ],
+   "event": "ABD Başkanı 1 Aralık'ta İran'la anlaşma aramadıklarını, ablukayı gerektiği kadar süreceklerini söyledi; İran Meclis Başkanı Hürmüz'ün abluka kalkmadan açılmayacağını yineledi; IRGC üç tankerin mayına çarptığını iddia etti (doğrulanmadı). Brent Şubat vadesi %4,8 yükselişle 94,79 $.",
+   "rationale": "S×K ≥1,4 → ana akış. Türkiye bağı 2 (akaryakıt): Peki Biz? motorin sorusu kartta ve Reel'de.",
+   "sources": [
+    "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+    "https://www.wsaz.com/2026/12/01/trump-says-he-is-willing-wait-out-iran-war-not-seeking-agreement/",
+    "https://www.israelnationalnews.com/news/437610",
+    "https://www.thestatesman.com/world/us-no-longer-seeking-agreement-with-iran-says-donald-trump-1503669599.html",
+    "https://live.euronext.com/en/financial-news/oil-rises-nearly-5-demand-rebounds-middle-east-supply-disrupted",
+    "https://gvwire.com/2026/12/01/oil-prices-rise-nearly-5-as-demand-rebounds-middle-east-supply-disrupted/",
+    "https://thecircuitry.to/article/brent-settles-at-9479-and-wti-at-8641-as-oil-jumps-nearly-5-mx57s6w6",
+    "https://tradingeconomics.com/commodity/brent-crude-oil",
+    "https://www.insurancejournal.com/news/international/2026/12/01/894064.htm"
+   ],
+   "yonlendirme": "Olay ve Cevap 11:00 + Reel 13:00 (posts/2026-12-02-hurmuz-anlasma-yok)",
+   "hikaye": "abd-iran-savasi"
+  },
+  {
+   "id": "abd-azerbaycan-907",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "from": 91,
+   "to": 91,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "onem_eski": "0",
+   "event": "ABD ile Azerbaycan 1 Aralık'ta Kapsamlı Stratejik Ortaklık Şartı imzaladı; 907. Madde kısıtlamaları başkanlık kararıyla kalıcı olarak kaldırıldı.",
+   "rationale": "Haber kapısı 4; soru açılamadı (Türkiye–Ermenistan sınırı güncel durumu doğrulanamadı) → Dosya adayı.",
+   "sources": [
+    "https://sundayguardianlive.com/world/azerbaijan-leader-meets-trump-at-white-house-to-sign-strategic-pact-and-end-decades-old-us-aid-restrictions-330515/",
+    "https://particle.news/story/trump-signs-strategic-charter-with-azerbaijan-and-ends-longstanding-u-s-aid-curbs",
+    "https://unbiasedheadlines.com/article/trump-signs-determination-ending-section-907-restrictions-on-azerbaijan-inks"
+   ],
+   "yonlendirme": "Günün Dosyası (aday)",
+   "hikaye": "kafkasya-abd"
+  },
+  {
+   "id": "buffett-olum",
+   "class": "YEŞİL",
+   "risk": null,
+   "delta": 0,
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Warren Buffett 1 Aralık'ta 96 yaşında Omaha'da öldü (Berkshire açıklaması). CEO Greg Abel 1 Ocak 2026'dan beri görevde; başkan Howard Buffett. Hisselerinin büyük bölümü çocuklarının yönettiği vakıflara gidecek.",
+   "rationale": "Risk listesine değmiyor; Türkiye bağı 0 ve Türkiye'ye yakın sorulabilir etki yok → görev kuralı gereği Dosya'ya alınmadı. Kurum sorusu (temettü/geri alım) açılış bandı %15'in altında kalacağı için açılmadı.",
+   "sources": [
+    "https://www.cbc.ca/news/world/warren-buffet-dead-9.7444093",
+    "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
+    "https://www.upi.com/Top_News/US/2026/12/01/investor-warren-buffett-dies-at-96/5431796169266",
+    "https://www.hngn.com/articles/274017/20261201/warren-buffett-oracle-omaha-dies-96.htm"
+   ],
+   "yonlendirme": "Yok (sicil dışı kayıt)",
+   "hikaye": "berkshire-buffett"
+  },
+  {
+   "id": "kim-xi-zirve-ilk-gun",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "from": 91,
+   "to": 91,
+   "sorular": {
+    "pk-2026-12-01-kore-fuze-aralik": [
+     55,
+     55
+    ],
+    "pk-2026-12-01-trump-kim-gorusme": [
+     18,
+     18
+    ]
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Xi–Kim zirvesinin ilk günü: ilişkileri derinleştirme vurgusu; nükleer silahsızlanma ve ABD diyaloğu anılmadı.",
+   "rationale": "Dünkü gönderinin 1. senaryosunu destekliyor; sayı oynatmadı. Ortak açıklama ve 3 Aralık dönüşü izleniyor.",
+   "sources": [
+    "https://news.sbs.co.kr/english/article.do?news_id=N1008873120",
+    "https://andmagazine.substack.com/p/morning-brief-1-december-2026"
+   ],
+   "yonlendirme": "Zayıf sinyal",
+   "hikaye": "kore-yarimadasi"
+  },
+  {
+   "id": "israil-eisenkot-koalisyon",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "turkiye_bagi": 1,
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "event": "Eisenkot, Bennett'in partisiyle koalisyon anlaşması imzaladı; hâlâ çoğunluğun altında; süre 6 Aralık (ABC/Reuters).",
+   "rationale": "Hükümet kurulmadı; siyasetçinin görevi olasılık konusu yapılamaz. Knesset onayı gelirse Dosya adayı.",
+   "sources": [
+    "https://www.abc.net.au/news/2026-12-01/israeli-coalition-deal-eisenkot/107449526",
+    "https://www.washingtonpost.com/world/2026/12/01/israeli-opposition-parties-near-final-agreement-coalition-oust-netanyahu/",
+    "https://www.huffpost.com/entry/israels-gadi-eisenkot-closer-ousting-netanyahu-after-striking-coalition-deals_n_6b0eef6be4b075a289b585c0"
+   ],
+   "yonlendirme": "İzleme",
+   "hikaye": null
+  }
+ ],
+ "taranan_sessiz": "Tayvan, siber, YZ-istihdam, Avrupa (İspanya sonrası yeni gelişme yok), gıda: son 24 saatte iki kaynakla yeni olay bulunmadı. RSA-2048 kırıldı söylentisi: doğrulanmamış, kullanılmadı."
+}

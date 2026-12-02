@@ -37,6 +37,9 @@ ABD ile İran arasındaki savaş Nisan 2026 ateşkesine rağmen düşük yoğunl
 | 2026-11-28 | İran Deniz K.K. | el konan iki tankerin geri alındığını iddia etti; ABD yalanladı | gerilim ↑ (iddia) | bedelsiz | zayıf | Diyalog/AA (öğle) |
 | 2026-11-29/30 | İran (Arakçi; IRGC) | İki günlük Hürmüz açılış önerisinin masada olduğu, ABD'yle yeni gelişme olmadığı; IRGC üçüncü tankerin mayına çarptığını iddia etti (bağımsız teyit yok) | 0 | düşük | düşük | Al Jazeera (IRNA), House of Saud |
 | 2026-11-28/30 | UKMTO | Hürmüz çıkışında Limah (Umman) açığında bir tanker ve Dibba açığında bir römorkör 'kimliği belirsiz mermi' ile vuruldu; yaralı yok; güvenlik şirketleri tankeri Suudi bayraklı VLCC Dorra olarak adlandırdı (resmî teyit yok); Brent yine de Kasım'ı ≈%19 düşüşle kapattı | tırmanma | bedelli (saldırı) | zayıf | UKMTO 226-26/227-26 (Defcon Alerts, House of Saud), Gulf News (CENTCOM) |
+| 2026-12-01 | ABD Başkanı | İran'la anlaşma aramadığını, deniz ablukasını gerektiği kadar süreceğini ve savaşı beklemeye hazır olduğunu söyledi | ateşkes ↓ | bedelsiz (söz; ama abluka fiilen sürüyor) | orta | CBS News, WSAZ/Gray, Israel National News |
+| 2026-12-01 | İran Meclis Başkanı Galibaf | Hürmüz'ün ABD ablukası kalkmadan açılmayacağını yineledi | Hürmüz açılışı ↓ | bedelsiz (tekrar) | zayıf | Tasnim (CBS aktarımı) |
+| 2026-12-01 | IRGC Donanması | Musandam açıklarında üç tankerin mayına çarptığını iddia etti; gemi adı yok, bağımsız teyit yok | Hürmüz riski ↑ (iddia) | doğrulanmamış | zayıf | Reuters (Insurance Journal), CBS |
 
 ## Denge
 Olumsuz sinyaller ağır basıyor: iki taraf da sahada bedelli adımlar atıyor (saldırılar), olumlu sinyaller yalnız sözlü (10 Kasım 'savaş bitti' beyanı). Ateşkes sorusu 18→15'e indi; bu yön Ocak'a kadar değişmez görünüyor, ta ki arabulucudan tarih gelene kadar.
