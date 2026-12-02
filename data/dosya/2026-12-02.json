@@ -1,34 +1,85 @@
 {
  "date": "2 ARALIK 2026",
- "durum": "sabah taraması: 1 aday madde; akşam turu tamamlar ve kartı üretir",
+ "durum": "öğle taraması: 2 madde, editör DÜZELT sonrası düzeltildi; akşam turu kontrol eder",
  "items": [
   {
    "tag": "Kafkasya",
-   "title": "ABD, Azerbaycan'a 34 yıllık yardım kısıtlamasını kaldırdı",
-   "text": "ABD Başkanı ve Azerbaycan Cumhurbaşkanı Aliyev 1 Aralık'ta Beyaz Saray'da savunma, siyaset ve ekonomiyi kapsayan bir stratejik ortaklık şartı imzaladı. Başkanlık kararıyla 1992'deki 907. Madde kısıtlamaları kalıcı olarak kaldırıldı; yıllık muafiyet dönemi bitti.",
-   "risk": "",
+   "title": "ABD, Azerbaycan'a 907. Madde kısıtlamalarını başkanlık kararıyla askıya aldı",
+   "text": "ABD Başkanı ve Azerbaycan Cumhurbaşkanı Aliyev 1 Aralık'ta Beyaz Saray'da, Şubat'taki şartı bir üst düzeye taşıyan Kapsamlı Stratejik Ortaklık Şartı'nı imzaladı. Başkanlık kararıyla 1992 tarihli 907. Madde için yıllık muafiyet dönemi bitti; yasanın kendisini kaldırmak Kongre'nin elinde.",
+   "risk": "ABD 28 Şubat 2027'ye kadar Azerbaycan'a büyük bir silah satışını Kongre'ye resmen bildirir mi?",
    "from": null,
-   "to": null,
+   "to": 18,
    "pq": "",
    "pp": null,
-   "pdo": "Türkiye'nin komşusu ve müttefiki Azerbaycan, ABD'yle çok yıllık savunma programı yapabilecek. Ermenistan üzerinden Nahçıvan'a uzanan ABD destekli TRIPP güzergâhı da bu çerçevenin parçası. İzlenecek gösterge: TRIPP'te ana inşaatın başlaması ve Türkiye–Ermenistan sınır kapısı.",
-   "haber_kapisi": {"olcek": 1, "yenilik": 2, "acik_uc": 1, "puan": 4},
-   "S": 0,
+   "pdo": "Tabanı yok. Türkiye'nin müttefiki Azerbaycan ABD'yle çok yıllık savunma programına kapı araladı; 100'de 82 durumda bu tarihe kadar bildirim olmaz. Bireysel olarak yapılacak yok; izlenecek gösterge: DSCA bildirimi ve TRIPP'te ana inşaatın başlaması.",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0.69,
    "K": 2,
-   "onem": 0,
+   "onem": 1.38,
    "turkiye_bagi": 1,
-   "onem_eski": "|Δ 0| × TR 1 × etki 2 = 0",
-   "not": "Soru açılamadı: Türkiye–Ermenistan sınır kapısı için güncel durum (açılış tarihi) bu taramada iki kaynakla doğrulanamadı. Akşam turu soru açarsa pq/pp doldurulur; açılamazsa madde 'Neden önemli' biçiminde çıkar.",
+   "onem_eski": "yeni soru, taban yok → S 0,69 × K 2 = 1,38 (Dosya bandı)",
+   "not": "Editör DÜZELT (öğle) sonrası soru açıldı; kaynak derleyicileri yerine Euronews ve Aliyev'in resmî açıklaması.",
    "hikaye": "kafkasya-abd",
    "kaynaklar": [
-    "https://sundayguardianlive.com/world/azerbaijan-leader-meets-trump-at-white-house-to-sign-strategic-pact-and-end-decades-old-us-aid-restrictions-330515/",
-    "https://particle.news/story/trump-signs-strategic-charter-with-azerbaijan-and-ends-longstanding-u-s-aid-curbs",
-    "https://unbiasedheadlines.com/article/trump-signs-determination-ending-section-907-restrictions-on-azerbaijan-inks"
-   ]
+    "https://www.euronews.com/2026/12/01/trump-and-aliyev-sign-strategic-charter-as-us-ends-34-year-restrictions-on-azerbaijan",
+    "https://qazinform.com/news/trump-aliyev-sign-partnership-pact-with-a-portrait-carpet-on-display-9b4be3",
+    "https://particle.news/story/trump-elevates-us-partnership-with-azerbaijan-and-ends-practical-effect-of-section-907"
+   ],
+   "deadline": "28.02.2027",
+   "soru": "pk-2026-12-02-azerbaycan-fms"
+  },
+  {
+   "tag": "Savunma",
+   "title": "ABD Başkanı: Ankara <span style=\"white-space:nowrap\">S-400'ü</span> bırakacak",
+   "text": "ABD Başkanı 1 Aralık'ta Türkiye'nin S-400'lerden vazgeçmeyi kabul ettiğini ve F-35'lerin verileceğini söyledi. Savunma Bakanı Güler bir gün önce Pentagon'da S-400 mülkiyetinden çıkmaya hazır olduklarını açıklamıştı. ABD Savunma Bakanı, taşınmayı önce Dışişleriyle birlikte doğrulamaları gerektiğini ekledi; Ankara'dan resmî karar yok.",
+   "risk": "Türkiye 28 Şubat 2027'ye kadar S-400'lerin devri için resmî karar ya da anlaşma açıklar mı?",
+   "from": null,
+   "to": 25,
+   "deadline": "28.02.2027",
+   "pq": "",
+   "pp": null,
+   "pdo": "Tabanı yok. Düğüm 2019'dan beri hava kuvvetlerinin geleceğini belirliyor. ABD'nin CAATSA yaptırımlarını 28 Şubat'a kadar kaldırmasına %15 · 100'de 15 diyoruz; 100'de 85 durumda kalkmaz. Bireysel olarak yapılacak yok; izlenecek gösterge: Ankara'nın resmî kararı.",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 1.38,
+   "S_not": "iki yeni soru, taban yok → her biri en az 0,69",
+   "K": 2,
+   "onem": 2.76,
+   "turkiye_bagi": 2,
+   "yonlendirme_not": "S×K 2,76 ana akış eşiğini geçiyor; bugün ana akışta Hürmüz Olay ve Cevap var ve olay kırmızı değil → EDITOR m.21 gereği Dosya.",
+   "soru": "pk-2026-12-02-s400-resmi-devir",
+   "pq_soru": "pk-2026-12-02-caatsa-ssb-kalkar",
+   "hikaye": "turkiye-abd-savunma",
+   "ogle": true,
+   "kaynaklar": [
+    "https://www.al-monitor.com/originals/2026/12/trump-says-turkey-agreed-get-rid-russian-s-400-defenses",
+    "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s",
+    "https://www.thenationalnews.com/news/us/2026/12/01/trump-turkey-f-35-russia/",
+    "https://www.airandspaceforces.com/trump-turkey-buy-f-35s-get-rid-of-s-400s/",
+    "https://www.karar.com/guncel-haberler/yeni-kongreye-s-400-mesaji-2087419"
+   ],
+   "title_duz": "ABD Başkanı: Ankara S-400'ü bırakacak"
   }
  ],
  "disarida": [
-  {"olay": "Warren Buffett 1 Aralık'ta 96 yaşında öldü (Berkshire açıklaması; CBC, NPR, UPI, Fox Business).", "neden": "Haber kapısı 4, ama Türkiye bağı 0 ve Türkiye'ye yakın, sorulabilir bir etki yok; görev kuralı gereği Dosya'ya alınmadı. Akşam turu küresel okur için 'Neden önemli' maddesi olarak değerlendirebilir."},
-  {"olay": "İsrail'de Eisenkot, Bennett'in partisiyle koalisyon anlaşması imzaladı; hükümet kurma süresi 6 Aralık (ABC/Reuters, HuffPost, Washington Post).", "neden": "Hükümet henüz kurulmadı; siyasetçinin görevi olasılık konusu yapılamaz. Hükümet Knesset'te onaylanırsa Dosya adayı."}
- ]
+  {
+   "olay": "Warren Buffett 1 Aralık'ta 96 yaşında öldü (Berkshire açıklaması; CBC, NPR, UPI, Fox Business).",
+   "neden": "Haber kapısı 4, ama Türkiye bağı 0 ve Türkiye'ye yakın, sorulabilir bir etki yok; görev kuralı gereği Dosya'ya alınmadı. Akşam turu küresel okur için 'Neden önemli' maddesi olarak değerlendirebilir."
+  },
+  {
+   "olay": "İsrail'de Eisenkot, Bennett'in partisiyle koalisyon anlaşması imzaladı; hükümet kurma süresi 6 Aralık (ABC/Reuters, HuffPost, Washington Post).",
+   "neden": "Hükümet henüz kurulmadı; siyasetçinin görevi olasılık konusu yapılamaz. Hükümet Knesset'te onaylanırsa Dosya adayı."
+  }
+ ],
+ "question": "Sizce Ankara S-400 için resmî bir karar açıklar mı?",
+ "editor": "YAYINLA (3. bakış, öğle 02.12): 1. tur DÜZELT (%null görseli, Azerbaycan sorusu, 907 ifadesi, kaynaklar), 2. tur DÜZELT (03.png taşma); hepsi giderildi."
 }

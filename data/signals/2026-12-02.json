@@ -183,7 +183,116 @@
    ],
    "yonlendirme": "İzleme",
    "hikaye": null
+  },
+  {
+   "id": "turkiye-s400-f35",
+   "ogle": true,
+   "class": "SARI",
+   "risk": "catisma",
+   "delta": 0,
+   "from": 89,
+   "to": 89,
+   "sorular": {
+    "pk-2026-12-02-s400-resmi-devir": [
+     null,
+     25
+    ],
+    "pk-2026-12-02-caatsa-ssb-kalkar": [
+     null,
+     15
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 1.38,
+   "S_not": "iki yeni soru, taban yok → her biri en az 0,69",
+   "K": 2,
+   "onem": 2.76,
+   "turkiye_bagi": 2,
+   "event": "ABD Başkanı 1 Aralık'ta Oval Ofis'te Türkiye'nin S-400'lerden vazgeçmeyi kabul ettiğini ve F-35'lerin verileceğini söyledi; ABD Savunma Bakanı taşınmanın Dışişleriyle birlikte doğrulanması gerektiğini ekledi. Savunma Bakanı Güler 30 Kasım'da Pentagon'da S-400 mülkiyetinden çıkmaya hazır olduklarını, 100 F-35 hedeflediklerini söyledi. 2 Aralık öğle itibarıyla Ankara'dan ve Moskova'dan resmî açıklama yok.",
+   "rationale": "Sabah taraması (1 Aralık ~22:00 TSİ açıklaması) bu olayı kaçırmıştı. Haber kapısı 5; sicilde soru yoktu → iki süreç sorusu açıldı. S×K 2,76 ana akış eşiğini geçiyor, ama bugün Hürmüz Olay ve Cevap'ı var ve olay kırmızı değil (EDITOR m.21) → Günün Dosyası. Kırmızı çizgi yok: sorular kişi değil kurum/süreç sorusu.",
+   "sources": [
+    "https://www.al-monitor.com/originals/2026/12/trump-says-turkey-agreed-get-rid-russian-s-400-defenses",
+    "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s",
+    "https://www.thenationalnews.com/news/us/2026/12/01/trump-turkey-f-35-russia/",
+    "https://www.airandspaceforces.com/trump-turkey-buy-f-35s-get-rid-of-s-400s/",
+    "https://www.karar.com/guncel-haberler/yeni-kongreye-s-400-mesaji-2087419"
+   ],
+   "yonlendirme": "Günün Dosyası 21:00 (editör YAYINLA, 3. bakış)",
+   "hikaye": "turkiye-abd-savunma"
+  },
+  {
+   "id": "abd-azerbaycan-907-soru",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-02-azerbaycan-fms": [
+     null,
+     18
+    ]
+   },
+   "S": 0.69,
+   "K": 2,
+   "onem": 1.38,
+   "event": "Sabahki ABD–Azerbaycan maddesine editör DÜZELT'i sonrası soru açıldı (DSCA FMS bildirimi, 28.02.2027, %18); 907. Madde ifadesi 'yıllık muafiyet döngüsü bitti, yasa Kongre'de' diye düzeltildi.",
+   "rationale": "Haber kapısı 4 → soru zorunlu (TARAMA v2.2 m.2).",
+   "sources": [
+    "https://www.euronews.com/2026/12/01/trump-and-aliyev-sign-strategic-charter-as-us-ends-34-year-restrictions-on-azerbaijan",
+    "https://qazinform.com/news/trump-aliyev-sign-partnership-pact-with-a-portrait-carpet-on-display-9b4be3"
+   ],
+   "yonlendirme": "Günün Dosyası 21:00",
+   "hikaye": "kafkasya-abd"
+  },
+  {
+   "id": "brent-2aralik-sabah",
+   "ogle": true,
+   "class": "YEŞİL",
+   "S": 0,
+   "K": 3,
+   "onem": 0,
+   "event": "Brent 2 Aralık sabah 95,69 $ (+%0,95); yeni saldırı yok; mayın iddiaları hâlâ bağımsız teyitsiz.",
+   "yonlendirme": "Zayıf sinyal",
+   "sources": [
+    "https://za.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-4605013",
+    "https://www.aa.com.tr/en/economy/oil-prices-jump-nearly-5-as-hormuz-tanker-incidents-fuel-supply-fears/4144445"
+   ]
+  },
+  {
+   "id": "nvidia-kongre-ifade-1aralik",
+   "ogle": true,
+   "class": "YEŞİL",
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "event": "Nvidia CEO'sunun 1 Aralık kapalı ifadesi ve DOJ celbi haberi.",
+   "rationale": "Kişinin hukuki durumu §9 — kırmızı çizgi, olasılık yok; kurum sorusu oynamadı.",
+   "yonlendirme": "Zayıf sinyal (kırmızı çizgi — kişi için olasılık yok)",
+   "sources": [
+    "https://www.aa.com.tr/en/world/morning-briefing-dec-2-2026/4144775",
+    "https://www.thestandard.com.hk/news/article/350195/Morning-Recap-December-2-2026"
+   ]
+  },
+  {
+   "id": "s400-suudi-teklif-iddiasi",
+   "ogle": true,
+   "class": "YEŞİL",
+   "event": "Kathimerini (Karar aktarımı): Türkiye S-400'leri Suudi Arabistan'a önermeye hazırlanıyor iddiası.",
+   "rationale": "Tek kaynak → data/izleme.json (bitiş 16.12).",
+   "yonlendirme": "İzleme",
+   "sources": [
+    "https://www.karar.com/guncel-haberler/yeni-kongreye-s-400-mesaji-2087419"
+   ]
   }
  ],
- "taranan_sessiz": "Tayvan, siber, YZ-istihdam, Avrupa (İspanya sonrası yeni gelişme yok), gıda: son 24 saatte iki kaynakla yeni olay bulunmadı. RSA-2048 kırıldı söylentisi: doğrulanmamış, kullanılmadı."
+ "taranan_sessiz": "Tayvan, siber, YZ-istihdam, Avrupa (İspanya sonrası yeni gelişme yok), gıda: son 24 saatte iki kaynakla yeni olay bulunmadı. RSA-2048 kırıldı söylentisi: doğrulanmamış, kullanılmadı.",
+ "ogle": {
+  "tarama": "2026-12-02 04:00 → 13:30 TSİ",
+  "not": "Öğle taraması: S-400/F-35 (sabahın kaçırdığı 1 Aralık akşam açıklaması) → Dosya; Azerbaycan maddesine soru; Brent ve Nvidia zayıf sinyal; Suudi S-400 iddiası izlemede. Yeni kırmızı yok. 2.12 gündemi (Erdoğan grup toplantısı 12:00, Fidan NATO Dışişleri, Bayraktar LNG Zirvesi) öğleye kadar iki kaynaklı yeni olgu üretmedi; Meksika 6,8 deprem başlığı yalnız manşette görüldü, doğrulanmadı."
+ }
 }

@@ -1,0 +1,31 @@
+# Türkiye–ABD savunma: S-400 ve F-35
+
+Alan: jeopolitik · Açılış: 2026-12-02 · Durum: süren
+
+## Özet (her güncellemede yeniden yazılır, 3–5 cümle)
+Türkiye 2019'da Rus S-400'lerini aldığı için F-35 programından çıkarıldı; Aralık 2020'de SSB'ye CAATSA yaptırımı kondu. 30 Kasım 2026'da Savunma Bakanı Güler Pentagon'da S-400 mülkiyetinden çıkmaya hazır olduklarını söyledi; 1 Aralık'ta ABD Başkanı Türkiye'nin S-400'den vazgeçmeyi kabul ettiğini ve F-35'lerin verileceğini açıkladı. ABD Savunma Bakanı ise önce taşınmanın doğrulanması gerektiğini ekledi. Türk Cumhurbaşkanlığı, Dışişleri ve Rusya'dan 2 Aralık öğlene kadar resmî açıklama yok.
+
+## Aktörler (ekip/GUC-OKUMA.md §1)
+| Aktör | Rolü (karar verir / engeller / etkiler) | Ne kazanır, ne kaybeder | Yön | Güç (1–3) |
+|---|---|---|---|---|
+| Türkiye (Cumhurbaşkanlığı, MSB, SSB) | karar verir (devir) | F-35, CAATSA'nın kalkması, KAAN motoru; bedeli Moskova ile ilişki ve 2,5 milyar $'lık yatırım | ↑ | 3 |
+| ABD Başkanı / Beyaz Saray | karar verir (satış, feragat) | NATO güney kanadını kazanmak, satış geliri | ↑ | 3 |
+| ABD Kongresi (Ocak'tan itibaren muhalefet çoğunluğu) | engeller (sertifika, bildirim) | denetim; İsrail ve Yunanistan kaygıları | ↓ | 2 |
+| Rusya | engeller (son kullanıcı onayı) | ihracat itibarı, Ankara ile ilişki | ↓ | 2 |
+| İsrail | etkiler | bölgesel hava üstünlüğü | ↓ | 1 |
+
+## Rüzgâr kaydı (her yeni haber bir satır; bedelli sinyal ağır)
+| Tarih | Kim | Ne (kendi cümlemizle) | Yön | Bedel | Ağırlık | Kaynak |
+|---|---|---|---|---|---|---|
+| 2026-11-30 | Savunma Bakanı Güler (MSB) | Pentagon'da Hegseth'le görüştü; S-400 mülkiyetinden çıkmaya hazır olduklarını, F-35'e dönüşü (100 uçak hedefi) ve CAATSA'nın kalkmasını istediklerini söyledi | S-400 devri ↑ | yarı bedelli (kamuya açık bakan beyanı) | orta | Karar (02.12), Air & Space Forces |
+| 2026-12-01 | ABD Başkanı | Oval Ofis'te Türkiye'nin S-400'den vazgeçmeyi kabul ettiğini, F-35'leri vereceklerini söyledi | F-35 satışı ↑ | bedelsiz (sözlü) | zayıf | Al Jazeera, The National, TASS |
+| 2026-12-01 | ABD Savunma Bakanı Hegseth | S-400'lerin taşındığını Dışişleriyle birlikte doğrulamaları gerektiğini, F-35 kararının bundan sonra geleceğini söyledi | koşul (hız ↓) | bedelsiz | orta | The National, Air & Space Forces |
+
+## Denge
+Sözlü sinyaller iki başkentte de olumlu ama bedelli adım (resmî devir kararı, üçüncü ülke anlaşması, ABD feragat bildirimi) henüz yok; doğrulama şartı ve Ocak'taki Kongre değişimi hızı düşürüyor. Bu yüzden resmî devir kararı %25, CAATSA'nın kalkması %15 ile açıldı (02.12 öğle).
+
+## Yarışan açıklamalar (2–3 hipotez; hangisi güçleniyor)
+
+## Bağlar (kanıtlı / çelişkili / yapısal)
+
+## Analist notu (en son akşam turu)
