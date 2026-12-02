@@ -1,0 +1,196 @@
+{
+ "tarih": "2026-12-02",
+ "referans_seans": "01.12.2026 Salı kapanışı (02.12 sabahı toplandı; 02.12 seansı henüz yok)",
+ "fiyatlar": {
+  "usdtry_tcmb": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "TCMB gösterge kuru sayfası okunamadı; yalnız piyasa kotasyonu görüldü (gösterge sayılmadı)"
+  },
+  "usdtry_piyasa": {
+   "deger": 50.84,
+   "kaynak": "https://www.bloomberght.com/piyasa-ozeti-1-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3796234",
+   "saat": "01.12.2026 18:29 (+03:00)",
+   "not": "Aposto 50,8289 (18:15)"
+  },
+  "eurtry_piyasa": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "Kaynaklar çelişiyor: BHT metni 55,28, aynı sayfa tablosu 55,4768/55,4854; Aposto 55,3641. Tek değer seçilmedi"
+  },
+  "bist100_kapanis": {
+   "deger": 11140.63,
+   "kaynak": "https://www.cnbce.com/borsa/borsa-gunu-yukselisle-kapadi-1-aralik-2026-h42990",
+   "saat": "01.12.2026 18:14 (+03:00)",
+   "not": "BHT 11.140,63 (18:30) ile aynı; Aposto 11.140,60; günlük %1,79 artış"
+  },
+  "gram_altin_tl": {
+   "deger": 5919.03,
+   "kaynak": "https://www.bloomberght.com/piyasa-ozeti-1-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3796234",
+   "saat": "01.12.2026 18:30 (+03:00)",
+   "not": "Kapalı Çarşı; Aposto 5.928 (kur ve onstan hesaplanmış, ikincil)"
+  },
+  "ons_altin_usd": {
+   "deger": 3617.0,
+   "kaynak": "https://www.bloomberght.com/piyasa-ozeti-1-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3796234",
+   "saat": "01.12.2026 18:30 (+03:00)",
+   "not": "Sayfa içi tutarsızlık: BHT metni 3.617, BHT tablosu 3.664,50/3.665,15; Aposto 3.627,70. Metin değeri alındı"
+  },
+  "brent_usd": {
+   "deger": 94.68,
+   "kaynak": "https://www.bloomberght.com/piyasa-ozeti-1-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3796234",
+   "saat": "01.12.2026 18:30 (+03:00)",
+   "not": "Aposto 94,79"
+  },
+  "bitcoin_usd": {
+   "deger": 60687,
+   "kaynak": "https://www.bloomberght.com/piyasa-ozeti-1-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3796234",
+   "saat": "01.12.2026 18:30 (+03:00)"
+  },
+  "abd_2y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "Bugüne ait kaynaklı değer bulunamadı"
+  },
+  "abd_10y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "Bugüne ait kaynaklı değer bulunamadı (Trading Economics tablosu 02.10.2026 tarihli, eski)"
+  },
+  "tr_2y": {
+   "deger": 37.38,
+   "kaynak": "https://tr.tradingeconomics.com/turkey/2-year-note-yield",
+   "saat": "25.11.2026 (saat yok)",
+   "not": "ESKİ: bir haftalık; sayfa meta metni 2025 değeri gösteriyor, tutarsız"
+  },
+  "tr_10y": {
+   "deger": 33.69,
+   "kaynak": "https://tr.tradingeconomics.com/turkey/2-year-note-yield",
+   "saat": "24.11.2026 (saat yok)",
+   "not": "ESKİ: bir haftalık; yan tablodan"
+  }
+ },
+ "piyasa_fiyatlamasi": {
+  "fed_aralik_2026_9aralik": {
+   "deger": {
+    "artirim_25bp": 98.1,
+    "sabit": 1.9
+   },
+   "kaynak": "https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds",
+   "saat": "güncelleme 30.11.2026 10:00 ET; CME FedWatch'a atfen, 25.11 PCE sonrası",
+   "not": "İkincil aktarım; birincil CME sayfası okunmadı"
+  },
+  "fed_aralik_kalshi": {
+   "deger": {
+    "artirim_25bp": 94,
+    "artirim_ustu_25bp": 6,
+    "sabit": 2,
+    "indirim_25bp": 1,
+    "indirim_ustu_25bp": 1
+   },
+   "kaynak": "https://kalshi.com/economics/fed-rate-odds",
+   "saat": "'Updated today 8:38 PM ET'; tarih sayfada yazmıyor, '8 gün kala' ifadesinden 01.12 akşamı çıkarıldı",
+   "not": "Yüzdeler 100'ü aşıyor (piyasa fiyatları)"
+  },
+  "fed_ocak_2027": {
+   "deger": {
+    "artirim_25bp": 57,
+    "artirim_ustu_25bp": 2,
+    "sabit": 38,
+    "indirim_25bp": 4,
+    "indirim_ustu_25bp": 3
+   },
+   "kaynak": "https://kalshi.com/economics/fed-rate-odds",
+   "saat": "aynı sayfa, 01.12 akşamı (çıkarım)",
+   "not": "Kalshi; CME FedWatch Ocak değeri bulunamadı"
+  },
+  "tcmb_sonraki_ppk": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "10.12.2026 PPK için güncel anket/swap haberi bulunamadı; bulunan CNBC-e ve Halk TV anketleri 11.12.2025 PPK'sına ait (eski)"
+  },
+  "polymarket_kalshi_resesyon": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "Bulunamadı"
+  },
+  "polymarket_kalshi_brent_esik": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "Bulunamadı"
+  }
+ },
+ "oynaklik": {
+  "altin_gvz": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "İma edilen oynaklık bulunamadı; kaynaklı sürekli günlük fiyat serisi yok, 30 günlük gerçekleşen oynaklık hesaplanmadı"
+  },
+  "brent_ovx": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "İma edilen oynaklık bulunamadı; kaynaklı sürekli günlük fiyat serisi yok, 30 günlük gerçekleşen oynaklık hesaplanmadı"
+  },
+  "bist100": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "İma edilen oynaklık bulunamadı; kaynaklı sürekli günlük fiyat serisi yok, 30 günlük gerçekleşen oynaklık hesaplanmadı"
+  },
+  "usdtry": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "İma edilen oynaklık bulunamadı; kaynaklı sürekli günlük fiyat serisi yok, 30 günlük gerçekleşen oynaklık hesaplanmadı"
+  },
+  "vix": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "İma edilen oynaklık bulunamadı; kaynaklı sürekli günlük fiyat serisi yok, 30 günlük gerçekleşen oynaklık hesaplanmadı"
+  }
+ },
+ "diger": {
+  "aposto_abd_endeksleri": {
+   "sp500": 7404.2,
+   "nasdaq": 24800.05,
+   "dow": 50935.33,
+   "dax": 25558.8,
+   "kaynak": "https://aposto.com/piyasalar/kapanis/2026-12-01",
+   "saat": "01.12.2026 18:15 'seans kapandı'",
+   "not": "Aposto verisini Yahoo Finance/TradingView'a atfediyor; ikincil"
+  }
+ },
+ "takvim_7gun": {
+  "saat": "02.12.2026",
+  "kaynaklar": [
+   "QUANT.md §4 sabit takvim",
+   "https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds"
+  ],
+  "olaylar": [
+   {
+    "tarih": "2026-12-03",
+    "olay": "TÜİK Kasım TÜFE 10:00 (sabit takvim; TÜİK'ten doğrulanmadı)"
+   },
+   {
+    "tarih": "2026-12-04",
+    "olay": "ABD Kasım istihdam raporu (doğrulanmadı)"
+   },
+   {
+    "tarih": "2026-12-09",
+    "olay": "Fed FOMC kararı (14:00 ET; toplantı 8–9 Aralık)"
+   }
+  ],
+  "bulunamayan": "ABD TÜFE ve OPEC+ tarihi kaynaklı bulunamadı; TCMB PPK 10.12 7 gün dışında"
+ },
+ "gozlem": "BIST, Brent, bitcoin, gram altın 01.12 kapanışına ait ve kaynaklı. ABD getirileri, oynaklık ölçüleri, TCMB gösterge kuru, EUR/TRY ve PPK beklentisi toplanamadı; ons altın ve EUR/TRY kaynak içi tutarsız."
+}
