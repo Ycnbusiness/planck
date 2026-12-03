@@ -19,6 +19,7 @@ Kuzey Kore lideri Kim Jong Un 30 Kasım'da Çin'e devlet ziyaretine çıktı; 19
 |---|---|---|---|---|---|---|
 | 2026-11-30/12-01 | Kuzey Kore / Çin | Kim, Xi'nin daveti üzerine Çin'e devlet ziyaretine çıktı; 1982'den beri bir Kuzey Kore liderinin ilk devlet ziyareti; tren 1 Aralık sabahı Dandong'dan geçti, iki gün görüşme bekleniyor | yakınlaşma (Pekin–Pyongyang) | bedelli (en üst protokol, önceden duyuru) | orta | KCNA/Xinhua, Bloomberg (Taipei Times), JoongAng Daily, SBS, RFA |
 | 2026-12-01 | Xi Jinping, Kim Jong Un | Pekin'de ilk gün zirvesi; ilişkileri derinleştirme vurgusu, nükleer silahsızlanma ve ABD diyaloğu anılmadı | senaryo 1 (ekonomik yakınlaşma) ↑ | bedelli (devlet ziyareti) | zayıf | SBS, Yonhap/CBS |
+| 2026-12-02 | Çin / Kuzey Kore | Xi ve Kim egemenlik ve güvenliği birlikte savunmada anlaştı (devlet medyası); Kim Tianjin'i gezip dönüyor | ABD diyaloğu ↓ (zayıf) | bedelsiz (söz) | zayıf | AA, Tribune (Reuters), SBS |
 
 ## Denge
 Bedelli sinyaller Pekin–Pyongyang yakınlaşmasını gösteriyor (en üst protokol, önceden duyuru, Haziran'daki karşılıklı ziyaret). ABD tarafındaki sinyaller sözlü (görüşme isteği); Kuzey Kore tarafı görüşmeyi zorunluluk saymıyor. Fırlatma sıklığı 2026 boyunca yüksek; diplomatik takvimin frenleyici etkisi geçmiş örneklerde zayıf kaldı. Füze sorusu %55, Trump–Kim görüşmesi %18.

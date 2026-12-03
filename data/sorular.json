@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "sorular": [
   {
    "id": "risk-catisma",
@@ -1187,7 +1187,7 @@
    ],
    "on_otopsi": "Yanılırsak en olası sebep: ABD'nin Ukrayna'ya yardımı ateşkese bağlaması ve Kiev'in kış altyapı kayıpları altında kabul etmesi.",
    "motor": 15,
-   "p": 12,
+   "p": 10,
    "ilk_p": 18,
    "durum": "acik",
    "sonuc": null,
@@ -1222,6 +1222,12 @@
      "p": 12,
      "motor": 15,
      "neden": "20.11: aynı olay (Polonya'ya düşen Rus füzeleri, Kiev'e büyük saldırı, Putin'in müzakere reddi). LR 0,8. Kaynak: CNN, Guardian/Irish Times, AFP."
+    },
+    {
+     "t": "2026-12-03",
+     "p": 10,
+     "motor": 15,
+     "neden": "03.12: Rusya'nın 2 Aralık'ta Ukrayna geneline saldırısı (en az 17 ölü; Kharkiv otogarı 6 ölü — AP/CTV, Reuters/The Standard); Kiev'de Alman büyükelçiliği önünde İHA patladı; Polonya'nın NATO önerisini Almanya reddetti. Görüşmede yeni adım yok. LR 0,8 (zayıf)."
     }
    ],
    "bagli": "risk-catisma"
@@ -2228,8 +2234,8 @@
     "enerji"
    ],
    "on_otopsi": "Yanılırsak: Hürmüz/ABD–İran tarafında beklenmedik ateşkes ya da tersine arz kesintisi.",
-   "motor": 38.0,
-   "p": 35,
+   "motor": 37.0,
+   "p": 34,
    "ilk_p": 42,
    "durum": "acik",
    "sonuc": null,
@@ -2276,6 +2282,12 @@
      "p": 35,
      "motor": 38.0,
      "neden": "02.12: Brent 94,79 $ (1 Aralık kapanış). Motor σ %50, 29 gün → %38; Claude −3 (yukarı çarpıklık: Hürmüz, ABD'nin anlaşma aramadığı açıklaması). Sayı değişmedi. Motor formülü: P(S_T<90), martingal varsayımı, ln(90/S)+σ²T/2 → %38."
+    },
+    {
+     "t": "2026-12-03",
+     "p": 34,
+     "motor": 37.0,
+     "neden": "03.12 Motor yeniden hesabı: Şubat Brent 2 Aralık uzlaşması 95,33 $ (Reuters/Business Standard, The Circuitry). σ %50, 28 gün, P(S_T<90) martingal → %37; Claude −3 (Hürmüz saldırıları yukarı çarpıklık). 100 sorusuyla tutarlı (56 + 34 < 100)."
     }
    ]
   },
@@ -2355,7 +2367,7 @@
    ],
    "on_otopsi": "Yanılırsak: Şenzen zirvesi sonrası Çin aracılığı hızlandırdıysa.",
    "motor": 20.0,
-   "p": 12,
+   "p": 10,
    "ilk_p": 18,
    "durum": "acik",
    "sonuc": null,
@@ -2378,6 +2390,12 @@
      "p": 12,
      "motor": 20.0,
      "neden": "02.12: ABD Başkanı 1 Aralık'ta İran'la anlaşma aramadığını, ablukayı gerektiği kadar süreceğini söyledi (CBS, WSAZ/Gray, INN); İran Meclis Başkanı Hürmüz'ün abluka kalkmadan açılmayacağını yineledi (Tasnim). Katar arabuluculuğu sürüyor (karşı olgu). LR 0,8."
+    },
+    {
+     "t": "2026-12-03",
+     "p": 10,
+     "motor": 20.0,
+     "neden": "03.12: Hürmüz'de çatışmanın yoğunlaştığına dair NYT haberi (Pentagon itirazıyla) ve IRGC'nin ablukayı bitirme planı açıklaması (Fars/CBS); arabuluculukta yeni adım yok. LR 0,8."
     }
    ],
    "bagli": "on-catisma-abd-iran-anlasma"
@@ -2510,7 +2528,7 @@
    ],
    "on_otopsi": "Yanılırsak: ateşkes sorusunu da birlikte ıskalamışızdır; ya da İran ekonomik baskıyla tek taraflı açılışa gittiyse.",
    "motor": 18,
-   "p": 15,
+   "p": 12,
    "ilk_p": 18,
    "durum": "acik",
    "sonuc": null,
@@ -2527,6 +2545,12 @@
      "p": 15,
      "motor": 18,
      "neden": "02.12: İran Meclis Başkanı Hürmüz'ün ABD ablukası kalkmadan açılmayacağını yineledi (Tasnim/CBS); ABD ablukayı sürdüreceğini açıkladı. Açılış ateşkese bağlı; LR 0,8."
+    },
+    {
+     "t": "2026-12-03",
+     "p": 12,
+     "motor": 18,
+     "neden": "03.12: NYT (adı verilmeyen ABD'li yetkililer) Kasım ortasından beri ABD korumasındaki en az 15 ticari geminin vurulduğunu, çatışmanın yazdan beri en yoğun düzeyde olduğunu yazdı (GV Wire, Gulf News, Raw Story); Pentagon çoğunu yanlış buldu. IRGC 2 Aralık'ta iki tankerin daha mayına çarpıp yandığını açıkladı (Reuters/Business Standard, AA; teyitsiz). Tırmanma eğilimini doğrulayan zayıf kanıt, LR 0,8."
     }
    ],
    "bagli": "pk-2026-11-18-abd-iran-ateskes"
@@ -2640,8 +2664,8 @@
     "enerji"
    ],
    "on_otopsi": "Yanılırsak: oynaklık varsayımı yanlış (savaş primi sönümlendiyse düşük, yeni arz şokunda yüksek).",
-   "motor": 63.0,
-   "p": 57,
+   "motor": 60.0,
+   "p": 56,
    "ilk_p": 52,
    "durum": "acik",
    "sonuc": null,
@@ -2694,6 +2718,12 @@
      "p": 57,
      "motor": 63.0,
      "neden": "02.12 akşam: İran Devrim Muhafızları 1 Aralık gecesi iki tankerin daha mayına çarptığını açıkladı (iddia; toplam 5, bağımsız teyit yok); İran donanması doğu boğazda bir tankerde yangın bildirdi. Şubat Brent gün içi ≈96,2 $ (+%1,5; PiQ/Reuters, FinScans, Xinhua, Mehr). Motor σ %40, 29 gün, bariyer + günlük kapanış düzeltmesi, gün içi fiyat → ≈%63; Claude −6 (gün içi fiyat, uzlaşma değil; iddiaların teyitsizliği)."
+    },
+    {
+     "t": "2026-12-03",
+     "p": 56,
+     "motor": 60.0,
+     "neden": "03.12 Motor yeniden hesabı (kesin girdi: 2 Aralık uzlaşması). Şubat Brent 2 Aralık'ta 95,33 $ uzlaştı (+%0,6; Reuters/Business Standard, The Circuitry). Eşik +%4,9, 28 gün, σ %40/45/50 → %57/60/63 (bariyer + günlük kapanış düzeltmesi), Motor 60; Claude −4 (NYT'nin 15 gemi haberi Pentagon'ca yalanlandı, mayın açıklamaları teyitsiz; ikinci gün yükselişi sınırlı). Üç geçiş: dış 60, iç 56, karşı görüş 48 (ayrı çalıştırma) → medyan 56."
     }
    ]
   },

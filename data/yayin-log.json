@@ -1581,5 +1581,49 @@
   "klasor": "posts/2026-12-02-gunun-dosyasi",
   "durum": "planlandi",
   "not": "21:00 kaçtı (tur 22:25'te ilerleyebildi). Kontroller: S-400 (Al Jazeera, The National, ABC/AP, Washington Times, Defense Post), 907 (Armenpress, RFE/RL, APA), Brent 96 (sinyal kaynakları). Açıklamaya künye eklendi, eski satır çıkarıldı (1802). AI açık, FB kapalı."
+ },
+ {
+  "tarih": "2026-12-03T07:10",
+  "tur": "olay-cevap",
+  "kanal": "news",
+  "klasor": "posts/2026-12-03-hurmuz-catisma",
+  "baslik": "Hürmüz'de çatışma yoğunlaşıyor, Pentagon kayıp haberine itiraz ediyor",
+  "durum": "hazir",
+  "yayin_saati": "2026-12-03T11:00",
+  "editor": {
+   "hukum": "YAYINLA",
+   "tur": 3,
+   "onem": {
+    "S": 0.48,
+    "K": 3,
+    "puan": 1.45
+   },
+   "onem_not": "S×K 1,33–1,45 (sınırda; Brent payı Motor yeniden hesabı); ana akış, haber kapısı 5 ve günlük taban kuralıyla (bugün başka Olay ve Cevap yok).",
+   "kapilar": [
+    true,
+    true,
+    true
+   ],
+   "bahis_testi": true,
+   "kaynaklar_yeniden": [
+    "https://gvwire.com/2026/12/02/iran-is-hitting-ships-and-us-drones-as-hormuz-fighting-escalates/",
+    "https://gulfnews.com/world/mena/hormuz-turns-into-war-zone-69-us-drones-lost-15-ships-hit-despite-us-protection-is-america-losing-its-grip-on-the-strait-1.500769474",
+    "https://www.rawstory.com/iran-2678600159/",
+    "https://www.goodmorningamerica.com/news/story/strait-hormuz-attacks-increased-highest-level-iran-war-138304456",
+    "https://www.business-standard.com/markets/commodities/oil-extends-rally-as-fresh-attacks-on-hormuz-shipments-raise-supply-fears-126120201364_1.html",
+    "https://thecircuitry.to/article/brent-settles-at-9533-and-wti-at-8699-as-oil-extends-its-rally-mx6na76q"
+   ],
+   "duzeltmeler": [
+    "1. tur DÜZELT: UKMTO/IMO bağımsız veri cümlesi ve kaynak satırı; başlık 'yalanlıyor'→'itiraz ediyor'; ABD ve İran satırları kaynakla birebir; karne '1 Aralık'ta'; Güç Okuma rüzgâr satırları ve denge; reel künyesi; füze azalması karşı olgusu",
+    "2. tur DÜZELT: UKMTO/IMO zirvesi Kasım değil Ekim–Kasım; çift rüzgâr satırı"
+   ],
+   "gerekce": "Olgu, kırmızı çizgi, bahis testi, sayı ve künye kapıları geçti; 15 gemi rakamı NYT'ye atfedildi ve bağımsız UKMTO/IMO verisiyle desteklendi."
+  },
+  "instagram": {
+   "hesap": "@planck.news",
+   "ai_etiketi": true,
+   "facebook": false,
+   "format": "carousel 6 + reel"
+  }
  }
 ]

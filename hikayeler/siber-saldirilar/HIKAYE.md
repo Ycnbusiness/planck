@@ -19,6 +19,7 @@ Kasım'da Batı'da kamu ve ticari altyapıya peş peşe siber olaylar yaşandı:
 | 23–24.11.2026 | ABD yetkilileri | 50'ye kadar ticari geminin hacklenmesinde İran bağlantısı araştırılıyor; Fortinet yönlendirici açığı; atıf yok | yukarı (atıf süreci) | bedelsiz (soruşturma) | orta | WSJ aktarımı: NPR, heise |
 | 2026-11-25 | FinCEN (ABD Hazine) | Sistemlerin bir kısmına yetkisiz erişim doğrulandı, bazı sistemler kapatıldı; atıf yok | kamu kurumlarına saldırı ↑ | bedelli | zayıf | ABC News, Help Net Security, Federal News Network |
 | 2026-11-27 | İngiltere DWP | Siber olay nedeniyle Universal Credit başvuru ve giriş dahil bazı çevrimiçi hizmetleri kapattı; ödemeler etkilenmedi, veri sızıntısı kanıtı yok; atıf yok | yeşil | — | düşük | ITV, Xinhua |
+| 2026-12-01 | Kanada hükümeti | Global Affairs Canada'dan 125 bine kadar belgenin ele geçirildiğini, saldırganların yapay zekâ destekli araçlar kullandığını açıkladı; devlet adı verilmedi | atıf yok | bedelli (resmî açıklama) | orta | Al Jazeera, CTV/CP24 |
 
 ## Denge
 Atıf yönüne hafif eğilim: olay sıklığı artıyor ve gemi hack soruşturması İran'ı adıyla gündeme getirdi; ama resmî atıf süreçleri haftalar-aylar sürüyor ve son üç olayın hiçbirinde atıf yok.

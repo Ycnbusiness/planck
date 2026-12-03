@@ -1,0 +1,114 @@
+{
+ "date": "3 ARALIK 2026",
+ "durum": "sabah taraması: 3 aday madde; akşam turu tamamlar ve kartı üretir",
+ "items": [
+  {
+   "tag": "Ukrayna",
+   "title": "Rusya'dan geniş saldırı, Polonya NATO'dan füze düşürmeyi istedi",
+   "text": "Rusya 2 Aralık'ta Ukrayna genelinde kentleri, limanları ve demiryollarını vurdu; en az 17 kişi öldü, Kiev'de Alman büyükelçiliği önünde bir İHA patladı. Polonya müttefiklerden Ukrayna üzerinden NATO'ya yönelen Rus füzelerini düşürmeyi değerlendirmelerini istedi, Almanya reddetti.",
+   "risk": "Rusya ile Ukrayna 30 Nisan 2027'ye kadar genel ateşkes ilan eder mi?",
+   "from": 12,
+   "to": 10,
+   "deadline": "30.04.2027",
+   "pq": "Rusya–Ukrayna görüşmelerinin bir turu 31 Mart 2027'ye kadar Türkiye'de yapılır mı?",
+   "pp": 20,
+   "pdo": "Ateşkese %10 · 100'de 10 diyoruz; 100'de 90 durumda olmaz. Karadeniz'deki savaş, Türkiye'nin arabuluculuk rolünü ve deniz ticaretini doğrudan ilgilendiriyor. Bireysel olarak yapılacak yok; izlenecek gösterge: NATO dışişleri toplantısı ve yeni görüşme tarihi.",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.22,
+   "K": 1,
+   "onem": 0.22,
+   "turkiye_bagi": 1,
+   "onem_eski": "|Δ 0| × TR 1 × etki 2 = 0",
+   "soru": "on-catisma-rusya-ateskes",
+   "pq_soru": "pb-2026-11-15-ukrayna-gorusme-turkiye",
+   "hikaye": "rusya-ukrayna",
+   "kaynaklar": [
+    "https://www.ctvnews.ca/world/russia-ukraine-war/article/russian-attacks-target-ukrainian-railways-buses-and-ports-as-6-are-killed-in-kharkiv/",
+    "https://www.thestandard.com.hk/news/article/350310/Morning-Recap-December-3-2026",
+    "https://www.kyivpost.com/thread/91913",
+    "https://monitor-the-situation.com/brief/2026-12-02",
+    "https://finwire.io/news/world-news/germany-rejects-call-for-nato-to-shoot-down-russian-missiles-over-ukraine"
+   ],
+   "not": "'En az 17' Reuters fotoğraf altında; başlıkta 19 geçiyor. Akşam turu güncel sayıyı iki kaynakla teyit etsin."
+  },
+  {
+   "tag": "Piyasa",
+   "title": "ABD 10 yıllık faizi yüzde 5'in üstünde",
+   "text": "ABD 10 yıllık tahvil faizi 2 Aralık'ta yüzde 5,06'ya çıktı; piyasalar Fed'in 9 Aralık'ta faiz artırmasını büyük ölçüde fiyatlıyor, dolar 21 ayın zirvesine yakın. Güçlü dolar ve yüksek ABD faizi gelişmekte olan ülkelerin faiz indirme alanını daraltıyor.",
+   "risk": "Fed 12 ay içinde faiz artırır mı?",
+   "from": 97,
+   "to": 97,
+   "deadline": "08.11.2027",
+   "pq": "TCMB, Aralık 2026 PPK toplantısında politika faizini %35 ya da altına indirir mi?",
+   "pp": 45,
+   "pdo": "Dış finansman koşulları TCMB'nin 12 Aralık kararını etkileyen başlıca girdilerden. Bugün açıklanan Kasım TÜFE ile birlikte okunmalı. İzlenecek gösterge: 9 Aralık Fed kararı ve TÜİK verisi.",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 3,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "onem_eski": "0",
+   "soru": "q-fed-artirim",
+   "pq_soru": "pk-2026-11-18-tcmb-aralik-35",
+   "hikaye": "abd-ekonomi-fed",
+   "kaynaklar": [
+    "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains",
+    "https://tradingeconomics.com/united-states/government-bond-yield/news/606320",
+    "https://en.sedaily.com/world/2026/12/02/us-treasury-yields-climb-across-the-board-10-year-tops-5",
+    "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-jumps-more-than-300-points-as-tech-stocks-slide-is-wall-street-rotating-away-from-ai/"
+   ],
+   "not": "q-fed-artirim sessiz izlemede (%97); akşam turu risk satırını ABD Kasım TÜFE sorusuyla (pk-2026-11-18-abd-tufe-kasim-03, %62) değiştirebilir. TCMB sayısı TÜİK sonrası öğle taramasında güncellenmeli."
+  },
+  {
+   "tag": "Siber",
+   "title": "Kanada: Dışişleri'ne yapay zekâ destekli saldırı",
+   "text": "Kanada Dışişleri Bakanı Anand, bakanlık sistemlerinden 125 bine kadar belgenin ele geçirildiğini ve yaklaşık 4.600 kişi ile kuruluşun etkilendiğini açıkladı. Yetkililer saldırganların yapay zekâ destekli araçlar kullandığını söyledi, bir devlet adı vermedi.",
+   "risk": "Bir AB ya da NATO üyesi hükümet, 31 Ocak 2027'ye kadar kritik altyapıya yönelik yeni bir siber saldırıyı resmen bir devlete atfeder mi?",
+   "from": 55,
+   "to": 55,
+   "deadline": "31.01.2027",
+   "pq": "Türkiye'de 31 Mart 2027'ye kadar bir market zinciri, hastane veya enerji şirketi siber saldırı nedeniyle hizmet kesintisi yaşar mı?",
+   "pp": 40,
+   "pdo": "Bir NATO hükümeti saldırıda yapay zekâ araçlarının kullanıldığını resmen ilk kez bu açıklıkla söyledi. Kamu portallarına kişisel veri girenler hesap şifrelerini ve iki aşamalı doğrulamayı gözden geçirebilir.",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "onem_eski": "0",
+   "soru": "on-siber-yeni-devlet-atfi",
+   "pq_soru": "pb-2026-W46-1",
+   "hikaye": "siber-saldirilar",
+   "kaynaklar": [
+    "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks",
+    "https://www.cp24.com/news/canada/2026/12/01/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand/"
+   ],
+   "not": "'İlk kez' iddiası akşam turunda doğrulanmalı; doğrulanamazsa cümle 'açıkça söyledi' olarak kısalsın."
+  }
+ ],
+ "disarida": [
+  {
+   "olay": "Xi ve Kim egemenlik ve güvenliği birlikte savunmada anlaştı (devlet medyası; AA, Tribune).",
+   "neden": "Metnin tamamı okunamadı, yeni bir savunma taahhüdü olup olmadığı belirsiz; Türkiye bağı 0 ve Türkiye'ye yakın sorulabilir etki yok → görev kuralı gereği Dosya'ya alınmadı. Akşam turu metni okursa yeniden değerlendirsin."
+  },
+  {
+   "olay": "Microsoft'un yaklaşık 60 bin çalışana gönüllü ayrılık teklif ettiği haberi (Crypto Briefing).",
+   "neden": "Tek ve C katmanı kaynak; şirket belgesi yok. Kullanılmadı."
+  }
+ ]
+}

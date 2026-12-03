@@ -1,0 +1,89 @@
+{
+ "date": "3 ARALIK 2026",
+ "tag": "Hürmüz",
+ "haber": {
+  "title": "Hürmüz'de çatışma yoğunlaşıyor, Pentagon kayıp haberine itiraz ediyor",
+  "text": "New York Times'ın adı verilmeyen ABD'li yetkililere dayandırdığı habere göre Kasım ortasından ay sonuna kadar ABD korumasında Hürmüz'den çıkmaya çalışan en az 15 ticari gemi vuruldu; Pentagon haberin çoğunu yanlış buldu. UKMTO ve IMO verileri saldırıların Ekim–Kasım'da savaşın başından beri en yüksek düzeye çıktığını gösteriyor. Brent 2 Aralık'ta 95,33 dolardan kapattı.",
+  "kaynak": "NEW YORK TIMES (GV WIRE); UKMTO/IMO VERİSİ (ABC NEWS); REUTERS (BUSINESS STANDARD); ANADOLU AJANSI"
+ },
+ "neden": {
+  "text": "Taraflar boğazdaki durumu farklı anlatıyor. ABD refakat operasyonunu başarı olarak sunuyor; İran ablukayı kırabileceğini söylüyor. Gemi ve İHA kayıplarına dair rakamlar da mayın açıklamaları da henüz bağımsız olarak doğrulanmadı.",
+  "taraflar": [
+   [
+    "ABD",
+    "Pentagon sözcüsü haberin çoğunu yanlış buldu, operasyon güvenliği gerekçesiyle ayrıntı vermedi. Beyaz Saray ablukayı çok başarılı bulduğunu ve mühimmatın yeterli olduğunu söyledi."
+   ],
+   [
+    "İran",
+    "Devrim Muhafızları 2 Aralık'ta iki tankerin daha mayına çarpıp yandığını, birinin Umman'ın Hasab limanı yakınında olduğunu açıkladı. Devrim Muhafızları deniz kuvvetlerinden bir yetkili (Fars) ablukaya karşı somut planları olduğunu söyledi."
+   ],
+   [
+    "Bağımsız teyit",
+    "15 gemi rakamı adı verilmeyen yetkililere dayanıyor; aynı habere göre İHA'lara karşı kullanılan bazı füzeler azalıyor. Mayın ve yangın açıklamalarını UKMTO ya da ABD ordusu henüz doğrulamadı."
+   ]
+  ]
+ },
+ "senaryolar": {
+  "baslik": "Ocak sonuna kadar boğazda üç yol",
+  "dallar": [
+   {
+    "ad": "Yıpratma sürer",
+    "p": 50,
+    "kosul": "ABD refakati ve abluka sürer; İran saldırıları ara ara devam eder, ama büyük bir ABD kaybı yaşanmaz.",
+    "olursa": "Brent 90–105 dolar arasında dalgalanır; sigorta ve navlun maliyeti yüksek kalır.",
+    "emsal": "1987–88 Tanker Savaşı: ABD refakatine rağmen tanker saldırıları aylarca sürdü.",
+    "iz": "Körfez'den günlük tanker çıkışı ve savaş riski sigorta primleri."
+   },
+   {
+    "ad": "Büyük çatışmaya dönüş",
+    "p": 40,
+    "kosul": "Bir ABD gemisi ağır hasar alır ya da mayın saldırıları doğrulanır; ABD geniş çaplı harekâtı yeniden başlatır.",
+    "olursa": "Brent 100 doları aşar; akaryakıt ve uçuş maliyeti yükselir.",
+    "emsal": "Nisan 1988: bir ABD fırkateyninin mayına çarpmasının ardından ABD, İran'ın deniz hedeflerine tek günde geniş saldırı düzenledi.",
+    "iz": "Pentagon'un kayıp açıklamaları ve CENTCOM'un harekât duyuruları."
+   },
+   {
+    "ad": "Arabuluculukla ateşkes",
+    "p": 10,
+    "kosul": "Katar ya da Umman kanalında taraflar ateşkese varır; abluka gevşer.",
+    "olursa": "Boğaz kademeli açılır, petroldeki savaş primi hızla söner.",
+    "emsal": "Ağustos 1988: Tanker Savaşı, İran–Irak ateşkesiyle sona erdi.",
+    "iz": "Katar ve Umman açıklamaları; ABD'nin abluka kararı."
+   }
+  ]
+ },
+ "uzman": {
+  "baslik": "Bu tabloyu iki uzman nasıl okur?",
+  "mercekler": [
+   {
+    "kim": "Askerî tarihçi",
+    "bakar": "Refakat operasyonlarının geçmişte saldırıları durdurup durdurmadığına.",
+    "bekler": "1987–88'de ABD refakati saldırıları bitirmedi; dengeyi tek bir ağır kayıp ve ardından gelen büyük karşılık değiştirdi. Bu yüzden tırmanmanın sayıdan çok tek bir olaya bağlı olduğunu düşünür.",
+    "izler": "Bir ABD savaş gemisine doğrudan isabet ya da Pentagon'un resmî kayıp açıklaması."
+   },
+   {
+    "kim": "Enerji ekonomisti",
+    "bakar": "Saldırı haberlerinin fiziksel petrol akışına dönüşüp dönüşmediğine.",
+    "bekler": "Fiyatın saldırı sayısından çok sigorta primleri ve günlük tanker çıkışıyla hareket edeceğini düşünür; iki günlük yükselişin sınırlı kalmasını arz fazlası beklentisine bağlar.",
+    "izler": "Savaş riski sigorta primleri ve Körfez çıkışlı günlük tanker sayısı."
+   }
+  ],
+  "ayrisma": "Tarihçi tek bir olayın dengeyi değiştirebileceğini, ekonomist ise fiyatın ancak akış kesilirse sıçrayacağını vurgular. Ateşkes sorusunda tarihçinin, Brent sorusunda ekonomistin bakışı belirleyici."
+ },
+ "olasilik": {
+  "q": "Brent petrol 31 Aralık 2026'ya kadar herhangi bir günde 100 doların üstünde kapanır mı?",
+  "motor": 60,
+  "ayar": -4,
+  "ayar_neden": "Motor: 2 Aralık uzlaşması 95,33 dolar, eşik yüzde 4,9 yukarıda, 28 gün; üç oynaklık varsayımıyla %57, %60, %63. Claude −4: gemi saldırıları ve mayın açıklamaları henüz doğrulanmadı; iki günlük yükselişin ikinci günü sınırlı kaldı.",
+  "p": 56,
+  "frekans": "Üç ayrı hesap: piyasa oynaklığına dayalı dış görünüm %60, bu olaya özgü iç görünüm %56, karşı görüş %48; yayınlanan medyan. Önceki sayımız %57'ydi. 100'de 44 durumda Brent yıl sonuna kadar 100 doların üstünde kapanmaz.",
+  "aralik": "%48 · %56 · %60"
+ },
+ "karne": {
+  "konu": "Brent ve Hürmüz sorularımız henüz kapanmadı. En yakın konu motorin: 3 kapanış; 30 Kasım'a kadar 95 TL'nin altına inmesine %85 demiştik, oldu; 1 Aralık'ta 95 ve 100 lirayı aşmasına %5 ve %3 demiştik, ikisi de olmadı.",
+  "genel": "Toplam 9 kapanış; az örnek. 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "Pentagon ve CENTCOM açıklamaları, UKMTO uyarıları, Brent'in günlük kapanışı. Peki Biz? İran'ın 15 Şubat 2027'ye kadar Hürmüz'ü şartsız açtığını ilan etmesine %12 · 100'de 12 diyoruz (önce %15); 100'de 88 durumda açmaz. İstanbul'da motorinin 31 Ocak 2027'de 90 TL'nin altında olmasına %33 · 100'de 33.",
+  "eylem": "Körfez üzerinden seyahat ya da sevkiyat planlayanlar havayolu ve taşıyıcıların güzergâh duyurularını izleyebilir; yakıt gideri bütçeleyenler Ocak ÖTV adımını hesaba katabilir. Yatırım önerisi değildir."
+ },
+ "question": "Sizce boğazdaki dengeyi saldırıların sayısı mı değiştirir, tek bir büyük olay mı?"
+}

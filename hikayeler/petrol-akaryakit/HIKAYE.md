@@ -29,6 +29,7 @@ Brent, Orta Doğu ihracatının toparlanmasıyla Kasım'da üç hafta üst üste
 | 2026-11-29 | OPEC+ | 29.11 bakanlar toplantısı: kaynaklara göre 1Ç 2027 hedefleri sabit kalacak (ilke olarak uzlaşı); 2027 ülke referansları ilk bağımsız kapasite denetimine dayanacak, Irak ve Kazakistan rakamlara itiraz ediyor; Reuters'a göre Irak kotası artmazsa OPEC'ten ayrılabilir. Brent 27.11 ≈94–95 $, Kasım'ın ilk haftalık yükselişi | nötr (beklenen) | bedelsiz (kaynak beyanı) | orta | Reuters (3 kaynak; Oman Observer/Business Recorder), Bloomberg (2 delege), AA |
 | 2026-12-01 | Hazine / dağıtıcılar | Planlı ÖTV adımı pompaya yansıdı: motorin ÖTV 9→12 TL, İstanbul Avrupa motorin 84,60→≈88,20–88,30 TL, benzin ≈72,55–72,60 TL; Ocak Brent kontratı 95,66 $'dan vadesini doldurdu, ön ay Şubat 90,44 $ | — | kesin girdi | yüksek | Politikam, Şehrivan, Haber34; Rallies/USO, PiQ |
 | 2026-12-01 | Piyasa | Brent Şubat vadesi yaklaşık %5 yükselişle 94,79 $'dan kapandı; neden: Hürmüz iddiaları ve ABD'nin anlaşma aramadığı açıklaması | Brent ↑ | bedelli (fiyat) | güçlü | Reuters (GV Wire, Euronext), Trading Economics |
+| 2026-12-02 | Piyasa | Şubat Brent 95,33 $ uzlaştı (+%0,6), iki günlük yükseliş | − (fiyat ↑) | yüksek | orta | Reuters (Business Standard), The Circuitry |
 
 ## Denge
 Kısa vadede aşağı yönlü (arz toparlanıyor) ama vergi takvimi pompa fiyatını yukarı itiyor; Türkiye için belirleyici olan Brent'ten çok ÖTV ve kur.

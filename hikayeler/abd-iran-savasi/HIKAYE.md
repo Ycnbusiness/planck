@@ -41,9 +41,11 @@ ABD ile İran arasındaki savaş Nisan 2026 ateşkesine rağmen düşük yoğunl
 | 2026-12-01 | İran Meclis Başkanı Galibaf | Hürmüz'ün ABD ablukası kalkmadan açılmayacağını yineledi | Hürmüz açılışı ↓ | bedelsiz (tekrar) | zayıf | Tasnim (CBS aktarımı) |
 | 2026-12-01 | IRGC Donanması | Musandam açıklarında üç tankerin mayına çarptığını iddia etti; gemi adı yok, bağımsız teyit yok | Hürmüz riski ↑ (iddia) | doğrulanmamış | zayıf | Reuters (Insurance Journal), CBS |
 | 2026-12-02 | IRGC | iki tankerin daha mayına çarptığını açıkladı (iddia, toplam 5) | gerilim ↑ | bedelsiz (teyitsiz iddia) | orta | Xinhua, Mehr, MEE |
+| 2026-12-02 | NYT (adı verilmeyen ABD'li yetkililer) / Pentagon | ABD korumasındaki en az 15 geminin vurulduğu haberi; Pentagon çoğunu yanlış buldu | tırmanma | bedelli (fiilî saldırı, teyitsiz rakam) | orta | NYT (GV Wire), Raw Story |
+| 2026-12-02 | IRGC Deniz Kuvvetleri | ablukayı bitirmek için somut planlar olduğunu söyledi | ateşkes ↓ | bedelsiz (söz) | zayıf | Fars (CBS) |
 
 ## Denge
-Olumsuz sinyaller ağır basıyor: iki taraf da sahada bedelli adımlar atıyor (saldırılar), olumlu sinyaller yalnız sözlü (10 Kasım 'savaş bitti' beyanı). Ateşkes sorusu 18→15'e indi; bu yön Ocak'a kadar değişmez görünüyor, ta ki arabulucudan tarih gelene kadar.
+Olumsuz sinyaller ağır basıyor: iki taraf da sahada bedelli adımlar atıyor (saldırılar), olumlu sinyaller yalnız sözlü (10 Kasım 'savaş bitti' beyanı). Ateşkes sorusu 18→10'a indi (03.12); iki taraf da sahada bedelli adımlar atıyor, arabuluculukta yeni tarih yok. Bu yön, arabulucudan tarih gelene kadar değişmez görünüyor.
 
 ## Yarışan açıklamalar
 1. **Sınırlı çatışma sürer** (ağırlık %47): iki taraf da genişlemeden kaçınır.

@@ -1,0 +1,227 @@
+{
+ "date": "2026-12-03",
+ "scan_window": "2026-12-02 akşam → 2026-12-03 sabah TSİ",
+ "yontem": "Yöntem v2.2 (TARAMA.md), olaycevap2 + senaryo + uzman sayfası. Görev metnindeki eski önem formülü (|Δ| × TR × etki) 'onem_eski' alanında.",
+ "hakem": {
+  "vadesi_gelen": [
+   "pk-2026-11-18-tufe-kasim-30"
+  ],
+  "not": "TÜİK Kasım TÜFE bugün 10:00'da açıklanacak; tarama 06:40'ta çalıştı, soru kapatılmadı. Öğle taraması kapatsın (beklenti: aylık %1,13, yıllık %30,10 — AA Finans anketi, Timeturk/Karar). Karne yenilenmedi (yeni kapanış yok)."
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 0,
+  "yesil": 5,
+  "not": "Ana akış (günlük taban): Hürmüz'de çatışmanın yoğunlaştığı haberi + Pentagon itirazı + Brent 95,33 $ (S 0,48 × K 3 = 1,45; Brent payı Motor yeniden hesabı olduğundan sınırda 1,33). Editör 3. bakışta YAYINLA. 2031 risk endeksi değişmedi. Dosya adayları: Rusya saldırısı + Polonya'nın NATO önerisi, ABD 10 yıllık faizi %5 üstü, Kanada Dışişleri siber saldırısı."
+ },
+ "events": [
+  {
+   "id": "hurmuz-catisma-yogunlasiyor",
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "from": 73,
+   "to": 73,
+   "sorular": {
+    "pk-2026-11-18-brent-100-dokunma": [
+     57,
+     56
+    ],
+    "pk-2026-11-18-hurmuz-acilis": [
+     15,
+     12
+    ],
+    "pk-2026-11-18-abd-iran-ateskes": [
+     12,
+     10
+    ],
+    "pk-2026-11-18-brent-90-yilsonu": [
+     35,
+     34
+    ],
+    "pb-2026-11-11-motorin-90": [
+     33,
+     33
+    ]
+   },
+   "lr": "Hürmüz açılış ve ateşkes LR 0,8; Brent soruları kesin girdi (Motor yeniden hesabı)",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.48,
+   "S_not": "0,26 (açılış) + 0,22 (ateşkes) + 0,04 (Brent-100, Motor yeniden hesabı; çıkarılırsa S 0,44 → 1,33)",
+   "K": 3,
+   "onem": 1.45,
+   "turkiye_bagi": 2,
+   "onem_eski": "|Δ 0| × TR 2 × etki 3 = 0 (görev metni formülü: yayın yok; v2.2 günlük taban → ana akış)",
+   "uc_hesap": [
+    48,
+    56,
+    60
+   ],
+   "event": "NYT (adı verilmeyen ABD'li yetkililer, 2 Aralık): Kasım ortasından ay sonuna ABD korumasındaki en az 15 ticari gemi vuruldu, ABD Şubat'tan beri 69 İHA kaybetti; Pentagon haberin çoğunu yanlış buldu. IRGC 2 Aralık'ta iki tankerin daha mayına çarpıp yandığını açıkladı (teyitsiz). UKMTO/IMO verileri Ekim–Kasım'da saldırıların savaşın en yüksek düzeyinde olduğunu gösteriyor (ABC, 21.11). Şubat Brent 2 Aralık'ta 95,33 $ uzlaştı (+%0,6).",
+   "rationale": "Günlük taban: haber puanı 5 ile günün en yüksek olayı; S×K sınırda ana akış eşiğinde. Türkiye bağı 2 (akaryakıt, Körfez seyahati).",
+   "sources": [
+    "https://gvwire.com/2026/12/02/iran-is-hitting-ships-and-us-drones-as-hormuz-fighting-escalates/",
+    "https://gulfnews.com/world/mena/hormuz-turns-into-war-zone-69-us-drones-lost-15-ships-hit-despite-us-protection-is-america-losing-its-grip-on-the-strait-1.500769474",
+    "https://www.rawstory.com/iran-2678600159/",
+    "https://www.goodmorningamerica.com/news/story/strait-hormuz-attacks-increased-highest-level-iran-war-138304456",
+    "https://www.business-standard.com/markets/commodities/oil-extends-rally-as-fresh-attacks-on-hormuz-shipments-raise-supply-fears-126120201364_1.html",
+    "https://thecircuitry.to/article/brent-settles-at-9533-and-wti-at-8699-as-oil-extends-its-rally-mx6na76q",
+    "https://aa.com.tr/en/middle-east/2-oil-tankers-explode-after-striking-naval-mines-in-strait-of-hormuz-iran-says-/4144875",
+    "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+   ],
+   "yonlendirme": "Olay ve Cevap 11:00 + Reel 13:00 (posts/2026-12-03-hurmuz-catisma)",
+   "hikaye": "abd-iran-savasi",
+   "editor": "YAYINLA (3. bakış)"
+  },
+  {
+   "id": "rusya-saldiri-polonya-nato",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "from": 91,
+   "to": 91,
+   "sorular": {
+    "on-catisma-rusya-ateskes": [
+     12,
+     10
+    ],
+    "pb-2026-11-15-ukrayna-gorusme-turkiye": [
+     20,
+     20
+    ]
+   },
+   "lr": "0,8",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.22,
+   "K": 1,
+   "onem": 0.22,
+   "turkiye_bagi": 1,
+   "onem_eski": "|Δ 0| × TR 1 × etki 2 = 0",
+   "event": "Rusya 2 Aralık'ta Ukrayna genelinde liman, demiryolu ve kentleri vurdu: Kharkiv otogarında 6 ölü (AP), Zaporijya'da 4 ölü; toplam en az 17 ölü (Reuters). Kiev'de Alman büyükelçiliği önünde bir İHA patladı. Polonya NATO müttefiklerinden Ukrayna üzerinden NATO topraklarına yönelen Rus füzelerini düşürmeyi değerlendirmelerini istedi; Almanya reddetti.",
+   "rationale": "Haber kapısı 4; S×K 0,22 → Dosya maddesi (haber kapısını geçti).",
+   "sources": [
+    "https://www.ctvnews.ca/world/russia-ukraine-war/article/russian-attacks-target-ukrainian-railways-buses-and-ports-as-6-are-killed-in-kharkiv/",
+    "https://www.thestandard.com.hk/news/article/350310/Morning-Recap-December-3-2026",
+    "https://www.kyivpost.com/thread/91913",
+    "https://monitor-the-situation.com/brief/2026-12-02",
+    "https://finwire.io/news/world-news/germany-rejects-call-for-nato-to-shoot-down-russian-missiles-over-ukraine"
+   ],
+   "yonlendirme": "Günün Dosyası (aday)",
+   "hikaye": "rusya-ukrayna"
+  },
+  {
+   "id": "abd-10y-yuzde5",
+   "class": "YEŞİL",
+   "risk": null,
+   "delta": 0,
+   "sorular": {
+    "pk-2026-11-18-tcmb-aralik-35": [
+     45,
+     45
+    ],
+    "q-fed-artirim": [
+     97,
+     97
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 3,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "onem_eski": "0",
+   "event": "ABD 10 yıllık tahvil faizi 1 Aralık'ta %5'i aştı, 2 Aralık'ta %5,06'ya çıktı; Fed'in 9 Aralık'ta faiz artırması büyük ölçüde fiyatlanmış durumda; dolar 21 ayın zirvesine yakın. Ekim JOLTS 7,7 milyon açık iş; Kasım ADP +76 bin.",
+   "rationale": "Beklenen gidişi doğruluyor (Fed artırımı zaten fiyatlı); TCMB sorusuna etkisi LR <1,2 → Zayıf Sinyal. TÜİK verisi 10:00'da gelince öğle taraması TCMB sorularını yeniden hesaplasın. Dosya adayı (Türkiye bağı: dış finansman).",
+   "sources": [
+    "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains",
+    "https://tradingeconomics.com/united-states/government-bond-yield/news/606320",
+    "https://en.sedaily.com/world/2026/12/02/us-treasury-yields-climb-across-the-board-10-year-tops-5",
+    "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-jumps-more-than-300-points-as-tech-stocks-slide-is-wall-street-rotating-away-from-ai/"
+   ],
+   "yonlendirme": "Günün Dosyası (aday) + Zayıf Sinyal",
+   "hikaye": "abd-ekonomi-fed"
+  },
+  {
+   "id": "kanada-disisleri-siber",
+   "class": "YEŞİL",
+   "risk": "siber",
+   "delta": 0,
+   "from": 48,
+   "to": 48,
+   "sorular": {
+    "on-siber-yeni-devlet-atfi": [
+     55,
+     55
+    ],
+    "pb-2026-W46-1": [
+     40,
+     40
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "onem_eski": "0",
+   "event": "Kanada Dışişleri Bakanı Anand, Global Affairs Canada sistemlerinden 125 bine kadar belgenin ele geçirildiğini, yaklaşık 4.600 kişi ve kuruluşun etkilendiğini açıkladı; yetkililer saldırganların yapay zekâ destekli araçlar kullandığını söyledi, devlet adı vermedi. Konu NATO dışişleri toplantısına taşınacak.",
+   "rationale": "Devlet atfı yok, kritik altyapı değil → sicil sorusu oynamıyor; emsal niteliği (resmî 'yapay zekâ destekli saldırı' beyanı) Dosya adayı.",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks",
+    "https://www.cp24.com/news/canada/2026/12/01/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand/"
+   ],
+   "yonlendirme": "Günün Dosyası (aday)",
+   "hikaye": "siber-saldirilar"
+  },
+  {
+   "id": "xi-kim-ortak-guvenlik",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-01-trump-kim-gorusme": [
+     18,
+     18
+    ],
+    "pk-2026-12-01-kore-fuze-aralik": [
+     55,
+     55
+    ]
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "onem_eski": "0",
+   "event": "Xi ve Kim, devlet medyasına göre egemenlik ve güvenliği birlikte savunmada anlaştı; Kim Tianjin'i gezip ülkesine dönüyor.",
+   "rationale": "Metnin tam içeriği (yeni bir savunma taahhüdü olup olmadığı) okunamadı; sayı oynatılmadı. Türkiye bağı 0 → Dosya'ya alınmadı; Zayıf Sinyal.",
+   "sources": [
+    "https://www.aa.com.tr/en/asia-pacific/north-koreas-kim-chinas-xi-agree-to-jointly-defend-sovereignty-security-state-media/4145287",
+    "https://tribune.com.pk/story/2643501/north-koreas-kim-chinas-xi-agree-to-jointly-defend-sovereignty-security",
+    "https://www.washingtonpost.com/world/2026/12/02/north-korea-china-kim-xi-economy-trump/881a3e42-ee50-11f1-9a60-dca748881cec_story.html"
+   ],
+   "yonlendirme": "Zayıf sinyal",
+   "hikaye": "kore-yarimadasi"
+  }
+ ]
+}
