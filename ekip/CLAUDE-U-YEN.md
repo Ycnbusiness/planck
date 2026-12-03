@@ -18,5 +18,10 @@
 - Claude: sicildeki sayı (oy kapandığı anki).
 - Brier: (p − sonuç)². Düşük olan kazanır. Karne dili: "Dedik %X · Oldu/Olmadı".
 
-## Açık karar (Yusuf)
+## Karar (Yusuf, 03.12.2026: "Mecbur öyle yapacağız her gün hazırlayacaksın ben atıcam")
+- Oy kanalı = (a) Story anketi. Claude her sabah `posts/BUGÜN-anket/` altında `story.png` (1080x1920, `node scripts/anket.js spec.json klasör/`) ve `anket.txt` (soru + 2 şık + yer) üretir, SendUserFile ile Yusuf'a gönderir; Yusuf telefondan atıp anket çıkartmasını alt-orta boşluğa ekler.
+- Soru: sicilde açık, 7–45 gün içinde kapanan, sayısı hiçbir açıklamada yayımlanmamış (gizli kalmalı). Aynı soru tekrar kullanılmaz.
+- Anketsiz haber story'leri Business Suite > planck.news > Hikaye oluştur ile Claude tarafından planlanır (03.12 doğrulandı: planck.news MBS'de bağlı, story planlanabiliyor; anket çıkartması yok).
+
+## Eski açık karar (kapandı)
 - Oy kanalı: Story anketi yalnız telefondan atılabilir (web ve Business Suite anket çıkartması koyamıyor). Seçenekler: (a) Yusuf telefondan Story atar, kart hazır gelir; (b) gönderide "yoruma EVET/HAYIR yaz", Claude sayar; (c) ileride basit tahmin sayfası.
