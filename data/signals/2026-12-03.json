@@ -12,7 +12,7 @@
   "kirmizi": 0,
   "sari": 0,
   "yesil": 5,
-  "not": "Ana akış (günlük taban): Hürmüz'de çatışmanın yoğunlaştığı haberi + Pentagon itirazı + Brent 95,33 $ (S 0,48 × K 3 = 1,45; Brent payı Motor yeniden hesabı olduğundan sınırda 1,33). Editör 3. bakışta YAYINLA. 2031 risk endeksi değişmedi. Dosya adayları: Rusya saldırısı + Polonya'nın NATO önerisi, ABD 10 yıllık faizi %5 üstü, Kanada Dışişleri siber saldırısı."
+  "not": "Ana akış (günlük taban): Hürmüz'de çatışmanın yoğunlaştığı haberi + Pentagon itirazı + Brent 95,33 $ (S 0,48 × K 3 = 1,45; Brent payı Motor yeniden hesabı olduğundan sınırda 1,33). Editör 3. bakışta YAYINLA. 2031 risk endeksi değişmedi. Dosya adayları: Rusya saldırısı + Polonya'nın NATO önerisi, ABD 10 yıllık faizi %5 üstü, Kanada Dışişleri siber saldırısı. · Akşam: Riyad maddesi Dosya'ya eklendi (5 madde)."
  },
  "events": [
   {
@@ -336,11 +336,55 @@
    "onem": 0,
    "yonlendirme": "data/izleme.json (bitiş 05.12). Kişinin hukuki durumu sorulmaz (ANAYASA §9/3, v2.2); yalnız kurum soruları (BIS kuralı, lisans iptali).",
    "hikaye": "nvidia-huang"
+  },
+  {
+   "id": "riyad-husi-fuze-enkaz",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "from": 89,
+   "to": 89,
+   "sorular": {
+    "pb-2026-11-15-kizildeniz-turk-gemi": [
+     10,
+     10
+    ],
+    "pk-2026-11-27-tbmm-suudi-tezkere": [
+     13,
+     13
+    ]
+   },
+   "lr": "≈1 (Husilerin Suudi'yi hedef alması süren örüntü: Ekim Riyad, 26.11 Cizan)",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "onem_eski": "|Δ 0| × TR 1 × etki 2 = 0",
+   "event": "Koalisyon 3 Aralık gecesi (~02:00 yerel) Riyad'a yönelen Husi seyir füzesini düşürdü; enkaz Olaya'da bir ofis kulesine düştü. KİK 'birkaç sivil' yaralandı dedi; Suudi Sivil Savunma (Cornerstone aktarımı) 4. Ürdün kınadı.",
+   "rationale": "Haber kapısı 4 (başkentin iş merkezi, Mekke paktı bağlamı); S×K 0 → Dosya maddesi.",
+   "sources": [
+    "https://www.aa.com.tr/en/world/morning-briefing-dec-3-2026/4146094",
+    "https://iranintl.com/en/liveblog/202612032147",
+    "https://www.cornerstonefuturesllc.com/post/morning-highlights-brent-ends-its-december-run-as-houthi-missile-debris-hits-riyadh-s-olaya-distric"
+   ],
+   "yonlendirme": "Günün Dosyası (5. madde)",
+   "hikaye": "mekke-savunma-pakti"
   }
  ],
  "ogle": {
   "calisma": "2026-12-03 öğle (12:10 TSİ)",
   "pencere": "2026-12-03 04:00 → 12:40 TSİ",
   "not": "Yeni: NSA + 8 şirketin şifreleme uyarısı → Dosya ilk madde (S×K 1,38, ÖNEMLİ); TÜİK Kasım TÜFE → soru kapandı (evet), zayıf sinyal; Huang Senato oturumu → izleme. Kırmızı çizgi olayı yok. Ana akış adayı yok (bugünün tek Olay ve Cevap hakkı 11:00 Hürmüz'de)."
+ },
+ "aksam": {
+  "calisma": "2026-12-03 akşam (20:05 TSİ)",
+  "pencere": "2026-12-03 08:00 → 20:05 TSİ",
+  "not": "Yeni: Riyad Husi füzesi enkazı → Dosya 5. madde. Hürmüz: IRGC yeni mayın iddiası (tek taraf, gemi adı yok) → sayı oynamadı. Brent gün içinde 93,6–95,5 $ arası, kaynaklar çelişkili → yeniden hesap yok. Kasım küresel sıcaklık +2°C (öncül, 1 Aralık, resmî bülten yok) → zayıf sinyal. Suriye'nin Ankara Büyükelçiliği açıldı (tek kaynak AA) → beklemede. Ukrayna ölü sayısı 17–24 arası çelişkili → Dosya metninden çıkarıldı. Kırmızı/≥12 olay yok; 2031 risk endeksi değişmedi; yeni Peki Biz? sorusu açılmadı."
  }
 }

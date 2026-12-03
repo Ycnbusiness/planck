@@ -1,6 +1,6 @@
 {
  "date": "3 ARALIK 2026",
- "durum": "sabah: 3 aday · öğle: şifreleme uyarısı ilk madde olarak eklendi, kart öğlen üretildi; akşam turu diğer maddelerin notlarını teyit edip kartı yeniden üretir",
+ "durum": "sabah: 3 aday · öğle: şifreleme uyarısı ilk madde olarak eklendi, kart öğlen üretildi; akşam turu diğer maddelerin notlarını teyit edip kartı yeniden üretir · akşam (20:10): Riyad maddesi eklendi, Ukrayna ve Kanada metinleri düzeltildi, kart yeniden üretildi",
  "items": [
   {
    "tag": "Siber",
@@ -37,7 +37,7 @@
   {
    "tag": "Ukrayna",
    "title": "Rusya'dan geniş saldırı, Polonya NATO'dan füze düşürmeyi istedi",
-   "text": "Rusya 2 Aralık'ta Ukrayna genelinde kentleri, limanları ve demiryollarını vurdu; en az 17 kişi öldü. Polonya müttefiklerden Ukrayna üzerinden NATO'ya yönelen Rus füzelerini düşürmeyi değerlendirmelerini istedi, Almanya reddetti.",
+   "text": "Rusya 2 Aralık'ta Ukrayna genelinde kentleri, limanları ve demiryollarını vurdu; Kiev'de Alman Büyükelçiliği hasar gördü. Polonya müttefiklerden Ukrayna üzerinden NATO'ya yönelen Rus füzelerini düşürmeyi değerlendirmelerini istedi, Almanya reddetti.",
    "risk": "Rusya ile Ukrayna 30 Nisan 2027'ye kadar genel ateşkes ilan eder mi?",
    "from": 12,
    "to": 10,
@@ -64,9 +64,10 @@
     "https://www.thestandard.com.hk/news/article/350310/Morning-Recap-December-3-2026",
     "https://www.kyivpost.com/thread/91913",
     "https://monitor-the-situation.com/brief/2026-12-02",
-    "https://finwire.io/news/world-news/germany-rejects-call-for-nato-to-shoot-down-russian-missiles-over-ukraine"
+    "https://finwire.io/news/world-news/germany-rejects-call-for-nato-to-shoot-down-russian-missiles-over-ukraine",
+    "https://www.aa.com.tr/en/world/morning-briefing-dec-3-2026/4146094"
    ],
-   "not": "'En az 17' Reuters fotoğraf altında; başlıkta 19 geçiyor. Akşam turu güncel sayıyı iki kaynakla teyit etsin."
+   "not": "'En az 17' Reuters fotoğraf altında; başlıkta 19 geçiyor. Akşam turu güncel sayıyı iki kaynakla teyit etsin. Akşam: ölü sayısı kaynaklar arasında 17–24 arası değişiyor, sayı metinden çıkarıldı; Alman Büyükelçiliği hasarı eklendi (AA + Kyiv Post/Monitor)."
   },
   {
    "tag": "Piyasa",
@@ -111,7 +112,7 @@
    "deadline": "31.01.2027",
    "pq": "Türkiye'de 31 Mart 2027'ye kadar bir market zinciri, hastane veya enerji şirketi siber saldırı nedeniyle hizmet kesintisi yaşar mı?",
    "pp": 40,
-   "pdo": "Bir NATO hükümeti saldırıda yapay zekâ araçlarının kullanıldığını resmen ilk kez bu açıklıkla söyledi. Kamu portallarına kişisel veri girenler hesap şifrelerini ve iki aşamalı doğrulamayı gözden geçirebilir.",
+   "pdo": "Bir NATO hükümeti saldırıda yapay zekâ araçlarının kullanıldığını resmen ve açıkça söyledi. Kamu portallarına kişisel veri girenler hesap şifrelerini ve iki aşamalı doğrulamayı gözden geçirebilir.",
    "haber_kapisi": {
     "olcek": 1,
     "yenilik": 2,
@@ -130,7 +131,40 @@
     "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks",
     "https://www.cp24.com/news/canada/2026/12/01/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand/"
    ],
-   "not": "'İlk kez' iddiası akşam turunda doğrulanmalı; doğrulanamazsa cümle 'açıkça söyledi' olarak kısalsın."
+   "not": "'İlk kez' iddiası akşam turunda doğrulanmalı; doğrulanamazsa cümle 'açıkça söyledi' olarak kısalsın. Akşam: 'ilk kez' doğrulanamadı, cümle kısaltıldı."
+  },
+  {
+   "tag": "Körfez",
+   "title": "Husi füzesinin enkazı Riyad'da bir ofis kulesine düştü",
+   "text": "Suudi liderliğindeki koalisyon 3 Aralık gecesi Riyad'a yönelen bir Husi seyir füzesini düşürdü; enkaz Olaya bölgesinde bir ofis kulesine isabet etti. Körfez İşbirliği Konseyi saldırıda sivillerin yaralandığını açıkladı.",
+   "risk": "Türk bayraklı ya da Türk armatöre ait bir ticari gemi 13 Şubat 2027'ye kadar Kızıldeniz, Bab el-Mandeb ya da Aden Körfezi'nde saldırıya uğrar mı?",
+   "from": 10,
+   "to": 10,
+   "deadline": "13.02.2027",
+   "pq": "TBMM 25 Şubat 2027'ye kadar Suudi Arabistan'a asker gönderilmesine izin veren bir tezkere kabul eder mi?",
+   "pp": 13,
+   "pdo": "Mekke Savunma Anlaşması yürürlükte, ama asker göndermek ayrı Meclis kararı istiyor ve masada tezkere yok. Körfez'e gidecekler Dışişleri'nin seyahat duyurularını izleyebilir.",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "onem_eski": "|Δ 0| × TR 1 × etki 2 = 0",
+   "soru": "pb-2026-11-15-kizildeniz-turk-gemi",
+   "pq_soru": "pk-2026-11-27-tbmm-suudi-tezkere",
+   "hikaye": "mekke-savunma-pakti",
+   "aksam": true,
+   "kaynaklar": [
+    "https://www.aa.com.tr/en/world/morning-briefing-dec-3-2026/4146094",
+    "https://iranintl.com/en/liveblog/202612032147",
+    "https://www.cornerstonefuturesllc.com/post/morning-highlights-brent-ends-its-december-run-as-houthi-missile-debris-hits-riyadh-s-olaya-distric"
+   ],
+   "not": "Akşam taraması ekledi. Yaralı sayısı: Suudi Sivil Savunma (Cornerstone aktarımı) 4, KİK 'birkaç' → sayı verilmedi. Husiler son haftalarda Suudi'yi defalarca hedef aldı (Ekim Riyad, 26.11 Cizan); örüntü yeni değil, LR ≈1, sayı oynamadı."
   }
  ],
  "disarida": [
@@ -141,8 +175,16 @@
   {
    "olay": "Microsoft'un yaklaşık 60 bin çalışana gönüllü ayrılık teklif ettiği haberi (Crypto Briefing).",
    "neden": "Tek ve C katmanı kaynak; şirket belgesi yok. Kullanılmadı."
+  },
+  {
+   "olay": "Kasım 2026 küresel ortalama sıcaklığın sanayi öncesinin 2°C üstünde olduğu (Copernicus ERA5, 29 gün, öncül).",
+   "neden": "Resmî Copernicus aylık bülteni çıkmadı; rakam öncül ve 1 Aralık tarihli (son 12 saatte yeni değil). Bülten çıkınca değerlendirilsin; zayıf sinyal."
+  },
+  {
+   "olay": "Suriye'nin Ankara Büyükelçiliği 14 yıl sonra yeniden açıldı; Türkiye–Suriye–Ürdün demiryolu ve karayolu anlaşması (AA).",
+   "neden": "Tek kaynak (AA) okundu; sicilde oynayan soru yok. İkinci kaynakla yarın değerlendirilebilir."
   }
  ],
- "lede": "ABD istihbaratı ve teknoloji devleri şifrelemeyi yenileme çağrısı yaptı; Rusya'nın geniş saldırısı sonrası Polonya NATO'dan füze düşürmeyi istedi; ABD 10 yıllık faizi yüzde 5'in üstünde; Kanada Dışişleri'ne yapay zekâ destekli saldırı.",
+ "lede": "ABD istihbaratı ve teknoloji devleri şifrelemeyi yenileme çağrısı yaptı; Rusya'nın geniş saldırısı sonrası Polonya NATO'dan füze düşürmeyi istedi; ABD 10 yıllık faizi yüzde 5'in üstünde; Kanada Dışişleri'ne yapay zekâ destekli saldırı; Husi füzesinin enkazı Riyad'a düştü.",
  "question": "Sizce kurumlar şifrelemeyi yenilemekte geç mi kalıyor?"
 }
