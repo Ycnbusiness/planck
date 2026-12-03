@@ -47,4 +47,5 @@ Olumsuz ağır basıyor. Bedelli sinyallerin tamamı (büyük saldırılar, alty
 - **Yapısal:** Şenzhen zirvesi ve ABD–Çin pazarlığı. Bkz. [[abd-cin-teknoloji]].
 
 ## Analist notu (en son akşam turu)
+03.12 akşam: Rusya'nın 2 Aralık geniş saldırısı ve Polonya'nın 'Ukrayna üzerinde füze düşürme' önerisi NATO içi ayrışmayı görünür kıldı (Almanya ret, ABD'den olumlu sinyal yok). Ateşkes %12→%10. Güç Okuma: karar NATO oybirliğine bağlı; Polonya'nın tek başına adım atma ihtimali düşük ama sıfır değil. İz: NATO dışişleri toplantısı bildirisi.
 25.11 (geriye dönük): Açık sorular (on-catisma-rusya-ateskes, pb-2026-W46-2, pb-2026-11-15-ukrayna-gorusme-turkiye) bu rüzgâr kaydıyla Güç Okuma'dan geçirilmeli; sinyallerin yönü ateşkes sayılarının düşmesini destekliyor. Bir sonraki eşik: esir takasının uygulanması ve yeni görüşme tarihi.

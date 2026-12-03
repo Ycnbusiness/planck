@@ -40,5 +40,6 @@ Atıf yönüne hafif eğilim: olay sıklığı artıyor ve gemi hack soruşturma
 - **Yapısal:** [[petrol-akaryakit]] (tanker ve LPG gemileri hedefte), [[turkiye-guvenlik-altyapi]].
 
 ## Analist notu (en son akşam turu)
+03.12 akşam: Kanada Dışişleri'nden 125 bin belge; yapay zekâ destekli araç iddiası, devlet atfı yok. Olay sıklığı artarken atıf eşiği hâlâ geçilmedi; on-siber-yeni-devlet-atfi %55 (31.01.2027).
 03.12 öğle: Şifreleme cephesi açıldı. Yeni soru pk-2026-12-03-pqc-federal-talimat %25 (Motor %20; denge: talimatı verebilecek merci geçişi istiyor ama "acil ve yaygın tehdit yok" dedi ve geçiş takvimi Haziran 2026 kararnamesi ile OMB M-26-15'te zaten bağlı; bu, yeni bağlayıcı talimat yerine rehber ihtimalini güçlendiriyor). Not: açıklamaya imza atanlardan Anthropic, Planck'in hesaplarını yapan yapay zekânın geliştiricisidir; içerikte açıkça yazılır.
 30.11: on-siber-yeni-devlet-atfi %60 (31.01.2027), on-siber-ab-iran-yaptirim %40 (31.03.2027), pb-2026-11-10-siber-atif %8. İzlenecek: WSJ gemi soruşturmasında resmî açıklama, FinCEN olay raporu.
