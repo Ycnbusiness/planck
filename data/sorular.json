@@ -2148,9 +2148,13 @@
    "motor": 45,
    "p": 55,
    "ilk_p": 45,
-   "durum": "acik",
-   "sonuc": null,
-   "kapanis": null,
+   "durum": "kapandi",
+   "sonuc": 1,
+   "kapanis": {
+    "t": "2026-12-03",
+    "kaynak": "https://www.sozcu.com.tr/son-dakika-tuik-kasim-ayi-enflasyonu-acikladi-p386335",
+    "not": "TÜİK 3.12.2026 10:00 bülteni: Kasım yıllık TÜFE %30,08, aylık %1,11 (Sözcü; A Haber, Dijital Haber teyidi). Beklenti aylık %1,13 / yıllık %30,10 (AA Finans anketi)."
+   },
    "gecmis": [
     {
      "t": "2026-11-18",
@@ -3427,6 +3431,39 @@
    ],
    "bagli": [
     "risk-catisma"
+   ]
+  },
+  {
+   "id": "pk-2026-12-03-pqc-federal-talimat",
+   "kanal": "news",
+   "tur": "surec",
+   "q": "ABD 3 Mart 2027'ye kadar federal kurumlara kuantum sonrası şifrelemeye geçişi hızlandıran yeni, bağlayıcı bir talimat verir mi?",
+   "acilis": "2026-12-03",
+   "deadline": "2027-03-03",
+   "kriter": "3 Aralık 2026 – 3 Mart 2027 (ABD Doğu saati 23:59) arasında şu üçünden biri yayımlanırsa EVET: (a) Federal Register'da Başkanlık kararnamesi ya da ulusal güvenlik memorandumu, (b) OMB memorandumu, (c) CISA Bağlayıcı Operasyonel Direktifi ya da Acil Direktifi. NSA danışma notları, ortak açıklamalar, NIST standart ve rehber yayınları, FAR kural önerileri ile mevcut takvimi yalnız tekrarlayan ya da uygulayan metinler sayılmaz. Mevcut takvim şudur: CNSA 2.0, Haziran 2026 'Securing the Nation Against Advanced Cryptographic Attacks' kararnamesi ve OMB M-26-15 (24.06.2026) tarihleri (anahtar kurulumu 31.12.2030, imza 31.12.2031). EVET için metin bu takvimdeki bir zorunlu tarihi öne çekmeli ya da bu takvimde olmayan yeni bir zorunlu tarih koymalıdır.",
+   "kaynak_cozum": "Federal Register, whitehouse.gov/omb, cisa.gov/directives + Reuters/AP",
+   "taban": "Referans sınıfı: ABD hükümetinin şifreleme ya da yaygın yazılım/altyapı açığına dair 2020–2026 ortak uyarılarından sonra 90 gün içinde yeni bağlayıcı direktif gelme oranı. Beş vaka: SolarWinds (ED 21-01, evet), Log4j (ED 22-02, evet), Volt Typhoon rehberi (hayır), Salt Typhoon rehberi (hayır), 2024 NIST PQC standartları ve NSA rehberi (hayır). 5'te 2; iki 'evet' vakasında aktif sömürü vardı, bu kez ajanslar 'şu anki değerlendirmeyle acil ve yaygın tehdit yok' diyor. Ayrıca yalnız altı ay önce yayımlanan Haziran 2026 kararnamesi ve OMB M-26-15 geçiş takvimini zaten bağladı. Motor %20.",
+   "mercekler": [
+    "Bilgisayar bilimi: Ajanslar 'acil ve yaygın tehdit yok' dedi; pratik bir kırma yoksa bağlayıcı acil direktif için teknik gerekçe zayıf — aşağı",
+    "Siyaset bilimi (kurumlar): Açıklamaya Beyaz Saray Ulusal Siber Direktörlüğü de imza attı; yönetim yapay zekâ gündeminde hızlı yürütme kararlarını tercih ediyor — yukarı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: laboratuvarların açıklanmamış bulgularının pratik bir kırmaya dönüşüp acil direktifi tetiklemesi ya da yönetimin Haziran 2026 kararnamesi ve OMB M-26-15 tarihlerini öne çeken hızlı bir memorandum yayımlaması.",
+   "motor": 20,
+   "p": 25,
+   "ilk_p": 25,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-12-03",
+     "p": 25,
+     "motor": 20,
+     "neden": "açılış (öğle taraması; NSA/CISA/ONCD ve sekiz şirketin ortak şifreleme uyarısı). Claude +5: ONCD imzası. Tek geçiş (Dosya düzeyi). Editör DÜZELT sonrası kriter ve taban yayından önce netleştirildi."
+    }
+   ],
+   "bagli": [
+    "risk-siber"
    ]
   }
  ]

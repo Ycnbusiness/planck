@@ -12,6 +12,9 @@ Kasım'da Batı'da kamu ve ticari altyapıya peş peşe siber olaylar yaşandı:
 | İran | etkiler | Asimetrik baskı aracı; atıf olursa yaptırım riski | inkâr | 2 |
 | AB Konseyi | karar verir (yaptırım) | Siber yaptırım rejimi; oybirliği gerekir | yavaş | 2 |
 | Hedef kurumlar (FinCEN, DWP, armatörler) | etkiler | Hizmet kesintisi, itibar | savunma | 1 |
+| Beyaz Saray (ONCD, OMB) | karar verir (federal PQC talimatı) | Hızlı talimat siber güvenlikte inisiyatif gösterir; bedeli kurumlara maliyet ve takvim yükü | geçişi öne alma yönünde (ortak açıklamaya imza) | 3 |
+| CISA / NSA | karar verir (direktif) / etkiler (danışma) | "Acil tehdit yok" değerlendirmesi acil direktif gerekçesini zayıflatıyor | danışma düzeyinde | 2 |
+| Büyük teknoloji ve YZ şirketleri | etkiler | Bulguların sahibi; açıklama zamanlamasını belirler | geçiş baskısı | 2 |
 
 ## Rüzgâr kaydı (her yeni haber bir satır; bedelli sinyal ağır)
 | Tarih | Kim | Ne (kendi cümlemizle) | Yön | Bedel | Ağırlık | Kaynak |
@@ -20,6 +23,9 @@ Kasım'da Batı'da kamu ve ticari altyapıya peş peşe siber olaylar yaşandı:
 | 2026-11-25 | FinCEN (ABD Hazine) | Sistemlerin bir kısmına yetkisiz erişim doğrulandı, bazı sistemler kapatıldı; atıf yok | kamu kurumlarına saldırı ↑ | bedelli | zayıf | ABC News, Help Net Security, Federal News Network |
 | 2026-11-27 | İngiltere DWP | Siber olay nedeniyle Universal Credit başvuru ve giriş dahil bazı çevrimiçi hizmetleri kapattı; ödemeler etkilenmedi, veri sızıntısı kanıtı yok; atıf yok | yeşil | — | düşük | ITV, Xinhua |
 | 2026-12-01 | Kanada hükümeti | Global Affairs Canada'dan 125 bine kadar belgenin ele geçirildiğini, saldırganların yapay zekâ destekli araçlar kullandığını açıkladı; devlet adı verilmedi | atıf yok | bedelli (resmî açıklama) | orta | Al Jazeera, CTV/CP24 |
+| 2026-11-30 | Anthropic | Mevcut kuantum sonrası (PQC) standartlarını kuramsal olarak kırabilecek bir algoritma bulduğunu, pratik tehdit olmadığını açıkladı | ± | orta (şirket itibarı) | orta | Al Jazeera |
+| 2026-12-02/03 | NSA + CISA + Beyaz Saray ONCD | Yapay zekâ şirketlerinin son bulgularının eski şifreleme standartlarına ciddi tehdit oluşturduğunu, kurumların kuantum sonrası şifrelemeye geçişi öne almasını istedi; ikinci ortak metinde 'acil ve yaygın tehdit yok' dedi | + (geçiş baskısı) | orta (resmî danışma, bağlayıcı değil) | yüksek (talimatı verebilecek merciler) | Reuters (Cyprus Mail), Al Jazeera |
+| 2026-12-02/03 | Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle | Ortak açıklamayla kurumları PQC'ye geçişi hızlandırmaya çağırdı; bulgunun ayrıntısı verilmedi | + | orta | orta | Reuters, Al Jazeera |
 
 ## Denge
 Atıf yönüne hafif eğilim: olay sıklığı artıyor ve gemi hack soruşturması İran'ı adıyla gündeme getirdi; ama resmî atıf süreçleri haftalar-aylar sürüyor ve son üç olayın hiçbirinde atıf yok.
@@ -34,4 +40,5 @@ Atıf yönüne hafif eğilim: olay sıklığı artıyor ve gemi hack soruşturma
 - **Yapısal:** [[petrol-akaryakit]] (tanker ve LPG gemileri hedefte), [[turkiye-guvenlik-altyapi]].
 
 ## Analist notu (en son akşam turu)
+03.12 öğle: Şifreleme cephesi açıldı. Yeni soru pk-2026-12-03-pqc-federal-talimat %25 (Motor %20; denge: talimatı verebilecek merci geçişi istiyor ama "acil ve yaygın tehdit yok" dedi ve geçiş takvimi Haziran 2026 kararnamesi ile OMB M-26-15'te zaten bağlı; bu, yeni bağlayıcı talimat yerine rehber ihtimalini güçlendiriyor). Not: açıklamaya imza atanlardan Anthropic, Planck'in hesaplarını yapan yapay zekânın geliştiricisidir; içerikte açıkça yazılır.
 30.11: on-siber-yeni-devlet-atfi %60 (31.01.2027), on-siber-ab-iran-yaptirim %40 (31.03.2027), pb-2026-11-10-siber-atif %8. İzlenecek: WSJ gemi soruşturmasında resmî açıklama, FinCEN olay raporu.

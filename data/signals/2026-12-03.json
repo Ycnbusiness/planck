@@ -222,6 +222,125 @@
    ],
    "yonlendirme": "Zayıf sinyal",
    "hikaye": "kore-yarimadasi"
+  },
+  {
+   "id": "nsa-yz-sifreleme-uyarisi",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "siber",
+   "delta": 0,
+   "event": "NSA, yapay zekâ şirketlerinin son bulgularının eski şifreleme standartlarına ciddi tehdit oluşturduğunu belirten bir danışma notu yayımladı ve kurumlardan kuantum sonrası şifrelemeye (PQC) geçişi öne almalarını istedi; NSA, CISA ve Beyaz Saray Ulusal Siber Direktörlüğü'nün ortak metni ise şu anki değerlendirmeyle acil ve yaygın bir tehdit görmediğini söyledi. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI ve Oracle ortak açıklamayla aynı çağrıyı yaptı (2 Aralık ABD akşamı; Reuters 06:25 UTC). Bulgunun ayrıntısı açıklanmadı; Anthropic 30 Kasım'da PQC standartlarını kuramsal olarak zayıflatan bir algoritma duyurmuş, pratik tehdit olmadığını söylemişti.",
+   "sources": [
+    "https://cyprus-mail.com/2026/12/03/tech-giants-issue-urgent-warning-over-ai-threat-to-encrypted-data",
+    "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning",
+    "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+   ],
+   "sorular": {
+    "pk-2026-12-03-pqc-federal-talimat": [
+     null,
+     25
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 6
+   },
+   "S": 0.69,
+   "S_not": "Yeni soru: |logit(0,25) − logit(0,20)| = 0,29 → alt sınır 0,69 (TARAMA v2.2 madde 2).",
+   "K": 2,
+   "onem": 1.38,
+   "turkiye_bagi": 1,
+   "yonlendirme": "Günün Dosyası (0,4–1,4) — ilk madde, ÖNEMLİ. Haber kapısı 6.",
+   "kapilar": {
+    "1": "Kurum ve şirket yöneticisi şifreleme envanterini ve PQC geçiş takvimini bu çeyreğe çekmeyi düşünür; bireysel okur 'önce topla, sonra çöz' riskini anlar.",
+    "2": "Cihaz, tarayıcı ve mesajlaşma uygulamalarını güncel tutmak (PQC desteği güncellemelerle geliyor); şirketlerde kripto envanteri. İzlenecek gösterge: OMB/CISA talimatı.",
+    "3": true
+   },
+   "rationale": "Emsal: ABD istihbaratı ile sekiz büyük teknoloji ve YZ şirketinin, yapay zekâ bulgularının şifrelemeyi tehdit ettiği gerekçesiyle ilk ortak uyarısı. Sicilde soru yoktu; tek soru açıldı (açık soru tavanı 70 doldu, ikinci emsal sorusu 'YZ şirketi yeni kriptanaliz bulgusu açıklar mı' açılmadı, akşam turu tavan boşalırsa açabilir). Çıkar beyanı: Anthropic, Planck'in hesabını yapan modelin geliştiricisi.",
+   "hikaye": "siber-saldirilar",
+   "editor": "YAYINLA (2. bakış)"
+  },
+  {
+   "id": "tuik-kasim-tufe",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": null,
+   "delta": 0,
+   "event": "TÜİK: Kasım 2026'da TÜFE aylık %1,11, yıllık %30,08 (beklenti aylık %1,13, yıllık %30,10).",
+   "sources": [
+    "https://www.sozcu.com.tr/son-dakika-tuik-kasim-ayi-enflasyonu-acikladi-p386335",
+    "https://www.ahaber.com.tr/ekonomi/2026/12/03/2026-kasim-ayi-enflasyon-rakamlari-belli-oldu"
+   ],
+   "sorular": {
+    "pk-2026-11-18-tufe-kasim-30": "KAPANDI: EVET (Dedik %55 · Oldu)",
+    "pk-2026-11-18-tcmb-aralik-35": [
+     45,
+     45
+    ],
+    "pk-2026-11-18-tufe-yilsonu-30": [
+     50,
+     50
+    ],
+    "q-tr-tufe-30": [
+     52,
+     52
+    ],
+    "pk-2026-11-18-emekli-zam-105": [
+     47,
+     47
+    ]
+   },
+   "lr": "Beklentiyle neredeyse aynı (2 baz puan altında) → LR < 1,2; sayılar oynamadı (ANAYASA §3).",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 3,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "yonlendirme": "Zayıf Sinyal Defteri + Dedik/Oldu taslağı (posts/2026-12-03-kapandi-pk-2026-11-18-tufe-kasim-30, cuma 18:00).",
+   "rationale": "Hakem işi: sabah taramasının devrettiği soru kapatıldı. Veri beklentiyle uyumlu, TCMB 12 Aralık sorusu (%45) oynatılmadı."
+  },
+  {
+   "id": "huang-senato-oturumu",
+   "ogle": true,
+   "class": "İZLEME",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "event": "Nvidia CEO'su Huang bugün (3 Aralık, ABD saatiyle) Senato Bankacılık Komitesi'nde açık oturumda ifade veriyor; oturum bu tarama sırasında henüz yapılmamıştı. Bağlam (2 Aralık, sabah taramasının penceresi): 1 Aralık'taki kapalı Temsilciler Meclisi görüşmesinde bazı Nvidia çiplerinin Çin'e saptırıldığını kabul ettiği bildirildi (Fortune, TechCrunch); Senato komite başkanı Ticaret Bakanlığı'ndan kayıtların korunmasını istedi, BIS müsteşarı 10 Aralık'ta ifadeye çağrıldı.",
+   "sources": [
+    "https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/",
+    "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+   ],
+   "sorular": {
+    "nv-3": [
+     45,
+     45
+    ],
+    "on-abdcin-h200-iptal": [
+     29,
+     29
+    ],
+    "pk-2026-11-21-nvidia-cin-cip": [
+     15,
+     15
+    ]
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "yonlendirme": "data/izleme.json (bitiş 05.12). Kişinin hukuki durumu sorulmaz (ANAYASA §9/3, v2.2); yalnız kurum soruları (BIS kuralı, lisans iptali).",
+   "hikaye": "nvidia-huang"
   }
- ]
+ ],
+ "ogle": {
+  "calisma": "2026-12-03 öğle (12:10 TSİ)",
+  "pencere": "2026-12-03 04:00 → 12:40 TSİ",
+  "not": "Yeni: NSA + 8 şirketin şifreleme uyarısı → Dosya ilk madde (S×K 1,38, ÖNEMLİ); TÜİK Kasım TÜFE → soru kapandı (evet), zayıf sinyal; Huang Senato oturumu → izleme. Kırmızı çizgi olayı yok. Ana akış adayı yok (bugünün tek Olay ve Cevap hakkı 11:00 Hürmüz'de)."
+ }
 }
