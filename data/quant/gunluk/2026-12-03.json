@@ -1,0 +1,179 @@
+{
+ "tarih": "2026-12-03",
+ "referans_seans": "02.12.2026 kapanışı (03.12 07:55 TSİ'de toplandı; TÜİK Kasım TÜFE 10:00'da henüz açıklanmadı)",
+ "fiyatlar": {
+  "usdtry_tcmb": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "TCMB gösterge kuru sayfası okunmadı; piyasa kotasyonu gösterge sayılmadı"
+  },
+  "usdtry_piyasa": {
+   "deger": 50.8638,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-2-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3796343",
+   "saat": "02.12.2026 18:29:30 (+03:00)",
+   "not": "satış; alış 50,8613"
+  },
+  "eurtry_piyasa": {
+   "deger": 55.2751,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-2-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3796343",
+   "saat": "02.12.2026 18:29:20 (+03:00)",
+   "not": "satış; alış 55,2637; TCMB gösterge değil"
+  },
+  "bist100_kapanis": {
+   "deger": 11107.58,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-2-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3796343",
+   "saat": "02.12.2026 18:30 (+03:00)",
+   "not": "günlük %-0,30; gün içi 11.067,80–11.194,77"
+  },
+  "gram_altin_tl": {
+   "deger": 5972.41,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-2-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3796343",
+   "saat": "02.12.2026 18:30 (+03:00)",
+   "not": "Kapalı Çarşı, sayfada ayrı saat yok"
+  },
+  "ons_altin_usd": {
+   "deger": 3635.58,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-2-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3796343",
+   "saat": "02.12.2026 18:29 (+03:00)",
+   "not": "tablo satış; BHT metni 3.639 (18:30). Rio Times 3.686 (23:53, farklı an) — kaynaklar arası fark"
+  },
+  "brent_usd": {
+   "deger": 96.23,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-2-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3796343",
+   "saat": "02.12.2026 18:30 (+03:00)",
+   "not": "Rio Times canlı tablo 92,73 (02.12 23:53, farklı an/kaynak)"
+  },
+  "bitcoin_usd": {
+   "deger": 59377,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-2-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3796343",
+   "saat": "02.12.2026 (saat yok)",
+   "not": "Bloomberg HT sayfası"
+  },
+  "abd_2y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "Kaynaklı güncel değer bulunamadı"
+  },
+  "abd_10y": {
+   "deger": 5.076,
+   "kaynak": "https://www.riotimesonline.com/global-economy-briefing-december-2-2026/",
+   "saat": "02.12.2026 23:53 (canlı tablo, saat dilimi belirtilmemiş)",
+   "not": "ana metin 01.12 kapanışı %5,074"
+  },
+  "tr_2y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "Güncel kaynaklı değer bulunamadı (son kayıtlı 25.11 verisi eski)"
+  },
+  "tr_10y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "Güncel kaynaklı değer bulunamadı (son kayıtlı 24.11 verisi eski)"
+  }
+ },
+ "piyasa_fiyatlamasi": {
+  "fed_aralik_2026_9aralik": {
+   "deger": {
+    "artirim_25bp": 98.1,
+    "sabit": 1.9,
+    "indirim": null
+   },
+   "kaynak": "https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds",
+   "saat": "sayfa güncelleme 30.11.2026 10:00 ET; rakam 25.11 tarihli, CME FedWatch'a atfen",
+   "not": "İkincil aktarım; CME sayfası okundu ama olasılık tablosu yok; yarım puanlık artırım 'none'. Dünkü Kalshi değeri (01.12) bugün yenilenemedi: sayfa okunamadı"
+  },
+  "fed_ocak_2027": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "CME FedWatch ve Kalshi bugün okunamadı; kaynaklı güncel değer yok"
+  },
+  "tcmb_sonraki_ppk": {
+   "deger": {
+    "politika_faizi_mevcut": 36.0,
+    "anket_beklenti_aralik_ppk": 35.0
+   },
+   "kaynak": "https://www.endeks24.com/veri-gunu/2026-12-10-ppk",
+   "saat": "sayfa güncelleme saati yok; Milliyet 19.11.2026 17:46 aynı beklentiyi TCMB Kasım Piyasa Katılımcıları Anketi'ne atfediyor",
+   "not": "PPK 10.12.2026 14:00; ortalama beklenti %35,00 (indirim/sabit sayısı ve swap yok); mevcut faiz %36 (23.10.2026 kararı)"
+  },
+  "polymarket_kalshi_resesyon": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "Bulunamadı"
+  },
+  "polymarket_kalshi_brent_esik": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "Bulunamadı"
+  }
+ },
+ "oynaklik": {
+  "altin_gvz": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "İma edilen oynaklık bulunamadı; kaynaklı günlük fiyat serisi yok, 30 günlük gerçekleşen oynaklık hesaplanmadı"
+  },
+  "brent_ovx": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "İma edilen oynaklık bulunamadı; kaynaklı günlük fiyat serisi yok, 30 günlük gerçekleşen oynaklık hesaplanmadı"
+  },
+  "bist100": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "İma edilen oynaklık bulunamadı; kaynaklı günlük fiyat serisi yok, 30 günlük gerçekleşen oynaklık hesaplanmadı"
+  },
+  "usdtry": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "İma edilen oynaklık bulunamadı; kaynaklı günlük fiyat serisi yok, 30 günlük gerçekleşen oynaklık hesaplanmadı"
+  },
+  "vix": {
+   "deger": 18.38,
+   "kaynak": "https://www.riotimesonline.com/global-economy-briefing-december-2-2026/",
+   "saat": "02.12.2026 23:53 (canlı tablo)",
+   "etiket": "ima edilen (VIX)",
+   "not": "ana metin 01.12 kapanışı 19,26"
+  }
+ },
+ "takvim_7gun": {
+  "saat": "03.12.2026 07:55 TSİ",
+  "olaylar": [
+   {
+    "tarih": "2026-12-03",
+    "olay": "TÜİK Kasım TÜFE 10:00 (sabit takvim)"
+   },
+   {
+    "tarih": "2026-12-04",
+    "olay": "ABD Kasım istihdam raporu (doğrulanmadı, sabit takvim)"
+   },
+   {
+    "tarih": "2026-12-09",
+    "olay": "Fed FOMC kararı (toplantı 8–9 Aralık, 14:00 ET)",
+    "kaynak": "https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds"
+   },
+   {
+    "tarih": "2026-12-10",
+    "olay": "TCMB PPK 14:00",
+    "kaynak": "https://www.endeks24.com/veri-gunu/2026-12-10-ppk",
+    "not": "7 günlük pencerenin sınırında"
+   }
+  ],
+  "bulunamayan": "ABD TÜFE ve OPEC+ tarihi kaynaklı bulunamadı"
+ },
+ "diger": {
+  "abd_endeksleri_not": "S&P 500 7.401,26 (-%0,04), Dow 51.257,32 (+%0,63) 02.12 kapanışı: yalnız arama sonucu başlığındaki X gönderisinden (https://x.com/marketsday/status/2128298665924276730); sayfa okunamadı, kayda alınmadı"
+ },
+ "gozlem": "BIST, döviz, altın, Brent, Bitcoin 02.12 18:30 kaynaklı. Toplanamayan: TCMB gösterge kur, ABD 2y, TR 2y/10y, oynaklık (VIX hariç), Fed Ocak, TCMB swap, tahmin piyasaları. Kaynaklar arası fark: Brent 96,23 (BHT) / 92,73 (Rio); ons 3.635,58 / 3.686."
+}
