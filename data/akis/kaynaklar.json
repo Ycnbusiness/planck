@@ -1,0 +1,29 @@
+{
+ "rss": {
+  "BBC World": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "BBC Business": "https://feeds.bbci.co.uk/news/business/rss.xml",
+  "BBC Türkçe": "https://feeds.bbci.co.uk/turkce/rss.xml",
+  "Al Jazeera": "https://www.aljazeera.com/xml/rss/all.xml",
+  "Guardian World": "https://www.theguardian.com/world/rss",
+  "Guardian Business": "https://www.theguardian.com/business/rss",
+  "DW": "https://rss.dw.com/rdf/rss-en-all",
+  "France 24": "https://www.france24.com/en/rss",
+  "NPR World": "https://feeds.npr.org/1004/rss.xml",
+  "CNBC Top": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+  "CNBC World": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+  "Euronews": "https://www.euronews.com/rss",
+  "Anadolu (EN)": "https://www.aa.com.tr/en/rss/default?cat=guncel",
+  "Hurriyet Daily News": "https://www.hurriyetdailynews.com/rss",
+  "Times of Israel": "https://www.timesofisrael.com/feed/",
+  "Middle East Eye": "https://www.middleeasteye.net/rss",
+  "Kyiv Independent": "https://kyivindependent.com/news-archive/rss/",
+  "Nikkei Asia": "https://asia.nikkei.com/rss/feed/nar",
+  "Google News: Reuters": "https://news.google.com/rss/search?q=when:2h+site:reuters.com&hl=en-US&gl=US&ceid=US:en",
+  "Google News: AP": "https://news.google.com/rss/search?q=when:2h+site:apnews.com&hl=en-US&gl=US&ceid=US:en",
+  "Google News: Bloomberg": "https://news.google.com/rss/search?q=when:2h+site:bloomberg.com&hl=en-US&gl=US&ceid=US:en",
+  "Google News TR": "https://news.google.com/rss?hl=tr&gl=TR&ceid=TR:tr",
+  "Google News World": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en",
+  "Google News Business": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en"
+ },
+ "gdelt": "https://api.gdeltproject.org/api/v2/doc/doc?query=sourcelang:english%20(Iran%20OR%20Hormuz%20OR%20Turkey%20OR%20Russia%20OR%20Ukraine%20OR%20China%20OR%20Taiwan%20OR%20Fed%20OR%20oil%20OR%20Nvidia%20OR%20OpenAI%20OR%20tariff)&mode=artlist&format=json&timespan=1h&maxrecords=150&sort=datedesc"
+}

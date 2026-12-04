@@ -136,6 +136,9 @@ Takvim formatları olay şişirmez; sessiz gün sessiz kalır.
 
 ### Günlük takvim (saatler)
 - 08:30 — pazartesi Haftanın Soruları Reel'i; diğer günler varsa olay gönderisi.
+- **Haber akışı (05.12.2026, Yusuf: "Bize sürekli haber taşıyacak ücretsiz bir agent lazım"):** `.github/workflows/haber-akisi.yml` 15 dakikada bir `scripts/akis.py`'yi çalıştırır (GitHub Actions, depo açık → ücretsiz; LLM yok). 24 RSS akışı (BBC, Al Jazeera, Guardian, DW, France 24, NPR, CNBC, Euronews, AA, Hürriyet DN, Times of Israel, MEE, Kyiv Independent, Nikkei, Google News üzerinden Reuters/AP/Bloomberg ve TR/Dünya/İş başlıkları) + GDELT okunur, başlıklar kümelenir, `data/akis/son.json`'a puanlı yazılır (kaynak sayısı, hikâye eşleşmesi, tazelik). Kaynak listesi `data/akis/kaynaklar.json`, hikâye anahtar kelimeleri `data/akis/anahtar.json`.
+  - **Turlar önce `data/akis/son.json`'u okur.** `kaynak_sayisi ≥ 2` ve iki farklı yayıncı = iki bağımsız kaynak şartı karşılanmış sayılır (aynı ajansın kopyası değilse); WebSearch yalnız rakamlar için ya da tek kaynaklı kümede gerekir. Rakam doğrulamasında kümedeki linkler WebFetch ile okunur.
+  - Akış ham veridir, karar değildir: haber kapısı, S×K, bahis testi ve editör hükmü aynen geçerli.
 - **Deney 05.12.2026 (Yusuf: "Gerekli düzenlemeyi yap ve dene"), 2 hafta, 19.12'de ölçülür:**
   - **Reel önce:** ana akışta olay Reel'i 11:00'de, aynı olayın carousel'i 12:00'de. Kuyrukta saat ne yazarsa yazsın sabah turu bu sırayla planlar. Gerekçe (28.11–04.12 Business Suite): carousel erişimi 12–31 hesap (neredeyse yalnız takipçi), Reel erişimi 77–490 hesap; yeni kişiye ulaşan tek format Reel.
   - **Konu sınırı:** aynı hikâye klasörü (hikayeler/) en fazla 2 gün üst üste ana akış konusu olur; 3. gün aynı hikâyeden gelen olay Dosya maddesine iner, ana akışa bir sonraki en yüksek S×K olay çıkar. (1–3 Aralık Hürmüz üç gün üst üste; 3. günün Reel'i 32 görüntüleme.)
