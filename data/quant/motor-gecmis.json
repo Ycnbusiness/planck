@@ -677,5 +677,61 @@
   "motor": null,
   "kaynak_turu": null,
   "not": "hesaplanmadı: VIX 18,38 var ama güncel Nasdaq kapanışı kaynaklı okunamadı"
+ },
+ {
+  "tarih": "2026-12-04",
+  "soru": "q-tcmb-aralik",
+  "motor": 6,
+  "kaynak_turu": "resmi-tahmin",
+  "not": "ForInvest anketi 16 sabit / 1 indirim (17 katılımcı, 01.12 16:26); yayınlanan p %62 ile büyük fark"
+ },
+ {
+  "tarih": "2026-12-04",
+  "soru": "q-tr-tufe-30",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: Kasım TÜFE yıllık %30,08 açıklandı, Aralık aylık beklentisi/yıl sonu anketi yok; gereken Aralık aylık ≈<%0,83"
+ },
+ {
+  "tarih": "2026-12-04",
+  "soru": "q-usdtry-60",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: güvenilir oynaklık yok (gerçekleşen n=7, %1,3 — karışık seri)"
+ },
+ {
+  "tarih": "2026-12-04",
+  "soru": "q-fed-artirim",
+  "motor": 96,
+  "kaynak_turu": "piyasa",
+  "not": "Kalshi Aralık 25bp artırım %94 (29.11, ikincil aktarım; FedWatch bugün okunamadı), sonrası koşullu %35 taban data/quant.json'dan; kaynak 99→96 Kalshi'ye geçti"
+ },
+ {
+  "tarih": "2026-12-04",
+  "soru": "q-abd-resesyon",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: ABD 2y/10y/işsizlik girdisi güncel değil"
+ },
+ {
+  "tarih": "2026-12-04",
+  "soru": "q-brent-110",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: OVX yok; gerçekleşen %37,4 (n=11) zayıf seri, motora verilmedi"
+ },
+ {
+  "tarih": "2026-12-04",
+  "soru": "q-altin-4500",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: GVZ yok; gerçekleşen %32,7 (n=11) zayıf seri, motora verilmedi"
+ },
+ {
+  "tarih": "2026-12-04",
+  "soru": "q-nasdaq-25",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: Nasdaq/VIX 03.12 kaynaklı yok"
  }
 ]
