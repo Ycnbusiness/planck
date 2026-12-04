@@ -589,7 +589,7 @@
    "mercekler": [],
    "on_otopsi": "Enerji şoku tüketimi beklenenden hızlı düşürür.",
    "motor": 25.0,
-   "p": 33,
+   "p": 37,
    "ilk_p": 32,
    "durum": "acik",
    "sonuc": null,
@@ -606,6 +606,12 @@
      "p": 33,
      "motor": 25.0,
      "neden": "10 yıllık getiri %5'e yaklaştı, 2 yıllık +18 bp; motor 25, Claude +8"
+    },
+    {
+     "t": "2026-12-04",
+     "p": 37,
+     "motor": 25.0,
+     "neden": "04.12 akşam: ABD Kasım tarım dışı istihdam −6 bin (beklenti ≈+90 bin; Temmuz'dan beri ilk negatif), Eylül–Ekim toplam −78 bin revizyon, işsizlik %4,0 (işgücü daralmasıyla). LR 1,2. Kaynak: BigGo/AP (Korea Times), TipRanks, CNBC başlığı."
     }
    ]
   },
@@ -694,7 +700,7 @@
    "mercekler": [],
    "on_otopsi": "Kazançlar faiz artışını telafi eder ve düşüş %15–20 bandında kalır.",
    "motor": 36.0,
-   "p": 31,
+   "p": 33,
    "ilk_p": 45,
    "durum": "acik",
    "sonuc": null,
@@ -717,6 +723,12 @@
      "p": 31,
      "motor": 36.0,
      "neden": "Nasdaq %1,6 yükseldi, VIX 17,49; motor 36, Claude −5"
+    },
+    {
+     "t": "2026-12-04",
+     "p": 33,
+     "motor": 36.0,
+     "neden": "04.12 akşam: OpenAI gelir haberi sonrası ABD seansında Nvidia ≈−%8, Broadcom ≈−%8, AMD ≈−%9, Nasdaq gün içi ≈−%2 (AP, BigGo). LR 1,1."
     }
    ]
   },
@@ -2251,7 +2263,7 @@
    ],
    "on_otopsi": "Yanılırsak: Hürmüz/ABD–İran tarafında beklenmedik ateşkes ya da tersine arz kesintisi.",
    "motor": 38.0,
-   "p": 36,
+   "p": 39,
    "ilk_p": 42,
    "durum": "acik",
    "sonuc": null,
@@ -2310,6 +2322,12 @@
      "p": 36,
      "motor": 38.0,
      "neden": "04.12 sabah: Brent 92,94 $ (3 Aralık uzlaşma, −%2,5). Motor %38 (eşik −%3,2, σ %40, 27 gün); Claude −2 (Hürmüz'de mayın açıklamaları, İran'ın enerji tesisi tehdidi)."
+    },
+    {
+     "t": "2026-12-04",
+     "p": 39,
+     "motor": 38.0,
+     "neden": "04.12 akşam: Brent gün içinde ≈−%2,2–2,6 ile ≈90,5–90,9 $ (AP, BigGo, TipRanks). LR 1,15."
     }
    ]
   },

@@ -272,11 +272,92 @@
    "turkiye_bagi": 0,
    "yonlendirme": "Zayıf Sinyal Defteri",
    "rationale": "Haber kapısı 3; küresel sıkılaşma temasını (Fed artırım beklentisi, ECB) doğruluyor, açık soru oynamıyor. B katmanı teyit (Reuters/Bloomberg) bu turda okunmadı."
+  },
+  {
+   "id": "abd-istihdam-kasim",
+   "class": "YEŞİL",
+   "risk": "abd-ekonomi",
+   "delta": 0,
+   "sorular": {
+    "q-abd-resesyon": [
+     33,
+     37
+    ],
+    "pk-2026-11-18-tcmb-aralik-35": [
+     45,
+     45
+    ]
+   },
+   "lr": "1,2",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.18,
+   "K": 2,
+   "onem": 0.36,
+   "turkiye_bagi": 1,
+   "event": "ABD Kasım tarım dışı istihdam −6 bin (beklenti 80–90 bin; Temmuz'dan beri ilk negatif), Ekim aşağı revize (144 bin), işsizlik %4,1→%4,0, saatlik ücret aylık +%0,2. 10 yıllık getiri ≈%5,07→%5,00. Fed 8–9 Aralık'ta toplanıyor, artırım bekleniyor.",
+   "rationale": "Haber kapısı 5, S×K 0,36 → Günün Dosyası 4. madde (akşam).",
+   "sources": [
+    "https://www.koreatimes.co.kr/world/20261205/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-majority-of-us-stocks-rise",
+    "https://finance.biggo.com/news/901915c7-0c45-4f8b-9dae-312c2c9f1ba5",
+    "https://www.tipranks.com/news/nasdaq-futures-fall-on-concerns-about-openais-q4-revenue-weakness-and-a-dismal-november-jobs-report"
+   ],
+   "yonlendirme": "Günün Dosyası 4. madde",
+   "hikaye": "abd-ekonomi-fed",
+   "tarama": "akşam"
+  },
+  {
+   "id": "yz-hisseleri-abd-seansi",
+   "class": "YEŞİL",
+   "risk": "yz-issizlik",
+   "delta": 0,
+   "sorular": {
+    "q-nasdaq-25": [
+     31,
+     33
+    ]
+   },
+   "lr": "1,1",
+   "S": 0.1,
+   "K": 2,
+   "onem": 0.19,
+   "turkiye_bagi": 0,
+   "event": "OpenAI gelir haberi sonrası 4 Aralık ABD seansında (seans ortası) Nvidia ≈−%8, Broadcom ≈−%8, AMD ≈−%9, Nasdaq ≈−%2; Brent ≈−%2,2–2,6 ile ≈90,5–90,9 $.",
+   "rationale": "Öğle maddesinin devamı; Dosya 3. madde güncellendi. Brent-90 yıl sonu sorusu 36→39 (LR 1,15).",
+   "sources": [
+    "https://www.koreatimes.co.kr/world/20261205/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-majority-of-us-stocks-rise",
+    "https://finance.biggo.com/news/64eb3ef9-5df3-4443-9ea6-ceff03ed785d"
+   ],
+   "yonlendirme": "Günün Dosyası 3. madde güncellemesi",
+   "hikaye": "yz-ekonomisi",
+   "tarama": "akşam"
   }
  ],
  "ogle": {
   "calisma": "2026-12-04 öğle (12:10 TSİ)",
   "pencere": "2026-12-04 04:00 → 12:30 TSİ",
   "not": "Yeni: OpenAI gelir haberi sonrası Asya'da yapay zekâ satışı (KOSPI −%5,01, sidecar) → Günün Dosyası 3. madde (haber kapısı 5, S×K 0; editör 2. bakış YAYINLA). Hindistan MB sürpriz 50 bp artırım → Zayıf Sinyal. Kırmızı çizgi olayı yok. Ana akış adayı yok (günün Olay ve Cevap hakkı 11:00 kripto/şifreleme). Kapsam dışı/eski: ABD Section 301 tarife haberi (24.11–2.12), Çorum-İskilip M5,5 depremi (3.12 15:01, sabah penceresi)."
+ },
+ "aksam": {
+  "saat": "2026-12-04T20:30+03:00",
+  "not": "Akşam Dosya görevi: 2 yeni gelişme (ABD istihdamı, ABD'de YZ hisseleri). ≥12 önemde yeni olay yok. Riyad'a Husi füzesi ve Hürmüz mayın iddiası hâlâ tek kaynak/doğrulanmamış; Çorum depremi için 2026 tarihli kaynak bulunamadı, kullanılmadı. 2031 risk endeksi değişmedi.",
+  "sicil": {
+   "q-abd-resesyon": [
+    33,
+    37
+   ],
+   "q-nasdaq-25": [
+    31,
+    33
+   ],
+   "pk-2026-11-18-brent-90-yilsonu": [
+    36,
+    39
+   ]
+  }
  }
 }

@@ -1,6 +1,6 @@
 {
  "date": "4 ARALIK 2026",
- "durum": "sabah taraması: 2 madde (Brent/ABD üretimi, Huang Senato oturumu). Editör: 1. bakış DÜZELT → uygulandı (Ukrayna maddesi Zayıf Sinyal'e, Huang ifadesi yumuşatıldı, Brent kaynakları). Akşam turu son editör bakışı ve kart üretimi (news/dosya.js). · Öğle taraması (12:30 TSİ): 3. madde OpenAI gelir haberi / Asya satışı eklendi, editör 2. bakışta YAYINLA.",
+ "durum": "sabah taraması: 2 madde (Brent/ABD üretimi, Huang Senato oturumu). Editör: 1. bakış DÜZELT → uygulandı (Ukrayna maddesi Zayıf Sinyal'e, Huang ifadesi yumuşatıldı, Brent kaynakları). Akşam turu son editör bakışı ve kart üretimi (news/dosya.js). · Öğle taraması (12:30 TSİ): 3. madde OpenAI gelir haberi / Asya satışı eklendi, editör 2. bakışta YAYINLA. · Akşam taraması (20:00 TSİ): 4. madde ABD Kasım istihdamı eklendi; 3. madde Wall Street seansıyla güncellendi.",
  "items": [
   {
    "tag": "Petrol",
@@ -71,15 +71,15 @@
   },
   {
    "tag": "Yapay zekâ",
-   "title": "OpenAI gelir haberi Asya borsalarını sarstı",
-   "text": "Wall Street Journal, OpenAI'ın yıllıklandırılmış gelirinin Kasım sonunda yaklaşık 50 milyar dolarda iki aydır yatay kaldığını ve şirketin dördüncü çeyrek iç hedefinin yaklaşık yüzde 20 altında olduğunu yazdı; rakamlar şirket açıklaması değil, gazetenin haberi. Güney Kore'nin KOSPI endeksi 4 Aralık'ta yüzde 5,01 düşüşle kapandı ve Kore Borsası satış yönlü program işlemlerini beş dakika durdurdu; Nikkei 225 yaklaşık yüzde 2,7 düşüşle 60.000 puanın altında kapandı.",
+   "title": "OpenAI gelir haberi önce Asya'yı, sonra Wall Street'i sarstı",
+   "text": "Wall Street Journal'a göre OpenAI'ın geliri dördüncü çeyrek iç hedefinin yaklaşık yüzde 20 altında; rakam şirket açıklaması değil. KOSPI 4 Aralık'ta yüzde 5,01 düştü; ABD'de aynı gün seans ortasında Nvidia, Broadcom ve AMD yüzde 8 civarında geriledi.",
    "risk": "Microsoft, Alphabet, Amazon ve Meta'dan en az biri 15 Şubat 2027'ye kadar 2027 yatırım harcaması planını düşürdüğünü açıklar mı?",
    "from": 13,
    "to": 13,
    "deadline": "15.02.2027",
    "pq": "",
    "pp": null,
-   "pdo": "Yapay zekâ yatırımları çip, enerji ve borsa zincirini dünya genelinde etkiliyor; en büyük model şirketinin geliri beklentinin altında kalırsa bulut devlerinin 2027 harcama planları sorgulanır. Kesinti 100'de 87 durumda gelmez. Tabanı yok; bu tür 100 tahminimizin yaklaşık 13'ünün gerçekleşmesini bekleriz. Bireysel olarak yapılacak yok; izlenecek gösterge: Ocak sonu bilançolarındaki 2027 yatırım rehberleri.",
+   "pdo": "Yapay zekâ yatırımları çip, enerji ve borsa zincirini dünya genelinde etkiliyor; kesinti 100'de 87 durumda gelmez, izlenecek gösterge Ocak sonu bilançolarındaki 2027 yatırım rehberleri.",
    "haber_kapisi": {
     "olcek": 2,
     "yenilik": 1,
@@ -96,11 +96,52 @@
     "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
     "https://www.koreatimes.co.kr/economy/20261204/kospis-seven-day-rally-derailed-by-openai-revenue-concerns",
     "https://www.koreajoongangdaily.com/business/kospi-tumbles-5-to-end-6day-winning-streak/13007200",
-    "https://tradingeconomics.com/japan/stock-market/news/580628"
+    "https://tradingeconomics.com/japan/stock-market/news/580628",
+    "https://www.koreatimes.co.kr/world/20261205/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-majority-of-us-stocks-rise",
+    "https://finance.biggo.com/news/64eb3ef9-5df3-4443-9ea6-ceff03ed785d"
    ],
    "kunye_kaynak": "The Wall Street Journal (Bloomberg aktarımıyla), Korea Times, Korea JoongAng Daily, Trading Economics",
    "beyan": "Beyan: Planck'in hesabını yapan Claude'u geliştiren Anthropic, OpenAI'ın rakibidir.",
-   "not": "Öğle taraması 04.12 ekledi. S×K 0 (LR<1,2, tek kaynaklı gelir iddiası); haber kapısı 5 → Dosya (v2.2 m.4). Açık soru tavanı dolu, yeni soru açılmadı. Hisse/endeks yönü yok (SPK). Çıkar beyanı açıklamaya girmeli. Editör: DÜZELT (Nikkei kapanışı %2,7; çeyrek hedefi; LR<1,2 → 13→13; frekans cümlesi; B katmanı kaynak; çıkar beyanı) → YAYINLA (2. bakış, öğle editörü ayrı çalıştırma)"
+   "not": "Öğle taraması 04.12 ekledi. S×K 0 (LR<1,2, tek kaynaklı gelir iddiası); haber kapısı 5 → Dosya (v2.2 m.4). Açık soru tavanı dolu, yeni soru açılmadı. Hisse/endeks yönü yok (SPK). Çıkar beyanı açıklamaya girmeli. Editör: DÜZELT (Nikkei kapanışı %2,7; çeyrek hedefi; LR<1,2 → 13→13; frekans cümlesi; B katmanı kaynak; çıkar beyanı) → YAYINLA (2. bakış, öğle editörü ayrı çalıştırma) · Akşam 04.12: ABD seansı (AP/Korea Times, BigGo) eklendi; q-nasdaq-25 31→33 (LR 1,1). Seans kapanmadan yazıldı, kapanış rakamı kullanılmadı.",
+   "diger": {
+    "q-nasdaq-25": [
+     31,
+     33
+    ]
+   }
+  },
+  {
+   "tag": "ABD ekonomisi",
+   "title": "ABD'de istihdam Kasım'da beklenmedik biçimde azaldı",
+   "text": "ABD'de tarım dışı istihdam Kasım'da 6 bin kişi azaldı; piyasa 80–90 bin artış bekliyordu ve Ekim verisi aşağı revize edildi. İşsizlik oranı yüzde 4,1'den 4,0'a indi; Fed 8–9 Aralık'ta toplanıyor ve artırım bekleniyor.",
+   "risk": "ABD 8 Kasım 2027'ye kadar resesyona girer mi?",
+   "from": 33,
+   "to": 37,
+   "deadline": "08.11.2027",
+   "pq": "TCMB 12 Aralık'a kadar Aralık PPK'sında politika faizini yüzde 35 ya da altına indirir mi?",
+   "pp": 45,
+   "pdo": "Zayıf istihdam Fed'in sıkılaştırma hızını yumuşatabilir ve TCMB üzerindeki dış baskıyı biraz azaltır, ama kararı Kasım enflasyonu ve rezervler belirleyecek; izlenecek gösterge 9 Aralık Fed kararı.",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.18,
+   "K": 2,
+   "onem": 0.36,
+   "turkiye_bagi": 1,
+   "soru": "q-abd-resesyon",
+   "pq_soru": "pk-2026-11-18-tcmb-aralik-35",
+   "hikaye": "abd-ekonomi-fed",
+   "kaynaklar": [
+    "https://www.koreatimes.co.kr/world/20261205/nvidia-and-other-ai-stocks-drag-down-wall-street-even-as-majority-of-us-stocks-rise",
+    "https://finance.biggo.com/news/901915c7-0c45-4f8b-9dae-312c2c9f1ba5",
+    "https://www.tipranks.com/news/nasdaq-futures-fall-on-concerns-about-openais-q4-revenue-weakness-and-a-dismal-november-jobs-report",
+    "https://www.bls.gov/news.release/empsit.htm"
+   ],
+   "kunye_kaynak": "BLS, AP (Korea Times aktarımıyla), BigGo Finance, TipRanks",
+   "not": "Akşam taraması 04.12 ekledi. Haber kapısı 5, S×K 0,36 → Dosya (v2.2 m.4). TCMB sorusu oynamadı (LR≈1). Beklenti kaynaklar arasında 80–90 bin; işgücü daralması açıklaması tek kaynaklı, kullanılmadı."
   }
  ]
 }

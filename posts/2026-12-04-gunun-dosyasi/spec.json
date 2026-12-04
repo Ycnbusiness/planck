@@ -1,6 +1,6 @@
 {
  "date": "4 ARALIK 2026",
- "lede": "ABD üretimi rekorda, Brent 93 doların altında; Nvidia CEO'su Senato'da kaçakçılığı kabul etti; OpenAI gelir haberi Asya borsalarını sarstı.",
+ "lede": "Brent 93 doların altında; Nvidia CEO'su Senato'da kaçakçılığı kabul etti; OpenAI haberi borsaları sarstı; ABD'de istihdam azaldı.",
  "items": [
   {
    "tag": "Petrol",
@@ -9,10 +9,10 @@
    "risk": "Brent 31 Aralık 2026'ya kadar herhangi bir günde 100 doların üstünde kapanır mı?",
    "from": 56,
    "to": 44,
-   "deadline": "31.12.2026",
    "pq": "İstanbul'da motorin litre fiyatı 31 Ocak 2027'de 90 TL'nin altında olur mu?",
    "pp": 33,
-   "pdo": "Brent'te 100 dolar 100'de 56 durumda görülmez. Arz fazlası beklentisi pompa fiyatındaki yukarı baskıyı sınırlıyor; Ocak ÖTV adımı ayrı bir etken. İzlenecek gösterge: haftalık EIA stok verisi."
+   "pdo": "Brent'te 100 dolar 100'de 56 durumda görülmez. Arz fazlası beklentisi pompa fiyatındaki yukarı baskıyı sınırlıyor; Ocak ÖTV adımı ayrı bir etken. İzlenecek gösterge: haftalık EIA stok verisi.",
+   "deadline": "31.12.2026"
   },
   {
    "tag": "Çip",
@@ -21,22 +21,34 @@
    "risk": "ABD 31 Mart 2027'ye kadar Çin'e yapay zekâ çipi satışına yeni kısıtlama getirir mi?",
    "from": 45,
    "to": 47,
-   "deadline": "31.03.2027",
    "pq": "",
    "pp": null,
-   "pdo": "Yeni kısıtlama 100'de 53 durumda gelmez. Çip zinciri yapay zekâ yatırımlarını ve teknoloji fiyatlarını dünya genelinde etkiliyor. Bireysel olarak yapılacak yok; izlenecek gösterge: Ticaret Bakanlığı'nın (BIS) kural ve lisans açıklamaları."
+   "pdo": "Yeni kısıtlama 100'de 53 durumda gelmez. Çip zinciri yapay zekâ yatırımlarını ve teknoloji fiyatlarını dünya genelinde etkiliyor. Bireysel olarak yapılacak yok; izlenecek gösterge: Ticaret Bakanlığı'nın (BIS) kural ve lisans açıklamaları.",
+   "deadline": "31.03.2027"
   },
   {
    "tag": "Yapay zekâ",
-   "title": "OpenAI gelir haberi Asya borsalarını sarstı",
-   "text": "Wall Street Journal'a göre OpenAI'ın geliri dördüncü çeyrek iç hedefinin yaklaşık yüzde 20 altında; rakam şirket açıklaması değil. KOSPI 4 Aralık'ta yüzde 5,01 düştü, Kore Borsası program satışlarını beş dakika durdurdu; Nikkei yaklaşık yüzde 2,7 geriledi.",
+   "title": "OpenAI gelir haberi önce Asya'yı, sonra Wall Street'i sarstı",
+   "text": "Wall Street Journal'a göre OpenAI'ın geliri dördüncü çeyrek iç hedefinin yaklaşık yüzde 20 altında; rakam şirket açıklaması değil. KOSPI 4 Aralık'ta yüzde 5,01 düştü; ABD'de aynı gün seans ortasında Nvidia, Broadcom ve AMD yüzde 8 civarında geriledi.",
    "risk": "Microsoft, Alphabet, Amazon ve Meta'dan en az biri 15 Şubat 2027'ye kadar 2027 yatırım harcaması planını düşürdüğünü açıklar mı?",
    "from": 13,
    "to": 13,
-   "deadline": "15.02.2027",
    "pq": "",
    "pp": null,
-   "pdo": "Kesinti 100'de 87 durumda gelmez. Tabanı yok; bu tür 100 tahminimizin yaklaşık 13'ünün gerçekleşmesini bekleriz. Bireysel olarak yapılacak yok; izlenecek gösterge: Ocak sonu bilançolarındaki 2027 yatırım rehberleri."
+   "pdo": "Yapay zekâ yatırımları çip, enerji ve borsa zincirini dünya genelinde etkiliyor; kesinti 100'de 87 durumda gelmez, izlenecek gösterge Ocak sonu bilançolarındaki 2027 yatırım rehberleri.",
+   "deadline": "15.02.2027"
+  },
+  {
+   "tag": "ABD ekonomisi",
+   "title": "ABD'de istihdam Kasım'da beklenmedik biçimde azaldı",
+   "text": "ABD'de tarım dışı istihdam Kasım'da 6 bin kişi azaldı; piyasa 80–90 bin artış bekliyordu ve Ekim verisi aşağı revize edildi. İşsizlik oranı yüzde 4,1'den 4,0'a indi; Fed 8–9 Aralık'ta toplanıyor ve artırım bekleniyor.",
+   "risk": "ABD 8 Kasım 2027'ye kadar resesyona girer mi?",
+   "from": 33,
+   "to": 37,
+   "pq": "TCMB 12 Aralık'a kadar Aralık PPK'sında politika faizini yüzde 35 ya da altına indirir mi?",
+   "pp": 45,
+   "pdo": "Zayıf istihdam Fed'in sıkılaştırma hızını yumuşatabilir ve TCMB üzerindeki dış baskıyı biraz azaltır, ama kararı Kasım enflasyonu ve rezervler belirleyecek; izlenecek gösterge 9 Aralık Fed kararı.",
+   "deadline": "08.11.2027"
   }
  ],
  "question": "Sizce bulut devleri 2027 yapay zekâ harcamalarını kısar mı?"
