@@ -42,4 +42,5 @@ Piyasa sinyalleri olumsuz, şirket sinyalleri henüz değil: büyük bulut şirk
 - **Yapısal:** Çip ihracat kontrolleri. Bkz. [[abd-cin-teknoloji]].
 
 ## Analist notu (en son akşam turu)
+04.12 akşam: WSJ'ye göre OpenAI 4. çeyrek geliri iç hedefin ~%20 altında; Nvidia, Broadcom, AMD ~%8 düştü. Bu, 'talep kabarcığı' hipotezini güçlendiren ilk gelir tarafı sinyali (önceki sinyaller hep harcama tarafındaydı). Bulut capex kesintisi %13 değişmedi: kesinti kararı Ocak sonu bilançolarında görünür. Beyan: Anthropic OpenAI'ın rakibi.
 25.11 (geriye dönük): Kritik tarih Ocak sonu–Şubat başı bilançoları. q-nasdaq-25 Quant sorusu Quant durduğu için güncellenmiyor. İzlenecek bedelli sinyal: herhangi bir büyük bulut şirketinin capex rehberliğini düşürmesi.

@@ -37,5 +37,6 @@ Artış yönü ağır basıyor: veri (PCE) bedelli ve beklentinin üstünde, tut
 - **Kanıtlı:** Değerleme baskısı. Bkz. [[yz-ekonomisi]].
 
 ## Analist notu (en son akşam turu)
+04.12 akşam: Kasım istihdamı −6 bin (beklenti +80–90 bin), işsizlik %4,0. Zayıf istihdam + yüksek faiz beklentisi çelişkisi: Fed 9 Aralık'ta artırırsa resesyon riski artar. Resesyon %33→%37.
 03.12 akşam: 10 yıllık %5'in üstünde, piyasa 9 Aralık'ta artırımı büyük ölçüde fiyatlıyor (q-fed-artirim %97). Dolar güçlü; gelişmekte olan ülkelerin faiz indirme alanı daralıyor (TCMB %35 ve altı %45).
 26.11: Kritik tarihler: Kasım TÜFE (ABD) ve 8–9 Aralık FOMC. Açık soru pk-2026-11-18-abd-tufe-kasim-03 %62. 26.11 Olay ve Cevap bu hikâyeden çıktı (Uzman okuması ilk kez).
