@@ -1,6 +1,6 @@
 {
  "date": "4 ARALIK 2026",
- "durum": "sabah taraması: 2 madde (Brent/ABD üretimi, Huang Senato oturumu). Editör: 1. bakış DÜZELT → uygulandı (Ukrayna maddesi Zayıf Sinyal'e, Huang ifadesi yumuşatıldı, Brent kaynakları). Akşam turu son editör bakışı ve kart üretimi (news/dosya.js).",
+ "durum": "sabah taraması: 2 madde (Brent/ABD üretimi, Huang Senato oturumu). Editör: 1. bakış DÜZELT → uygulandı (Ukrayna maddesi Zayıf Sinyal'e, Huang ifadesi yumuşatıldı, Brent kaynakları). Akşam turu son editör bakışı ve kart üretimi (news/dosya.js). · Öğle taraması (12:30 TSİ): 3. madde OpenAI gelir haberi / Asya satışı eklendi, editör 2. bakışta YAYINLA.",
  "items": [
   {
    "tag": "Petrol",
@@ -68,6 +68,39 @@
     "https://dawn.com/news/2048891/in-bruising-senate-hearing-huang-admits-nvidias-chips-smuggled-abroad"
    ],
    "not": "Kişinin özel hayatı ve hukuki durumu yazılmaz (ANAYASA §9/3); yalnız kurum ve süreç."
+  },
+  {
+   "tag": "Yapay zekâ",
+   "title": "OpenAI gelir haberi Asya borsalarını sarstı",
+   "text": "Wall Street Journal, OpenAI'ın yıllıklandırılmış gelirinin Kasım sonunda yaklaşık 50 milyar dolarda iki aydır yatay kaldığını ve şirketin dördüncü çeyrek iç hedefinin yaklaşık yüzde 20 altında olduğunu yazdı; rakamlar şirket açıklaması değil, gazetenin haberi. Güney Kore'nin KOSPI endeksi 4 Aralık'ta yüzde 5,01 düşüşle kapandı ve Kore Borsası satış yönlü program işlemlerini beş dakika durdurdu; Nikkei 225 yaklaşık yüzde 2,7 düşüşle 60.000 puanın altında kapandı.",
+   "risk": "Microsoft, Alphabet, Amazon ve Meta'dan en az biri 15 Şubat 2027'ye kadar 2027 yatırım harcaması planını düşürdüğünü açıklar mı?",
+   "from": 13,
+   "to": 13,
+   "deadline": "15.02.2027",
+   "pq": "",
+   "pp": null,
+   "pdo": "Yapay zekâ yatırımları çip, enerji ve borsa zincirini dünya genelinde etkiliyor; en büyük model şirketinin geliri beklentinin altında kalırsa bulut devlerinin 2027 harcama planları sorgulanır. Kesinti 100'de 87 durumda gelmez. Tabanı yok; bu tür 100 tahminimizin yaklaşık 13'ünün gerçekleşmesini bekleriz. Bireysel olarak yapılacak yok; izlenecek gösterge: Ocak sonu bilançolarındaki 2027 yatırım rehberleri.",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "soru": "pk-2026-11-21-bulut-capex-kesinti",
+   "hikaye": "yz-ekonomisi",
+   "kaynaklar": [
+    "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
+    "https://www.koreatimes.co.kr/economy/20261204/kospis-seven-day-rally-derailed-by-openai-revenue-concerns",
+    "https://www.koreajoongangdaily.com/business/kospi-tumbles-5-to-end-6day-winning-streak/13007200",
+    "https://tradingeconomics.com/japan/stock-market/news/580628"
+   ],
+   "kunye_kaynak": "The Wall Street Journal (Bloomberg aktarımıyla), Korea Times, Korea JoongAng Daily, Trading Economics",
+   "beyan": "Beyan: Planck'in hesabını yapan Claude'u geliştiren Anthropic, OpenAI'ın rakibidir.",
+   "not": "Öğle taraması 04.12 ekledi. S×K 0 (LR<1,2, tek kaynaklı gelir iddiası); haber kapısı 5 → Dosya (v2.2 m.4). Açık soru tavanı dolu, yeni soru açılmadı. Hisse/endeks yönü yok (SPK). Çıkar beyanı açıklamaya girmeli. Editör: DÜZELT (Nikkei kapanışı %2,7; çeyrek hedefi; LR<1,2 → 13→13; frekans cümlesi; B katmanı kaynak; çıkar beyanı) → YAYINLA (2. bakış, öğle editörü ayrı çalıştırma)"
   }
  ]
 }

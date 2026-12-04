@@ -206,6 +206,77 @@
    ],
    "yonlendirme": "Zayıf Sinyal Defteri",
    "hikaye": "abd-ekonomi-fed"
+  },
+  {
+   "id": "openai-gelir-asya-satis",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "yz-ekonomisi",
+   "delta": 0,
+   "event": "Wall Street Journal, OpenAI'ın yıllıklandırılmış gelirinin Kasım sonunda yaklaşık 50 milyar dolarda iki aydır yatay kaldığını ve şirketin dördüncü çeyrek iç hedefinin yaklaşık yüzde 20 altında olduğunu yazdı; rakamlar şirket açıklaması değil, gazetenin haberi. Güney Kore'nin KOSPI endeksi 4 Aralık'ta yüzde 5,01 düşüşle kapandı ve Kore Borsası satış yönlü program işlemlerini beş dakika durdurdu; Nikkei 225 yaklaşık yüzde 2,7 düşüşle 60.000 puanın altında kapandı.",
+   "sources": [
+    "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
+    "https://www.koreatimes.co.kr/economy/20261204/kospis-seven-day-rally-derailed-by-openai-revenue-concerns",
+    "https://www.koreajoongangdaily.com/business/kospi-tumbles-5-to-end-6day-winning-streak/13007200",
+    "https://tradingeconomics.com/japan/stock-market/news/580628"
+   ],
+   "sorular": {
+    "pk-2026-11-21-bulut-capex-kesinti": [
+     13,
+     13
+    ]
+   },
+   "lr": "<1,2 (tek kaynaklı WSJ iddiası; aynı tema 25.11'de de LR<1,2) — sayı oynamadı",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "kapilar": {
+    "1": "Yapay zekâ yatırımına bağlı sektörlerde çalışan ya da birikimini bu zincire bağlamış okur, büyük harcama planlarının sorgulanmaya başladığını ve bir kesintinin hâlâ düşük olasılık olduğunu ayırt eder.",
+    "2": "Bireysel olarak yapılacak yok; izlenecek gösterge: Ocak sonu bulut şirketi bilançolarındaki 2027 harcama rehberi.",
+    "3": "Evet: 2027 harcama planları Ocak sonu bilançolarında netleşecek."
+   },
+   "yonlendirme": "Günün Dosyası 3. madde (21:00)",
+   "hikaye": "yz-ekonomisi",
+   "rationale": "Haber kapısı 5 (küresel, sürpriz, yapay zekâ yatırım döngüsüne dair birden çok soru). Açık soru tavanı 70 dolu (71) olduğu için yeni soru açılmadı; akşam turu tavan boşalırsa 'OpenAI 31 Mart 2027'ye kadar ≥20 milyar $ finansman turunu kapattığını açıklar mı?' adayını değerlendirebilir. Çıkar beyanı: Anthropic OpenAI'ın rakibi.",
+   "editor": "1. bakış DÜZELT (Nikkei kapanışı %2,7; çeyrek hedefi; LR<1,2 → 13→13; frekans cümlesi; B katmanı kaynak; çıkar beyanı); YAYINLA (2. bakış, öğle editörü ayrı çalıştırma)"
+  },
+  {
+   "id": "rbi-50bp-artirim",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "makro",
+   "delta": 0,
+   "event": "Hindistan Merkez Bankası (RBI) 4 Aralık'ta politika faizini beklenen 25 yerine 50 baz puan artırarak yüzde 6,00'ya çıkardı (oy 5-1); Ekim TÜFE'si yüzde 6,1 ile üst sınırı aşmıştı. Eylül 2022'den beri ilk 50 baz puanlık adım.",
+   "sources": [
+    "https://gulfnews.com/business/rbi-hikes-repo-rate-50-bps-to-6-as-inflation-busts-cap-1.500770926",
+    "https://english.gujaratsamachar.com/news/business/25-meetings-then-a-50-bps-hike-what-forced-rbis-sharpest-rate-move-since-september-2022-43915802887",
+    "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---4th-december-2026"
+   ],
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "yonlendirme": "Zayıf Sinyal Defteri",
+   "rationale": "Haber kapısı 3; küresel sıkılaşma temasını (Fed artırım beklentisi, ECB) doğruluyor, açık soru oynamıyor. B katmanı teyit (Reuters/Bloomberg) bu turda okunmadı."
   }
- ]
+ ],
+ "ogle": {
+  "calisma": "2026-12-04 öğle (12:10 TSİ)",
+  "pencere": "2026-12-04 04:00 → 12:30 TSİ",
+  "not": "Yeni: OpenAI gelir haberi sonrası Asya'da yapay zekâ satışı (KOSPI −%5,01, sidecar) → Günün Dosyası 3. madde (haber kapısı 5, S×K 0; editör 2. bakış YAYINLA). Hindistan MB sürpriz 50 bp artırım → Zayıf Sinyal. Kırmızı çizgi olayı yok. Ana akış adayı yok (günün Olay ve Cevap hakkı 11:00 kripto/şifreleme). Kapsam dışı/eski: ABD Section 301 tarife haberi (24.11–2.12), Çorum-İskilip M5,5 depremi (3.12 15:01, sabah penceresi)."
+ }
 }
