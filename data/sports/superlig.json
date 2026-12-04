@@ -1,20 +1,27 @@
 {
  "season": "2026-27",
- "source": "aa.com.tr + hurriyet.com.tr + iha.com.tr (skorlar, 30 Kasım 2026 erişim); tablo puandurumu.com, puan/maç sayısı 4 kaynakla kontrol. 13. hafta kısmi: Göztepe–Trabzonspor ve Beşiktaş–Galatasaray 30 Kasım akşamı.",
+ "source": "Tablo: 30 Kasım tablosu (aa/hurriyet/iha/puandurumu) + Göztepe 0-1 Trabzonspor ve Beşiktaş 1-1 Galatasaray (milliyet.com.tr, 1 Aralık); ilk 5 milliyet ile uyumlu. Fikstür: TFF açıklaması, milliyet.com.tr/AA 3 Aralık 2026.",
  "table": [
   [
    "Galatasaray",
-   12,
-   29,
-   16,
-   31
+   13,
+   30,
+   17,
+   32
   ],
   [
    "Trabzonspor",
-   12,
-   27,
+   13,
+   28,
    8,
-   28
+   31
+  ],
+  [
+   "Beşiktaş",
+   13,
+   28,
+   15,
+   26
   ],
   [
    "Amedspor",
@@ -22,13 +29,6 @@
    30,
    18,
    26
-  ],
-  [
-   "Beşiktaş",
-   12,
-   27,
-   14,
-   25
   ],
   [
    "Fenerbahçe",
@@ -67,9 +67,9 @@
   ],
   [
    "Göztepe",
-   12,
+   13,
    23,
-   19,
+   20,
    18
   ],
   [
@@ -131,98 +131,98 @@
  ],
  "fixtures": [
   [
-   "Alanyaspor",
-   "Konyaspor"
+   "Galatasaray",
+   "Rizespor"
   ],
   [
-   "Rizespor",
-   "Kasımpaşa"
+   "Konyaspor",
+   "Gaziantep FK"
   ],
   [
-   "Samsunspor",
-   "Gençlerbirliği"
+   "Amedspor",
+   "Alanyaspor"
   ],
   [
-   "Gaziantep FK",
-   "Amedspor"
+   "Başakşehir",
+   "Fenerbahçe"
   ],
   [
-   "Çorum FK",
+   "Erzurumspor",
    "Kocaelispor"
   ],
   [
-   "Eyüpspor",
-   "Başakşehir"
-  ],
-  [
-   "Fenerbahçe",
-   "Erzurumspor"
-  ],
-  [
-   "Göztepe",
-   "Trabzonspor"
+   "Gençlerbirliği",
+   "Eyüpspor"
   ],
   [
    "Beşiktaş",
-   "Galatasaray"
+   "Samsunspor"
+  ],
+  [
+   "Trabzonspor",
+   "Çorum FK"
+  ],
+  [
+   "Kasımpaşa",
+   "Göztepe"
   ]
  ],
- "week": 13,
- "asof": "2026-11-30",
+ "week": 14,
+ "asof": "2026-12-04",
  "schedule": [
   [
-   "Alanyaspor",
-   "Konyaspor",
-   "2026-11-27",
-   "20:00"
-  ],
-  [
+   "Galatasaray",
    "Rizespor",
-   "Kasımpaşa",
-   "2026-11-27",
+   "2026-12-04",
    "20:00"
   ],
   [
-   "Samsunspor",
-   "Gençlerbirliği",
-   "2026-11-28",
-   "16:00"
-  ],
-  [
+   "Konyaspor",
    "Gaziantep FK",
-   "Amedspor",
-   "2026-11-28",
-   "19:00"
-  ],
-  [
-   "Çorum FK",
-   "Kocaelispor",
-   "2026-11-29",
+   "2026-12-05",
    "13:30"
   ],
   [
-   "Eyüpspor",
-   "Başakşehir",
-   "2026-11-29",
+   "Amedspor",
+   "Alanyaspor",
+   "2026-12-05",
    "16:00"
   ],
   [
+   "Başakşehir",
    "Fenerbahçe",
-   "Erzurumspor",
-   "2026-11-29",
+   "2026-12-05",
    "19:00"
   ],
   [
-   "Göztepe",
-   "Trabzonspor",
-   "2026-11-30",
-   "19:00"
+   "Erzurumspor",
+   "Kocaelispor",
+   "2026-12-06",
+   "13:30"
+  ],
+  [
+   "Gençlerbirliği",
+   "Eyüpspor",
+   "2026-12-06",
+   "16:00"
   ],
   [
    "Beşiktaş",
-   "Galatasaray",
-   "2026-11-30",
-   "21:00"
+   "Samsunspor",
+   "2026-12-06",
+   "16:00"
+  ],
+  [
+   "Trabzonspor",
+   "Çorum FK",
+   "2026-12-06",
+   "19:00"
+  ],
+  [
+   "Kasımpaşa",
+   "Göztepe",
+   "2026-12-07",
+   "20:00"
   ]
  ]
 }

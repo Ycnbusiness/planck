@@ -283,7 +283,15 @@
     1.75
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    0,
+    1
+   ],
+   "brier_motor": 0.4376,
+   "brier_planck": 0.4376,
+   "gerceklesen": "deplasman",
+   "p_gerceklesen_planck": 46,
+   "p_gerceklesen_motor": 46
   },
   {
    "lig": "Süper Lig",
@@ -311,7 +319,15 @@
     1.55
    ],
    "claude_notu": "Derbi baskısı beraberlik payını artırıyor; Beşiktaş Perşembe Avrupa Ligi'nde oynadı, Galatasaray'da Leão yok, Osimhen ve Sallai belirsiz.",
-   "sonuc": null
+   "sonuc": [
+    1,
+    1
+   ],
+   "brier_motor": 0.9114,
+   "brier_planck": 0.7938,
+   "gerceklesen": "beraberlik",
+   "p_gerceklesen_planck": 28,
+   "p_gerceklesen_motor": 23
   },
   {
    "lig": "Premier League",
@@ -495,19 +511,16 @@
   }
  ],
  "results": {
-  "puanlandi": "2026-11-30",
-  "mac_sayisi": 12,
+  "puanlandi": "2026-12-04",
+  "mac_sayisi": 14,
   "toplam_mac": 14,
-  "bekleyen": [
-   "Göztepe–Trabzonspor",
-   "Beşiktaş–Galatasaray"
-  ],
-  "ort_brier_motor": 0.6358,
-  "ort_brier_planck": 0.6307,
+  "bekleyen": [],
+  "ort_brier_motor": 0.6413,
+  "ort_brier_planck": 0.6285,
   "superlig": {
-   "mac": 7,
-   "motor": 0.4759,
-   "planck": 0.4807
+   "mac": 9,
+   "motor": 0.52,
+   "planck": 0.5107
   },
   "avrupa": {
    "mac": 5,
@@ -515,14 +528,14 @@
    "planck": 0.8406
   },
   "beraberlik": {
-   "mac": 2,
-   "motor": 0.8175,
-   "planck": 0.7942
+   "mac": 3,
+   "motor": 0.8488,
+   "planck": 0.7941
   },
   "claude_ayarli": {
-   "mac": 3,
-   "motor": 0.4535,
-   "planck": 0.433
+   "mac": 4,
+   "motor": 0.568,
+   "planck": 0.5232
   },
   "en_isabetli": {
    "mac": "Fenerbahçe–Erzurumspor",
@@ -544,6 +557,7 @@
   },
   "referans": "Her sonuca %33 vermek 0.667; lig ortalaması oranları 0.639–0.660 (sports/EGITIM.md).",
   "kaynak": "data/sports/sonuclar/2026-11-30-*.json",
-  "kismi": true
+  "kismi": false,
+  "kapanis_notu": "Göztepe 0-1 Trabzonspor ve Beşiktaş 1-1 Galatasaray (30 Kasım) 4 Aralık'ta eklendi; kaynak milliyet.com.tr (1 Aralık). En isabetli/sürpriz alanları 12 maçlık karneden."
  }
 }
