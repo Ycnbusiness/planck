@@ -136,6 +136,11 @@ Takvim formatları olay şişirmez; sessiz gün sessiz kalır.
 
 ### Günlük takvim (saatler)
 - 08:30 — pazartesi Haftanın Soruları Reel'i; diğer günler varsa olay gönderisi.
+- **Deney 05.12.2026 (Yusuf: "Gerekli düzenlemeyi yap ve dene"), 2 hafta, 19.12'de ölçülür:**
+  - **Reel önce:** ana akışta olay Reel'i 11:00'de, aynı olayın carousel'i 12:00'de. Kuyrukta saat ne yazarsa yazsın sabah turu bu sırayla planlar. Gerekçe (28.11–04.12 Business Suite): carousel erişimi 12–31 hesap (neredeyse yalnız takipçi), Reel erişimi 77–490 hesap; yeni kişiye ulaşan tek format Reel.
+  - **Konu sınırı:** aynı hikâye klasörü (hikayeler/) en fazla 2 gün üst üste ana akış konusu olur; 3. gün aynı hikâyeden gelen olay Dosya maddesine iner, ana akışa bir sonraki en yüksek S×K olay çıkar. (1–3 Aralık Hürmüz üç gün üst üste; 3. günün Reel'i 32 görüntüleme.)
+  - **Önce planla:** sabah turu kuyruktaki ana akış öğesini doğrulama biter bitmez planlar; PILOT, hikâye, anket sonra.
+  - Ölçüm: 19.12'de Reel ve carousel görüntüleme/erişim ortalaması, önceki iki haftayla (23.11–04.12) kıyas: carousel ort. 126→66, Reel ort. ~190, Dosya ~88→60.
 - 11:00'den itibaren — "Olay ve Cevap" gönderileri, önem sırasıyla, en az 2 saat arayla (11:00, 13:00, 15:00, 17:00, 19:00…). Sıra `data/kuyruk/YYYY-MM-DD.json`.
 - 21:00 — "Günün Dosyası" carousel'i (kapak + olay başına 1 sayfa + kapanış; olay yoksa yayın yok).
 - Kırmızı alarm kuyruğu beklemez, hemen çıkar.
