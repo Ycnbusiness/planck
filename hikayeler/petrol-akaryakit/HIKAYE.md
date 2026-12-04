@@ -30,6 +30,7 @@ Brent, Orta Doğu ihracatının toparlanmasıyla Kasım'da üç hafta üst üste
 | 2026-12-01 | Hazine / dağıtıcılar | Planlı ÖTV adımı pompaya yansıdı: motorin ÖTV 9→12 TL, İstanbul Avrupa motorin 84,60→≈88,20–88,30 TL, benzin ≈72,55–72,60 TL; Ocak Brent kontratı 95,66 $'dan vadesini doldurdu, ön ay Şubat 90,44 $ | — | kesin girdi | yüksek | Politikam, Şehrivan, Haber34; Rallies/USO, PiQ |
 | 2026-12-01 | Piyasa | Brent Şubat vadesi yaklaşık %5 yükselişle 94,79 $'dan kapandı; neden: Hürmüz iddiaları ve ABD'nin anlaşma aramadığı açıklaması | Brent ↑ | bedelli (fiyat) | güçlü | Reuters (GV Wire, Euronext), Trading Economics |
 | 2026-12-02 | Piyasa | Şubat Brent 95,33 $ uzlaştı (+%0,6), iki günlük yükseliş | − (fiyat ↑) | yüksek | orta | Reuters (Business Standard), The Circuitry |
+| 04.12 | EIA/piyasa | Brent −%2,5 ile 92,94 $; ABD üretimi 14,09 mb/g rekor, stok +3,3 mb; İran yeni mayın açıklaması (teyitsiz) | fiyat ↓ | bedelli (veri) | orta | The Nation, NST |
 
 ## Denge
 Kısa vadede aşağı yönlü (arz toparlanıyor) ama vergi takvimi pompa fiyatını yukarı itiyor; Türkiye için belirleyici olan Brent'ten çok ÖTV ve kur.

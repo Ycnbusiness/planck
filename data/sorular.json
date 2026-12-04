@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "sorular": [
   {
    "id": "risk-catisma",
@@ -870,7 +870,7 @@
    "mercekler": [],
    "on_otopsi": "Ticaret müzakeresi nedeniyle kısıtlama ertelenir.",
    "motor": null,
-   "p": 45,
+   "p": 47,
    "ilk_p": 30,
    "durum": "acik",
    "sonuc": null,
@@ -893,6 +893,12 @@
      "p": 45,
      "motor": null,
      "neden": "17.11 düzeltme (Anayasa §8, Editör): aynı günkü %63 kaydı tek olay 15 puan sınırını aştı; sınıra çekildi (%30 → %45). %63 kaydı geçmişte görünür kalır. Kural nv-3 kriterini karşılıyor olabilir: kapanış hakem ve Yusuf kararına bırakıldı. Quant sorusu, yayında kullanılmaz."
+    },
+    {
+     "t": "2026-12-04",
+     "p": 47,
+     "motor": null,
+     "neden": "04.12 sabah: Huang 3 Aralık Senato Bankacılık Komitesi oturumunda Nvidia çiplerini içeren bilgisayarların kaçırıldığını kabul etti; iki partiden senatörler sert tepki gösterdi, Demokratlar denetimi artıracağını söyledi (AP/BNN Bloomberg, Al Jazeera, Dawn). Yeni kural ya da BIS adımı henüz yok. LR 1,1."
     }
    ]
   },
@@ -1888,7 +1894,7 @@
    ],
    "on_otopsi": "Yanılırsak en olası sebep: yönetimin genel iptal yerine tek tek alıcıları kara listeye almayı seçmesi.",
    "motor": 20,
-   "p": 29,
+   "p": 31,
    "ilk_p": 25,
    "durum": "acik",
    "sonuc": null,
@@ -1917,6 +1923,12 @@
      "p": 29,
      "motor": 20,
      "neden": "DÜZELTME (editör 28.11): Blackwell bulgusu tek kaynaklı (Bloomberg); Anayasa §9 tek kaynaklı iddia olasılık oynatmaz; aynı gün geri alındı, ikinci bağımsız teyit gelirse yeniden işlenir"
+    },
+    {
+     "t": "2026-12-04",
+     "p": 31,
+     "motor": 20,
+     "neden": "04.12 sabah: Huang Senato'da kaçakçılığı kabul etti; H200 izinlerine yönelik iki partili baskı arttı, ancak yönetim izinleri savunuyor. LR 1,1. Kaynak: AP (BNN Bloomberg), Al Jazeera."
     }
    ],
    "bagli": "risk-abd-cin-teknoloji"
@@ -2238,8 +2250,8 @@
     "enerji"
    ],
    "on_otopsi": "Yanılırsak: Hürmüz/ABD–İran tarafında beklenmedik ateşkes ya da tersine arz kesintisi.",
-   "motor": 37.0,
-   "p": 34,
+   "motor": 38.0,
+   "p": 36,
    "ilk_p": 42,
    "durum": "acik",
    "sonuc": null,
@@ -2292,6 +2304,12 @@
      "p": 34,
      "motor": 37.0,
      "neden": "03.12 Motor yeniden hesabı: Şubat Brent 2 Aralık uzlaşması 95,33 $ (Reuters/Business Standard, The Circuitry). σ %50, 28 gün, P(S_T<90) martingal → %37; Claude −3 (Hürmüz saldırıları yukarı çarpıklık). 100 sorusuyla tutarlı (56 + 34 < 100)."
+    },
+    {
+     "t": "2026-12-04",
+     "p": 36,
+     "motor": 38.0,
+     "neden": "04.12 sabah: Brent 92,94 $ (3 Aralık uzlaşma, −%2,5). Motor %38 (eşik −%3,2, σ %40, 27 gün); Claude −2 (Hürmüz'de mayın açıklamaları, İran'ın enerji tesisi tehdidi)."
     }
    ]
   },
@@ -2668,8 +2686,8 @@
     "enerji"
    ],
    "on_otopsi": "Yanılırsak: oynaklık varsayımı yanlış (savaş primi sönümlendiyse düşük, yeni arz şokunda yüksek).",
-   "motor": 60.0,
-   "p": 56,
+   "motor": 46.0,
+   "p": 44,
    "ilk_p": 52,
    "durum": "acik",
    "sonuc": null,
@@ -2728,6 +2746,12 @@
      "p": 56,
      "motor": 60.0,
      "neden": "03.12 Motor yeniden hesabı (kesin girdi: 2 Aralık uzlaşması). Şubat Brent 2 Aralık'ta 95,33 $ uzlaştı (+%0,6; Reuters/Business Standard, The Circuitry). Eşik +%4,9, 28 gün, σ %40/45/50 → %57/60/63 (bariyer + günlük kapanış düzeltmesi), Motor 60; Claude −4 (NYT'nin 15 gemi haberi Pentagon'ca yalanlandı, mayın açıklamaları teyitsiz; ikinci gün yükselişi sınırlı). Üç geçiş: dış 60, iç 56, karşı görüş 48 (ayrı çalıştırma) → medyan 56."
+    },
+    {
+     "t": "2026-12-04",
+     "p": 44,
+     "motor": 46.0,
+     "neden": "04.12 sabah: Brent 3 Aralık'ta %2,5 düşüşle 92,94 $ uzlaştı; ABD ham petrol üretimi 14,09 mb/g ile altıncı haftalık rekor, ticari stok +3,3 mb (EIA; Reuters/Nation Thailand, Trading Economics, GazeWire). Motor %46 (eşik +%7,6, σ %40, 27 gün, bariyer + günlük kapanış düzeltmesi); Claude −2 (IEA 4. çeyrek arz fazlası, Körfez ihracatı Kasım'da savaş öncesinin %80'i üstü; buna karşı İran'ın 3 Aralık mayın açıklaması ve enerji tesisi tehdidi)."
     }
    ]
   },
@@ -3448,8 +3472,8 @@
     "Siyaset bilimi (kurumlar): Açıklamaya Beyaz Saray Ulusal Siber Direktörlüğü de imza attı; yönetim yapay zekâ gündeminde hızlı yürütme kararlarını tercih ediyor — yukarı"
    ],
    "on_otopsi": "Yanılırsak en olası sebep: laboratuvarların açıklanmamış bulgularının pratik bir kırmaya dönüşüp acil direktifi tetiklemesi ya da yönetimin Haziran 2026 kararnamesi ve OMB M-26-15 tarihlerini öne çeken hızlı bir memorandum yayımlaması.",
-   "motor": 20,
-   "p": 25,
+   "motor": 20.0,
+   "p": 29,
    "ilk_p": 25,
    "durum": "acik",
    "sonuc": null,
@@ -3460,6 +3484,45 @@
      "p": 25,
      "motor": 20,
      "neden": "açılış (öğle taraması; NSA/CISA/ONCD ve sekiz şirketin ortak şifreleme uyarısı). Claude +5: ONCD imzası. Tek geçiş (Dosya düzeyi). Editör DÜZELT sonrası kriter ve taban yayından önce netleştirildi."
+    },
+    {
+     "t": "2026-12-04",
+     "p": 29,
+     "motor": 20.0,
+     "neden": "04.12 sabah: 3 Aralık'ta Bitcoin gün içinde yaklaşık %14 düştü, kripto piyasa değeri Eylül 2024'ten beri ilk kez 2 trilyon doların altına indi (Reuters, TokenPost, The Hill); Coinbase geçişi hızlandırdı. Piyasa baskısı bağlayıcı talimat için siyasi talebi artırır, ama ajanslar acil tehdit görmüyor. LR 1,2. Motor %20, Claude +9."
+    }
+   ],
+   "bagli": [
+    "risk-siber"
+   ]
+  },
+  {
+   "id": "pb-2026-12-04-tr-pqc-rehber",
+   "kanal": "news",
+   "tur": "surec",
+   "q": "Türkiye'de bir kamu kurumu 3 Mart 2027'ye kadar kuantum sonrası şifrelemeye geçişi doğrudan konu alan yeni bir rehber, genelge ya da düzenleme taslağı yayımlar mı?",
+   "acilis": "2026-12-04",
+   "deadline": "2027-03-03",
+   "kriter": "4 Aralık 2026 – 3 Mart 2027 (TSİ 23:59) arasında SPK, BDDK, TCMB, BTK, Cumhurbaşkanlığı Dijital Dönüşüm Ofisi ya da Ulusal Siber Olaylara Müdahale Merkezi (USOM) kuantum sonrası şifrelemeye (post-quantum cryptography) geçişi ana konu olarak ele alan yeni bir rehber, genelge, ilke kararı, kurul kararı ya da kamuoyu görüşüne açılmış düzenleme taslağı yayımlarsa EVET. Basın açıklaması, konuşma, etkinlik sunumu ve yalnız genel siber güvenlik metninde geçen tek cümlelik atıf sayılmaz; daha önce yayımlanmış bir metnin yeniden duyurulması sayılmaz.",
+   "kaynak_cozum": "Kurumların resmî siteleri (spk.gov.tr, bddk.org.tr, tcmb.gov.tr, btk.gov.tr, cbddo.gov.tr, usom.gov.tr), Resmî Gazete + AA/Reuters",
+   "taban": "Dar referans sınıfı yok. Dış görünüm: ulusal düzenleyicilerin büyük bir şifreleme uyarısından sonraki 90 günde konuya özgü yeni metin çıkarması seyrek; Türkiye'de kripto varlık hizmet sağlayıcıları 2024'ten beri SPK lisansına tabi, yani bir düzenleyici muhatap var. Kaba taban %15. Motor %15.",
+   "mercekler": [
+    "Kamu yönetimi: Düzenleyiciler genellikle önce uluslararası standartları (NIST, IOSCO) bekler; 90 gün kısa — aşağı",
+    "Bilgisayar bilimi: Kripto piyasasındaki sert düşüş ve büyük borsaların hızlandırılmış geçiş planları kamu kurumlarını kısa bir yol haritası metnine itebilir — yukarı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: BDDK ya da SPK'nın bankalar ve kripto platformları için kısa bir bilgi sistemleri ilke kararı yayımlaması ya da Dijital Dönüşüm Ofisi'nin rehber güncellemesine ayrı bir kuantum bölümü eklemesi.",
+   "motor": 15,
+   "p": 18,
+   "ilk_p": 18,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-12-04",
+     "p": 18,
+     "motor": 15,
+     "neden": "açılış"
     }
    ],
    "bagli": [

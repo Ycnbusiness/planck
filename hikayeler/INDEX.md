@@ -19,13 +19,13 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 | [ABD–Azerbaycan ve Güney Kafkasya](kafkasya-abd/HIKAYE.md) | jeopolitik | 1 açık / 1 | 1 | 2026-12-02 |
 | [Kore Yarımadası: Kuzey Kore, Çin ve ABD diplomasisi](kore-yarimadasi/HIKAYE.md) | jeopolitik | 2 açık / 2 | 1 | 2026-12-03 |
 | [Mekke Ortak Savunma Anlaşması: Türkiye, Pakistan, Suudi Arabistan](mekke-savunma-pakti/HIKAYE.md) | jeopolitik | 1 açık / 1 | 1 | 2026-12-03 |
-| [Nvidia: Huang'ın ayrılışı ve dönüşü](nvidia-huang/HIKAYE.md) | şirketler | 3 açık / 8 | 4 | 2026-12-01 |
+| [Nvidia: Huang'ın ayrılışı ve dönüşü](nvidia-huang/HIKAYE.md) | şirketler | 3 açık / 8 | 4 | 2026-12-04 |
 | [Otonom silahlar için uluslararası kural süreci](otonom-silahlar/HIKAYE.md) | teknoloji | 0 açık / 0 | 1 | 2026-11-23 |
-| [Petrol fiyatı ve Türkiye'de akaryakıt](petrol-akaryakit/HIKAYE.md) | enerji | 7 açık / 9 | 6 | 2026-12-03 |
+| [Petrol fiyatı ve Türkiye'de akaryakıt](petrol-akaryakit/HIKAYE.md) | enerji | 7 açık / 9 | 7 | 2026-12-04 |
 | [Rusya–NATO deniz ve hava sınırı gerilimi (Baltık, Polonya, Akdeniz)](rusya-nato-deniz/HIKAYE.md) | jeopolitik | 0 açık / 0 | 2 | 2026-11-25 |
-| [Rusya–Ukrayna savaşı ve ateşkes arayışı](rusya-ukrayna/HIKAYE.md) | jeopolitik | 3 açık / 3 | 4 | 2026-12-03 |
+| [Rusya–Ukrayna savaşı ve ateşkes arayışı](rusya-ukrayna/HIKAYE.md) | jeopolitik | 3 açık / 3 | 4 | 2026-12-04 |
 | [Salgınlar ve küresel sağlık (kızamık, kuş gribi, DSÖ)](salgin-saglik/HIKAYE.md) | sağlık | 1 açık / 1 | 0 | 2026-11-23 |
-| [Kritik altyapıya siber saldırılar ve devlet atıfları](siber-saldirilar/HIKAYE.md) | teknoloji | 5 açık / 5 | 3 | 2026-12-03 |
+| [Kritik altyapıya siber saldırılar ve devlet atıfları](siber-saldirilar/HIKAYE.md) | teknoloji | 6 açık / 6 | 4 | 2026-12-04 |
 | [Tayvan iç siyaseti ve Çin baskısı](tayvan-siyaset/HIKAYE.md) | siyaset | 0 açık / 0 | 0 | 2026-11-28 |
 | [Türkiye–ABD savunma: S-400 ve F-35](turkiye-abd-savunma/HIKAYE.md) | jeopolitik | 2 açık / 2 | 1 | 2026-12-02 |
 | [Türkiye ekonomisi: enflasyon, faiz, ücret, enerji tarifeleri](turkiye-ekonomi/HIKAYE.md) | türkiye ekonomisi | 11 açık / 12 | 3 | 2026-11-27 |

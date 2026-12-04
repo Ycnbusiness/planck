@@ -26,6 +26,7 @@ Kasım'da Batı'da kamu ve ticari altyapıya peş peşe siber olaylar yaşandı:
 | 2026-11-30 | Anthropic | Mevcut kuantum sonrası (PQC) standartlarını kuramsal olarak kırabilecek bir algoritma bulduğunu, pratik tehdit olmadığını açıkladı | ± | orta (şirket itibarı) | orta | Al Jazeera |
 | 2026-12-02/03 | NSA + CISA + Beyaz Saray ONCD | Yapay zekâ şirketlerinin son bulgularının eski şifreleme standartlarına ciddi tehdit oluşturduğunu, kurumların kuantum sonrası şifrelemeye geçişi öne almasını istedi; ikinci ortak metinde 'acil ve yaygın tehdit yok' dedi | + (geçiş baskısı) | orta (resmî danışma, bağlayıcı değil) | yüksek (talimatı verebilecek merciler) | Reuters (Cyprus Mail), Al Jazeera |
 | 2026-12-02/03 | Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle | Ortak açıklamayla kurumları PQC'ye geçişi hızlandırmaya çağırdı; bulgunun ayrıntısı verilmedi | + | orta | orta | Reuters, Al Jazeera |
+| 04.12 | Kripto piyasası | Bitcoin gün içinde ≈%14 düştü, piyasa değeri 2 trilyon $ altına indi; Coinbase geçişi acil öncelik ilan etti | baskı ↑ (geçiş talebi) | bedelli (piyasa kaybı) | orta | Reuters, TokenPost |
 
 ## Denge
 Atıf yönüne hafif eğilim: olay sıklığı artıyor ve gemi hack soruşturması İran'ı adıyla gündeme getirdi; ama resmî atıf süreçleri haftalar-aylar sürüyor ve son üç olayın hiçbirinde atıf yok.

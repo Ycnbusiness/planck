@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-04",
+ "scan_window": "2026-12-03 sabah → 2026-12-04 sabah TSİ",
+ "yontem": "Yöntem v2.2 (TARAMA.md), olaycevap2 + senaryo + uzman sayfası. Görev metnindeki eski önem formülü 'onem_eski' alanında.",
+ "hakem": {
+  "vadesi_gelen": [],
+  "not": "sicil.py vadesi boş döndü; kapanış yok, karne yenilenmedi."
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 2,
+  "yesil": 3,
+  "not": "Ana akış: şifreleme uyarısı sonrası kripto çöküşü (S 0,87 × K 3 = 2,6; editör 2. bakışta YAYINLA). Story: Brent 92,94 $ / ABD üretim rekoru (1,44). Dosya: Brent + Huang Senato. Zayıf sinyal: Kiev saldırıları (AP tek ajans), ABD işsizlik başvuruları. 2031 endeksi değişmedi. Riyad'a Husi füzesi (The Nation, tek kaynak) ve ABD'de Rus gazeteci gözaltısı (yalnız başlık) kullanılmadı."
+ },
+ "events": [
+  {
+   "id": "kripto-kuantum-cokusu",
+   "class": "SARI",
+   "risk": "siber",
+   "delta": 0,
+   "from": 48,
+   "to": 48,
+   "sorular": {
+    "pk-2026-12-03-pqc-federal-talimat": [
+     25,
+     29
+    ],
+    "pb-2026-12-04-tr-pqc-rehber": [
+     null,
+     18
+    ]
+   },
+   "lr": "pqc 1,2; yeni soru açılış (S ≥ 0,69)",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 6
+   },
+   "S": 0.87,
+   "S_not": "0,18 (pqc LR 1,2) + 0,69 (yeni soru açılış tabanı)",
+   "K": 3,
+   "onem": 2.6,
+   "turkiye_bagi": 2,
+   "onem_eski": "|Δ 4 puan (pqc sorusu)| × TR 2 × etki 3 = 24 (görev formülü, ≥12 → Olay ve Cevap)",
+   "uc_hesap": [
+    20,
+    29,
+    35
+   ],
+   "event": "Bitcoin 3 Aralık'ta gün içinde ≈%14 düşüşle 50.861 $ (Ağustos 2024'ten beri en düşük); kripto piyasa değeri 24 saatte ≈200 milyar $ kaybedip Eylül 2024'ten beri ilk kez 2 trilyon $ altına indi; 1,86 milyar $ tasfiye. NSA/CISA/ONCD uyarısı ve sekiz teknoloji şirketinin kuantum sonrası şifreleme çağrısının ardından. Binance yakın vadeli tehdit görmüyor; Coinbase geçişi acil öncelik ilan etti.",
+   "rationale": "Haber kapısı 6; dünün şifreleme uyarısının piyasa sonucu. K 3: Türkçe okuyan kripto sahiplerinin parasına doğrudan değer. Fiyat yönü sorusu açılmadı (kırmızı çizgi); süreç soruları kullanıldı. 2031 siber riski oynamadı (kritik altyapı saldırısı tanımına girmiyor). Çıkar beyanı: Anthropic.",
+   "sources": [
+    "https://www.dailymaverick.co.za/article/2026-12-03-crypto-market-value-plunges-below-2-trillion-after-big-tech-encryption-warning/",
+    "https://virginiabusiness.com/crypto-market-value-falls-below-2-trillion-tech-encryption-warning/",
+    "https://www.tokenpost.com/news/investing/67987",
+    "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+    "https://thehill.com/policy/technology/6256527-tech-firms-warn-cryptocurrency-security/"
+   ],
+   "yonlendirme": "Olay ve Cevap 11:00 + Reel 13:00 (posts/2026-12-04-kripto-kuantum)",
+   "hikaye": "siber-saldirilar",
+   "editor": "YAYINLA (2. bakış; 1. bakış DÜZELT)"
+  },
+  {
+   "id": "brent-abd-uretim-rekor",
+   "class": "SARI",
+   "risk": "enerji",
+   "delta": 0,
+   "from": 73,
+   "to": 73,
+   "sorular": {
+    "pk-2026-11-18-brent-100-dokunma": [
+     56,
+     44
+    ],
+    "pk-2026-11-18-brent-90-yilsonu": [
+     34,
+     36
+    ],
+    "pb-2026-11-11-motorin-90": [
+     33,
+     33
+    ]
+   },
+   "lr": "Kesin girdi (Motor yeniden hesabı)",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0.48,
+   "K": 3,
+   "onem": 1.44,
+   "turkiye_bagi": 2,
+   "onem_eski": "|Δ 12 puan (Brent-100)| × TR 2 × etki 3 = 72",
+   "event": "Brent 3 Aralık'ta %2,5 düşüşle 92,94 $ uzlaştı; WTI 84,36 $. ABD ham petrol üretimi 14,09 mb/g (altıncı haftalık rekor), ticari stok +3,3 mb (422,2 mb). SPR 270,5 mb ile 1982'den beri en düşük. IEA 4. çeyrekte arz fazlası bekliyor. İran Devrim Muhafızları izinsiz rotadaki bir tankerin mayına çarptığını açıkladı (doğrulanmadı); Genelkurmay Başkanı enerji tesislerini hedef alma tehdidi yineledi.",
+   "rationale": "Günün tek Olay ve Cevap hakkı kripto olayında (kırmızı değil). S×K 1,44 → Story Reel + Dosya maddesi.",
+   "sources": [
+    "https://www.nationthailand.com/news/world/40074244",
+    "https://www.nst.com.my/business/economy/2026/12/1591947/oil-settles-us2-barrel-lower-market-weighs-mounting-supply-and",
+    "https://urgent.news/2026/12/03/oil-settles-us-2-per-barrel-lower-as-market-weighs-mounting-supply"
+   ],
+   "yonlendirme": "Story Reel 15:00 (posts/2026-12-04-brent-abd-uretim-story) + Günün Dosyası 1. madde",
+   "hikaye": "petrol-akaryakit",
+   "editor": "YAYINLA (Story, 2. bakış)"
+  },
+  {
+   "id": "huang-senato-kacakcilik",
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "from": 63,
+   "to": 63,
+   "sorular": {
+    "nv-3": [
+     45,
+     47
+    ],
+    "on-abdcin-h200-iptal": [
+     29,
+     31
+    ]
+   },
+   "lr": "1,1",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.23,
+   "K": 2,
+   "onem": 0.47,
+   "turkiye_bagi": 0,
+   "onem_eski": "|Δ 2| × TR 0 × etki 2 = 0",
+   "event": "Jensen Huang 3 Aralık'ta Senato Bankacılık Komitesi'nde Nvidia çipli bilgisayarların yurt dışına kaçırılmış olabileceğini kabul etti, karmaşık tedarik zincirini gerekçe gösterdi; şirket ihracat kurallarına uyduğunu savunuyor. Yeni bir ihracat kuralı ya da lisans adımı henüz açıklanmadı.",
+   "rationale": "Haber kapısı 5; S×K 0,47 → Günün Dosyası. Kişinin özel hayatı ve hukuki durumu yazılmaz.",
+   "sources": [
+    "https://www.bnnbloomberg.ca/business/company-news/2026/12/03/jensen-huang-concedes-that-nvidia-chips-have-been-smuggled-as-part-of-complicated-supply-chain/",
+    "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways",
+    "https://dawn.com/news/2048891/in-bruising-senate-hearing-huang-admits-nvidias-chips-smuggled-abroad"
+   ],
+   "yonlendirme": "Günün Dosyası 2. madde; izleme huang-senato-3-aralik sürüyor",
+   "hikaye": "nvidia-huang",
+   "editor": "DÜZELT → uygulandı (akşam son bakış)"
+  },
+  {
+   "id": "kiev-gunduz-saldirilari",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "from": 91,
+   "to": 91,
+   "sorular": {
+    "on-catisma-rusya-ateskes": [
+     10,
+     10
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "Rusya 3 Aralık'ta Kiev'de bir alışveriş merkezini vurdu; yetkililere göre 4 kişi öldü, 12 kişi yaralandı. Üç günlük gündüz saldırılarında en az 33 sivil hayatını kaybetti; Almanya, büyükelçiliği yakınına düşen İHA nedeniyle Rus büyükelçisini çağırdı.",
+   "rationale": "Editör: S×K 0 ve iki kaynak da AP → Zayıf Sinyal Defteri. Reuters/AFP teyidi ve ateşkes sorusunda hareket olursa yeniden değerlendirilir.",
+   "sources": [
+    "https://www.opb.org/article/2026/12/03/russia-strikes-a-mall-and-other-sites-across-ukraine-killing-5-civilians-officials-say/",
+    "https://www.cp24.com/news/world/2026/12/03/a-third-straight-day-of-russian-daylight-strikes-kills-4-at-kyiv-shopping-mall/",
+    "https://www.worthynews.com/119575-ukraine-air-defenses-russian-strikes",
+    "https://www.thestandard.com.hk/news/article/350431/Morning-Recap-December-4-2026"
+   ],
+   "yonlendirme": "Zayıf Sinyal Defteri",
+   "hikaye": "rusya-ukrayna"
+  },
+  {
+   "id": "abd-issizlik-basvuru-1969",
+   "class": "YEŞİL",
+   "risk": "yz-issizlik",
+   "delta": 0,
+   "from": 51,
+   "to": 51,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "ABD'de haftalık ilk işsizlik başvuruları 181 bine indi, 1969'dan beri en düşük (Şükran Günü haftası mevsimsel etkisi).",
+   "rationale": "Haber kapısı 3 (bayram haftası etkisi); Zayıf Sinyal.",
+   "sources": [
+    "https://www.pbs.org/newshour/economy/u-s-unemployment-claims-tumble-to-181000-lowest-since-1969-as-layoffs-remain-scarce",
+    "https://www.bloomberg.com/news/articles/2026-12-03/us-jobless-claims-decline-to-lowest-since-1960s-in-holiday-week",
+    "https://www.upi.com/Top_News/US/2026/12/03/labor-numbers-unemployment/8071796330680"
+   ],
+   "yonlendirme": "Zayıf Sinyal Defteri",
+   "hikaye": "abd-ekonomi-fed"
+  }
+ ]
+}

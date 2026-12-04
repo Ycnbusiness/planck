@@ -1,0 +1,93 @@
+{
+ "date": "4 ARALIK 2026",
+ "tag": "Şifreleme",
+ "haber": {
+  "title": "Şifreleme uyarısı kripto piyasasını sarstı",
+  "text": "Bitcoin 3 Aralık'ta gün içinde yaklaşık yüzde 14 düşerek 50.861 dolara indi; Ağustos 2024'ten beri en düşük düzey. Kripto piyasasının toplam değeri 24 saatte yaklaşık 200 milyar dolar kaybetti ve Eylül 2024'ten beri ilk kez 2 trilyon doların altına geriledi. Düşüş, ABD hükümetinin şifreleme uyarısının ve sekiz büyük teknoloji şirketinin kuantum sonrası şifrelemeye geçiş çağrısının ardından geldi.",
+  "kaynak": "REUTERS (DAILY MAVERICK, VIRGINIA BUSINESS); TOKENPOST; THE HACKER NEWS; COINGECKO VE COINGLASS VERİSİ"
+ },
+ "neden": {
+  "text": "Hükümet uyarının dayandığı bulguları açıklamadı. Çıkar beyanı: Anthropic çağrıyı imzaladı, uyarıyla ilişkilendirilen araştırmayı yayımladı ve bu hesabı yapan modelin geliştiricisidir.",
+  "taraflar": [
+   [
+    "ABD hükümeti ve şirketler",
+    "NSA, CISA ve Beyaz Saray siber direktörlüğü yapay zekâ şirketlerinin son bulgularının şifreleme için tehdit oluşturduğunu bildirdi. Aralarında OpenAI, Anthropic, Microsoft, Google, Apple ve Amazon'un bulunduğu sekiz şirket geçişe çağırdı."
+   ],
+   [
+    "Anthropic",
+    "30 Kasım'da kuantum sonrası şifrelemenin bazı parçalarını etkileyebilecek bir bulgu duyurdu; şirket pratik etkinin sınırlı olduğunu söylüyor."
+   ],
+   [
+    "Kripto sektörü",
+    "Binance yöneticileri yakın vadeli tehdit görmediğini söyledi; Coinbase geçişi acil öncelik ilan etti."
+   ],
+   [
+    "Bağımsız görüş",
+    "Bir kripto altyapı şirketinin teknoloji direktörü pratik bir saldırı gösterilmediğini söyledi. IOSCO geçen ay blokzincir geçişinin daha zor olduğunu belirtmişti."
+   ]
+  ]
+ },
+ "senaryolar": {
+  "baslik": "Mart başına kadar şifreleme cephesinde üç yol",
+  "dallar": [
+   {
+    "ad": "Rehberle yavaş geçiş",
+    "p": 70,
+    "kosul": "Bulgular pratik saldırıya dönüşmez; kurumlar mevcut takvimi tekrarlayan rehberlerle yetinir.",
+    "olursa": "Geçiş yıllara yayılır; piyasada belirsizlik primi azalarak sürer.",
+    "emsal": "2024'te NIST standartları çıktığında tarihler değişmedi; mevcut takvim 2030–2031.",
+    "iz": "NIST ve CISA rehberleri; büyük ağların geçiş tarihi."
+   },
+   {
+    "ad": "Bağlayıcı hızlandırma",
+    "p": 20,
+    "kosul": "Pratik kırma görülmeden ABD yönetimi geçiş tarihlerini öne çeker.",
+    "olursa": "Federal kurumlar ve tedarikçiler şifrelemeyi daha kısa sürede değiştirir.",
+    "emsal": "Mayıs 2022: ABD ulusal güvenlik memorandumu kuantum geçişini resmî hedefe bağladı.",
+    "iz": "OMB memorandumları, CISA direktifleri."
+   },
+   {
+    "ad": "Pratik saldırı kanıtı",
+    "p": 10,
+    "kosul": "Yaygın bir açık anahtar şifrelemesine karşı uygulanabilir saldırı bağımsız olarak gösterilir.",
+    "olursa": "Acil direktifler gelir; bankacılık ve kripto ağlarında aceleyle değişiklik yapılır.",
+    "emsal": "2017'de SHA-1 için ilk pratik çakışma gösterildi; algoritma hızla bırakıldı.",
+    "iz": "Hakemli teknik makale ya da bulgunun açıklanması."
+   }
+  ]
+ },
+ "uzman": {
+  "baslik": "Bu tabloyu iki uzman nasıl okur?",
+  "mercekler": [
+   {
+    "kim": "Kriptograf",
+    "bakar": "Bulgunun ayrıntısının açıklanıp bağımsız olarak doğrulanıp doğrulanmadığına.",
+    "bekler": "Doğrulanmamış bir bulguyu tehdit değil uyarı sayar. Asıl riski, bugün toplanan şifreli verinin ileride çözülmesinde görür; bu yüzden geçişin acele değil düzenli yapılmasını bekler.",
+    "izler": "Laboratuvarların teknik makale yayımlaması ve NIST'in değerlendirmesi."
+   },
+   {
+    "kim": "Finans ekonomisti",
+    "bakar": "Düşüşün ne kadarının yeni bilgiden, ne kadarının kaldıraç tasfiyesinden geldiğine.",
+    "bekler": "Tasfiye bitince satış baskısının azalmasını, ama ağların net bir geçiş tarihi belirlemesine kadar belirsizlik priminin sürmesini bekler. Halkın kripto varlıklara güveninin tek bir belirsiz haberle sarsılabildiğini not eder.",
+    "izler": "Büyük ağların geçiş kararları ve kripto fonlarındaki giriş-çıkışlar."
+   }
+  ],
+  "ayrisma": "Kriptograf riskin teknik olarak henüz kanıtlanmadığını, ekonomist ise belirsizliğin tek başına fiyat oynattığını vurgular. Talimat sorusunda kriptografın, piyasa tepkisinde ekonomistin bakışı belirleyici."
+ },
+ "olasilik": {
+  "q": "ABD 3 Mart 2027'ye kadar federal kurumlara kuantum sonrası şifrelemeye geçişi hızlandıran yeni, bağlayıcı bir talimat verir mi?",
+  "motor": 20,
+  "ayar": 9,
+  "ayar_neden": "Motor: 2020–2026 arasındaki 5 benzer resmî uyarının 2'sinden sonra 90 gün içinde bağlayıcı direktif geldi; o ikisinde aktif saldırı vardı. Claude +9: Beyaz Saray siber direktörlüğünün imzası ve kripto piyasasındaki sert tepkinin yarattığı siyasi baskı. Ajanslar acil tehdit görmediği için ayar sınırlı.",
+  "p": 29,
+  "frekans": "Üç ayrı hesap: benzer uyarılara dayalı dış görünüm %20, bu olaya özgü iç görünüm %29, piyasa baskısını öne alan karşı görüş %35; yayınlanan medyan. Önceki sayımız %25'ti. 100'de 71 durumda yeni bağlayıcı talimat gelmez.",
+  "aralik": "%20 · %29 · %35"
+ },
+ "karne": {
+  "konu": "Şifreleme ve siber sorularımız henüz kapanmadı; bu konuda karnemiz yok.",
+  "genel": "Toplam 10 kapanış; az örnek. 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "Laboratuvarların teknik açıklaması, OMB ve CISA metinleri, büyük kripto ağlarının geçiş kararı. Peki Biz? Türkiye'de bir kamu kurumunun (SPK, BDDK, TCMB, BTK, Dijital Dönüşüm Ofisi ya da USOM) 3 Mart 2027'ye kadar kuantum sonrası şifrelemeye geçişi konu alan yeni bir rehber ya da düzenleme taslağı yayımlamasına %18 · 100'de 18 diyoruz (Taban %15, Claude +3).",
+  "eylem": "Telefon, tarayıcı ve cüzdan uygulamalarını güncel tutun; iki aşamalı doğrulamayı açın. Paniği fırsat bilen sahte 'kuantum güncellemesi' mesajlarına ve kurtarma kelimelerini isteyenlere karşı dikkatli olun. Yatırım tavsiyesi değildir."
+ },
+ "question": "Sizce bir uyarının piyasayı bu kadar oynatması riskin büyüklüğünü mü gösteriyor, belirsizliğin büyüklüğünü mü?"
+}
