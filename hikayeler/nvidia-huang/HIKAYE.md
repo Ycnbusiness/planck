@@ -32,6 +32,7 @@ Jensen Huang 12 Kasım'da, ABD yetkililerinin Çin istihbaratıyla bağlantılı
 | 2026-12-01/03 | ABD Kongresi / Huang | Huang 1 Aralık'ta üç Temsilciler Meclisi komitesine kapalı tutanaklı görüşmede, 3 Aralık'ta Senato Bankacılık Komitesi'nde açık oturumda ifade veriyor; konu Megaspeed üzerinden Çin'e çip akışı ve ihracat denetimi | belirsiz | bedelli (yeminli ifade) | orta | foreignaffairs.house.gov, Startup Fortune, SBS |
 | 04.12 | Senato Bankacılık Komitesi | Huang çipli bilgisayarların kaçırılmış olabileceğini kabul etti; iki partili sert tepki, BIS adımı yok | kısıtlama ↑ | bedelsiz (söz) | zayıf | AP, Al Jazeera |
 | 2026-12-05 | ABD Enerji Bakanı / Nvidia | Huang'ın güvenlik izninin kaldırıldığı ve geri verilmesinin beklenmediği açıklandı; Nvidia iç kontrol zafiyeti gerekçesiyle 10-Q'yu erteledi | kısıtlama baskısı ↑ | bedelli (resmî açıklama + SEC dosyalaması) | orta | NBC News, The Hill, CNBC, Fortune, CBS |
+| 2026-12-04 | Nvidia yönetim kurulu / ABD Enerji Bakanı | 10-Q 'önemli zafiyet' gerekçesiyle ertelendi; kurul göreve dönen CEO Huang'ın ilişkilerini soruşturuyor; Huang'ın güvenlik izni kaldırıldı, geri verilmesi planlanmıyor | Washington güveni ↓ | bedelli (SEC takvimi kaçtı) | yüksek | CBS, NBC, Bloomberg, AP |
 
 ## Denge
 17 Kasım'dan sonra olumlu sinyaller ağır bastı: engeli kaldırabilecek tek merci (ABD hükümeti) açıkça dönüşten yanaydı, karar vericinin çıkarı (hisse) aynı yöndeydi, kurulun "niyet yok" açıklaması bedelsizdi. Biz %15 dedik; bu okumayla 20 Kasım'da en az %45–55 olmalıydı (Neden Yanıldık #2).
@@ -47,4 +48,5 @@ Jensen Huang 12 Kasım'da, ABD yetkililerinin Çin istihbaratıyla bağlantılı
 - **Yapısal bağ:** Yapay zekâ yatırım dalgası ve hisse satışı. Bkz. [[yz-ekonomisi]].
 
 ## Analist notu
+05.12: Huang'ın unvanı netleşti: 'göreve dönen CEO' (CBS). 11.11 sicildeki 'ayrıldı' kaydının ardından iade edilmiş; yayınlarda 'CEO' kullanılabilir. Asıl risk artık SEC takvimi: 10-Q gecikmesi uzarsa delisting uyarısı dalı açılır (soru adayı).
 23.11: İki ıska kapandı (huang-donus %15, nvidia-kalici-ceo %25). Yeni soru adayları: "Huang 1 Aralık'ta Temsilciler Meclisi kapalı oturumuna katılır mı?" (kesine yakın, açılmaz), "SEC 15 Şubat'a kadar Nvidia ya da Huang hakkında resmî işlem başlatır mı?", "Nvidia 19 Şubat'a kadar Çin'e çip satışını yeniden başlatır mı?" (açık, %15, Güç Okuma ile yeniden hesaplanacak).

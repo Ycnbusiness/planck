@@ -26,6 +26,7 @@ Kasım'ın ikinci yarısında yapay zekâ yatırım dalgasına dair şüphe piya
 | 2026-11-27 | OpenAI / Apple | OpenAI, Apple'ın açtığı ticari sır davasına San Jose federal mahkemesinde karşı dava açtı: Apple'ı ticari sır hırsızlığı ve tedarikçileri baskıyla tehdit etmekle suçluyor. Apple yanıt vermedi; dava 19.07.2027'de duruşmaya çıkacak | rekabet sertleşiyor | bedelli (dava) | zayıf | FT, Reuters, CNN |
 | 2026-12-04 | WSJ / Asya piyasaları | OpenAI'ın yıllıklandırılmış geliri ≈50 milyar $'da yatay, 4. çeyrek iç hedefin ≈%20 altı (gazete haberi, şirket açıklaması değil); KOSPI −%5,01 + sidecar, Nikkei −%2,7 | YZ yatırım döngüsüne şüphe | bedelsiz (haber) + piyasa tepkisi | düşük (tek kaynak, LR<1,2) | Bloomberg/Korea Times |
 | 2026-12-04 | ABD borsası | OpenAI gelir haberi sonrası Nvidia/Broadcom/AMD ≈−%8 (seans ortası) | YZ yatırım kırılganlığı yukarı | bedelli (piyasa) | orta | AP, BigGo |
+| 2026-12-04 | OECD | Aralık görünümü: 2026 büyüme tahmini 3,2'ye çıktı; YZ hisse düzeltmesi + enerji şoku birlikte gelirse 2027 dünya büyümesi ~0,7 puan düşebilir | resesyon riski ↑ (koşullu) | ucuz (tahmin) | orta | CNBC, BNN Bloomberg |
 
 ## Denge
 Piyasa sinyalleri olumsuz, şirket sinyalleri henüz değil: büyük bulut şirketlerinden hiçbiri yatırım planını düşürmedi (bedelli sinyal yok). Bu yüzden bulut-capex-kesinti sorusu %13'te kalıyor; ilk resmî kesinti açıklaması dengeyi değiştirir.
@@ -42,5 +43,6 @@ Piyasa sinyalleri olumsuz, şirket sinyalleri henüz değil: büyük bulut şirk
 - **Yapısal:** Çip ihracat kontrolleri. Bkz. [[abd-cin-teknoloji]].
 
 ## Analist notu (en son akşam turu)
+05.12: OECD uyarısı, Bitcoin'in yapay zekâ/şifreleme korkusuyla 4 Kasım'dan beri ~%47 düşüşü ve Nvidia'nın denetim krizi aynı haftada. Üç ayrı kanal (piyasa değerlemesi, kripto güveni, çip zinciri yönetişimi) tek bir 'YZ güven şoku' olarak okunmamalı; ortak tetik kanıtı yok.
 04.12 akşam: WSJ'ye göre OpenAI 4. çeyrek geliri iç hedefin ~%20 altında; Nvidia, Broadcom, AMD ~%8 düştü. Bu, 'talep kabarcığı' hipotezini güçlendiren ilk gelir tarafı sinyali (önceki sinyaller hep harcama tarafındaydı). Bulut capex kesintisi %13 değişmedi: kesinti kararı Ocak sonu bilançolarında görünür. Beyan: Anthropic OpenAI'ın rakibi.
 25.11 (geriye dönük): Kritik tarih Ocak sonu–Şubat başı bilançoları. q-nasdaq-25 Quant sorusu Quant durduğu için güncellenmiyor. İzlenecek bedelli sinyal: herhangi bir büyük bulut şirketinin capex rehberliğini düşürmesi.

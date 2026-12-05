@@ -45,6 +45,8 @@ ABD ile İran arasındaki savaş Nisan 2026 ateşkesine rağmen düşük yoğunl
 | 2026-12-02 | IRGC Deniz Kuvvetleri | ablukayı bitirmek için somut planlar olduğunu söyledi | ateşkes ↓ | bedelsiz (söz) | zayıf | Fars (CBS) |
 | 2026-12-05 | Husiler / bilinmeyen | Riyad'a 3. gece balistik füze (önlendi); Fujairah açığında tanker mermiyle vuruldu | tırmanma | düşük (önlendi, hasar sınırlı) | zayıf | Gulf News, Middle East Eye, AA |
 | 2026-12-05 | ABD ordusu | F-16 Hürmüz yakınında düştü, pilot kurtarıldı; neden açıklanmadı (İran 'dost ateşi' diyor, tek kaynak) | gerilim ↑ | bedelli | orta | Al Jazeera, ABC (Avustralya), Fox News |
+| 2026-12-04 | CENTCOM / ABD Başkanı | Hürmüz yakınında ABD F-16'sı düştü, pilot kurtarıldı; neden soruşturuluyor; Trump 'isabet ya da arıza olabilir' | çatışma riski ↑ | bedelli (uçak kaybı) | yüksek | CENTCOM, Reuters, AP |
+| 2026-12-05 | UKMTO / IRGC | Fujairah açığında tanker kimliği belirsiz mermiyle vuruldu, mürettebat güvende; IRGC bir ABD insansız deniz aracına el koyduğunu iddia etti (teyitsiz) | Hürmüz riski ↑ | bedelli (fiilî saldırı) / ucuz (iddia) | orta | Times of Israel, MEE, İran devlet TV |
 
 ## Denge
 Olumsuz sinyaller ağır basıyor: iki taraf da sahada bedelli adımlar atıyor (saldırılar), olumlu sinyaller yalnız sözlü (10 Kasım 'savaş bitti' beyanı). Ateşkes sorusu 18→10'a indi (03.12); iki taraf da sahada bedelli adımlar atıyor, arabuluculukta yeni tarih yok. Bu yön, arabulucudan tarih gelene kadar değişmez görünüyor.
@@ -59,6 +61,7 @@ Olumsuz sinyaller ağır basıyor: iki taraf da sahada bedelli adımlar atıyor 
 - **Yapısal:** [[abd-cin-teknoloji]] — Şenzhen zirvesinde İran gündemi (kanıt yok).
 
 ## Analist notu
+05.12: F-16 kaybı ve Fujairah saldırısı aynı 24 saate düştü; resmî neden açıklanmadıkça 'İran düşürdü' dalı tek kaynak (WaPo). İran cumhurbaşkanının 'diyaloğa hazırız' sözü (Reuters, tek kaynak) ucuz sinyal; ateşkes dalını oynatmaz. Hürmüz geçiş sorusu %22→%18 öğlen düzeltildi, akşam değişiklik yok.
 23.11 (geriye dönük doldurma): Güç Okuma ile yeniden bakılmalı: ABD Başkanı'nın 'Ocak' süresi bedelli bir sinyal mi, pazarlık mı? Umman kanalında tarih çıkarsa ateşkes dalı en az ikiye katlanır.
 | 2026-11-28 | UKMTO | Umman ve BAE açıklarında bir tanker ve bir römorkör kimliği belirsiz mermiyle vuruldu; yaralı yok | Hürmüz riski ↑ | bedelli (fiilî saldırı) | orta | UKMTO (DefconAlerts), CBS News |
 | 2026-12-01 | ABD Başkanı / İran Meclis Başkanı | ABD 'anlaşma aramıyoruz', abluka sürecek; İran: abluka kalkmadan boğaz açılmaz; IRGC üç tankerin mayına çarptığını iddia etti (teyitsiz) | çatışma uzar | bedelli (açık taahhüt) | orta | Al Jazeera, Middle East Eye, OANN |

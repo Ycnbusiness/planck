@@ -21,7 +21,7 @@ Yayın turları (sabah 08:00, akşam 20:40) her çalışmada bu dosyayı okur, o
 - [~] 18.11 · `news/dosya.js`: 10×10 kare dizisi, "100'de X", son tarih, "SORU" etiketi, yeni künye (Yusuf onayı 19.11). 19.11 akşam: `news/pekibiz.js` de geçti (kare dizisi, 100'de X, yeni künye). Kalan: `card.js` (eski tek kart; kullanımdaysa). Eski madde: 10×10 kare dizisi ve yeni künyeyi kart betiklerine ekle (`news/pekibiz.js`, `news/dosya.js`, `card.js`); örnek çıktıyı Yusuf'a göster
 
 ## Hafta 2 · 24–30 Kas — yeni biçim yayında
-- [ ] Yeni sunum standardı + kare dizisi + yeni künye bütün gönderilerde
+- [x] 05.12 · `scripts/kunye_kontrol.py` yazıldı: her açıklamada ≤2200, eski 'Bu içerik…' satırı yok, künye ve Soru kaydı var mı denetler (1–5 Aralık taramasında 4 eski Reel/story açıklaması yakalandı; yayımlananlar dışında). Turlar planlamadan önce çalıştırır. Eski madde: Yeni sunum standardı + kare dizisi + yeni künye bütün gönderilerde
 - [ ] Pzt Haftanın Soruları ([x] 23.11 ilk Reel, `posts/2026-W48-sorular`; scripts/reel.js kicker/sub/footer parametreli) · Çrş Taban Oranı · Prş ilk Ses ve İz · Cuma ilk Dedik / Oldu ([x] 27.11 haftalık özet dosyası `ekip/haftalik/2026-W48.md`, Dedik/Oldu bölümüyle)
 
 ## Hafta 3 · 1–7 Ara
