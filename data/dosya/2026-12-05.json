@@ -1,6 +1,6 @@
 {
  "date": "5 ARALIK 2026",
- "durum": "sabah taraması: 3 madde (Bitcoin, NYT siber haberi, OECD). Editör alt çalıştırması aşağıda.",
+ "durum": "sabah taraması: 3 madde (Bitcoin, NYT siber haberi, OECD). Editör alt çalıştırması aşağıda. · Öğle taraması: Körfez maddesi eklendi (editör DÜZELT → uygulandı).",
  "items": [
   {
    "tag": "Kripto",
@@ -96,6 +96,40 @@
     "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
     "https://www.archyde.com/oecd-raises-global-growth-forecast-to-3-2-but-warns-of-tech-sell-off-and-energy-risks/"
    ]
+  },
+  {
+   "tag": "Körfez",
+   "title": "Fujairah açığında iki günde ikinci tanker vuruldu; Riyad'a yine füze",
+   "text": "UKMTO'ya göre 5 Aralık sabahı Fujairah'ın ~18 deniz mili doğusunda bir tanker kimliği belirsiz bir mermiyle vuruldu; yangın söndürüldü, mürettebat güvende. Bir gün önce aynı açıklarda başka bir tankerde yangın çıkmıştı. Koalisyon gece Riyad'a yönelen bir balistik füzeyi düşürdüğünü açıkladı.",
+   "risk": "Hürmüz'den günlük tanker geçişi 31 Mart 2027'ye kadar savaş öncesi (Şubat 2026) ortalamasının yarısına döner mi?",
+   "from": 22,
+   "to": 18,
+   "deadline": "31.03.2027",
+   "pq": "İstanbul'da motorin litre fiyatı 31 Ocak 2027'de 90 TL'nin altında olur mu?",
+   "pp": 33,
+   "pdo": "İzlenecek: UKMTO uyarıları ve haftalık Hürmüz geçiş sayısı.",
+   "soru": "on-enerji-hurmuz-gecis",
+   "pq_soru": "pb-2026-11-11-motorin-90",
+   "hikaye": "abd-iran-savasi",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.22,
+   "K": 3,
+   "onem": 0.66,
+   "turkiye_bagi": 1,
+   "ogle": true,
+   "kaynaklar": [
+    "https://www.devdiscourse.com/article/international/4017046-tanker-struck-by-projectile-off-uaes-fujairah-ukmto-says",
+    "https://gulfnews.com/world/gulf/saudi/middle-east-war-riyadh-targeted-for-third-straight-night-us-fighter-jet-crashes-near-iran-1.500771926",
+    "https://www.iranintl.com/en/liveblog/202612052272"
+   ],
+   "not": "Öğle taraması. Konu sınırı: abd-iran-savasi 1–3 Aralık ana akıştaydı.",
+   "editor": "DÜZELT → uygulandı (ayrı editör çalıştırması, öğle 05.12): iki tanker olayı ayrıldı, 'üçüncü gece' tek kaynak olduğu için çıkarıldı, füze atfı koalisyon iddiası olarak yazıldı.",
+   "ters": "100'de 82 durumda olmaz"
   }
  ]
 }

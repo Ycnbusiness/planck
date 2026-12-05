@@ -201,6 +201,117 @@
     "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/"
    ],
    "yonlendirme": "Zayıf Sinyal (haber kapısı 3)"
+  },
+  {
+   "id": "korfez-riyad-3-gece-fujairah-tanker",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "enerji/catisma",
+   "delta": 0,
+   "sorular": {
+    "on-enerji-hurmuz-gecis": [
+     22,
+     18
+    ]
+   },
+   "lr": "0,8 (zayıf; aynı tema 16.11 ve 21.11'de de işlendi)",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.22,
+   "K": 3,
+   "onem": 0.66,
+   "turkiye_bagi": 1,
+   "event": "UKMTO: 5 Aralık 04:56 UTC'de Fujairah'ın ~18 deniz mili doğusunda bir tanker kimliği belirsiz mermiyle vuruldu, yangın söndürüldü, mürettebat güvende (Reuters, Gulf News); 4 Aralık'ta Fujairah'ın ~9 mil doğusunda başka bir tankerde yangın, yaralılar (MEE). Koalisyon gece Riyad'a yönelen, Husilere ait dediği balistik füzeyi düşürdü; hasar yok. 'Üst üste üçüncü gece' yalnız Gulf News'te.",
+   "rationale": "Haber kapısı 4; S×K 0,66 → Günün Dosyası. K 3: Körfez'de yaşayan Türkçe okurun güvenliği/seyahati ve akaryakıt fiyatı. Konu sınırı: abd-iran-savasi 1–3 Aralık ana akıştaydı. Sabah adayındaki F-16 maddesiyle birleştirilebilir.",
+   "sources": [
+    "https://www.devdiscourse.com/article/international/4017046-tanker-struck-by-projectile-off-uaes-fujairah-ukmto-says",
+    "https://gulfnews.com/world/gulf/saudi/middle-east-war-riyadh-targeted-for-third-straight-night-us-fighter-jet-crashes-near-iran-1.500771926",
+    "https://www.iranintl.com/en/liveblog/202612052272"
+   ],
+   "yonlendirme": "Günün Dosyası (yeni madde 4)",
+   "hikaye": "abd-iran-savasi",
+   "editor": "DÜZELT → uygulandı (ayrı editör çalıştırması, öğle 05.12): iki tanker olayı ayrıldı, 'üçüncü gece' tek kaynak olduğu için çıkarıldı, füze atfı koalisyon iddiası olarak yazıldı."
+  },
+  {
+   "id": "reko-diq-rehine",
+   "ogle": true,
+   "class": "KIRMIZI ÇİZGİ",
+   "risk": "catisma",
+   "delta": 0,
+   "event": "Pakistan'ın Belucistan eyaletinde Kanada merkezli Barrick'in işlettiği Reko Diq bakır-altın madeninde silahlı ayrılıkçılar en az 30 kişiyi rehin aldı (5 Aralık).",
+   "rationale": "Kırmızı çizgi — olasılık yok (§9: terör). Yalnız kayıt.",
+   "sources": [
+    "https://www.dw.com/en/pakistan-separatists-seize-hostages-at-canadian-run-mine/a-80147501",
+    "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq"
+   ],
+   "yonlendirme": "kırmızı çizgi — olasılık yok; yayın yok"
+  },
+  {
+   "id": "irgc-abd-insansiz-arac-iddiasi",
+   "ogle": true,
+   "class": "İZLEME",
+   "risk": "catisma",
+   "delta": 0,
+   "event": "IRGC Donanması Hürmüz'de insansız bir ABD deniz aracına el koyduğunu iddia etti (İran devlet TV); İran F-16 düşüşü için iki çelişkili anlatı verdi (hava savunması / başka ABD uçağı). ABD teyidi yok.",
+   "rationale": "Tek taraflı iddia → data/izleme.json.",
+   "sources": [
+    "https://gulfnews.com/world/gulf/saudi/middle-east-war-riyadh-targeted-for-third-straight-night-us-fighter-jet-crashes-near-iran-1.500771926"
+   ],
+   "yonlendirme": "izleme (bitiş 2026-12-07)"
+  },
+  {
+   "id": "waltz-basin-sozcusu",
+   "ogle": true,
+   "class": "YEŞİL",
+   "delta": 0,
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 0,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "event": "ABD Başkanı, BM Büyükelçisi Mike Waltz'ı Beyaz Saray basın sözcüsü olarak atadı.",
+   "sources": [
+    "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+    "https://www.aa.com.tr/en/americas/trump-names-us-ambassador-to-un-mike-waltz-as-next-white-house-press-secretary/4148542"
+   ],
+   "yonlendirme": "Zayıf Sinyal (haber kapısı 2; adı geçen kişi sorusu açılmaz)"
+  },
+  {
+   "id": "cin-tunel-yangini",
+   "ogle": true,
+   "class": "YEŞİL",
+   "delta": 0,
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 0,
+    "puan": 1
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "event": "Çin'de bir trafik tünelinde çıkan yangında 26 kişi öldü; bir kamyon sürücüsü gözaltına alındı.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss"
+   ],
+   "yonlendirme": "Zayıf Sinyal (haber kapısı 1)",
+   "not": "Kaynaklar akış kümesinden (Al Jazeera, BBC, Reuters, AP); süren soruşturma — olasılık yok."
   }
- ]
+ ],
+ "ogle": {
+  "ogle": true,
+  "scan_window": "2026-12-05 04:00 → 12:30 TSİ",
+  "not": "Öğle taraması: ana akış adayı yok (en yüksek S×K 0,66). Dosya'ya Körfez maddesi; Reko Diq kırmızı çizgi; IRGC iddiası izlemede; Waltz ve Çin tüneli zayıf sinyal. Sicil: on-enerji-hurmuz-gecis 22→18."
+ }
 }

@@ -43,6 +43,7 @@ ABD ile İran arasındaki savaş Nisan 2026 ateşkesine rağmen düşük yoğunl
 | 2026-12-02 | IRGC | iki tankerin daha mayına çarptığını açıkladı (iddia, toplam 5) | gerilim ↑ | bedelsiz (teyitsiz iddia) | orta | Xinhua, Mehr, MEE |
 | 2026-12-02 | NYT (adı verilmeyen ABD'li yetkililer) / Pentagon | ABD korumasındaki en az 15 geminin vurulduğu haberi; Pentagon çoğunu yanlış buldu | tırmanma | bedelli (fiilî saldırı, teyitsiz rakam) | orta | NYT (GV Wire), Raw Story |
 | 2026-12-02 | IRGC Deniz Kuvvetleri | ablukayı bitirmek için somut planlar olduğunu söyledi | ateşkes ↓ | bedelsiz (söz) | zayıf | Fars (CBS) |
+| 2026-12-05 | Husiler / bilinmeyen | Riyad'a 3. gece balistik füze (önlendi); Fujairah açığında tanker mermiyle vuruldu | tırmanma | düşük (önlendi, hasar sınırlı) | zayıf | Gulf News, Middle East Eye, AA |
 
 ## Denge
 Olumsuz sinyaller ağır basıyor: iki taraf da sahada bedelli adımlar atıyor (saldırılar), olumlu sinyaller yalnız sözlü (10 Kasım 'savaş bitti' beyanı). Ateşkes sorusu 18→10'a indi (03.12); iki taraf da sahada bedelli adımlar atıyor, arabuluculukta yeni tarih yok. Bu yön, arabulucudan tarih gelene kadar değişmez görünüyor.
