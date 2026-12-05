@@ -1,0 +1,206 @@
+{
+ "date": "2026-12-05",
+ "scan_window": "2026-12-04 sabah → 2026-12-05 sabah TSİ",
+ "yontem": "Yöntem v2.2 (TARAMA.md), olaycevap2 + senaryo + uzman sayfası; görev metnindeki eski önem formülü 'onem_eski' alanında.",
+ "hakem": {
+  "vadesi_gelen": [],
+  "not": "sicil.py vadesi boş döndü; kapanış yok."
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 2,
+  "yesil": 4,
+  "not": "Ana akış: ABD istihdamı ve Fed'in Ocak adımı (S×K 2,07). Story: Polonya/NATO Ukrayna hava sahası (1,38). Dosya: Bitcoin <50 bin, NYT Çin-YZ siber haberi, OECD. Zayıf sinyal: Sarov. Kullanılmadı: Eisenkot hükümet planı (pazar günü bekleniyor), CENTCOM ikinci mayın İHA'sı (tek kaynak AA), Lagarde WEF (beklenen adım). 2031 endeksi değişmedi."
+ },
+ "events": [
+  {
+   "id": "abd-istihdam-fed-ocak",
+   "class": "SARI",
+   "risk": "enerji/makro (2031 endeksi oynamadı)",
+   "delta": 0,
+   "from": null,
+   "to": null,
+   "sorular": {
+    "pk-2026-12-05-fed-ocak-artirim": [
+     null,
+     28
+    ],
+    "pk-2026-11-18-tcmb-aralik-35": [
+     45,
+     45
+    ],
+    "q-fed-artirim": [
+     97,
+     97
+    ]
+   },
+   "lr": "yeni soru açılışı (S ≥ 0,69); q-fed-artirim zaten Aralık artırımını fiyatlıyor",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.69,
+   "K": 3,
+   "onem": 2.07,
+   "turkiye_bagi": 2,
+   "onem_eski": "|Δ 7 (taban 35 → 28)| × TR 2 × etki 3 = 42 (görev formülü, ≥12 → Olay ve Cevap)",
+   "uc_hesap": [
+    20,
+    28,
+    35
+   ],
+   "event": "ABD tarım dışı istihdamı Kasım'da −6 bin (beklenti ~+90 bin); Eylül–Ekim −78 bin revizyon; işsizlik %4,0; Fed politika faizi %3,75–4,00; FOMC 8–9 Aralık, artırım hâlâ büyük ölçüde fiyatlı. 30 yıllık konut kredisi faizi %7,21 (Freddie Mac, 3 Aralık).",
+   "rationale": "4 Aralık Dosya'da veri maddesi çıktı; bugün olayın doğurduğu karar sorusu (Ocak'ta ikinci artırım) açıldı. K 3: Fed kararları Türkçe okuyan okurun kur, kredi ve borçlanma maliyetine 90 gün içinde değer. Hikâye abd-ekonomi-fed son iki günde ana akış olmadı.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo",
+    "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+    "https://finance.yahoo.com/economy/policy/articles/jobs-report-today-shows-u-143537528.html",
+    "https://www.housingwire.com/articles/november-jobs-report-fed/",
+    "https://www.axios.com/2026/12/04/payrolls-fed-rates-inflation-immigration"
+   ],
+   "yonlendirme": "Olay ve Cevap: Reel 11:00 + carousel 12:00 (deney 05.12) · posts/2026-12-05-fed-ocak-artirim",
+   "hikaye": "abd-ekonomi-fed",
+   "editor": "DÜZELT → uygulandı"
+  },
+  {
+   "id": "polonya-ukrayna-hava-sahasi",
+   "class": "SARI",
+   "risk": "catisma",
+   "delta": 0,
+   "from": 91,
+   "to": 91,
+   "sorular": {
+    "pk-2026-12-05-nato-ukrayna-onleme": [
+     null,
+     15
+    ]
+   },
+   "lr": "yeni soru açılışı",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 6
+   },
+   "S": 0.69,
+   "K": 2,
+   "onem": 1.38,
+   "turkiye_bagi": 1,
+   "onem_eski": "|Δ 5 (taban 10 → 15)| × TR 1 × etki 2 = 10 (görev formülü 6–11 → Story)",
+   "event": "Polonya, Rus füze ve İHA'larının ittifak sınırına ulaşmadan Ukrayna üzerinde düşürülmesini NATO'da gündeme getirdi; Sikorski yalnız seçenek analizi istendiğini söyledi. Rutte (1 Aralık) uzlaşı olmadığını, Trump (4 Aralık) kararın Polonya'ya ait olduğunu söyledi; Peskov 'simetrik önlem' uyarısı yaptı. 20 Kasım'da Rus Kh-101 füzeleri Polonya'ya düşmüştü (yalnız bir derleyici kaynak; içerikte kullanılmadı).",
+   "rationale": "Haber kapısı 6 ama S×K 1,38 < 1,4; günün tek Olay ve Cevap hakkı Fed'de. Story Reel. Türkiye bağı 1 (NATO üyesi); Peki Biz sorusu Reel'de Türkiye arabuluculuk sorusu (değişmedi).",
+   "sources": [
+    "https://www.euronews.com/2026/12/04/trump-says-its-up-to-poland-whether-to-shoot-down-russian-missiles",
+    "https://www.eurointegration.com.ua/eng/news/2026/12/4/7251424/",
+    "https://www.yahoo.com/news/politics/articles/trump-says-polands-decision-whether-144700519.html",
+    "https://www.france24.com/en/europe/20261204-shooting-down-russian-drones-and-missiles-poland-threatens-intervention-in-ukrainian-airspace"
+   ],
+   "yonlendirme": "Story Reel 15:00 · posts/2026-12-05-polonya-hava-sahasi-story",
+   "hikaye": "rusya-nato-deniz",
+   "editor": "DÜZELT uygulandı; BEKLET (B katmanı kaynak)"
+  },
+  {
+   "id": "bitcoin-50-bin-alti",
+   "class": "YEŞİL",
+   "risk": "siber",
+   "delta": 0,
+   "from": 48,
+   "to": 48,
+   "sorular": {
+    "pk-2026-12-03-pqc-federal-talimat": [
+     29,
+     29
+    ]
+   },
+   "S": 0.22,
+   "K": 3,
+   "onem": 0.66,
+   "turkiye_bagi": 2,
+   "onem_eski": "0",
+   "event": "Bitcoin 4 Aralık'ta Şubat 2024'ten beri ilk kez 50 bin doların altına indi.",
+   "sources": [
+    "https://aa.com.tr/en/economy/bitcoin-falls-below-50-000-threshold-for-1st-time-since-feb-2024/4148335",
+    "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff"
+   ],
+   "yonlendirme": "Günün Dosyası 1 (konu sınırı)",
+   "hikaye": "siber-saldirilar",
+   "editor": "DÜZELT → uygulandı"
+  },
+  {
+   "id": "nyt-cin-yz-siber",
+   "class": "YEŞİL",
+   "risk": "siber",
+   "delta": 0,
+   "from": 48,
+   "to": 48,
+   "sorular": {
+    "on-siber-yeni-devlet-atfi": [
+     55,
+     55
+    ]
+   },
+   "S": 0.22,
+   "K": 2,
+   "onem": 0.44,
+   "turkiye_bagi": 1,
+   "onem_eski": "0",
+   "event": "NYT: Çin bağlantılı hackerlar yapay zekâ araçlarıyla birden fazla ABD kurumuna sızdı (resmî atıf değil).",
+   "sources": [
+    "https://www.usnews.com/news/world/articles/2026-12-04/chinese-linked-hackers-said-to-have-hacked-several-us-agencies-nyt-reports",
+    "https://www.seattletimes.com/nation-world/nation-politics/aided-by-ai-china-is-said-to-have-hacked-several-u-s-agencies/"
+   ],
+   "yonlendirme": "Günün Dosyası 2",
+   "hikaye": "siber-saldirilar",
+   "editor": "DÜZELT → uygulandı"
+  },
+  {
+   "id": "oecd-aralik-gorunum",
+   "class": "YEŞİL",
+   "risk": "yz-issizlik/enerji",
+   "delta": 0,
+   "sorular": {
+    "q-nasdaq-25": [
+     33,
+     33
+    ]
+   },
+   "S": 0.22,
+   "K": 2,
+   "onem": 0.44,
+   "turkiye_bagi": 1,
+   "onem_eski": "0",
+   "event": "OECD 2026 küresel büyüme tahmini %3,2; yapay zekâ satışı + Orta Doğu enerji şoku senaryosunda 2027'de ~0,7 puan kayıp.",
+   "sources": [
+    "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
+    "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
+   ],
+   "yonlendirme": "Günün Dosyası 3",
+   "hikaye": "yz-ekonomisi",
+   "editor": "DÜZELT → uygulandı (%3,2 çıkarıldı)"
+  },
+  {
+   "id": "sarov-vniief",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "event": "Sarov'daki VNIIEF (Rosatom) tesisinde 4 Aralık'ta yangına yol açan olayda 5 çalışan öldü; radyasyon normal, sebep soruşturuluyor; Ukrayna ile ilişkilendirilmedi.",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre",
+    "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/"
+   ],
+   "yonlendirme": "Zayıf Sinyal (haber kapısı 3)"
+  }
+ ]
+}

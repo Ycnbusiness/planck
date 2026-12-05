@@ -1,0 +1,93 @@
+{
+ "date": "5 ARALIK 2026",
+ "tag": "ABD faizi",
+ "haber": {
+  "title": "ABD'de istihdam geriledi, Fed artırım haftasına giriyor",
+  "text": "ABD'de tarım dışı istihdam Kasım'da 6 bin kişi azaldı; piyasa yaklaşık 90 bin artış bekliyordu. Eylül ve Ekim verileri toplam 78 bin aşağı revize edildi, işsizlik oranı yüzde 4,0'a indi. Fed 8–9 Aralık'ta toplanıyor; vadeli piyasalar veriden sonra da çeyrek puanlık artırımı büyük ölçüde fiyatlıyor.",
+  "kaynak": "BLS VERİSİ · BBC · CNBC · AXIOS · HOUSINGWIRE · 24/7 WALL ST (YAHOO FINANCE) · FREDDIE MAC"
+ },
+ "neden": {
+  "text": "Fed'in politika faizi yüzde 3,75–4,00 aralığında. Fed Temmuz'daki istihdam düşüşüne rağmen Eylül'de artırdı, Ekim'de sabit tuttu.",
+  "taraflar": [
+   [
+    "Fed",
+    "Son artırımlar enflasyon hızlanırken geldi; Ekim'de manşet PCE enflasyonu yüzde 3,8, çekirdek 3,3. Karar 9 Aralık'ta açıklanacak."
+   ],
+   [
+    "Piyasalar",
+    "Veriden sonra tahvil faizleri geriledi; vadeli piyasalar 9 Aralık artırımını yine de büyük ölçüde fiyatlıyor."
+   ],
+   [
+    "Analistler",
+    "Bir kısmı işgücünün daralmasının işsizliği düşük tuttuğunu, bu yüzden verinin Fed'in planını değiştirmeyeceğini söylüyor."
+   ],
+   [
+    "Hane halkı",
+    "ABD'de 30 yıllık sabit konut kredisi faizi 3 Aralık'ta ortalama yüzde 7,21 (Freddie Mac); bir yıl önce yüzde 6,19'du."
+   ]
+  ]
+ },
+ "senaryolar": {
+  "baslik": "9 Aralık sonrası Fed için üç yol",
+  "dallar": [
+   {
+    "ad": "Artırım ve bekleme",
+    "p": 62,
+    "kosul": "Fed 9 Aralık'ta artırır, zayıf istihdamı gerekçe gösterip sonraki adımı veriye bağlar.",
+    "olursa": "Ocak'ta sabit kalınır; tahvil faizleri yüksek seyreder ama yükselişi durur.",
+    "emsal": "Eylül artırımından sonra Ekim'de sabit kalındı.",
+    "iz": "Karar metnindeki 'ek artırım' dili ve nokta grafiği."
+   },
+   {
+    "ad": "Artırım ve devam",
+    "p": 28,
+    "kosul": "Kasım TÜFE'si yüksek gelir, enerji fiyatları enflasyonu besler.",
+    "olursa": "Fed Ocak'ta yeniden artırır; dolar güçlenir, konut kredisi faizleri yükselir.",
+    "emsal": "2022–23'te Fed art arda toplantılarda artırdı.",
+    "iz": "Kasım TÜFE verisi ve petrol fiyatı."
+   },
+   {
+    "ad": "Sürpriz duraklama",
+    "p": 10,
+    "kosul": "Fed istihdamdaki zayıflamayı öne koyup 9 Aralık'ta artırmaz.",
+    "olursa": "Tahvil faizleri ve dolar sert geriler; gelişen piyasalara para girişi hızlanır.",
+    "emsal": "Emsal yok: Fed Eylül'de zayıf istihdama rağmen artırdı.",
+    "iz": "Vadeli piyasada 9 Aralık fiyatlaması ve karar metni."
+   }
+  ]
+ },
+ "uzman": {
+  "baslik": "Bu tabloyu iki uzman nasıl okur?",
+  "mercekler": [
+   {
+    "kim": "Para politikası iktisatçısı",
+    "bakar": "Enflasyon beklentilerine ve Fed'in güvenilirliğine.",
+    "bekler": "Enflasyon yüzde 3–4 bandındayken tek zayıf istihdam verisinin rotayı değiştirmesini beklemez; asıl soruyu Ocak'taki adımda görür.",
+    "izler": "Kasım TÜFE'si ve 9 Aralık nokta grafiği."
+   },
+   {
+    "kim": "İşgücü ekonomisti",
+    "bakar": "İstihdam düşerken işsizliğin neden indiğine, yani işgücüne katılıma.",
+    "bekler": "Düşük işsizliğin işgücünün daralmasından geldiğini, istihdam yaratmanın yavaşladığını düşünür; faiz artışlarının halkın iş bulma şansını daha da azaltabileceğini not eder.",
+    "izler": "Haftalık işsizlik başvuruları ve Aralık istihdam raporu."
+   }
+  ],
+  "ayrisma": "İktisatçı enflasyona, işgücü ekonomisti istihdama ağırlık verir. 9 Aralık kararını birincisinin, Ocak adımını ise iki verinin yarışı belirler."
+ },
+ "olasilik": {
+  "q": "Fed 9 Aralık kararından sonra, 31 Ocak 2027'ye kadar yapılan bir toplantıda faizi yeniden artırır mı?",
+  "motor": 35,
+  "ayar": -7,
+  "ayar_neden": "Motor %35: sıkılaştırma dönemlerinde bir artırımdan sonraki toplantıda yeniden artırım oranı (1994, 2004–06, 2015–18, 2022–23 karışık; bu Fed Eylül'de artırıp Ekim'de bekledi). Claude −7: istihdam düşüşü ve aşağı revizyonlar. Ekim'de manşet PCE'nin yüzde 3,8 olması ayarı sınırlıyor.",
+  "p": 28,
+  "frekans": "Üç ayrı hesap: tarihsel dış görünüm %35, bu Fed'in artır-bekle ritmi %20, bu olaya özgü iç görünüm %28; yayınlanan medyan %28. Yeni soru. 100'de 72 durumda Ocak'ta yeni artırım gelmez.",
+  "aralik": "%20 · %28 · %35"
+ },
+ "karne": {
+  "konu": "Fed sorularımızdan henüz kapanan yok; bu konuda karnemiz yok.",
+  "genel": "Toplam 10 kapanış; az örnek. 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "9 Aralık karar metni ve nokta grafiği; Kasım TÜFE'si. Peki Biz? TCMB'nin Aralık PPK toplantısında politika faizini yüzde 35 ya da altına indirmesine %45 · 100'de 45 diyoruz (Motor %48, Claude −3). Fed'in artırımı büyük ölçüde fiyatlandığı için bu sayı oynamadı.",
+  "eylem": "Değişken faizli kredisi olanlar 9 Aralık kararından sonra ödeme planını kontrol edebilir; yeni borçlanmada sabit ve değişken faiz seçeneklerini karşılaştırmak işe yarar. Yatırım tavsiyesi değildir."
+ },
+ "question": "Sizce zayıf bir istihdam verisi, yüksek enflasyon karşısında Fed'i durdurmaya yeter mi?"
+}

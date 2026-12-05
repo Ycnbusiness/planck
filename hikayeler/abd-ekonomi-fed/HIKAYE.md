@@ -22,8 +22,10 @@ Fed, enflasyon yeniden hızlanırken faiz artırımına yöneliyor. Ekim tutanak
 | 2026-11-25 | Piyasa | Brent 94,61 $ kapanış (+%3,5), Husi saldırı iddiası | − | orta | orta | CNBC (Nation Thailand), FinanceFeeds |
 | 2026-12-01/02 | Piyasa | ABD 10 yıllık faizi %5'in üstüne çıktı (2 Aralık %5,06); Fed'in 9 Aralık artırımı fiyatlı; dolar 21 ayın zirvesine yakın | − (gevşemeye) | yüksek | orta | Bloomberg, Trading Economics, Seoul Economic Daily, Motley Fool |
 | 2026-12-04 | BLS | Kasım tarım dışı istihdam −6 bin (beklenti 80–90 bin), işsizlik %4,0 | Fed artırım baskısı aşağı, resesyon yukarı | bedelsiz (veri) | orta | AP, BigGo, TipRanks |
+| 2026-12-05 | BLS | Kasım istihdamı −6 bin, Eylül–Ekim −78 bin revizyon, işsizlik %4,0 | + (Ocak artırımı aşağı) | yüksek | orta | BBC, CNBC, Yahoo Finance |
 
 ## Denge
+05.12: 9 Aralık artırımı için denge değişmedi (artış yönü ağır). Ocak sorusu (%28) için denge aşağı: istihdam −6 bin ve −78 bin revizyon bedelli veri; karşı ağırlık PCE %3,8.
 Artış yönü ağır basıyor: veri (PCE) bedelli ve beklentinin üstünde, tutanak yönü teyit ediyor. Karşı ağırlık yalnız piyasa satışının finansal koşulları sıkılaştırması.
 
 ## Yarışan açıklamalar (2–3 hipotez; hangisi güçleniyor)

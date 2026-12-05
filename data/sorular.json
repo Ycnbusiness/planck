@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "sorular": [
   {
    "id": "risk-catisma",
@@ -3545,6 +3545,72 @@
    ],
    "bagli": [
     "risk-siber"
+   ]
+  },
+  {
+   "id": "pk-2026-12-05-fed-ocak-artirim",
+   "kanal": "news",
+   "tur": "karar",
+   "q": "Fed 9 Aralık kararından sonra, 31 Ocak 2027'ye kadar yapılan bir toplantıda faizi yeniden artırır mı?",
+   "acilis": "2026-12-05",
+   "deadline": "2027-01-31",
+   "kriter": "10 Aralık 2026 – 31 Ocak 2027 (ABD Doğu saati 23:59) arasında yapılan planlı ya da olağanüstü bir FOMC toplantısında federal fon hedef aralığının üst sınırı bir önceki karara göre yükseltilirse EVET. 8–9 Aralık 2026 toplantısının kararı sayılmaz.",
+   "kaynak_cozum": "federalreserve.gov FOMC açıklamaları + Reuters/AP",
+   "taban": "Referans sınıfı: sıkılaştırma dönemlerinde (1994, 2004–06, 2015–18, 2022–23) bir artırımdan sonraki ilk toplantıda yeniden artırım oranı; dönemlere göre çok farklı (2004–06 neredeyse her toplantı, 2015–18 çoğunlukla üç ayda bir). Bu Fed Eylül'de artırıp Ekim'de bekledi. Motor %35.",
+   "mercekler": [
+    "Para politikası: Ekim manşet PCE %3,8, çekirdek %3,3; tek zayıf istihdam verisi rotayı değiştirmez — yukarı",
+    "İşgücü ekonomisi: Kasım −6 bin, Eylül–Ekim −78 bin revizyon; işsizlikteki düşüş işgücünün daralmasından — aşağı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: Kasım TÜFE'sinin ve enerji fiyatlarının beklenenden yüksek gelmesiyle Fed'in Ocak'ta art arda ikinci artırıma gitmesi.",
+   "motor": 35.0,
+   "p": 28,
+   "ilk_p": 28,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-12-05",
+     "p": 28,
+     "motor": 35.0,
+     "neden": "açılış Üç hesap: dış %35, ritim %20, iç %28; medyan %28."
+    }
+   ],
+   "bagli": [
+    "q-fed-artirim"
+   ]
+  },
+  {
+   "id": "pk-2026-12-05-nato-ukrayna-onleme",
+   "kanal": "news",
+   "tur": "surec",
+   "q": "Bir NATO üyesi ülke 31 Mart 2027'ye kadar Ukrayna hava sahasında bir Rus füzesi ya da insansız hava aracını düşürdüğünü resmen açıklar mı?",
+   "acilis": "2026-12-05",
+   "deadline": "2027-03-31",
+   "kriter": "5 Aralık 2026 – 31 Mart 2027 (TSİ 23:59) arasında bir NATO üyesinin hükümeti ya da silahlı kuvvetleri, kendi unsurlarının Ukrayna hava sahası içinde bir Rus füzesi ya da insansız hava aracını düşürdüğünü resmen açıklarsa EVET. Kendi hava sahasında yapılan önlemeler, Ukrayna'ya verilen sistemlerle Ukrayna'nın yaptığı önlemeler ve doğrulanmamış iddialar sayılmaz.",
+   "kaynak_cozum": "Polonya/NATO üyesi savunma bakanlıkları, NATO açıklamaları + Reuters/AP",
+   "taban": "Emsal yok: 2022'den beri hiçbir NATO üyesi Ukrayna hava sahasında önleme yapmadı; Polonya 2024'ten beri fikri dile getiriyor. Taban %10.",
+   "mercekler": [
+    "Uluslararası ilişkiler: NATO'da uzlaşı yok (Rutte, 1 Aralık), Almanya karşı; tek başına adım yüksek bedelli — aşağı",
+    "Güvenlik çalışmaları: 20 Kasım'da Rus füzeleri Polonya'ya düştü; ABD karşı çıkmıyor, yeni ihlal baskıyı artırır — yukarı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: Polonya topraklarına yeni bir füze ya da İHA düşmesinin hükümeti hızlı ve tek taraflı bir karara itmesi.",
+   "motor": 10.0,
+   "p": 15,
+   "ilk_p": 15,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-12-05",
+     "p": 15,
+     "motor": 10.0,
+     "neden": "açılış"
+    }
+   ],
+   "bagli": [
+    "risk-catisma"
    ]
   }
  ]

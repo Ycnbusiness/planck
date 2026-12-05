@@ -22,8 +22,10 @@ Ukrayna–Rusya savaşı Kasım'da NATO sınırına ve ortak denizlere taştı. 
 | 2026-11-20 | Rusya | İki füze ve bir İHA Polonya'ya düştü; Tusk "provokasyon" dedi, NATO jetleri havalandı | − | yüksek | yüksek | Irish Times, Eurointegration |
 | 2026-11-21 | bilinmiyor (Ukrayna şüphesi) | Baltık'ta yaptırımlı Rus kargo gemisi Sparta II İHA'yla vuruldu | − | yüksek | orta | Al Jazeera, France 24 |
 | 2026-11-22 | bilinmiyor (İHA şüphesi) | Bingazi'de demirli Rus savaş gemisi patlamayla vuruldu | − | yüksek | orta | Cyprus Mail, Kyiv Independent |
+| 2026-12-05 | Polonya / NATO / ABD | Polonya Ukrayna üzerinde önlemeyi NATO'da önerdi; Rutte uzlaşı yok, Trump karar Polonya'nın, Kremlin karşılık uyarısı | ↑ gerilim | düşük (henüz söz) | orta | Euronews, European Pravda |
 
 ## Denge
+05.12 (Ukrayna üzerinde önleme sorusu, %15): Polonya önerdi ama yalnız seçenek analizi istedi (düşük bedel); Almanya ve NATO Genel Sekreteri uzlaşı yok diyor; ABD Başkanı kararı Polonya'ya bıraktı; Kremlin karşılık uyarısı. Denge: eylemsizlik ağır basıyor.
 Olumsuz ağır basıyor: iki haftada beş ayrı coğrafyada olay. Dengeleyen tek unsur, NATO ülkelerinin ortak açıklamalarda Madde 4'e gitmemesi; bu düşük bedelli bir sakinlik sinyali.
 
 ## Yarışan açıklamalar (2–3 hipotez; hangisi güçleniyor)

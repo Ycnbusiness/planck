@@ -1,0 +1,101 @@
+{
+ "date": "5 ARALIK 2026",
+ "durum": "sabah taraması: 3 madde (Bitcoin, NYT siber haberi, OECD). Editör alt çalıştırması aşağıda.",
+ "items": [
+  {
+   "tag": "Kripto",
+   "title": "Bitcoin 50 bin doların altına indi",
+   "text": "Bitcoin 4 Aralık'ta Şubat 2024'ten beri ilk kez 50 bin doların altına geriledi. Satışı, yapay zekâ şirketlerinin bulgularının mevcut şifrelemeyi zayıflatabileceği endişesi ve teknoloji hisselerindeki düşüş derinleştirdi.",
+   "risk": "ABD 3 Mart 2027'ye kadar federal kurumlara kuantum sonrası şifrelemeye geçişi hızlandıran bağlayıcı bir talimat verir mi?",
+   "from": 29,
+   "to": 29,
+   "deadline": "03.03.2027",
+   "pq": "Türkiye'de bir kamu kurumu 3 Mart 2027'ye kadar kuantum sonrası şifreleme geçiş rehberi ya da düzenleme taslağı yayımlar mı?",
+   "pp": 18,
+   "pdo": "Çıkar beyanı: Anthropic, şifreleme çağrısını yapan şirketlerden biri.",
+   "soru": "pk-2026-12-03-pqc-federal-talimat",
+   "pq_soru": "pb-2026-12-04-tr-pqc-rehber",
+   "hikaye": "siber-saldirilar",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0.22,
+   "K": 3,
+   "onem": 0.66,
+   "turkiye_bagi": 2,
+   "onem_eski": "|Δ 0| → 0 (sayı oynamadı); süreklilik maddesi",
+   "kaynaklar": [
+    "https://aa.com.tr/en/economy/bitcoin-falls-below-50-000-threshold-for-1st-time-since-feb-2024/4148335",
+    "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
+    "https://www.fool.com/coverage/stock-market-today/2026/12/04/crypto-market-today-dec-4-bitcoin-crashes-below-usd50-000-for-the-first-time-since-2024-as-quantum-fears-deepen-crypto-winter/"
+   ],
+   "not": "Konu sınırı: siber-saldirilar hikâyesi 4 Aralık'ta ana akıştaydı; bugün Dosya maddesi."
+  },
+  {
+   "tag": "Siber",
+   "title": "NYT: Çin bağlantılı hackerlar yapay zekâ ile ABD kurumlarına sızdı",
+   "text": "New York Times'ın haberine göre Çin bağlantılı bir grup yapay zekâ araçlarından yararlanarak birden fazla ABD kurumunun sistemlerine girdi. Haber resmî bir hükümet atfı değil; Çin'in habere yanıtı tarama sırasında bulunamadı.",
+   "risk": "Bir AB ya da NATO üyesi hükümet 31 Ocak 2027'ye kadar kritik altyapıya yönelik yeni bir siber saldırıyı resmen bir devlete atfeder mi?",
+   "from": 55,
+   "to": 55,
+   "deadline": "31.01.2027",
+   "pq": "Türkiye 31 Mart 2027'ye kadar bir siber saldırıyı resmen yabancı bir devlete atfeder mi?",
+   "pp": 8,
+   "pdo": "İzlenecek: ABD hükümetinin resmî atfı.",
+   "soru": "on-siber-yeni-devlet-atfi",
+   "pq_soru": "pb-2026-11-10-siber-atif",
+   "hikaye": "siber-saldirilar",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0.22,
+   "K": 2,
+   "onem": 0.44,
+   "turkiye_bagi": 1,
+   "onem_eski": "|Δ 0| → 0",
+   "kaynaklar": [
+    "https://www.usnews.com/news/world/articles/2026-12-04/chinese-linked-hackers-said-to-have-hacked-several-us-agencies-nyt-reports",
+    "https://www.seattletimes.com/nation-world/nation-politics/aided-by-ai-china-is-said-to-have-hacked-several-u-s-agencies/",
+    "https://interestingengineering.com/ai-robotics/china-linked-hackers-us-government-cyberattacks"
+   ],
+   "not": "Çıkar beyanı caption'da: Anthropic yapay zekâ güvenliği alanında taraftır."
+  },
+  {
+   "tag": "Dünya ekonomisi",
+   "title": "OECD: yapay zekâ satışı ve enerji şoku büyümeyi düşürebilir",
+   "text": "OECD'nin Aralık görünümü, yapay zekâ hisselerinde sert bir düşüş ile Orta Doğu kaynaklı enerji şoku birlikte gelirse 2027 dünya büyümesinin yaklaşık 0,7 puan azalabileceği uyarısını yaptı; ekonomilerin tamponlarının inceldiğini belirtti.",
+   "risk": "Nasdaq 8 Kasım 2027'ye kadar zirvesinden yüzde 25 düşer mi?",
+   "from": 33,
+   "to": 33,
+   "deadline": "08.11.2027",
+   "pq": "TÜİK'in Ocak başında açıklayacağı 2026 yıl sonu yıllık TÜFE yüzde 30'un üstünde mi olacak?",
+   "pp": 50,
+   "pdo": "İzlenecek gösterge: 5 Ocak TÜFE verisi.",
+   "soru": "q-nasdaq-25",
+   "pq_soru": "pk-2026-11-18-tufe-yilsonu-30",
+   "hikaye": "yz-ekonomisi",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0.22,
+   "K": 2,
+   "onem": 0.44,
+   "turkiye_bagi": 1,
+   "onem_eski": "|Δ 0| → 0",
+   "kaynaklar": [
+    "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
+    "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+    "https://www.archyde.com/oecd-raises-global-growth-forecast-to-3-2-but-warns-of-tech-sell-off-and-energy-risks/"
+   ]
+  }
+ ]
+}
