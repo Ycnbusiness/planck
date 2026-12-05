@@ -19,7 +19,7 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 | [ABD–Azerbaycan ve Güney Kafkasya](kafkasya-abd/HIKAYE.md) | jeopolitik | 1 açık / 1 | 1 | 2026-12-02 |
 | [Kore Yarımadası: Kuzey Kore, Çin ve ABD diplomasisi](kore-yarimadasi/HIKAYE.md) | jeopolitik | 2 açık / 2 | 1 | 2026-12-03 |
 | [Mekke Ortak Savunma Anlaşması: Türkiye, Pakistan, Suudi Arabistan](mekke-savunma-pakti/HIKAYE.md) | jeopolitik | 1 açık / 1 | 1 | 2026-12-03 |
-| [Nvidia: Huang'ın ayrılışı ve dönüşü](nvidia-huang/HIKAYE.md) | şirketler | 3 açık / 8 | 4 | 2026-12-04 |
+| [Nvidia: Huang'ın ayrılışı ve dönüşü](nvidia-huang/HIKAYE.md) | şirketler | 3 açık / 8 | 4 | 2026-12-05 |
 | [Otonom silahlar için uluslararası kural süreci](otonom-silahlar/HIKAYE.md) | teknoloji | 0 açık / 0 | 1 | 2026-11-23 |
 | [Petrol fiyatı ve Türkiye'de akaryakıt](petrol-akaryakit/HIKAYE.md) | enerji | 7 açık / 9 | 7 | 2026-12-04 |
 | [Rusya–NATO deniz ve hava sınırı gerilimi (Baltık, Polonya, Akdeniz)](rusya-nato-deniz/HIKAYE.md) | jeopolitik | 1 açık / 1 | 3 | 2026-12-05 |
