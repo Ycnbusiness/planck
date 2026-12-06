@@ -1,13 +1,15 @@
 {
- "guncelleme": "2026-12-06T15:30+00:00",
+ "guncelleme": "2026-12-06T15:45+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2263,
- "hatali_akislar": {},
- "iki_kaynakli": 226,
+ "kume_sayisi": 2258,
+ "hatali_akislar": {
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 230,
  "kumeler": [
   {
    "baslik": "Mike Waltz vows to be a fighter for Trump as the next press secretary",
-   "kaynak_sayisi": 14,
+   "kaynak_sayisi": 13,
    "kaynaklar": [
     "AP News",
     "Al Jazeera",
@@ -17,15 +19,15 @@
     "CNBC World",
     "DW",
     "Euronews",
-    "Reuters",
     "The Times of Israel",
     "goskagit.com",
-    "union-bulletin.com"
+    "union-bulletin.com",
+    "winnipegfreepress.com"
    ],
    "ilk": "2026-12-05T05:02+00:00",
    "son": "2026-12-06T04:15+00:00",
    "hikaye": [],
-   "puan": 28,
+   "puan": 26,
    "linkler": [
     {
      "kaynak": "CNBC World",
@@ -78,7 +80,7 @@
    ]
   },
   {
-   "baslik": "US Army firing squad executes Fort Hood shooter Nidal Hasan",
+   "baslik": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
    "kaynak_sayisi": 10,
    "kaynaklar": [
     "Al Jazeera",
@@ -93,16 +95,10 @@
     "© AFP"
    ],
    "ilk": "2026-12-05T05:02+00:00",
-   "son": "2026-12-06T11:01+00:00",
+   "son": "2026-12-06T15:45+00:00",
    "hikaye": [],
    "puan": 21,
    "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "US military executes Fort Hood attacker by firing squad",
-     "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-05T19:30+00:00"
-    },
     {
      "kaynak": "Al Jazeera",
      "baslik": "US executes Fort Hood gunman Nidal Hasan by firing squad",
@@ -144,6 +140,12 @@
      "baslik": "US Army firing squad executes Fort Hood shooter Nidal Hasan",
      "link": "https://www.france24.com/en/video/20261205-us-army-firing-squad-executes-fort-hood-shooter-nidal-hasan",
      "zaman": "2026-12-06T11:01+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
+     "link": "https://www.france24.com/en/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
+     "zaman": "2026-12-06T15:45+00:00"
     }
    ]
   },
@@ -266,6 +268,61 @@
      "baslik": "Hezbollah vows to continue protests against government 'indefinitely'",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVHVVd0xvNnc0QWhyT3YtRU05T05ubEQtT29tMXNCLTd1SDFJUVcwNlNlaXFlLTFzendkRHByWEh3UWljbXJvTUE1U1RhRTV1TUFQRGNqMGdkZUV3eUFmZ0R0OTB6V25ucWQ4elhjS2drc1phOUx1QUtQd0kxdHZtd3l3S3Y1YVRNWlRsZThfVnRHTkh1dVNsbmVpLWpCMnVhZ1VBMk5YWGluVW1Fdl9JV2RZeFhsMVpXX1ZyRjJCanZoTWRz?oc=5",
      "zaman": "2026-12-06T13:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump says F-16 pilot in 'great shape' after crash near Hormuz; US said to believe Iran responsible",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Anadolu (EN)",
+    "BBC World",
+    "Reuters",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-05T05:02+00:00",
+   "son": "2026-12-05T20:30+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 11.5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
+     "zaman": "2026-12-05T05:02+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+     "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+     "zaman": "2026-12-05T05:02+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Trump says pilot 'in great shape' after US F-16 fighter jet goes down near Strait of Hormuz",
+     "link": "https://www.aa.com.tr/en/us-israel-iran-war/trump-says-pilot-in-great-shape-after-us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/4148515",
+     "zaman": "2026-12-05T05:02+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+     "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-05T08:50+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Trump says US F-16 pilot 'in great shape' after jet went down near Iran",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QSUhfd2EwVG81M2FsVWloNGgyYUZyd1F0dkxVWWdURmQxZGFRWjFUNkg2ZGhtV29TaE44cEI2ZFJGaVo4b2hfZ0RwTUF4NktVdm5IWm5rb2wtWGkzX1NQWTJxdXB6S1U?oc=5",
+     "zaman": "2026-12-05T19:00+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Trump says F-16 pilot in 'great shape' after crash near Hormuz; US said to believe Iran responsible",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTnhZSi1IdUdRRGJXcGlXUEVOSGVoUG52Y1ZCLVZMY0NCX0NwSmMyMXZNQ1lxekJqdTRVNExoWExqY255emwxMnRad0I1bUpYajZBRWNFaVR2c3VMdEpQWUxWdkd0WTdndEVPVElJcEgwMGkyYzRGTV9EYnRQNmNKQjV1LVBrRFRfWEtMNDBUdFZiUjRRaE0zbTNsV2Y1c0cxVXJGdjdPSE9YVnU1b0tON1Y1YkRTczdNdC1IR3FHUXF3OHAwY05Ecmt1NVRtOVowZVd6RUxzYlc0dw?oc=5",
+     "zaman": "2026-12-05T20:30+00:00"
     }
    ]
   },
@@ -755,54 +812,6 @@
      "baslik": "CIA chief says Russia wont end Ukraine war this winter , touts Trump  strategic patience  on Iran | National",
      "link": "https://www.union-bulletin.com/news/national/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trump-s-strategic-patience/article_95ccf562-e7a9-5708-a98f-0968078687c9.html",
      "zaman": "2026-12-06T04:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trump says US F-16 pilot 'in great shape' after jet went down near Iran",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)",
-    "BBC World",
-    "Reuters"
-   ],
-   "ilk": "2026-12-05T05:02+00:00",
-   "son": "2026-12-05T19:00+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 9.5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
-     "zaman": "2026-12-05T05:02+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-     "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-     "zaman": "2026-12-05T05:02+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Trump says pilot 'in great shape' after US F-16 fighter jet goes down near Strait of Hormuz",
-     "link": "https://www.aa.com.tr/en/us-israel-iran-war/trump-says-pilot-in-great-shape-after-us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/4148515",
-     "zaman": "2026-12-05T05:02+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-     "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-05T08:50+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Trump says US F-16 pilot 'in great shape' after jet went down near Iran",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QSUhfd2EwVG81M2FsVWloNGgyYUZyd1F0dkxVWWdURmQxZGFRWjFUNkg2ZGhtV29TaE44cEI2ZFJGaVo4b2hfZ0RwTUF4NktVdm5IWm5rb2wtWGkzX1NQWTJxdXB6S1U?oc=5",
-     "zaman": "2026-12-05T19:00+00:00"
     }
    ]
   },
@@ -1693,41 +1702,6 @@
    ]
   },
   {
-   "baslik": "Trump says F-16 pilot in 'great shape' after crash near Hormuz; US said to believe Iran responsible",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "France 24",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-05T05:02+00:00",
-   "son": "2026-12-05T20:30+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump Says Pilot OK After F-16 Crashes Near Strait of Hormuz",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdWtITzQwMXhuVDhsbEJKRVl0R1Nqd3E2OWdzQ0tIaF9YM2FmNDZMVmVJb0ROOGFPb2ZDbVVQSjZEdWszellFT1hjR1hnVnJBdmJiS2doaEROSmttS2w2bjkxdTdtaEVsbF9vZUFtR2l6RV9NUHFNd1FMQVk2NGRMREVPOTRYTndrbGM2SXNqa0J5clVQVzQwT2pkSll6b0FtTG9MUkZrcTRoV202a0JrQ3BUU08?oc=5",
-     "zaman": "2026-12-05T05:02+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "Trump says pilot rescued after US F-16 crashes in Strait of Hormuz",
-     "link": "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz",
-     "zaman": "2026-12-05T17:06+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Trump says F-16 pilot in 'great shape' after crash near Hormuz; US said to believe Iran responsible",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTnhZSi1IdUdRRGJXcGlXUEVOSGVoUG52Y1ZCLVZMY0NCX0NwSmMyMXZNQ1lxekJqdTRVNExoWExqY255emwxMnRad0I1bUpYajZBRWNFaVR2c3VMdEpQWUxWdkd0WTdndEVPVElJcEgwMGkyYzRGTV9EYnRQNmNKQjV1LVBrRFRfWEtMNDBUdFZiUjRRaE0zbTNsV2Y1c0cxVXJGdjdPSE9YVnU1b0tON1Y1YkRTczdNdC1IR3FHUXF3OHAwY05Ecmt1NVRtOVowZVd6RUxzYlc0dw?oc=5",
-     "zaman": "2026-12-05T20:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1877,6 +1851,84 @@
      "baslik": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQThhRVlNVjZBa2xWUmtmcURoQVdwcXhhWE5STW9lTzNRR2p1c3NIUW8yS1h0Ui1TRzFFNVFnNWhUQnZ0RGNlQjVvZDNNcndjdXBJRzhtT1U5akN5c0NpaTQ3Ykc2eXFBajNoMkNxS1lPbmVoZ0JDUTEtcWZSQTBtaEREbS1HamhEb1BGanVtME1hM1lMWFJTMjdMbWExandwNVRHM0Fmc9IBrAFBVV95cUxPQzVPV2JQSlI5MHI1Skh1dUxHekR1Vmd1Qm9IN3RmUDljRjlGVDJMejBHd1ZWa09zaXEzNWk3QnFXOVB5aG1YR1NCcG1zeUZRczBwYmR5VVdvR1c1SXVjOEtqckJlNTJ1QzJxeEZsZlN5bW9JaE1uaU1GQ3lnMkRBRlNQaGRodUtfeVVRS2xWVmlFTzZWeldMa09OcTFTWkZDdWdPX1lDMkJ1MkFh?oc=5",
      "zaman": "2026-12-05T17:06+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "SÜPER LİG | Trabzonspor - Çorum FK maçı ne zaman, saat kaçta, hangi kanalda? (İlk 11'ler)",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Fanatik",
+    "NTVSpor",
+    "beinsports.com.tr"
+   ],
+   "ilk": "2026-12-06T11:45+00:00",
+   "son": "2026-12-06T15:45+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Fanatik",
+     "baslik": "CANLI | Beşiktaş - Samsunspor maçı ne zaman, saat kaçta, hangi kanalda? (Muhtemel 11'ler)",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSDFrQlR5WnFnNFl6M3dpZURrV2dhbC11d1F0TVA1czBlSkFzUU40RlU1UXBlOTdFUWk0R0ktajE5SVBLcEhSUjQ4ZlBrT2xROE4xR1U4SUF2N2U3Nl9PUG0zVUdDMU53bGExX3pnVWNZTlZWcnpXT3ROVW54SWt1dEk0UWktbkxSQjN5amZ6MFVpdUdfMW5FTEFIaU1pRmFPNWF1U0JldENhYTV5Q045YllwRlNtbmFTYkRGX0w4Zw?oc=5",
+     "zaman": "2026-12-06T11:45+00:00"
+    },
+    {
+     "kaynak": "NTVSpor",
+     "baslik": "SÜPER LİG | Beşiktaş - Samsunspor maçı ne zaman, saat kaçta, hangi kanalda? (Muhtemel 11)",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeTlMZ2JjZ3NBRjREazV1Ny1ZZ195X1F3NG8zbW9LaTZZbEFiejIwZmpCWGVGTHJiY2RtNjRvZVE4V0NhUzFEVktlRG44Mk1FY0lkNjRLLWhKTFFDcTJoMEhKS2RORWdnUmVYdzBrUVMxQ3ZnOGFmaU01aWhHZEFQbmhhV294Uy1QRmxMYVQ5Z01NM1V6bkNhc05yQlFMZFpHdUJhU1ZqRkpndGhNYkthOEtDWEpPSnJrQWYyOGc4dlZveFXSAcgBQVVfeXFMUDlMSWk3d0VuWlRBWVd6TVFJSW9EQmE5d0psclhFWHhCdnY3dkRzZkhETXg0YlozaVM1TkxpMUdRTVBZOEtWdmlJWkNLczVEakRpWUhiblNxdkRySFZrd3gtUDl0ajRiY2sycGhyeFB1NG96MnRNQTUwYVJycEd5ektNbzRTU2RIeUg5elB4RmxNU2g0WXdscEthYmlnYWR1NkFyUUxxNnY3ek51TmU1UEtPaXdSWnlOV2V3VXF0cDZwUlpxV3ZnTDg?oc=5",
+     "zaman": "2026-12-06T12:30+00:00"
+    },
+    {
+     "kaynak": "Fanatik",
+     "baslik": "CANLI | Trabzonspor - Çorum FK maçı ne zaman, saat kaçta hangi kanalda? (Muhtemel 11'ler)",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdE9Ob0pkYmFnS3VpcTdWZXdSay1IX0ZORnhBbDBQV1FIN1lTUWJHNE5JaDlBZkZDbHNoU0V5c0Z0ZmhVUDFLUm9HbDZYRmt5SldsN1NUZjNWaV9ENFBTQk5ESFVEd0YycDF3LUNTTm5GZG1nUFBMblhEWVQwVi1OckJMMkg4VjFzYkFXdGV6cDN3UV94QzdYWGV5b29aSFBlczVVel9SYWlvNW8xek04VEs5bFpmdTVRcjY0RmpXaHo5UFlh?oc=5",
+     "zaman": "2026-12-06T12:45+00:00"
+    },
+    {
+     "kaynak": "beinsports.com.tr",
+     "baslik": "Beşiktaş Samsunspor maçı ne zaman Hangi kanalda",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1va2FCdnd6V2FwRFUzOWg0c3JOai16LWtEakFzeVM3R3JDV1FBakpJdFF2d1M4dDBwUE9BamdhOWVIcFFoakxKMEw4TFFUbzQzSWxpRzJaVTNkWHZVLTFaSWxYQdIBigFBVV95cUxQcVdkSkVPbm84SzFwc2tpVUJXbHFjMUFrUUE0WmM3NzU5dG1uRjBJN1JEdEJDV0ZMSVpYRG1Rc18taGZYdEpic0taSU9PazZZbWZBS0JOWGljOW94WVRiTGVEMkVkazA3OXAxR3owZ0hEWkJib3dLWUVLMnBERW5sX2h0ZXJGOGpDcVE?oc=5",
+     "zaman": "2026-12-06T13:01+00:00"
+    },
+    {
+     "kaynak": "NTVSpor",
+     "baslik": "SÜPER LİG | Trabzonspor - Çorum FK maçı ne zaman, saat kaçta, hangi kanalda? (İlk 11'ler)",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVjA4bmVxUG1CMEVrTHpoZkJjN2llODhNblBKZjNSTkNVZmFGeXdla2JQWXQ4ckNiWjZYYndGcXNtZmF3VnoxazFSdk5pT1dya1R6NEZ0VFFfNWthUXVGbUFDYVpWQlBnZTRpSG91Wm0wRHhNRk0zblN4SWs1anJlbXpGWGxJeHZMbGZybDk5VmhiQ19vVWxfUjZlYjhJNV9pa0o5TUtISm5ULVhOTmZOXy1DanpxakRpbkhnMUpiemxtd9IBxwFBVV95cUxQUC1uNVYza1NVQnVrRTJXby15b0p5WURVZ1BkYU44Y181NF9EN1VEc1FGZ0NzU3psV0tKNTRadHZmUEVnTUZzekowaW1tSTJhVk1GNm5DWkF2ZW9fVTB3cHB5MDcwd1ZOOTVxQ3BiX3FWODNqdFE4VWR4Z2gtcDhEbi1TcUdjOThUcE9pU3NxWkNZS21Ed1VSSkdoYVgxSWdJZnJFa0owNjZlenhtaWdxb1EyY0o3WHY1VGtWTExMMmFOSEJrWFI4?oc=5",
+     "zaman": "2026-12-06T15:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Chuck Schumer to retire in 2028 after bid to oust him as Senate leader",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Guardian World",
+    "Reuters"
+   ],
+   "ilk": "2026-12-06T15:01+00:00",
+   "son": "2026-12-06T15:34+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "US Senate Democratic leader Chuck Schumer to retire in 2028",
+     "link": "https://www.aa.com.tr/en/americas/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028/4149639",
+     "zaman": "2026-12-06T15:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "US Senate Democratic leader Chuck Schumer to retire in 2028",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
+     "zaman": "2026-12-06T15:15+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Chuck Schumer to retire in 2028 after bid to oust him as Senate leader",
+     "link": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
+     "zaman": "2026-12-06T15:34+00:00"
     }
    ]
   },
@@ -2100,9 +2152,9 @@
    "baslik": "In Gambia, marbles cast by voters counted as Barrow seeks third term",
    "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Anadolu (EN)",
-    "Reuters",
-    "© Muhammed Lamin Badjie, AP"
+    "AP News",
+    "Al Jazeera",
+    "Reuters"
    ],
    "ilk": "2026-12-05T08:50+00:00",
    "son": "2026-12-06T13:45+00:00",
@@ -2110,61 +2162,34 @@
    "puan": 7,
    "linkler": [
     {
-     "kaynak": "© Muhammed Lamin Badjie, AP",
-     "baslik": "Gambians to vote with marbles as Barrow seeks third term",
-     "link": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term",
+     "kaynak": "Al Jazeera",
+     "baslik": "The Gambia votes for new president with incumbent Barrow leading in polls",
+     "link": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls?traffic_source=rss",
      "zaman": "2026-12-05T08:50+00:00"
     },
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Gambians vote in presidential election as Barrow seeks 3rd term",
-     "link": "https://www.aa.com.tr/en/world/gambians-vote-in-presidential-election-as-barrow-seeks-3rd-term/4148854",
+     "kaynak": "Reuters",
+     "baslik": "Incumbent Barrow seeks third term as Gambia votes for president",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUdKTWQ2T2oydG5HS3d2TmRuU0RDcGZ3Ri1YZS1SZ2swU0oyR0xaWnQ2YXBhREdnZXEyZUlwYk5zRmJ5bjI0Q3pqcWNzd1ZudGZScXB5dFg4UHUwakp5QlFlS1AyemlMYjlpU2Y1SkZkOWNLZ0tHeEozTHhtVTA2eXFVWllmNGFsdE9FLTVTVjNtTTBFZlFpVnJ2Z19ocEx0MGIwWHR4aHo?oc=5",
      "zaman": "2026-12-05T17:06+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Polls close in The Gambia as Adama Barrow seeks third term",
+     "link": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
+     "zaman": "2026-12-05T17:41+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Polls close in Gambia, where voters use marbles not ballots and President Barrow seeks a third term",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjZBVTIxZEJ0NmpOMzNFNmdYTGNxSkJpbUhrcVhITm1UT1JldVJ2RnFEMXRLUmN5RDA5cGc0X2syNFpUdU5aTVlyZmdWLXg1Y2tjLWpQc20xa3ZNVG5DOW0xYms0dWxGYmU0dVNaT2lKaGJSakhjMzV2VHNERHFTNHlUNDg4YUxzdm1PNXk0c1NkZjZqcWVVQg?oc=5",
+     "zaman": "2026-12-05T20:45+00:00"
     },
     {
      "kaynak": "Reuters",
      "baslik": "In Gambia, marbles cast by voters counted as Barrow seeks third term",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96SzRBMlhZU1Q4dDNSWlgwZ2Q3SUt4VHRuQTRQbTdOdXRscjlPUWs4MlhhYUdxNDZpTlRNS0stalRNVzNlal9jN1hRQ0ZUc2c1T3FOXzJ1S0NyVzB2N1JlWVlJWW9DOUdVQnRRWHI3VG1GeFJXdDBDOGNB?oc=5",
      "zaman": "2026-12-06T13:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Beşiktaş Samsunspor maçı ne zaman Hangi kanalda",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Fanatik",
-    "NTVSpor",
-    "beinsports.com.tr"
-   ],
-   "ilk": "2026-12-06T11:45+00:00",
-   "son": "2026-12-06T13:01+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "Fanatik",
-     "baslik": "CANLI | Beşiktaş - Samsunspor maçı ne zaman, saat kaçta, hangi kanalda? (Muhtemel 11'ler)",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSDFrQlR5WnFnNFl6M3dpZURrV2dhbC11d1F0TVA1czBlSkFzUU40RlU1UXBlOTdFUWk0R0ktajE5SVBLcEhSUjQ4ZlBrT2xROE4xR1U4SUF2N2U3Nl9PUG0zVUdDMU53bGExX3pnVWNZTlZWcnpXT3ROVW54SWt1dEk0UWktbkxSQjN5amZ6MFVpdUdfMW5FTEFIaU1pRmFPNWF1U0JldENhYTV5Q045YllwRlNtbmFTYkRGX0w4Zw?oc=5",
-     "zaman": "2026-12-06T11:45+00:00"
-    },
-    {
-     "kaynak": "NTVSpor",
-     "baslik": "SÜPER LİG | Beşiktaş - Samsunspor maçı ne zaman, saat kaçta, hangi kanalda? (Muhtemel 11)",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeTlMZ2JjZ3NBRjREazV1Ny1ZZ195X1F3NG8zbW9LaTZZbEFiejIwZmpCWGVGTHJiY2RtNjRvZVE4V0NhUzFEVktlRG44Mk1FY0lkNjRLLWhKTFFDcTJoMEhKS2RORWdnUmVYdzBrUVMxQ3ZnOGFmaU01aWhHZEFQbmhhV294Uy1QRmxMYVQ5Z01NM1V6bkNhc05yQlFMZFpHdUJhU1ZqRkpndGhNYkthOEtDWEpPSnJrQWYyOGc4dlZveFXSAcgBQVVfeXFMUDlMSWk3d0VuWlRBWVd6TVFJSW9EQmE5d0psclhFWHhCdnY3dkRzZkhETXg0YlozaVM1TkxpMUdRTVBZOEtWdmlJWkNLczVEakRpWUhiblNxdkRySFZrd3gtUDl0ajRiY2sycGhyeFB1NG96MnRNQTUwYVJycEd5ektNbzRTU2RIeUg5elB4RmxNU2g0WXdscEthYmlnYWR1NkFyUUxxNnY3ek51TmU1UEtPaXdSWnlOV2V3VXF0cDZwUlpxV3ZnTDg?oc=5",
-     "zaman": "2026-12-06T12:30+00:00"
-    },
-    {
-     "kaynak": "Fanatik",
-     "baslik": "CANLI | Trabzonspor - Çorum FK maçı ne zaman, saat kaçta hangi kanalda? (Muhtemel 11'ler)",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdE9Ob0pkYmFnS3VpcTdWZXdSay1IX0ZORnhBbDBQV1FIN1lTUWJHNE5JaDlBZkZDbHNoU0V5c0Z0ZmhVUDFLUm9HbDZYRmt5SldsN1NUZjNWaV9ENFBTQk5ESFVEd0YycDF3LUNTTm5GZG1nUFBMblhEWVQwVi1OckJMMkg4VjFzYkFXdGV6cDN3UV94QzdYWGV5b29aSFBlczVVel9SYWlvNW8xek04VEs5bFpmdTVRcjY0RmpXaHo5UFlh?oc=5",
-     "zaman": "2026-12-06T12:45+00:00"
-    },
-    {
-     "kaynak": "beinsports.com.tr",
-     "baslik": "Beşiktaş Samsunspor maçı ne zaman Hangi kanalda",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1va2FCdnd6V2FwRFUzOWg0c3JOai16LWtEakFzeVM3R3JDV1FBakpJdFF2d1M4dDBwUE9BamdhOWVIcFFoakxKMEw4TFFUbzQzSWxpRzJaVTNkWHZVLTFaSWxYQdIBigFBVV95cUxQcVdkSkVPbm84SzFwc2tpVUJXbHFjMUFrUUE0WmM3NzU5dG1uRjBJN1JEdEJDV0ZMSVpYRG1Rc18taGZYdEpic0taSU9PazZZbWZBS0JOWGljOW94WVRiTGVEMkVkazA3OXAxR3owZ0hEWkJib3dLWUVLMnBERW5sX2h0ZXJGOGpDcVE?oc=5",
-     "zaman": "2026-12-06T13:01+00:00"
     }
    ]
   },
@@ -2366,6 +2391,154 @@
      "baslik": "Pakistan says all attackers are dead following a mining camp attack",
      "link": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack",
      "zaman": "2026-12-06T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "UK backs Poland's call for NATO to shoot down Russian missiles over Ukraine",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Kyiv Independent",
+    "Українська правда"
+   ],
+   "ilk": "2026-12-05T21:15+00:00",
+   "son": "2026-12-06T15:45+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "UK defense secretary backs NATO intercepting Russian missiles over Ukraine, media reports",
+     "link": "https://kyivindependent.com/uk-defense-secretary-backs-nato-intercepting-russian-missiles-over-ukraine-media-reports/",
+     "zaman": "2026-12-05T21:15+00:00"
+    },
+    {
+     "kaynak": "Українська правда",
+     "baslik": "UK backs Poland's call for NATO to shoot down Russian missiles over Ukraine",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DeU9FSHNMZW9nZldQWG9tdWYwQlNMcFI4VHNIU3FlSXpoQUM4QWpacV95RDhMMWR0ejBnSjkxamtxRzBPZmZjcExlOXJEcVVENmJ4WFpPRTJ4alNQNV9jUFM2T1fSAXBBVV95cUxNanROT19VYWVtRHZrUUVaemFFeVlJcGgyMXkyNU5qOVluaGNMNUVFb0xja0tFMjM2c21zcXJWb2pPU01rVUI0dmd3eGxtX2V2bG5HOFlHbGs5WHFSdVFYclVfTjl3YTlTa0d3eElXMEl5?oc=5",
+     "zaman": "2026-12-06T15:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Australians honour Bondi victims one year since mass shooting",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "BBC World"
+   ],
+   "ilk": "2026-12-06T13:15+00:00",
+   "son": "2026-12-06T15:45+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "One year on from Bondi Beach shooting, Australia remembers",
+     "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-06T13:15+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Australia remembers Bondi shooting victims, almost one year on",
+     "link": "https://www.aljazeera.com/news/2026/12/6/australia-remembers-bondi-shooting-victims-almost-one-year-on?traffic_source=rss",
+     "zaman": "2026-12-06T13:15+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Australians honour Bondi victims one year since mass shooting",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/australians-honour-bondi-victims-one-year-since-mass-shooting?traffic_source=rss",
+     "zaman": "2026-12-06T15:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "AI Chatbots Have a Knack for Making Investors More Like Bogleheads",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-06T14:45+00:00",
+   "son": "2026-12-06T15:45+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "AI Chatbots Have a Knack for Making Investors More Like Bogleheads",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS2pKbjFHUTRxNHdNNUVZUWNWRU45eHFIMHBUQ2RzZEVSVjJDWTJFMXphV05JbWw2Sm9ycDlUOUVXSFMyNjk3ejlGTGtWUnp6eHlpZlpJMWFmYWJUbkNXWTBPYlVIQ3JnSGw5SXlkRnIxT1U0QVZtY0tzeTNfSTVzcWtDWEpYUjRXSlhLTTg1bXBnR0UzUVpkY2V4dnktdjBIZ3BfbDZmck5CS3cwaVRHeWQwUmhUaUdCWTBBQUFn?oc=5",
+     "zaman": "2026-12-06T14:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "AI Chatbots Have a Knack for Making Investors More Like Bogleheads",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS2pKbjFHUTRxNHdNNUVZUWNWRU45eHFIMHBUQ2RzZEVSVjJDWTJFMXphV05JbWw2Sm9ycDlUOUVXSFMyNjk3ejlGTGtWUnp6eHlpZlpJMWFmYWJUbkNXWTBPYlVIQ3JnSGw5SXlkRnIxT1U0QVZtY0tzeTNfSTVzcWtDWEpYUjRXSlhLTTg1bXBnR0UzUVpkY2V4dnktdjBIZ3BfbDZmck5CS3cwaVRHeWQwUmhUaUdCWTBBQUFn?oc=5",
+     "zaman": "2026-12-06T15:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Bitcoin Steadies After Reassurances Over AI Encryption Threats",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-06T14:45+00:00",
+   "son": "2026-12-06T15:45+00:00",
+   "hikaye": [
+    "yz-ekonomisi",
+    "kripto"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Bitcoin Steadies After Reassurances Over AI Encryption Threats",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR0lBTjc4MWpWa2hsUy1yMkFubHNadWxmNDZfLVc1aTNscEtMeng3ZEcwYUdTNGVNRDhSaE96aTJJckk2dFhDQnlUb0RsMk0zeVl0WTZIUVRBTkQxMHdMOG9ZYzUtazlHazlEcG80eDZVenJkTk5mOXVsaFBaaFJBaF9SNFBLbXVRa1JhVkZ3Z2RmZ2F6VDk3cWhNTXF3cXlfTnNOckhONHA1dW1RTzdzYmNxUQ?oc=5",
+     "zaman": "2026-12-06T14:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Bitcoin Steadies After Reassurances Over AI Encryption Threats",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR0lBTjc4MWpWa2hsUy1yMkFubHNadWxmNDZfLVc1aTNscEtMeng3ZEcwYUdTNGVNRDhSaE96aTJJckk2dFhDQnlUb0RsMk0zeVl0WTZIUVRBTkQxMHdMOG9ZYzUtazlHazlEcG80eDZVenJkTk5mOXVsaFBaaFJBaF9SNFBLbXVRa1JhVkZ3Z2RmZ2F6VDk3cWhNTXF3cXlfTnNOckhONHA1dW1RTzdzYmNxUQ?oc=5",
+     "zaman": "2026-12-06T15:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-06T15:30+00:00",
+   "son": "2026-12-06T15:45+00:00",
+   "hikaye": [
+    "petrol-akaryakit",
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV3VUcEZmaUlBN0FhVFpDMFl4UHM1bmhrWmhzTklMVjdJVlN0WnhMb2xDcnJ6Y01oTTNJaWZFT2Exc2pndkloTy01bDJiVzZzQ0ZXd2ZrNW81QmN6a3dQTHpNaVMtWW1ZcGZjVWZnamJibm5SbUVVamVUdEdFVnQtXy02VGVERktETV9JNVpPOERjTzhBNkVvbEFtWW9DZ3F1Z1VrVFU4Zk5oT2tzajlvMzlB?oc=5",
+     "zaman": "2026-12-06T15:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV3VUcEZmaUlBN0FhVFpDMFl4UHM1bmhrWmhzTklMVjdJVlN0WnhMb2xDcnJ6Y01oTTNJaWZFT2Exc2pndkloTy01bDJiVzZzQ0ZXd2ZrNW81QmN6a3dQTHpNaVMtWW1ZcGZjVWZnamJibm5SbUVVamVUdEdFVnQtXy02VGVERktETV9JNVpPOERjTzhBNkVvbEFtWW9DZ3F1Z1VrVFU4Zk5oT2tzajlvMzlB?oc=5",
+     "zaman": "2026-12-06T15:45+00:00"
     }
    ]
   },
@@ -2708,34 +2881,6 @@
    ]
   },
   {
-   "baslik": "Australia remembers Bondi shooting victims, almost one year on",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "BBC World"
-   ],
-   "ilk": "2026-12-06T13:15+00:00",
-   "son": "2026-12-06T13:15+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "One year on from Bondi Beach shooting, Australia remembers",
-     "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-06T13:15+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Australia remembers Bondi shooting victims, almost one year on",
-     "link": "https://www.aljazeera.com/news/2026/12/6/australia-remembers-bondi-shooting-victims-almost-one-year-on?traffic_source=rss",
-     "zaman": "2026-12-06T13:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Ukraine finds a weak spot in Russia’s military presence in Africa",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3057,62 +3202,6 @@
    ]
   },
   {
-   "baslik": "US rescues pilot after F-16 lost near Iran as Tehran says friendly fire hit jet",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "© AFP",
-    "© Senior Airman Leighton Lucero / US AIR FORCE/AFP"
-   ],
-   "ilk": "2026-12-05T18:30+00:00",
-   "son": "2026-12-06T09:30+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "© Senior Airman Leighton Lucero / US AIR FORCE/AFP",
-     "baslik": "US rescues F-16 pilot off Oman as Iran says jet was hit by friendly fire",
-     "link": "https://www.france24.com/en/europe/20261205-us-rescues-f-16-pilot-off-oman-as-iran-says-jet-was-hit-by-friendly-fire",
-     "zaman": "2026-12-05T18:30+00:00"
-    },
-    {
-     "kaynak": "© AFP",
-     "baslik": "US rescues pilot after F-16 lost near Iran as Tehran says friendly fire hit jet",
-     "link": "https://www.france24.com/en/europe/20261205-us-rescues-f-16-pilot-off-oman-as-iran-says-jet-was-hit-by-friendly-fire",
-     "zaman": "2026-12-06T09:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "OpenAI, Anthropic say speeding up efforts to upgrade encryption systems",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Guardian World"
-   ],
-   "ilk": "2026-12-05T19:15+00:00",
-   "son": "2026-12-06T09:30+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
-     "link": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
-     "zaman": "2026-12-05T19:15+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "OpenAI, Anthropic say speeding up efforts to upgrade encryption systems",
-     "link": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss",
-     "zaman": "2026-12-06T09:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Pakistan: Militant attack on mine leaves 8 killed including 3 foreign nationals",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3245,45 +3334,6 @@
    ]
   },
   {
-   "baslik": "Polls close in Gambia, where voters use marbles not ballots and President Barrow seeks a third term",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "Al Jazeera",
-    "Reuters"
-   ],
-   "ilk": "2026-12-05T08:50+00:00",
-   "son": "2026-12-05T20:45+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "The Gambia votes for new president with incumbent Barrow leading in polls",
-     "link": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls?traffic_source=rss",
-     "zaman": "2026-12-05T08:50+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Incumbent Barrow seeks third term as Gambia votes for president",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUdKTWQ2T2oydG5HS3d2TmRuU0RDcGZ3Ri1YZS1SZ2swU0oyR0xaWnQ2YXBhREdnZXEyZUlwYk5zRmJ5bjI0Q3pqcWNzd1ZudGZScXB5dFg4UHUwakp5QlFlS1AyemlMYjlpU2Y1SkZkOWNLZ0tHeEozTHhtVTA2eXFVWllmNGFsdE9FLTVTVjNtTTBFZlFpVnJ2Z19ocEx0MGIwWHR4aHo?oc=5",
-     "zaman": "2026-12-05T17:06+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Polls close in The Gambia as Adama Barrow seeks third term",
-     "link": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
-     "zaman": "2026-12-05T17:41+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Polls close in Gambia, where voters use marbles not ballots and President Barrow seeks a third term",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjZBVTIxZEJ0NmpOMzNFNmdYTGNxSkJpbUhrcVhITm1UT1JldVJ2RnFEMXRLUmN5RDA5cGc0X2syNFpUdU5aTVlyZmdWLXg1Y2tjLWpQc20xa3ZNVG5DOW0xYms0dWxGYmU0dVNaT2lKaGJSakhjMzV2VHNERHFTNHlUNDg4YUxzdm1PNXk0c1NkZjZqcWVVQg?oc=5",
-     "zaman": "2026-12-05T20:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Protesting fans block Man United bus and force delayed kickoff in Premier League game",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3335,6 +3385,39 @@
    ]
   },
   {
+   "baslik": "Gambians vote with marbles for the next president, with incumbent Barrow seeking a 3rd term",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "AP News",
+    "Anadolu (EN)",
+    "© Muhammed Lamin Badjie, AP"
+   ],
+   "ilk": "2026-12-05T08:50+00:00",
+   "son": "2026-12-05T17:06+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "© Muhammed Lamin Badjie, AP",
+     "baslik": "Gambians to vote with marbles as Barrow seeks third term",
+     "link": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term",
+     "zaman": "2026-12-05T08:50+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Gambians vote in presidential election as Barrow seeks 3rd term",
+     "link": "https://www.aa.com.tr/en/world/gambians-vote-in-presidential-election-as-barrow-seeks-3rd-term/4148854",
+     "zaman": "2026-12-05T17:06+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Gambians vote with marbles for the next president, with incumbent Barrow seeking a 3rd term",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjZBVTIxZEJ0NmpOMzNFNmdYTGNxSkJpbUhrcVhITm1UT1JldVJ2RnFEMXRLUmN5RDA5cGc0X2syNFpUdU5aTVlyZmdWLXg1Y2tjLWpQc20xa3ZNVG5DOW0xYms0dWxGYmU0dVNaT2lKaGJSakhjMzV2VHNERHFTNHlUNDg4YUxzdm1PNXk0c1NkZjZqcWVVQg?oc=5",
+     "zaman": "2026-12-05T17:06+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Qatar's emir and Trump discuss regional diplomacy, maritime security and Gaza",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3364,6 +3447,62 @@
      "baslik": "Qatar's emir and Trump discuss regional diplomacy, maritime security and Gaza",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeS0xTzQ2amhHY2RwZGlnNnR5X3dCV0lkVENIdUNuTEZpRFlvZWdGN09YV3EwWTZFbFlsU0pRZzVEeEdxYk9NYnZtX3dTZXVmQjRZWU83ZFRfQk5rUTVLM1drbmRUREowQmZIand3VFRuY2ZqWDJ6YndGejFRYlZ5NWJIOHRoME1CM2Q1cTBWNkM5REFNWlF2TUs2WG5vVEo4RmpSazVpTTYzbGpGNjVERnJ0d1JxYlNTME1HcXhPV0tYRzRHSkE?oc=5",
      "zaman": "2026-12-05T05:02+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "US rescues pilot after F-16 lost near Iran as Tehran says friendly fire hit jet",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "© AFP",
+    "© Senior Airman Leighton Lucero / US AIR FORCE/AFP"
+   ],
+   "ilk": "2026-12-05T18:30+00:00",
+   "son": "2026-12-06T09:30+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "© Senior Airman Leighton Lucero / US AIR FORCE/AFP",
+     "baslik": "US rescues F-16 pilot off Oman as Iran says jet was hit by friendly fire",
+     "link": "https://www.france24.com/en/europe/20261205-us-rescues-f-16-pilot-off-oman-as-iran-says-jet-was-hit-by-friendly-fire",
+     "zaman": "2026-12-05T18:30+00:00"
+    },
+    {
+     "kaynak": "© AFP",
+     "baslik": "US rescues pilot after F-16 lost near Iran as Tehran says friendly fire hit jet",
+     "link": "https://www.france24.com/en/europe/20261205-us-rescues-f-16-pilot-off-oman-as-iran-says-jet-was-hit-by-friendly-fire",
+     "zaman": "2026-12-06T09:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "OpenAI, Anthropic say speeding up efforts to upgrade encryption systems",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-05T19:15+00:00",
+   "son": "2026-12-06T09:30+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+     "link": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+     "zaman": "2026-12-05T19:15+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "OpenAI, Anthropic say speeding up efforts to upgrade encryption systems",
+     "link": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss",
+     "zaman": "2026-12-06T09:30+00:00"
     }
    ]
   },
@@ -4652,6 +4791,148 @@
    ]
   },
   {
+   "baslik": "UK spy chief warns of a new era of 'unpeace' in rare speech",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Euronews",
+    "Euronews.com"
+   ],
+   "ilk": "2026-12-05T20:01+00:00",
+   "son": "2026-12-06T15:45+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "UK spy chief describes a new era of \"unpeace\", in rare speech at Doha Forum",
+     "link": "https://www.euronews.com/2026/12/05/uk-spy-chief-describes-a-new-era-of-unpeace-in-rare-speech-at-doha-forum",
+     "zaman": "2026-12-05T20:01+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "UK spy chief describes a new era of 'unpeace', in rare speech at Doha Forum",
+     "link": "https://www.euronews.com/2026/12/05/uk-spy-chief-describes-a-new-era-of-unpeace-in-rare-speech-at-doha-forum",
+     "zaman": "2026-12-05T20:45+00:00"
+    },
+    {
+     "kaynak": "Euronews.com",
+     "baslik": "UK spy chief warns of a new era of \"unpeace\" in rare speech",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTHFRb0hma3YzcDcwNEttQUMyN2ZxQkYzTC1xdF96MzNCVXhPS21valZXVnVCYXJENDVRM29GT1VKRnZCdnpob0IxR2cyMXlaamFCM3pVU0w2WWxEOGRuZ1FxQ01FZ0VUVGZqajF3NG5QRjFNYmpXbWRvbFB2cWhYTGlCNWJwT1k3bExOYmpqTUVCZUtabmFHUWJHYTd6SFpYZHp4dHphU3BUYVIy?oc=5",
+     "zaman": "2026-12-06T00:45+00:00"
+    },
+    {
+     "kaynak": "Euronews.com",
+     "baslik": "UK spy chief warns of a new era of 'unpeace' in rare speech",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTHFRb0hma3YzcDcwNEttQUMyN2ZxQkYzTC1xdF96MzNCVXhPS21valZXVnVCYXJENDVRM29GT1VKRnZCdnpob0IxR2cyMXlaamFCM3pVU0w2WWxEOGRuZ1FxQ01FZ0VUVGZqajF3NG5QRjFNYmpXbWRvbFB2cWhYTGlCNWJwT1k3bExOYmpqTUVCZUtabmFHUWJHYTd6SFpYZHp4dHphU3BUYVIy?oc=5",
+     "zaman": "2026-12-06T15:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ertuğrul Doğan anlaşmayı duyurdu: Trabzonspor'un yeni stadyum ve göğüs sponsoru belli oldu",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Cumhuriyet",
+    "Sözcü Gazetesi"
+   ],
+   "ilk": "2026-12-06T10:30+00:00",
+   "son": "2026-12-06T15:45+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Sözcü Gazetesi",
+     "baslik": "Trabzonspor'un yeni stadyum ve göğüs sponsoru belli oldu",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdFgwUHRuUkhSRmdRcVhiYjlEdERkejRDd1RUZnVTSDNQTF92SUVVUmZ3c2l6YXZLeVNkSFpPS0ZNMkNLMFpCNGEtRE1fZ1Y2TmJWcy1tbGYyNzB5QmxBQTlfekNSNTl5bEV3RkVCdldqbVMyWTZoUXNBcG45ekdyOElzOFNNN09iSnF1MGJyNzBNUQ?oc=5",
+     "zaman": "2026-12-06T10:30+00:00"
+    },
+    {
+     "kaynak": "Cumhuriyet",
+     "baslik": "Ertuğrul Doğan anlaşmayı duyurdu: Trabzonspor'un yeni stadyum ve göğüs sponsoru belli oldu",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdF9HelNSTTV5R0lGc3JyeHBuQWVqbTk3dEdqNHprRW8zaVo5MjktT3pEZ2p2M2RfeTNYRUpiNllqTjhJdUtReGlCNEZLd0pfb0c3TkFCc1c5bnBLbzZZbm1Tc2J2RmVhUG5ZU3lUdnI1Z01yNE1PNE9VWlZvd2ZfWTlFQ2wtVnJPNU42dF83akwwdENVd25nUWxZSGZiajV4TUVuRlJQc2lWSnBmQXI5XzNoRlVWZlBFeW1MU2pBU0ZpZUdNVU9nV0dZNzM?oc=5",
+     "zaman": "2026-12-06T15:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump’s Migrant Trucker Crackdown Stokes Rising Freight Costs",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-06T14:45+00:00",
+   "son": "2026-12-06T15:45+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Trump’s Migrant Trucker Crackdown Stokes Rising Freight Costs",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUdLbGhCS2piNGgtZF91emtaMU1lcktTY1huaUlPdUx4U0VNM19PdWJzYk9jY09ZNnNrSWhydUNnSGRUUGRWZXdBbTBHdllmdkZvZmd0bXJUMFlucU5icUd2QklJY1ZQekZMb0h4U0tTdThubGVaak5Dckxyb2p2YS1NRC1VX29IYnFTSGI5QkpqdEtWSHBQRmxUSE9kWWdDLWFLU0NoMW52am00bFM5cXdURmtkVkN1?oc=5",
+     "zaman": "2026-12-06T14:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Trump’s Migrant Trucker Crackdown Stokes Rising Freight Costs",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUdLbGhCS2piNGgtZF91emtaMU1lcktTY1huaUlPdUx4U0VNM19PdWJzYk9jY09ZNnNrSWhydUNnSGRUUGRWZXdBbTBHdllmdkZvZmd0bXJUMFlucU5icUd2QklJY1ZQekZMb0h4U0tTdThubGVaak5Dckxyb2p2YS1NRC1VX29IYnFTSGI5QkpqdEtWSHBQRmxUSE9kWWdDLWFLU0NoMW52am00bFM5cXdURmtkVkN1?oc=5",
+     "zaman": "2026-12-06T15:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Watch The Secret to Ferrari’s Future",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-06T15:15+00:00",
+   "son": "2026-12-06T15:45+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch The Secret to Ferrari’s Future",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWUZUZ0o4VlgtQm9ERUhyMl9CdENiNXNxQXV3REtPTWxPQjI3eC1nZ0FnZG1uUFVqLThLclM2SHNaeWxib25MRXZZX05NMlRBN2g4WjFyQmJ2cGllR3I1a1BaZFlXV0ZmdzRWZVBVc1FhMDVqR0I2WmsyVUN0WTNEOUY5ck51VVg4QXlLM3RUMldpSmJSdld4TA?oc=5",
+     "zaman": "2026-12-06T15:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch The Secret to Ferrari’s Future",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWUZUZ0o4VlgtQm9ERUhyMl9CdENiNXNxQXV3REtPTWxPQjI3eC1nZ0FnZG1uUFVqLThLclM2SHNaeWxib25MRXZZX05NMlRBN2g4WjFyQmJ2cGllR3I1a1BaZFlXV0ZmdzRWZVBVc1FhMDVqR0I2WmsyVUN0WTNEOUY5ck51VVg4QXlLM3RUMldpSmJSdld4TA?oc=5",
+     "zaman": "2026-12-06T15:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Drone strikes Riyadh’s landmark Faisaliah tower",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Reuters",
+    "© Amr Nabil, AP"
+   ],
+   "ilk": "2026-12-06T15:45+00:00",
+   "son": "2026-12-06T15:45+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "© Amr Nabil, AP",
+     "baslik": "Middle East live: Riyadh landmark Faisaliah Tower struck by drone",
+     "link": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+     "zaman": "2026-12-06T15:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Drone strikes Riyadh’s landmark Faisaliah tower",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
+     "zaman": "2026-12-06T15:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Man awarded $21 million in disability lawsuit against In-N-Out Burger",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4699,32 +4980,6 @@
      "kaynak": "BBC",
      "baslik": "Why are Cubans scavenging for goods on a beach?",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IaVlFcTNlbVhPLWFXaXBJOVB1QUhXY18xQmZzZDZ4eGdwUHd0Mm8wcXd5QzFHTWh2bDdPYndsVE0wcHMzWDlDalNBWmxpLTVITjh4dlJlQmk?oc=5",
-     "zaman": "2026-12-06T15:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "US Senate Democratic leader Chuck Schumer to retire in 2028",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Reuters"
-   ],
-   "ilk": "2026-12-06T15:01+00:00",
-   "son": "2026-12-06T15:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "US Senate Democratic leader Chuck Schumer to retire in 2028",
-     "link": "https://www.aa.com.tr/en/americas/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028/4149639",
-     "zaman": "2026-12-06T15:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "US Senate Democratic leader Chuck Schumer to retire in 2028",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
      "zaman": "2026-12-06T15:15+00:00"
     }
    ]
@@ -5566,6 +5821,90 @@
    ]
   },
   {
+   "baslik": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Al Jazeera"
+   ],
+   "ilk": "2026-12-06T15:45+00:00",
+   "son": "2026-12-06T15:45+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
+     "zaman": "2026-12-06T15:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Saudi Arabia seeks partnership with Iran but demands action and 'not just words'",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Middle East Eye"
+   ],
+   "ilk": "2026-12-06T15:45+00:00",
+   "son": "2026-12-06T15:45+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Saudi Arabia seeks partnership with Iran but demands action and 'not just words'",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX3BHS1UzbDFybW1wWG1fb0lwMTdTNzk0V1BtRG5Dd0ZvNXNrSHBVdFRvNXNsb3Y3SzFLNDhqNWdpbUFiV09aS3d3dHJZcEdGMVl6OFliYXNLZGEtR3lyc0FsU3NvN3dfRFg4RlN6NkF1TnBsV2dYRzBObWV6NkNGTEJpNzJYMVpRV0ZlT0w0WHpYejlMYlJVR1RMbjE5YlE5VHVDcnE5bw?oc=5",
+     "zaman": "2026-12-06T15:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russia’s 60-MW nuclear icebreaker can smash nearly 10 feet of ice",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Interesting Engineering"
+   ],
+   "ilk": "2026-12-06T15:45+00:00",
+   "son": "2026-12-06T15:45+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Interesting Engineering",
+     "baslik": "Russia’s 60-MW nuclear icebreaker can smash nearly 10 feet of ice",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQUppYTJwTncyYVFSVWJKdWczTnNYRGxGM09GM3luNjhUNUFqT2VJWlpfUFVuNUZ1RXo2MW84eEVjaGJ4Q3Jjc2VWSTEwZklaX0RWaEw3VXRnRlRrVjF2ZXdsNmQ4S2pPR1cyTDVDUnZmTks3bFhlTE5KYUJDd0dEdW1HU3BoZE5pcTl2Xy0zMTU?oc=5",
+     "zaman": "2026-12-06T15:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "The Federal Reserve has a new problem brewing in the bond market",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "TheStreet"
+   ],
+   "ilk": "2026-12-06T15:45+00:00",
+   "son": "2026-12-06T15:45+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "TheStreet",
+     "baslik": "The Federal Reserve has a new problem brewing in the bond market",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYTQ1NVdRbW13RWg5bklHT1Z1bUJaMGMyaVRXeVQ4SmszdnhlNEJKOUoyd005YV9XS0FsVlZpUDhrei1HV2ZONmFJeUI5ejJ6eUxiajdCN1pLZXdMVWpQMXYza0VndkZIR0c4NnVGbDFVYWJBdjJPNjdzSXZQeFdpU0VZWExzb2hnNnRvc2RVU1Jrb1FQY20zM2dn?oc=5",
+     "zaman": "2026-12-06T15:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Meta removes over 1.5M teen accounts under Australia's social media ban",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -5624,28 +5963,6 @@
      "kaynak": "Bloomberg",
      "baslik": "Watch Investors Look Beyond AI Stocks for 2027",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMm00QWRBRHVuR1BWOWlVYjI3eGZuUDNWTUFUd1FVYlZLVmNKTVZNVDNrMXFxeFJXLXhpbmI2MFcxT09GM1FWcFVDTUJEWUVhM3A1bVNaTGpMOEs4ZmFoaWZwWUdxdHEyUzZ6VEtaWUJjam5DN0RHdnYxMWRTbVY5ZENDMGFaUkdLRlZoNDRXZkRhN3lLcDJzeXhubw?oc=5",
-     "zaman": "2026-12-06T15:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg"
-   ],
-   "ilk": "2026-12-06T15:30+00:00",
-   "son": "2026-12-06T15:30+00:00",
-   "hikaye": [
-    "petrol-akaryakit",
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV3VUcEZmaUlBN0FhVFpDMFl4UHM1bmhrWmhzTklMVjdJVlN0WnhMb2xDcnJ6Y01oTTNJaWZFT2Exc2pndkloTy01bDJiVzZzQ0ZXd2ZrNW81QmN6a3dQTHpNaVMtWW1ZcGZjVWZnamJibm5SbUVVamVUdEdFVnQtXy02VGVERktETV9JNVpPOERjTzhBNkVvbEFtWW9DZ3F1Z1VrVFU4Zk5oT2tzajlvMzlB?oc=5",
      "zaman": "2026-12-06T15:30+00:00"
     }
    ]
@@ -6067,239 +6384,6 @@
      "baslik": "NYT: Schumer to Retire in 2028, Huang Heading Back to DC, More",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSFVMMHJxUkZ4N041OXhWZE1TZUJYWjN2bDljT1F1NWpMOFd1VzVrOVh0VnFuMF90VUpONWEzenBoMXRmQVAyYlpIUjVfMmtpYmN5QU0tcVRBMjN1SlV2clVZdVhhUVk3U3hONnZjcjRzTU05dkZpaEktRnVlcWJDQnhwWThZYTdoLWtKeUJZenlqTTUzYUE3M2Rib2JSUkptWlpBalhxSzR2MlU?oc=5",
      "zaman": "2026-12-06T14:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "UK protesters demand more AI oversight",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Al Jazeera"
-   ],
-   "ilk": "2026-12-06T14:45+00:00",
-   "son": "2026-12-06T14:45+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "UK protesters demand more AI oversight",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/uk-protesters-demand-more-ai-oversight?traffic_source=rss",
-     "zaman": "2026-12-06T14:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Poland intercepts Russian Il-20 reconnaissance plane over Baltic Sea",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Euronews"
-   ],
-   "ilk": "2026-12-06T14:45+00:00",
-   "son": "2026-12-06T14:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Poland intercepts Russian Il-20 reconnaissance plane over Baltic Sea",
-     "link": "https://www.euronews.com/2026/12/06/poland-intercepts-russian-il-20-reconnaissance-plane-over-baltic-sea",
-     "zaman": "2026-12-06T14:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Iran-linked hacker group threatens Eisenkot, claiming to have accessed secret military plans he drew up",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-06T14:45+00:00",
-   "son": "2026-12-06T14:45+00:00",
-   "hikaye": [
-    "abd-iran-savasi",
-    "siber-saldirilar"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Iran-linked hacker group threatens Eisenkot, claiming to have accessed secret military plans he drew up",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORDdrX2xQc1ZTOEJnZWRHNUV4ZVZDdkZXSmNKTWJZNzBsc0pjVmotcDNRVzhpOWVqTXkwaW5kLXlZNkhvbjZiWUZrUE9OQ0NyMzY3a2NmZ0ZKWm8zT2N3RVc3M1dyRDFLS2FfTFpsUVoyc2V4MjVGVWNLeDY0SThsX0FDYVc0QUJXNFJjZFB1VWVGUDVJWHJYSTB4V1VyeDRrQ3NoZ2hCRkk0anhzaHFqS3RGRU5MSjRfbjJCazJJSGRFV0J6U2Zob0ZqcFBTczNzX0EtT0xMSHlpbUd5M1U5dUx3?oc=5",
-     "zaman": "2026-12-06T14:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ukraine's Zelenskiy urges US to change tactics on Russia",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-06T14:45+00:00",
-   "son": "2026-12-06T14:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Ukraine's Zelenskiy urges US to change tactics on Russia",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTZqcjBiWVZSazd0TVBLaHcyR3pSZEViekJDd2lCdWF0VXFmUmxCTUlsQTZaeVFta09FRGs4SGZ3SzRLSE5uZ2NlSTQtNWJ2djg4b0J5ZldDWl83YVphX25CdnJ6N0dSUWh2dFhtd281bVQ2YW13YVNtTkVqN0ZER2dvUWJqNWs2UjBudWpWV19LMXJxbUw0S0VzMEszWWM4MkNMTGo3Z3NLdlhjeUdHcDVR?oc=5",
-     "zaman": "2026-12-06T14:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "AI Chatbots Have a Knack for Making Investors More Like Bogleheads",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg"
-   ],
-   "ilk": "2026-12-06T14:45+00:00",
-   "son": "2026-12-06T14:45+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "AI Chatbots Have a Knack for Making Investors More Like Bogleheads",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS2pKbjFHUTRxNHdNNUVZUWNWRU45eHFIMHBUQ2RzZEVSVjJDWTJFMXphV05JbWw2Sm9ycDlUOUVXSFMyNjk3ejlGTGtWUnp6eHlpZlpJMWFmYWJUbkNXWTBPYlVIQ3JnSGw5SXlkRnIxT1U0QVZtY0tzeTNfSTVzcWtDWEpYUjRXSlhLTTg1bXBnR0UzUVpkY2V4dnktdjBIZ3BfbDZmck5CS3cwaVRHeWQwUmhUaUdCWTBBQUFn?oc=5",
-     "zaman": "2026-12-06T14:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Bitcoin Steadies After Reassurances Over AI Encryption Threats",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg"
-   ],
-   "ilk": "2026-12-06T14:45+00:00",
-   "son": "2026-12-06T14:45+00:00",
-   "hikaye": [
-    "yz-ekonomisi",
-    "kripto"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Bitcoin Steadies After Reassurances Over AI Encryption Threats",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR0lBTjc4MWpWa2hsUy1yMkFubHNadWxmNDZfLVc1aTNscEtMeng3ZEcwYUdTNGVNRDhSaE96aTJJckk2dFhDQnlUb0RsMk0zeVl0WTZIUVRBTkQxMHdMOG9ZYzUtazlHazlEcG80eDZVenJkTk5mOXVsaFBaaFJBaF9SNFBLbXVRa1JhVkZ3Z2RmZ2F6VDk3cWhNTXF3cXlfTnNOckhONHA1dW1RTzdzYmNxUQ?oc=5",
-     "zaman": "2026-12-06T14:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Russia Is Preparing Its Arctic for Wartime—Putin’s New Strategy Reveals What Comes Next",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "UNITED24 Media"
-   ],
-   "ilk": "2026-12-06T14:45+00:00",
-   "son": "2026-12-06T14:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "UNITED24 Media",
-     "baslik": "Russia Is Preparing Its Arctic for Wartime—Putin’s New Strategy Reveals What Comes Next",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQblZWYVpBYkUtQlhqYVF1dzM3a0lOaTFRdjBDTTVfM3p5Vm5xemhIM2tnbVBKdy1xUWF6bmdVNDF0LTlsRkdhYXNFX0hIS05pS3V3V3QtOUI1ekpkUF82TW13ZkZsaHRnREZkeUlBYjhqcEVIQW9HRThNMlExWlNxRm5ocHdWUEVEdkV4VHBVajB2T2h2YVhQNVViTTBjdkJybFMyVmQwckNWQlliX2I4S3ZXUlY2QmJIWlktaVJ3VmFscDlOSWtNUnRwQTJ0UQ?oc=5",
-     "zaman": "2026-12-06T14:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Jensen Huang (not that one) has been having the time of his life on LinkedIn for the past month",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Fortune"
-   ],
-   "ilk": "2026-12-06T14:45+00:00",
-   "son": "2026-12-06T14:45+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Fortune",
-     "baslik": "Jensen Huang (not that one) has been having the time of his life on LinkedIn for the past month",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaXhjRFNvNUcwOU1DcGhuREdNQndXVGoyWDlUTGhuRVRpSk43TzA4VEVlUkU0T0dkX2RZSnpPT0hKeDVSQ2xxU1JRMzRiOUVUQWhuQl9QUDdfc1JLQjU4NGctZVRpaUFEU0Z1Q1o4dVpNZFR2cDdpUFVROTQ4bnBaYXE3dERiOUxWeHc?oc=5",
-     "zaman": "2026-12-06T14:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Anthropic, OpenAI: No immediate threat from internet weaknesses shared with US",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Nikkei Asia"
-   ],
-   "ilk": "2026-12-06T14:30+00:00",
-   "son": "2026-12-06T14:30+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Nikkei Asia",
-     "baslik": "Anthropic, OpenAI: No immediate threat from internet weaknesses shared with US",
-     "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/anthropic-openai-no-immediate-threat-from-internet-weaknesses-shared-with-us",
-     "zaman": "2026-12-06T14:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Al Jazeera"
-   ],
-   "ilk": "2026-12-06T14:15+00:00",
-   "son": "2026-12-06T14:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
-     "link": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire?traffic_source=rss",
-     "zaman": "2026-12-06T14:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Pope renews appeal to end Ukraine war, urges humanitarian response in Gaza",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-06T14:15+00:00",
-   "son": "2026-12-06T14:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Pope renews appeal to end Ukraine war, urges humanitarian response in Gaza",
-     "link": "https://www.aa.com.tr/en/world/pope-renews-appeal-to-end-ukraine-war-urges-humanitarian-response-in-gaza/4149601",
-     "zaman": "2026-12-06T14:15+00:00"
     }
    ]
   }
