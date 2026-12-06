@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-06",
+ "scan_window": "2026-12-05 akşam → 2026-12-06 sabah TSİ",
+ "yontem": "Yöntem v2.2 (TARAMA.md), olaycevap2 + senaryo + uzman sayfası; görev metnindeki eski önem formülü 'onem_eski' alanında.",
+ "hakem": {
+  "vadesi_gelen": [],
+  "not": "sicil.py vadesi boş döndü; kapanış yok."
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 2,
+  "yesil": 1,
+  "not": "Pazar (ritimde boş gün; 29.11 emsaliyle günlük taban uygulandı). Ana akış: Husilerin Suudi hava sahası uyarısı ve Farasan isabeti (S×K 2,07; yeni soru %23). Story: dörtlü Ukrayna müzakere çağrısı (1,38). Dosya: Hürmüz tanker olayları + Brent (Brent 100 sorusu 44→38), Ukrayna. Kullanılmadı: Bolton cezası ve Nidal Hasan infazı (kırmızı çizgi: dava/şiddet), Trump Media teminat çağrısı ('reportedly', doğrulanmadı), Hizbullah protestoları (yeni gelişme için iki bağımsız taze kaynak bulunamadı), Pakistan Reko Diq (kırmızı çizgi). 2031 endeksi değişmedi."
+ },
+ "events": [
+  {
+   "id": "husi-suudi-hava-sahasi",
+   "class": "SARI",
+   "risk": "catisma",
+   "delta": 0,
+   "from": 91,
+   "to": 91,
+   "sorular": {
+    "pk-2026-12-06-suudi-havalimani": [
+     null,
+     23
+    ],
+    "pb-2026-12-06-thy-suudi": [
+     null,
+     17
+    ]
+   },
+   "lr": "yeni soru açılışı (taban 15 → 23)",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 6
+   },
+   "S": 0.69,
+   "K": 3,
+   "onem": 2.07,
+   "turkiye_bagi": 2,
+   "onem_eski": "|Δ 8 (taban 15 → 23)| × TR 2 × etki 3 = 48 (görev formülü ≥12 → Olay ve Cevap)",
+   "uc_hesap": [
+    15,
+    23,
+    30
+   ],
+   "event": "Husi balistik füzesi 5 Aralık'ta Farasan limanında bir iskeleyi vurdu (koalisyon: sınırlı hasar, can kaybı yok). Husiler Suudi hava sahasını havayolları için güvensiz ilan etti (Mekke ve Medine hariç), Riyad'da Al Faisaliah Kulesi ve Aramco merkezini tehdit etti. Koalisyon 'kesin askerî karşılık' başlattı, Sana'daki El-Sabaha yakıt istasyonu için tahliye çağrısı yaptı. Uçuş iptali/hava sahası kapatma duyurusu yok.",
+   "rationale": "İlk kez açık hava sahası uyarısı: okurun seyahatine (umre, iş) 90 gün içinde doğrudan değer → K 3. abd-iran-savasi'ndan ayrı yeni hikâye yemen-husi-suudi; konu sınırı sorunu yok.",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
+    "https://www.thenationalnews.com/news/mena/2026/12/05/saudi-led-coalition-launches-response-as-houthis-threaten-strikes-targeting-riyadh/",
+    "https://www.malaymail.com/news/world/2026/12/06/houthis-warn-riyadh-landmark-aramco-hq-are-next-if-saudis-strike-sanaa/246138",
+    "https://www.aa.com.tr/en/middle-east/houthis-warn-airlines-over-saudi-airspace-threaten-strikes-on-riyadh-sites/4148998",
+    "https://www.timesofisrael.com/houthis-threaten-to-hit-riyadh-towers-after-saudis-urge-evacuation-of-sanaa-fuel-depot/"
+   ],
+   "yonlendirme": "Olay ve Cevap: Reel 11:00 + carousel 12:00 (deney 05.12) · posts/2026-12-06-husi-suudi-hava-sahasi",
+   "hikaye": "yemen-husi-suudi",
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması)"
+  },
+  {
+   "id": "dortlu-muzakere-cagrisi",
+   "class": "SARI",
+   "risk": "catisma",
+   "delta": 0,
+   "from": 91,
+   "to": 91,
+   "sorular": {
+    "pk-2026-12-06-dortlu-muzakere": [
+     null,
+     25
+    ],
+    "pb-2026-11-15-ukrayna-gorusme-turkiye": [
+     20,
+     20
+    ]
+   },
+   "lr": "yeni soru açılışı (taban 30 → 25)",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.69,
+   "K": 2,
+   "onem": 1.38,
+   "turkiye_bagi": 1,
+   "onem_eski": "|Δ 5 (taban 30 → 25)| × TR 1 × etki 2 = 10 (görev formülü 6–11 → Story)",
+   "event": "Ukrayna, ABD, AB, NATO ve E5 ulusal güvenlik danışmanları 4 Aralık'ta ortak açıklamayla Ukrayna–Rusya–ABD–Avrupa dörtlü görüşmelerinin hemen başlamasını istedi, Rusya'dan tarih talep etti. Abu Dabi turu (10–11 Kasım) sonuçsuzdu.",
+   "rationale": "S×K 1,38 < 1,4 → Story Reel + Dosya maddesi.",
+   "sources": [
+    "https://www.yahoo.com/news/world/articles/nato-eu-ukraine-call-russia-003335535.html",
+    "https://www.kyivpost.com/post/92134"
+   ],
+   "yonlendirme": "Story Reel 15:00 · posts/2026-12-06-dortlu-muzakere-story · Dosya 2",
+   "hikaye": "rusya-ukrayna",
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması)"
+  },
+  {
+   "id": "hurmuz-bes-tanker-brent",
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "from": 73,
+   "to": 73,
+   "sorular": {
+    "pk-2026-11-18-brent-100-dokunma": [
+     44,
+     38
+    ],
+    "pb-2026-11-11-motorin-90": [
+     33,
+     33
+    ]
+   },
+   "lr": "0,78",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 0,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.25,
+   "K": 3,
+   "onem": 0.75,
+   "turkiye_bagi": 2,
+   "onem_eski": "|Δ 6| × TR 2 × etki 2 = 24 (görev formülü ≥12; v2 S×K 0,75 → Dosya)",
+   "event": "IRGC Donanması 5 Aralık akşamı doğu Hürmüz'de STS aktarımı yapan beş tankerde patlama ve yangın olduğunu açıkladı (neden ve gemi adı yok; AP doğrulayamadı). UKMTO: Fujairah'ın 18 mil doğusunda tanker vuruldu (04:56 GMT), Cuma'daki 9 mil doğudaki yangın saldırı olarak yeniden sınıflandı. Brent 4 Aralık'ta ~91,6 $, haftalık ~%5 kayıp.",
+   "rationale": "Brent 100 sorusu: hafta sonu saldırıları yukarı, Cuma kapanışı ve arz fazlası aşağı; net 44→38. Fujairah tankeri 05.12 Dosya'da işlenmişti (yenilik 0).",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+    "https://www.geo.tv/latest/694021-irans-guards-say-five-oil-tankers-explode-catch-fire-near-strait-of-hormuz",
+    "https://upstox.com/news/market-news/commodities/crude-oil-prices-drop-below-92-bbl-comex-gold-rallies-5-over-the-week-silver-also-surges-key-details/article-204530/",
+    "https://mlq.ai/news/brent-falls-below-91-heading-for-a-weekly-loss-of-nearly-5/"
+   ],
+   "yonlendirme": "Günün Dosyası 1 · posts/2026-12-06-gunun-dosyasi",
+   "hikaye": "abd-iran-savasi",
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması)"
+  }
+ ]
+}

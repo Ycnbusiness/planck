@@ -47,6 +47,7 @@ ABD ile İran arasındaki savaş Nisan 2026 ateşkesine rağmen düşük yoğunl
 | 2026-12-05 | ABD ordusu | F-16 Hürmüz yakınında düştü, pilot kurtarıldı; neden açıklanmadı (İran 'dost ateşi' diyor, tek kaynak) | gerilim ↑ | bedelli | orta | Al Jazeera, ABC (Avustralya), Fox News |
 | 2026-12-04 | CENTCOM / ABD Başkanı | Hürmüz yakınında ABD F-16'sı düştü, pilot kurtarıldı; neden soruşturuluyor; Trump 'isabet ya da arıza olabilir' | çatışma riski ↑ | bedelli (uçak kaybı) | yüksek | CENTCOM, Reuters, AP |
 | 2026-12-05 | UKMTO / IRGC | Fujairah açığında tanker kimliği belirsiz mermiyle vuruldu, mürettebat güvende; IRGC bir ABD insansız deniz aracına el koyduğunu iddia etti (teyitsiz) | Hürmüz riski ↑ | bedelli (fiilî saldırı) / ucuz (iddia) | orta | Times of Israel, MEE, İran devlet TV |
+| 2026-12-05 | IRGC Donanması | doğu Hürmüz'de STS aktarımı yapan beş tankerde patlama ve yangın olduğunu açıkladı (neden belirtmedi); UKMTO Fujairah–Dibba açığında 24 saatte dört olay | gerilim sürüyor | bedelsiz iddia + bedelli olaylar | zayıf | Al Jazeera, Reuters/Geo |
 
 ## Denge
 Olumsuz sinyaller ağır basıyor: iki taraf da sahada bedelli adımlar atıyor (saldırılar), olumlu sinyaller yalnız sözlü (10 Kasım 'savaş bitti' beyanı). Ateşkes sorusu 18→10'a indi (03.12); iki taraf da sahada bedelli adımlar atıyor, arabuluculukta yeni tarih yok. Bu yön, arabulucudan tarih gelene kadar değişmez görünüyor.

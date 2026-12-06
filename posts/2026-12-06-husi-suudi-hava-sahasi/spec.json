@@ -1,0 +1,93 @@
+{
+ "date": "6 ARALIK 2026",
+ "tag": "Körfez",
+ "haber": {
+  "title": "Husiler havayollarını Suudi hava sahası için uyardı",
+  "text": "Husilerin attığı bir balistik füze 5 Aralık'ta Suudi Arabistan'ın Kızıldeniz'deki Farasan limanında bir iskeleyi vurdu; koalisyona göre hasar sınırlı, can kaybı yok. Husiler Suudi hava sahasının havayolları için güvensiz olduğunu açıkladı ve Riyad'da iki büyük binayı hedef gösterdi. Suudi liderliğindeki koalisyon askerî karşılık başlattığını duyurdu.",
+  "kaynak": "AL JAZEERA · THE NATIONAL · AFP (MALAY MAIL) · ANADOLU AJANSI · TIMES OF ISRAEL"
+ },
+ "neden": {
+  "text": "Yemen'deki ateşkes Temmuz'da çöktü. Husiler Eylül'den bu yana Riyad'a birçok kez füze ve İHA attı; koalisyon Kasım'da Hudeyde limanını vurdu.",
+  "taraflar": [
+   [
+    "Husiler",
+    "Suudi Arabistan Sana'yı vurursa Riyad'daki hedeflere saldıracaklarını söylüyor; Mekke ve Medine üzerindeki hava sahasını uyarının dışında tuttular."
+   ],
+   [
+    "Suudi koalisyonu",
+    "Saldırılara karşılık verdiğini, Sana'daki bir yakıt istasyonu çevresindeki sivillere tahliye çağrısı yaptığını açıkladı."
+   ],
+   [
+    "Havayolları",
+    "Tarama sırasında uçuş iptali, yön değiştirme ya da hava sahası kapatma duyurusu bulunamadı."
+   ],
+   [
+    "Önleme",
+    "Koalisyon gece Riyad'a ve güneye yönelen İHA'ların düşürüldüğünü açıkladı."
+   ]
+  ]
+ },
+ "senaryolar": {
+  "baslik": "Önümüzdeki üç hafta için üç yol",
+  "dallar": [
+   {
+    "ad": "Karşılıklı saldırı, uçuşlar sürüyor",
+    "p": 62,
+    "kosul": "Füze ve İHA'lar büyük ölçüde önlenir, isabetler sınırlı kalır.",
+    "olursa": "Havayolları rotalarını sürdürür; gerilim Yemen içindeki hedeflerle sınırlı kalır.",
+    "emsal": "Eylül–Kasım 2026 Riyad dalgalarında uçuşlar sürdü.",
+    "iz": "GACA duyuruları ve havayolu sefer listeleri."
+   },
+   {
+    "ad": "Kısa süreli uçuş durdurma",
+    "p": 23,
+    "kosul": "Bir isabet ya da enkaz bir havalimanına yakın düşer.",
+    "olursa": "Riyad, Cidde ya da Dammam'da saatlerle sınırlı durdurma; bazı yabancı havayolları seferleri askıya alır.",
+    "emsal": "2019–22'de Abha ve Cizan havalimanları Husi saldırılarının hedefi oldu.",
+    "iz": "Havalimanı çevresine düşen enkaz haberleri."
+   },
+   {
+    "ad": "Gerilimin düşmesi",
+    "p": 15,
+    "kosul": "Arabulucular Yemen'de yeni bir ateşkes görüşmesi başlatır.",
+    "olursa": "Saldırılar seyrekleşir; uyarı geri çekilmese de etkisi azalır.",
+    "emsal": "Nisan 2022 BM ateşkesi.",
+    "iz": "Umman ve Katar'ın arabuluculuk açıklamaları."
+   }
+  ]
+ },
+ "uzman": {
+  "baslik": "Bu tabloyu iki uzman nasıl okur?",
+  "mercekler": [
+   {
+    "kim": "Askerî analist",
+    "bakar": "Önleme oranına ve Husilerin menzil içindeki hedef seçimine.",
+    "bekler": "Hava savunmasının çoğu saldırıyı durduracağını, ama tek bir isabetin bile sivil hayatı aksatabileceğini düşünür.",
+    "izler": "Riyad'a yönelik dalgaların sıklığı ve isabet bildirimleri."
+   },
+   {
+    "kim": "Havacılık güvenliği uzmanı",
+    "bakar": "Havayollarının risk değerlendirmesine ve sigorta primlerine.",
+    "bekler": "Açık bir hava sahası uyarısının, saldırı olmasa da bazı havayollarını temkinli kararlara itebileceğini düşünür; halkın seyahat planları en çok buradan etkilenir.",
+    "izler": "Avrupa havacılık otoritelerinin bölge uyarıları ve sefer iptalleri."
+   }
+  ],
+  "ayrisma": "Askerî analist sahadaki isabetlere, havacılık uzmanı algılanan riske bakar. Uçuşların durup durmayacağını büyük ölçüde ilk ciddi isabet belirler."
+ },
+ "olasilik": {
+  "q": "Riyad, Cidde ya da Dammam'daki uluslararası havalimanlarından birinde ticari uçuşlar, Husi saldırısı ya da tehdidi gerekçesiyle 31 Aralık 2026'ya kadar resmî duyuruyla geçici olarak durdurulur mu?",
+  "motor": 15,
+  "ayar": 8,
+  "ayar_neden": "Motor %15: Eylül'den bu yana en az beş Riyad dalgasında resmî uçuş durdurma yok. Claude +8: bu dalgada ilk açık hava sahası uyarısı, Farasan isabeti ve koalisyonun Sana'ya yönelik karşılığı.",
+  "p": 23,
+  "frekans": "Geçmişte benzer 5 Riyad dalgasının hiçbirinde resmî durdurma duyurulmadı. Üç bağımsız hesap: tarihsel taban %15, tırmanma dönemleri %30, iç görünüm %23; yayınlanan medyan %23. Yeni soru. 100'de 77 durumda uçuşlar resmen durdurulmaz.",
+  "aralik": "%15 · %23 · %30"
+ },
+ "karne": {
+  "konu": "Husi–Suudi sorularımızdan henüz kapanan yok; bu konuda karnemiz yok.",
+  "genel": "Toplam 10 kapanış; az örnek. 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "GACA ve havayolu duyuruları. Peki Biz? THY'nin 31 Aralık'a kadar Suudi Arabistan'daki bir noktaya seferlerini güvenlik gerekçesiyle iptal etmesine ya da askıya almasına %17 · 100'de 17 diyoruz (Taban %12, Claude +5). Mekke ve Medine uyarının dışında tutuldu.",
+  "eylem": "Suudi Arabistan'a yolculuk planlayanlar biletlerindeki değişiklik ve iade koşullarını kontrol edebilir, havayolunun sefer duyurularını takip edebilir. Umre grupları acentelerinden olası değişiklikler için bilgi alabilir."
+ },
+ "question": "Sizce açık bir tehdit, saldırı olmasa da uçuşları durdurmaya yeter mi?"
+}

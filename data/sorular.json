@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "sorular": [
   {
    "id": "risk-catisma",
@@ -1774,6 +1774,12 @@
      "p": 33,
      "motor": 42.0,
      "neden": "02.12: Brent 1 Aralık'ta ≈%5 yükseldi (94,79 $). Motorin ≈88,25 TL; Ocak ÖTV adımı (13,90 TL) mevcut Brent'le fiyatı 90 TL üstüne taşır. LR 0,8."
+    },
+    {
+     "t": "2026-12-06",
+     "p": 33,
+     "motor": 42.0,
+     "neden": "not: 3 Aralık zammıyla İstanbul motorin ~91,3–91,5 TL (Yeni Asır); sayı değişmedi."
     }
    ],
    "bagli": "risk-enerji"
@@ -2717,7 +2723,7 @@
    ],
    "on_otopsi": "Yanılırsak: oynaklık varsayımı yanlış (savaş primi sönümlendiyse düşük, yeni arz şokunda yüksek).",
    "motor": 46.0,
-   "p": 44,
+   "p": 38,
    "ilk_p": 52,
    "durum": "acik",
    "sonuc": null,
@@ -2782,6 +2788,12 @@
      "p": 44,
      "motor": 46.0,
      "neden": "04.12 sabah: Brent 3 Aralık'ta %2,5 düşüşle 92,94 $ uzlaştı; ABD ham petrol üretimi 14,09 mb/g ile altıncı haftalık rekor, ticari stok +3,3 mb (EIA; Reuters/Nation Thailand, Trading Economics, GazeWire). Motor %46 (eşik +%7,6, σ %40, 27 gün, bariyer + günlük kapanış düzeltmesi); Claude −2 (IEA 4. çeyrek arz fazlası, Körfez ihracatı Kasım'da savaş öncesinin %80'i üstü; buna karşı İran'ın 3 Aralık mayın açıklaması ve enerji tesisi tehdidi)."
+    },
+    {
+     "t": "2026-12-06",
+     "p": 38,
+     "motor": 46.0,
+     "neden": "06.12: Brent 4 Aralık'ta haftayı ~91,6 $ ve ~%5 haftalık kayıpla kapattı (ABD istihdamı, stok artışı); 31 Aralık'a 18 işlem günü kaldı. Hafta sonu Fujairah açığında saldırılar ve İran'ın beş tanker iddiası yukarı risk; net aşağı."
     }
    ]
   },
@@ -3618,6 +3630,104 @@
      "t": "2026-12-05",
      "p": 15,
      "motor": 10.0,
+     "neden": "açılış"
+    }
+   ],
+   "bagli": [
+    "risk-catisma"
+   ]
+  },
+  {
+   "id": "pk-2026-12-06-suudi-havalimani",
+   "kanal": "news",
+   "tur": "sonuc",
+   "q": "Riyad, Cidde ya da Dammam'daki uluslararası havalimanlarından birinde ticari uçuşlar, Husi saldırısı ya da tehdidi gerekçesiyle 31 Aralık 2026'ya kadar resmî duyuruyla geçici olarak durdurulur mu?",
+   "acilis": "2026-12-06",
+   "deadline": "2026-12-31",
+   "kriter": "6–31 Aralık 2026 (Riyad saati 23:59) arasında Suudi Sivil Havacılık Genel Kurumu (GACA), havalimanı işletmesi ya da Suudi hükümeti, bu üç havalimanından birinde kalkış ve/veya inişlerin Husi saldırısı, tehdidi ya da önleme faaliyeti nedeniyle geçici olarak durdurulduğunu duyurursa ya da bunu iki bağımsız büyük ajans (Reuters, AP, AFP) haber yaparsa EVET. Tek tek havayolu iptalleri ve rötarlar sayılmaz.",
+   "kaynak_cozum": "GACA açıklamaları + Reuters/AP/AFP",
+   "taban": "Referans sınıfı: Eylül–Aralık 2026 arasında Husilerin Riyad'a yönelik en az beş füze/İHA dalgası; tarama sırasında bu dalgalarda resmî uçuş durdurma duyurusu bulunamadı. 2019–22'de Abha ve Cizan havalimanları Husi saldırılarının hedefi oldu. Motor %15.",
+   "mercekler": [
+    "Askerî analiz: önleme oranı yüksek, ama açık hava sahası uyarısı ve Farasan isabeti tırmanmayı gösteriyor — yukarı",
+    "Havacılık güvenliği: Suudi otoritelerin geçmişte uçuşları açık tutma eğilimi — aşağı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: bir İHA ya da füze parçasının havalimanı çevresine düşmesiyle kısa süreli resmî durdurma.",
+   "motor": 15,
+   "p": 23,
+   "ilk_p": 23,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-12-06",
+     "p": 23,
+     "motor": 15,
+     "neden": "açılış"
+    }
+   ],
+   "bagli": [
+    "risk-catisma"
+   ]
+  },
+  {
+   "id": "pb-2026-12-06-thy-suudi",
+   "kanal": "news",
+   "tur": "pekibiz",
+   "q": "THY, 31 Aralık 2026'ya kadar Suudi Arabistan'daki herhangi bir noktaya tarifeli seferlerini güvenlik gerekçesiyle iptal ettiğini ya da askıya aldığını duyurur mu?",
+   "acilis": "2026-12-06",
+   "deadline": "2026-12-31",
+   "kriter": "6–31 Aralık 2026 arasında Türk Hava Yolları (THY ya da AJet) Suudi Arabistan'daki bir noktaya tarifeli seferlerin en az bir gün için güvenlik/hava sahası gerekçesiyle iptal edildiğini ya da askıya alındığını resmî kanallarından duyurursa ya da bunu iki bağımsız kaynak haber yaparsa EVET. Tek sefer rötarı ve yön değiştirme sayılmaz.",
+   "kaynak_cozum": "THY/AJet resmî duyuruları (KAP dahil) + AA, Reuters",
+   "taban": "Referans sınıfı: Körfez'deki güvenlik uyarılarında büyük havayollarının sefer askıya alma kararları; Eylül–Kasım 2026 Riyad saldırılarında THY'nin Suudi Arabistan seferlerini askıya aldığına dair duyuru bulunamadı. Taban %12.",
+   "mercekler": [
+    "Havacılık güvenliği: Husilerin açık hava sahası uyarısı havayollarının risk değerlendirmesini tetikler — yukarı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: Riyad'a yönelik yeni bir dalgada uluslararası havayollarının toplu askıya alma kararı.",
+   "motor": 12,
+   "p": 17,
+   "ilk_p": 17,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-12-06",
+     "p": 17,
+     "motor": 12,
+     "neden": "açılış"
+    }
+   ],
+   "bagli": [
+    "pk-2026-12-06-suudi-havalimani"
+   ]
+  },
+  {
+   "id": "pk-2026-12-06-dortlu-muzakere",
+   "kanal": "news",
+   "tur": "surec",
+   "q": "Rusya, Ukrayna, ABD ve Avrupa temsilcilerinin birlikte katıldığı bir müzakere turu 31 Ocak 2027'ye kadar yapılır mı?",
+   "acilis": "2026-12-06",
+   "deadline": "2027-01-31",
+   "kriter": "6 Aralık 2026 – 31 Ocak 2027 arasında Rusya, Ukrayna, ABD ve en az bir Avrupa ülkesi ya da AB temsilcisinin aynı masada bulunduğu yüz yüze bir müzakere oturumu yapıldığı resmî olarak açıklanır ve iki bağımsız ajans haber yaparsa EVET. Ayrı ayrı ikili görüşmeler ve video konferanslar sayılmaz.",
+   "kaynak_cozum": "Kremlin, Ukrayna Devlet Başkanlığı, ABD Dışişleri açıklamaları + Reuters/AP",
+   "taban": "Referans sınıfı: 2025–26'da ABD arabuluculuğundaki üçlü turlar (İstanbul, Abu Dabi, Cenevre) çağrıdan sonra genellikle 3–8 haftada toplandı; Avrupa'nın aynı masaya oturduğu bir tur henüz olmadı. Motor %30.",
+   "mercekler": [
+    "Uluslararası ilişkiler: Batı tarafı ilk kez ortak metinle hizalandı; Rusya Avrupa katılımına itiraz ediyordu — iki yönlü",
+    "Siyaset bilimi: Kremlin'in tarih vermemesi alışılmış oyalama — aşağı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: Rusya'nın Avrupa katılımını kabul edip Ocak'ta bir tur için tarih vermesi.",
+   "motor": 30,
+   "p": 25,
+   "ilk_p": 25,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-12-06",
+     "p": 25,
+     "motor": 30,
      "neden": "açılış"
     }
    ],
