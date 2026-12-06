@@ -3646,14 +3646,14 @@
    "deadline": "2026-12-31",
    "kriter": "6–31 Aralık 2026 (Riyad saati 23:59) arasında Suudi Sivil Havacılık Genel Kurumu (GACA), havalimanı işletmesi ya da Suudi hükümeti, bu üç havalimanından birinde kalkış ve/veya inişlerin Husi saldırısı, tehdidi ya da önleme faaliyeti nedeniyle geçici olarak durdurulduğunu duyurursa ya da bunu iki bağımsız büyük ajans (Reuters, AP, AFP) haber yaparsa EVET. Tek tek havayolu iptalleri ve rötarlar sayılmaz.",
    "kaynak_cozum": "GACA açıklamaları + Reuters/AP/AFP",
-   "taban": "Referans sınıfı: Eylül–Aralık 2026 arasında Husilerin Riyad'a yönelik en az beş füze/İHA dalgası; tarama sırasında bu dalgalarda resmî uçuş durdurma duyurusu bulunamadı. 2019–22'de Abha ve Cizan havalimanları Husi saldırılarının hedefi oldu. Motor %15.",
+   "taban": "(06.12 akşam düzeltildi; eski metin: resmî durdurma bulunamadı, Motor %15.) Eylül ortasından beri iki resmî Riyad durdurması (8 Ekim; 10–25 Ekim). 25 Ekim'den beri Riyad isabetlerine rağmen resmî durdurma bulunamadı. Motor %28.",
    "mercekler": [
     "Askerî analiz: önleme oranı yüksek, ama açık hava sahası uyarısı ve Farasan isabeti tırmanmayı gösteriyor — yukarı",
     "Havacılık güvenliği: Suudi otoritelerin geçmişte uçuşları açık tutma eğilimi — aşağı"
    ],
    "on_otopsi": "Yanılırsak en olası sebep: bir İHA ya da füze parçasının havalimanı çevresine düşmesiyle kısa süreli resmî durdurma.",
-   "motor": 15,
-   "p": 27,
+   "motor": 28.0,
+   "p": 38,
    "ilk_p": 23,
    "durum": "acik",
    "sonuc": null,
@@ -3670,11 +3670,28 @@
      "p": 27,
      "motor": 15,
      "neden": "Öğle taraması 06.12: koalisyon 6 Aralık'ta Riyad bölgesine yönelen en az iki Husi İHA'sını düşürdüğünü açıkladı (AA, MEE, Kuwait Times/KUNA, Arab News); tehdit eyleme döndü, hava sahası/havalimanı durdurma yok. LR 1,25 (zayıf): 23→27."
+    },
+    {
+     "t": "2026-12-06",
+     "p": 38,
+     "motor": 28.0,
+     "neden": "DÜZELTME (Anayasa §8) + akşam 06.12: açılış tabanı (%15) 10–25 Ekim 2026 Riyad King Khalid resmî kapanışını ve 8 Ekim durdurmasını yok saymıştı. Yeni Motor %28: Eylül ortasından beri iki resmî durdurma (25 günlük pencerede ~%46), 25 Ekim'den beri Riyad isabetlerine (19 ve 24 Kasım, 3 Aralık) rağmen resmî durdurma bulunmadı (~%10–15). Öğle İHA LR 1,25: 33; Faysaliye Kulesi isabeti LR 1,25: 38."
     }
    ],
    "bagli": [
     "risk-catisma"
-   ]
+   ],
+   "duzeltme": {
+    "t": "2026-12-06",
+    "eski": 23,
+    "eski_motor": 15,
+    "yeni_motor": 28,
+    "neden": "Taban, 8 Ekim durdurması ve 10–25 Ekim resmî Riyad kapanışını yok saymıştı.",
+    "kaynak": [
+     "https://newsonair.gov.in/saudi-arabia-reopens-riyadh-airport-terminals-after-two-week-suspension/",
+     "https://www.aljazeera.com/news/2026/10/10/attack-on-airport-in-saudi-capital-riyadh-leaves-several-injured"
+    ]
+   }
   },
   {
    "id": "pb-2026-12-06-thy-suudi",
@@ -3685,13 +3702,13 @@
    "deadline": "2026-12-31",
    "kriter": "6–31 Aralık 2026 arasında Türk Hava Yolları (THY ya da AJet) Suudi Arabistan'daki bir noktaya tarifeli seferlerin en az bir gün için güvenlik/hava sahası gerekçesiyle iptal edildiğini ya da askıya alındığını resmî kanallarından duyurursa ya da bunu iki bağımsız kaynak haber yaparsa EVET. Tek sefer rötarı ve yön değiştirme sayılmaz.",
    "kaynak_cozum": "THY/AJet resmî duyuruları (KAP dahil) + AA, Reuters",
-   "taban": "Referans sınıfı: Körfez'deki güvenlik uyarılarında büyük havayollarının sefer askıya alma kararları; Eylül–Kasım 2026 Riyad saldırılarında THY'nin Suudi Arabistan seferlerini askıya aldığına dair duyuru bulunamadı. Taban %12.",
+   "taban": "(06.12 akşam düzeltildi; eski metin: THY askısı bulunamadı, taban %12.) THY Ekim'de Riyad seferlerini güvenlik gerekçesiyle iptal etti; Kasım'da yeniden başlayacağını duyurdu. Motor %20.",
    "mercekler": [
     "Havacılık güvenliği: Husilerin açık hava sahası uyarısı havayollarının risk değerlendirmesini tetikler — yukarı"
    ],
    "on_otopsi": "Yanılırsak en olası sebep: Riyad'a yönelik yeni bir dalgada uluslararası havayollarının toplu askıya alma kararı.",
-   "motor": 12,
-   "p": 17,
+   "motor": 20.0,
+   "p": 24,
    "ilk_p": 17,
    "durum": "acik",
    "sonuc": null,
@@ -3702,11 +3719,33 @@
      "p": 17,
      "motor": 12,
      "neden": "açılış"
+    },
+    {
+     "t": "2026-12-06",
+     "p": 25,
+     "motor": 20.0,
+     "neden": "DÜZELTME (§8) + akşam 06.12: taban %12 THY'nin Ekim'de Riyad seferlerini iptal edip 20 Kasım'da yeniden başlattığını yok saymıştı (Sabah/İHA 13.10; HavaSosyalMedya 17.11). Yeni Motor %20; Faysaliye isabeti ve hava sahası uyarısı LR 1,25 ile 24, yuvarlama ve ortak dal tutarlılığı ile 25."
+    },
+    {
+     "t": "2026-12-06",
+     "p": 24,
+     "motor": 20.0,
+     "neden": "Editör düzeltmesi: 20 × LR 1,25 = 24 (25'teki yuvarlama eki geri alındı; 25 yayınlanmadı)."
     }
    ],
    "bagli": [
     "pk-2026-12-06-suudi-havalimani"
-   ]
+   ],
+   "duzeltme": {
+    "t": "2026-12-06",
+    "eski": 17,
+    "eski_motor": 12,
+    "yeni_motor": 20,
+    "neden": "Taban, THY'nin Ekim–20 Kasım Riyad askısını yok saymıştı.",
+    "kaynak": [
+     "https://www.sabah.com.tr/yasam/istanbul-havalimaninda-riyad-seferleri-askiya-alindi-7679944"
+    ]
+   }
   },
   {
    "id": "pk-2026-12-06-dortlu-muzakere",

@@ -34,6 +34,7 @@ Kasım'da iki hat birlikte ilerledi: masada ABD arabuluculuğunda Abu Dabi gör�
 | 2026-12-02/03 | Rusya | Kiev'e saldırıda Alman Büyükelçiliği hasar gördü; Almanya saldırıyı kınadı | ateşkes ↓ | bedelli (diplomatik) | zayıf | AA, Democracy Now (Havana Times) |
 | 04.12 | Rusya | Üç günlük gündüz saldırıları: en az 33 sivil; Kiev'de AVM | ateşkes ↓ | bedelli | zayıf | AP |
 | 2026-12-04 | Ukrayna, ABD, AB, NATO, E5 | ortak metinle dörtlü müzakere çağrısı, Rusya'dan tarih istendi | diplomasi | bedelsiz | zayıf-orta | dpa/Yahoo, Kyiv Post |
+| 2026-12-05 | Kremlin | Avrupa'dan tutumunu netleştirmesini istedi, çok taraflı formatın anlamsız olabileceğini söyledi; tarih vermedi | olumsuz | bedelsiz | zayıf | Reuters/Dawn |
 
 ## Denge
 Olumsuz ağır basıyor. Bedelli sinyallerin tamamı (büyük saldırılar, altyapı hedefleri, savaşın Baltık ve Akdeniz'e taşması) tırmanma yönünde; olumlu sinyaller (Abu Dabi, Şenzhen) düşük bedelli ve sonuçsuz. Esir takası tek somut adım.

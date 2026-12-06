@@ -15,6 +15,7 @@ _Doldurulacak._
 | 2026-12-05 | Husiler | Farasan limanı iskelesini füzeyle vurdu; Suudi hava sahasını 'güvensiz' ilan edip Al Faisaliah ve Aramco merkezini tehdit etti | tırmanma | bedelli (füze ateşi) | orta | AJ, The National, AFP/Malay Mail, AA |
 | 2026-12-05 | Suudi koalisyonu | 'kesin askerî karşılık' başlattı; Sana'daki yakıt istasyonu için tahliye çağrısı | tırmanma | bedelli | orta | The National, AA, ToI |
 | 2026-12-06 öğle | Husiler / Suudi koalisyonu | Riyad bölgesine en az iki İHA; koalisyon düşürdü | tırmanma (tehdit eyleme döndü) | bedelli (fiilî saldırı) | orta | AA, MEE, Kuwait Times |
+| 2026-12-06 akşam | Husiler | Riyad'da Faysaliye Kulesi vuruldu, Husiler üstlendi; yaralı yok, resmî uçuş durdurma yok | tırmanma | bedelli (fiilî saldırı) | orta | AP/NPR, The National, Reuters, AA |
 
 ## Denge
 _Olumlu / olumsuz hangisi ağır basıyor ve neden._

@@ -216,11 +216,94 @@
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazNFdFh6ZUFYQzR2X2ZFbDE1V1FrTlpXRjBPQUFzcXo3WUtJVldRSmh0YnB4WTc3SlRBZEdETXRtQ0JraWlwZjFoS1l5NV9RVjFtRWx4dFM0M01oa2ZwOUlDUlZWaW16SzNZR2tTT2pIemd4WnNtQ3pVSGVaMVE2TElHUnJNazZ2WGdxVHF1Z3dUSUs3STBhUWJrZmY4NFRVWEtheThtdk8?oc=5"
    ],
    "yonlendirme": "Zayıf Sinyal Defteri + Ses ve İz adayı"
+  },
+  {
+   "id": "riyad-faysaliye-aksam",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "from": 91,
+   "to": 91,
+   "sorular": {
+    "pk-2026-12-06-suudi-havalimani": [
+     27,
+     38
+    ],
+    "pb-2026-12-06-thy-suudi": [
+     17,
+     24
+    ]
+   },
+   "lr": "1,25 (Motor düzeltmesi 15→28 ayrıca)",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.22,
+   "K": 3,
+   "onem": 0.67,
+   "turkiye_bagi": 2,
+   "onem_eski": "|Δ 5 (33→38)| × TR 2 × etki 3 = 30; v2 S×K 0,67 → Dosya (sabahki Brent emsali)",
+   "event": "Riyad'daki Faysaliye Kulesi 6 Aralık'ta vuruldu; saldırıyı bir gün önce kuleyi tehdit eden Husiler üstlendi. Koalisyona göre yaralanan yok; taramada resmî uçuş durdurma duyurusu bulunamadı.",
+   "rationale": "Riyad'da kulelere 19 ve 24 Kasım, 3 Aralık'ta da isabet/enkaz düştü; bunlarda resmî havalimanı durdurma bulunamadı → zayıf LR, ana akış değil.",
+   "sources": [
+    "https://www.yahoo.com/news/articles/drone-strikes-riyadh-landmark-faisaliah-153330813.html",
+    "https://www.wyso.org/npr-news/2026-12-06/a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis",
+    "https://www.thenationalnews.com/news/gulf/2026/12/06/office-tower-in-riyadh-is-struck-days-after-houthi-warning/",
+    "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-suudi-arabistan-in-baskenti-riyad-daki-bir-gokdelen-belirlenemeyen-muhimmatla-hedef-alindi/4149681"
+   ],
+   "yonlendirme": "Günün Dosyası 1",
+   "hikaye": "yemen-husi-suudi",
+   "editor": "DÜZELT → uygulandı"
+  },
+  {
+   "id": "kremlin-yanit-aksam",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "sorular": {
+    "pk-2026-12-06-dortlu-muzakere": [
+     25,
+     21
+    ]
+   },
+   "lr": "0,8",
+   "S": 0.22,
+   "K": 2,
+   "onem": 0.44,
+   "event": "Ukrayna ve Batılı ülkeler 4 Aralık'ta Ukrayna, Rusya, ABD ve Avrupa'nın katılacağı görüşmelerin hemen başlamasını istedi. Kremlin 5 Aralık'ta Avrupa'dan tutumunu netleştirmesini istedi; çok taraflı formatın anlamsız olabileceğini belirtti ve tarih vermedi.",
+   "sources": [
+    "https://www.yahoo.com/news/world/articles/nato-eu-ukraine-call-russia-003335535.html",
+    "https://www.kyivpost.com/post/92134",
+    "https://www.dawn.com/news/2049368/kremlin-says-it-wants-europe-to-clarify-its-position-on-ukraine-talks"
+   ],
+   "yonlendirme": "Günün Dosyası 3 (madde güncellendi)",
+   "hikaye": "rusya-ukrayna"
+  },
+  {
+   "id": "hurmuz-mayin-aksam",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "event": "İran Donanması 6 Aralık'ta bir tankerin mayına çarpıp yandığını açıkladı; bağımsız teyit yok.",
+   "lr": "<1,2; sayı oynamadı",
+   "sources": [
+    "https://www.anews.com.tr/middle-east/2026/12/06/tanker-catches-fire-after-hitting-sea-mine-in-hormuz-iran-says",
+    "https://www.palestinechronicle.com/iran-says-tanker-hit-mine-caught-fire-in-eastern-strait-of-hormuz/"
+   ],
+   "yonlendirme": "Günün Dosyası 2 (iddia olarak)",
+   "hikaye": "abd-iran-savasi"
   }
  ],
  "ogle_taramasi": {
   "ogle": true,
   "donem": "2026-12-06 04:00 → 12:20 TSİ",
   "not": "Öğle taraması: ana akış adayı yok. Husi İHA'ları Riyad'a (sicil 23→27) Dosya'ya önerildi, editör DÜZELT (taban hatası) → Dosya'ya girmedi, akşam turuna devredildi. Kırmızı çizgi: Hamas askeri kanat komutanının hedef alınması. Zayıf sinyal: CIA direktörünün Rusya/İran değerlendirmesi (Ses ve İz adayı). Elenen: SK Hynix NY fabrikası (4 Aralık, pencere dışı), Meta Avustralya yasağı verisi, Sarıgül soruşturması (kırmızı çizgi, yeni gelişme yok)."
+ },
+ "aksam_taramasi": {
+  "not": "Üç olay işlendi; 2031 endeksi değişmedi. Olay ve Cevap açılmadı (S×K < 1,4). Tabanlar düzeltildi; yayınlanan Husi gönderisi için 'Düzeltme:' notu kuyrukta."
  }
 }

@@ -1,7 +1,38 @@
 {
  "date": "6 ARALIK 2026",
- "durum": "sabah taraması: 2 madde (Hürmüz/Brent, Ukrayna müzakere çağrısı). Editör (ayrı alt çalıştırma): DÜZELT → uygulandı. Akşam: iki madde güncellendi (mayın iddiası; Kremlin yanıtı, 25→21). Faysaliye Kulesi isabeti önem eşiğini aştığı için Dosya'ya girmedi. Akşam editörü: DÜZELT → uygulandı.",
+ "durum": "sabah taraması: 2 madde (Hürmüz/Brent, Ukrayna müzakere çağrısı). Editör (ayrı alt çalıştırma): DÜZELT → uygulandı. Akşam: iki madde güncellendi (mayın iddiası; Kremlin yanıtı, 25→21). Faysaliye isabeti 1. madde olarak eklendi (S×K 0,67). Akşam editörü: DÜZELT → uygulandı.",
  "items": [
+  {
+   "tag": "Körfez",
+   "title": "Riyad'da tehdit edilen kule vuruldu",
+   "text": "Riyad'daki Faysaliye Kulesi 6 Aralık'ta vuruldu; saldırıyı bir gün önce kuleyi tehdit eden Husiler üstlendi. Koalisyona göre yaralanan yok; taramada resmî uçuş durdurma duyurusu bulunamadı.",
+   "risk": "Riyad, Cidde ya da Dammam'da uçuşlar Husi saldırısı ya da tehdidi nedeniyle resmen durdurulur mu?",
+   "from": 23,
+   "to": 38,
+   "deadline": "31.12.2026",
+   "pq": "THY 31 Aralık'a kadar bir Suudi noktasına seferlerini güvenlik nedeniyle iptal eder ya da askıya alır mı?",
+   "pp": 24,
+   "pdo": "Düzeltme: Bugünkü %23 ve %17, Ekim'deki Riyad havalimanı kapanışını saymamıştı. Yolcular bilet değişiklik koşullarına bakabilir.",
+   "soru": "pk-2026-12-06-suudi-havalimani",
+   "pq_soru": "pb-2026-12-06-thy-suudi",
+   "hikaye": "yemen-husi-suudi",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.22,
+   "K": 3,
+   "onem": 0.67,
+   "turkiye_bagi": 2,
+   "kaynaklar": [
+    "https://www.yahoo.com/news/articles/drone-strikes-riyadh-landmark-faisaliah-153330813.html",
+    "https://www.wyso.org/npr-news/2026-12-06/a-skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis",
+    "https://www.thenationalnews.com/news/gulf/2026/12/06/office-tower-in-riyadh-is-struck-days-after-houthi-warning/",
+    "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-suudi-arabistan-in-baskenti-riyad-daki-bir-gokdelen-belirlenemeyen-muhimmatla-hedef-alindi/4149681"
+   ]
+  },
   {
    "tag": "Enerji",
    "title": "Hürmüz'de yeni tanker iddiası; Brent haftayı düşüşle kapattı",
