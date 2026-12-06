@@ -25,3 +25,8 @@
 
 ## Eski açık karar (kapandı)
 - Oy kanalı: Story anketi yalnız telefondan atılabilir (web ve Business Suite anket çıkartması koyamıyor). Seçenekler: (a) Yusuf telefondan Story atar, kart hazır gelir; (b) gönderide "yoruma EVET/HAYIR yaz", Claude sayar; (c) ileride basit tahmin sayfası.
+
+## Sonuç: ilk anket turu (05.12, 3 story art arda, 18:08 → 06.12 18:08)
+- [stated by Yusuf] Üç ankete de oy gelmedi (0 etkileşim). Story görüntülenme sayısı henüz kayıtlı değil.
+- Okuma: Kitle küçük (~250 takipçi) ve 3 story art arda gelince ilkinden sonra kaydırılıp geçiliyor. Sorular uzun, hesap gerektiriyor (%10,50 / %0,92). Oy vermek için bir sebep de sunulmuyor.
+- Bundan sonra: günde **tek** anket. Soru 8 kelimeyi geçmez ve hesap gerektirmez. Çıkartma ekranın üst yarısına konur. Atış saati 12:00–13:00. Ertesi gün sonucu ve Claude'un sayısını gösteren bir "sonuç story'si" atılır. Taban ölçümleri bekletilir.
