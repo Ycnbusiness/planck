@@ -1,49 +1,101 @@
 {
- "guncelleme": "2026-12-06T18:45+00:00",
+ "guncelleme": "2026-12-06T19:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2248,
+ "kume_sayisi": 2247,
  "hatali_akislar": {
-  "Times of Israel": "HTTP Error 503: Service Unavailable",
-  "Middle East Eye": "HTTP Error 503: Service Unavailable",
-  "Google News: Reuters": "HTTP Error 503: Service Unavailable",
-  "Google News: AP": "HTTP Error 503: Service Unavailable",
-  "Google News: Bloomberg": "HTTP Error 503: Service Unavailable",
-  "Google News TR": "HTTP Error 503: Service Unavailable",
-  "Google News World": "HTTP Error 503: Service Unavailable",
-  "Google News Business": "HTTP Error 503: Service Unavailable",
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 239,
+ "iki_kaynakli": 246,
  "kumeler": [
   {
-   "baslik": "US Army firing squad executes convicted Fort Hood shooter Nidal Hasan",
-   "kaynak_sayisi": 7,
+   "baslik": "US Army firing squad executes Nidal Hasan at Fort Hood, where he killed 13 people",
+   "kaynak_sayisi": 9,
+   "kaynaklar": [
+    "AP News",
+    "Al Jazeera",
+    "BBC World",
+    "CNBC Top",
+    "DW",
+    "Guardian World",
+    "Reuters",
+    "The Times of Israel",
+    "© Tony Gutierrez, AP"
+   ],
+   "ilk": "2026-12-05T08:50+00:00",
+   "son": "2026-12-05T23:01+00:00",
+   "hikaye": [],
+   "puan": 18,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "US military executes Fort Hood attacker by firing squad",
+     "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-05T19:30+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "US executes Fort Hood gunman Nidal Hasan by firing squad",
+     "link": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
+     "zaman": "2026-12-05T19:45+00:00"
+    },
+    {
+     "kaynak": "© Tony Gutierrez, AP",
+     "baslik": "US Army firing squad executes Nidal Hasan, 17 years after Fort Hood massacre",
+     "link": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
+     "zaman": "2026-12-05T19:45+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Firing squad executes former US Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbmhhUm9RdHZBaGlGd2tMRlN5d2w3ajUxb2FCN2prc0lQU2d2MVFzTUkyWDJzTl9jd0VHaWdocFYtTklwUWkxOGN4NmxIeTVSVnRJaDJsLTA1RGVCMXNHOW9ZdVlsOHNyYzQ5WlpsUTFSLXJxRGc3bXRDLUtjRUJsOHdvSTB4QTlONURQQWI5X0otTmtWd3hJbzhsbndFdVNGNzR5eDNzU3NOcUJpZ1NwLUItWkdpY3BkOEx0aUdhZm5yTEVMdnlRdGNXX3ZLM3NnNVBV?oc=5",
+     "zaman": "2026-12-05T19:45+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXpLN2MybzllU3B0ejRramQ1VVBfRUJpWC0yZEtXc1phQWxTYUdqdVZ0eHg1WDd3NnJJMzN4MDlQaVludWVPb2t1ODdfRU9YV3haQk5IV2VaRDdINUd5Vms1TlVGN0RHNzQ0V0U4YnJOMHM4aDIwTE4zanBQc0tnbDV2SDJpMGNWd21XZDk5SHpSVk5sWmtiQjNYWEs3QW5USEZTRTV1WQ?oc=5",
+     "zaman": "2026-12-05T19:45+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+     "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+     "zaman": "2026-12-05T20:01+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+     "link": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
+     "zaman": "2026-12-05T20:15+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "US Army firing squad executes Nidal Hasan at Fort Hood, where he killed 13 people",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYUhLcGo0ZkYycGhWbWRYRWtPc3U1dlRZa2x5TzRoNHo5MnVZLUd4Z0NYM09xOHhpZGxkZHdSeFlVYmUtTVhXSFRJZWxiQl9RN2h6cWpxa3h2Y1VZVU5YcjhSYzRtQUJTVFRUZU1BYzE5RHFvQjJpN3AxQjZreXhNdE1NYVVMV19Gd3lEUktnX2lObVA5b3ZOTDJMMTh0WEhwbnV2SU5mOXFRMHhLRlduZtIBtgFBVV95cUxPdmpKbjM5bWJfemVQdXlfbG1KOFZmczE2OXFUR0N3X3ZFQ1VEVVU4REVvQ3ZHdGJGdkFsblBTczZkRzRwNVp2V21wbEtDRC1ybjY5VUFIa01pcGtVaWNpZ0UyX05yRlBwbExBQmtHTVBDYnpyamVaclJjdDI4RVRScUh6MGMyVFJwS3N3dFJvVDFNaTdMRFVSSXRJcnhEWGNvYnk0U1RWR0k5WE56MlJ4dEFZenh6Zw?oc=5",
+     "zaman": "2026-12-05T23:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
+   "kaynak_sayisi": 8,
    "kaynaklar": [
     "AP News",
     "Al Jazeera",
     "Bloomberg.com",
     "Euronews",
+    "France 24",
     "Middle East Eye",
     "Reuters",
     "© AFP"
    ],
    "ilk": "2026-12-05T20:15+00:00",
-   "son": "2026-12-06T09:30+00:00",
+   "son": "2026-12-06T15:45+00:00",
    "hikaye": [],
-   "puan": 14,
+   "puan": 17,
    "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "US military executes Fort Hood shooter Nidal Hasan by firing squad",
-     "link": "https://www.euronews.com/video/2026/12/05/us-military-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
-     "zaman": "2026-12-05T20:45+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
-     "zaman": "2026-12-05T21:00+00:00"
-    },
     {
      "kaynak": "© AFP",
      "baslik": "US Army firing squad executes Fort Hood shooter Hasan, Trump hails 'act of justice'",
@@ -79,6 +131,18 @@
      "baslik": "US Army firing squad executes convicted Fort Hood shooter Nidal Hasan",
      "link": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
      "zaman": "2026-12-06T09:30+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "US Army firing squad executes Fort Hood shooter Nidal Hasan",
+     "link": "https://www.france24.com/en/video/20261205-us-army-firing-squad-executes-fort-hood-shooter-nidal-hasan",
+     "zaman": "2026-12-06T11:01+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
+     "link": "https://www.france24.com/en/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
+     "zaman": "2026-12-06T15:45+00:00"
     }
    ]
   },
@@ -216,72 +280,6 @@
    ]
   },
   {
-   "baslik": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
-   "kaynak_sayisi": 6,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)",
-    "BBC World",
-    "DW",
-    "France 24",
-    "Guardian World"
-   ],
-   "ilk": "2026-12-05T19:26+00:00",
-   "son": "2026-12-06T15:45+00:00",
-   "hikaye": [],
-   "puan": 13,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "US executes Fort Hood shooter by military firing squad",
-     "link": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
-     "zaman": "2026-12-05T19:29+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "US military executes Fort Hood attacker by firing squad",
-     "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-05T19:30+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "US executes Fort Hood gunman Nidal Hasan by firing squad",
-     "link": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
-     "zaman": "2026-12-05T19:45+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "🔴 US military puts Fort Hood shooter to death by firing squad, first time since 1961",
-     "link": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
-     "zaman": "2026-12-05T19:45+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "US military executes Fort Hood shooter Nidal Hasan in 1st military execution in 65 years",
-     "link": "https://www.aa.com.tr/en/americas/us-military-executes-fort-hood-shooter-nidal-hasan-in-1st-military-execution-in-65-years/4149179",
-     "zaman": "2026-12-05T20:01+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
-     "link": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
-     "zaman": "2026-12-05T20:15+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "US Army firing squad executes Fort Hood shooter Nidal Hasan",
-     "link": "https://www.france24.com/en/video/20261205-us-army-firing-squad-executes-fort-hood-shooter-nidal-hasan",
-     "zaman": "2026-12-06T11:01+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
-     "link": "https://www.france24.com/en/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
-     "zaman": "2026-12-06T15:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Fire breaks out in Chinese traffic tunnel, killing 26",
    "kaynak_sayisi": 6,
    "kaynaklar": [
@@ -386,6 +384,59 @@
      "baslik": "Hezbollah vows to continue protests against government 'indefinitely'",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVHVVd0xvNnc0QWhyT3YtRU05T05ubEQtT29tMXNCLTd1SDFJUVcwNlNlaXFlLTFzendkRHByWEh3UWljbXJvTUE1U1RhRTV1TUFQRGNqMGdkZUV3eUFmZ0R0OTB6V25ucWQ4elhjS2drc1phOUx1QUtQd0kxdHZtd3l3S3Y1YVRNWlRsZThfVnRHTkh1dVNsbmVpLWpCMnVhZ1VBMk5YWGluVW1Fdl9JV2RZeFhsMVpXX1ZyRjJCanZoTWRz?oc=5",
      "zaman": "2026-12-06T13:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Drone strikes Riyadh’s landmark Faisaliah tower",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "France 24",
+    "Middle East Eye",
+    "Reuters",
+    "The Times of Israel",
+    "© Amr Nabil, AP"
+   ],
+   "ilk": "2026-12-06T15:45+00:00",
+   "son": "2026-12-06T19:01+00:00",
+   "hikaye": [],
+   "puan": 11,
+   "linkler": [
+    {
+     "kaynak": "© Amr Nabil, AP",
+     "baslik": "Middle East live: Riyadh landmark Faisaliah Tower struck by drone",
+     "link": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+     "zaman": "2026-12-06T15:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Drone strikes Riyadh’s landmark Faisaliah tower",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
+     "zaman": "2026-12-06T15:45+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "🔴 Middle East live: Riyadh landmark Faisaliah Tower struck by drone",
+     "link": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+     "zaman": "2026-12-06T15:54+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Riyadh’s Faisaliah tower struck by drone, report says",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVHNOTWV5a25nX0hSSG1HRlltQmtOM2JxWFFMaDZiWTc4a0U0WmRhWG42N0lkQ3NMdE1ON0lIMWhHN0cwMHJMWXlWOE1jNTZjdmdNY2ZHaXJpTVc4ZlFVb0FDd2pYc2lPM2dYdjB3VEk5Rkk1TnRXRWJEalpyYjd2VXduVGoxd3dnWXJsWDhVeTFFM3NUeVIyM2xRY3Rzdm9haVJGNGMzRC0?oc=5",
+     "zaman": "2026-12-06T16:45+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "Middle East live: Riyadh landmark Faisaliah Tower struck by drone",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcVJEZFhRdE9Kd2VrQ2k0MElxQWpvWXQtbjJoZ2NRZVNzS011X294UEFoTzJRZ1F2N0tYNG9mMnlMNWN4bmNISEpvUTA2dmVDcFlGbXhQYlFPbHhtdzdzT0VxWnEtcU9DYTlPTmY0M3BGeC0tTUw0Z2xJa09PdWYxMHpxNjBvZnFvRF9fZ1EtSXd4em16MU9IdFRTQmgwR3FGeW83ZUZYTVE1RTBtM2tFWnFldzRNb2s?oc=5",
+     "zaman": "2026-12-06T17:15+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Drone strikes Riyadh’s landmark Faisaliah tower",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSUkwUC1PcXdLcEp5bDg5a3BDOVNTZGtjYjlEd09VUExFLVM0blNhbF9xZ0hhSG8tcDd2aks5TVpfQVpKVmY3U0V4M3dmcC01RXN1TkRRTi04WmxfOGNEOGNHeURyeTVLOS1rX01kSkFvbXo3S3QwclVabExQV2M5UnpNS0dWZTdFRE1jbjhwZmpNWTJ3dnJv?oc=5",
+     "zaman": "2026-12-06T19:01+00:00"
     }
    ]
   },
@@ -622,71 +673,6 @@
    ]
   },
   {
-   "baslik": "US Army firing squad executes Nidal Hasan at Fort Hood, where he killed 13 people",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "AP News",
-    "CNBC Top",
-    "Reuters",
-    "The Times of Israel",
-    "© Tony Gutierrez, AP"
-   ],
-   "ilk": "2026-12-05T08:50+00:00",
-   "son": "2026-12-05T23:01+00:00",
-   "hikaye": [],
-   "puan": 10,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "US Army prepares to execute Fort Hood shooter Nidal Hasan",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5",
-     "zaman": "2026-12-05T08:50+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXpLN2MybzllU3B0ejRramQ1VVBfRUJpWC0yZEtXc1phQWxTYUdqdVZ0eHg1WDd3NnJJMzN4MDlQaVludWVPb2t1ODdfRU9YV3haQk5IV2VaRDdINUd5Vms1TlVGN0RHNzQ0V0U4YnJOMHM4aDIwTE4zanBQc0tnbDV2SDJpMGNWd21XZDk5SHpSVk5sWmtiQjNYWEs3QW5USEZTRTV1WQ?oc=5",
-     "zaman": "2026-12-05T08:50+00:00"
-    },
-    {
-     "kaynak": "© Tony Gutierrez, AP",
-     "baslik": "US Army firing squad set to execute Fort Hood shooter Nidal Hasan",
-     "link": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
-     "zaman": "2026-12-05T17:06+00:00"
-    },
-    {
-     "kaynak": "© Tony Gutierrez, AP",
-     "baslik": "US Army firing squad executes Nidal Hasan, 17 years after Fort Hood massacre",
-     "link": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
-     "zaman": "2026-12-05T19:45+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Firing squad executes former US Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbmhhUm9RdHZBaGlGd2tMRlN5d2w3ajUxb2FCN2prc0lQU2d2MVFzTUkyWDJzTl9jd0VHaWdocFYtTklwUWkxOGN4NmxIeTVSVnRJaDJsLTA1RGVCMXNHOW9ZdVlsOHNyYzQ5WlpsUTFSLXJxRGc3bXRDLUtjRUJsOHdvSTB4QTlONURQQWI5X0otTmtWd3hJbzhsbndFdVNGNzR5eDNzU3NOcUJpZ1NwLUItWkdpY3BkOEx0aUdhZm5yTEVMdnlRdGNXX3ZLM3NnNVBV?oc=5",
-     "zaman": "2026-12-05T19:45+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXpLN2MybzllU3B0ejRramQ1VVBfRUJpWC0yZEtXc1phQWxTYUdqdVZ0eHg1WDd3NnJJMzN4MDlQaVludWVPb2t1ODdfRU9YV3haQk5IV2VaRDdINUd5Vms1TlVGN0RHNzQ0V0U4YnJOMHM4aDIwTE4zanBQc0tnbDV2SDJpMGNWd21XZDk5SHpSVk5sWmtiQjNYWEs3QW5USEZTRTV1WQ?oc=5",
-     "zaman": "2026-12-05T19:45+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
-     "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
-     "zaman": "2026-12-05T20:01+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "US Army firing squad executes Nidal Hasan at Fort Hood, where he killed 13 people",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYUhLcGo0ZkYycGhWbWRYRWtPc3U1dlRZa2x5TzRoNHo5MnVZLUd4Z0NYM09xOHhpZGxkZHdSeFlVYmUtTVhXSFRJZWxiQl9RN2h6cWpxa3h2Y1VZVU5YcjhSYzRtQUJTVFRUZU1BYzE5RHFvQjJpN3AxQjZreXhNdE1NYVVMV19Gd3lEUktnX2lObVA5b3ZOTDJMMTh0WEhwbnV2SU5mOXFRMHhLRlduZtIBtgFBVV95cUxPdmpKbjM5bWJfemVQdXlfbG1KOFZmczE2OXFUR0N3X3ZFQ1VEVVU4REVvQ3ZHdGJGdkFsblBTczZkRzRwNVp2V21wbEtDRC1ybjY5VUFIa01pcGtVaWNpZ0UyX05yRlBwbExBQmtHTVBDYnpyamVaclJjdDI4RVRScUh6MGMyVFJwS3N3dFJvVDFNaTdMRFVSSXRJcnhEWGNvYnk0U1RWR0k5WE56MlJ4dEFZenh6Zw?oc=5",
-     "zaman": "2026-12-05T23:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -899,52 +885,6 @@
    ]
   },
   {
-   "baslik": "Middle East live: Riyadh landmark Faisaliah Tower struck by drone",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "France 24",
-    "Middle East Eye",
-    "Reuters",
-    "© Amr Nabil, AP"
-   ],
-   "ilk": "2026-12-06T15:45+00:00",
-   "son": "2026-12-06T17:15+00:00",
-   "hikaye": [],
-   "puan": 9,
-   "linkler": [
-    {
-     "kaynak": "© Amr Nabil, AP",
-     "baslik": "Middle East live: Riyadh landmark Faisaliah Tower struck by drone",
-     "link": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
-     "zaman": "2026-12-06T15:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Drone strikes Riyadh’s landmark Faisaliah tower",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
-     "zaman": "2026-12-06T15:45+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "🔴 Middle East live: Riyadh landmark Faisaliah Tower struck by drone",
-     "link": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
-     "zaman": "2026-12-06T15:54+00:00"
-    },
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Riyadh’s Faisaliah tower struck by drone, report says",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVHNOTWV5a25nX0hSSG1HRlltQmtOM2JxWFFMaDZiWTc4a0U0WmRhWG42N0lkQ3NMdE1ON0lIMWhHN0cwMHJMWXlWOE1jNTZjdmdNY2ZHaXJpTVc4ZlFVb0FDd2pYc2lPM2dYdjB3VEk5Rkk1TnRXRWJEalpyYjd2VXduVGoxd3dnWXJsWDhVeTFFM3NUeVIyM2xRY3Rzdm9haVJGNGMzRC0?oc=5",
-     "zaman": "2026-12-06T16:45+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "Middle East live: Riyadh landmark Faisaliah Tower struck by drone",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcVJEZFhRdE9Kd2VrQ2k0MElxQWpvWXQtbjJoZ2NRZVNzS011X294UEFoTzJRZ1F2N0tYNG9mMnlMNWN4bmNISEpvUTA2dmVDcFlGbXhQYlFPbHhtdzdzT0VxWnEtcU9DYTlPTmY0M3BGeC0tTUw0Z2xJa09PdWYxMHpxNjBvZnFvRF9fZ1EtSXd4em16MU9IdFRTQmgwR3FGeW83ZUZYTVE1RTBtM2tFWnFldzRNb2s?oc=5",
-     "zaman": "2026-12-06T17:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Chuck Schumer to retire from US Senate in 2029",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -987,6 +927,41 @@
      "baslik": "Chuck Schumer to retire from US Senate in 2029",
      "link": "https://www.dw.com/en/chuck-schumer-to-retire-from-us-senate-in-2029/a-80153184?maca=en-rss-en-all-1573-rdf",
      "zaman": "2026-12-06T15:55+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Iran-Backed Houthis Hit Another Tower in Saudi Arabia’s Capital",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com",
+    "NPR World"
+   ],
+   "ilk": "2026-12-06T17:15+00:00",
+   "son": "2026-12-06T19:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "NPR World",
+     "baslik": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+     "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+     "zaman": "2026-12-06T17:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Iran-Backed Houthis Hit Another Tower in Saudi Arabia’s Capital",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUi1jUUZzN1ZreXBram5XaWlfQl9tRkoybVFUV29tbldTeUNlVG9DTW1zVmVFZVp5RTEySmFoQ0NmN2kyc2ZJX1hzd3RyMWExbVprTkJXSjI4bkJMcmZSY2ppaVRlQUhCODZrUG1oanBoT3NQTExWWS01VkJSVlo0VjI1TU1sRWpGWGp4TzJ4LUNYTzdTcG1HTUpiTi1wRXlBOWFjV2pHdXpWaDJGeEliOUJpdmQ?oc=5",
+     "zaman": "2026-12-06T18:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Iran-Backed Houthis Hit Another Tower in Saudi Arabia’s Capital",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUi1jUUZzN1ZreXBram5XaWlfQl9tRkoybVFUV29tbldTeUNlVG9DTW1zVmVFZVp5RTEySmFoQ0NmN2kyc2ZJX1hzd3RyMWExbVprTkJXSjI4bkJMcmZSY2ppaVRlQUhCODZrUG1oanBoT3NQTExWWS01VkJSVlo0VjI1TU1sRWpGWGp4TzJ4LUNYTzdTcG1HTUpiTi1wRXlBOWFjV2pHdXpWaDJGeEliOUJpdmQ?oc=5",
+     "zaman": "2026-12-06T19:01+00:00"
     }
    ]
   },
@@ -2350,30 +2325,114 @@
    ]
   },
   {
-   "baslik": "Iran-Backed Houthis Hit Another Tower in Saudi Arabia’s Capital",
+   "baslik": "Trump demands ‘giant’ Fed rate cut, days before an expected hike",
    "kaynak_sayisi": 2,
    "kaynaklar": [
     "Bloomberg.com",
-    "NPR World"
+    "NBC News"
    ],
-   "ilk": "2026-12-06T17:15+00:00",
-   "son": "2026-12-06T18:30+00:00",
+   "ilk": "2026-12-06T16:30+00:00",
+   "son": "2026-12-06T19:01+00:00",
    "hikaye": [
-    "abd-iran-savasi"
+    "abd-ekonomi-fed"
    ],
    "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "NPR World",
-     "baslik": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-     "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-     "zaman": "2026-12-06T17:15+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmxMaGNtWTMyVnNKamluNVRSd3JrSl9SOUtJSmVid2w3QXR0QmJXeDFKQVVnOWtkUnRpRktpWXdxWXBQRU1nUnBfSjMzMHJWVlZ2cDlUVElmQmVNT0gwajk4OElXeVBfd09Yb2FoMHBabHlNYm9XSXkxeU4yUzMzR1o4ZGxPSDZUcnMwdm13RWU5ZWdfajFfQV9BZWkzRlNqRWg5RnhKbjJhbFRsUlVvVQ?oc=5",
+     "zaman": "2026-12-06T16:30+00:00"
     },
     {
+     "kaynak": "NBC News",
+     "baslik": "Trump demands ‘giant’ Fed rate cut, days before an expected hike",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaUtZM21TTHk5QWptNThLc0xoeTUtUmJ0dXpQZWdHWWZrdkxwTEFnNVdmenptdGVFTUdIQTVOc29aX1pRYVc2bWN3eG9PUFN3OUYxNy1UZnktd1JYR0sydF9Na1l4emZhMENacWVodWdFWDIySjYxNGhCX2ltdElnWmpKVXlsbkVTNV8xdkJQRDZjTldzNWN1eTU5V0xQRWFoR2hCOFZjRk5WNjA?oc=5",
+     "zaman": "2026-12-06T19:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Thiel-Backed $2 Billion Startup Bets AI Collars Can Rule Cattle",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-06T18:15+00:00",
+   "son": "2026-12-06T19:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
      "kaynak": "Bloomberg.com",
-     "baslik": "Iran-Backed Houthis Hit Another Tower in Saudi Arabia’s Capital",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUi1jUUZzN1ZreXBram5XaWlfQl9tRkoybVFUV29tbldTeUNlVG9DTW1zVmVFZVp5RTEySmFoQ0NmN2kyc2ZJX1hzd3RyMWExbVprTkJXSjI4bkJMcmZSY2ppaVRlQUhCODZrUG1oanBoT3NQTExWWS01VkJSVlo0VjI1TU1sRWpGWGp4TzJ4LUNYTzdTcG1HTUpiTi1wRXlBOWFjV2pHdXpWaDJGeEliOUJpdmQ?oc=5",
+     "baslik": "Thiel-Backed $2 Billion Startup Bets AI Collars Can Rule Cattle",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWW80TzlMVkhaVE04SllacEQ5RW1wYUVEbzZUSWhWVVo4eWQyQVI2TXMycEkyWldwQllGa3kxMVRZblU1WTZjTS1BQzNTSVoyQlluazBINXBDUlI5UldIakUxTWNzaU1SYW5lNklDeldDcjJKajhmNDVVTXIwSy1BYUZHeU9sTnpicTh4UkNBcnVOQnhycHpzRWxteTR4QnUtSVY2bWNfaFkyelp3WFBrUkRNdw?oc=5",
+     "zaman": "2026-12-06T18:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Thiel-Backed $2 Billion Startup Bets AI Collars Can Rule Cattle",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWW80TzlMVkhaVE04SllacEQ5RW1wYUVEbzZUSWhWVVo4eWQyQVI2TXMycEkyWldwQllGa3kxMVRZblU1WTZjTS1BQzNTSVoyQlluazBINXBDUlI5UldIakUxTWNzaU1SYW5lNklDeldDcjJKajhmNDVVTXIwSy1BYUZHeU9sTnpicTh4UkNBcnVOQnhycHpzRWxteTR4QnUtSVY2bWNfaFkyelp3WFBrUkRNdw?oc=5",
+     "zaman": "2026-12-06T19:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Japan’s AI Robots Don’t Need to Dance, They Need to Work",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-06T18:15+00:00",
+   "son": "2026-12-06T19:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Japan’s AI Robots Don’t Need to Dance, They Need to Work",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRjhOQU1ZVlNkMExCdVJsUmU0N3ViUXNqUHE3eHR5anUtY3RjakVqV2JOWXl6VF9KNlZLZDFBaXVRVmRpTF9zR2laYkIzWm83MlM3eHZUZk5tLTZIbUVNeG5yMVpib0lUUDg0S2dxaDR4cmdzTlJZZm81eG1LQk9ucE1SZWRMZXpwTWx5RFVJSVIzbGJtUXRDSUsyRWhReGV3cGFKbTdCV1djZXN0akE?oc=5",
+     "zaman": "2026-12-06T18:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Japan’s AI Robots Don’t Need to Dance, They Need to Work",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRjhOQU1ZVlNkMExCdVJsUmU0N3ViUXNqUHE3eHR5anUtY3RjakVqV2JOWXl6VF9KNlZLZDFBaXVRVmRpTF9zR2laYkIzWm83MlM3eHZUZk5tLTZIbUVNeG5yMVpib0lUUDg0S2dxaDR4cmdzTlJZZm81eG1LQk9ucE1SZWRMZXpwTWx5RFVJSVIzbGJtUXRDSUsyRWhReGV3cGFKbTdCV1djZXN0akE?oc=5",
+     "zaman": "2026-12-06T19:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ukraine Army Chief Says Deaths and Missing Troops Are Down 25%",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-06T18:30+00:00",
+   "son": "2026-12-06T19:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Ukraine Army Chief Says Deaths and Missing Troops Are Down 25%",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSENxYTBpbnhqbnpoTWZUVU1UaXo5X3FFaHRsMzNCSnB2dDVYc2N0VWl4MzczRUdGWWpMSk16REJWazlydG5KR2UtbU5pbGhURWtOTWlyR2lScnBqclVuam1fYnZjM0VrV3g3S3hHUnpuNVh0LWhGS2NJalNCVV9Odm1KempoUzJBeGRRdUI5QWwzQjg3Q0dRX1NsZXR0bGRqWnVCXzJRTklSYVRXb0t3bTZR?oc=5",
      "zaman": "2026-12-06T18:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Ukraine Army Chief Says Deaths and Missing Troops Are Down 25%",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSENxYTBpbnhqbnpoTWZUVU1UaXo5X3FFaHRsMzNCSnB2dDVYc2N0VWl4MzczRUdGWWpMSk16REJWazlydG5KR2UtbU5pbGhURWtOTWlyR2lScnBqclVuam1fYnZjM0VrV3g3S3hHUnpuNVh0LWhGS2NJalNCVV9Odm1KempoUzJBeGRRdUI5QWwzQjg3Q0dRX1NsZXR0bGRqWnVCXzJRTklSYVRXb0t3bTZR?oc=5",
+     "zaman": "2026-12-06T19:01+00:00"
     }
    ]
   },
@@ -3026,34 +3085,6 @@
    ]
   },
   {
-   "baslik": "Ukraine finds a weak spot in Russia’s military presence in Africa",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNN",
-    "MSN"
-   ],
-   "ilk": "2026-12-06T06:01+00:00",
-   "son": "2026-12-06T12:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "CNN",
-     "baslik": "Ukraine finds a weak spot in Russia’s military presence in Africa",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWJjVFliS29wdHNUc0FTNmdZMFJBV0Q1aHNZUUxaczZzYnVwdElvVHZheF8xVFBUd3VkYmhaaGN2RWhDbklsNm8xTzN5dFpVWWtCS2dGT2JMaF9vOERJM1JXOVdvS3NlWmpGczRKLU5oOUVINWxYRnU5VUlRSk1TdXYwQ2tObVFFWjhNWEZacw?oc=5",
-     "zaman": "2026-12-06T06:01+00:00"
-    },
-    {
-     "kaynak": "MSN",
-     "baslik": "Ukraine finds a weak spot in Russia’s military presence in Africa",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mb2NOSUtsYjZMS1BuOFhMMDF4bHZRUFdMWkFMcU96UWxFX05QcjdPaURRUmJacHA0V2w1RWFpLWg4UG43S0FLV011RE10dHBiclM3WUN6VUlENmhn?oc=5",
-     "zaman": "2026-12-06T12:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Eight killed, including three foreigners, in separatist attack on Pakistan's Reko Diq mine",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3500,6 +3531,34 @@
      "baslik": "Gambians vote with marbles for the next president, with incumbent Barrow seeking a 3rd term",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjZBVTIxZEJ0NmpOMzNFNmdYTGNxSkJpbUhrcVhITm1UT1JldVJ2RnFEMXRLUmN5RDA5cGc0X2syNFpUdU5aTVlyZmdWLXg1Y2tjLWpQc20xa3ZNVG5DOW0xYms0dWxGYmU0dVNaT2lKaGJSakhjMzV2VHNERHFTNHlUNDg4YUxzdm1PNXk0c1NkZjZqcWVVQg?oc=5",
      "zaman": "2026-12-05T17:06+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ukraine finds a weak spot in Russia’s military presence in Africa",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNN",
+    "MSN"
+   ],
+   "ilk": "2026-12-06T06:01+00:00",
+   "son": "2026-12-06T12:45+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "CNN",
+     "baslik": "Ukraine finds a weak spot in Russia’s military presence in Africa",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWJjVFliS29wdHNUc0FTNmdZMFJBV0Q1aHNZUUxaczZzYnVwdElvVHZheF8xVFBUd3VkYmhaaGN2RWhDbklsNm8xTzN5dFpVWWtCS2dGT2JMaF9vOERJM1JXOVdvS3NlWmpGczRKLU5oOUVINWxYRnU5VUlRSk1TdXYwQ2tObVFFWjhNWEZacw?oc=5",
+     "zaman": "2026-12-06T06:01+00:00"
+    },
+    {
+     "kaynak": "MSN",
+     "baslik": "Ukraine finds a weak spot in Russia’s military presence in Africa",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mb2NOSUtsYjZMS1BuOFhMMDF4bHZRUFdMWkFMcU96UWxFX05QcjdPaURRUmJacHA0V2w1RWFpLWg4UG43S0FLV011RE10dHBiclM3WUN6VUlENmhn?oc=5",
+     "zaman": "2026-12-06T12:45+00:00"
     }
    ]
   },
@@ -4475,34 +4534,6 @@
    ]
   },
   {
-   "baslik": "Russia pummels Kyiv with ballistic missiles, killing 2 people and wounding 17, officials say",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-05T08:50+00:00",
-   "son": "2026-12-05T21:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Russia pummels Kyiv with ballistic missiles, killing 2 and wounding 17",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWFlNMTZDUlVhU0RwS0NoVFhRaWt0VW12dXhfVk91ZHd4eE5xN2xkUFBiMU8tdFdzME4xRVkwMFp1M1E1bzM5aTBzOTJ4UHNUUW90bHM3YU52dDZ0Ympma2Rvc1l3Qk1LWjZLQUQ3UDI0MXU2b2FMa1g5M3VrTGYtOEx4TElzWUlfeFV1ak5kTGIyV0dQd280T2xROHVTUHo0MUk4MA?oc=5",
-     "zaman": "2026-12-05T08:50+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Russia pummels Kyiv with ballistic missiles, killing 2 people and wounding 17, officials say",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUlA0STgwTVJJNlE2LVAxdVdmSXExTXdwek9UWlk1WVRMdzhmbHpaaDhfQ2FnU1BENldfNHZpdlFMay1UbldyR1F6dUtjaFFFYkNvVTVEeDNyNVkycjVWMGdHOUg5M0RVOUphalhTMTR5MTU0eHNvd1E5RVBMVW9sajFpZXhpT3liWEVPRXk1ZFUwZjc3dENMR1Z6czFLV2NLdUtGRGJxY2xvTzJqX0NHZVhaVGdFSE9wcWN3eEVURjM0bkw0dDZrSGhCS1haUk9KTXc?oc=5",
-     "zaman": "2026-12-05T21:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Trump says F-16 pilot in 'great shape' after crash near Hormuz; US said to believe Iran responsible",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4808,6 +4839,110 @@
      "baslik": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
      "zaman": "2026-12-05T17:06+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Aşırı sağın Roma buluşması: Meloni, Le Pen, Abascal aynı festivalde",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC",
+    "BBC Türkçe"
+   ],
+   "ilk": "2026-12-05T08:50+00:00",
+   "son": "2026-12-06T19:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "BBC Türkçe",
+     "baslik": "Avrupa aşırı sağının Roma buluşması: Meloni, Le Pen, Abascal aynı festivalde",
+     "link": "https://www.bbc.com/turkce/articles/cqn0dkdx4y40o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-05T08:50+00:00"
+    },
+    {
+     "kaynak": "BBC",
+     "baslik": "Aşırı sağın Roma buluşması: Meloni, Le Pen, Abascal aynı festivalde",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1YzV6anBwYVplQU00d1NGYkdoRHpVY2NIQUM5S0NuRE9DMlBwT3V2RkI0dVRfbUlkUlVEV3BLUkFydzhTLThTTUN0U0pvczUwYXI5Tm9WVkR0dEZ5N0HSAWNBVV95cUxPbkdUb3VZbHVNUzM2eHVmZmRmVHNxclAzZkc5b2NaVk9zcXlnYTUtOFNsQWhUdXhzbjFyMVFLRFdOQ3lMLVZBUHVmT1B5WXBpelpQdkV5Ym5IMG54ekl6S0sxWTQ?oc=5",
+     "zaman": "2026-12-06T19:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Merryn Talks Money: Can Britain Save Its Stock Market?",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-06T17:15+00:00",
+   "son": "2026-12-06T19:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Merryn Talks Money: Can Britain Save Its Stock Market?",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQnJCWV93UThCQWFJWnFuVDNRRHEwQ3VLTU5GcXVCbG5tS2Y4VWZIdkduWTNrRHZrdHlZWjYtZk82Ym9MV2F3cS1ibmZwTFlLelk0WGt1WUVtdmhzT0M1MTZfbnlyWklkSjhVeF9mejBsT2NfUUM1UkJSTXZBb1RNUjE0TUN6T1FWMnBsdkx2TGJJbVBXU3BoYWJmUDRma2Q2M0lHYlFCQ1lTcjZW?oc=5",
+     "zaman": "2026-12-06T17:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Merryn Talks Money: Can Britain Save Its Stock Market?",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQnJCWV93UThCQWFJWnFuVDNRRHEwQ3VLTU5GcXVCbG5tS2Y4VWZIdkduWTNrRHZrdHlZWjYtZk82Ym9MV2F3cS1ibmZwTFlLelk0WGt1WUVtdmhzT0M1MTZfbnlyWklkSjhVeF9mejBsT2NfUUM1UkJSTXZBb1RNUjE0TUN6T1FWMnBsdkx2TGJJbVBXU3BoYWJmUDRma2Q2M0lHYlFCQ1lTcjZW?oc=5",
+     "zaman": "2026-12-06T19:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Gambia Leader Wins New Term in Face-off Against Split Opposition",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-06T17:30+00:00",
+   "son": "2026-12-06T19:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Gambia Leader Wins New Term in Face-off Against Split Opposition",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSzJ0dW1HZGVwVzBGZERUd00tSTBqNzlCeVd2VmNtQ0RtdW5iUEpzS1FoWTZTcTZObDhtbUJvMzI5YlNVdG0yM1NEWjhNWnRmZEhVN084MFcyY0RRSGhLbHVPUXhuVTQ1QTdORVktMFBfdVdOc1BMSnBvLXQtWTExWHVUbHJMVndxem9aYmVCcXdPdWg3ZFdXUkNMOGR2OWVOVFVra1hnODdKeVEwSUVZeDFxQlhzOVRPZ1NncnhPYzlXWFgwZWZWbktySU9JbG5GTmE4?oc=5",
+     "zaman": "2026-12-06T17:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Gambia Leader Wins New Term in Face-off Against Split Opposition",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSzdGMnpJaTFqT0o0a2J0TnRVaG9EWlVPRU1Pa0l6Z0p4WmROMnhBcENFLXZoeEN0TEdwQmNjVVJYSEhndzRnUi1OU3M0bHYwZTNVNGdUSkpfQ2JtMUZZVTVWUGVNc0xRTXZ2UmlDR29VT1loWHIwdEhrUWZWMF8xOWxtTUdpaE9Zcl94bUhtaGtuaHd1dVM4UUdVVlEyUS1vbnVXWUJFcW9UbEhvcTlpQ1Q4SXdZUQ?oc=5",
+     "zaman": "2026-12-06T19:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "President Adama Barrow secures controversial third term in Gambia’s election",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "DW"
+   ],
+   "ilk": "2026-12-06T18:11+00:00",
+   "son": "2026-12-06T19:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "DW",
+     "baslik": "Gambia: President Adama Barrow wins re-election",
+     "link": "https://www.dw.com/en/gambia-president-adama-barrow-wins-re-election/a-80153819?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-06T18:11+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "President Adama Barrow secures controversial third term in Gambia’s election",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVkdqVzVaLWhncmk4SVJwRnBGallnbVJrVzZ1X01DOExnN1FXZ0NkQ0FXa0t5aHJiWlNndHM3TEtKOGZzXzNuNVNpZWM4QXJLNzNZc1RNbWdhR056NnFCS0dyWkYzWVJNWDV4VE9fMWkxVktkMGxUSm5ucnNBU2lYbw?oc=5",
+     "zaman": "2026-12-06T19:01+00:00"
     }
    ]
   },
@@ -5926,6 +6061,90 @@
    ]
   },
   {
+   "baslik": "China's trend inflation turns negative, IMF research shows",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Nikkei Asia"
+   ],
+   "ilk": "2026-12-06T19:01+00:00",
+   "son": "2026-12-06T19:01+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Nikkei Asia",
+     "baslik": "China's trend inflation turns negative, IMF research shows",
+     "link": "https://asia.nikkei.com/economy/china-s-trend-inflation-turns-negative-imf-research-shows",
+     "zaman": "2026-12-06T19:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Türkiye'nin EURO 2028 elemelerindeki rakipleri belli oldu - I Grubu'nda beş takım yer alıyor",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Transfermarkt"
+   ],
+   "ilk": "2026-12-06T19:01+00:00",
+   "son": "2026-12-06T19:01+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Transfermarkt",
+     "baslik": "Türkiye'nin EURO 2028 elemelerindeki rakipleri belli oldu - I Grubu'nda beş takım yer alıyor",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR2VmaUZjY3NUTk14TW9lbjB3bVBRZGl4WXNRMlN0dzJXMGw0VFRBUXNTUHhjdXdmdV83QmhYSkJpWEJCZkZ5bEhCcWVYZi1EMGRUZFpVellpWHo5QzlkUU8taTc0WjlRbF9VZjZ6dmF0RXpOMEZZQkRxY1FMeWk3MmE2bFhURlQzM3Q1bkRRVDhkSmh6Uk90eHFCaEFSalRmbGhOWXlFd0tNS2JqTldwcmpWdWFLTWZHRUhLa3JudDdZUVk1WUtHaUVPY09scmQ1dFZUYg?oc=5",
+     "zaman": "2026-12-06T19:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Attorney general says he’s seen no evidence Nvidia CEO Jensen Huang broke the law",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "NBC News"
+   ],
+   "ilk": "2026-12-06T19:01+00:00",
+   "son": "2026-12-06T19:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "NBC News",
+     "baslik": "Attorney general says he’s seen no evidence Nvidia CEO Jensen Huang broke the law",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd1BnQU1WWlNZUkp1MWFvSUFSaExsQThDTjVaWjRZa1BtN20temp6ZDZkbU5OMDNzNG4zckRMMWZBVmxaTG5HLXRzbEY1ekE3SWFUOFpCelpPOUFIbndRNGVISDIydmNIVHluN2tYY3F4d2pEbXN5cV9kU0wxc0h2ZzVuU1l0WG4tUEdWbHJjaEFQN3hmTzRUaVpOLTdhbTY2d0hKdkswY1cxRFZNVkdBWjBHTkluNEUtLW5GRUl3X3Z2cm5uNElCVzlUbUg?oc=5",
+     "zaman": "2026-12-06T19:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Goldman Sachs sends a strong signal to Nvidia stock investors",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "TheStreet"
+   ],
+   "ilk": "2026-12-06T19:01+00:00",
+   "son": "2026-12-06T19:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "TheStreet",
+     "baslik": "Goldman Sachs sends a strong signal to Nvidia stock investors",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObWlLeEx1cjJLS0o1YkxNbXlqQ2dtT1FVWno3eUZxLXZHeGZ3RXhNSGVjVDN6M1hHZ193VEFzRGpDQnlxRkRiaThEZzUwRmIzVnBTYUNHQzhkSEhQVWN0Zk94dWlBSTEwd2s3Q0hFcHdvS00xYm9Hc3hNQWlEUlBTcXp4eG5GdEVyWTFXT25KTGtPZWpTZjFoWmNSZjRBUG04Smc3Vk1iVQ?oc=5",
+     "zaman": "2026-12-06T19:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Oil tanker hits sea mine, catches fire in Sea of Oman, Iran says",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -5997,27 +6216,6 @@
    ]
   },
   {
-   "baslik": "Ukraine Army Chief Says Deaths and Missing Troops Are Down 25%",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-06T18:30+00:00",
-   "son": "2026-12-06T18:30+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Ukraine Army Chief Says Deaths and Missing Troops Are Down 25%",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSENxYTBpbnhqbnpoTWZUVU1UaXo5X3FFaHRsMzNCSnB2dDVYc2N0VWl4MzczRUdGWWpMSk16REJWazlydG5KR2UtbU5pbGhURWtOTWlyR2lScnBqclVuam1fYnZjM0VrV3g3S3hHUnpuNVh0LWhGS2NJalNCVV9Odm1KempoUzJBeGRRdUI5QWwzQjg3Q0dRX1NsZXR0bGRqWnVCXzJRTklSYVRXb0t3bTZR?oc=5",
-     "zaman": "2026-12-06T18:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Iran says women can finally obtain motorcycle licenses, must wear hijabs while riding",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -6034,48 +6232,6 @@
      "kaynak": "The Times of Israel",
      "baslik": "Iran says women can finally obtain motorcycle licenses, must wear hijabs while riding",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVUM0MVJsbTdkTUpMQ3VSUUJuRmlpczN0MmdwY1lpd0lTeklyR2RxS1YtMmdhVURHX0RUTTltaXhKU0FHOE13MEcyTjd4cm90OWdpOEUwY1lfUDlrVmRJWmQ0VzJJZ1RSRXkzVkRDdFVLRDJkeGtWcXBKdTI0ekhsclZMNk0yQ2cwZ1pkTGRaeVBsMGVRdzhTNFN4NHpxX0x3QWNqUFc3dGZPYVdsNTBST2pESmNCUdIBuwFBVV95cUxNd09QLWk3OU1yMU5zWnlLYWxxblhmT3BZOWhFU0FXYTdFM28yR0trLTh0YnRkUEtTNTVDZFdfdjhUQ19DRmRWWlo3ZFVwTjkxQUhqWXhWSThlU0JBNEQzcWdQa01GcDlnR2JITHpabnRvb0ZRdDNtZ3FUdG51VHhkczBoV21tb3RHaUFnNmJNYlp2VTgwVmxRYndreXpYcW9zNGd5S19IWFo4eUpPTmRBbG9hU21oQ0k1WFhB?oc=5",
-     "zaman": "2026-12-06T18:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Thiel-Backed $2 Billion Startup Bets AI Collars Can Rule Cattle",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-06T18:15+00:00",
-   "son": "2026-12-06T18:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Thiel-Backed $2 Billion Startup Bets AI Collars Can Rule Cattle",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWW80TzlMVkhaVE04SllacEQ5RW1wYUVEbzZUSWhWVVo4eWQyQVI2TXMycEkyWldwQllGa3kxMVRZblU1WTZjTS1BQzNTSVoyQlluazBINXBDUlI5UldIakUxTWNzaU1SYW5lNklDeldDcjJKajhmNDVVTXIwSy1BYUZHeU9sTnpicTh4UkNBcnVOQnhycHpzRWxteTR4QnUtSVY2bWNfaFkyelp3WFBrUkRNdw?oc=5",
-     "zaman": "2026-12-06T18:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Japan’s AI Robots Don’t Need to Dance, They Need to Work",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-06T18:15+00:00",
-   "son": "2026-12-06T18:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Japan’s AI Robots Don’t Need to Dance, They Need to Work",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRjhOQU1ZVlNkMExCdVJsUmU0N3ViUXNqUHE3eHR5anUtY3RjakVqV2JOWXl6VF9KNlZLZDFBaXVRVmRpTF9zR2laYkIzWm83MlM3eHZUZk5tLTZIbUVNeG5yMVpib0lUUDg0S2dxaDR4cmdzTlJZZm81eG1LQk9ucE1SZWRMZXpwTWx5RFVJSVIzbGJtUXRDSUsyRWhReGV3cGFKbTdCV1djZXN0akE?oc=5",
      "zaman": "2026-12-06T18:15+00:00"
     }
    ]
@@ -6289,160 +6445,6 @@
      "baslik": "Is Nvidia too big to fail? The tech industry isn’t waiting to find out.",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcEtCYXBsRHNHcHd5TEVkVUtXWmVWVmpyUEhDQlRYSG5OUWExSGZSOWtGVEo5d1owb2pGQUVhVEpKRllhc1FYNzF6dzZMRi02cXVYWFJCdDJWaVhhZ1NrRll6WlVlc1BoSHlYd2R1WEZwZG9hRHZSemhVSl9wYmNHYy1NRF9QUVU1dkhLRTh4cWk0cC12M0pMZE5fX3RDcmJUU3V3WjFjN3poSDI1dXZHNEpNWQ?oc=5",
      "zaman": "2026-12-06T18:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Iran says it captured US drone intact in Strait of Hormuz",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-06T18:01+00:00",
-   "son": "2026-12-06T18:01+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Iran says it captured US drone intact in Strait of Hormuz",
-     "link": "https://www.aa.com.tr/en/americas/iran-says-it-captured-us-drone-intact-in-strait-of-hormuz/4149756",
-     "zaman": "2026-12-06T18:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "CNBC World"
-   ],
-   "ilk": "2026-12-06T17:30+00:00",
-   "son": "2026-12-06T17:30+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-     "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
-     "zaman": "2026-12-06T17:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Hugging Face CEO calls AI encryption warning 'risky, scary'",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-06T17:30+00:00",
-   "son": "2026-12-06T17:30+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Hugging Face CEO calls AI encryption warning 'risky, scary'",
-     "link": "https://www.aa.com.tr/en/science-technology/hugging-face-ceo-calls-ai-encryption-warning-risky-scary/4149753",
-     "zaman": "2026-12-06T17:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Riyadh's Faisaliah Tower struck by drone in Houthi attack",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-06T16:45+00:00",
-   "son": "2026-12-06T17:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Drone strikes Riyadh's Faisaliah Tower, no injuries reported",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
-     "zaman": "2026-12-06T16:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Riyadh's Faisaliah Tower struck by drone in Houthi attack",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
-     "zaman": "2026-12-06T17:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Iran says women can ride motorcycles - but only if they wear a hijab",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "BBC World"
-   ],
-   "ilk": "2026-12-06T17:15+00:00",
-   "son": "2026-12-06T17:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "Iran says women can ride motorcycles - but only if they wear a hijab",
-     "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-06T17:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Le Pen attacks 'technocratic' EU and promotes Italy, France and Spain alliance",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Euronews"
-   ],
-   "ilk": "2026-12-06T17:15+00:00",
-   "son": "2026-12-06T17:15+00:00",
-   "hikaye": [
-    "fransa-siyaset",
-    "ispanya-siyaset"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Le Pen attacks 'technocratic' EU and promotes Italy, France and Spain alliance",
-     "link": "https://www.euronews.com/2026/12/06/le-pen-attacks-technocratic-eu-and-promotes-italy-france-and-spain-alliance",
-     "zaman": "2026-12-06T17:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Turkish foreign minister warns of risk of renewed US-Iran war, wider regional escalation",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-06T17:15+00:00",
-   "son": "2026-12-06T17:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Turkish foreign minister warns of risk of renewed US-Iran war, wider regional escalation",
-     "link": "https://www.aa.com.tr/en/politics/turkish-foreign-minister-warns-of-risk-of-renewed-us-iran-war-wider-regional-escalation/4149733",
-     "zaman": "2026-12-06T17:15+00:00"
     }
    ]
   }
