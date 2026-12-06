@@ -25,9 +25,9 @@ Yayın turları (sabah 08:00, akşam 20:40) her çalışmada bu dosyayı okur, o
 - [ ] Pzt Haftanın Soruları ([x] 23.11 ilk Reel, `posts/2026-W48-sorular`; scripts/reel.js kicker/sub/footer parametreli) · Çrş Taban Oranı · Prş ilk Ses ve İz · Cuma ilk Dedik / Oldu ([x] 27.11 haftalık özet dosyası `ekip/haftalik/2026-W48.md`, Dedik/Oldu bölümüyle)
 
 ## Hafta 3 · 1–7 Ara
-- [ ] İlk "Sen Yüzde Kaç Dersin?" anketi
+- [x] İlk "Sen Yüzde Kaç Dersin?" anketi (04–05.12 story anketleri; 0 oy → tek-anket kuralı, ekip/CLAUDE-U-YEN.md)
 - [x] Zayıf Sinyal Defteri ilk toplu değerlendirme (22.11: `ekip/zayif-sinyal-hafta-1.md`; 2 güncelleme)
-- [ ] Aralık karnesi yeni kalıpla (ham döküm, örneklem cümlesi, yön hatası) — 7 Aralık pazartesi
+- [x] 06.12 · Aralık karnesi yeni kalıpla: `ekip/karne/2026-12.md` (10 kapanış, ham döküm; Brier Planck 0,294 / %50 0,250 / Motor'a göre beceri +0,09; yön: olan olaylara ort. %46). Eski madde: Aralık karnesi yeni kalıpla — 7 Aralık pazartesi
 
 ## Hafta 4 · 8–14 Ara — karar
 - [ ] Anlama ve etkinlik anketlerinin tekrarı
