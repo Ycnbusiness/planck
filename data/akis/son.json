@@ -1,9 +1,15 @@
 {
- "guncelleme": "2026-12-07T21:15+00:00",
+ "guncelleme": "2026-12-07T21:30+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2173,
- "hatali_akislar": {},
- "iki_kaynakli": 319,
+ "kume_sayisi": 2171,
+ "hatali_akislar": {
+  "Middle East Eye": "HTTP Error 429: Too Many Requests",
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "Google News TR": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 321,
  "kumeler": [
   {
    "baslik": "Andy Burnham tells Swiss president  our new trade agreement is historic",
@@ -345,67 +351,6 @@
    ]
   },
   {
-   "baslik": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-   "kaynak_sayisi": 7,
-   "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "CNBC World",
-    "Reuters",
-    "bendigoadvertiser.com.au",
-    "bordermail.com.au",
-    "thestar.com.my"
-   ],
-   "ilk": "2026-12-07T10:45+00:00",
-   "son": "2026-12-07T15:15+00:00",
-   "hikaye": [],
-   "puan": 15,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-     "link": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
-     "zaman": "2026-12-07T10:45+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-     "link": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
-     "zaman": "2026-12-07T10:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS1ZYdmxINS1vMkg4TV9IaUxKeW81RUc0N0lDM3FHeWs5bGl6RFUyTGpXOXhzcjA4NnpIM3JEdFZxVjNmRnFaWlZLZ2c5ZDE3NGwzUWdiYlhpUzNFTDBXOFdhLWFBQkxiMkR6MGw0RmdDYXdMb0UtZlVnMWRUYmgzNjJfa09ZUl9MSGM3WlZXYnNUaTFCOTZKam5FSUlUUF9xTmlfekllU1MzbE9lYUw3NERkZkwzNVFRX1FXZ3N3UQ?oc=5",
-     "zaman": "2026-12-07T11:01+00:00"
-    },
-    {
-     "kaynak": "bordermail.com.au",
-     "baslik": "Blue Origin first fundraising tops $US10 billion",
-     "link": "https://www.bordermail.com.au/story/9404900/blue-origins-first-fundraising-tops-us10-billion/",
-     "zaman": "2026-12-07T11:45+00:00"
-    },
-    {
-     "kaynak": "thestar.com.my",
-     "baslik": "Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation",
-     "link": "https://www.thestar.com.my/tech/tech-news/2026/12/07/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation",
-     "zaman": "2026-12-07T11:45+00:00"
-    },
-    {
-     "kaynak": "bendigoadvertiser.com.au",
-     "baslik": "Blue Origin first fundraising tops $US10 billion",
-     "link": "https://www.bendigoadvertiser.com.au/story/9404900/blue-origins-first-fundraising-tops-us10-billion/",
-     "zaman": "2026-12-07T11:45+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83VnRKNmpDbDlKbG94dTBFcXhTejNwTW53cXY1cXU3MnlRMFFidmd2ek1vOVRRQkJaNXdOUlo3OUVxSUFvRFRETnNUZnJiRTM2LVdSQS1hZ1czeTYzUTY0Mm9tZFdTLXJLU1lWZDNqb0ZIbGdWQkt5UWo3d3HSAYIBQVVfeXFMTjhhNUV4dGFEb3E2V1V0c3pBVGZsdnBGN2JpYzFRZEVyR2QxVkFJREEzeS1OcndUS0Y5Q1NoUFNnMnpkbHRCOFlFUU5GTzVsanlSWGNDdkdGa0l4Rl9VTGxPbGVKWi1QY2pwM19xbEprZkxUMkkwV3BLa2lXNkFjb0xqUQ?oc=5",
-     "zaman": "2026-12-07T15:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Anthropic CEO Says US Shouldn’t Pause AI Unless China Joins",
    "kaynak_sayisi": 6,
    "kaynaklar": [
@@ -458,6 +403,67 @@
      "baslik": "Anthropic CEO Says US Shouldn’t Pause AI Unless China Joins",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR2tTMjY5N2E0MV9wWlBtRUhoZ2VFUlllV2FRNHotS1FVZnNuNi1nTE1Fd0J3cnczSzlXNnUwNER1TzNjTm9jUTRVcXRmRXZnSzZlc2xXQm81Q0Y0RTVtNTNOOE5SZ1FBa2dRSUEzQ2ZiNTM0ZUtERzZOR2EwRWVhS2picGsxb1hYTHYydkNOc1ZmejRvTUpXV3ExTEpsdzZuN3ZQRXN0TVFWZ05JLXc4?oc=5",
      "zaman": "2026-12-07T16:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+   "kaynak_sayisi": 7,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top",
+    "CNBC World",
+    "Reuters",
+    "bendigoadvertiser.com.au",
+    "bordermail.com.au",
+    "thestar.com.my"
+   ],
+   "ilk": "2026-12-07T10:45+00:00",
+   "son": "2026-12-07T15:15+00:00",
+   "hikaye": [],
+   "puan": 14,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+     "link": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+     "zaman": "2026-12-07T10:45+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+     "link": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+     "zaman": "2026-12-07T10:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS1ZYdmxINS1vMkg4TV9IaUxKeW81RUc0N0lDM3FHeWs5bGl6RFUyTGpXOXhzcjA4NnpIM3JEdFZxVjNmRnFaWlZLZ2c5ZDE3NGwzUWdiYlhpUzNFTDBXOFdhLWFBQkxiMkR6MGw0RmdDYXdMb0UtZlVnMWRUYmgzNjJfa09ZUl9MSGM3WlZXYnNUaTFCOTZKam5FSUlUUF9xTmlfekllU1MzbE9lYUw3NERkZkwzNVFRX1FXZ3N3UQ?oc=5",
+     "zaman": "2026-12-07T11:01+00:00"
+    },
+    {
+     "kaynak": "bordermail.com.au",
+     "baslik": "Blue Origin first fundraising tops $US10 billion",
+     "link": "https://www.bordermail.com.au/story/9404900/blue-origins-first-fundraising-tops-us10-billion/",
+     "zaman": "2026-12-07T11:45+00:00"
+    },
+    {
+     "kaynak": "thestar.com.my",
+     "baslik": "Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation",
+     "link": "https://www.thestar.com.my/tech/tech-news/2026/12/07/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation",
+     "zaman": "2026-12-07T11:45+00:00"
+    },
+    {
+     "kaynak": "bendigoadvertiser.com.au",
+     "baslik": "Blue Origin first fundraising tops $US10 billion",
+     "link": "https://www.bendigoadvertiser.com.au/story/9404900/blue-origins-first-fundraising-tops-us10-billion/",
+     "zaman": "2026-12-07T11:45+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83VnRKNmpDbDlKbG94dTBFcXhTejNwTW53cXY1cXU3MnlRMFFidmd2ek1vOVRRQkJaNXdOUlo3OUVxSUFvRFRETnNUZnJiRTM2LVdSQS1hZ1czeTYzUTY0Mm9tZFdTLXJLU1lWZDNqb0ZIbGdWQkt5UWo3d3HSAYIBQVVfeXFMTjhhNUV4dGFEb3E2V1V0c3pBVGZsdnBGN2JpYzFRZEVyR2QxVkFJREEzeS1OcndUS0Y5Q1NoUFNnMnpkbHRCOFlFUU5GTzVsanlSWGNDdkdGa0l4Rl9VTGxPbGVKWi1QY2pwM19xbEprZkxUMkkwV3BLa2lXNkFjb0xqUQ?oc=5",
+     "zaman": "2026-12-07T15:15+00:00"
     }
    ]
   },
@@ -780,7 +786,7 @@
    "ilk": "2026-12-07T12:01+00:00",
    "son": "2026-12-07T15:15+00:00",
    "hikaye": [],
-   "puan": 13,
+   "puan": 12,
    "linkler": [
     {
      "kaynak": "CNBC World",
@@ -1163,48 +1169,6 @@
    ]
   },
   {
-   "baslik": "Russia plans to increase hybrid attacks against Europe , Zelenskyy says on united kingdom visit",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "AP News",
-    "Anadolu (EN)",
-    "gulfcoastnewsnow.com",
-    "the-messenger.com"
-   ],
-   "ilk": "2026-12-07T07:45+00:00",
-   "son": "2026-12-07T11:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 9.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Russia preparing hybrid attacks against UK financial markets: Zelenskyy",
-     "link": "https://www.aa.com.tr/en/eurasia/russia-preparing-hybrid-attacks-against-uk-financial-markets-zelenskyy/4150094",
-     "zaman": "2026-12-07T07:45+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Russia plans to increase hybrid attacks against Europe, Zelenskyy says on UK visit",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRF9HRjIzN283ZDBySW1vQUVVcm9OUUd1SVIyaTNhTGxCR2haQnliQmhBb01OTlpKaXBfN3VTMTlqcENZTF8zS1EwQVNZLUxWYVBlaWJ3V1hBTDJ4LWprVWYxeHBXa2sxM3hQeEhQYXJNNHNUTFVQVEI0ZUNpSWF6U3g2ZWNtdDFhODQtYjAwWVhWSmFPWFVqNklwZHhyazg?oc=5",
-     "zaman": "2026-12-07T09:45+00:00"
-    },
-    {
-     "kaynak": "gulfcoastnewsnow.com",
-     "baslik": "Russia plans to increase hybrid attacks against Europe , Zelenskyy says",
-     "link": "https://www.gulfcoastnewsnow.com/article/russia-plans-attacks-europe-zelenskyy-says/74627162",
-     "zaman": "2026-12-07T11:45+00:00"
-    },
-    {
-     "kaynak": "the-messenger.com",
-     "baslik": "Russia plans to increase hybrid attacks against Europe , Zelenskyy says on united kingdom visit",
-     "link": "https://www.the-messenger.com/news/world/article_6ce5d947-9080-58bd-9ab7-b4ff0b63c6ca.html",
-     "zaman": "2026-12-07T11:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Mexico raises minimum wage by 10.5 percent for 2027",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -1577,6 +1541,41 @@
    ]
   },
   {
+   "baslik": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-07T19:33+00:00",
+   "son": "2026-12-07T21:30+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+     "link": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+     "zaman": "2026-12-07T19:33+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+     "link": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+     "zaman": "2026-12-07T21:00+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLWdhdDNGQmNOYUdKTVZIUm5oOG5LMlJaeXNPWDlFWkV4ZlFibXgyR0FudHExZDRXM0tQcnBEY3I0ejRPTUd6dmFBWmRrSWVXMXh2SV9WM1djTldDT1cxMV95RHQwdFc0RjRYVThnQWdPMGM2NUxMX0pCX3pJZVBEZFVSV1ZMYW_SAYwBQVVfeXFMUDFZaXVJU2pYX214M0tMUHZzeGs1TmctU1ItMFJxZGNYZGtxTUc1dlFjNFNvem1wWHFNQjB0MkZBamRvdEJmWWFiV0dYMTRYc1I3LVRKdWQyTDI2VnZqeHd0Ry1tYTQwTlp4QV9YVXJsM3htb0U3SjZQYzJ1Rm15OVM2Qk5aWnRQU1d5OUE?oc=5",
+     "zaman": "2026-12-07T21:30+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "CIA Director Throws Trump Under the Bus on Putin",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1943,6 +1942,41 @@
    ]
   },
   {
+   "baslik": "Russia plans to increase hybrid attacks against Europe , Zelenskyy says on united kingdom visit",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "AP News",
+    "gulfcoastnewsnow.com",
+    "the-messenger.com"
+   ],
+   "ilk": "2026-12-07T09:45+00:00",
+   "son": "2026-12-07T11:45+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Russia plans to increase hybrid attacks against Europe, Zelenskyy says on UK visit",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRF9HRjIzN283ZDBySW1vQUVVcm9OUUd1SVIyaTNhTGxCR2haQnliQmhBb01OTlpKaXBfN3VTMTlqcENZTF8zS1EwQVNZLUxWYVBlaWJ3V1hBTDJ4LWprVWYxeHBXa2sxM3hQeEhQYXJNNHNUTFVQVEI0ZUNpSWF6U3g2ZWNtdDFhODQtYjAwWVhWSmFPWFVqNklwZHhyazg?oc=5",
+     "zaman": "2026-12-07T09:45+00:00"
+    },
+    {
+     "kaynak": "gulfcoastnewsnow.com",
+     "baslik": "Russia plans to increase hybrid attacks against Europe , Zelenskyy says",
+     "link": "https://www.gulfcoastnewsnow.com/article/russia-plans-attacks-europe-zelenskyy-says/74627162",
+     "zaman": "2026-12-07T11:45+00:00"
+    },
+    {
+     "kaynak": "the-messenger.com",
+     "baslik": "Russia plans to increase hybrid attacks against Europe , Zelenskyy says on united kingdom visit",
+     "link": "https://www.the-messenger.com/news/world/article_6ce5d947-9080-58bd-9ab7-b4ff0b63c6ca.html",
+     "zaman": "2026-12-07T11:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "US Fighter Jet Likely Downed by Friendly Fire Near Strait of Hormuz",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2033,6 +2067,39 @@
      "baslik": "Binance co-CEO downplays quantum threat, says Bitcoin may be near bottom",
      "link": "https://www.aa.com.tr/en/economy/binance-co-ceo-downplays-quantum-threat-says-bitcoin-may-be-near-bottom/4150363",
      "zaman": "2026-12-07T11:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "England named provisional host of 2027 UEFA Nations League finals",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Anadolu (EN)",
+    "Reuters"
+   ],
+   "ilk": "2026-12-07T15:15+00:00",
+   "son": "2026-12-07T21:30+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "England to host Nations League finals if Tuchel's side qualify",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSlAzQXVyVzJOeW83QUJsUmszaHdRUGpWaW91enBXU3pJeU5PM0FmUm9EZk1veTRVWEFnOXZ1b2hrQk1TQjlCaG5ONDJmSThjcklTVHJVVF92YXlGU2lpdWZpd28tRVRPWXRnMGs0Ujd0ZldETGR5SzdQdUhscjFUZWZvdDFHMzIxQ1VfR2JIUHk5NDdvTjNCUkE3dU9XLXUtbVdlTFNxc25feGND?oc=5",
+     "zaman": "2026-12-07T15:15+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "England chosen to host UEFA Nations League finals",
+     "link": "https://www.aljazeera.com/sports/2026/12/7/england-chosen-to-host-uefa-nations-league-finals?traffic_source=rss",
+     "zaman": "2026-12-07T16:01+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "England named provisional host of 2027 UEFA Nations League finals",
+     "link": "https://www.aa.com.tr/en/sports/england-named-provisional-host-of-2027-uefa-nations-league-finals/4151189",
+     "zaman": "2026-12-07T21:30+00:00"
     }
    ]
   },
@@ -2319,45 +2386,6 @@
    ]
   },
   {
-   "baslik": "With hours to spare, Eisenkot announces he has formed a government, paving the way to oust Netanyahu",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "BBC World",
-    "Middle East Eye",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-07T07:45+00:00",
-   "son": "2026-12-07T16:31+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-     "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-07T07:45+00:00"
-    },
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Eisenkot tells Israeli parliament speaker he has formed a government",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXZ4ZExVMTdhR3huWTV0c1RmNW50bUZpWExVcGFJdG1IOGxsYlpHSVJTZmhnNnVaVTUtUmV4MUMxR0FWcWFDMXVZQ1ZJU0NIeU1mZ2tsdlI5dlhhZ0JnaDRxakZEZWhQUm9mTzJTVkdwaHpOLUZjazlSNUp2emVKS1VJajNMaF9aNENpQTJMVU1la3g0YmhjOE1xWEZURllvMGwwN1FNVWZCaWtjY0V6SW4xa05CX3I2OWJ3bjVjTTI?oc=5",
-     "zaman": "2026-12-07T14:15+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Eisenkot tells Herzog he has formed a government, paving way for Netanyahu’s ouster",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMlV2Ry05OUZUVUk4ZWFhbnBXVkZubFpuWVFHNWMwMkh0NUk1R0k1Q0VrRExscjZ4WnJZVUVoYkRRV3VIajh2QjU3THg4UWp1VXp4UDRUMjdtVnZKblo2Z3dSU3lhcU1JSzJYR3lNTzNsREpadlJ2OEJDbktzaFQ1NGtkekVSY1BqT1AzYURUNl9sdjhzMHJQeW44LW9uanBpekxVZ3VfS01kNHlrSWNoTjBUNXlBNmJkZXY3Q2g5QUN5a2RfM0E?oc=5",
-     "zaman": "2026-12-07T15:15+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "With hours to spare, Eisenkot announces he has formed a government, paving the way to oust Netanyahu",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZmhDY2lPWG5qenppV3JzOEM0cTdiSThVV0YtbnAtNTAtUkVUVzlrN2FIbVdmOERpUENVS3ZhWFZRdzlBYndQT19tRDc3OFcxbTl5SkJ6QWd6RzhzNVkzOW9IVElTNlNjNDYtcW9aeXhwcW1nOUlFZHZIT3VlVTVUNTVXV0lVQkhMS1poNVoySnBoczIwSzl3NWVaWmZBZ0Z1MV83VTFsam1RN2NkOFl6bUU0QjZrNU9Vd1pZeUxyWUNtQUxBLVpqbtIBzgFBVV95cUxQRWlvWUg5VHdWbkxTaWl0djc5YWYzd2l0VW41bUwwLWRNTXNVODVua1FiNkNzZnhkUkh1ei1BZXBFcFh6cjEyYkRCUGtCSFdhZzhHWTZkNkhwM2YzelZHYlBTQnlicHVIV1pLdWZScTJOd0F5a0Y3MXlTcGlMZjNWOWVHM1Z2WmgtS21ORzVESERaMkJheGs5clk4RlluemZLdlRack1yOGZkc3AySDd1dUd1M1JTeWFkRnEwd2JWT3BHZnFKWjdFSVJ6NXhoQQ?oc=5",
-     "zaman": "2026-12-07T16:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Mercedes staff agree to work more without extra pay to keep German factories open",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2547,6 +2575,69 @@
    ]
   },
   {
+   "baslik": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-07T10:30+00:00",
+   "son": "2026-12-07T21:30+00:00",
+   "hikaye": [
+    "yz-ekonomisi",
+    "kripto"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC",
+     "baslik": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wYjZ1d1FtZzg4UGtMb1VUT2dNVERQM0QyeE1JMUlFdW5CY3VBZjBONkg0LVpudHNXN21zTDlROTJmZ0h0TmF2akhBVXp2MHdEY0ZCanY3RzBSN1plUXJxbkFGRXFQcGoyUzFvRHFDX21RVFIwTkHSAXtBVV95cUxPSVhyeFNKZUZ5a19Fbm90RWFkTS1CT04zcDBvTjh5YzZYZmdNNF81MHRnLWlic1M5NHpHVDdyV2JGRHJWSC1BOVFVYlpPQ1FuN0thaXVmSUhnX2ZvQkp2bGhfUDZ4MWtVOFZhbXJjXzRXeGpFLVhIdlQ3OWs?oc=5",
+     "zaman": "2026-12-07T10:30+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
+     "link": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+     "zaman": "2026-12-07T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Nvidia lawyer Tim Teter to House committees: ‘I don’t know what Jensen was thinking’: Transcript",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top"
+   ],
+   "ilk": "2026-12-07T21:15+00:00",
+   "son": "2026-12-07T21:30+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Nvidia lawyer Tim Teter: ‘I don’t know what Jensen was thinking’",
+     "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+     "zaman": "2026-12-07T21:15+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Nvidia lawyer Tim Teter to House committees: ‘I don’t know what Jensen was thinking’: Transcript",
+     "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+     "zaman": "2026-12-07T21:30+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "Nvidia lawyer Tim Teter to House committees: ‘I don’t know what Jensen was thinking’: Transcript",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV1BRYzJrMXM4UnN3emtZNmV0QWREZVAyOUtrclNZVXhrS0JVV1E0QkFWQnBBWVcwN3lhbGZuczdhdDk0bVhLclh0dHA2OThON3lRYlozYVNtZ2k2OEJiUWVnSVBLVk9yYXRnSDlMbW1jcHN1YlpTMVJPVTZYR2x1dtIBhgFBVV95cUxQckJ5ckhMTEdJZXZuUG9SSVl3bGIyN1hjUW1FbjM5RllxcTZ3VUhVNnhrWXNFUmxZTlpqcDd5YXlxUjN2NnBCdktJMnc5X0J5TW1hSDV3a2pTTk1pc0tHb2lNRlJRM3B2SV9DWUY4ZnVQNTV1RGFjV3VGTnhtbThvVXBQejlldw?oc=5",
+     "zaman": "2026-12-07T21:30+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "DOJ has no evidence that Nvidia or Jensen Huang broke the law, Blanche says",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2729,34 +2820,6 @@
      "kaynak": "Bloomberg.com",
      "baslik": "Data Center Fears Spur Cut to Neocloud Spending Outlook",
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc2VwYXE4U21CSS1Oc2l5TmVhNkhlVmE1SV80WmNTQU9BTmJDU0dSMEtNeFlXczdNWVhxdmFFMDBaVzNBZGQ0RzJGcHNfeWVpd3BwZDlfMEpOdi05d2pKZ25zRWFFTjZWOU11Rk90Y2ZTVlFfUmVXZVZsek5mV01HS0NiSmhscmQtemZXeFQxSkw3NzdtSDdvUTA3eW10eEN4SGVPM3IzZkVCZkdjdU4ta1RBMy1vbmZGY3J4bjZLd250WnBnNXJIdVVn?oc=5",
-     "zaman": "2026-12-07T21:00+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-07T19:33+00:00",
-   "son": "2026-12-07T21:00+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
-     "link": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
-     "zaman": "2026-12-07T19:33+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
-     "link": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
      "zaman": "2026-12-07T21:00+00:00"
     }
    ]
@@ -5592,19 +5655,13 @@
     "Bloomberg",
     "Bloomberg.com"
    ],
-   "ilk": "2026-12-07T07:45+00:00",
+   "ilk": "2026-12-07T08:15+00:00",
    "son": "2026-12-07T10:45+00:00",
    "hikaye": [
     "siber-saldirilar"
    ],
    "puan": 5.5,
    "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "LG Energy Suspends Global Battery Output After Cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVXRZNWhmZmV1ci1URkhmV3cwRkNXRG1qbnZuTWhqbE1SU2pVRFRkMi1zQ3VIdjlzTUllY1BHcmNNWHJweHlUWHpmUWJGQkRZZXNqcHk1ZWpkUExqamhmTkZYby04eEN1ZndueFdNYzVRM2lnZHYxU0JheVVYY1JLRjlhN3lfSHR4X2hQLXJjeTlMbC02ck03c0JhVGRqZERLNmx1cnFNX3BJbEs4dHBHV2NxTG0?oc=5",
-     "zaman": "2026-12-07T07:45+00:00"
-    },
     {
      "kaynak": "Bloomberg.com",
      "baslik": "Battery Maker LG Energy Resumes Some Battery Output After Cyberattack",
@@ -5846,6 +5903,32 @@
      "baslik": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
      "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
      "zaman": "2026-12-07T09:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "REVEALED: Dow quietly dumped record amount of likely cancer-causing toxin into Mississippi River",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Guardian World",
+    "floodlightnews.org"
+   ],
+   "ilk": "2026-12-07T12:00+00:00",
+   "son": "2026-12-07T21:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Dow dumped record amount of likely cancer-causing toxin into air and Mississippi River",
+     "link": "https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana",
+     "zaman": "2026-12-07T12:00+00:00"
+    },
+    {
+     "kaynak": "floodlightnews.org",
+     "baslik": "REVEALED: Dow quietly dumped record amount of likely cancer-causing toxin into Mississippi River",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSWXlOU0xlNUxTNG1SQjYxenVmR2dFLUthMGF3dlRYWkNFNW5aTXp4anZMQjhYVUZiTlI0dFNCSFFfeFR3WnRhZDlLRG1GckNGaXZzLXdjTGV1WVVIYnVNRC02RWEwX05QUmNSNU40eFJNNGJncFE?oc=5",
+     "zaman": "2026-12-07T21:30+00:00"
     }
    ]
   },
@@ -6688,90 +6771,6 @@
      "baslik": "US Lawmakers Reach Deal on Aviation Safety Bill After Crash",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObjcxYnFiZHd0SzduM0pNcHVVSlJEZEFMQlNEMlQ3Y0pmaGhmQ1dQTktZdWg3Z0ZvOUFkbWZRUWFCVnBIRndkSmZMRUVWOWJMSUNyUkp5ZHN1R0dsUnpxM0gtMmhJbzNSSDBzVVVJLUxnOHZCY0RESENCdXM1dEpKZVU0N19ndnBSckVja2VldnE0OU9TT2hxbjYxRmZJQUZ6eGVRWHhUdHVGZTIwcW95MjJLZVM?oc=5",
      "zaman": "2026-12-07T18:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-07T18:30+00:00",
-   "son": "2026-12-07T18:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
-     "link": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html",
-     "zaman": "2026-12-07T18:30+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
-     "link": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html",
-     "zaman": "2026-12-07T18:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Counter-terrorism police return to Oxfordshire barracks after more suspicious packages found",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Guardian World",
-    "Reuters"
-   ],
-   "ilk": "2026-12-07T14:17+00:00",
-   "son": "2026-12-07T18:32+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Counter-terrorism police investigate posting of suspicious package to Oxfordshire barracks",
-     "link": "https://www.theguardian.com/uk-news/2026/dec/07/bomb-disposal-team-called-after-suspicious-package-sent-to-oxfordshire-barracks",
-     "zaman": "2026-12-07T14:17+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "UK counter-terrorism police investigate package found at army barracks",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeGVHWVh1bHFTd2c1MS1UZW04WVR5SloweFVPZHR3VEZQajZHNkdWcXhUbXRxV19UOHlqWC12dU9abG1sS0FPcmZDNjcxUWJlS3hxYWdGZDJzWHcxVm5aMEE2aDNNQk9sSDB5cUdXOUYtY3hvT3I0R2hha1piQWxFV0Q3WV9mcWE1eUM1VTBNRmh5OTcwUU8tdjVRMEJsR3U0U1k5WFl5blk1YnY5NjlESzJINGVmbjg?oc=5",
-     "zaman": "2026-12-07T18:30+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Counter-terrorism police return to Oxfordshire barracks after more suspicious packages found",
-     "link": "https://www.theguardian.com/uk-news/2026/dec/07/bomb-disposal-team-called-after-suspicious-package-sent-to-oxfordshire-barracks",
-     "zaman": "2026-12-07T18:32+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Banksy pays tribute to actor Michael Caine on London wall",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Reuters"
-   ],
-   "ilk": "2026-12-07T15:30+00:00",
-   "son": "2026-12-07T18:30+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Banksy unveils understated tribute to actor Michael Caine",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYXRVNE1nV0Z5bkxYVUJGUUREaDM2dWg1M0QybkJzcThDSm1tVWJZc0V3blBlUzhQbFhaNTljZVRjVVRIWVN4YnFEOVR0N2lNWGx2SFFUOUQtcTVxd2FEMHFndkJFd1Y4MjZ6dmhZTWdTUHF1NFQwLU5oWFlZSmpzY2FUZjY4ZjBaR2x0V3pReFlBYXliVG9xVFQ5bFJsUU9Qa2JaakZRUzhNOFc3dVpJNQ?oc=5",
-     "zaman": "2026-12-07T15:30+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Banksy pays tribute to actor Michael Caine on London wall",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYzFJTVZpSjQzSWZMaW1NSEF3UkRURF9Vdk5yYll4M0poZW14WHNCdk1fM3Z3ZDFPclJ6elV5T2plNEZ3UEhTS0piMUVSMmVFUnhTMzFNX183NkR5dzVSTm1RUjhGeE5DN3JuV3J4N0dncHR3RF9IMUE0UTlYVGprdnNkRnhNczFxVTBRMXZCU09sYnB4cnAwbkNUbUphdUR5eUVjMTF4Um1mbkRSa2pJWFU0SGpsQQ?oc=5",
-     "zaman": "2026-12-07T18:30+00:00"
     }
    ]
   }
