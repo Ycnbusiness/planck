@@ -3837,6 +3837,18 @@
      "p": 65,
      "motor": 50.0,
      "neden": "DÜZELTME (editör 07.12): %75, Motor %50'ye göre ±15 sınırını aşıyor (Anayasa §3.7). Açılan 7 tesisin tamamı ABD'de; Kore, Polonya ve Çin kapalı. LR 1,25: 60→65. Yayından önce düzeltildi."
+    },
+    {
+     "t": "2026-12-07",
+     "p": 70,
+     "motor": 55.0,
+     "neden": "Akşam 07.12: açılan tesis 7'den 10'a çıktı (15 tesis; ABD, Çin, Polonya; FN, Asia Economy, News1). Motor 50→55 (kesin girdi), LR 1,25: 65→70."
+    },
+    {
+     "t": "2026-12-07",
+     "p": 65,
+     "motor": 50.0,
+     "neden": "Düzeltme (akşam 07.12, yayın öncesi): Motor 55'in ayrı hesabı yoktu, aynı kanıt iki kez sayılmıştı. Motor 50'ye döndü; ±15 sınırıyla 65. Tesis sayısı 10/15 olgu olarak işlendi."
     }
    ],
    "bagli": [
@@ -3876,6 +3888,36 @@
      "p": 82,
      "motor": 85,
      "neden": "Güç Okuma (ayrı çalıştırma, yayın öncesi, aynı gün): denge olumlu, 86 dedi; açılış 78 ile ortası 82 (LR≈1,25). Takvim 14 Aralık'ı aşabilir."
+    }
+   ]
+  },
+  {
+   "id": "pk-2026-12-07-tesla-spacex-yeniden",
+   "kanal": "news",
+   "tur": "olay",
+   "q": "Tesla ya da SpaceX, birleşme görüşmelerinin yeniden başladığını ya da birleşme anlaşmasına vardığını 7 Mart 2027'ye kadar resmen açıklar mı?",
+   "acilis": "2026-12-07",
+   "deadline": "2027-03-07",
+   "kriter": "8 Aralık 2026 – 7 Mart 2027 arasında Tesla ya da SpaceX, SEC bildirimi veya resmî şirket açıklamasıyla iki şirketin birleşme görüşmelerinin yeniden başladığını ya da anlaşmaya vardığını duyurursa EVET. Yalnız adı verilmeyen kaynaklara dayanan haber sayılmaz.",
+   "kaynak_cozum": "SEC (EDGAR) bildirimleri; Reuters/AP",
+   "taban": "Sayılmış bir referans sınıfı yok; değerleme anlaşmazlığıyla resmen biten büyük birleşme görüşmelerinin 90 gün içinde resmen yeniden açılması seyrektir. Motor %10 (yargısal taban).",
+   "mercekler": [
+    "Finans: değerleme farkı ve özel komitelerin bağımsızlığı kısa sürede çözülmez — aşağı",
+    "Şirket yönetimi: iki şirketin başında aynı yönetici var; 3 Aralık'ta Noel'e kadar anlaşma hedefi haberleşmişti — yukarı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: piyasa fiyatlarındaki değişimin değerleme farkını kapatması ve ortak yöneticinin süreci hızla yeniden açması.",
+   "motor": 10,
+   "p": 15,
+   "ilk_p": 15,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-12-07",
+     "p": 15,
+     "motor": 10,
+     "neden": "açılış; Güç Okuma: karar iki özel komitede, engel değerleme; bitiş SEC bildirimiyle (bedelli sinyal), ortak yönetici isteği yukarı çeker. Denge olumsuz."
     }
    ]
   }

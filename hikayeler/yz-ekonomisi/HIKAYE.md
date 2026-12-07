@@ -27,6 +27,7 @@ Kasım'ın ikinci yarısında yapay zekâ yatırım dalgasına dair şüphe piya
 | 2026-12-04 | WSJ / Asya piyasaları | OpenAI'ın yıllıklandırılmış geliri ≈50 milyar $'da yatay, 4. çeyrek iç hedefin ≈%20 altı (gazete haberi, şirket açıklaması değil); KOSPI −%5,01 + sidecar, Nikkei −%2,7 | YZ yatırım döngüsüne şüphe | bedelsiz (haber) + piyasa tepkisi | düşük (tek kaynak, LR<1,2) | Bloomberg/Korea Times |
 | 2026-12-04 | ABD borsası | OpenAI gelir haberi sonrası Nvidia/Broadcom/AMD ≈−%8 (seans ortası) | YZ yatırım kırılganlığı yukarı | bedelli (piyasa) | orta | AP, BigGo |
 | 2026-12-04 | OECD | Aralık görünümü: 2026 büyüme tahmini 3,2'ye çıktı; YZ hisse düzeltmesi + enerji şoku birlikte gelirse 2027 dünya büyümesi ~0,7 puan düşebilir | resesyon riski ↑ (koşullu) | ucuz (tahmin) | orta | CNBC, BNN Bloomberg |
+| 2026-12-07 | Tesla / SpaceX özel komiteleri | değerleme dahil şartlarda anlaşamayıp birleşme görüşmelerini bitirdi | birleşme ↓ | bedelli (SEC bildirimi) | yüksek | NBC/Yahoo, Washington Post, Bloomberg |
 
 ## Denge
 Piyasa sinyalleri olumsuz, şirket sinyalleri henüz değil: büyük bulut şirketlerinden hiçbiri yatırım planını düşürmedi (bedelli sinyal yok). Bu yüzden bulut-capex-kesinti sorusu %13'te kalıyor; ilk resmî kesinti açıklaması dengeyi değiştirir.

@@ -265,7 +265,103 @@
     "https://www.bloomberg.com/news/articles/2026-12-07/turkey-pledges-harsher-penalties-in-wake-of-fund-crisis",
     "https://www.hurriyetdailynews.com/erdogan-vows-accountability-over-investment-fund-crisis-230181"
    ]
+  },
+  {
+   "id": "tesla-spacex-aksam",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": null,
+   "delta": 0,
+   "event": "Tesla ve SpaceX, değerleme dahil şartlarda anlaşamadıklarını 7 Aralık'ta açıkladı. Anlaşma, tarihin en büyük şirket birleşmesi olacaktı.",
+   "rationale": "2031 risklerine doğrudan bağlı değil (Δ 0). Haber puanı 6, yeni soru; S×K 1,38 → Dosya. Türkiye bağı 0: pq/pp yok.",
+   "sorular": {
+    "pk-2026-12-07-tesla-spacex-yeniden": [
+     null,
+     15
+    ]
+   },
+   "lr": "yeni soru (Motor 10 → 15)",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 6
+   },
+   "S": 0.69,
+   "K": 2,
+   "onem": 1.38,
+   "onem_eski": "2031 Δ 0 → küresel önem 0; haber kapısıyla (v2.2) Dosya",
+   "turkiye_bagi": 0,
+   "hikaye": "yz-ekonomisi",
+   "yonlendirme": "Günün Dosyası 1. madde",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-end-talks-over-120313717.html",
+    "https://www.washingtonpost.com/business/2026/12/07/tesla-spacex-end-merger-talks-after-failing-agree-valuation-terms/",
+    "https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms"
+   ]
+  },
+  {
+   "id": "hurmuz-tanker-aksam",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "event": "UKMTO 7 Aralık'ta Hürmüz içinde bir tankerin kimliği belirsiz mermiyle vurulduğunu bildirdi; mürettebat güvende, hasar bildirilmedi. İran'ın mayın iddiası doğrulanmadı. Brent 14.13 GMT'de 92,18 $.",
+   "rationale": "Süren saldırı temposu 5–6 Aralık'ta işlendi; yeni bilgi yok, haber puanı 3. Sayı oynamadı.",
+   "sorular": {
+    "on-enerji-hurmuz-gecis": [
+     18,
+     18
+    ],
+    "pk-2026-11-18-brent-100-dokunma": [
+     38,
+     38
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 2,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 3,
+   "onem": 0,
+   "hikaye": "abd-iran-savasi",
+   "yonlendirme": "yalnız kayıt",
+   "sources": [
+    "https://www.arabnews.com/middle-east/iran-says-oil-tanker-hit-mine-in-hormuz-ukmto-reports-tanker-struck-by-unknown-projectile-3015566",
+    "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-in-hormuz-maritime-watchdog-says-/4150854",
+    "https://live.euronext.com/en/financial-news/oil-rises-tanker-attacks-add-supply-concerns"
+   ]
+  },
+  {
+   "id": "lg-on-tesis-aksam",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "siber",
+   "delta": 0,
+   "event": "LG Energy Solution'ın 15 tesisinden 10'unda üretim yeniden başladı (ABD, Çin, Polonya).",
+   "sorular": {
+    "pk-2026-12-07-lges-uretim": [
+     65,
+     65
+    ]
+   },
+   "lr": "Motor ±15 sınırı: değişmedi",
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "hikaye": "siber-saldirilar",
+   "yonlendirme": "mevcut Dosya maddesi güncellendi",
+   "sources": [
+    "https://www.fnnews.com/news/202612072300234501",
+    "https://view.asiae.co.kr/article/2026120722390298954",
+    "https://www.news1.kr/industry/general-industry/6379007"
+   ]
   }
  ],
- "ogle": true
+ "ogle": true,
+ "aksam": true
 }
