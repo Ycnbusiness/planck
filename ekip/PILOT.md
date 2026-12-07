@@ -31,7 +31,7 @@ Yayın turları (sabah 08:00, akşam 20:40) her çalışmada bu dosyayı okur, o
 
 ## Hafta 4 · 8–14 Ara — karar
 - [ ] Anlama ve etkinlik anketlerinin tekrarı
-- [ ] Ses ve İz devam/bırak kararı (bırakma ölçütü KARAR §2.6)
+- [x] 07.12 · Ses ve İz: **bırakıldı** (KARAR §2.6 ölçütüyle). Pilotun 2–3. haftasında (24 Kas–6 Ara) hiç sayı çıkmadı (posts/ ve yayin-log'da Ses ve İz kaydı yok); "dört haftanın ikisinde soru yazılamazsa format biter" koşulu kalan iki haftada tutturulamaz. Perşembe slotu Reels'e (BUYUME §1) döner. Yusuf isterse yeniden açılır. Eski madde: Ses ve İz devam/bırak kararı
 - [ ] Pilot raporu + Anayasa v3 taslağı → Yusuf
 - [ ] 15 Aralık: süreç soruları kapısı açılır (Anayasa §9)
 
