@@ -159,6 +159,113 @@
    "hikaye": "abd-iran-savasi",
    "yonlendirme": "Günün Dosyası",
    "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması)"
+  },
+  {
+   "id": "lg-kismi-acilis-ogle",
+   "ogle": true,
+   "class": "YEŞİL",
+   "event": "Siber saldırı nedeniyle bütün fabrikalarını durduran LG Energy Solution, 7 Aralık'ta 15 tesisin 7'sinde üretimin başladığını bildirdi. Açılanların hepsi ABD'de; kalanlar için tarih yok.",
+   "rationale": "Sabahki olayın güncellemesi; yayınlanan/planlanan Reel ve carousel'i eskitti.",
+   "yonlendirme": "Günün Dosyası 1. madde",
+   "sources": [
+    "https://www.click2houston.com/business/2026/12/07/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
+    "https://www.mt.co.kr/en/industry/2026/12/07/2026120716030336736",
+    "https://www.fnnews.com/news/202612071629372838",
+    "https://www.sisajournal.com/news/articleView.html?idxno=396622",
+    "https://www.koreajoongangdaily.com/business/lg-energy-solution-restarts-seven-plants-after-cyberattack-halts-global-production/13010308"
+   ],
+   "risk": "siber",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-07-lges-uretim": [
+     60,
+     65
+    ]
+   },
+   "lr": "1,25 (ilk 2→75; editör Motor ±15 sınırıyla 65'e düzeltti)",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0.22,
+   "K": 2,
+   "onem": 0.44,
+   "turkiye_bagi": 1,
+   "uc_insan_kapisi": [
+    true,
+    true,
+    true
+   ],
+   "bahis_testi": true,
+   "hikaye": "siber-saldirilar"
+  },
+  {
+   "id": "knesset-takvim-ogle",
+   "ogle": true,
+   "class": "YEŞİL",
+   "event": "İsrail basınına göre yeni hükümetin güvenoyu 10 Aralık'tan önce yapılmayacak.",
+   "rationale": "Takvim haberi İsrail basınına dayanıyor; sayı 82'de kaldı. Akşam: Reuters/AP teyit ederse LR 0,8 (82→78).",
+   "yonlendirme": "mevcut Dosya maddesi güncellendi",
+   "sources": [
+    "https://www.timesofisrael.com/liveblog_entry/eisenkot-government-wont-be-sworn-in-before-thursday-reports-say",
+    "https://uk.lapresse.it/world-en/2026/12/07/israel-media-eisenkot-government-will-not-be-sworn-in-before-thursday/"
+   ],
+   "sorular": {
+    "pk-2026-12-07-knesset-guvenoyu": [
+     82,
+     82
+    ]
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "hikaye": "israil-siyaset"
+  },
+  {
+   "id": "tayvan-kapanis-ogle",
+   "ogle": true,
+   "class": "YEŞİL",
+   "event": "TAIEX 7 Aralık'ı %5,07 düşüşle 38.886,28'de kapattı.",
+   "rationale": "Sabahki olayın kapanış rakamı; yeni kanıt değil.",
+   "yonlendirme": "mevcut Dosya maddesi güncellendi",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html",
+    "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960",
+    "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+    "https://focustaiwan.tw/business/202612070006",
+    "https://udn.com/news/story/7251/9924916"
+   ],
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "hikaye": "nvidia-huang"
+  },
+  {
+   "id": "kktc-secim-ogle",
+   "ogle": true,
+   "class": "KIRMIZI ÇİZGİ",
+   "event": "KKTC seçiminde gayriresmî sonuçlara göre CTP birinci parti (X: TRT Haber, BBC Türkçe bağlantıları; metinleri bu çalıştırmada açılmadı). Türkiye yeni hükümetle eş güdüm mesajı verdi (TRT Haber başlığı).",
+   "rationale": "kırmızı çizgi — olasılık yok",
+   "yonlendirme": "yalnız kayıt",
+   "sources": [
+    "https://x.com/trthaber/status/2129780932932489278",
+    "https://x.com/bbcturkce/status/2129707910015988150"
+   ]
+  },
+  {
+   "id": "tr-fon-ceza-ogle",
+   "ogle": true,
+   "class": "YEŞİL",
+   "event": "Fon krizi sonrası sermaye piyasası cezalarının ağırlaştırılacağı haberi (Bloomberg başlığı, 7.12).",
+   "rationale": "Süren soruşturmaya bağlı: kırmızı çizgi — olasılık yok. Metin okunamadı; tasarı Meclis'e sunulmadı.",
+   "yonlendirme": "yalnız kayıt",
+   "sources": [
+    "https://www.bloomberg.com/news/articles/2026-12-07/turkey-pledges-harsher-penalties-in-wake-of-fund-crisis",
+    "https://www.hurriyetdailynews.com/erdogan-vows-accountability-over-investment-fund-crisis-230181"
+   ]
   }
- ]
+ ],
+ "ogle": true
 }

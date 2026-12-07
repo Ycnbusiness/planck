@@ -1,11 +1,41 @@
 {
  "date": "7 ARALIK 2026",
- "durum": "sabah taraması: 3 madde",
+ "durum": "sabah taraması: 3 madde · öğle: +1 (LG kısmi açılış)",
  "items": [
+  {
+   "tag": "Siber güvenlik",
+   "title": "LG'nin 15 batarya tesisinden 7'si yeniden açıldı",
+   "text": "Siber saldırı nedeniyle bütün fabrikalarını durduran LG Energy Solution, 7 Aralık'ta 15 tesisin 7'sinde üretimin başladığını bildirdi. Açılanların hepsi ABD'de; kalanlar için tarih yok.",
+   "risk": "LG, durdurduğu bütün fabrikalarda üretimin başladığını 31 Aralık 2026'ya kadar açıklar mı?",
+   "from": 60,
+   "to": 65,
+   "deadline": "31.12.2026",
+   "pdo": "Bugünkü gönderimizde bütün tesisler kapalıydı. Kore, Çin ve Polonya'daki tesisler hâlâ bekliyor. Elektrikli araç bekleyenler bayiden güncel teslim tarihini sorabilir. İzlenecek: Polonya ve Kore tesisleri.",
+   "soru": "pk-2026-12-07-lges-uretim",
+   "hikaye": "siber-saldirilar",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0.22,
+   "K": 2,
+   "onem": 0.44,
+   "turkiye_bagi": 1,
+   "ogle": true,
+   "kaynaklar": [
+    "https://www.click2houston.com/business/2026/12/07/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
+    "https://www.mt.co.kr/en/industry/2026/12/07/2026120716030336736",
+    "https://www.fnnews.com/news/202612071629372838",
+    "https://www.sisajournal.com/news/articleView.html?idxno=396622",
+    "https://www.koreajoongangdaily.com/business/lg-energy-solution-restarts-seven-plants-after-cyberattack-halts-global-production/13010308"
+   ]
+  },
   {
    "tag": "Teknoloji",
    "title": "Nvidia Tayvan sevkiyatlarını inceliyor, borsa düştü",
-   "text": "Nvidia, Tayvan'daki bazı çip sevkiyatlarının ABD kurallarına uyup uymadığını incelediğini bildirdi. Tayvan borsası 7 Aralık'ta gün içinde yüzde 5'e kadar geriledi.",
+   "text": "Nvidia, Tayvan'daki bazı çip sevkiyatlarının ABD kurallarına uyup uymadığını incelediğini bildirdi. Tayvan borsası 7 Aralık'ı yaklaşık yüzde 5 düşüşle kapattı.",
    "risk": "ABD 31 Mart 2027'ye kadar Nvidia H200 çiplerinin Çin'e satış izinlerini iptal eder ya da askıya alır mı?",
    "from": 31,
    "to": 31,
@@ -26,13 +56,15 @@
    "kaynaklar": [
     "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html",
     "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960",
-    "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
+    "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+    "https://focustaiwan.tw/business/202612070006",
+    "https://udn.com/news/story/7251/9924916"
    ]
   },
   {
    "tag": "İsrail",
    "title": "İsrail'de yeni hükümet güvenoyu bekliyor",
-   "text": "Muhalefet lideri Gadi Eisenkot 6 Aralık'ta hükümeti kurduğunu bildirdi. Kesin desteği 120 sandalyenin 46–47'si; geçmek için dışarıdan destek ya da çekimser oy gerekiyor.",
+   "text": "Muhalefet lideri Gadi Eisenkot 6 Aralık'ta hükümeti kurduğunu bildirdi. Çekirdek desteği 120 sandalyenin 46–47'si; dışarıdan destek ya da çekimser oy gerekiyor. İsrail basınına göre oylama 10 Aralık'tan önce yok.",
    "risk": "Knesset yeni hükümete güvenoyu verir mi?",
    "from": null,
    "to": 82,
@@ -53,7 +85,8 @@
    "kaynaklar": [
     "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next",
     "https://en.sedaily.com/world/2026/12/07/israels-eisenkot-moves-to-form-minority-government-pushing",
-    "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change"
+    "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+    "https://www.timesofisrael.com/liveblog_entry/eisenkot-government-wont-be-sworn-in-before-thursday-reports-say"
    ]
   },
   {
@@ -64,7 +97,7 @@
    "from": 10,
    "to": 10,
    "deadline": "15.02.2027",
-   "pdo": "Bulgu, doğrudan çatışma ihtimaline dair bir şüpheyi azaltıyor ama ateşkesi yaklaştırmıyor. 100'de 90 durumda ilan edilmez. İzlenecek: soruşturma sonucu.",
+   "pdo": "Bulgu, uçağı İran'ın düşürdüğü şüphesini zayıflatıyor ama ateşkesi yaklaştırmıyor. 100'de 90 durumda ilan edilmez. İzlenecek: soruşturma sonucu.",
    "soru": "pk-2026-11-18-abd-iran-ateskes",
    "hikaye": "abd-iran-savasi",
    "haber_kapisi": {

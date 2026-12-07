@@ -3813,8 +3813,8 @@
     "Üretim mühendisliği: kademeli açılış ve 'bütün tesisler' koşulu — aşağı"
    ],
    "on_otopsi": "Yanılırsak en olası sebep: fabrikalar çalışmaya başlar ama şirket tamamını kapsayan bir açıklama yapmaz ya da bir yurt dışı tesis Ocak'a sarkar.",
-   "motor": 50,
-   "p": 60,
+   "motor": 50.0,
+   "p": 65,
    "ilk_p": 60,
    "durum": "acik",
    "sonuc": null,
@@ -3825,6 +3825,18 @@
      "p": 60,
      "motor": 50,
      "neden": "açılış; üç bağımsız geçiş: dış 60 · iç 64 · karşı 52 → medyan 60. Güç Okuma (iç geçiş): karar şirket yönetiminde, engel güvenlik incelemesi ve bağlantıyı yeniden açmada temkinli müşteriler; en çok kaybeden LGES, dönüş yönünde."
+    },
+    {
+     "t": "2026-12-07",
+     "p": 75,
+     "motor": 50.0,
+     "neden": "Öğle taraması 07.12: şirket 15 tesisin 7'sinde denetim sonrası üretimin başladığını, kalanların kademeli açılacağını bildirdi (15:00 KST; AP, MoneyToday, Reuters başlığı). Beklenenden hızlı, mekanizma doğrudan: LR 2 (orta), 60→75. Denge: karar şirketin; dönüş yönünde. Kriter 'bütün fabrikalar' duyurusu istediği için kapanmadı."
+    },
+    {
+     "t": "2026-12-07",
+     "p": 65,
+     "motor": 50.0,
+     "neden": "DÜZELTME (editör 07.12): %75, Motor %50'ye göre ±15 sınırını aşıyor (Anayasa §3.7). Açılan 7 tesisin tamamı ABD'de; Kore, Polonya ve Çin kapalı. LR 1,25: 60→65. Yayından önce düzeltildi."
     }
    ],
    "bagli": [
