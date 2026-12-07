@@ -733,5 +733,61 @@
   "motor": null,
   "kaynak_turu": null,
   "not": "hesaplanmadı: Nasdaq/VIX 03.12 kaynaklı yok"
+ },
+ {
+  "tarih": "2026-12-07",
+  "soru": "q-fed-artirim",
+  "motor": 100,
+  "kaynak_turu": "piyasa",
+  "not": "CME Aralık 25bp %94,6 + 50bp %5,4 = %100 artırım (04.12); sonrası koşullu %35 data/quant.json'dan"
+ },
+ {
+  "tarih": "2026-12-07",
+  "soru": "q-nasdaq-25",
+  "motor": 42,
+  "kaynak_turu": "oynaklik",
+  "not": "S=24773,02 (03.12), K=0,75×27244,28, σ=taban %24 (VIX 18,36 ×1,07 tabanın altında), μ=0; zirve data/quant.json'dan, yeniden doğrulanmadı"
+ },
+ {
+  "tarih": "2026-12-07",
+  "soru": "q-tcmb-aralik",
+  "motor": 6,
+  "kaynak_turu": "resmi-tahmin",
+  "not": "ForInvest anketi 16 sabit/1 indirim (01.12); TLREF swap ~%37, indirim fiyatlanmıyor; yayınlanan p %62 ile büyük fark"
+ },
+ {
+  "tarih": "2026-12-07",
+  "soru": "q-tr-tufe-30",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: Aralık aylık TÜFE beklentisi/yıl sonu anketi yok"
+ },
+ {
+  "tarih": "2026-12-07",
+  "soru": "q-usdtry-60",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: güvenilir oynaklık yok (gerçekleşen %2,4, n=8)"
+ },
+ {
+  "tarih": "2026-12-07",
+  "soru": "q-abd-resesyon",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: ABD 10y/3a güncel değil (işsizlik %4,0 yeni)"
+ },
+ {
+  "tarih": "2026-12-07",
+  "soru": "q-brent-110",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: OVX yok; gerçekleşen %39,3 zayıf seri"
+ },
+ {
+  "tarih": "2026-12-07",
+  "soru": "q-altin-4500",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: GVZ yok, ons altın kaynakları çelişkili"
  }
 ]

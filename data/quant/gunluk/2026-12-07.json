@@ -1,0 +1,209 @@
+{
+ "tarih": "2026-12-07",
+ "referans_seans": "04.12.2026 Cuma kapanışı (07.12 sabahı toplandı)",
+ "fiyatlar": {
+  "usdtry_tcmb": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "TCMB gösterge kuru sayfası okunmadı. Foreks 04.12 15:30 'TCMB'nin belirlediği' alış 50,8084/satış 50,8999 (EUR 54,8849/54,9838) yazıyor ama gösterge mi efektif mi belirtmiyor; kayda alınmadı (https://www.foreks.com/haber/detay/6b12b24a02cc4f6e7349cde7/FRKS/tr/tcmbnin-belirledigi-alis-satis-kurlari-dolar-50-8084-50-8999-euro-54-8849-54-9838-04-12-26/)"
+  },
+  "usdtry_piyasa": {
+   "deger": 50.9981,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-4-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3796673",
+   "saat": "04.12.2026 18:29:04 (+03:00)"
+  },
+  "eurtry_piyasa": {
+   "deger": 55.1511,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-4-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3796673",
+   "saat": "04.12.2026 18:29:49 (+03:00)"
+  },
+  "bist100_kapanis": {
+   "deger": 10922.46,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-4-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3796673",
+   "saat": "04.12.2026 18:30 (+03:00)"
+  },
+  "gram_altin_tl": {
+   "deger": 6104.8,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-4-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3796673",
+   "saat": "04.12.2026 (saat sayfada yok)"
+  },
+  "ons_altin_usd": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "Kaynaklar çelişkili: BHT tablo 3.636,79 (%-0,53, 18:29), BHT özet metni 3.714, Trading Economics 3.797 (saat yok); 03.12 kapanışı 3.773 ile tablo değeri uyuşmuyor. Güvenilir tek değer seçilemedi"
+  },
+  "brent_usd": {
+   "deger": 90.2,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-4-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3796673",
+   "saat": "04.12.2026 18:30 (+03:00)"
+  },
+  "bitcoin_usd": {
+   "deger": 51076,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-4-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3796673",
+   "saat": "04.12.2026 (saat sayfada yok)"
+  },
+  "abd_2y": {
+   "deger": 4.85,
+   "kaynak": "https://www.home.saxo/content/articles/commodities/commodities-weekly-mounting-headwinds-test-resilience-as-year-end-approaches-04122026",
+   "saat": "04.12.2026 (Saxo haftalık; saat yok)"
+  },
+  "abd_10y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "04.12 değeri kaynaklı bulunamadı (son kaynaklı: %5,076, 02.12, journalarta; Trading Economics 5,019 vade etiketsiz)"
+  },
+  "tr_2y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "Güncel kaynaklı değer bulunamadı"
+  },
+  "tr_10y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "Güncel kaynaklı değer bulunamadı"
+  }
+ },
+ "piyasa_fiyatlamasi": {
+  "fed_aralik_2026_9aralik": {
+   "deger": {
+    "artirim_25bp": 94.6,
+    "artirim_50bp": 5.4,
+    "sabit": null
+   },
+   "kaynak": "https://www.cmegroup.com/videos/2026/12/04/a-94-6-hike-probability-sets-the-stage-for-the-fed-and-cpi-12-.html",
+   "saat": "04.12.2026 (sayfada saat yok)"
+  },
+  "fed_ocak_2027": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "Sayısal olasılık bulunamadı (CME sayfası Ocak'ın odakta olacağını söylüyor; Kalshi 29.11'de %55 — güncel değil)"
+  },
+  "tcmb_sonraki_ppk": {
+   "deger": {
+    "ppk_tarihi": "2026-12-10 14:00",
+    "politika_faizi_mevcut": 36.0,
+    "anket_01_12": {
+     "katilimci": 17,
+     "sabit": 16,
+     "indirim_100bp": 1
+    },
+    "swap": {
+     "tlref_swap_ortalama": "~%37 (iki toplantı arası)",
+     "vadeli_1ay_tl_swap": 36.67,
+     "spot_tlref": ">%37"
+    }
+   },
+   "kaynak": "https://www.yenisafak.com/merkez-bankasi-faiz-karari-ne-zaman-aralik-2026-ppk-toplantisi-ve-beklentiler-h-4879994",
+   "saat": "04.12.2026 23:21 (+03:00)"
+  },
+  "polymarket_kalshi_resesyon": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "Güncel (Aralık) değer bulunamadı; eldeki Polymarket %14,5 16.09.2026 tarihli, kaydedilmedi"
+  },
+  "polymarket_kalshi_brent_esik": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "Bulunamadı"
+  }
+ },
+ "oynaklik": {
+  "altin_gvz": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "İma edilen oynaklık bulunamadı"
+  },
+  "brent_ovx": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "İma edilen oynaklık bulunamadı"
+  },
+  "bist100_gerceklesen": {
+   "deger": 37.7,
+   "kaynak": "data/quant/gunluk/*.json + 04.12 kapanış (BHT)",
+   "saat": "07.12.2026",
+   "etiket": "gerçekleşen (30 günlük pencere dolmadı; n=11 getiri, karışık kaynak — zayıf)"
+  },
+  "brent_gerceklesen": {
+   "deger": 39.3,
+   "kaynak": "data/quant/gunluk/*.json + 04.12 kapanış (BHT)",
+   "saat": "07.12.2026",
+   "etiket": "gerçekleşen (n=12 getiri, karışık kaynak/saat — zayıf)"
+  },
+  "usdtry_gerceklesen": {
+   "deger": 2.4,
+   "kaynak": "data/quant/gunluk/*.json + 04.12 kapanış (BHT)",
+   "saat": "07.12.2026",
+   "etiket": "gerçekleşen (n=8 getiri, karışık kaynak — zayıf)"
+  },
+  "altin_gerceklesen": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "04.12 ons değeri güvenilir bulunamadığından yenilenmedi (son: %32,7, 04.12 dosyası)"
+  },
+  "vix": {
+   "deger": 18.36,
+   "kaynak": "https://journalarta.com/en/2026/12/03/stock-market-today-dow-rises-as-nasdaq-falls-at-the-close/",
+   "saat": "02.12.2026 16:15 ET"
+  }
+ },
+ "abd_endeksler": {
+  "sp500": {
+   "deger": 7405.98,
+   "kaynak": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-1232026-nid03122026/",
+   "saat": "03.12.2026 kapanış"
+  },
+  "nasdaq": {
+   "deger": 24773.02,
+   "kaynak": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-1232026-nid03122026/",
+   "saat": "03.12.2026 kapanış"
+  },
+  "not": "04.12 kapanışı bulunamadı"
+ },
+ "takvim_7gun": {
+  "saat": "04.12.2026 akşam yayını; 07.12 sabahı derlendi",
+  "kaynak": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp",
+  "olaylar": [
+   {
+    "tarih": "2026-12-08",
+    "olay": "RBA kararı; EIA STEO"
+   },
+   {
+    "tarih": "2026-12-09",
+    "olay": "Fed faiz kararı + SEP, 14:00 EST; beklenti 25bp artırım"
+   },
+   {
+    "tarih": "2026-12-10",
+    "olay": "TCMB PPK 14:00 (politika faizi %36); ABD Kasım TÜFE (beklenti başlık %3,7 y/y, çekirdek %2,9 — Trading Economics)"
+   },
+   {
+    "tarih": "2026-12-11",
+    "olay": "ABD hükümet fonlama son tarihi; IEA OMR"
+   }
+  ],
+  "bulunamayan": "OPEC+ toplantısı bu haftada kaynaklı bulunamadı; TÜİK Aralık TÜFE 05.01.2027"
+ },
+ "diger": {
+  "abd_kasim_istihdam": {
+   "nonfarm": -6000,
+   "beklenti": 86000,
+   "issizlik": 4.0,
+   "onceki_issizlik": 4.1,
+   "kaynak": "https://stockanalysis.com/news/us-jobs-report-november-2026/",
+   "saat": "04.12.2026 08:55 ET (makale)",
+   "not": "Ekim revize +144K"
+  }
+ },
+ "gozlem": "Toplanamayan: TCMB gösterge kur, ons altın (kaynaklar çelişkili), ABD 10y (04.12), TR 2y/10y, ima edilen oynaklık, Fed Ocak olasılığı, resesyon/Brent tahmin piyasaları, 04.12 ABD kapanışları."
+}
