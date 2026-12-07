@@ -1,0 +1,89 @@
+{
+ "date": "7 ARALIK 2026",
+ "tag": "Siber güvenlik",
+ "haber": {
+  "title": "Siber saldırı LG'nin batarya fabrikalarını durdurdu",
+  "text": "Güney Koreli batarya üreticisi LG Energy Solution, 6 Aralık'ta fark ettiği siber saldırının ardından Kore'deki ve yurt dışındaki bütün fabrikalarında üretimi durdurduğunu bildirdi. Yeniden başlama tarihi açıklanmadı. Müşterileri arasında Tesla, General Motors ve Hyundai var.",
+  "kaynak": "REUTERS · SEUL EKONOMİ · SEGYE · JOONGANG"
+ },
+ "neden": {
+  "text": "Şirket saldırıyı fark edince ağlarını kendisi kapattı. Fabrikalar bu ağlara bağlı olduğu için üretim de durdu.",
+  "taraflar": [
+   [
+    "LG Energy",
+    "Önleyici olarak kapattığını, güvenlik denetimi biten tesisin sırayla açılacağını söylüyor. Durumu yetkililere bildirdi."
+   ],
+   [
+    "Saldırgan",
+    "Kim olduğu bilinmiyor. Kore basını fidye yazılımından şüpheleniyor; şirket saldırının türünü açıklamadı."
+   ],
+   [
+    "Büyüklük",
+    "Bildirime göre duran üretim, geçen yılki gelirin yüzde 32,4'üne denk. Bu bir zarar rakamı değil."
+   ]
+  ]
+ },
+ "senaryolar": {
+  "baslik": "31 Aralık'a kadar üç yol",
+  "dallar": [
+   {
+    "ad": "Hepsi açılır, şirket duyurur",
+    "p": 60,
+    "kosul": "Saldırı ofis ağlarında kalmış, üretim sistemleri temiz çıkar.",
+    "olursa": "Otomobil üreticileri stokla idare eder; etki birkaç haftalık gecikmeyle sınırlı kalır.",
+    "emsal": "2022: Toyota, tedarikçisine saldırıdan sonra 14 fabrikasını bir gün kapattı.",
+    "iz": "İlk tesisin açılış duyurusu."
+   },
+   {
+    "ad": "Çoğu açılır ya da duyuru eksik kalır",
+    "p": 28,
+    "kosul": "Denetim bazı ülkelerde uzar ya da duyuru bütün tesisleri kapsamaz.",
+    "olursa": "Bazı elektrikli araç modellerinde teslimat uzar.",
+    "emsal": "2019: Norsk Hydro'da bir birim 24 gün sonra yüzde 85–90'daydı.",
+    "iz": "Şirketin tesis tesis verdiği takvim."
+   },
+   {
+    "ad": "Çoğu Ocak'ta da kapalı",
+    "p": 12,
+    "kosul": "Üretim sistemlerinin de şifrelendiği anlaşılır.",
+    "olursa": "Otomobil fabrikaları hücre bulmakta zorlanır, bazı hatlar yavaşlar.",
+    "emsal": "2025: Jaguar Land Rover'ın son fabrikası yaklaşık altı haftada açıldı.",
+    "iz": "Otomobil üreticilerinin vardiya kararları."
+   }
+  ]
+ },
+ "uzman": {
+  "baslik": "Bu tabloyu iki uzman nasıl okur?",
+  "mercekler": [
+   {
+    "kim": "Siber güvenlik uzmanı",
+    "bakar": "Saldırının ofis ağında mı kaldığına, makinelere mi ulaştığına.",
+    "bekler": "Erken kapatma iyi işarettir: yedekler sağlamsa tesisler sırayla döner. Giriş yolu bulunmadan açmak ikinci saldırı riski taşır.",
+    "izler": "Şirketin saldırı türü açıklaması ve ilk açılan tesis."
+   },
+   {
+    "kim": "Tedarik zinciri ekonomisti",
+    "bakar": "Otomobil üreticilerinin elinde kaç günlük batarya olduğuna.",
+    "bekler": "Birkaç gün stokla kapanır; haftalar sürerse hatlar yavaşlar. Halk bunu fiyattan önce araç teslim tarihinde görür.",
+    "izler": "Aralık sonuna kadar üretici duyuruları."
+   }
+  ],
+  "ayrisma": "Biri saldırının derinliğine, öteki stokların süresine bakar. Sonucu, duruşun stoklardan uzun sürüp sürmeyeceği belirler."
+ },
+ "olasilik": {
+  "q": "LG Energy Solution, durdurduğu bütün fabrikalarda üretimin yeniden başladığını 31 Aralık 2026'ya kadar açıklar mı?",
+  "motor": 50,
+  "ayar": 10,
+  "ayar_neden": "Motor %50: benzer altı olayın küçük örneği. Claude +10: şirket ağlarını erken ve kendisi kapattı; buna karşı 'bütün fabrikalar' koşulu sıkı.",
+  "p": 60,
+  "frekans": "Benzer 6 olayın 2'sinde üretim 25 gün içinde döndü, 1'inde dönmedi; 3'ünde tarih net değil.",
+  "aralik": "%52 · %60 · %64"
+ },
+ "karne": {
+  "konu": "Siber saldırı sorularımızdan henüz kapanan yok; bu konuda karnemiz yok.",
+  "genel": "Toplam 10 kapanış; az örnek. 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "Peki Biz? Türkiye'de bir market zinciri, hastane ya da enerji şirketinin 31 Mart 2027'ye kadar siber saldırı yüzünden hizmetinin aksadığını açıklamasına %40 · 100'de 40 diyoruz (değişmedi).",
+  "eylem": "Elektrikli araç bekleyenler bayiden güncel teslim tarihini yazılı isteyebilir. Küçük işletmeler bu hafta bir yedeği ağdan ayrı tutup geri yüklemeyi deneyebilir."
+ },
+ "question": "İş yerinizde bilgisayarlar bir hafta kapansa iş yürür mü?"
+}

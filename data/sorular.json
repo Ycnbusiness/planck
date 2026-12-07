@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "sorular": [
   {
    "id": "risk-catisma",
@@ -1959,6 +1959,18 @@
      "p": 31,
      "motor": 20,
      "neden": "04.12 sabah: Huang Senato'da kaçakçılığı kabul etti; H200 izinlerine yönelik iki partili baskı arttı, ancak yönetim izinleri savunuyor. LR 1,1. Kaynak: AP (BNN Bloomberg), Al Jazeera."
+    },
+    {
+     "t": "2026-12-07",
+     "p": 36,
+     "motor": 20,
+     "neden": "07.12: Nvidia resmî bildirimde Tayvan sevkiyatlarını ABD kurallarına uygunluk için incelediğini açıkladı (Bloomberg, Taipei Times). LR 1,25."
+    },
+    {
+     "t": "2026-12-07",
+     "p": 31,
+     "motor": 20,
+     "neden": "DÜZELTME (editör 07.12): Nvidia bildirimi H200 ya da Çin'i anmıyor; %36 Motor'a göre ±15 sınırını aşıyor. Aynı gün, yayından önce geri alındı."
     }
    ],
    "bagli": "risk-abd-cin-teknoloji"
@@ -3784,6 +3796,75 @@
    ],
    "bagli": [
     "risk-catisma"
+   ]
+  },
+  {
+   "id": "pk-2026-12-07-lges-uretim",
+   "kanal": "news",
+   "tur": "olay",
+   "q": "LG Energy Solution, durdurduğu bütün fabrikalarda üretimin yeniden başladığını 31 Aralık 2026'ya kadar açıklar mı?",
+   "acilis": "2026-12-07",
+   "deadline": "2026-12-31",
+   "kriter": "LG Energy Solution, 7–31 Aralık 2026 arasında DART bildirimi ya da resmî şirket açıklamasıyla, 6–7 Aralık'ta durdurulan yurt içi ve yurt dışı fabrikalarının tamamında üretimin yeniden başladığını duyurursa EVET. Tam kapasite şart değildir. Yalnız bazı tesisler için yapılan ya da 'büyük ölçüde normale döndü' diyen açıklama yetmez.",
+   "kaynak_cozum": "DART (Kore FSS) bildirimi ya da şirket açıklaması; Reuters/Yonhap",
+   "taban": "Üretimi siber olayla duran 6 büyük üretici (Toyota/Kojima 2022, Honda 2020, Norsk Hydro 2019, Nucor 2025, Asahi 2025, JLR 2025): 25 gün içinde tam dönüş 2'sinde belirgin (Toyota, Honda), 1'inde kesin hayır (JLR ≈6 hafta), 3'ünde belirsiz (Hydro ve Nucor sayılırsa 4/6). Küçük, elle seçilmiş örnek. Motor %50 (2/6 ile 4/6 ortası).",
+   "mercekler": [
+    "Siber güvenlik: erken ve önleyici kapatma hızlı dönüşe işaret; giriş yolu bilinmiyor — iki yönlü",
+    "Üretim mühendisliği: kademeli açılış ve 'bütün tesisler' koşulu — aşağı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: fabrikalar çalışmaya başlar ama şirket tamamını kapsayan bir açıklama yapmaz ya da bir yurt dışı tesis Ocak'a sarkar.",
+   "motor": 50,
+   "p": 60,
+   "ilk_p": 60,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-12-07",
+     "p": 60,
+     "motor": 50,
+     "neden": "açılış; üç bağımsız geçiş: dış 60 · iç 64 · karşı 52 → medyan 60. Güç Okuma (iç geçiş): karar şirket yönetiminde, engel güvenlik incelemesi ve bağlantıyı yeniden açmada temkinli müşteriler; en çok kaybeden LGES, dönüş yönünde."
+    }
+   ],
+   "bagli": [
+    "risk-siber"
+   ]
+  },
+  {
+   "id": "pk-2026-12-07-knesset-guvenoyu",
+   "kanal": "news",
+   "tur": "surec",
+   "q": "İsrail parlamentosu Knesset, yeni hükümete 14 Aralık 2026'ya kadar güvenoyu verir mi?",
+   "acilis": "2026-12-07",
+   "deadline": "2026-12-14",
+   "kriter": "Knesset genel kurulu 7–14 Aralık 2026 arasında yeni bir hükümete güvenoyu verirse EVET; oylama yapılmaz ya da reddedilirse HAYIR.",
+   "kaynak_cozum": "Knesset resmî sitesi; Reuters/AP",
+   "taban": "Referans sınıfı: İsrail'de cumhurbaşkanına bildirilen hükümetler güvenoyunu neredeyse her zaman aldı (2015, 2020, 2021, 2022). Motor %85.",
+   "mercekler": [
+    "Siyaset bilimi: bildirim genellikle oy sayımından sonra yapılır — yukarı",
+    "Parlamento aritmetiği: 46–47 kesin oy, dış destek ya da çekimserlik gerekiyor — aşağı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: dışarıdan destek veren bir grubun oylamada geri çekilmesi.",
+   "motor": 85,
+   "p": 82,
+   "ilk_p": 78,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-12-07",
+     "p": 78,
+     "motor": 85,
+     "neden": "açılış; Güç Okuma: karar Knesset'te, engel 61'in altındaki çekirdek sayı; basit çoğunluk yeterli. Denge olumlu."
+    },
+    {
+     "t": "2026-12-07",
+     "p": 82,
+     "motor": 85,
+     "neden": "Güç Okuma (ayrı çalıştırma, yayın öncesi, aynı gün): denge olumlu, 86 dedi; açılış 78 ile ortası 82 (LR≈1,25). Takvim 14 Aralık'ı aşabilir."
+    }
    ]
   }
  ]

@@ -1,0 +1,164 @@
+{
+ "date": "2026-12-07",
+ "scan_window": "06.12 akşam → 07.12 07:00 TSİ",
+ "yontem": "Yöntem v2.2; eski formül onem_eski alanında",
+ "hakem": {
+  "vadesi_gelen": [],
+  "not": "kapanış yok"
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 2,
+  "yesil": 2,
+  "not": "2031 endeksi değişmedi. Kullanılmadı: Riyad kulesi (06.12 Dosya'da işlendi), motorin 5,72 TL indirim beklentisi (resmî/ikinci bağımsız kaynak yok; izlemede), Umman Körfezi tanker ve Brent ≈91,6 $ yatay (sayı oynatmadı), Yunan vergi sitesi (tek kaynak okundu), Hasan infazı, Pakistan maden ve Nijerya saldırıları (kırmızı çizgi/şiddet), Schumer (açık uç düşük)."
+ },
+ "events": [
+  {
+   "id": "lg-batarya-siber",
+   "class": "SARI",
+   "risk": "siber",
+   "delta": 0,
+   "from": 48,
+   "to": 48,
+   "sorular": {
+    "pk-2026-12-07-lges-uretim": [
+     null,
+     60
+    ],
+    "pb-2026-W46-1": [
+     40,
+     40
+    ]
+   },
+   "lr": "yeni soru (taban 50 → 60)",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 6
+   },
+   "S": 0.69,
+   "K": 2,
+   "onem": 1.38,
+   "turkiye_bagi": 1,
+   "onem_eski": "|10 (taban 50 → 60)| × TR 1 × etki 2 = 20 (≥12 → Olay ve Cevap)",
+   "uc_hesap": [
+    60,
+    64,
+    52
+   ],
+   "event": "LG Energy Solution 6 Aralık'taki siber saldırıdan sonra yurt içi ve dışındaki bütün fabrikalarında üretimi durdurdu (7.12 DART bildirimi). Açılış tarihi yok.",
+   "rationale": "S×K 1,38 eşiğin az altında; günlük taban (v2.2 §6) ve haber puanı 6 ile ana akış. İsrail de 6 puan; siyasetçi görevi çizgisine yakınlığı nedeniyle Story. İsrail ile eşitlikte okura değen (iş yeri, araç teslimi) konu seçildi.",
+   "sources": [
+    "https://kfgo.com/2026/12/06/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack/",
+    "https://en.sedaily.com/business/2026/12/07/lg-energy-solution-halts-global-production-after-cyberattack",
+    "https://www.segye.com/newsView/20261207505778",
+    "https://www.koreajoongangdaily.com/business/lg-energy-solution-halts-all-production-after-cyberattack/13009305"
+   ],
+   "hikaye": "siber-saldirilar",
+   "yonlendirme": "Reel 11:00 + carousel 12:00",
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması)"
+  },
+  {
+   "id": "on-abdcin-h200-iptal",
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "sorular": {
+    "on-abdcin-h200-iptal": [
+     31,
+     31
+    ]
+   },
+   "lr": "<1,2; editör 36'yı geri aldı",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "onem_eski": "Δ 0 → 0",
+   "turkiye_bagi": 0,
+   "event": "Nvidia, Tayvan'daki bazı çip sevkiyatlarının ABD ihracat kurallarına uyup uymadığını incelediğini bildirdi. Tayvan borsası 7 Aralık'ta gün içinde yüzde 5'e kadar geriledi.",
+   "rationale": "Yapay zekâ çiplerinin çoğu Tayvan'da üretiliyor. Denetim sıkılaşırsa sunucu teslimatları dünyanın her yerinde uzayabilir. İzlenecek: ABD Ticaret Bakanlığı duyuruları.",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html",
+    "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960",
+    "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
+   ],
+   "hikaye": "nvidia-huang",
+   "yonlendirme": "Günün Dosyası",
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması)"
+  },
+  {
+   "id": "pk-2026-12-07-knesset-guvenoyu",
+   "class": "SARI",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-07-knesset-guvenoyu": [
+     null,
+     82
+    ]
+   },
+   "lr": "yeni soru (taban 85 → 82)",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 6
+   },
+   "S": 0.69,
+   "K": 2,
+   "onem": 1.38,
+   "onem_eski": "Güç Okuma sonrası |3|×TR 1×2 = 6 → Story",
+   "turkiye_bagi": 1,
+   "event": "Muhalefet lideri Gadi Eisenkot 6 Aralık'ta hükümeti kurduğunu bildirdi. Kesin desteği 120 sandalyenin 46–47'si; geçmek için dışarıdan destek ya da çekimser oy gerekiyor.",
+   "rationale": "Gazze'ye girecek uluslararası güç için İsrail'in onayı gerekiyor. Bu gücün 28 Şubat 2027'ye kadar konuşlanmasına %48 · 100'de 48 diyoruz. İzlenecek: Knesset oylaması; 100'de 18 durumda güvenoyu çıkmaz.",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next",
+    "https://en.sedaily.com/world/2026/12/07/israels-eisenkot-moves-to-form-minority-government-pushing",
+    "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change"
+   ],
+   "hikaye": "israil-siyaset",
+   "yonlendirme": "Günün Dosyası + Story 15:00",
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması)"
+  },
+  {
+   "id": "pk-2026-11-18-abd-iran-ateskes",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-11-18-abd-iran-ateskes": [
+     10,
+     10
+    ]
+   },
+   "lr": "<1,2; sayı oynamadı",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "onem_eski": "Δ 0 → 0",
+   "turkiye_bagi": 1,
+   "event": "ABD ordusunun ilk değerlendirmesi: Hürmüz yakınındaki F-16'yı başka bir ABD uçağı yanlış hedeflemeyle vurdu; soruşturma sürüyor.",
+   "rationale": "İlk saatlerin haberi değişebiliyor; bu yüzden tek kaynaklı iddiayla sayı oynatmıyoruz. 100'de 90 durumda ateşkes ilan edilmez.",
+   "sources": [
+    "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/",
+    "https://www.usnews.com/news/world/articles/2026-12-06/another-american-aircraft-brought-down-us-f-16-jet-near-strait-of-hormuz-us-military-says"
+   ],
+   "hikaye": "abd-iran-savasi",
+   "yonlendirme": "Günün Dosyası",
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması)"
+  }
+ ]
+}

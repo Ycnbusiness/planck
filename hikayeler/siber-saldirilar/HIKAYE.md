@@ -28,6 +28,7 @@ Kasım'da Batı'da kamu ve ticari altyapıya peş peşe siber olaylar yaşandı:
 | 2026-12-02/03 | Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle | Ortak açıklamayla kurumları PQC'ye geçişi hızlandırmaya çağırdı; bulgunun ayrıntısı verilmedi | + | orta | orta | Reuters, Al Jazeera |
 | 04.12 | Kripto piyasası | Bitcoin gün içinde ≈%14 düştü, piyasa değeri 2 trilyon $ altına indi; Coinbase geçişi acil öncelik ilan etti | baskı ↑ (geçiş talebi) | bedelli (piyasa kaybı) | orta | Reuters, TokenPost |
 | 2026-12-05 | Piyasa / NYT | Bitcoin 50 bin dolar altı; NYT: Çin bağlantılı grup YZ ile ABD kurumlarına sızdı | ↑ | orta | orta | AA, CoinDesk, Reuters (US News) |
+| 2026-12-07 | LG Energy Solution | Siber saldırı sonrası bütün fabrikalarını durdurdu; açılış tarihi yok | ↑ | bedelli (üretim kaybı) | yüksek | Reuters/KFGO, Sedaily |
 
 ## Denge
 Atıf yönüne hafif eğilim: olay sıklığı artıyor ve gemi hack soruşturması İran'ı adıyla gündeme getirdi; ama resmî atıf süreçleri haftalar-aylar sürüyor ve son üç olayın hiçbirinde atıf yok.
