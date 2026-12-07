@@ -1,11 +1,14 @@
 {
- "guncelleme": "2026-12-07T14:47+00:00",
+ "guncelleme": "2026-12-07T15:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2238,
+ "kume_sayisi": 2236,
  "hatali_akislar": {
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News TR": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 286,
+ "iki_kaynakli": 289,
  "kumeler": [
   {
    "baslik": "Andy Burnham tells Swiss president  our new trade agreement is historic",
@@ -578,6 +581,66 @@
    ]
   },
   {
+   "baslik": "Is Netanyahu's reign over? Israel’s Eisenkot announces new government formed for parliament approval",
+   "kaynak_sayisi": 6,
+   "kaynaklar": [
+    "AP News",
+    "Al Jazeera",
+    "Anadolu (EN)",
+    "The Times of Israel",
+    "kcentv.com",
+    "kgw.com"
+   ],
+   "ilk": "2026-12-06T21:30+00:00",
+   "son": "2026-12-07T12:30+00:00",
+   "hikaye": [],
+   "puan": 13,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Israel’s Eisenkot says he has formed a new government for parliament approval",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
+     "zaman": "2026-12-06T21:30+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "EXPLAINER - Israel’s Eisenkot says he has formed a government. What happens next?",
+     "link": "https://www.aa.com.tr/en/middle-east/explainer-israel-s-eisenkot-says-he-has-formed-a-government-what-happens-next/4149965",
+     "zaman": "2026-12-06T23:15+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Context as Eisenkot says he has formed a new government in Israel",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
+     "zaman": "2026-12-07T01:45+00:00"
+    },
+    {
+     "kaynak": "kcentv.com",
+     "baslik": "I succeeded  | Israel Eisenkot says he has formed a new government for parliament approval",
+     "link": "https://www.kcentv.com/article/news/nation-world/israel-government-parliament-knesset-gadi-eisenkot-benjamin-netanyahu/507-c46677ea-e471-4a9e-b1ea-c5cfe4095b77",
+     "zaman": "2026-12-07T11:45+00:00"
+    },
+    {
+     "kaynak": "kgw.com",
+     "baslik": "I succeeded  | Israel Eisenkot says he has formed a new government for parliament approval",
+     "link": "https://www.kgw.com/article/news/nation-world/israel-government-parliament-knesset-gadi-eisenkot-benjamin-netanyahu/507-c46677ea-e471-4a9e-b1ea-c5cfe4095b77",
+     "zaman": "2026-12-07T11:45+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Eisenkot announced he formed a government. What happens now?",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONnF3X1NFVnJWaGMteUhvRmVMalhVaVkwdW41UXBOV0lYdlRPNlJYQy03LXdKUXRpNmprcVVkRU5iTmdFREkxTURGYVgxck5JQ3E3VDAtM3RXSHdGYkJfdlU5dTNrUmdQb2M2R3ZBQ3JNQWgxX2FDTlhGNG54a0xCT1M4QklrMllBd2VORWZjYzNvS1XSAZgBQVVfeXFMUDljOUJpcTdHaDduV2JNZzgzbzF5SnV4NWV1T0IzWWluUF9La2lQZVJBOC1zSFNEVVRwOEhKVjBvNWlQeDNJTzRPOWNqclA3Q2V6VTFqQkVPMDFzUi1lbDBjNGVENlpwQ3gwRkZzY1BMMlFSTFp5czZ0YmJOY0w0V0dLbzFvbjNfYXZKcXhVV2xxYmthVUNsaE4?oc=5",
+     "zaman": "2026-12-07T12:01+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Is Netanyahu's reign over? Israel’s Eisenkot announces new government formed for parliament approval",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQjlxTVVSNjgyclNNblBiZlpPZHlsb0NpUm1mQkdTdFFvcXYtLWRtOWMwTk90REpEX05wT3hNdVM1dEpzT2ZPNXI4RjJGMmdSNl9UdFhWdnhzVWhkZ0VWODFtQUNBMVlQcGpmMVJYSDFtZ2ZnakRfMm1XRU9EdWxFT0k4VG0tM2xtVDJOdHZrRVdmNWxUbjNOUWdvblpPLUR5aWJLT044Y1h0UkpnT3hSNVNtRDhpaDd0NDl0Z19qdWJsRVFxXzBJVFV3OHlGWExMV2pWYzRYWVRYRmFjbEV4OG5fcnk0cHk3MWVV?oc=5",
+     "zaman": "2026-12-07T12:30+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Blue Origin first fundraising tops $US10 billion",
    "kaynak_sayisi": 6,
    "kaynaklar": [
@@ -827,65 +890,6 @@
      "baslik": "Accenture Dismisses Americas CEO John Walsh Over Employee Relationship",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDM2b3U2ZFVsNjFnakZ4d19aSi1POG04bGd0VDE0dS01OWZWNjNWakFIOEdOMmxabEoxVDNXUnVEenBqT212aUplSDNkeDJESjh0Zy1Ba0wzaDE3SDF3U1gxRWZ4d3piOC1FSW5ZRDZBanRQUmdBazNSS2RaYUNwTEZTTm5Gekp2T3owRkQ1aERPZHFGdWNSN0lBcnAxU3hwMTlpMWY0dFh1WldJ?oc=5",
      "zaman": "2026-12-07T14:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Is Netanyahu's reign over? Israel’s Eisenkot announces new government formed for parliament approval",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "AP News",
-    "Euronews",
-    "Middle East Eye",
-    "kcentv.com",
-    "kgw.com"
-   ],
-   "ilk": "2026-12-06T20:01+00:00",
-   "son": "2026-12-07T12:30+00:00",
-   "hikaye": [],
-   "puan": 11,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Israeli opposition leader Gadi Eisenkot says he has formed a minority government",
-     "link": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
-     "zaman": "2026-12-06T20:01+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Israeli opposition leader Gadi Eisenkot says he has formed a new government for parliament approval",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
-     "zaman": "2026-12-06T20:01+00:00"
-    },
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Israeli opposition leader Eisenkot announces new government",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNblEwUWRuSU9Md0NqY2lxdjR3R0x0WGg5Ym9xcVVwaTExRVhQMnRhQ1VCOEZzYkR0cmE5ZW1JSm5BTUpEVDJ6S0lNZS1iYlhSajR5UE9QQ0M5c3JENV81N19MT3k3NGJGMm1NMkNxLU52aFVDZ0N2R0xfcEl1RktYc1hXOURWVW5XajJkQnVkcml0T25fSFdSWjJ3?oc=5",
-     "zaman": "2026-12-06T20:30+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Israel’s Eisenkot says he has formed a new government for parliament approval",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
-     "zaman": "2026-12-06T21:30+00:00"
-    },
-    {
-     "kaynak": "kcentv.com",
-     "baslik": "I succeeded  | Israel Eisenkot says he has formed a new government for parliament approval",
-     "link": "https://www.kcentv.com/article/news/nation-world/israel-government-parliament-knesset-gadi-eisenkot-benjamin-netanyahu/507-c46677ea-e471-4a9e-b1ea-c5cfe4095b77",
-     "zaman": "2026-12-07T11:45+00:00"
-    },
-    {
-     "kaynak": "kgw.com",
-     "baslik": "I succeeded  | Israel Eisenkot says he has formed a new government for parliament approval",
-     "link": "https://www.kgw.com/article/news/nation-world/israel-government-parliament-knesset-gadi-eisenkot-benjamin-netanyahu/507-c46677ea-e471-4a9e-b1ea-c5cfe4095b77",
-     "zaman": "2026-12-07T11:45+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Is Netanyahu's reign over? Israel’s Eisenkot announces new government formed for parliament approval",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQjlxTVVSNjgyclNNblBiZlpPZHlsb0NpUm1mQkdTdFFvcXYtLWRtOWMwTk90REpEX05wT3hNdVM1dEpzT2ZPNXI4RjJGMmdSNl9UdFhWdnhzVWhkZ0VWODFtQUNBMVlQcGpmMVJYSDFtZ2ZnakRfMm1XRU9EdWxFT0k4VG0tM2xtVDJOdHZrRVdmNWxUbjNOUWdvblpPLUR5aWJLT044Y1h0UkpnT3hSNVNtRDhpaDd0NDl0Z19qdWJsRVFxXzBJVFV3OHlGWExMV2pWYzRYWVRYRmFjbEV4OG5fcnk0cHk3MWVV?oc=5",
-     "zaman": "2026-12-07T12:30+00:00"
     }
    ]
   },
@@ -1301,52 +1305,6 @@
    ]
   },
   {
-   "baslik": "Israel's Eisenkot announces new government in bid to unseat Netanyahu",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Al Jazeera",
-    "France 24",
-    "Guardian World",
-    "NPR World"
-   ],
-   "ilk": "2026-12-06T20:13+00:00",
-   "son": "2026-12-07T11:45+00:00",
-   "hikaye": [],
-   "puan": 9,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
-     "link": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
-     "zaman": "2026-12-06T20:13+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Eisenkot announces new government in Israel",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
-     "zaman": "2026-12-06T21:15+00:00"
-    },
-    {
-     "kaynak": "NPR World",
-     "baslik": "Israel's Gadi Eisenkot announces formation of government",
-     "link": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
-     "zaman": "2026-12-06T23:01+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
-     "link": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
-     "zaman": "2026-12-06T23:04+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "Israel's Eisenkot announces new government in bid to unseat Netanyahu",
-     "link": "https://www.france24.com/en/video/20261207-israel-s-eisenkot-announces-new-government-in-bid-to-unseat-netanyahu",
-     "zaman": "2026-12-07T11:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "AA reveals busiest day for Christmas travel on united kingdom roads",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -1500,11 +1458,11 @@
    "baslik": "US Fighter Jet Likely Downed by Friendly Fire Near Strait of Hormuz",
    "kaynak_sayisi": 3,
    "kaynaklar": [
-    "BBC World",
+    "Guardian World",
     "newsradio1029.com",
     "wmal.com"
    ],
-   "ilk": "2026-12-06T20:01+00:00",
+   "ilk": "2026-12-07T11:19+00:00",
    "son": "2026-12-07T11:45+00:00",
    "hikaye": [
     "abd-iran-savasi"
@@ -1512,10 +1470,10 @@
    "puan": 8.5,
    "linkler": [
     {
-     "kaynak": "BBC World",
-     "baslik": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-     "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-06T20:01+00:00"
+     "kaynak": "Guardian World",
+     "baslik": "Pentagon to drop the term ‘friendly fire’ after ‘incorrect targeting’ of US fighter jet near strait of Hormuz – US politics live",
+     "link": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+     "zaman": "2026-12-07T11:19+00:00"
     },
     {
      "kaynak": "wmal.com",
@@ -1686,55 +1644,6 @@
    ]
   },
   {
-   "baslik": "Crypto: Trending News, Latest Updates, Analysis",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-06T20:01+00:00",
-   "son": "2026-12-07T09:45+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi",
-    "kripto"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "College football | Latest News & Updates",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5",
-     "zaman": "2026-12-06T20:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Nvidia: Trending News, Latest Updates, Analysis",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XcXIzdWF0MkNDWklDMGp6MnFHZDR5UXlMNHlBaVlmdUhsbHBfTDlYd2l2QU1VN2dUVnV4TVBCU2lHMFZXUDdaZm1lOA?oc=5",
-     "zaman": "2026-12-07T03:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Data Center Backlash: Trending News, Latest Updates, Analysis",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxX1llUFZiNFRDOWZybDAtb0xucmNDakxtX2M5akFDVHpmWkpFZG1nUm82bmZrNzA2ZDNDZkE1bGVPN2NzZ01lT3VDNTEwZlFPTW5xOGZsODM1SzZyelE?oc=5",
-     "zaman": "2026-12-07T06:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Nvidia: Trending News, Latest Updates, Analysis",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XcXIzdWF0MkNDWklDMGp6MnFHZDR5UXlMNHlBaVlmdUhsbHBfTDlYd2l2QU1VN2dUVnV4TVBCU2lHMFZXUDdaZm1lOA?oc=5",
-     "zaman": "2026-12-07T08:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Crypto: Trending News, Latest Updates, Analysis",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jbkdhekkxVTZaak5pRjJaUzZSWkg3eEtxXy1zRDBJdHVnOGtrSUpzWFd2ZmgwWWN6NzAyNXdOU2FRX2Fkb3BwWl9sYw?oc=5",
-     "zaman": "2026-12-07T09:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Adnoc’s XRG, MidOcean Hold Talks on Approach for Santos",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1842,6 +1751,39 @@
      "baslik": "Centcom says tanker 'violating' naval blockade disabled in Gulf of Oman",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMmd5Q3JGVTY1WWFZbl9nM1I5bDBCMEN2Q0JLN1I3UTM3cTBZRzRwOEl5UkQwWHBreWdLSXc5bVhaZVlBS3FyTTlOcU1VSThlc0xtd2cxRk5VNE5XQnp2OEdoU0xIUWwtc1dBYzFTSmUtTEFldi1JYVpLTWM1QlF3M2tVUzN4dmtXTFp0UVBRTXM3anVpYlZGNXQ1LWdwZ09hZDJOa0hNN3pqczN5YU8tamNKOWhUQjE0X0lpTDA5UUpKZEd3?oc=5",
      "zaman": "2026-12-07T01:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Stock Market Today: Tesla Shares Slide After SpaceX Merger Talks End — Live Updates",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Bloomberg.com",
+    "WSJ",
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-07T12:30+00:00",
+   "son": "2026-12-07T15:01+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Here's What Tesla Shares Could Be Worth After a SpaceX Merger",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOXRPT3Z1RGN3bW1CVjBWX3UzQ0pJZWcwdlJUQTJkOTlVQ2pLUnRrSy1NRXZxUEtFczU5Y3VJcnBEQWpvRGx3R2pYLWstU1F5Zlg1YnoxS0w5em93dWlnT1ZlTG52RGhSREhqVDNJdEp0RUd0OHNXcGVyU1hpekNyYjJfeEtyN2pLcG5Vb3pjb3FqVmNwazVGSjI4RQ?oc=5",
+     "zaman": "2026-12-07T12:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "What’s Next for Tesla, SpaceX as Merger Talks End?",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTm14TERTSmkxM0lyMHdkR0xDSXRKc0t0N2pMbnpQZlJySWtELUNMWU9XRXhBdVQ1SUEzUkdJVGhKb0dWYk94eHRWLVVRZS1OR1Z1cFMtZnNsTlJGaXFxNUlTWnpRTzdfWm1FSVBfQ29tTHpFa3Bna05laWtzcWxMLTZ0ejlTN0RCa2lTSWxtS0VFcU52cmd6MmpHc21hZnpVdkxKTFB1MG5UVHNOdm4yeVdmaXFIbGRjamV6QlkzeHg?oc=5",
+     "zaman": "2026-12-07T14:30+00:00"
+    },
+    {
+     "kaynak": "WSJ",
+     "baslik": "Stock Market Today: Tesla Shares Slide After SpaceX Merger Talks End — Live Updates",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSlZvQnkta2NVaUs4NWg2cGRfUVFmS2ZteXI5bUxfTTJVLVFfeURlcmZENWJDaDRXbUtqMGxPMmR1V3BaRUs5OHhldHdoN2plT2VRWDJ5VjBpREoxSjhjSFlwUkRIV0RCQ1U4MFl4R2VMeVkza2llbzhuQnAwdU5ETnF6dXJGT0U?oc=5",
+     "zaman": "2026-12-07T15:01+00:00"
     }
    ]
   },
@@ -2179,39 +2121,6 @@
    ]
   },
   {
-   "baslik": "Eisenkot announced he formed a government. What happens now?",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-06T23:15+00:00",
-   "son": "2026-12-07T12:01+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "EXPLAINER - Israel’s Eisenkot says he has formed a government. What happens next?",
-     "link": "https://www.aa.com.tr/en/middle-east/explainer-israel-s-eisenkot-says-he-has-formed-a-government-what-happens-next/4149965",
-     "zaman": "2026-12-06T23:15+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Context as Eisenkot says he has formed a new government in Israel",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
-     "zaman": "2026-12-07T01:45+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Eisenkot announced he formed a government. What happens now?",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONnF3X1NFVnJWaGMteUhvRmVMalhVaVkwdW41UXBOV0lYdlRPNlJYQy03LXdKUXRpNmprcVVkRU5iTmdFREkxTURGYVgxck5JQ3E3VDAtM3RXSHdGYkJfdlU5dTNrUmdQb2M2R3ZBQ3JNQWgxX2FDTlhGNG54a0xCT1M4QklrMllBd2VORWZjYzNvS1XSAZgBQVVfeXFMUDljOUJpcTdHaDduV2JNZzgzbzF5SnV4NWV1T0IzWWluUF9La2lQZVJBOC1zSFNEVVRwOEhKVjBvNWlQeDNJTzRPOWNqclA3Q2V6VTFqQkVPMDFzUi1lbDBjNGVENlpwQ3gwRkZzY1BMMlFSTFp5czZ0YmJOY0w0V0dLbzFvbjNfYXZKcXhVV2xxYmthVUNsaE4?oc=5",
-     "zaman": "2026-12-07T12:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "UAE instructed Colombian mercenaries and RSF fighters in Sudan, says Human Rights Watch",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2280,6 +2189,39 @@
      "baslik": "One of last surviving second world war Navajo code talkers dies aged (about) 101",
      "link": "https://www.theguardian.com/world/2026/dec/07/thomas-begay-second-world-war-navajo-code-talkers-dies",
      "zaman": "2026-12-07T11:47+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Israel's Eisenkot announces new government in bid to unseat Netanyahu",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "France 24",
+    "Guardian World",
+    "NPR World"
+   ],
+   "ilk": "2026-12-06T23:01+00:00",
+   "son": "2026-12-07T11:45+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "NPR World",
+     "baslik": "Israel's Gadi Eisenkot announces formation of government",
+     "link": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+     "zaman": "2026-12-06T23:01+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
+     "link": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+     "zaman": "2026-12-06T23:04+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "Israel's Eisenkot announces new government in bid to unseat Netanyahu",
+     "link": "https://www.france24.com/en/video/20261207-israel-s-eisenkot-announces-new-government-in-bid-to-unseat-netanyahu",
+     "zaman": "2026-12-07T11:45+00:00"
     }
    ]
   },
@@ -2527,6 +2469,102 @@
    ]
   },
   {
+   "baslik": "Tesla and SpaceX End Merger Talks, Nvidia Pressure Mounts, More",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-07T13:15+00:00",
+   "son": "2026-12-07T15:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Tesla-SpaceX End Merger Talks, More Nvidia Pressure, More",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd2xZZ29ZaVpWTE5kWVozaU1qbEljSmd6TDZyd1dfTHRDRHlnMG1jMzdPWVM3OEhkTVVxRTQ2VFhJX3R6WUp2Rk8xRkZrLThiR0tWVUEzOFoyQ3V1ODRoUjBPUGF6OC14dXZWWkZ6THFNNWpETVEtazBUZFQzX01IYnF5UDZ6a0pha1dBb3R3NHZoek1MRTczV3FZajFXbElkMHJfREh3?oc=5",
+     "zaman": "2026-12-07T13:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Tesla-SpaceX End Merger Talks, More Nvidia Pressure, More",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd2xZZ29ZaVpWTE5kWVozaU1qbEljSmd6TDZyd1dfTHRDRHlnMG1jMzdPWVM3OEhkTVVxRTQ2VFhJX3R6WUp2Rk8xRkZrLThiR0tWVUEzOFoyQ3V1ODRoUjBPUGF6OC14dXZWWkZ6THFNNWpETVEtazBUZFQzX01IYnF5UDZ6a0pha1dBb3R3NHZoek1MRTczV3FZajFXbElkMHJfREh3?oc=5",
+     "zaman": "2026-12-07T13:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Tech Stocks Fall, Tesla-SpaceX Merger Talks End, More",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdTNhTS1CZFVpZ2ppVUNyWlNTdjR2SkE1Sm04VUFmTm5xZzBFTjB3TnlnUnVxTXhlMjNPUy1rTXFuN1NzWTFYOWhsMWo5YjRmLTJxcnpUTm1PdURPQXhrOEhROE1JcWxSbGMwQnhSRjhfV3pmVGxFdlAyVk1LMlEwMTZvMTNrVnA0Q3dDQ0d5VHlqNDhfNXlBRl9wVVEwNE5R?oc=5",
+     "zaman": "2026-12-07T14:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Tesla and SpaceX End Merger Talks, Nvidia Pressure Mounts, More",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaWdWOHFiWHZKTmdhYnlRelg4cFRmRDBxamFzWGp2aGMzZWQzMjdyNWFZTVQ0cGYtWkRuYUx3MmdLX2dMSnBfVlc0b19ZSjl5WTgxZzk1aWR5SU5pYWxST3VJOXIyLW96c0IwMDlVdUdZWElXZ2w2ZkVGNUFkeDZ4VGQxYUZXeTNZaWl5VzlCMzBnOEszbVo4cTVWelNEM0Y3OGhsck1HT1ZRYUdPU3c?oc=5",
+     "zaman": "2026-12-07T15:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "BBC World"
+   ],
+   "ilk": "2026-12-07T14:30+00:00",
+   "son": "2026-12-07T15:01+00:00",
+   "hikaye": [
+    "fransa-siyaset"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Macron unveils 6 disputed stained-glass windows at Notre-Dame",
+     "link": "https://www.aa.com.tr/en/europe/macron-unveils-6-disputed-stained-glass-windows-at-notre-dame/4150646",
+     "zaman": "2026-12-07T14:30+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+     "link": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-07T15:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Saudi-led coalition says Houthi drone headed towards Riyadh intercepted",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Middle East Eye"
+   ],
+   "ilk": "2026-12-07T14:45+00:00",
+   "son": "2026-12-07T15:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Saudi-led coalition says it intercepted Houthi drone headed toward western Saudi Arabia",
+     "link": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-houthi-drone-headed-toward-western-saudi-arabia/4150653",
+     "zaman": "2026-12-07T14:45+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Saudi-led coalition says Houthi drone headed towards Riyadh intercepted",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRmh3T2ZkVWJINElNV1RYN2RzN2tUYzBLSDF0ekFDSmtxWUJaU1I1TE9CZl94RHU2N3V6eFhqbUJocGhXVlhmRzJuNUJUTVdTdXVTWlNGQURJMkFaZFpQTWJRNmZncGpwTWFPdncwdkFpakZuVG9uWFYxT3gxd0Z2TDROQTJvdlZ6SThUUmJhRnY4bV83czZYMXVoc000cjFzWFhtajhsUFJPTzA5UU1iMWdjR1I2XzlUcUpwanQzNWdJMHhGZjNn?oc=5",
+     "zaman": "2026-12-07T15:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Macro Hedge Funds Just Couldn’t Resist the AI Stock Boom",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2551,40 +2589,6 @@
      "baslik": "Macro Hedge Funds Just Couldn’t Resist the AI Stock Boom",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPazloc3VWbnJ6T0ctbVBRRlpjN2lVVjFTbWFaWmdMeGpkV1hDajdZWlNpVWZvcDdadXdXMEQ4NF9KOHhKdXFlYnF0TFVfNFhRYnkxbnZMamNzdFlvcDg0bi1mX0FuaTVRb21Cc1NyNnBEMHQ5YXRYd1JxZ0QwcjJoa1VGYkFJOHktSFIwMDZVZlUyYzFwTmkzZ3NHdUN4emtHa0JvSTMzTEVkOGc0OXhXRjE1WVQxYlpjYzhJ?oc=5",
      "zaman": "2026-12-07T14:47+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Tech Stocks Fall, Tesla-SpaceX Merger Talks End, More",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-07T13:15+00:00",
-   "son": "2026-12-07T14:45+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Tesla-SpaceX End Merger Talks, More Nvidia Pressure, More",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd2xZZ29ZaVpWTE5kWVozaU1qbEljSmd6TDZyd1dfTHRDRHlnMG1jMzdPWVM3OEhkTVVxRTQ2VFhJX3R6WUp2Rk8xRkZrLThiR0tWVUEzOFoyQ3V1ODRoUjBPUGF6OC14dXZWWkZ6THFNNWpETVEtazBUZFQzX01IYnF5UDZ6a0pha1dBb3R3NHZoek1MRTczV3FZajFXbElkMHJfREh3?oc=5",
-     "zaman": "2026-12-07T13:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Tesla-SpaceX End Merger Talks, More Nvidia Pressure, More",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd2xZZ29ZaVpWTE5kWVozaU1qbEljSmd6TDZyd1dfTHRDRHlnMG1jMzdPWVM3OEhkTVVxRTQ2VFhJX3R6WUp2Rk8xRkZrLThiR0tWVUEzOFoyQ3V1ODRoUjBPUGF6OC14dXZWWkZ6THFNNWpETVEtazBUZFQzX01IYnF5UDZ6a0pha1dBb3R3NHZoek1MRTczV3FZajFXbElkMHJfREh3?oc=5",
-     "zaman": "2026-12-07T13:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Tech Stocks Fall, Tesla-SpaceX Merger Talks End, More",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdTNhTS1CZFVpZ2ppVUNyWlNTdjR2SkE1Sm04VUFmTm5xZzBFTjB3TnlnUnVxTXhlMjNPUy1rTXFuN1NzWTFYOWhsMWo5YjRmLTJxcnpUTm1PdURPQXhrOEhROE1JcWxSbGMwQnhSRjhfV3pmVGxFdlAyVk1LMlEwMTZvMTNrVnA0Q3dDQ0d5VHlqNDhfNXlBRl9wVVEwNE5R?oc=5",
-     "zaman": "2026-12-07T14:45+00:00"
     }
    ]
   },
@@ -4274,6 +4278,48 @@
    ]
   },
   {
+   "baslik": "Crypto: Trending News, Latest Updates, Analysis",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-07T03:45+00:00",
+   "son": "2026-12-07T09:45+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi",
+    "kripto"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Nvidia: Trending News, Latest Updates, Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XcXIzdWF0MkNDWklDMGp6MnFHZDR5UXlMNHlBaVlmdUhsbHBfTDlYd2l2QU1VN2dUVnV4TVBCU2lHMFZXUDdaZm1lOA?oc=5",
+     "zaman": "2026-12-07T03:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Data Center Backlash: Trending News, Latest Updates, Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxX1llUFZiNFRDOWZybDAtb0xucmNDakxtX2M5akFDVHpmWkpFZG1nUm82bmZrNzA2ZDNDZkE1bGVPN2NzZ01lT3VDNTEwZlFPTW5xOGZsODM1SzZyelE?oc=5",
+     "zaman": "2026-12-07T06:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Nvidia: Trending News, Latest Updates, Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XcXIzdWF0MkNDWklDMGp6MnFHZDR5UXlMNHlBaVlmdUhsbHBfTDlYd2l2QU1VN2dUVnV4TVBCU2lHMFZXUDdaZm1lOA?oc=5",
+     "zaman": "2026-12-07T08:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Crypto: Trending News, Latest Updates, Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jbkdhekkxVTZaak5pRjJaUzZSWkg3eEtxXy1zRDBJdHVnOGtrSUpzWFd2ZmgwWWN6NzAyNXdOU2FRX2Fkb3BwWl9sYw?oc=5",
+     "zaman": "2026-12-07T09:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Human remains found after shark attack on surfer in Australia",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5185,6 +5231,110 @@
    ]
   },
   {
+   "baslik": "AOC’s Senate Odds Increase as Schumer Exit Remakes NY Politics",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-06T20:45+00:00",
+   "son": "2026-12-07T15:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "AOC’s Senate Odds Increase as Schumer Exit Remakes NY Politics",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNalY1SHBtZnpjMVlyTGREY3FtZzZmNXRQWXYxVEs4TGduT2U1SEhHWTlhdHNFRGpFWUZkQkNfa1hLRDhBM2diX1FoaEJNc2piUFEyeUpfX0JyU29NZjlrMUR2NmJqODJzTTZsRmZhM013ZjRuX0NhMDZEZ205aDA5Y2h0NHQ5dURVamt1TE1aT1ppVjdYeHlfRTlhZ0V5UE8yQUdzOHhfU05Vb2xWU3JEN1dfOA?oc=5",
+     "zaman": "2026-12-06T20:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "AOC’s Senate Odds Increase as Schumer Exit Remakes NY Politics",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNalY1SHBtZnpjMVlyTGREY3FtZzZmNXRQWXYxVEs4TGduT2U1SEhHWTlhdHNFRGpFWUZkQkNfa1hLRDhBM2diX1FoaEJNc2piUFEyeUpfX0JyU29NZjlrMUR2NmJqODJzTTZsRmZhM013ZjRuX0NhMDZEZ205aDA5Y2h0NHQ5dURVamt1TE1aT1ppVjdYeHlfRTlhZ0V5UE8yQUdzOHhfU05Vb2xWU3JEN1dfOA?oc=5",
+     "zaman": "2026-12-07T15:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-06T22:15+00:00",
+   "son": "2026-12-07T15:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CNBC",
+     "baslik": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjNzA5S2J5czFWTFFDY281dVZHZWV1UFdHZzdIb3VleUxLd0ZvYnNkMXFkdkZxaUhoUC1LWDQ2UXFLVG1QX05NNVQ0S2U3OHF4bldCR1Y0eWk0aGdhcERPUUxvM2hEYk15cTBuYkZOOUloUHF3OXZ1SWV6RdIBgAFBVV95cUxPVVlhS1BwV3JjRWlXSHNaai1DdTVKWmZKSWlheTZqWG1FLXQ2ckFlSkNvRWFHRjhSVkJvWHFMRVZ4N2lHc19xdjVEZWJ1NExEQlpLWEdUaDd6UExHVEI5S0ltbVR1UHctMUMxeTZhSGw0VnN3S3R3RERZZ2N4dVZuTQ?oc=5",
+     "zaman": "2026-12-06T22:15+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
+     "link": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html",
+     "zaman": "2026-12-07T15:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-07T07:01+00:00",
+   "son": "2026-12-07T15:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+     "link": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+     "zaman": "2026-12-07T07:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+     "link": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+     "zaman": "2026-12-07T15:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Tesla and SpaceX End Merger Talks After Reaching Impasse",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg.com",
+    "Reuters"
+   ],
+   "ilk": "2026-12-07T14:45+00:00",
+   "son": "2026-12-07T15:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Tesla, SpaceX end merger talks: mapping Musk's vast business empire",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMktteFJWcTgyODRtdHhyRFJaYTFSVWszUVNGNmI0U3BXN1Q0V01ZWWlFRXQ4czZPeVo5Z2EzSWNXTk5OMnplMW9idlVMaEhLdVQyRXpMYUs0ME5vNlk2eC1VYWpUalVkV0tkMEphYU1jN2tVY2lXT0dSWDdOTDhOZ2s5Rkh4cjczRzFqWGNvTUJGT0VHbjVWTEY2NjBzNUF5a2Rsck5NSGkxaVVicW83c1paQnNsMUJvc015ck4zSUdUajFBd3l1X2lB?oc=5",
+     "zaman": "2026-12-07T14:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Tesla and SpaceX End Merger Talks After Reaching Impasse",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlhBMHh5ZXN4aTI5SEZMVTNLTnUtSENJSkVURHJPQmZoaTUySFdoT3BkMjRIWGFaNi1jMDhvNFJMOWk0dWNqdEMwN29UOVQtRmo5b1JOUlRpWWd2UEY4ZndPSFdxcXZ3UDkxd3dYdmFpQ0RQVU04NjFsZE5wcE8yeE9YUFhhcEgxdTF1NDFvMVVuNVd4RDVBN25wX2lMenRodnB4eC1uWUVSWjlQaWJSNF9R?oc=5",
+     "zaman": "2026-12-07T15:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Blue Origin Raises More Than $10 Billion in Series A Funding",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5507,32 +5657,6 @@
    ]
   },
   {
-   "baslik": "What’s Next for Tesla, SpaceX as Merger Talks End?",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "Yahoo Finance"
-   ],
-   "ilk": "2026-12-07T12:30+00:00",
-   "son": "2026-12-07T14:30+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "Here's What Tesla Shares Could Be Worth After a SpaceX Merger",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOXRPT3Z1RGN3bW1CVjBWX3UzQ0pJZWcwdlJUQTJkOTlVQ2pLUnRrSy1NRXZxUEtFczU5Y3VJcnBEQWpvRGx3R2pYLWstU1F5Zlg1YnoxS0w5em93dWlnT1ZlTG52RGhSREhqVDNJdEp0RUd0OHNXcGVyU1hpekNyYjJfeEtyN2pLcG5Vb3pjb3FqVmNwazVGSjI4RQ?oc=5",
-     "zaman": "2026-12-07T12:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "What’s Next for Tesla, SpaceX as Merger Talks End?",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTm14TERTSmkxM0lyMHdkR0xDSXRKc0t0N2pMbnpQZlJySWtELUNMWU9XRXhBdVQ1SUEzUkdJVGhKb0dWYk94eHRWLVVRZS1OR1Z1cFMtZnNsTlJGaXFxNUlTWnpRTzdfWm1FSVBfQ29tTHpFa3Bna05laWtzcWxMLTZ0ejlTN0RCa2lTSWxtS0VFcU52cmd6MmpHc21hZnpVdkxKTFB1MG5UVHNOdm4yeVdmaXFIbGRjamV6QlkzeHg?oc=5",
-     "zaman": "2026-12-07T14:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Uncle Nearest whiskey founder Fawn Weaver held in Irving jail",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5581,32 +5705,6 @@
      "baslik": "Erol Sayan hayatını kaybetti",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ERzZIWTBRcU9UNVhud1ZGVDlMZ1ZiYVluTE5WeF9nRU9tbzZ6TFUwYUZveUVrTFRwQ0hLd3FJdlc2RC0wczdDaTBxT0RubmpvUXg3UWZCUG1JUjhrUjdRMTZUYy1qbHlYZDRzejA4ZHdteVJpeDVjaUNn?oc=5",
      "zaman": "2026-12-07T14:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Eisenkot tells Israeli parliament speaker he has formed a government",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Middle East Eye"
-   ],
-   "ilk": "2026-12-06T20:01+00:00",
-   "son": "2026-12-07T14:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Lapid, Golan welcome Eisenkot’s announcement that he has formed Israeli government",
-     "link": "https://www.aa.com.tr/en/middle-east/lapid-golan-welcome-eisenkot-s-announcement-that-he-has-formed-israeli-government/4149867",
-     "zaman": "2026-12-06T20:01+00:00"
-    },
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Eisenkot tells Israeli parliament speaker he has formed a government",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXZ4ZExVMTdhR3huWTV0c1RmNW50bUZpWExVcGFJdG1IOGxsYlpHSVJTZmhnNnVaVTUtUmV4MUMxR0FWcWFDMXVZQ1ZJU0NIeU1mZ2tsdlI5dlhhZ0JnaDRxakZEZWhQUm9mTzJTVkdwaHpOLUZjazlSNUp2emVKS1VJajNMaF9aNENpQTJMVU1la3g0YmhjOE1xWEZURllvMGwwN1FNVWZCaWtjY0V6SW4xa05CX3I2OWJ3bjVjTTI?oc=5",
-     "zaman": "2026-12-07T14:15+00:00"
     }
    ]
   },
@@ -6535,116 +6633,6 @@
      "baslik": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
      "link": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
      "zaman": "2026-12-07T12:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Abu Dhabi Wants to Become a Magnet for the World’s Capital",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-07T07:15+00:00",
-   "son": "2026-12-07T12:30+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Abu Dhabi Wants to Become a Magnet for the World’s Capital",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMUk5RTRSOWI0SWJKbDE3QWlqbkExUnhMaHlSZ0ZpdE11b2FZWk5BS2t5YWxURE9idE1jMzgyMzJWVkl1QmJVdEFfY0FqemdOSE84dUh0X20yM1dxSUJmY2JSYTJyaE1lOFpyTG5iLWZ3eFNTbmx1cmdUYkZLX24wTUQ3M3V2SVpUU2hwU2hvenFJRkk5U1ZxN3lDM2FTdGp3d0J4elpvM01fOVZ0MVE?oc=5",
-     "zaman": "2026-12-07T07:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Abu Dhabi Wants to Become a Magnet for the World’s Capital",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMUk5RTRSOWI0SWJKbDE3QWlqbkExUnhMaHlSZ0ZpdE11b2FZWk5BS2t5YWxURE9idE1jMzgyMzJWVkl1QmJVdEFfY0FqemdOSE84dUh0X20yM1dxSUJmY2JSYTJyaE1lOFpyTG5iLWZ3eFNTbmx1cmdUYkZLX24wTUQ3M3V2SVpUU2hwU2hvenFJRkk5U1ZxN3lDM2FTdGp3d0J4elpvM01fOVZ0MVE?oc=5",
-     "zaman": "2026-12-07T12:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Asean: What's Next for the Association of Southeast Asian Nations",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-07T10:45+00:00",
-   "son": "2026-12-07T12:30+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Asean: What's Next for the Association of Southeast Asian Nations - Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1xQmZ3ZzJxTkJkbGxrdjYwSWNiaXBhb3VaVUp2cmJqREdOUHZxVmlRQTc5MGdHMXRtSjEtdWtrb2N5Vl96cUE?oc=5",
-     "zaman": "2026-12-07T10:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Asean: What's Next for the Association of Southeast Asian Nations",
-     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1xQmZ3ZzJxTkJkbGxrdjYwSWNiaXBhb3VaVUp2cmJqREdOUHZxVmlRQTc5MGdHMXRtSjEtdWtrb2N5Vl96cUE?oc=5",
-     "zaman": "2026-12-07T12:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-07T12:30+00:00",
-   "son": "2026-12-07T12:30+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
-     "link": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
-     "zaman": "2026-12-07T12:30+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
-     "link": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
-     "zaman": "2026-12-07T12:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ingenia shares tumble as Warburg Pincus scraps $1.5 billion takeover bid",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Reuters"
-   ],
-   "ilk": "2026-12-06T23:30+00:00",
-   "son": "2026-12-07T12:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Warburg Pincus Drops Out of Ingenia Takeover as AVID Bid Remains",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV3RfQ2JKT3VQT2hsVExwODNUbnpzT0M1UGFtdUJEc205anFzbGlWRUs0d2Z3OUhnOThrYVg1aGFISm01cUJpNV9va19WRDdVU3B1RW9jWmdBQXNlUEswZzA3SjhiLXBuWkFUQlhCQmltc3U2cjA2ZjljMzNZLXRzdW0tbEl2cDlkelBjazk4N3lRUjJaSUwwam9GMG9NS1ByWVlvRTRiNXRfR19Oc0gxaHA3LWg0dw?oc=5",
-     "zaman": "2026-12-06T23:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Ingenia Shares Sink as Warburg Pincus Drops Takeover Plan",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV3RfQ2JKT3VQT2hsVExwODNUbnpzT0M1UGFtdUJEc205anFzbGlWRUs0d2Z3OUhnOThrYVg1aGFISm01cUJpNV9va19WRDdVU3B1RW9jWmdBQXNlUEswZzA3SjhiLXBuWkFUQlhCQmltc3U2cjA2ZjljMzNZLXRzdW0tbEl2cDlkelBjazk4N3lRUjJaSUwwam9GMG9NS1ByWVlvRTRiNXRfR19Oc0gxaHA3LWg0dw?oc=5",
-     "zaman": "2026-12-07T01:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Ingenia shares tumble as Warburg Pincus scraps $1.5 billion takeover bid",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTm1mQ2ZqMnJHTlpRSnRzYWJRdUYyUkJIcFZXQWYxTFFIemxwV1lJQzUwOEZEQWpfTjU0eDlNUm9PZ0ZtMXpWYVBaU1dyTDZOaTFZWmpfd1l5ZFVBN3dhdTY3dEZtRlIxcTQxRTV2YmQ2WFJLR1RXZldzZGRuOFE4dVBlR0pMbHpFZGpHRE9MY0YtaGpkd1F0Z0l2M2EzNE5GYmZ5azkwNGtHbzNveXJMcGhLd3laZjU2TXJsQXpvOGo?oc=5",
-     "zaman": "2026-12-07T12:15+00:00"
     }
    ]
   }
