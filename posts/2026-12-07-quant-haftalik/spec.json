@@ -1,0 +1,84 @@
+{
+ "range": "30 KASIM–7 ARALIK 2026",
+ "title": "Faiz İndirimi Olasılığı %62'den %6'ya",
+ "lede": "TCMB Aralık toplantısı için kurum anketi indirimden sabite döndü; motor 70'ten 6'ya indi. Nasdaq sorusu da 8 puan geriledi, diğer altı tahmin yerinde kaldı.",
+ "baseLabel": "30 Kasım 2026 kaydına göre",
+ "order": [
+  [
+   "tcmb-aralik",
+   "tr-tufe-30",
+   "usdtry-60",
+   "fed-artirim"
+  ],
+  [
+   "abd-resesyon",
+   "brent-110",
+   "altin-4500",
+   "nasdaq-25"
+  ]
+ ],
+ "groups": [
+  "Türkiye ve Fed",
+  "Küresel Riskler ve Piyasalar"
+ ],
+ "tableNote": "Δ: 30 Kasım kaydına göre, puan",
+ "changedTitle": "Anket Değişti, İndirim İhtimali Çekildi.",
+ "changed": [
+  {
+   "id": "tcmb-aralik",
+   "text": "Motor %70 → %6 (−64), Claude −8 → 0 (+8). 1 Aralık anketinde 17 kurumdan 16'sı faizin %36'da sabit kalmasını bekliyor, biri 100 baz puan indirim; Kasım TÜFE'si aylık %1,11, yıllık %30,08 geldi. PPK 10 Aralık."
+  },
+  {
+   "id": "nasdaq-25",
+   "text": "Motor %50 → %42 (−8), Claude −5 sabit. Nasdaq 3 Aralık'ta 24.773'te kapandı, zirvenin %75'i olan 20.433 seviyesine uzaklık arttı; VIX 18,36, oynaklık girdisi 24 puanlık tabanda."
+  }
+ ],
+ "note": "Fed, TÜFE, Dolar/TL, Brent, altın ve resesyon soruları değişmedi; son üçünde kaynaklı yeni girdi bulunamadı.",
+ "quiet": [
+  "TÜİK Kasım TÜFE: aylık %1,11, yıllık %30,08. Yıl sonu sorusu %40'ta; Aralık aylık beklentisi bulunamadı, motor yeniden hesaplanmadı.",
+  "CME'de Aralık Fed kararı için artırım %100 (25 bp %94,6, 50 bp %5,4). Fed sorusu %97'de.",
+  "ABD tarım dışı istihdam Kasım'da 6 bin azaldı (beklenti 86 bin); işsizlik %4,0. Resesyon sorusu %33'te kaldı.",
+  "BIST 100, 4 Aralık'ta 10.922,46'dan kapandı; piyasa kuru Dolar/TL 50,9981.",
+  "Ons altın, ABD 10 yıllık ve Brent oynaklığı için kaynaklı değer bulunamadı; üç soru eski girdiyle duruyor."
+ ],
+ "cal": [
+  [
+   "9 Aralık",
+   "Fed FOMC kararı",
+   "14:00 ET, TSİ 22:00; 25 bp artırım tam fiyatlanmış"
+  ],
+  [
+   "10 Aralık",
+   "TCMB PPK kararı",
+   "14:00; faiz %36"
+  ],
+  [
+   "10 Aralık",
+   "ABD Kasım TÜFE",
+   "Tarih tek kaynaklı"
+  ],
+  [
+   "11 Aralık",
+   "ABD hükümet fonlama son tarihi",
+   ""
+  ],
+  [
+   "5 Ocak",
+   "TÜİK Aralık TÜFE",
+   "Yıl sonu enflasyon sorusunun kapanışı"
+  ]
+ ],
+ "calNote": "OPEC+ için kaynaklı tarih bulunamadı",
+ "closingTitle": "Hesap Açık, Karne Yayında.",
+ "closingText": "Bu hafta iki tahmin oynadı, altısı yerinde kaldı. Girdisi yenilenemeyen sorular eski değerinde bırakıldı, rakam uydurulmadı.",
+ "karne": {
+  "title": "Quant Karnesi · Kasım",
+  "lines": [
+   "1 tahmin kapandı: Ekim ABD TÜFE aylık %0,3 veya üzeri mi? Gerçekleşen %0,4, sonuç evet.",
+   "Planck %60 (Motor %57, Claude +3): Brier 0,16. Yalnız motor: 0,1849.",
+   "Bu ay zekâ mı kazandı, hesap mı? Bu tek örnekte Claude ayarı motoru geçti; örnek bir tahminden ibaret, sonuç çıkarılamaz."
+  ]
+ },
+ "method": [],
+ "closing": "Sizce TCMB 10 Aralık'ta faizi sabit tutar mı?"
+}

@@ -1,9 +1,9 @@
 {
  "brand": "Planck Quant",
  "handle": "@planck.quant",
- "updated": "2026-11-30T09:00:00+03:00",
+ "updated": "2026-12-07T09:00:00+03:00",
  "snapshot": {
-  "_not": "30 Kasım 2026 sabahı. Yalnız Fed Aralık fiyatlaması güncellendi (iki kaynak). Diğer tüm girdiler 23 Kasım değerleriyle aynı; 27 ve 30 Kasım piyasa kapanışı kaynaklı bulunamadı, uydurulmadı.",
+  "_not": "7 Aralık 2026 sabahı. Güncellenen: TCMB anketi (1/16), Fed fiyatlaması, Nasdaq/S&P (3 Aralık kapanışı), VIX (2 Aralık), BIST, gram altın, Bitcoin (4 Aralık). Kaynaklı güncel değeri bulunamayan girdiler (Dolar/TL oynaklığı, ons altın, Brent OVX, GVZ, ABD 10 yıllık, Aralık TÜFE beklentisi) eski değerinde bırakıldı; bu sorular yeniden hesaplanmadı.",
   "tcmb_politika_faizi": 36.0,
   "tr_tufe_yillik_ekim": 29.77,
   "tr_tufe_aylik_ekim": 2.58,
@@ -13,9 +13,9 @@
   "tr_yil_sonu_tufe_anket_kaynak": "TCMB Kasım Piyasa Katılımcıları Anketi, 13 Kasım (Ekim: %29,63)",
   "tr_tufe_2ay_tahmin_hatasi_sd": 0.6,
   "tcmb_aralik_anket": {
-   "indirim": 7,
-   "sabit": 3,
-   "kaynak": "CNBC-e 16 kurum, 4 Kasım; 6 kurum net görüş belirtmedi"
+   "indirim": 1,
+   "sabit": 16,
+   "kaynak": "ForInvest Haber Anketi, 17 katılımcı, 1 Aralık (16 sabit, 1 indirim)"
   },
   "tcmb_enflasyon_raporu": "2026-11-12",
   "usdtry": 50.469,
@@ -23,9 +23,9 @@
   "tcmb_anket_usdtry_12ay": 60.77,
   "tcmb_anket_usdtry_yil_sonu": 51.61,
   "usdtry_vol": 10,
-  "bist100": 11400.09,
+  "bist100": 10922.46,
   "bist100_haftalik": null,
-  "gram_altin_tl": 6008.8,
+  "gram_altin_tl": 6104.8,
   "ons_altin_usd": 3718.74,
   "altin_zirve_usd": 5417,
   "altin_zirve_tarih": "Ocak 2026 sonu",
@@ -35,15 +35,15 @@
   "wti_ytd_degisim": 64,
   "ovx": 60.29,
   "brent_fwd_6ay": null,
-  "bitcoin_usd": 63302,
+  "bitcoin_usd": 51076,
   "us10y": 5.07,
-  "us2y": 4.8,
+  "us2y": 4.85,
   "us3m": 3.9,
   "fed_hedef": "3,75–4,00",
   "fed_son_artirim": "16 Eylül 2026, 25 bp, oy birliği",
   "fed_ekim_oylama": "10–2; iki üye artırım yönünde",
-  "fedwatch_aralik_artirim": 99.9,
-  "fedwatch_kaynak": "CME FedWatch: Aralık'ta 25 bp artırım %99,9 — fxbrokertrust 30 Kasım; Motley Fool 29 Kasım '%99+'",
+  "fedwatch_aralik_artirim": 100,
+  "fedwatch_kaynak": "CME, 4 Aralık: Aralık'ta 25 bp artırım %94,6 + 50 bp %5,4 = %100 artırım",
   "fed_sonraki_artirim_kosullu_taban": 35,
   "abd_tufe_eylul": 3.7,
   "abd_cekirdek_tufe_eylul": 2.6,
@@ -58,14 +58,14 @@
   "abd_issizlik_3ay_ort": 4.17,
   "abd_issizlik_12ay_dip": 4.0,
   "resesyon_taban_12ay": 15,
-  "sp500": 7323.63,
+  "sp500": 7405.98,
   "sp500_haftalik": -2.7,
   "sp500_zirveden_dusus": 5.7,
-  "nasdaq": 24429.89,
+  "nasdaq": 24773.02,
   "nasdaq_haftalik": -3.4,
   "nasdaq_zirve": 27244.28,
   "nasdaq_zirve_not": "22 Eylül 2026 rekor kapanış (belgelenen); 6 Ekim'de yeni rekor bildirildi, seviye doğrulanamadı",
-  "vix": 24.56,
+  "vix": 18.36,
   "abd_kongre": "Ara seçim: Demokratlar Temsilciler Meclisi ve Senato'da çoğunluğu aldı (4 Kasım)",
   "_varsayimlar": [
    "tr_tufe_2ay_tahmin_hatasi_sd=0,6 puan: Kasım–Aralık kümülatif anket sapması için yaklaşık değer",
@@ -82,7 +82,8 @@
    "12 Kasım: tr_yil_sonu_tufe_anket_medyan motorda 29,8 bırakıldı (farklı anket); Takvim'deki beklenti 29,5. Nasdaq 11 Kasım Composite kapanışı; VIX 17,49 → motor tabanı %24 devrede. Euro/TL kaynaklar arası 55,70–55,89 (orta 55,74).",
    "16 Kasım: OVX (60,29), GVZ (25,83), usdtry_vol (%10), tcmb_aralik_anket (7/3), abd_issizlik ve fedwatch (%100) güncellenemedi, önceki değerler korundu; wti_ytd_degisim 88,56/50,8 üzerinden.",
    "23 Kasım: S&P zirveden düşüş 7.561,67'nin %2,6 altındaki zirveden (≈7.764) türetildi; wti_ytd 83,26/50,8; OVX/GVZ/vol/FedWatch/anketler değişmedi.",
-   "30 Kasım: yalnız fedwatch_aralik_artirim 99,9 işlendi (motor 100'de kaldı). BIST, kur, altın, Brent, VIX, OVX, GVZ, anketler güncellenemedi; motor ve ayarlar 23 Kasım ile aynı."
+   "30 Kasım: yalnız fedwatch_aralik_artirim 99,9 işlendi (motor 100'de kaldı). BIST, kur, altın, Brent, VIX, OVX, GVZ, anketler güncellenemedi; motor ve ayarlar 23 Kasım ile aynı.",
+   "7 Aralık: Kasım TÜFE (aylık %1,11, yıllık %30,08; iki kaynak) işlendi ama tr-tufe-30 motoru yeniden hesaplanmadı: Aralık aylık TÜFE beklentisi bulunamadı. Aralık'ta yıllık oranın %30'un altında kalması için Aralık aylık artışı yaklaşık %0,83'ün altında olmalı (Aralık 2025: %0,89). Dolar/TL, Brent, ons altın girdileri eski değerinde."
   ],
   "bist100_gunluk": 0.04,
   "brent_gunluk": 1.39,
@@ -98,7 +99,12 @@
   "tr_takvim_bugun": "12 Kasım 10:30 TCMB Enflasyon Raporu (2026-IV); beklenti yıl sonu tahmini %28'in üzerinde (anket medyanı %29,5)",
   "abd_tufe_ekim_aylik": 0.4,
   "abd_cekirdek_tufe_ekim_aylik": 0.3,
-  "tcmb_yil_sonu_rapor_beklenti": "Anket medyanı %29,50, ortalama %29,17 (Takvim, 10 Kasım); Ağustos raporunda %28"
+  "tcmb_yil_sonu_rapor_beklenti": "Anket medyanı %29,50, ortalama %29,17 (Takvim, 10 Kasım); Ağustos raporunda %28",
+  "tr_tufe_aylik_kasim": 1.11,
+  "tr_tufe_yillik_kasim": 30.08,
+  "abd_istihdam_kasim": -6000,
+  "abd_istihdam_kasim_beklenti": 86000,
+  "abd_issizlik_kasim": 4.0
  },
  "bands": {
   "Çok yüksek": [
@@ -126,14 +132,14 @@
   {
    "id": "tcmb-aralik",
    "q": "TCMB Aralık PPK'da Faiz İndirir mi?",
-   "p": 62,
+   "p": 6,
    "deadline": "2026-12-31",
    "impact": "Yüksek",
-   "why": "Anketteki kurumların çoğu Aralık'ta indirim bekliyor, üçü sabit. Ekim enflasyonunun beklentiyi aşması adımın küçülmesini ya da bir toplantı beklenmesini gündeme getiriyor.",
-   "motor": 70,
-   "adj": -8,
-   "adj_why": "Ekim enflasyonu beklentinin üzerinde (%2,58) geldi ve yıl sonu beklentisi %29,8'e yükseldi; 12 Kasım Enflasyon Raporu'nda tahminin yukarı çekilmesi adımın küçülmesi ya da ertelenmesi ihtimalini artırıyor. Anketteki üç kurum sabit bekliyor; ayar aşağı.",
-   "motor_not": "anket 7 indirim / 3 sabit (CNBC-e 16 kurum, 4 Kasım; 6 kurum net görüş belirtmedi)"
+   "why": "1 Aralık anketinde 17 kurumdan 16'sı politika faizinin %36'da sabit kalmasını bekliyor, biri 100 baz puan indirim. Swap piyasası da indirim fiyatlamıyor; PPK 10 Aralık'ta.",
+   "motor": 6,
+   "adj": 0,
+   "adj_why": "Kurum anketi 16 sabit, 1 indirim; TLREF swap faiz indirimi fiyatlamıyor. Kasım TÜFE'si (%1,11) beklentiye yakın geldi; motorun gördüğünün dışında ayarı değiştirecek yeni bir gelişme yok.",
+   "motor_not": "anket 1 indirim / 16 sabit (ForInvest Haber Anketi, 17 katılımcı, 1 Aralık (16 sabit, 1 indirim))"
   },
   {
    "id": "tr-tufe-30",
@@ -210,14 +216,14 @@
   {
    "id": "nasdaq-25",
    "q": "Nasdaq 12 Ay İçinde Zirvesinden %25 Düşer mi?",
-   "p": 45,
+   "p": 37,
    "deadline": "2027-11-08",
    "impact": "Yüksek",
-   "why": "Nasdaq 13 Kasım'da 25.136'ya indi; zirveden %7,7 aşağıda, %25 için ek %18'lik düşüş gerekiyor. VIX 19,3'e inerek 9 Kasım'daki 28'in altında kaldı.",
-   "motor": 50,
+   "why": "Nasdaq 3 Aralık'ta 24.773 puandan kapandı; zirvenin %75'i olan 20.433'e uzaklık yaklaşık %17. Oynaklık girdisi 24 puanlık tabanda.",
+   "motor": 42,
    "adj": -5,
    "adj_why": "Motor hisse senetlerinin uzun vadeli pozitif sürüklenmesini görmüyor (aşağı, yaklaşık −9). Buna karşılık VIX tek günde yüzde 22 düştü; bugünkü TÜFE, 17 Kasım Nvidia bilançosu ve Aralık Fed toplantısı önündeyken 12 aylık oynaklığın yüzde 24 tabanının üzerinde gerçekleşmesi olası (yukarı, yaklaşık +4). Net ayar −5.",
-   "motor_not": "S=24429.89, K=0,75×27244.28=20433, σ=max(1.07×VIX 24.56, 24)=%26.3, μ=0, T=1"
+   "motor_not": "S=24773.02, K=0,75×27244.28=20433, σ=max(1.07×VIX 18.36, 24)=%24.0, μ=0, T=1"
   }
  ],
  "resolved": [

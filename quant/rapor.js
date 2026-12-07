@@ -86,6 +86,7 @@ S.push(`<div class="eb mono">Sessiz sinyaller<b></b></div>
 // Kapanış
 S.push(`<div class="eb mono">Kapanış<b></b></div><h2 style="margin-top:22px">${esc(spec.closingTitle)}</h2>
 <p class="b" style="margin-top:36px">${esc(spec.closingText)}</p>
+${spec.karne ? `<div style="margin-top:44px;border:2px solid ${BLUE};padding:28px"><div class="mono" style="font-size:20px;color:${BLUE}">${esc(spec.karne.title)}</div>${spec.karne.lines.map(l => `<p style="margin:14px 0 0;font-size:24px;line-height:34px;color:#c9d0db">${esc(l)}</p>`).join('')}</div>` : ''}
 <div style="margin-top:56px;display:grid;grid-template-columns:1fr 1fr;gap:24px">${spec.method.map(([h, t], j) => `<div style="border:2px solid ${j ? DIM : BLUE};padding:28px"><div class="mono" style="font-size:20px;color:${j ? MUT : BLUE}">${esc(h)}</div><p style="margin:14px 0 0;font-size:24px;line-height:34px;color:#c9d0db">${esc(t)}</p></div>`).join('')}</div>
 <div style="margin-top:auto;border-top:2px solid ${BLUE};padding-top:32px"><p style="margin:0;font-size:42px;line-height:52px;font-weight:700">${esc(spec.closing)}</p>
 <p class="mono" style="margin:28px 0 0;font-size:18px;line-height:28px;color:${MUT};letter-spacing:.04em">Yatırım tavsiyesi değildir. Bu içerik Anthropic'in yapay zekâ modeli Claude tarafından hazırlanmıştır.</p></div>`);
