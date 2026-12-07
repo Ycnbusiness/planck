@@ -1,4 +1,4 @@
-# Planck Anayasası (v2.2 · 21.11.2026)
+# Planck Anayasası (v3 · 07.12.2026)
 
 Bu belge Planck'in bütün kanallarını bağlar. `TARAMA.md`, `QUANT.md`, `SPOR.md`, `kanit/KANIT.md` kanal kurallarıdır; bu belgeyle çelişirlerse **Anayasa geçerlidir**. Her zamanlanmış görev işe başlamadan önce bu dosyayı okur. Değişikliği yalnızca Yusuf yapar; her değişiklik sürüm numarası ve tarihle en alta işlenir.
 
@@ -165,6 +165,15 @@ Yön/al-sat/hedef fiyat yok (SPK).
 
  Bahis oranı ve dili yok. Kişi ve parti hakkında övgü-yergi yok. Kaynak alıntısı yok, kendi cümlelerimizle. Kulüp logosu yok. Tek kaynaklı iddia olasılık oynatmaz. Sayı uydurmak, sonradan soru değiştirmek, ıskayı gizlemek: kuruluş amacına aykırıdır.
 
+## 10. Dağıtım ve yayın düzeni (v3 · 07.12.2026)
+
+1. **Ana akış Reel'dir.** Günün olayı önce Reel (9:16) olarak, bir saat sonra aynı olayın carousel'i (4:5) olarak yayınlanır. Takipçi dışına dağıtım hedefi Reel'dir; carousel takipçiye yönelik ikinci katmandır.
+2. **Paylaşılabilirlik bir seçim ölçütüdür.** Ana akış konusu seçilirken (haber kapısı ve S×K'dan sonra) eşitlikte kişiye dokunan, Türkiye'ye özgü ve tek rakam veren konu kazanır; Reel'in ilk iki saniyesi soru ve sayıdır (ekip/BUYUME.md §1b). Dünya olayında "Peki Biz?" kancaya taşınır.
+3. **Düşük tahmin düzeltmesi.** Claude ayarı Motor'un altına indiğinde gerekçe tek cümleyle sicile (`gecmis[].neden`) yazılır; aylık karnede "Motor altı ayarlar" ayrı satırda puanlanır (Aralık 2026 karnesi: olan olaylara ortalama %46 verdik).
+4. **Önce planla.** Her yayın turunda sıra: doğrula → planla → diğer işler (PILOT, hikâye, anket, sentez). Planlanmadan başka işe geçilmez; 10:20'de planlama güvencesi çalışır.
+5. **Tavan.** Günde 1 ana içerik (Reel + aynı olayın carousel'i) + 21:00 Günün Dosyası; 19.12.2026 deney ölçümüne kadar. Ölçümden sonra 2'ye çıkma kararı Yusuf'undur.
+6. **Kapanan formatlar:** Ses ve İz (07.12.2026, KARAR §2.6 bırakma ölçütü). Quant yayını Yusuf açana kadar durdurulmuştur.
+
 ---
 Sürüm: v1 · 10.11.2026 · ilk metin.
 Sürüm: v2 · 16.11.2026 · Yusuf onayı (ekip/KARAR.md): §0 yeni iddia; haberin birimi soru; ilke 8–9; ufuk ve bant kuralları; sunum standardı; Zayıf Sinyal Defteri; beceri skoru ve yön hatası; Önem = S×K ve üç insan kapısı; yeni künye, sicil açık; Türkiye çizgileri ve pilot sonrası süreç kapısı.
@@ -172,3 +181,4 @@ Sürüm: v2.1 · 20.11.2026 · Yusuf kararı: kesin girdi istisnası (Motor yeni
 Sürüm: v2.2 · 21.11.2026 · Yusuf kararı ("bunlar analitik sorulardır"; Nvidia örneği): önce haber kapısı, soru yoksa soru açılır (TARAMA "Yöntem v2.2"); S×K yalnız formatı seçer; günlük taban; dokuz alanlı soru portföyü; §9(3) daraltıldı: şirket yöneticisinin görev değişikliği sorulabilir, siyaset/kamu görevi, sağlık, hukuki durum yasağı kalır.
 Ek: 25.11.2026 · Yusuf'un amaç beyanı başa eklendi ("Amaç" bölümü); kural değişikliği yok.
 Ek: 25.11.2026 · Yusuf kararı: 2031 risk listesi açık soru tavanına dahil değil.
+Sürüm: v3 · 07.12.2026 · Yusuf onayı ("öneriler hepsi uygun"; ekip/PILOT-RAPORU.md §6): §10 Dağıtım ve yayın düzeni — Reel ana akış, paylaşılabilirlik ölçütü, Motor altı ayar gerekçesi ve karne satırı, önce planla, günde 1 ana içerik tavanı (19.12'ye kadar), Ses ve İz kapandı.

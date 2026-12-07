@@ -34,6 +34,8 @@ Hazırlayan: Claude · 07.12.2026 akşam turu · Son hafta (8–14 Ara) verisiyl
 5. **Günde 1 ana içerik tavanı** 19.12 deney ölçümüne kadar kalsın; ölçümden sonra 2'ye çıkma kararı.
 6. Kapanan formatlar (Ses ve İz) Anayasa'dan çıkarılsın.
 
+**Yusuf 07.12 20:52: "Öneriler hepsi uygun" → ANAYASA v3 §10 olarak işlendi.**
+
 ## 7. Açık kararlar (Yusuf)
 - Günlük ana içerik 1 mi 2 mi (19.12 ölçümünden sonra).
 - Anayasa v3 maddeleri (6. bölüm).
