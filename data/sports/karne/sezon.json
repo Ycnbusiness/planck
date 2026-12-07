@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "guncelleme": "2026-11-30",
+ "guncelleme": "2026-12-07",
  "gercek": [
   {
    "hafta": 12,
@@ -26,13 +26,13 @@
   {
    "hafta": 13,
    "dosya": "data/sports/karne/hafta13.json",
-   "mac": 12,
-   "motor": 0.6358,
-   "planck": 0.6307,
+   "mac": 14,
+   "motor": 0.6413,
+   "planck": 0.6285,
    "superlig": {
-    "mac": 7,
-    "motor": 0.4759,
-    "planck": 0.4807
+    "mac": 9,
+    "motor": 0.52,
+    "planck": 0.5107
    },
    "avrupa": {
     "mac": 5,
@@ -40,14 +40,41 @@
     "planck": 0.8406
    },
    "beraberlik": {
-    "mac": 2,
-    "motor": 0.8175,
-    "planck": 0.7942
+    "mac": 3,
+    "motor": 0.8488,
+    "planck": 0.7941
    },
    "en_buyuk_surpriz": "Real Madrid–Alavés",
    "en_isabetli": "Fenerbahçe–Erzurumspor",
+   "kismi": false,
+   "not": "Göztepe–Trabzonspor ve Beşiktaş–Galatasaray eklendi; 14/14.",
+   "tamamlandi": "2026-12-04"
+  },
+  {
+   "hafta": 14,
+   "dosya": "data/sports/karne/hafta14.json",
+   "mac": 14,
+   "motor": 0.6845,
+   "planck": 0.689,
+   "superlig": {
+    "mac": 8,
+    "motor": 0.5988,
+    "planck": 0.6067
+   },
+   "avrupa": {
+    "mac": 6,
+    "motor": 0.7987,
+    "planck": 0.7987
+   },
+   "beraberlik": {
+    "mac": 8,
+    "motor": 0.9568,
+    "planck": 0.9568
+   },
+   "en_buyuk_surpriz": "Lazio–Atalanta",
+   "en_isabetli": "Beşiktaş–Samsunspor",
    "kismi": true,
-   "not": "Göztepe–Trabzonspor ve Beşiktaş–Galatasaray 30 Kasım akşamı; sonraki karnede eklenecek."
+   "not": "Kasımpaşa–Göztepe 7 Aralık akşamı; sonraki karnede eklenecek. Harita 14 için depoda yayın kaydı yok. Üç Premier League tahmini hatalı tabloyla hesaplanmıştı (bkz. hafta14.json veri_hatasi)."
   }
  ],
  "deneme": [
@@ -61,17 +88,12 @@
  ],
  "bekleyen": [
   {
-   "dosya": "data/sports/karne/hafta13.json",
-   "mac": "Göztepe–Trabzonspor",
-   "durum": "30 Kasım akşamı, sonraki karnede eklenecek"
-  },
-  {
-   "dosya": "data/sports/karne/hafta13.json",
-   "mac": "Beşiktaş–Galatasaray",
-   "durum": "30 Kasım akşamı, sonraki karnede eklenecek"
+   "dosya": "data/sports/karne/hafta14.json",
+   "mac": "Kasımpaşa–Göztepe",
+   "durum": "7 Aralık akşamı, sonraki karnede eklenecek"
   }
  ],
- "not": "30 Kasım 2026: 12. hafta tamamlandı (15/15); 13. hafta karnesi 12/14 maç puanlandı; week12-motor deneme karnesi tamamlandı (9/9). Yeni puanlanmamış motor dosyası yok.",
+ "not": "7 Aralık 2026: 13. hafta tamamlandı (14/14); 14. hafta karnesi 14/15. Yeni puanlanmamış motor dosyası yok.",
  "kayit": [
   {
    "tarih": "2026-11-16",
@@ -87,11 +109,16 @@
    "tarih": "2026-11-30",
    "hafta_araligi": "2026-11-27/2026-11-30",
    "durum": "52 maç sonucu toplandı (Süper Lig 7, PL 10, La Liga 9, Serie A 8, Bundesliga 9, Ligue 1 9); 5 pazartesi maçı bekliyor (Göztepe–Trabzonspor, Beşiktaş–Galatasaray, Espanyol–Getafe, Lecce–Atalanta, Cagliari–Milan)."
+  },
+  {
+   "tarih": "2026-12-07",
+   "hafta_araligi": "2026-12-04/2026-12-07",
+   "durum": "53 maç sonucu toplandı (Süper Lig 8, PL 10, La Liga 9, Serie A 8, Bundesliga 9, Ligue 1 9) + La Liga'nın 2 Aralık'ta öne alınan 2 maçı; 4 pazartesi maçı bekliyor (Kasımpaşa–Göztepe, Sevilla–Málaga, Venezia–Sassuolo, Fiorentina–Cagliari). 30 Kasım'dan bekleyen 5 sonuç eklendi."
   }
  ],
  "toplam": {
-  "mac": 27,
-  "motor": 0.5544,
-  "planck": 0.558
+  "mac": 43,
+  "motor": 0.6023,
+  "planck": 0.6033
  }
 }

@@ -31,7 +31,15 @@
     1.14
    ],
    "claude_notu": "Galatasaray'da Osimhen ve Leão sakat, Sallai'nin durumu belirsiz; Şampiyonlar Ligi'ndeki AEK maçı öncesi rotasyon bekleniyor.",
-   "sonuc": null
+   "sonuc": [
+    3,
+    2
+   ],
+   "brier_motor": 0.2408,
+   "brier_planck": 0.3042,
+   "gerceklesen": "ev",
+   "p_gerceklesen_planck": 55,
+   "p_gerceklesen_motor": 60
   },
   {
    "lig": "Süper Lig",
@@ -59,7 +67,15 @@
     0.9
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    2,
+    0
+   ],
+   "brier_motor": 0.4736,
+   "brier_planck": 0.4736,
+   "gerceklesen": "ev",
+   "p_gerceklesen_planck": 44,
+   "p_gerceklesen_motor": 44
   },
   {
    "lig": "Süper Lig",
@@ -87,7 +103,15 @@
     0.91
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    1,
+    1
+   ],
+   "brier_motor": 1.1886,
+   "brier_planck": 1.1886,
+   "gerceklesen": "beraberlik",
+   "p_gerceklesen_planck": 18,
+   "p_gerceklesen_motor": 18
   },
   {
    "lig": "Süper Lig",
@@ -115,7 +139,15 @@
     1.94
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    2,
+    2
+   ],
+   "brier_motor": 0.8714,
+   "brier_planck": 0.8714,
+   "gerceklesen": "beraberlik",
+   "p_gerceklesen_planck": 24,
+   "p_gerceklesen_motor": 24
   },
   {
    "lig": "Süper Lig",
@@ -143,7 +175,15 @@
     1.21
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    2,
+    2
+   ],
+   "brier_motor": 0.6878,
+   "brier_planck": 0.6878,
+   "gerceklesen": "beraberlik",
+   "p_gerceklesen_planck": 33,
+   "p_gerceklesen_motor": 33
   },
   {
    "lig": "Süper Lig",
@@ -171,7 +211,15 @@
     0.76
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    0,
+    0
+   ],
+   "brier_motor": 1.1282,
+   "brier_planck": 1.1282,
+   "gerceklesen": "beraberlik",
+   "p_gerceklesen_planck": 20,
+   "p_gerceklesen_motor": 20
   },
   {
    "lig": "Süper Lig",
@@ -199,7 +247,15 @@
     0.96
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    6,
+    2
+   ],
+   "brier_motor": 0.0882,
+   "brier_planck": 0.0882,
+   "gerceklesen": "ev",
+   "p_gerceklesen_planck": 76,
+   "p_gerceklesen_motor": 76
   },
   {
    "lig": "Süper Lig",
@@ -227,7 +283,15 @@
     0.92
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    3,
+    0
+   ],
+   "brier_motor": 0.1118,
+   "brier_planck": 0.1118,
+   "gerceklesen": "ev",
+   "p_gerceklesen_planck": 73,
+   "p_gerceklesen_motor": 73
   },
   {
    "lig": "Süper Lig",
@@ -283,7 +347,15 @@
     1.71
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    3,
+    0
+   ],
+   "brier_motor": 0.6914,
+   "brier_planck": 0.6914,
+   "gerceklesen": "ev",
+   "p_gerceklesen_planck": 33,
+   "p_gerceklesen_motor": 33
   },
   {
    "lig": "Premier League",
@@ -311,7 +383,15 @@
     1.2
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    1,
+    1
+   ],
+   "brier_motor": 0.9374,
+   "brier_planck": 0.9374,
+   "gerceklesen": "beraberlik",
+   "p_gerceklesen_planck": 23,
+   "p_gerceklesen_motor": 23
   },
   {
    "lig": "Serie A",
@@ -339,7 +419,15 @@
     0.97
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    2,
+    2
+   ],
+   "brier_motor": 1.295,
+   "brier_planck": 1.295,
+   "gerceklesen": "beraberlik",
+   "p_gerceklesen_planck": 15,
+   "p_gerceklesen_motor": 15
   },
   {
    "lig": "Bundesliga",
@@ -367,7 +455,15 @@
     1.5
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    0,
+    1
+   ],
+   "brier_motor": 0.3224,
+   "brier_planck": 0.3224,
+   "gerceklesen": "deplasman",
+   "p_gerceklesen_planck": 54,
+   "p_gerceklesen_motor": 54
   },
   {
    "lig": "La Liga",
@@ -395,7 +491,15 @@
     1.58
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    1,
+    1
+   ],
+   "brier_motor": 0.8522,
+   "brier_planck": 0.8522,
+   "gerceklesen": "beraberlik",
+   "p_gerceklesen_planck": 25,
+   "p_gerceklesen_motor": 25
   },
   {
    "lig": "Premier League",
@@ -423,7 +527,98 @@
     1.01
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    1,
+    1
+   ],
+   "brier_motor": 0.6938,
+   "brier_planck": 0.6938,
+   "gerceklesen": "beraberlik",
+   "p_gerceklesen_planck": 32,
+   "p_gerceklesen_motor": 32
   }
- ]
+ ],
+ "veri_hatasi": {
+  "not": "4 Aralık'ta premierleague.json tablosunda 27–30 Kasım turu iki kez sayılmıştı. Üç Premier League olasılığı bu hatalı girdiyle hesaplandı. Yayın değerleri değiştirilmedi, o hâliyle puanlandı; duzeltilmis_motor yalnız bilgi.",
+  "duzeltilmis_motor": [
+   {
+    "mac": "Chelsea–Liverpool",
+    "p": [
+     33,
+     24,
+     43
+    ],
+    "brier": 0.6914
+   },
+   {
+    "mac": "Brentford–Manchester City",
+    "p": [
+     49,
+     24,
+     27
+    ],
+    "brier": 0.8906
+   },
+   {
+    "mac": "Tottenham–Arsenal",
+    "p": [
+     32,
+     31,
+     36
+    ],
+    "brier": 0.7081
+   }
+  ]
+ },
+ "results": {
+  "puanlandi": "2026-12-07",
+  "mac_sayisi": 14,
+  "toplam_mac": 15,
+  "bekleyen": [
+   "Kasımpaşa–Göztepe"
+  ],
+  "ort_brier_motor": 0.6845,
+  "ort_brier_planck": 0.689,
+  "superlig": {
+   "mac": 8,
+   "motor": 0.5988,
+   "planck": 0.6067
+  },
+  "avrupa": {
+   "mac": 6,
+   "motor": 0.7987,
+   "planck": 0.7987
+  },
+  "beraberlik": {
+   "mac": 8,
+   "motor": 0.9568,
+   "planck": 0.9568
+  },
+  "claude_ayarli": {
+   "mac": 1,
+   "motor": 0.2408,
+   "planck": 0.3042
+  },
+  "en_isabetli": {
+   "mac": "Beşiktaş–Samsunspor",
+   "skor": [
+    6,
+    2
+   ],
+   "brier_planck": 0.0882
+  },
+  "en_buyuk_surpriz": {
+   "mac": "Lazio–Atalanta",
+   "skor": [
+    2,
+    2
+   ],
+   "gerceklesen": "beraberlik",
+   "p_planck": 15,
+   "p_motor": 15
+  },
+  "referans": "Her sonuca %33 vermek 0.667; lig ortalaması oranları 0.639–0.660 (sports/EGITIM.md).",
+  "kaynak": "data/sports/sonuclar/2026-12-07-*.json",
+  "kismi": true
+ }
 }
