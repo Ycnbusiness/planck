@@ -1,9 +1,14 @@
 {
- "guncelleme": "2026-12-07T13:45+00:00",
+ "guncelleme": "2026-12-07T14:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2232,
- "hatali_akislar": {},
- "iki_kaynakli": 287,
+ "kume_sayisi": 2239,
+ "hatali_akislar": {
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 286,
  "kumeler": [
   {
    "baslik": "Andy Burnham tells Swiss president  our new trade agreement is historic",
@@ -455,6 +460,68 @@
    ]
   },
   {
+   "baslik": "Watch DOJ Says No Evidence Huang, Nvidia Committed Crime",
+   "kaynak_sayisi": 6,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com",
+    "CNBC",
+    "CNBC Top",
+    "CNBC World",
+    "The Washington Post"
+   ],
+   "ilk": "2026-12-06T18:15+00:00",
+   "son": "2026-12-07T01:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 13.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "DOJ’s Blanche Says No Evidence Huang, Nvidia Committed Crime",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN212Y0lYRlJ0bzNWMV9uWkkzRkNxVWc3ME9xU0tZVnlmcjk5Qm1VSGNjMW5FRXVDd3FYT0h0dzh4TDVhbnRjNFdZRUNKYl82b3cwcmdKTXBKZmFJeGJiNmctQmZPSnR2bldpWjhHTENsVnVXSS1hVVdrRWhiX3MwaXJDZnVhUkRmRjFiaXdWVGpOTXdzRjUwOVFacDFQa2JFcVNFSE0zaVkxTXR0eTJ3bQ?oc=5",
+     "zaman": "2026-12-06T18:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "DOJ’s Blanche Says No Evidence Huang, Nvidia Committed Crime",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN212Y0lYRlJ0bzNWMV9uWkkzRkNxVWc3ME9xU0tZVnlmcjk5Qm1VSGNjMW5FRXVDd3FYT0h0dzh4TDVhbnRjNFdZRUNKYl82b3cwcmdKTXBKZmFJeGJiNmctQmZPSnR2bldpWjhHTENsVnVXSS1hVVdrRWhiX3MwaXJDZnVhUkRmRjFiaXdWVGpOTXdzRjUwOVFacDFQa2JFcVNFSE0zaVkxTXR0eTJ3bQ?oc=5",
+     "zaman": "2026-12-06T19:30+00:00"
+    },
+    {
+     "kaynak": "The Washington Post",
+     "baslik": "DOJ has no evidence that Nvidia or Jensen Huang broke the law, Blanche says",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa25NaFd2TDlFdGk4akpBbjRfRDFXeTIzZGwxT0lhQnA0VVFRb004OVA2TElocklVVUlWNy1vQlNTcXRlRERvZ29tckd3alhUdWMzajdURkhaLTFVeVYxeFBjTW01aWxQY09xbmYtbm5sT1Z2UUdDbVlhY3RlTTM2dmljTWl3M1NtUmZUaFg1ejJPOEtlVVRrS29pVm5yaktSMEVmalEycDEwaVYzdHk3WHpjVW1Tc3Q1ZW0zZS0zNA?oc=5",
+     "zaman": "2026-12-06T19:45+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+     "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+     "zaman": "2026-12-06T20:15+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+     "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+     "zaman": "2026-12-06T20:15+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWXJITkI5LW9FVXpMUWEyNGdJelFwM0gwblp4eTdJRUlyY0ktc2xManVtRkVPZl9QZF9XdVZ6WWdIbzF4al9qYXFVZ1JZbTZiOWZWVjNpTDFRY21QUG5PT3YyNzVfNGhPMDlGNVF6TE9UU3l5c2ZEUlRCemJ3YXBrX0pTeHdITWd2dzNYWEtIbTlnTC1ka2NOelNBN2pFbHNmUkgwZjJfdWXSAa4BQVVfeXFMT3FsMVROOTdzM1hsdXN4dlBnam5vQmYzdnUwa1BkVERzQTc5Y244amRGTVdnbVIzNlFWcXQ3YUJtUXhTa2lXYkVuaGptc1drTGNnRzNIYW9zQVlSNFVkYUVmaG50NEE4VVR1S0FwcDFhOWY3eVlZdVRxSUVZOXhJckkyNE5RYXdlaEg2WElVSElhX0R0WjQ3aXlUcTg1REp6SHZYUXJxNUNJZXBDU0ln?oc=5",
+     "zaman": "2026-12-07T00:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch DOJ Says No Evidence Huang, Nvidia Committed Crime",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ1IwVjdmRnNoYno0MzBBRWtKT2xtMl9TZloyUFowV0J0S3J6WjR2MTdCSmxOM0tGSzBBdVhJZEN1emI3V2VZOHFENXV0M0JVM3QyRjZKbHZhcWdvSTUwYWhaQ25ZV2FTV2l6a1RJdFRIUW9jOXh2ZEN3VjNnM3pJeDhBT2RBSFVkT3F0ZDllNzhLUXlmclZWa1Zhc0pqOGZNMGFtb01BOA?oc=5",
+     "zaman": "2026-12-07T01:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Tesla, SpaceX end merger talks over valuation deadlock",
    "kaynak_sayisi": 6,
    "kaynaklar": [
@@ -683,6 +750,61 @@
    ]
   },
   {
+   "baslik": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "AP News",
+    "Bloomberg",
+    "Bloomberg.com",
+    "NPR",
+    "NPR World"
+   ],
+   "ilk": "2026-12-06T18:30+00:00",
+   "son": "2026-12-07T14:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 12.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Iran-Backed Houthis Hit Another Tower in Saudi Arabia’s Capital",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUi1jUUZzN1ZreXBram5XaWlfQl9tRkoybVFUV29tbldTeUNlVG9DTW1zVmVFZVp5RTEySmFoQ0NmN2kyc2ZJX1hzd3RyMWExbVprTkJXSjI4bkJMcmZSY2ppaVRlQUhCODZrUG1oanBoT3NQTExWWS01VkJSVlo0VjI1TU1sRWpGWGp4TzJ4LUNYTzdTcG1HTUpiTi1wRXlBOWFjV2pHdXpWaDJGeEliOUJpdmQ?oc=5",
+     "zaman": "2026-12-06T18:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Iran-Backed Houthis Hit Another Tower in Saudi Arabia’s Capital",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUi1jUUZzN1ZreXBram5XaWlfQl9tRkoybVFUV29tbldTeUNlVG9DTW1zVmVFZVp5RTEySmFoQ0NmN2kyc2ZJX1hzd3RyMWExbVprTkJXSjI4bkJMcmZSY2ppaVRlQUhCODZrUG1oanBoT3NQTExWWS01VkJSVlo0VjI1TU1sRWpGWGp4TzJ4LUNYTzdTcG1HTUpiTi1wRXlBOWFjV2pHdXpWaDJGeEliOUJpdmQ?oc=5",
+     "zaman": "2026-12-06T19:01+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGxJWUF1S3NDSmlvTUUyNV9CclY5T2NOTFl4RlB0eldEXzA2bmM5bW4xckdGYlBzbkpqMl80NE9ha0h5VFRxeHE1RUJIUmhIazVEeGJMcVg0MGQwVFVVOUJmR2dSXzdyTFlsbHJtR0RNUDhTSnZtbFB4OVJxMWQtOE5icU1BV1ZHb3dHVGxadVEtR0tCUkE4WHpZeHNmbEVfZjVyNFRTaw?oc=5",
+     "zaman": "2026-12-06T19:15+00:00"
+    },
+    {
+     "kaynak": "NPR",
+     "baslik": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaTdhcmdiMEg5YktBYmhrcWY2cC05dUtzTWRxYnZnZHBjSFRwNjF6TzVnb3dZQU5naTlwd1hkMkdDVFdwV2p2Z3ptVF9jMGYwS3RRQUo0QzN6Mkw5TDhoeWxqV0pGTWZYejluU0VLUmhxQXNQeURDdDRxdFJzUW8tc0hUWElYZ0ZFbU5SOWFXWklkU2NzMnVTTGp3?oc=5",
+     "zaman": "2026-12-06T19:15+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "A skyscraper in Saudi Arabia’s capital is hit by Iran-backed Houthis as regional tensions rise",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGxJWUF1S3NDSmlvTUUyNV9CclY5T2NOTFl4RlB0eldEXzA2bmM5bW4xckdGYlBzbkpqMl80NE9ha0h5VFRxeHE1RUJIUmhIazVEeGJMcVg0MGQwVFVVOUJmR2dSXzdyTFlsbHJtR0RNUDhTSnZtbFB4OVJxMWQtOE5icU1BV1ZHb3dHVGxadVEtR0tCUkE4WHpZeHNmbEVfZjVyNFRTaw?oc=5",
+     "zaman": "2026-12-06T22:01+00:00"
+    },
+    {
+     "kaynak": "NPR World",
+     "baslik": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+     "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+     "zaman": "2026-12-07T14:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Anthropic CEO Dario Amodei says AI development should pause only if China also agrees",
    "kaynak_sayisi": 5,
    "kaynaklar": [
@@ -728,73 +850,6 @@
      "baslik": "Anthropic CEO Dario Amodei says AI development should pause only if China also agrees",
      "link": "https://www.livemint.com/technology/anthropic-ceo-dario-amodei-says-ai-development-should-pause-only-if-china-also-agrees-11796641433744.html",
      "zaman": "2026-12-07T11:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com",
-    "CNBC",
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-06T17:45+00:00",
-   "son": "2026-12-07T00:15+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 11.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "DOJ’s Blanche Says No Evidence Huang, Nvidia Committed Crimes",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN212Y0lYRlJ0bzNWMV9uWkkzRkNxVWc3ME9xU0tZVnlmcjk5Qm1VSGNjMW5FRXVDd3FYT0h0dzh4TDVhbnRjNFdZRUNKYl82b3cwcmdKTXBKZmFJeGJiNmctQmZPSnR2bldpWjhHTENsVnVXSS1hVVdrRWhiX3MwaXJDZnVhUkRmRjFiaXdWVGpOTXdzRjUwOVFacDFQa2JFcVNFSE0zaVkxTXR0eTJ3bQ?oc=5",
-     "zaman": "2026-12-06T17:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "DOJ’s Blanche Says No Evidence Huang, Nvidia Committed Crime",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN212Y0lYRlJ0bzNWMV9uWkkzRkNxVWc3ME9xU0tZVnlmcjk5Qm1VSGNjMW5FRXVDd3FYT0h0dzh4TDVhbnRjNFdZRUNKYl82b3cwcmdKTXBKZmFJeGJiNmctQmZPSnR2bldpWjhHTENsVnVXSS1hVVdrRWhiX3MwaXJDZnVhUkRmRjFiaXdWVGpOTXdzRjUwOVFacDFQa2JFcVNFSE0zaVkxTXR0eTJ3bQ?oc=5",
-     "zaman": "2026-12-06T18:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Schumer Retiring in 2028, Blanche: No Evidence of Nvidia Crimes",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNekhraUlaZnZublVmMVhJZTBpVldZRGgzak81eUdWLWZiWUtibnlyeWE5N3BsVkhkQ2FQM3JCc2JQZEN0cDY3eUR6OG9TZC1KRjYxNGdITDh4TDJFLWlieWNqQnBOeXVrMGZBUzhrZGdSamxRbEQ5VXdlZFFrTkR2NnJ0MXZNNHZreVJTSHpsc3B2MVY0UDRKRkxkaDM1Ry1EZWt5UUlkMXNLbVBEd3c?oc=5",
-     "zaman": "2026-12-06T18:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Schumer Retiring in 2028, Blanche: No Evidence of Nvidia Crimes",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNekhraUlaZnZublVmMVhJZTBpVldZRGgzak81eUdWLWZiWUtibnlyeWE5N3BsVkhkQ2FQM3JCc2JQZEN0cDY3eUR6OG9TZC1KRjYxNGdITDh4TDJFLWlieWNqQnBOeXVrMGZBUzhrZGdSamxRbEQ5VXdlZFFrTkR2NnJ0MXZNNHZreVJTSHpsc3B2MVY0UDRKRkxkaDM1Ry1EZWt5UUlkMXNLbVBEd3c?oc=5",
-     "zaman": "2026-12-06T19:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "DOJ’s Blanche Says No Evidence Huang, Nvidia Committed Crime",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN212Y0lYRlJ0bzNWMV9uWkkzRkNxVWc3ME9xU0tZVnlmcjk5Qm1VSGNjMW5FRXVDd3FYT0h0dzh4TDVhbnRjNFdZRUNKYl82b3cwcmdKTXBKZmFJeGJiNmctQmZPSnR2bldpWjhHTENsVnVXSS1hVVdrRWhiX3MwaXJDZnVhUkRmRjFiaXdWVGpOTXdzRjUwOVFacDFQa2JFcVNFSE0zaVkxTXR0eTJ3bQ?oc=5",
-     "zaman": "2026-12-06T19:30+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-     "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
-     "zaman": "2026-12-06T20:15+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-     "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
-     "zaman": "2026-12-06T20:15+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWXJITkI5LW9FVXpMUWEyNGdJelFwM0gwblp4eTdJRUlyY0ktc2xManVtRkVPZl9QZF9XdVZ6WWdIbzF4al9qYXFVZ1JZbTZiOWZWVjNpTDFRY21QUG5PT3YyNzVfNGhPMDlGNVF6TE9UU3l5c2ZEUlRCemJ3YXBrX0pTeHdITWd2dzNYWEtIbTlnTC1ka2NOelNBN2pFbHNmUkgwZjJfdWXSAa4BQVVfeXFMT3FsMVROOTdzM1hsdXN4dlBnam5vQmYzdnUwa1BkVERzQTc5Y244amRGTVdnbVIzNlFWcXQ3YUJtUXhTa2lXYkVuaGptc1drTGNnRzNIYW9zQVlSNFVkYUVmaG50NEE4VVR1S0FwcDFhOWY3eVlZdVRxSUVZOXhJckkyNE5RYXdlaEg2WElVSElhX0R0WjQ3aXlUcTg1REp6SHZYUXJxNUNJZXBDU0ln?oc=5",
-     "zaman": "2026-12-07T00:15+00:00"
     }
    ]
   },
@@ -1193,48 +1248,6 @@
    ]
   },
   {
-   "baslik": "No evidence Nvidia CEO Jensen Huang broke law: Attorney general",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "CBS News",
-    "NBC News",
-    "The Washington Post"
-   ],
-   "ilk": "2026-12-06T19:01+00:00",
-   "son": "2026-12-07T08:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 10.5,
-   "linkler": [
-    {
-     "kaynak": "NBC News",
-     "baslik": "Attorney general says he’s seen no evidence Nvidia CEO Jensen Huang broke the law",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd1BnQU1WWlNZUkp1MWFvSUFSaExsQThDTjVaWjRZa1BtN20temp6ZDZkbU5OMDNzNG4zckRMMWZBVmxaTG5HLXRzbEY1ekE3SWFUOFpCelpPOUFIbndRNGVISDIydmNIVHluN2tYY3F4d2pEbXN5cV9kU0wxc0h2ZzVuU1l0WG4tUEdWbHJjaEFQN3hmTzRUaVpOLTdhbTY2d0hKdkswY1cxRFZNVkdBWjBHTkluNEUtLW5GRUl3X3Z2cm5uNElCVzlUbUg?oc=5",
-     "zaman": "2026-12-06T19:01+00:00"
-    },
-    {
-     "kaynak": "The Washington Post",
-     "baslik": "DOJ has no evidence that Nvidia or Jensen Huang broke the law, Blanche says",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa25NaFd2TDlFdGk4akpBbjRfRDFXeTIzZGwxT0lhQnA0VVFRb004OVA2TElocklVVUlWNy1vQlNTcXRlRERvZ29tckd3alhUdWMzajdURkhaLTFVeVYxeFBjTW01aWxQY09xbmYtbm5sT1Z2UUdDbVlhY3RlTTM2dmljTWl3M1NtUmZUaFg1ejJPOEtlVVRrS29pVm5yaktSMEVmalEycDEwaVYzdHk3WHpjVW1Tc3Q1ZW0zZS0zNA?oc=5",
-     "zaman": "2026-12-06T19:45+00:00"
-    },
-    {
-     "kaynak": "CBS News",
-     "baslik": "Attorney General Todd Blanche says he's seen \"no evidence\" Nvidia's Jensen Huang has been offered pardon",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTQktIbmRHb3JlN3B6c200UjE3ZTNMTmdVTmhMMkpNM0FxenlZWUtTSmdVV2dGNFZObGh5ZWtYS1ZWdjRUM2Z0Rm9YQTVDMmsyOGRsLVJsVmlGR3NwVHFYX052NHBCOVlUV3VKLVhaUjE4M1lzY0lF?oc=5",
-     "zaman": "2026-12-06T22:15+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "No evidence Nvidia CEO Jensen Huang broke law: Attorney general",
-     "link": "https://www.aa.com.tr/en/americas/no-evidence-nvidia-ceo-jensen-huang-broke-law-attorney-general/4150125",
-     "zaman": "2026-12-07T08:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "LG Energy Suspends Global Battery Output After Cyberattack",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -1248,7 +1261,7 @@
    "hikaye": [
     "siber-saldirilar"
    ],
-   "puan": 10.5,
+   "puan": 9.5,
    "linkler": [
     {
      "kaynak": "Reuters",
@@ -1285,136 +1298,6 @@
      "baslik": "LG Energy Suspends Global Battery Output After Cyberattack",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVXRZNWhmZmV1ci1URkhmV3cwRkNXRG1qbnZuTWhqbE1SU2pVRFRkMi1zQ3VIdjlzTUllY1BHcmNNWHJweHlUWHpmUWJGQkRZZXNqcHk1ZWpkUExqamhmTkZYby04eEN1ZndueFdNYzVRM2lnZHYxU0JheVVYY1JLRjlhN3lfSHR4X2hQLXJjeTlMbC02ck03c0JhVGRqZERLNmx1cnFNX3BJbEs4dHBHV2NxTG0?oc=5",
      "zaman": "2026-12-07T07:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Guardian World",
-    "Middle East Eye",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-06T17:45+00:00",
-   "son": "2026-12-07T01:05+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 9.5,
-   "linkler": [
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Houthis claim attack on Riyadh’s Faisaliah Tower",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTlhhNDRaeTkwU3ZCSk1lVG9KaWNnUkRuQzloaHF1ZnA1UTI0Vkh5ZGZ2eF9WYXVHdXB6SEl1cTlBNVJ0eVdvbFcxcVlPLVJ2Yy1yZW83azBPUmlHYUlYX3NwOXFMczFWU19XTThVZjNqVVBTSGptZjE4UkRkeXN6SG1hSXVOUmx5RTE4MFBhNUpyTGFTNzlqZ3hvQkM3UURCX1JF?oc=5",
-     "zaman": "2026-12-06T17:45+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Houthis claim strike on Al Faisaliah Tower in Saudi capital",
-     "link": "https://www.aa.com.tr/en/middle-east/houthis-claim-strike-on-al-faisaliah-tower-in-saudi-capital/4149763",
-     "zaman": "2026-12-06T18:01+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Houthis claim attack on Riyadh’s Faisaliah Tower",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWDJ6bnRLb3hZa29fUkxpNjZSOEVLdGU0cWtkMHExWWFtYWVaQ2QtY1BWVzhnNUhuT0VPN3M4Zkt0RWtrRy11NFdfOU9zQXlEUnhjUGhwUEsxbDc0VDhfOGZuZ3JMQnl1cVZrNnpzVmlrNlFqNkFWSnpDbFBZN3prNnlmbWF3M2VxUXpXTExjWFJYT3dIT2RIdw?oc=5",
-     "zaman": "2026-12-07T00:15+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-     "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-     "zaman": "2026-12-07T01:05+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "A skyscraper in Saudi Arabia’s capital is hit by Iran-backed Houthis as regional tensions rise",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "AP News",
-    "Bloomberg",
-    "Bloomberg.com",
-    "NPR"
-   ],
-   "ilk": "2026-12-06T18:30+00:00",
-   "son": "2026-12-06T22:01+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 9.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Iran-Backed Houthis Hit Another Tower in Saudi Arabia’s Capital",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUi1jUUZzN1ZreXBram5XaWlfQl9tRkoybVFUV29tbldTeUNlVG9DTW1zVmVFZVp5RTEySmFoQ0NmN2kyc2ZJX1hzd3RyMWExbVprTkJXSjI4bkJMcmZSY2ppaVRlQUhCODZrUG1oanBoT3NQTExWWS01VkJSVlo0VjI1TU1sRWpGWGp4TzJ4LUNYTzdTcG1HTUpiTi1wRXlBOWFjV2pHdXpWaDJGeEliOUJpdmQ?oc=5",
-     "zaman": "2026-12-06T18:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Iran-Backed Houthis Hit Another Tower in Saudi Arabia’s Capital",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUi1jUUZzN1ZreXBram5XaWlfQl9tRkoybVFUV29tbldTeUNlVG9DTW1zVmVFZVp5RTEySmFoQ0NmN2kyc2ZJX1hzd3RyMWExbVprTkJXSjI4bkJMcmZSY2ppaVRlQUhCODZrUG1oanBoT3NQTExWWS01VkJSVlo0VjI1TU1sRWpGWGp4TzJ4LUNYTzdTcG1HTUpiTi1wRXlBOWFjV2pHdXpWaDJGeEliOUJpdmQ?oc=5",
-     "zaman": "2026-12-06T19:01+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGxJWUF1S3NDSmlvTUUyNV9CclY5T2NOTFl4RlB0eldEXzA2bmM5bW4xckdGYlBzbkpqMl80NE9ha0h5VFRxeHE1RUJIUmhIazVEeGJMcVg0MGQwVFVVOUJmR2dSXzdyTFlsbHJtR0RNUDhTSnZtbFB4OVJxMWQtOE5icU1BV1ZHb3dHVGxadVEtR0tCUkE4WHpZeHNmbEVfZjVyNFRTaw?oc=5",
-     "zaman": "2026-12-06T19:15+00:00"
-    },
-    {
-     "kaynak": "NPR",
-     "baslik": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaTdhcmdiMEg5YktBYmhrcWY2cC05dUtzTWRxYnZnZHBjSFRwNjF6TzVnb3dZQU5naTlwd1hkMkdDVFdwV2p2Z3ptVF9jMGYwS3RRQUo0QzN6Mkw5TDhoeWxqV0pGTWZYejluU0VLUmhxQXNQeURDdDRxdFJzUW8tc0hUWElYZ0ZFbU5SOWFXWklkU2NzMnVTTGp3?oc=5",
-     "zaman": "2026-12-06T19:15+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "A skyscraper in Saudi Arabia’s capital is hit by Iran-backed Houthis as regional tensions rise",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGxJWUF1S3NDSmlvTUUyNV9CclY5T2NOTFl4RlB0eldEXzA2bmM5bW4xckdGYlBzbkpqMl80NE9ha0h5VFRxeHE1RUJIUmhIazVEeGJMcVg0MGQwVFVVOUJmR2dSXzdyTFlsbHJtR0RNUDhTSnZtbFB4OVJxMWQtOE5icU1BV1ZHb3dHVGxadVEtR0tCUkE4WHpZeHNmbEVfZjVyNFRTaw?oc=5",
-     "zaman": "2026-12-06T22:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "BBC World",
-    "CNBC Top",
-    "CNBC World",
-    "France 24"
-   ],
-   "ilk": "2026-12-06T17:30+00:00",
-   "son": "2026-12-07T13:45+00:00",
-   "hikaye": [],
-   "puan": 9,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
-     "link": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
-     "zaman": "2026-12-06T17:30+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
-     "link": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
-     "zaman": "2026-12-06T17:45+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "US Senate Democratic leader Chuck Schumer to step down in 2028",
-     "link": "https://www.france24.com/en/video/20261207-us-senate-democratic-leader-chuck-schumer-to-step-down-in-2028",
-     "zaman": "2026-12-07T11:01+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-     "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-07T13:45+00:00"
     }
    ]
   },
@@ -1944,6 +1827,41 @@
    ]
   },
   {
+   "baslik": "No evidence Nvidia CEO Jensen Huang broke law: Attorney general",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "CBS News",
+    "NBC News"
+   ],
+   "ilk": "2026-12-06T19:01+00:00",
+   "son": "2026-12-07T08:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "NBC News",
+     "baslik": "Attorney general says he’s seen no evidence Nvidia CEO Jensen Huang broke the law",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd1BnQU1WWlNZUkp1MWFvSUFSaExsQThDTjVaWjRZa1BtN20temp6ZDZkbU5OMDNzNG4zckRMMWZBVmxaTG5HLXRzbEY1ekE3SWFUOFpCelpPOUFIbndRNGVISDIydmNIVHluN2tYY3F4d2pEbXN5cV9kU0wxc0h2ZzVuU1l0WG4tUEdWbHJjaEFQN3hmTzRUaVpOLTdhbTY2d0hKdkswY1cxRFZNVkdBWjBHTkluNEUtLW5GRUl3X3Z2cm5uNElCVzlUbUg?oc=5",
+     "zaman": "2026-12-06T19:01+00:00"
+    },
+    {
+     "kaynak": "CBS News",
+     "baslik": "Attorney General Todd Blanche says he's seen \"no evidence\" Nvidia's Jensen Huang has been offered pardon",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTQktIbmRHb3JlN3B6c200UjE3ZTNMTmdVTmhMMkpNM0FxenlZWUtTSmdVV2dGNFZObGh5ZWtYS1ZWdjRUM2Z0Rm9YQTVDMmsyOGRsLVJsVmlGR3NwVHFYX052NHBCOVlUV3VKLVhaUjE4M1lzY0lF?oc=5",
+     "zaman": "2026-12-06T22:15+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "No evidence Nvidia CEO Jensen Huang broke law: Attorney general",
+     "link": "https://www.aa.com.tr/en/americas/no-evidence-nvidia-ceo-jensen-huang-broke-law-attorney-general/4150125",
+     "zaman": "2026-12-07T08:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -2091,6 +2009,51 @@
      "baslik": "Centcom says tanker 'violating' naval blockade disabled in Gulf of Oman",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMmd5Q3JGVTY1WWFZbl9nM1I5bDBCMEN2Q0JLN1I3UTM3cTBZRzRwOEl5UkQwWHBreWdLSXc5bVhaZVlBS3FyTTlOcU1VSThlc0xtd2cxRk5VNE5XQnp2OEdoU0xIUWwtc1dBYzFTSmUtTEFldi1JYVpLTWM1QlF3M2tVUzN4dmtXTFp0UVBRTXM3anVpYlZGNXQ1LWdwZ09hZDJOa0hNN3pqczN5YU8tamNKOWhUQjE0X0lpTDA5UUpKZEd3?oc=5",
      "zaman": "2026-12-07T01:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Gadi Eisenkot is set to become Israel's next prime minister: Here's what to know",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "DW",
+    "NPR",
+    "NPR World"
+   ],
+   "ilk": "2026-12-06T19:30+00:00",
+   "son": "2026-12-07T14:01+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "DW",
+     "baslik": "Gadi Eisenkot: A former IDF general and Israel's next prime minister",
+     "link": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-06T19:30+00:00"
+    },
+    {
+     "kaynak": "NPR World",
+     "baslik": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+     "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+     "zaman": "2026-12-06T21:01+00:00"
+    },
+    {
+     "kaynak": "NPR",
+     "baslik": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaEN3bzFlUWRXTVlDeXNTblV3TnJXcFBzNjdUeFdaaHNGTUtnWnRueHUzc1ZFazMtU3FrTWNrcnZleE50anowTU9SR3JmYzdfdFV4S3BjUWdVVE5zV0lzQVE1UFBZeVZsTnFPTHJPZU15bXhBNlk1WUpoOG1zX0k3NjZWVlFIdw?oc=5",
+     "zaman": "2026-12-06T21:45+00:00"
+    },
+    {
+     "kaynak": "NPR World",
+     "baslik": "Gadi Eisenkot to become Israel's next prime minister",
+     "link": "https://www.npr.org/2026/12/07/nx-s1-6065583/gadi-eisenkot-to-become-israels-next-prime-minister",
+     "zaman": "2026-12-07T10:01+00:00"
+    },
+    {
+     "kaynak": "NPR World",
+     "baslik": "Gadi Eisenkot is set to become Israel's next prime minister: Here's what to know",
+     "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+     "zaman": "2026-12-07T14:01+00:00"
     }
    ]
   },
@@ -2560,45 +2523,6 @@
    ]
   },
   {
-   "baslik": "Gadi Eisenkot to become Israel's next prime minister",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "DW",
-    "NPR",
-    "NPR World"
-   ],
-   "ilk": "2026-12-06T19:30+00:00",
-   "son": "2026-12-07T10:01+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "DW",
-     "baslik": "Gadi Eisenkot: A former IDF general and Israel's next prime minister",
-     "link": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-06T19:30+00:00"
-    },
-    {
-     "kaynak": "NPR World",
-     "baslik": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
-     "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
-     "zaman": "2026-12-06T21:01+00:00"
-    },
-    {
-     "kaynak": "NPR",
-     "baslik": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaEN3bzFlUWRXTVlDeXNTblV3TnJXcFBzNjdUeFdaaHNGTUtnWnRueHUzc1ZFazMtU3FrTWNrcnZleE50anowTU9SR3JmYzdfdFV4S3BjUWdVVE5zV0lzQVE1UFBZeVZsTnFPTHJPZU15bXhBNlk1WUpoOG1zX0k3NjZWVlFIdw?oc=5",
-     "zaman": "2026-12-06T21:45+00:00"
-    },
-    {
-     "kaynak": "NPR World",
-     "baslik": "Gadi Eisenkot to become Israel's next prime minister",
-     "link": "https://www.npr.org/2026/12/07/nx-s1-6065583/gadi-eisenkot-to-become-israels-next-prime-minister",
-     "zaman": "2026-12-07T10:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2632,35 +2556,58 @@
    ]
   },
   {
-   "baslik": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-   "kaynak_sayisi": 3,
+   "baslik": "Iran says women can ride motorcycles - but only if they wear a hijab",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
     "BBC World",
-    "Euronews",
-    "NPR World"
+    "DW.com"
    ],
-   "ilk": "2026-12-06T20:45+00:00",
-   "son": "2026-12-07T07:45+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "ilk": "2026-12-07T09:15+00:00",
+   "son": "2026-12-07T14:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "Euronews",
-     "baslik": "Israel's Gadi Eisenkot says he has formed a government as he looks to replace Netanyahu as PM",
-     "link": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
-     "zaman": "2026-12-06T20:45+00:00"
-    },
-    {
-     "kaynak": "NPR World",
-     "baslik": "Israel's Gadi Eisenkot announces formation of government",
-     "link": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
-     "zaman": "2026-12-06T23:01+00:00"
+     "kaynak": "DW.com",
+     "baslik": "Iran allows women to ride motorcycles, but requires them to wear hijabs",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY0VSbWtGbG84LVRBVi10clhUWTJySnRXcFo2UGdBVUNnRUtYZmFTSFlXSHdIa29odzFxbWVvUlE3WTNjRTh5WWtOb1owN2NLWHhXQUxKenFTQTZJdllQdy1vWU9pTG1DZm82MjdGaGNIVmRmbjl3bmIyRWl0UkJtR3liTU4wZTNoN3FSOTZaWllDZW9mcmZfbzBuQnZfQk3SAZ8BQVVfeXFMUHNLaGdZNWwxS25Ya19YUWViR2psNkphV1A0d1VkSzdpelZESjdYUG02MHAxbkZjcXo5akRnYVV6Zkw4UTN2c29VZkUwRG5EUmNPcUp3Qm83NTFkcGdTTGdIdGJnN0FaY3FhYzRaV05QOTNIelFncWhyWGRCZElUZDNfcU81YVdLRkFXU1phMDdKRVR0a0ZhblFDWm9Haklv?oc=5",
+     "zaman": "2026-12-07T09:15+00:00"
     },
     {
      "kaynak": "BBC World",
-     "baslik": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-     "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-07T07:45+00:00"
+     "baslik": "Iran says women can ride motorcycles - but only if they wear a hijab",
+     "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-07T14:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "UK defense secretary backs NATO intercepting Russian missiles over Ukraine, media reports",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "The Kyiv Independent"
+   ],
+   "ilk": "2026-12-07T10:45+00:00",
+   "son": "2026-12-07T14:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Poland says intercepting Russian missiles over Ukraine requires NATO decision",
+     "link": "https://www.aa.com.tr/en/europe/poland-says-intercepting-russian-missiles-over-ukraine-requires-nato-decision/4150334",
+     "zaman": "2026-12-07T10:45+00:00"
+    },
+    {
+     "kaynak": "The Kyiv Independent",
+     "baslik": "UK defense secretary backs NATO intercepting Russian missiles over Ukraine, media reports",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQVoxM05IOVNjYVU2cjJuX19FRDJNY2tpdTFmNi15RjJUTVdjeWtZVy1wZHhwcWd1V1RZd2VkajRkcEl4ZFdvaVgweF8tQWszV1FpQ1hjcm9QNUd5VkhucEtIajhXclByd21hNjdzd0JwbS1XS0tmMWhxWlFQdDktUDlSZ3BMdTBMMU9iUHQyNGltdkU1U19mYlRvRDd3UGROcDJQZUdfLXg0MjdmQ2x4bUZhQUhkWXN1?oc=5",
+     "zaman": "2026-12-07T14:01+00:00"
     }
    ]
   },
@@ -4350,6 +4297,39 @@
    ]
   },
   {
+   "baslik": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "BBC World",
+    "Euronews",
+    "NPR World"
+   ],
+   "ilk": "2026-12-06T20:45+00:00",
+   "son": "2026-12-07T07:45+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "Israel's Gadi Eisenkot says he has formed a government as he looks to replace Netanyahu as PM",
+     "link": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
+     "zaman": "2026-12-06T20:45+00:00"
+    },
+    {
+     "kaynak": "NPR World",
+     "baslik": "Israel's Gadi Eisenkot announces formation of government",
+     "link": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+     "zaman": "2026-12-06T23:01+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+     "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-07T07:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Roscoe’s House Of Chicken And Waffles Shuts Its Doors",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -4914,34 +4894,6 @@
    ]
   },
   {
-   "baslik": "Jensen Huang 'certainly didn't tell us the whole truth,' GOP Rep. Moolenaar says",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "ABC News - Breaking News, Latest News and Videos",
-    "Yahoo"
-   ],
-   "ilk": "2026-12-06T18:15+00:00",
-   "son": "2026-12-07T01:15+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "ABC News - Breaking News, Latest News and Videos",
-     "baslik": "Nvidia CEO Jensen Huang 'certainly didn't tell us the whole truth,' GOP Rep. Moolenaar says",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPenEtNEtDQUZEQlZKdUlKZ0ROTWJBcko3cEI0cnZKb2FSOUNVNnBQNlZwaWhfcVpnQWxCcC1rdU1Odm5wVF9BN05zSXBmb1BJVjdRa0JNZmlwQUFDYXVjWmxydC0xY0I5RnpGeFE3VDNLQ2ZnV2J5Q2MwVmNUb0JmckZpaVQ4NlVkcTN3UzZvOG5ld9IBlwFBVV95cUxQZUdkS1FEWjUtOWtOZXlhZkZ2S001RnBUNFpINVlsc0hYZnpLd2dKRndEREVFd0lVM09WOUYwMjZVNW5pb3lPNUxLSHdQbEk5Y1JST1RTZVAxMTdJYmZJeFk3QXItbnBSZm9ITVFKMGw3bUgwY2hTVzVISHZucHhqeF9odklTTWNZb1JNQ1diUU1MM2JMeXQw?oc=5",
-     "zaman": "2026-12-06T18:15+00:00"
-    },
-    {
-     "kaynak": "Yahoo",
-     "baslik": "Jensen Huang 'certainly didn't tell us the whole truth,' GOP Rep. Moolenaar says",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNnNKVlg3WnN4TlhEa1NYVmV5cEs0SEJYdXczQXkzeFV2Sk9mUlIyUUJlTzNJR24tUlg5RHNvNW93Q3MtSEEzZGFyUVVSZmoxYkVuWGp2S0V6aUw1ZnAySVRhTGptU3U5QnNJOHFfdFROYjE1aG5sOUtWYy1VMnJ1WUUtVHZNeFRUNGlkZXd1bzgzMG5kaEJ5LQ?oc=5",
-     "zaman": "2026-12-07T01:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Dışişleri Bakanı Hakan Fidan: İran ve Ukrayna savaşlarının sona ermesini istiyoruz",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4966,34 +4918,6 @@
      "baslik": "Dışişleri Bakanı Hakan Fidan: İran ve Ukrayna savaşlarının sona ermesini istiyoruz",
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZGNMWmVqaG1BQmR1U1kzc3IwejZYeTdESlE3YmM1cElqUkd0S05oTnNsd3VzVWZXQ0lRTll2a25ZbG1JRUlqS1l0V2YzZXpzZzl4NlkzbjVQRWVkbDFfeEQzMC1wRVE3VW1HR3kwYzZ1Y0Z0RFNqRk9IRW81V3VreFVBdVkwWi1vb1hTMDhlYnl3ZUJRNmM4TGpKQk8ydkFBUWhEYzZycW9nRXpQTnJBcU05WEVka0hMQk9GZzR2Skc?oc=5",
      "zaman": "2026-12-06T22:40+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-06T17:30+00:00",
-   "son": "2026-12-06T22:30+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
-     "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-     "zaman": "2026-12-06T17:30+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
-     "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-     "zaman": "2026-12-06T22:30+00:00"
     }
    ]
   },
@@ -5082,34 +5006,6 @@
    ]
   },
   {
-   "baslik": "Jensen Huang will testify to House Intelligence Committee on Thursday",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC World",
-    "The Washington Post"
-   ],
-   "ilk": "2026-12-06T17:30+00:00",
-   "son": "2026-12-06T20:45+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-     "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
-     "zaman": "2026-12-06T17:30+00:00"
-    },
-    {
-     "kaynak": "The Washington Post",
-     "baslik": "Jensen Huang will testify to House Intelligence Committee on Thursday",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbXE0TmV2ekR5aHpVNFozT2ZaaVpRZlpEcVZYTVZSTTNKMlQyYXV5WDFOQnMxaTIzYjloa3pUUXp0Z0tubUc0bGJaUm1yU1h3cTlSYTkwT3IzNDFBanJBVHFQSjNoRjFYeklaWTJ5VWhXUXZhMzFhdUdNd2ljbmhUM09mR1NMRkEwbGE3N1IyeVpWc2dFU3I5S1VwVldOc2VlYVd0UTNhRW5PeDg5dnJWMzN4QQ?oc=5",
-     "zaman": "2026-12-06T20:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Watch Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5162,6 +5058,34 @@
      "baslik": "Saudi-led coalition says Houthi drone headed towards Riyadh intercepted",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRmh3T2ZkVWJINElNV1RYN2RzN2tUYzBLSDF0ekFDSmtxWUJaU1I1TE9CZl94RHU2N3V6eFhqbUJocGhXVlhmRzJuNUJUTVdTdXVTWlNGQURJMkFaZFpQTWJRNmZncGpwTWFPdncwdkFpakZuVG9uWFYxT3gxd0Z2TDROQTJvdlZ6SThUUmJhRnY4bV83czZYMXVoc000cjFzWFhtajhsUFJPTzA5UU1iMWdjR1I2XzlUcUpwanQzNWdJMHhGZjNn?oc=5",
      "zaman": "2026-12-06T19:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Schumer Retiring in 2028, Blanche: No Evidence of Nvidia Crimes",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-06T18:15+00:00",
+   "son": "2026-12-06T19:30+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Schumer Retiring in 2028, Blanche: No Evidence of Nvidia Crimes",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNekhraUlaZnZublVmMVhJZTBpVldZRGgzak81eUdWLWZiWUtibnlyeWE5N3BsVkhkQ2FQM3JCc2JQZEN0cDY3eUR6OG9TZC1KRjYxNGdITDh4TDJFLWlieWNqQnBOeXVrMGZBUzhrZGdSamxRbEQ5VXdlZFFrTkR2NnJ0MXZNNHZreVJTSHpsc3B2MVY0UDRKRkxkaDM1Ry1EZWt5UUlkMXNLbVBEd3c?oc=5",
+     "zaman": "2026-12-06T18:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Schumer Retiring in 2028, Blanche: No Evidence of Nvidia Crimes",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNekhraUlaZnZublVmMVhJZTBpVldZRGgzak81eUdWLWZiWUtibnlyeWE5N3BsVkhkQ2FQM3JCc2JQZEN0cDY3eUR6OG9TZC1KRjYxNGdITDh4TDJFLWlieWNqQnBOeXVrMGZBUzhrZGdSamxRbEQ5VXdlZFFrTkR2NnJ0MXZNNHZreVJTSHpsc3B2MVY0UDRKRkxkaDM1Ry1EZWt5UUlkMXNLbVBEd3c?oc=5",
+     "zaman": "2026-12-06T19:30+00:00"
     }
    ]
   },
@@ -5278,6 +5202,110 @@
    ]
   },
   {
+   "baslik": "Apple Watch'ta büyük tehlike: Konuşmaları dinliyor!",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Haber 7",
+    "Haber7"
+   ],
+   "ilk": "2026-12-07T10:45+00:00",
+   "son": "2026-12-07T14:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Haber7",
+     "baslik": "Apple Watch'ta büyük tehlike: Konuşmaları dinliyor!",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSjhIRHROY1dISjFQTFhJd0pCc3Q1VTE2YmxTQ3RCZ28xLXhvWXhnaFJsZUI3ZDMzSVJ5ekhMLWFVQ3c4MTIyemNfYU1kaFNGV0RaRERnUWlxNGpFNHhWenQ4MXBxUHFpR1ZKdk1FSXdwa19GMXZ3WEdSeHMwcFQ3c2FER0g1SGU5d3F6SWkxaDhxQi1qMHhqWtIBowFBVV95cUxPTk1wTTBYVlhqbDFjTTFQbmk4ajRMYTBQaVEtNW9hTnlsNHZfTkhRdHh2RVV5ZGl6cE1lZE44SENqc3VvZUxRTlcyTlEzVnExdFpuM3pCT0t3Snk3TU13MVVCRTZQYkdsRERLX0NHSlNFME9sQWdpX1Y1bjAxTmtxUHYtMG9UdVlIa0VFOWtBb1JTLTh0Q2ZBVDVRdUVNc1ZsNWxF?oc=5",
+     "zaman": "2026-12-07T10:45+00:00"
+    },
+    {
+     "kaynak": "Haber 7",
+     "baslik": "Apple Watch'ta büyük tehlike: Konuşmaları dinliyor!",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSjhIRHROY1dISjFQTFhJd0pCc3Q1VTE2YmxTQ3RCZ28xLXhvWXhnaFJsZUI3ZDMzSVJ5ekhMLWFVQ3c4MTIyemNfYU1kaFNGV0RaRERnUWlxNGpFNHhWenQ4MXBxUHFpR1ZKdk1FSXdwa19GMXZ3WEdSeHMwcFQ3c2FER0g1SGU5d3F6SWkxaDhxQi1qMHhqWtIBowFBVV95cUxPTk1wTTBYVlhqbDFjTTFQbmk4ajRMYTBQaVEtNW9hTnlsNHZfTkhRdHh2RVV5ZGl6cE1lZE44SENqc3VvZUxRTlcyTlEzVnExdFpuM3pCT0t3Snk3TU13MVVCRTZQYkdsRERLX0NHSlNFME9sQWdpX1Y1bjAxTmtxUHYtMG9UdVlIa0VFOWtBb1JTLTh0Q2ZBVDVRdUVNc1ZsNWxF?oc=5",
+     "zaman": "2026-12-07T14:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Convicted murderer swaps places with daughter to escape Belgian prison",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Reuters"
+   ],
+   "ilk": "2026-12-07T12:15+00:00",
+   "son": "2026-12-07T14:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Mother swaps with 15-year-old daughter in Belgian prison escape, media reports",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTXRpRkxmRlZXbWx3b2xFSDJRZFJ3US1MQjFjd3BON2N0a2VQYlIzdzZQSXkyLWNaSTVnSmFmVmcxRzhNSW1DbFk1eUR5c2I1bHJMcVdjTGZWVlNCazQwamxaMTNVUUxfYUFGaUlUcWppYWxOVFhOSWJhVmRVMjNGWms3b0ZmbUNyWlg5Smc5cUNBaGN4RTNiX2VaeTVrZUdjTDhpdE91MVBHQ3YyUDBaSW45UHI3WVU?oc=5",
+     "zaman": "2026-12-07T12:15+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Convicted murderer swaps places with daughter to escape Belgian prison",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYjZJUElYb012TEs5OV9oaHpKUkxmeGFUT3ZzenlUVVNfMlF2ZGVROFJOUGFOd0Mxb29ENVltYWNoUC1ieUJHMlBIdGk2NHRpRVdWdHBlUFN0U0FPWjVPTEFHZ25SY3pMaTZtRFVRcGNjSWRZbjRlYzBsVmMwVml6VzdkMW5RVUZnYXkwYngxNWJDRmNHUmJ1bw?oc=5",
+     "zaman": "2026-12-07T14:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Nolan's 'The Odyssey' leads Golden Globe nominations with nine nods",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Reuters"
+   ],
+   "ilk": "2026-12-07T13:45+00:00",
+   "son": "2026-12-07T14:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "‘The Odyssey’ leads Golden Globes nominations with 9 nods",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOU0yYXg4YzVzQ0RTQVVRTFdtRzcyMDlhSHpDeXhDbjkzMnFTNEFjUk5aSFB5VWJ3TUl5aFliOHdpUGhfMzhaMllxTl9TZUJsVjFjbU5PZTNteTEtMnBOeTUzY0tjR2NTaDlxN04xYXZybUxyenBJVDFDbUgxRV8ycW9zeTlIMUY3ODhvYVp3NXRqamZKaVg4Tw?oc=5",
+     "zaman": "2026-12-07T13:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Nolan's 'The Odyssey' leads Golden Globe nominations with nine nods",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMTZFUGNMWjEtOTF0SWRBQVVCR3Ewd0NQR3BFaE85YzVfQlR2R0EwQVJNYWVuaHQ1NzVCdlgxRFM1VkJGTmNtYlI4UFl2R1hjQjNvblVBMU1nU3RIU1huWjVDakM2bFJPbUdsbllVeE9zS09nZW4tc1VSaU5hVkNZdXhHaXFwa3BvT2ZMR2xqTHM5UVBOdGtKa0ZQUFZlcmJ1NzJSeUdCSDNzNkRyTzY4?oc=5",
+     "zaman": "2026-12-07T14:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "New York Times to buy film community platform Letterboxd for $330 million",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Reuters",
+    "The New York Times"
+   ],
+   "ilk": "2026-12-07T13:45+00:00",
+   "son": "2026-12-07T14:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "The New York Times",
+     "baslik": "New York Times Co. to Buy Letterboxd for $330 Million",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR0Z4R0ZMMHd3ZWdCZ25sdFZYMVVPU2lRQm9pT3kzOWZiNU5lbnZLbUZsZkZYblFyLXc4ZDIxWEtHUUdBdDFHVnBLN0JqRi1fc29RTThuS3ZzZjNkMkpvQ0tFNkI3d0xKNnlMWkpyd1pCZERILWhBUTJ1cHRsOVJvRUN4Y1ZqcFdLY2VBV28tdw?oc=5",
+     "zaman": "2026-12-07T13:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "New York Times to buy film community platform Letterboxd for $330 million",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ0Z0NUdJRjFFdEVob0VUWTZKYzViNHJvcUgydFZiS0dVbk1tMTRtbGNGblloNV9udG54aklPU2dVcDllaEF6Nkw2cWtSanMyY05Ua2kyRmtzTUFveU11b0xWVlFPdVpCNjQya0s0R0JEY1czQkJFTk1BcFJ4ZVhPNjBEbDZ0dmgwN3dBTW5DbkhNUnExbXFfS0c2cUwzZ0Q0ZGoxX1BRWU5qXzJTVWxSZWl5VWlFOFhocHJiVg?oc=5",
+     "zaman": "2026-12-07T14:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Insight with Haslinda Amin",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5299,6 +5327,32 @@
      "kaynak": "Bloomberg",
      "baslik": "Insight with Haslinda Amin",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TN2NyYzRmYkxFb1AtQS1Fd2paclFRVUR6a1h0TmZSTHUtWjlkdEU3T185Q203bFpldE9reEZrY0ZpWDBjU3ZpY29Yb3dibW15aTNtYk83RzFrZVNhSWJuM2FRTko?oc=5",
+     "zaman": "2026-12-07T13:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC World",
+    "France 24"
+   ],
+   "ilk": "2026-12-07T11:01+00:00",
+   "son": "2026-12-07T13:45+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "France 24",
+     "baslik": "US Senate Democratic leader Chuck Schumer to step down in 2028",
+     "link": "https://www.france24.com/en/video/20261207-us-senate-democratic-leader-chuck-schumer-to-step-down-in-2028",
+     "zaman": "2026-12-07T11:01+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+     "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-07T13:45+00:00"
     }
    ]
@@ -6590,84 +6644,6 @@
      "baslik": "Vestas Shares Plunge After Another Wind Turbine Blade Breaks",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWREQkdfSEZVTDRqSXBMZ2gySFJ3NkVnQ3FxMENLYXdsaVV1ZS04ZlNSZG9FMjE2N3JzZ3BwY1VhRFpLYjdObjRmT2lLZnVEeFp2eVVRSUJOOTl5UzFITUtfS1NUVlBIWHZ3MDZUcl82c3hfOGZxMnc3TVI5eW96MnlYVmpEeTJneTlnSm1CWjd4ZThoMHlSVHh0SjN6UEZnd1JHdkFEWFI3ZHgxb1l4WQ?oc=5",
      "zaman": "2026-12-07T11:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Failures in Global Climate Diplomacy Are Sparking a UN Rethink",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-07T10:30+00:00",
-   "son": "2026-12-07T11:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Failures in Global Climate Diplomacy Are Sparking a UN Rethink",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVGl2WVVITkktTjRIX01lVnlxcVd6QmRPcUdXZmU1aFR2OHl0YXR3d09nbGtKS2dQQUhISHdhR3Vkdl9jaGVfRldHTmN5NWdDU2dyWWhsWmpKcjVha1paN2oxN0t2NnRLLU1CQW43QmRDVHl6a05xMzZZcHl1YlVqMEgyNklqb3Z0LV9EN3RROVBfN1BsUjRfN1dTRGpOM2RmWXQ3bFNkeS12UzRIOGhiV0hYOA?oc=5",
-     "zaman": "2026-12-07T10:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Failures in Global Climate Diplomacy Are Sparking a UN Rethink",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVGl2WVVITkktTjRIX01lVnlxcVd6QmRPcUdXZmU1aFR2OHl0YXR3d09nbGtKS2dQQUhISHdhR3Vkdl9jaGVfRldHTmN5NWdDU2dyWWhsWmpKcjVha1paN2oxN0t2NnRLLU1CQW43QmRDVHl6a05xMzZZcHl1YlVqMEgyNklqb3Z0LV9EN3RROVBfN1BsUjRfN1dTRGpOM2RmWXQ3bFNkeS12UzRIOGhiV0hYOA?oc=5",
-     "zaman": "2026-12-07T11:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Conservative Lisnard surges in French election poll but trails Le Pen, Melenchon",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Euronews",
-    "Reuters"
-   ],
-   "ilk": "2026-12-07T06:01+00:00",
-   "son": "2026-12-07T10:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Conservative mayor of Cannes David Lisnard could tie with Marine Le Pen in French election run-off, poll says",
-     "link": "https://www.euronews.com/2026/12/07/conservative-mayor-of-cannes-david-lisnard-could-tie-with-marine-le-pen-in-french-election",
-     "zaman": "2026-12-07T06:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Conservative Lisnard surges in French election poll but trails Le Pen, Melenchon",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMDFXenphN2c3X0VPRTdiRDJBWGxZZTBOemh1LTc3cWcwbUNWa0JMM0N2N3hUdjRXbE9xNjhNTVM5UFlkQU9uWmtta3o5a2plUnpBc283N1FST2k5cnIzcVNUUXZuUkpnaWs3dmMtMjRCaGZ4QnhQRHFRM2NZUk5hYkhCczhEbGh0VGg4OWZhZzVUZ3VidjI4MzVndm9TdWF2WWIySGtCOEpFWVVMYzdHd295ZVE?oc=5",
-     "zaman": "2026-12-07T10:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Stock Movers: Genmab, Vestas, Standard Chartered",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-07T09:15+00:00",
-   "son": "2026-12-07T10:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Stock Movers: Genmab, Vestas, Standard Chartered",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSXpmaGZpQlJJWldMYlBKYXZ6TmVoRUs4bVEtQjNWaUNzeHpCNFRoVWlDMnMycTltbHB0UHBBYlFCUWE5WEFoYmNEcUhKRVRtaklRSW85aWZrdE1LVWxXU0tFWnhPQUZsaUNoTjJ0X2dSZW1WbGlBczlmYjNHUW5keEZITzBnUEJNR0l4Qnl2REExZGs3b1luRW95Und5cERCalpr?oc=5",
-     "zaman": "2026-12-07T09:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Stock Movers: Genmab, Vestas, Standard Chartered",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSXpmaGZpQlJJWldMYlBKYXZ6TmVoRUs4bVEtQjNWaUNzeHpCNFRoVWlDMnMycTltbHB0UHBBYlFCUWE5WEFoYmNEcUhKRVRtaklRSW85aWZrdE1LVWxXU0tFWnhPQUZsaUNoTjJ0X2dSZW1WbGlBczlmYjNHUW5keEZITzBnUEJNR0l4Qnl2REExZGs3b1luRW95Und5cERCalpr?oc=5",
-     "zaman": "2026-12-07T10:45+00:00"
     }
    ]
   }
