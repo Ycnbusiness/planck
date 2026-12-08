@@ -293,10 +293,140 @@
     "https://www.cumhuriyet.com.tr/ekonomi/2027-asgari-ucret-maratonu-basliyor-ilk-toplanti-icin-tarih-aciklandi-2561279"
    ],
    "yonlendirme": "yalnız kayıt"
+  },
+  {
+   "id": "fransa-493-aksam",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "avrupa",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-11-10-fransa-butce": [
+     35,
+     40
+    ],
+    "on-avrupa-fransa-fesih": [
+     25,
+     25
+    ]
+   },
+   "lr": 1.25,
+   "event": "Başbakan Lecornu 8 Aralık'ta 2027 sosyal güvenlik bütçesinin ilk bölümü için 49.3'ü kullandı; güvensizlik önergesi geçmezse bölüm oylamasız kabul edilecek. Sosyalistler ve LFI birer önerge verecek.",
+   "rationale": "Zayıf kanıt: 49.3 süreci ilerletiyor; güvensizlik oylaması bekliyor.",
+   "sources": [
+    "https://krro.com/2026/12/08/french-pm-forces-social-security-bill-through-parliament/",
+    "https://www.riotimesonline.com/france-lecornu-49-3-social-security-budget-2027-no-confidence",
+    "https://www.france24.com/en/france/20261208-french-pm-forces-social-security-bill-through-parliament-without-vote"
+   ],
+   "yonlendirme": "Günün Dosyası",
+   "hikaye": "fransa-siyaset",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.22,
+   "K": 2,
+   "onem": 0.44,
+   "turkiye_bagi": 0,
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması)"
+  },
+  {
+   "id": "saksonya-anhalt-aksam",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "avrupa",
+   "delta": 1,
+   "sorular": {
+    "risk-avrupa": [
+     69,
+     70
+    ]
+   },
+   "lr": 1.05,
+   "event": "Saksonya-Anhalt meclisi 8 Aralık'ta AfD'li Ulrich Siegmund'u ikinci turda eyalet başbakanı seçti. İkinci Dünya Savaşı'ndan beri ilk kez aşırı sağ bir parti bir eyaletin başına geçiyor.",
+   "rationale": "Emsal; ancak endeks ulusal hükümetleri ölçüyor, etki küçük.",
+   "sources": [
+    "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/",
+    "https://www.euronews.com/2026/12/08/saxony-anhalt-parliament-votes-on-afds-siegmund-as-state-premier-amid-protests",
+    "https://www.france24.com/en/europe/20261208-far-right-afd-on-brink-of-taking-power-in-east-german-state"
+   ],
+   "yonlendirme": "Günün Dosyası (sayısız)",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0.05,
+   "K": 2,
+   "onem": 0.1,
+   "turkiye_bagi": 1,
+   "editor": "YAYINLA (ayrı editör alt çalıştırması)"
+  },
+  {
+   "id": "katar-tanker-aksam",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {},
+   "event": "Katar, Umm Slal tankerine saldırıdan İran'ı sorumlu tuttu.",
+   "rationale": "İddia; UKMTO kaynağı belirlemedi. Sayı değişmedi.",
+   "sources": [
+    "https://www.dailysabah.com/world/mid-east/qatar-slams-iran-attack-on-lng-tanker-as-dangerous-escalation",
+    "https://www.arabnews.com/middle-east/qatar-condemns-iranian-attack-on-lng-tanker-as-dangerous-escalation-3015623"
+   ],
+   "yonlendirme": "Dosya 1. madde güncellendi",
+   "turkiye_bagi": 2,
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması)"
+  },
+  {
+   "id": "hamis-musayt-aksam",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-06-suudi-havalimani": [
+     43,
+     43
+    ]
+   },
+   "event": "Koalisyon: Hamis Muşayt'ta gaz tesisine Husi İHA'sı, en az 4 yaralı (ilk tespit).",
+   "rationale": "Üç havalimanından uzak; resmî uçuş durdurması görülmedi.",
+   "sources": [
+    "https://www.arabnews.pk/saudi-arabia/coalition-houthi-drone-targets-saudi-gas-facility-four-people-reported-injured-3009341",
+    "https://gulfnews.com/uae/government/uae-condemns-houthi-attack-on-saudi-gas-station-1.500775961"
+   ],
+   "yonlendirme": "yalnız kayıt",
+   "turkiye_bagi": 0
+  },
+  {
+   "id": "megaspeed-aksam",
+   "aksam": true,
+   "class": "KIRMIZI ÇİZGİ",
+   "sorular": {
+    "on-abdcin-h200-iptal": [
+     31,
+     31
+    ]
+   },
+   "event": "ABD, Nvidia çiplerini Çin'e yönlendirmekle suçladığı bir Çinli yönetici hakkında iddianame açıkladı.",
+   "rationale": "Süren dava; olasılık yok, sayı değişmedi.",
+   "sources": [
+    "https://www.news4jax.com/business/2026/12/08/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-us-indictment-alleges/"
+   ],
+   "yonlendirme": "yayın yok"
   }
  ],
  "ogle_tarama": {
   "pencere": "08.12 04:00 → 12:30 TSİ",
   "not": "Ana akış adayı yok. Yeni soru açılmadı: Quant hariç 70 açık soru, tavan dolu."
+ },
+ "aksam_tarama": {
+  "pencere": "08.12 12:30 → 20:20 TSİ",
+  "not": "Önemi ≥12 yeni olay yok. Yeni soru açılmadı (tavan dolu). ABD bütçesinde oylama sonucu bulunamadı; 22 korundu."
  }
 }

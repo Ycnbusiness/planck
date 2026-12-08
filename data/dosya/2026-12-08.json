@@ -1,11 +1,11 @@
 {
  "date": "8 ARALIK 2026",
- "durum": "sabah 3 + öğle 2 madde",
+ "durum": "sabah 3 + öğle 2 + akşam 2 madde",
  "items": [
   {
    "tag": "Hürmüz",
    "title": "Hürmüz'de bir gaz tankeri vuruldu ve yandı",
-   "text": "İngiliz denizcilik merkezi UKMTO'ya göre boğazdan çıkan bir sıvılaştırılmış gaz tankeri 7 Aralık'ta vuruldu; mürettebat güvende. Bir haftadan kısa sürede vurulan ikinci gaz tankeri; kimin vurduğu bilinmiyor.",
+   "text": "Katar'ın gaz tankeri Umm Slal 7 Aralık'ta Hürmüz'de vuruldu; mürettebat güvende. Katar İran'ı sorumlu tuttu; İran'ın yanıtı henüz görülmedi, İngiliz denizcilik merkezi UKMTO kaynağı bilmiyor.",
    "risk": "BOTAŞ 1 Ocak 2027'de konut doğal gazına zam yapar mı?",
    "from": 60,
    "to": 60,
@@ -26,7 +26,9 @@
    "kaynaklar": [
     "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/",
     "https://www.rivieramm.com/news-content-hub/lng-carrier-burning-as-barrage-of-vessel-attacks-around-strait-of-hormuz-cause-at-least-one-death-90807",
-    "https://wabx.net/2026/12/07/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk/"
+    "https://wabx.net/2026/12/07/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk/",
+    "https://www.dailysabah.com/world/mid-east/qatar-slams-iran-attack-on-lng-tanker-as-dangerous-escalation",
+    "https://www.arabnews.com/middle-east/qatar-condemns-iranian-attack-on-lng-tanker-as-dangerous-escalation-3015623"
    ]
   },
   {
@@ -132,6 +134,58 @@
    "kaynaklar": [
     "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
     "https://wkzo.com/2026/12/08/amazon-microsoft-ordered-to-comply-with-eus-big-tech-gatekeeper-rules/"
+   ]
+  },
+  {
+   "tag": "Fransa",
+   "title": "Fransa'da bütçe için oylamasız yol açıldı",
+   "text": "Başbakan Lecornu 8 Aralık'ta 2027 sosyal güvenlik bütçesinin ilk bölümü için 49.3'ü kullandı; güvensizlik önergesi geçmezse bölüm oylamasız kabul edilecek. Sosyalistler ve LFI birer önerge verecek.",
+   "risk": "Fransa'nın 2027 bütçesi 31 Aralık 2026'ya kadar parlamentodan geçer mi?",
+   "from": 35,
+   "to": 40,
+   "deadline": "31.12.2026",
+   "pdo": "Bütçe yıl sonuna yetişmezse geçici yasa devreye girer. Bireysel olarak yapılacak yok. İzlenecek: güvensizlik oylaması.",
+   "soru": "pb-2026-11-10-fransa-butce",
+   "hikaye": "fransa-siyaset",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.22,
+   "K": 2,
+   "onem": 0.44,
+   "turkiye_bagi": 0,
+   "kaynaklar": [
+    "https://krro.com/2026/12/08/french-pm-forces-social-security-bill-through-parliament/",
+    "https://www.riotimesonline.com/france-lecornu-49-3-social-security-budget-2027-no-confidence",
+    "https://www.france24.com/en/france/20261208-french-pm-forces-social-security-bill-through-parliament-without-vote",
+    "https://www.boursorama.com/impots/actualites/lecornu-active-le-49-3-sur-le-budget-2027-de-la-secu-motions-de-censure-du-ps-et-de-lfi-565e592aa24d1e5bebde6f840872754b"
+   ]
+  },
+  {
+   "tag": "Almanya",
+   "title": "AfD ilk kez bir Alman eyaletini yönetecek",
+   "text": "Saksonya-Anhalt meclisi 8 Aralık'ta AfD'li Ulrich Siegmund'u ikinci turda eyalet başbakanı seçti. İkinci Dünya Savaşı'ndan beri ilk kez aşırı sağ bir parti bir eyaletin başına geçiyor.",
+   "risk": null,
+   "nosoru": "AÇIK SORU SINIRIMIZ DOLU",
+   "pdo": "Eyaletler eğitim, polis ve göç kurallarının uygulanmasında söz sahibi. Orada yaşıyorsan yabancılar dairesi duyurularını izle.",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0.05,
+   "K": 2,
+   "onem": 0.1,
+   "turkiye_bagi": 1,
+   "kaynaklar": [
+    "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/",
+    "https://www.euronews.com/2026/12/08/saxony-anhalt-parliament-votes-on-afds-siegmund-as-state-premier-amid-protests",
+    "https://www.france24.com/en/europe/20261208-far-right-afd-on-brink-of-taking-power-in-east-german-state",
+    "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident"
    ]
   }
  ],

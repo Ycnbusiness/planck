@@ -12,7 +12,7 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 | [Asya piyasalarında satış ve müdahaleler](asya-piyasalar/HIKAYE.md) | şirketler/piyasa | 0 açık / 0 | 1 | 2026-11-26 |
 | [Buffett sonrası Berkshire](berkshire-buffett/HIKAYE.md) | ekonomi | 0 açık / 0 | 0 | 2026-12-02 |
 | [Süper El Niño ve gıda fiyatları](el-nino-gida/HIKAYE.md) | iklim | 2 açık / 2 | 0 | 2026-11-23 |
-| [Fransa'da bütçe ve hükümet krizi](fransa-siyaset/HIKAYE.md) | göç ve toplum | 2 açık / 2 | 0 | 2026-11-27 |
+| [Fransa'da bütçe ve hükümet krizi](fransa-siyaset/HIKAYE.md) | göç ve toplum | 2 açık / 2 | 0 | 2026-12-08 |
 | [Gazze ateşkesi, İstikrar Gücü ve yeniden yapılanma](gazze-ateskes/HIKAYE.md) | jeopolitik | 1 açık / 1 | 0 | 2026-11-30 |
 | [İklim: COP31 Antalya ve küresel müzakereler](iklim-cop31/HIKAYE.md) | iklim | 0 açık / 0 | 2 | 2026-11-23 |
 | [İspanya: 29 Kasım erken seçimi ve hükümet kurma](ispanya-siyaset/HIKAYE.md) | avrupa | 2 açık / 2 | 2 | 2026-11-30 |
@@ -33,5 +33,5 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 | [Türkiye: savunma anlaşmaları ve kritik altyapı](turkiye-guvenlik-altyapi/HIKAYE.md) | jeopolitik | 2 açık / 2 | 1 | 2026-11-23 |
 | [Türkiye–İran gaz sözleşmesi](turkiye-iran-gaz/HIKAYE.md) | enerji | 2 açık / 2 | 1 | 2026-11-28 |
 | [Uzay: Starship ve ay programı](uzay-starship/HIKAYE.md) | uzay | 2 açık / 2 | 0 | 2026-11-23 |
-| [Husi–Suudi cephesi](yemen-husi-suudi/HIKAYE.md) | catisma | 2 açık / 2 | 2 | 2026-12-06 |
+| [Husi–Suudi cephesi](yemen-husi-suudi/HIKAYE.md) | catisma | 2 açık / 2 | 2 | 2026-12-08 |
 | [Yapay zekâ ekonomisi: yatırım dalgası, piyasa, istihdam](yz-ekonomisi/HIKAYE.md) | teknoloji | 5 açık / 5 | 4 | 2026-12-07 |
