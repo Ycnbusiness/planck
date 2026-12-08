@@ -1,13 +1,9 @@
 {
- "guncelleme": "2026-12-08T21:01+00:00",
+ "guncelleme": "2026-12-08T21:15+00:00",
  "haber_sayisi": 3000,
  "kume_sayisi": 2216,
- "hatali_akislar": {
-  "Google News TR": "HTTP Error 429: Too Many Requests",
-  "Google News Business": "HTTP Error 429: Too Many Requests",
-  "GDELT": "HTTP Error 429: Too Many Requests"
- },
- "iki_kaynakli": 244,
+ "hatali_akislar": {},
+ "iki_kaynakli": 242,
  "kumeler": [
   {
    "baslik": "New York Times sues SpaceX over Grok copyright infringement",
@@ -74,28 +70,21 @@
   },
   {
    "baslik": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-   "kaynak_sayisi": 6,
+   "kaynak_sayisi": 5,
    "kaynaklar": [
     "Al Jazeera",
     "BBC World",
     "CNBC Top",
     "CNBC World",
-    "Kyiv Independent",
-    "© Alex Brandon, AP"
+    "Kyiv Independent"
    ],
-   "ilk": "2026-12-08T07:15+00:00",
+   "ilk": "2026-12-08T10:01+00:00",
    "son": "2026-12-08T20:30+00:00",
    "hikaye": [
     "rusya-ukrayna"
    ],
-   "puan": 14.5,
+   "puan": 12.5,
    "linkler": [
-    {
-     "kaynak": "© Alex Brandon, AP",
-     "baslik": "Live: Trump threatens to pull troops, cut Ukraine aid if US government shuts down",
-     "link": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
-     "zaman": "2026-12-08T07:15+00:00"
-    },
     {
      "kaynak": "CNBC Top",
      "baslik": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
@@ -343,61 +332,45 @@
    ]
   },
   {
-   "baslik": "Far-right AfD party to lead a German state for the first time since Nazi era",
-   "kaynak_sayisi": 5,
+   "baslik": "Anthropic restricts Claude AI models from being used to break cryptography",
+   "kaynak_sayisi": 4,
    "kaynaklar": [
-    "AP News",
-    "Al Jazeera",
-    "France 24",
-    "NPR World",
-    "The Times of Israel"
+    "Bloomberg.com",
+    "CNBC",
+    "CNBC Top",
+    "CNBC World"
    ],
-   "ilk": "2026-12-08T10:15+00:00",
-   "son": "2026-12-08T15:01+00:00",
-   "hikaye": [],
-   "puan": 11,
+   "ilk": "2026-12-08T18:30+00:00",
+   "son": "2026-12-08T21:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi",
+    "kripto"
+   ],
+   "puan": 10.5,
    "linkler": [
     {
-     "kaynak": "AP News",
-     "baslik": "Lawmaker loses vote to put far-right party in control of German state for first time since Nazi era",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
-     "zaman": "2026-12-08T10:15+00:00"
+     "kaynak": "CNBC Top",
+     "baslik": "Anthropic restricts Claude AI models from being used to break cryptography",
+     "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+     "zaman": "2026-12-08T18:30+00:00"
     },
     {
-     "kaynak": "AP News",
-     "baslik": "AfD loses initial vote for far-right party to govern a German state for first time since Nazi era",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
-     "zaman": "2026-12-08T11:01+00:00"
+     "kaynak": "CNBC World",
+     "baslik": "Anthropic restricts Claude AI models from being used to break cryptography",
+     "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+     "zaman": "2026-12-08T18:30+00:00"
     },
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "AfD loses first vote to put far-right party in control of German state",
-     "link": "https://www.aljazeera.com/news/2026/12/8/afd-loses-first-vote-to-put-far-right-party-in-control-of-german-state?traffic_source=rss",
-     "zaman": "2026-12-08T11:30+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Anthropic Bans Its Claude AI From Attempts to Break Cryptography",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYk1RaUtsS21KakJIMjB1MkxXNGo5WWhtRzlUTEdUTW5Yd2VzTE1sQzNSeDBwQlUyZVZ1N1pWMTRWRC04cktlOU5OVFZEenVGX0dEalZzU1dZRVUtQXN3b1gxWWZHWmtuc2xRUUlsVlZmRVNjNFRDTW5mRXl6YlVlMkJWd0lMQkJYNElZQ216WFFxMU1HWDNVUGE5cUluak03MzUwWUEzVEQyNV93cUJ5b2UwT3ByQQ?oc=5",
+     "zaman": "2026-12-08T18:45+00:00"
     },
     {
-     "kaynak": "NPR World",
-     "baslik": "A far-right party will lead a German state for the first time since the Nazi era",
-     "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
-     "zaman": "2026-12-08T12:45+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "A far-right party will lead a German state for the first time since the Nazi era",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
-     "zaman": "2026-12-08T12:45+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "'Dark day for democracy': Far-right party to lead a German state for first time since Nazi era",
-     "link": "https://www.france24.com/en/video/20261208-dark-day-for-democracy-far-right-party-to-lead-a-german-state-for-first-time-since-nazi-era",
-     "zaman": "2026-12-08T14:01+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Far-right AfD party to lead a German state for the first time since Nazi era",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZi1hbl95bHc1dUE0N2hfTHU0MHF1eVBQVVFjcGRoS3JXTzBObVJOYUpjMjJxU2N6anNQcGlYRXdrX2FoZzJyOGttcVZsaU9nNk5FLTdJemVYbHJaRm8tU004S3lNQ3d3VmlkUGRDUFZHcEZqVTVwU0tLN1lrVlRUZE01VHdyVmFqakgzTkdndWt0cXRBVWxRQjNpQlhlWDlxaENIaVhZRXVvem_SAbABQVVfeXFMT0wyR0xyYUIwRFNMeDlEV01ITnNUWW5PRl85eTR5UFhqTXdkUVZoRWtxUG9UZG5yOGltQ3h5UktEdm1rOURreFhDRTUxU2RCY2tzanFDZW1VcE9JSzR4STdQMkRmbGZLS01wNklvcDRSekpYcWpvRmt6ZUhuNFhybEJmdlJFNmFSb2JaNWZZM0tTbi1HY05SbnZhVzd1bnIxUmJhWmdIZEVsdXAxVDMtTV8?oc=5",
-     "zaman": "2026-12-08T15:01+00:00"
+     "kaynak": "CNBC",
+     "baslik": "Anthropic restricts Claude AI models from being used to break cryptography",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw?oc=5",
+     "zaman": "2026-12-08T21:15+00:00"
     }
    ]
   },
@@ -542,6 +515,65 @@
      "baslik": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-08T19:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Far-right AfD party to lead a German state for the first time since Nazi era",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "AP News",
+    "Al Jazeera",
+    "France 24",
+    "NPR World",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-08T10:15+00:00",
+   "son": "2026-12-08T15:01+00:00",
+   "hikaye": [],
+   "puan": 10,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Lawmaker loses vote to put far-right party in control of German state for first time since Nazi era",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
+     "zaman": "2026-12-08T10:15+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "AfD loses initial vote for far-right party to govern a German state for first time since Nazi era",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
+     "zaman": "2026-12-08T11:01+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "AfD loses first vote to put far-right party in control of German state",
+     "link": "https://www.aljazeera.com/news/2026/12/8/afd-loses-first-vote-to-put-far-right-party-in-control-of-german-state?traffic_source=rss",
+     "zaman": "2026-12-08T11:30+00:00"
+    },
+    {
+     "kaynak": "NPR World",
+     "baslik": "A far-right party will lead a German state for the first time since the Nazi era",
+     "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+     "zaman": "2026-12-08T12:45+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "A far-right party will lead a German state for the first time since the Nazi era",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
+     "zaman": "2026-12-08T12:45+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "'Dark day for democracy': Far-right party to lead a German state for first time since Nazi era",
+     "link": "https://www.france24.com/en/video/20261208-dark-day-for-democracy-far-right-party-to-lead-a-german-state-for-first-time-since-nazi-era",
+     "zaman": "2026-12-08T14:01+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Far-right AfD party to lead a German state for the first time since Nazi era",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZi1hbl95bHc1dUE0N2hfTHU0MHF1eVBQVVFjcGRoS3JXTzBObVJOYUpjMjJxU2N6anNQcGlYRXdrX2FoZzJyOGttcVZsaU9nNk5FLTdJemVYbHJaRm8tU004S3lNQ3d3VmlkUGRDUFZHcEZqVTVwU0tLN1lrVlRUZE01VHdyVmFqakgzTkdndWt0cXRBVWxRQjNpQlhlWDlxaENIaVhZRXVvem_SAbABQVVfeXFMT0wyR0xyYUIwRFNMeDlEV01ITnNUWW5PRl85eTR5UFhqTXdkUVZoRWtxUG9UZG5yOGltQ3h5UktEdm1rOURreFhDRTUxU2RCY2tzanFDZW1VcE9JSzR4STdQMkRmbGZLS01wNklvcDRSekpYcWpvRmt6ZUhuNFhybEJmdlJFNmFSb2JaNWZZM0tTbi1HY05SbnZhVzd1bnIxUmJhWmdIZEVsdXAxVDMtTV8?oc=5",
+     "zaman": "2026-12-08T15:01+00:00"
     }
    ]
   },
@@ -885,42 +917,6 @@
    ]
   },
   {
-   "baslik": "Anthropic Bans Its Claude AI From Attempts to Break Cryptography",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-08T18:30+00:00",
-   "son": "2026-12-08T18:45+00:00",
-   "hikaye": [
-    "yz-ekonomisi",
-    "kripto"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Anthropic restricts Claude AI models from being used to break cryptography",
-     "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-     "zaman": "2026-12-08T18:30+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Anthropic restricts Claude AI models from being used to break cryptography",
-     "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-     "zaman": "2026-12-08T18:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Anthropic Bans Its Claude AI From Attempts to Break Cryptography",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYk1RaUtsS21KakJIMjB1MkxXNGo5WWhtRzlUTEdUTW5Yd2VzTE1sQzNSeDBwQlUyZVZ1N1pWMTRWRC04cktlOU5OVFZEenVGX0dEalZzU1dZRVUtQXN3b1gxWWZHWmtuc2xRUUlsVlZmRVNjNFRDTW5mRXl6YlVlMkJWd0lMQkJYNElZQ216WFFxMU1HWDNVUGE5cUluak03MzUwWUEzVEQyNV93cUJ5b2UwT3ByQQ?oc=5",
-     "zaman": "2026-12-08T18:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Watch DOJ Says Chinese CEO Diverted Nvidia Chips to China",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1045,41 +1041,6 @@
    ]
   },
   {
-   "baslik": "U.S. State Department payment system hacked, shut down: NBC",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World",
-    "MSN"
-   ],
-   "ilk": "2026-12-08T07:30+00:00",
-   "son": "2026-12-08T17:30+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "MSN",
-     "baslik": "US State Department payment tool 'SHIFTS' shuts down after hack, NBC News reports",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDVGozTklSempfVnNLczljNWUyc1hLZ0dYSVF3U0FXMGN3Z3JULVRObXhfTzV3R0wtTWYtT0p1VVVjdm9qcGEwdmw4U3ZRRXB6T2M1UnpiWWNFLVk?oc=5",
-     "zaman": "2026-12-08T07:30+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "U.S. State Department payment system hacked, shut down: NBC",
-     "link": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
-     "zaman": "2026-12-08T17:30+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "U.S. State Department payment system hacked, shut down: NBC",
-     "link": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
-     "zaman": "2026-12-08T17:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1140,7 +1101,7 @@
     "abd-cin-teknoloji",
     "yz-ekonomisi"
    ],
-   "puan": 8.5,
+   "puan": 7.5,
    "linkler": [
     {
      "kaynak": "Bloomberg.com",
@@ -1175,7 +1136,7 @@
    "hikaye": [
     "siber-saldirilar"
    ],
-   "puan": 8.5,
+   "puan": 7.5,
    "linkler": [
     {
      "kaynak": "Anadolu (EN)",
@@ -1334,6 +1295,39 @@
      "baslik": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT05SQ2lCQXZRaEJjT2VzLWUxOFRkUnNfalh5V19yRF9Yc0JLSDFLNEhGNk1iN0VJYkl1VG8wMzRBVUs3WXE4ZE1PNk1zZW1xcENwMzhMdU93QmJ4MWc3TjctcnUxb0ZWUlgxZVU0TFQtYzVsd2V6dGhxa1M0NGp6LVBhMDZJTWvSAYwBQVVfeXFMT09saHlrZzBiZnpnM1kzSmhIRzdjaXk5LUZ4R1lBaWF5S3lBemx4Nk82dDljdFg3dVVMamREMElreng3cjB6TUZrc2M2cWJFeDkyUTRhTmZheFZCanhPaHVyVnhVeHlLNndLSGpXLWk2dmhCXzR1Ylh3MURGOHNWUUQ4OUh4V1k1a1EzT3U?oc=5",
      "zaman": "2026-12-08T12:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "UK to ban social media for under 16s from May",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "AP News",
+    "DW",
+    "WRAL"
+   ],
+   "ilk": "2026-12-08T08:04+00:00",
+   "son": "2026-12-08T21:15+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "DW",
+     "baslik": "UK youth social media ban set to start in May",
+     "link": "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-08T08:04+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "UK to ban social media for under 16s from May",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNGs1allBaEhMTVVBdlpPSjlFZ0YwSnU3T2tZQ182NFNIS2FmemxaOTU4cWF4RGdUN2VJNEI4eXZVTjhZWnplN1BhaXNncWUxazVmbTIwdThBZDRYNVVXTmRsSnFscVlYNW5FMUNPV08xUEhUcmVXYTY0WDFmcWFndF91N2k2Rmg3Mklyekd5SVNYbmM?oc=5",
+     "zaman": "2026-12-08T15:01+00:00"
+    },
+    {
+     "kaynak": "WRAL",
+     "baslik": "UK to ban social media for under 16s from May",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNk90YWhkTHRvTGs1OXY0U0pmZWZDOHRsb2NrMlZndC1iWHhPNE9ta2g2dzhIcVRhU3NFdGZ6cVUyeExjSDY4VnNWVTdBZkNTcms2cXNMZ1dwLTZ6WXNhXzV6c0hPdTRVcWFrbVpzQ1BPeExRREtBeEkyMlFPSUZTNlBxUzRBNHFiSFBkNWNxdHVyZEFyQ09rRS1MTVJyempOT2hHUUFzVkpYMFE?oc=5",
+     "zaman": "2026-12-08T21:15+00:00"
     }
    ]
   },
@@ -1820,6 +1814,74 @@
      "baslik": "US congresswoman Ocasio-Cortez announces 2028 campaign for Senate, passing on a presidential run",
      "link": "https://www.france24.com/en/americas/20261208-us-congresswoman-ocasio-cortez-announces-2028-campaign-for-senate-passing-on-a-presidential-run",
      "zaman": "2026-12-08T15:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Treasury yields edge higher ahead of Fed’s December meeting",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-08T07:30+00:00",
+   "son": "2026-12-08T21:15+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Treasury yields little changed ahead of Fed’s December meeting",
+     "link": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+     "zaman": "2026-12-08T07:30+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Treasury yields little changed ahead of Fed’s December meeting",
+     "link": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+     "zaman": "2026-12-08T07:30+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Treasury yields are little changed ahead of Fed’s December meeting",
+     "link": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+     "zaman": "2026-12-08T11:30+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Treasury yields edge higher ahead of Fed’s December meeting",
+     "link": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+     "zaman": "2026-12-08T21:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Iran Fills US Void at Doha Forum With a Show of Gulf Diplomacy",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-08T16:45+00:00",
+   "son": "2026-12-08T21:15+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Iran Fills US Void at Doha Forum With a Show of Gulf Diplomacy",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeGM2R0FTbWNWcF9YbW85TEJiY28yNjhBZF9mZFNsMFBxa2JrOHlhd0JCM05LZ2Z4Nm1VRHk1Y0dsbWxQb1Y0VG9lWkpxRkpWc0ZpTENOWVJ4ZXRtbUpqN1VSeWoyanowdzJjb284cUZVQ3VNV2FURFpHMklKaURMOWdOczNzUnhjamFhU1hrV3pFYmhYNDZlSVhzTTBxUDNTT3pvYWJBWUlscEdIU09WbHBGMA?oc=5",
+     "zaman": "2026-12-08T16:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Iran Fills US Void at Doha Forum With a Show of Gulf Diplomacy",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeGM2R0FTbWNWcF9YbW85TEJiY28yNjhBZF9mZFNsMFBxa2JrOHlhd0JCM05LZ2Z4Nm1VRHk1Y0dsbWxQb1Y0VG9lWkpxRkpWc0ZpTENOWVJ4ZXRtbUpqN1VSeWoyanowdzJjb284cUZVQ3VNV2FURFpHMklKaURMOWdOczNzUnhjamFhU1hrV3pFYmhYNDZlSVhzTTBxUDNTT3pvYWJBWUlscEdIU09WbHBGMA?oc=5",
+     "zaman": "2026-12-08T21:15+00:00"
     }
    ]
   },
@@ -2534,6 +2596,34 @@
      "kaynak": "Anadolu (EN)",
      "baslik": "Reports of abuse in UK creative industries rise following Russell Brand conviction, MPs told",
      "link": "https://www.aa.com.tr/en/europe/reports-of-abuse-in-uk-creative-industries-rise-following-russell-brand-conviction-mps-told/4152253",
+     "zaman": "2026-12-08T17:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "U.S. State Department payment system hacked, shut down: NBC",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-08T17:30+00:00",
+   "son": "2026-12-08T17:30+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "U.S. State Department payment system hacked, shut down: NBC",
+     "link": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+     "zaman": "2026-12-08T17:30+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "U.S. State Department payment system hacked, shut down: NBC",
+     "link": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
      "zaman": "2026-12-08T17:30+00:00"
     }
    ]
@@ -3390,40 +3480,6 @@
    ]
   },
   {
-   "baslik": "Oil Swings After Three-Day Slump as Attacks on Tankers Mount",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-08T12:45+00:00",
-   "son": "2026-12-08T15:01+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Oil Swings After Three-Day Slump as Attacks on Tankers Mount",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkJwUW93S0NuS0RBSHpEYkZNdVFpcDBJNU9ZQjVEczYwUHJwZDNKUXI4ZHdoZjM5ZlkwcDJScWxNTEZiNVBLeElCNzRLZ0NleHN0MkNseERqamYwM0VEajQxQi1EV3l2RjRBWURKTko2N1NYbk9kdjR0Ml9yNTNva2o1dHdwNUZ5UWNuY2lyOEZWUm00RDZyazFYU2Q?oc=5",
-     "zaman": "2026-12-08T12:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Oil Ticks Up After Three-Day Slump as Attacks on Tankers Mount",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkJwUW93S0NuS0RBSHpEYkZNdVFpcDBJNU9ZQjVEczYwUHJwZDNKUXI4ZHdoZjM5ZlkwcDJScWxNTEZiNVBLeElCNzRLZ0NleHN0MkNseERqamYwM0VEajQxQi1EV3l2RjRBWURKTko2N1NYbk9kdjR0Ml9yNTNva2o1dHdwNUZ5UWNuY2lyOEZWUm00RDZyazFYU2Q?oc=5",
-     "zaman": "2026-12-08T13:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Oil Swings After Three-Day Slump as Attacks on Tankers Mount",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkJwUW93S0NuS0RBSHpEYkZNdVFpcDBJNU9ZQjVEczYwUHJwZDNKUXI4ZHdoZjM5ZlkwcDJScWxNTEZiNVBLeElCNzRLZ0NleHN0MkNseERqamYwM0VEajQxQi1EV3l2RjRBWURKTko2N1NYbk9kdjR0Ml9yNTNva2o1dHdwNUZ5UWNuY2lyOEZWUm00RDZyazFYU2Q?oc=5",
-     "zaman": "2026-12-08T15:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Far-right AfD candidate wins landmark vote to lead German state for the first time since World War II",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3591,6 +3647,40 @@
      "baslik": "Banksy unveils tribute to actor Michael Caine in London",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hQV9kU1Vob2RET1RoU0c0Tm83T0xTcWJocFE2WDF3SlRrSE5oemxfU0xqaHRhYnVQSGpMQVpWbGVGUDYwVDBfY2dmcDZoSzRnQW1ZZTdTd21MRkFJaGQzcDlqcWFRSFhvWTBCVUFVTVlvQlRpQTVRbHRZQTQ?oc=5",
      "zaman": "2026-12-08T10:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Oil Swings After Three-Day Slump as Attacks on Tankers Mount",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-08T12:45+00:00",
+   "son": "2026-12-08T15:01+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Oil Swings After Three-Day Slump as Attacks on Tankers Mount",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkJwUW93S0NuS0RBSHpEYkZNdVFpcDBJNU9ZQjVEczYwUHJwZDNKUXI4ZHdoZjM5ZlkwcDJScWxNTEZiNVBLeElCNzRLZ0NleHN0MkNseERqamYwM0VEajQxQi1EV3l2RjRBWURKTko2N1NYbk9kdjR0Ml9yNTNva2o1dHdwNUZ5UWNuY2lyOEZWUm00RDZyazFYU2Q?oc=5",
+     "zaman": "2026-12-08T12:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Oil Ticks Up After Three-Day Slump as Attacks on Tankers Mount",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkJwUW93S0NuS0RBSHpEYkZNdVFpcDBJNU9ZQjVEczYwUHJwZDNKUXI4ZHdoZjM5ZlkwcDJScWxNTEZiNVBLeElCNzRLZ0NleHN0MkNseERqamYwM0VEajQxQi1EV3l2RjRBWURKTko2N1NYbk9kdjR0Ml9yNTNva2o1dHdwNUZ5UWNuY2lyOEZWUm00RDZyazFYU2Q?oc=5",
+     "zaman": "2026-12-08T13:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Oil Swings After Three-Day Slump as Attacks on Tankers Mount",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkJwUW93S0NuS0RBSHpEYkZNdVFpcDBJNU9ZQjVEczYwUHJwZDNKUXI4ZHdoZjM5ZlkwcDJScWxNTEZiNVBLeElCNzRLZ0NleHN0MkNseERqamYwM0VEajQxQi1EV3l2RjRBWURKTko2N1NYbk9kdjR0Ml9yNTNva2o1dHdwNUZ5UWNuY2lyOEZWUm00RDZyazFYU2Q?oc=5",
+     "zaman": "2026-12-08T15:01+00:00"
     }
    ]
   },
@@ -3822,35 +3912,42 @@
    ]
   },
   {
-   "baslik": "Treasury yields are little changed ahead of Fed’s December meeting",
+   "baslik": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
+    "BBC Business",
+    "BBC World"
    ],
-   "ilk": "2026-12-08T07:30+00:00",
+   "ilk": "2026-12-08T09:45+00:00",
    "son": "2026-12-08T11:30+00:00",
    "hikaye": [
-    "abd-ekonomi-fed"
+    "siber-saldirilar",
+    "abd-tarifeler"
    ],
    "puan": 5.5,
    "linkler": [
     {
-     "kaynak": "CNBC Top",
-     "baslik": "Treasury yields little changed ahead of Fed’s December meeting",
-     "link": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
-     "zaman": "2026-12-08T07:30+00:00"
+     "kaynak": "BBC World",
+     "baslik": "Retail giant Woolworths websites down after new suspected cyber-attack",
+     "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-08T09:45+00:00"
     },
     {
-     "kaynak": "CNBC World",
-     "baslik": "Treasury yields little changed ahead of Fed’s December meeting",
-     "link": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
-     "zaman": "2026-12-08T07:30+00:00"
+     "kaynak": "BBC Business",
+     "baslik": "Retail giant Woolworths websites down after new suspected cyber-attack",
+     "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-08T09:45+00:00"
     },
     {
-     "kaynak": "CNBC World",
-     "baslik": "Treasury yields are little changed ahead of Fed’s December meeting",
-     "link": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+     "kaynak": "BBC World",
+     "baslik": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+     "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-08T11:30+00:00"
+    },
+    {
+     "kaynak": "BBC Business",
+     "baslik": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+     "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-08T11:30+00:00"
     }
    ]
@@ -3908,35 +4005,6 @@
    ]
   },
   {
-   "baslik": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC Business",
-    "BBC World"
-   ],
-   "ilk": "2026-12-08T11:30+00:00",
-   "son": "2026-12-08T11:30+00:00",
-   "hikaye": [
-    "siber-saldirilar",
-    "abd-tarifeler"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-     "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-08T11:30+00:00"
-    },
-    {
-     "kaynak": "BBC Business",
-     "baslik": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-     "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-08T11:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3989,40 +4057,6 @@
      "baslik": "South Africa's ports operator races to restore container terminal operations after cyberattack",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYWpUUlpnYXBjUWNBWW44Sm50Q0d6MG5wMldXcVlEak1mQ2JpelEwQmJUNWdfUzZhdkNDVEZCTVdoUE5qNGxBakJTSDFhempoWTU1QW55NDgtb0ZMQlhuSFAxZUNscHJrUXpGYndhbGFkOGozVFhBcWFaa29PeWJTVXZsT2c0NjRxMzl6dlVLVkhienQ1N1NhQ1FzNGxxVVpTNU84THZKcDIzUnlvZWNzREZ30gG3AUFVX3lxTE0zSVJIUmZFSDZBUGJFeDdseG83OV8tNklQMjFCMDNJYkJiMmxRbUNNd2hCU01xa0hSRGVsT0hnQUFqdHJobXYzVlZuV01VeWMxbnRjQnpFaG9DZW9yTmVTRno3ZWJwY3ZfcjdzSEVIeXVVRFNocURLN3J2WjBxT1N5NHJkZHE4YUxTVUQ3RE1OZWd5Tm1kNXFDSDc2Zk1RRVJCSDRUaXp5ZktxaU5BeVZCajR1SEZqQQ?oc=5",
      "zaman": "2026-12-08T11:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Retail giant Woolworths websites down after new suspected cyber-attack",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC Business",
-    "BBC World"
-   ],
-   "ilk": "2026-12-08T07:15+00:00",
-   "son": "2026-12-08T09:45+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "Retail giant Woolworths websites down after new suspected cyberattack",
-     "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-08T07:15+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Retail giant Woolworths websites down after new suspected cyber-attack",
-     "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-08T09:45+00:00"
-    },
-    {
-     "kaynak": "BBC Business",
-     "baslik": "Retail giant Woolworths websites down after new suspected cyber-attack",
-     "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-08T09:45+00:00"
     }
    ]
   },
@@ -4107,6 +4141,58 @@
      "baslik": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
      "link": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
      "zaman": "2026-12-08T08:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Most German firms expect no economic recovery in 2027: Survey",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Reuters"
+   ],
+   "ilk": "2026-12-08T08:45+00:00",
+   "son": "2026-12-08T21:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Most German companies expect no economic upturn in 2027, survey shows",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWFVwY3N5Nk1tYzh5b1lIRE1ILS1rdFlhbS1pYURxYUNXVTBGUFZyMXZyN1pxZndFUjN0UnJvVXpFQy1tSS1SMFdIdERxN1U0bTRVMzZUYml4dFVfWThCaXpNelZWMHZ2bUQ4eUNwZWtIVEJ0bVBydHdmTzNjRWVxUDhsZ2haTV9NMFBBZGd0RldJQXlpNnN4Q3FfZklYeFdnLVlnUy1pNmI1bVhLLVJV?oc=5",
+     "zaman": "2026-12-08T08:45+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Most German firms expect no economic recovery in 2027: Survey",
+     "link": "https://www.aa.com.tr/en/economy/most-german-firms-expect-no-economic-recovery-in-2027-survey/4152477",
+     "zaman": "2026-12-08T21:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Celebrations and uncertainty: Syria two years after Assad's fall",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Euronews",
+    "France 24"
+   ],
+   "ilk": "2026-12-08T11:45+00:00",
+   "son": "2026-12-08T21:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "France 24",
+     "baslik": "Syria, two years after Assad's fall: Security, justice, economy top new govt challenges",
+     "link": "https://www.france24.com/en/video/20261208-syria-two-years-after-assad-s-fall-security-justice-economy-top-new-govt-challenges",
+     "zaman": "2026-12-08T11:45+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Celebrations and uncertainty: Syria two years after Assad's fall",
+     "link": "https://www.euronews.com/2026/12/08/celebrations-and-uncertainty-syria-two-years-after-assads-fall",
+     "zaman": "2026-12-08T21:15+00:00"
     }
    ]
   },
@@ -4211,38 +4297,6 @@
      "baslik": "Hezbollah urges nationwide strike in Lebanon over explosives case",
      "link": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
      "zaman": "2026-12-08T21:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Forbes Announces The 2026 World’s 100 Most Powerful Women List, With Sanae Takaichi Taking The No. 1 Spot",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Forbes"
-   ],
-   "ilk": "2026-12-08T07:30+00:00",
-   "son": "2026-12-08T20:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Japan’s Takaichi tops Forbes list of world's most powerful women",
-     "link": "https://www.aa.com.tr/en/asia-pacific/japan-s-takaichi-tops-forbes-list-of-worlds-most-powerful-women/4151358",
-     "zaman": "2026-12-08T07:30+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "FACTBOX – The world's most powerful women in 2026, according to Forbes",
-     "link": "https://www.aa.com.tr/en/world/factbox-the-worlds-most-powerful-women-in-2026-according-to-forbes/4152010",
-     "zaman": "2026-12-08T14:15+00:00"
-    },
-    {
-     "kaynak": "Forbes",
-     "baslik": "Forbes Announces The 2026 World’s 100 Most Powerful Women List, With Sanae Takaichi Taking The No. 1 Spot",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVUE1OXRtVzU3ajJIS0hFVnFzXy1SaFBFMlFTaWhUZWVKTjM2VFBrRk1EdTdhUWF5bWdIZ1duNHJwYkhDbG5tTGVwaXFrZ2lheS04T000MUNIYnZoVVZlOWhYRXY2UFFhaTh4NHlndlB6Z2c1ZzRtV011cXhVRGMxck42ZVZteldmWVltMGRodGFFOEc4b3hpSUhwRURyaEVMcXV4WXJiaTBDZ01vNXhCQl9qRHRGRlJka2NtdGE5cWRrX2M0NU5iVm1ieGxMNlg5VFNsY2J1Y0NyaDd0bGcw?oc=5",
-     "zaman": "2026-12-08T20:45+00:00"
     }
    ]
   },
@@ -6368,58 +6422,6 @@
      "kaynak": "Bloomberg",
      "baslik": "SLB Lands Well Construction Contracts With Chevron in Venezuela",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYUN3NERQdDRUSTRfdi1ZQkpkbkQ1VXdIaExDTDJHOGstcnJvMC1YTDJDM190UTBsTVlKclpuVzlKRGs0b2h2ZzB6ckJRZlFIcTlfWW1RdHozOFRQNXMwYktSSEN0VVFITDFwY0x0YTN6c3ZRc3NmZHhONHlEQW5WNGVqQjBTemlJQUhKT2dhd1VZRTRHNGVtMENDWnI5RDNoU1JCeEozanl5WmlUX19tQ2ZHSmY?oc=5",
-     "zaman": "2026-12-08T15:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Meloni’s Le Pen Outreach Sparks Rift in Italy’s Coalition",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-08T14:15+00:00",
-   "son": "2026-12-08T15:30+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Meloni’s Le Pen Outreach Sparks Rift in Italy’s Coalition",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOelRvRzk1NzFRX2kxUkVQTllEcjV0UWgySGE0NksyT0ZwMnBwSlBxbXVDNXFYaktKNEs5eUhfY1pWRmJaRE9wRDFPdUFMUXExeVVIMG5Danl4V0xEU000YzdTQ3FYZ1RNeVVLYWJBendkTnJDU0xmekdtUUJqeExkeVROVXgtU2JQdUFXQ1ZtSjVNbmFyOW5FYTFDV3NxYXhYRUdmTXd0eXVHRWhv?oc=5",
-     "zaman": "2026-12-08T14:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Meloni’s Le Pen Outreach Sparks Rift in Italy’s Coalition",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOelRvRzk1NzFRX2kxUkVQTllEcjV0UWgySGE0NksyT0ZwMnBwSlBxbXVDNXFYaktKNEs5eUhfY1pWRmJaRE9wRDFPdUFMUXExeVVIMG5Danl4V0xEU000YzdTQ3FYZ1RNeVVLYWJBendkTnJDU0xmekdtUUJqeExkeVROVXgtU2JQdUFXQ1ZtSjVNbmFyOW5FYTFDV3NxYXhYRUdmTXd0eXVHRWhv?oc=5",
-     "zaman": "2026-12-08T15:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "State Street Eyes Breaking Into Hot Tax Trade as Rivals Retreat",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-08T14:30+00:00",
-   "son": "2026-12-08T15:30+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "State Street Eyes Breaking Into Hot Tax Trade as Rivals Retreat",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX2ZvZGozT3dvc3paeVJNQ1IwV3VYcXhfNVJJdU85RGFSeDRlc3FjeG41SVBabGhibXBuRndORVA5WDl3VXdBSlJsMzFrS0drdThpTUo5ZHlhSkRpYWNrYXlkWTJoVzhILUNkRnZ5YVExdFliaUlvUWpJbXR1cE9EdHEtN0loNERRS09va2dmUS00cHZyUmIxU29ORGtvQWNjWWZyZXdWX0FsX1pSU2NsZUNyZjU?oc=5",
-     "zaman": "2026-12-08T14:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "State Street Eyes Breaking Into Hot Tax Trade as Rivals Retreat",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX2ZvZGozT3dvc3paeVJNQ1IwV3VYcXhfNVJJdU85RGFSeDRlc3FjeG41SVBabGhibXBuRndORVA5WDl3VXdBSlJsMzFrS0drdThpTUo5ZHlhSkRpYWNrYXlkWTJoVzhILUNkRnZ5YVExdFliaUlvUWpJbXR1cE9EdHEtN0loNERRS09va2dmUS00cHZyUmIxU29ORGtvQWNjWWZyZXdWX0FsX1pSU2NsZUNyZjU?oc=5",
      "zaman": "2026-12-08T15:30+00:00"
     }
    ]
