@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "sorular": [
   {
    "id": "risk-catisma",
@@ -467,8 +467,8 @@
    "taban": "Motor %70 (quant/motor.py)",
    "mercekler": [],
    "on_otopsi": "Enflasyon Raporu'nda tahmin yukarı çekilir ve Kurul beklemeyi seçer.",
-   "motor": 70,
-   "p": 62,
+   "motor": 6.0,
+   "p": 6,
    "ilk_p": 62,
    "durum": "acik",
    "sonuc": null,
@@ -479,8 +479,15 @@
      "p": 62,
      "motor": 70,
      "neden": "göç: quant.json"
+    },
+    {
+     "t": "2026-12-08",
+     "p": 6,
+     "motor": 6.0,
+     "neden": "08.12 Motor yeniden hesabı: AA Finans anketi (4 Aralık) 20 ekonomistten 19 sabit %36, 1 indirim; ForInvest 1 Aralık 16/1. Güç Okuma: karar PPK'da; 26.11 repo arası bedelli sıkılaştırma sinyali, Fed artırımı aynı yönde, denge sabit. Sicil quant.json (%6) ile eşitlendi; kayıt gecikmeliydi. Sessiz izleme."
     }
-   ]
+   ],
+   "sessiz": true
   },
   {
    "id": "q-tr-tufe-30",
@@ -1714,8 +1721,8 @@
     "Uluslararası ilişkiler: yazılı ABD–İran anlaşması Hürmüz'ü açarsa Brent hızla 70'lere inebilir"
    ],
    "on_otopsi": "Yanılırsak en olası sebep: Ocak'ta ÖTV veya KDV ayarlaması ya da kurdaki sıçramanın petroldeki düşüşü silmesi; ya da tersine, ani bir İran anlaşmasının petrolü 75 doların altına indirmesi.",
-   "motor": 42.0,
-   "p": 33,
+   "motor": 56.0,
+   "p": 52,
    "ilk_p": 25,
    "durum": "acik",
    "sonuc": null,
@@ -1780,6 +1787,12 @@
      "p": 33,
      "motor": 42.0,
      "neden": "not: 3 Aralık zammıyla İstanbul motorin ~91,3–91,5 TL (Yeni Asır); sayı değişmedi."
+    },
+    {
+     "t": "2026-12-08",
+     "p": 52,
+     "motor": 56.0,
+     "neden": "08.12 Motor yeniden hesabı (kesin girdi: pompa 91,50→≈85,78 TL, 8 Aralık; AA/NTV). ÖTV 1 Ocak 13,90 TL, kur ayda %1,25, oynaklık %50 → Motor 56. Üç geçiş: dış 56, iç 52, karşı 43; medyan 52. Motor altı −4: Hürmüz saldırıları yukarı sıçrama riski."
     }
    ],
    "bagli": "risk-enerji"
@@ -2239,8 +2252,8 @@
     "siyasi-ekonomi"
    ],
    "on_otopsi": "Yanılırsak: Kasım TÜFE yukarı sürpriz yaptıysa ya da kur/rezerv baskısıyla TCMB duraklamayı seçtiyse.",
-   "motor": 48.0,
-   "p": 45,
+   "motor": 6.0,
+   "p": 6,
    "ilk_p": 70,
    "durum": "acik",
    "sonuc": null,
@@ -2275,8 +2288,15 @@
      "p": 45,
      "motor": 48.0,
      "neden": "Motor yeniden hesabı (editör DÜZELT, 27.11): iki referans sınıfı ayrışıyor — (a) karar Kasım anketi medyanı (%35) yönünde: 72; (b) haftalık repo ihalelerine ara verilen son iki durumda sonraki PPK'da indirim yok (Mart 2025 → 17.04.2025 artırım %42,5→%46; Mart 2026 → 12.03.2026 sabit %37), Laplace (0+1)/(2+2)=25. Motor = ortalama 48; yayın %45 (Claude −3). Kaynaklar: TCMB DUY2026-51/52, BloombergHT."
+    },
+    {
+     "t": "2026-12-08",
+     "p": 6,
+     "motor": 6.0,
+     "neden": "08.12 Motor yeniden hesabı: AA Finans anketi (4 Aralık) 20 ekonomistten 19 sabit %36, 1 indirim; ForInvest 1 Aralık 16/1. Güç Okuma: karar PPK'da; 26.11 repo arası bedelli sıkılaştırma sinyali, Fed artırımı aynı yönde, denge sabit. Sicil quant.json (%6) ile eşitlendi; kayıt gecikmeliydi. Sessiz izleme."
     }
-   ]
+   ],
+   "sessiz": true
   },
   {
    "id": "pk-2026-11-18-brent-90-yilsonu",
@@ -2292,8 +2312,8 @@
     "enerji"
    ],
    "on_otopsi": "Yanılırsak: Hürmüz/ABD–İran tarafında beklenmedik ateşkes ya da tersine arz kesintisi.",
-   "motor": 38.0,
-   "p": 39,
+   "motor": 55.0,
+   "p": 54,
    "ilk_p": 42,
    "durum": "acik",
    "sonuc": null,
@@ -2358,6 +2378,12 @@
      "p": 39,
      "motor": 38.0,
      "neden": "04.12 akşam: Brent gün içinde ≈−%2,2–2,6 ile ≈90,5–90,9 $ (AP, BigGo, TipRanks). LR 1,15."
+    },
+    {
+     "t": "2026-12-08",
+     "p": 54,
+     "motor": 55.0,
+     "neden": "08.12 Motor yeniden hesabı: Brent 89,34 $ (Reuters, 01:15 GMT), 23 gün → %55; Claude −1 (Hürmüz)."
     }
    ]
   },
@@ -2640,7 +2666,7 @@
    ],
    "on_otopsi": "Yanılırsak: formül politika faizine değil başka bir orana bağlıysa (teyit edilmemiş varsayım).",
    "motor": 60,
-   "p": 58,
+   "p": 43,
    "ilk_p": 58,
    "durum": "acik",
    "sonuc": null,
@@ -2651,6 +2677,12 @@
      "p": 58,
      "motor": 60,
      "neden": "açılış (pilot hafta 1). Okura: kredi kartı borcu. Claude −2: formül teyitsiz."
+    },
+    {
+     "t": "2026-12-08",
+     "p": 43,
+     "motor": 60,
+     "neden": "08.12: bağlı TCMB Aralık indirimi beklentisi düştü (LR 0,5 → 41; tek olay ±15 sınırı → 43)."
     }
    ],
    "bagli": "pk-2026-11-18-tcmb-aralik-35"
@@ -2734,8 +2766,8 @@
     "enerji"
    ],
    "on_otopsi": "Yanılırsak: oynaklık varsayımı yanlış (savaş primi sönümlendiyse düşük, yeni arz şokunda yüksek).",
-   "motor": 46.0,
-   "p": 38,
+   "motor": 25.0,
+   "p": 25,
    "ilk_p": 52,
    "durum": "acik",
    "sonuc": null,
@@ -2806,6 +2838,12 @@
      "p": 38,
      "motor": 46.0,
      "neden": "06.12: Brent 4 Aralık'ta haftayı ~91,6 $ ve ~%5 haftalık kayıpla kapattı (ABD istihdamı, stok artışı); 31 Aralık'a 18 işlem günü kaldı. Hafta sonu Fujairah açığında saldırılar ve İran'ın beş tanker iddiası yukarı risk; net aşağı."
+    },
+    {
+     "t": "2026-12-08",
+     "p": 25,
+     "motor": 25.0,
+     "neden": "08.12 Motor yeniden hesabı: Brent 89,34 $, eşik +%11,9, σ %45 → %25."
     }
    ]
   },
@@ -3918,6 +3956,36 @@
      "p": 15,
      "motor": 10,
      "neden": "açılış; Güç Okuma: karar iki özel komitede, engel değerleme; bitiş SEC bildirimiyle (bedelli sinyal), ortak yönetici isteği yukarı çeker. Denge olumsuz."
+    }
+   ]
+  },
+  {
+   "id": "pk-2026-12-08-abd-kapanma",
+   "kanal": "news",
+   "tur": "olay",
+   "q": "ABD'de federal hükümet 18 Aralık 2026'ya kadar kısmen ya da tamamen kapanır mı?",
+   "acilis": "2026-12-08",
+   "deadline": "2026-12-18",
+   "kriter": "12–18 Aralık 2026 arasında (ABD Doğu saati) en az bir federal kurumun bütçe yetkisi sona erer ve OMB ya da kurum kapanma planını uygulamaya başlarsa EVET. Hafta sonu dahil 24 saatten kısa süren, çalışanların izne çıkarılmadığı teknik kesinti HAYIR.",
+   "kaynak_cozum": "OMB duyurusu; Reuters/AP",
+   "taban": "Taban yargısal: sayılmış referans sınıfı yok; Trump'ın ikinci döneminde üç kapanma yaşandı (Yahoo News). Motor %25. Piyasa kıyası ≈%22–27.",
+   "mercekler": [
+    "Siyaset bilimi: Demokratlar Ocak'ta çoğunluğu alacak, beklemek kazançlı — aşağı",
+    "Oyun teorisi: İran savaş fonu pazarlığı ve daralan takvim — yukarı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: kısa vadeli uzatmanın usul engeliyle cuma gecesine yetişmemesi.",
+   "motor": 25,
+   "p": 22,
+   "ilk_p": 22,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-12-08",
+     "p": 22,
+     "motor": 25,
+     "neden": "açılış; Güç Okuma (ayrı çalıştırma): sade uzatma iki tarafın çıkış kapısı, denge kapanma aleyhine. Motor altı −3: zorlamak istemeyen Demokratlar ve hazır sade tasarı."
     }
    ]
   }

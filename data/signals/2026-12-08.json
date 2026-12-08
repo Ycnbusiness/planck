@@ -1,0 +1,192 @@
+{
+ "date": "2026-12-08",
+ "scan_window": "07.12 akşam → 08.12 07:00 TSİ",
+ "yontem": "Yöntem v2.2; eski formül onem_eski alanında",
+ "hakem": {
+  "vadesi_gelen": [],
+  "not": "kapanış yok"
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 1,
+  "yesil": 4,
+  "not": "2031 endeksi değişmedi. Kullanılmadı: ABD Dışişleri ödeme sistemi (haber puanı 3), Fed 9 Aralık (beklenen; 5 Aralık'ta işlendi), İran'ın üç tanker mayın iddiası (teyitsiz), Gazze'de Hamas komutanı haberi (şiddet/kırmızı çizgi)."
+ },
+ "events": [
+  {
+   "id": "motorin-indirim",
+   "class": "SARI",
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-11-11-motorin-90": [
+     33,
+     52
+    ],
+    "pk-2026-11-18-brent-90-yilsonu": [
+     39,
+     54
+    ],
+    "pk-2026-11-18-brent-100-dokunma": [
+     38,
+     25
+    ]
+   },
+   "lr": "Motor yeniden hesabı (kesin girdi)",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.79,
+   "K": 3,
+   "onem": 2.37,
+   "turkiye_bagi": 2,
+   "onem_eski": "|19| × TR 2 × etki 2 = 76 (≥12)",
+   "uc_hesap": [
+    56,
+    52,
+    43
+   ],
+   "uc_insan_kapisi": [
+    true,
+    true,
+    true
+   ],
+   "bahis_testi": true,
+   "event": "Motorin 8 Aralık'ta 5,72 TL indi (İstanbul Avrupa 91,50→≈85,78 TL). Brent 89,34 $.",
+   "rationale": "Pompa fiyatı eşiğin altına indi; 1 Ocak ÖTV adımı hesaba dahil.",
+   "sources": [
+    "https://www.ntv.com.tr/ntvpara/tabelalar-degisecek-motorine-buyuk-indirim-geliyor-1754372",
+    "https://www.bolgegazetesivan.com/motorine-indirim-geldi-motorin-kac-tl-oldu-indirim-ne-kadar-ne-zaman-pompaya-yansiyacak",
+    "https://wabx.net/2026/12/07/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk/"
+   ],
+   "hikaye": "petrol-akaryakit",
+   "yonlendirme": "Reel 11:00 + carousel 12:00",
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması)"
+  },
+  {
+   "id": "hurmuz-lng-tanker",
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-11-18-botas-ocak-zam": [
+     60,
+     60
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "hikaye": "petrol-akaryakit",
+   "onem_eski": "Δ 0 → 0",
+   "event": "İngiliz denizcilik merkezi UKMTO'ya göre boğazdan çıkan bir sıvılaştırılmış gaz tankeri 7 Aralık'ta vuruldu; mürettebat güvende. Bir haftadan kısa sürede vurulan ikinci gaz tankeri.",
+   "rationale": "Türkiye gazının bir kısmını gemiyle alıyor; uzayan saldırılar dünya gaz fiyatını yükseltebilir. Sayı değişmedi. İzlenecek: BOTAŞ'ın Ocak tarifesi.",
+   "sources": [
+    "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/",
+    "https://www.rivieramm.com/news-content-hub/lng-carrier-burning-as-barrage-of-vessel-attacks-around-strait-of-hormuz-cause-at-least-one-death-90807",
+    "https://wabx.net/2026/12/07/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk/"
+   ],
+   "yonlendirme": "Günün Dosyası",
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması)"
+  },
+  {
+   "id": "abd-kapanma",
+   "class": "YEŞİL",
+   "risk": "kurumlar",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-08-abd-kapanma": [
+     null,
+     22
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.69,
+   "K": 2,
+   "onem": 1.38,
+   "turkiye_bagi": 1,
+   "hikaye": "abd-kurumlar",
+   "onem_eski": "Δ 0 → 0",
+   "event": "Kongre bütçeyi 11 Aralık gece yarısına kadar geçirmezse kurumların bir kısmı kapanır. Başkan Trump, bu durumda yurt dışındaki askerleri çekeceğini ve Ukrayna yardımını keseceğini söyledi.",
+   "rationale": "Kısa süreli bir bütçe uzatması masada. ABD'ye uçacaklar havalimanı için ek süre ayırabilir. İzlenecek: Temsilciler Meclisi oylaması.",
+   "sources": [
+    "https://www.thenationalnews.com/news/us/2026/12/07/trump-threatens-foreign-aid-cuts-and-ending-ukraine-support-if-government-shuts-down/",
+    "https://www.yahoo.com/news/politics/article/with-a-government-shutdown-looming-congress-remains-divided-over-key-issues-180815287.html",
+    "https://www.abc12.com/news/trump-threatens-to-cut-off-ukraine-pull-troops-from-around-world-if-government-shuts-down/article_a8ad77e1-8213-5bf6-a686-025763927a15.html"
+   ],
+   "yonlendirme": "Günün Dosyası",
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması)"
+  },
+  {
+   "id": "nvidia-cin-sartlari",
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "sorular": {
+    "on-abdcin-h200-iptal": [
+     31,
+     31
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "hikaye": "nvidia-huang",
+   "onem_eski": "Δ 0 → 0",
+   "event": "Nvidia 2020'de Mellanox'u alırken Çin'e, şirketin mühendislik ekibini İsrail'de tutma sözü vermiş. Nvidia'ya göre bu kamuya açık değildi ama gizli de değildi; hisse 7 Aralık'ta yüzde 5,7 düştü.",
+   "rationale": "Kongre'de Çin'e çip satışı tartışması sertleşiyor; yeni kısıt yapay zekâ hizmetlerini pahalılaştırabilir. İzlenecek: ABD Ticaret Bakanlığı duyuruları.",
+   "sources": [
+    "https://www.wfmz.com/business/nvidia-ceo-jensen-huang-will-face-another-congressional-panel-as-lawmakers-press-security-concerns/article_38c75b55-ee04-5b99-a189-e821de86089f.html",
+    "https://finance.yahoo.com/technology/article/nvidias-secret-agreement-shareholder-lawsuit-send-stock-lower-211322549.html"
+   ],
+   "yonlendirme": "Günün Dosyası",
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması)"
+  },
+  {
+   "id": "tcmb-beklenti",
+   "class": "YEŞİL",
+   "risk": null,
+   "delta": 0,
+   "sorular": {
+    "pk-2026-11-18-tcmb-aralik-35": [
+     45,
+     6
+    ],
+    "q-tcmb-aralik": [
+     62,
+     6
+    ]
+   },
+   "event": "AA anketinde 20 ekonomistin 19'u 10 Aralık'ta faizin %36'da kalmasını bekliyor (4 Aralık).",
+   "rationale": "Yeni olay değil, kayıt düzeltmesi; %10 altı sessiz, yayın yok.",
+   "turkiye_bagi": 2,
+   "sources": [
+    "https://www.cnnturk.com/ekonomi/tcmbnin-aralik-ayi-faiz-karari-beklentisi-belli-oldu-3501884",
+    "https://www.tgrthaber.com/ekonomi/merkez-bankasi-aralik-faiz-karari-beklenti-anketi-aciklandi-20-ekonomistten-19u-tek-3375264"
+   ],
+   "yonlendirme": "yalnız sicil"
+  }
+ ]
+}

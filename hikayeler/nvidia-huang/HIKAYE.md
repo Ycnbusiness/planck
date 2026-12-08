@@ -34,6 +34,7 @@ Jensen Huang 12 Kasım'da, ABD yetkililerinin Çin istihbaratıyla bağlantılı
 | 2026-12-05 | ABD Enerji Bakanı / Nvidia | Huang'ın güvenlik izninin kaldırıldığı ve geri verilmesinin beklenmediği açıklandı; Nvidia iç kontrol zafiyeti gerekçesiyle 10-Q'yu erteledi | kısıtlama baskısı ↑ | bedelli (resmî açıklama + SEC dosyalaması) | orta | NBC News, The Hill, CNBC, Fortune, CBS |
 | 2026-12-04 | Nvidia yönetim kurulu / ABD Enerji Bakanı | 10-Q 'önemli zafiyet' gerekçesiyle ertelendi; kurul göreve dönen CEO Huang'ın ilişkilerini soruşturuyor; Huang'ın güvenlik izni kaldırıldı, geri verilmesi planlanmıyor | Washington güveni ↓ | bedelli (SEC takvimi kaçtı) | yüksek | CBS, NBC, Bloomberg, AP |
 | 2026-12-06/07 | Nvidia | Tayvan sevkiyatlarını ABD kurallarına uygunluk için inceliyor; Taiex gün içi −%5 | denetim ↑ | bedelli (resmî bildirim) | orta | Bloomberg, Taipei Times |
+| 2026-12-07 | AP / CBS | 2020 Mellanox onayında Çin'in açıklanmayan şartları; hisse −%5,7 | kısıtlama ↑ (zayıf) | bedelli (fiyat) | zayıf | AP, Yahoo Finance |
 
 ## Denge
 17 Kasım'dan sonra olumlu sinyaller ağır bastı: engeli kaldırabilecek tek merci (ABD hükümeti) açıkça dönüşten yanaydı, karar vericinin çıkarı (hisse) aynı yöndeydi, kurulun "niyet yok" açıklaması bedelsizdi. Biz %15 dedik; bu okumayla 20 Kasım'da en az %45–55 olmalıydı (Neden Yanıldık #2).

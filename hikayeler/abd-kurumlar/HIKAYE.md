@@ -12,6 +12,7 @@ _Doldurulacak._
 ## Rüzgâr kaydı (her yeni haber bir satır; bedelli sinyal ağır)
 | Tarih | Kim | Ne (kendi cümlemizle) | Yön | Bedel | Ağırlık | Kaynak |
 |---|---|---|---|---|---|---|
+| 2026-12-07 | ABD Başkanı / Kongre | Bütçe son günü 11 Aralık; kapanırsa asker çekme ve Ukrayna yardımını kesme tehdidi; Temsilciler Meclisi sade uzatma düşünüyor; İran savaş fonu pazarlığı tıkalı | kapanma aleyhine hafif | bedelsiz | orta | CNN, The National, Yahoo |
 
 ## Denge
 _Olumlu / olumsuz hangisi ağır basıyor ve neden._

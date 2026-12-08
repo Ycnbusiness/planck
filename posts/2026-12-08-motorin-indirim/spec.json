@@ -1,0 +1,89 @@
+{
+ "date": "8 ARALIK 2026",
+ "tag": "Akaryakıt",
+ "haber": {
+  "title": "Motorine 5,72 TL indirim: litre 90 TL'nin altında",
+  "text": "Motorinin litresi 8 Aralık'ta 5,72 TL ucuzladı. İstanbul Avrupa yakasında fiyat 91,50 TL'den yaklaşık 85,78 TL'ye indi; 50 litrelik depo 286 TL daha ucuz. Brent petrol 8 Aralık sabahı 89,34 dolardı.",
+  "kaynak": "AA · NTV · REUTERS"
+ },
+ "neden": {
+  "text": "Hürmüz'de tankerler vuruluyor, ama petrol dört gündür düşüyor. Çünkü piyasa arz fazlası bekliyor.",
+  "taraflar": [
+   [
+    "Petrol piyasası",
+    "Reuters'a konuşan bir analiste göre bazı bölgelerde arz talebi aşmaya başladı. Suudi Arabistan Asya'ya satış fiyatını düşürdü."
+   ],
+   [
+    "Hürmüz",
+    "7 Aralık'ta boğazdan çıkan bir gaz tankeri vuruldu ve yandı. Kimin vurduğu bilinmiyor. Yeni saldırılar fiyatı yükseltebilir."
+   ],
+   [
+    "Vergi takvimi",
+    "Motorinde ÖTV 1 Ocak'ta 12 TL'den 13,90 TL'ye çıkıyor. KDV ile pompaya etkisi yaklaşık 2,28 TL."
+   ]
+  ]
+ },
+ "senaryolar": {
+  "baslik": "31 Ocak'ta İstanbul'da motorin: üç yol",
+  "dallar": [
+   {
+    "ad": "90 TL'nin altında kalır",
+    "p": 52,
+    "kosul": "Petrol bugünkü düzeyde kalır ya da düşer; kur yavaş artar.",
+    "olursa": "Ocak vergisine rağmen fiyat 90 TL'yi geçmez.",
+    "emsal": "2014–15: arz fazlası petrolü yaklaşık yarıya indirdi.",
+    "iz": "Brent'in 90 doların altında kalması."
+   },
+   {
+    "ad": "90–95 TL",
+    "p": 17,
+    "kosul": "Petrol biraz toparlanır; vergi ve kur üstüne eklenir.",
+    "olursa": "Bugünkü indirimin çoğu geri gider.",
+    "emsal": "3 Aralık 2026: yaklaşık 3 TL zamla fiyat 91,50 TL oldu.",
+    "iz": "1 Ocak tabelası."
+   },
+   {
+    "ad": "95 TL'nin üstü",
+    "p": 31,
+    "kosul": "Petrol ürünleri yaklaşık yüzde 8 ya da daha çok yükselir; örneğin Körfez'de akış aksar.",
+    "olursa": "Nakliye pahalılaşır, market fiyatlarına da yansır.",
+    "emsal": "2022: Ukrayna savaşıyla dizel hızla yükseldi.",
+    "iz": "Hürmüz'den geçen tanker sayısı."
+   }
+  ]
+ },
+ "uzman": {
+  "baslik": "Bu tabloyu iki uzman nasıl okur?",
+  "mercekler": [
+   {
+    "kim": "Enerji ekonomisti",
+    "bakar": "Saldırıların petrol akışını kesip kesmediğine.",
+    "bekler": "Gemiler geçtikçe saldırı haberi fiyatı az oynatır; fazla arz ağır basar. Akış kesilirse tablo günler içinde döner.",
+    "izler": "Tanker geçiş sayıları ve Ocak sonuna kadar Brent."
+   },
+   {
+    "kim": "Makroekonomist",
+    "bakar": "Pompa fiyatındaki vergi ve kur payına.",
+    "bekler": "Petrol hiç oynamasa da vergi ve kur motorini Ocak sonunda 89 TL civarına taşır. Halk indirimi kısa süre hisseder.",
+    "izler": "1 Ocak vergi artışı ve aylık kur değişimi."
+   }
+  ],
+  "ayrisma": "Biri denize, öteki vergi takvimine bakar. 90 TL sınırını petroldeki yüzde 1–2'lik bir oynama bile belirleyebilir."
+ },
+ "olasilik": {
+  "q": "İstanbul'da motorin 31 Ocak 2027'de litresi 90 TL'nin altında olur mu?",
+  "motor": 56,
+  "ayar": -4,
+  "ayar_neden": "Motor %56: yeni pompa fiyatı, Ocak vergisi, kur ve oynaklıkla hesap. Claude −4: Hürmüz'de saldırılar sürüyor, ani yükseliş riski var. Önceki sayımız %33'tü (2 Aralık; fiyat yaklaşık 88,25 TL, Brent 94,79 dolardı).",
+  "p": 52,
+  "frekans": "Tabanı yok. Bu tür 100 tahminimizin yaklaşık 52'sinin gerçekleşmesini bekleriz.",
+  "aralik": "%43 · %52 · %56"
+ },
+ "karne": {
+  "konu": "Motorinde üç kapanış. 30 Kasım'a kadar 95 TL'nin altı: dedik %85 · oldu. 1 Aralık'ta 95 TL üstü: önce %25, son %5 dedik · olmadı. 100 TL üstü: önce %42, son %3 dedik · olmadı.",
+  "genel": "Toplam 10 kapanış; az örnek. 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "1 Ocak'taki vergi artışı ve Brent'in 90 dolar çizgisi.",
+  "eylem": "Uzun yola çıkacaksanız 1 Ocak'taki yaklaşık 2,28 TL'lik vergi artışını takvime yazın. Dolumdan önce dağıtıcının fiyat listesine bakın."
+ },
+ "question": "Bu indirim sizin bütçenizde fark yaratıyor mu?"
+}
