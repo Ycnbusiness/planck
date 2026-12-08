@@ -1,9 +1,14 @@
 {
- "guncelleme": "2026-12-08T07:45+00:00",
+ "guncelleme": "2026-12-08T08:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2216,
- "hatali_akislar": {},
- "iki_kaynakli": 241,
+ "kume_sayisi": 2221,
+ "hatali_akislar": {
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 240,
  "kumeler": [
   {
    "baslik": "Uncle Nearest whiskey founders arrested in DFW and Georgia in alleged $250 million fraud scheme",
@@ -243,6 +248,48 @@
    ]
   },
   {
+   "baslik": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "CNBC Top",
+    "CNBC World",
+    "Reuters"
+   ],
+   "ilk": "2026-12-07T19:33+00:00",
+   "son": "2026-12-08T08:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Vance says US not considering major combat operations despite rising tensions near Strait of Hormuz",
+     "link": "https://www.aa.com.tr/en/americas/vance-says-us-not-considering-major-combat-operations-despite-rising-tensions-near-strait-of-hormuz/4151043",
+     "zaman": "2026-12-07T19:33+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Vance: US not in major combat operations with Iran after downed jet near Hormuz Strait",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVBFelBqcDlKaHg3Uk1DaHBnYndfYkZIQnZFTHBqdjE1NTJLazRCNnZ6ZE1kcm1WYlNnR0NsV2ZrSEFTQWVfN0Y3dXlvWDhCT0toV2djN2Z0blpBT3pnSjRQUGdkMU15dWIxWjNZZUpKU2lqWGs0RkprOXVoRlg0OWhBN0xEY2s2bkhjWHZpYm9Db2lDN3RUWVZvSXlvQUpUdU96Z2x0b3A4NGptNjRKWkNlX0VhSmhf?oc=5",
+     "zaman": "2026-12-07T19:33+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+     "link": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+     "zaman": "2026-12-08T08:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+     "link": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+     "zaman": "2026-12-08T08:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "U.S. State Department payment system hacked, shut down: NBC",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -376,53 +423,6 @@
      "baslik": "Vincent Bolloré Slapped In Face As He Arrives At Paris Court For African Ports Trial",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUzVoT3Y1NzRBV2hyZlV5TTEyOVkzblRLdkZNQXVTck80WDJ3R0k3a1ZvZ2JCakFpVEJjTGluMkJPM2Z6LXdXR0RRYXllWVMwVm8yaTZYbXdYcEpnRkNib0MxeXJOVFBpYnk3MW1ZZXY5S3NUVTgxaGdVUnprUU90OU1QQVY2Y0RMLTd4ZkpyOU5ER0s5d3FPamY1ck4?oc=5",
      "zaman": "2026-12-07T23:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Notre Dame in Paris unveils controversial new stained-glass windows",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "BBC",
-    "BBC World",
-    "France 24",
-    "Guardian World",
-    "The New York Times"
-   ],
-   "ilk": "2026-12-07T15:01+00:00",
-   "son": "2026-12-07T17:33+00:00",
-   "hikaye": [],
-   "puan": 10,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "New stained-glass windows unveiled in Notre-Dame Cathedral",
-     "link": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-07T15:01+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "Controversial new Notre-Dame windows unveiled in Paris",
-     "link": "https://www.france24.com/en/video/20261207-controversial-new-notre-dame-windows-unveiled-in-paris",
-     "zaman": "2026-12-07T16:45+00:00"
-    },
-    {
-     "kaynak": "The New York Times",
-     "baslik": "Notre-Dame Cathedral’s Stained-Glass Windows Are Unveiled",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX1Y1U25ZRld1RHl0MFBEVWVtVS1tTFllYlAzcWhVS083QUktLVhLWUh6OUgxQ1dZVmVTRV9KcGNOdzl4SmhsclRUNV8xbXQ5TGRXNTVRc0N3M3ZyeEQzci1lNU05WEREak5DazBtYS1va1FGZWp0czc2RHc3WmY1ZGt5TnJzRW1nRjAw?oc=5",
-     "zaman": "2026-12-07T16:45+00:00"
-    },
-    {
-     "kaynak": "BBC",
-     "baslik": "New stained-glass windows unveiled in Notre-Dame Cathedral",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rbU1kUWZ3dVlfV2dqck96dEp6Sm83eVhQRXJUcUxwamdFWDFFUDZwWGdQQ095MWd6VmNXMDUxTV9TdTZsN0d1VXlmaHh1N1RVN0FuMzFpUUd6M2M?oc=5",
-     "zaman": "2026-12-07T17:15+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Notre Dame in Paris unveils controversial new stained-glass windows",
-     "link": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows",
-     "zaman": "2026-12-07T17:33+00:00"
     }
    ]
   },
@@ -585,46 +585,6 @@
      "baslik": "Eski Adalet Bakanı Bekir Bozdağ hayatını kaybetti",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMFhKcHRhajQ5d2otaFU5Vm1tX09JaWZ6b0dtNG9qaVc5UEpIZFlkMjJBZ05HWjRCSm1xamlKdVUyZVZRWnpJdFBtcmlQNGNLeG1qOFZwajJVbXRlUHQyemN0TWJkWHN2cG1OTEVsQ3djbE5yMVBfeG5QRXh4X0JuOTBLekd1TU1nRmdsNkdlR0R5WFNRX0tST3RzSXRaYTl5?oc=5",
      "zaman": "2026-12-08T07:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "BBC Business",
-    "BBC World",
-    "Bloomberg.com",
-    "Reuters"
-   ],
-   "ilk": "2026-12-07T15:15+00:00",
-   "son": "2026-12-08T05:15+00:00",
-   "hikaye": [],
-   "puan": 9,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5",
-     "zaman": "2026-12-07T15:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Tesla and SpaceX Call Off Mega-Merger Talks",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY3o5bUEzUkJxWXBnWmxEVE9NWkxDa1k1Q2VGNF9YMTRmTnZIc2E5U3E1N2FocVl5TnpYQ21LSG1CZUNZNXB2WTM0WTdwaWNOU1ViUElWR3pTNDJXQXdNZGc0MUNtdHFCdnVOSFlnTTRmSHhEb3VpVU1pWmg4ZTdGT2UyZnNhUGJCY3huc0F6T2tQVkdEVkNyRU1rMVlNQQ?oc=5",
-     "zaman": "2026-12-07T21:45+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-     "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-08T05:15+00:00"
-    },
-    {
-     "kaynak": "BBC Business",
-     "baslik": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-     "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-08T05:15+00:00"
     }
    ]
   },
@@ -878,6 +838,46 @@
    ]
   },
   {
+   "baslik": "Notre Dame in Paris unveils controversial new stained-glass windows",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "BBC",
+    "France 24",
+    "Guardian World",
+    "The New York Times"
+   ],
+   "ilk": "2026-12-07T16:45+00:00",
+   "son": "2026-12-07T17:33+00:00",
+   "hikaye": [],
+   "puan": 8,
+   "linkler": [
+    {
+     "kaynak": "France 24",
+     "baslik": "Controversial new Notre-Dame windows unveiled in Paris",
+     "link": "https://www.france24.com/en/video/20261207-controversial-new-notre-dame-windows-unveiled-in-paris",
+     "zaman": "2026-12-07T16:45+00:00"
+    },
+    {
+     "kaynak": "The New York Times",
+     "baslik": "Notre-Dame Cathedral’s Stained-Glass Windows Are Unveiled",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX1Y1U25ZRld1RHl0MFBEVWVtVS1tTFllYlAzcWhVS083QUktLVhLWUh6OUgxQ1dZVmVTRV9KcGNOdzl4SmhsclRUNV8xbXQ5TGRXNTVRc0N3M3ZyeEQzci1lNU05WEREak5DazBtYS1va1FGZWp0czc2RHc3WmY1ZGt5TnJzRW1nRjAw?oc=5",
+     "zaman": "2026-12-07T16:45+00:00"
+    },
+    {
+     "kaynak": "BBC",
+     "baslik": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rbU1kUWZ3dVlfV2dqck96dEp6Sm83eVhQRXJUcUxwamdFWDFFUDZwWGdQQ095MWd6VmNXMDUxTV9TdTZsN0d1VXlmaHh1N1RVN0FuMzFpUUd6M2M?oc=5",
+     "zaman": "2026-12-07T17:15+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Notre Dame in Paris unveils controversial new stained-glass windows",
+     "link": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows",
+     "zaman": "2026-12-07T17:33+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Nvidia taps Russell Reynolds to find first-ever chief compliance officer: Report",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1021,6 +1021,41 @@
      "baslik": "CIA Director Throws Trump Under the Bus on Putin",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96dnJGMTFadDIzMHo2SjhmOG5ZWTQ1M3hob1BaVFkwckViZzZCUWVPeTktTXl0Z0UxZm5UOTdCbmkycTJ1VEYtT3RKVUg0SUNNTHJNeUdPbFpTa01xU05zaDlsYkZtdkdiQV8tdGRZNTF2OXJwY1JZclJwQk8?oc=5",
      "zaman": "2026-12-07T20:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Zelenskyy says UK to provide Ukraine with additional Storm Shadow missiles",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Euronews",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-07T18:12+00:00",
+   "son": "2026-12-07T20:30+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – as it happened",
+     "link": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+     "zaman": "2026-12-07T18:12+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "UK to provide Ukraine with 'significant' new package of Storm Shadow missiles",
+     "link": "https://www.euronews.com/2026/12/07/uk-to-provide-ukraine-with-significant-new-package-of-storm-shadow-missiles",
+     "zaman": "2026-12-07T18:15+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Zelenskyy says UK to provide Ukraine with additional Storm Shadow missiles",
+     "link": "https://www.aa.com.tr/en/russia-ukraine-war/zelenskyy-says-uk-to-provide-ukraine-with-additional-storm-shadow-missiles/4151127",
+     "zaman": "2026-12-07T20:30+00:00"
     }
    ]
   },
@@ -1295,6 +1330,39 @@
    ]
   },
   {
+   "baslik": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "BBC Business",
+    "BBC World",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-07T21:45+00:00",
+   "son": "2026-12-08T05:15+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Tesla and SpaceX Call Off Mega-Merger Talks",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY3o5bUEzUkJxWXBnWmxEVE9NWkxDa1k1Q2VGNF9YMTRmTnZIc2E5U3E1N2FocVl5TnpYQ21LSG1CZUNZNXB2WTM0WTdwaWNOU1ViUElWR3pTNDJXQXdNZGc0MUNtdHFCdnVOSFlnTTRmSHhEb3VpVU1pWmg4ZTdGT2UyZnNhUGJCY3huc0F6T2tQVkdEVkNyRU1rMVlNQQ?oc=5",
+     "zaman": "2026-12-07T21:45+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+     "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-08T05:15+00:00"
+    },
+    {
+     "kaynak": "BBC Business",
+     "baslik": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+     "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-08T05:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1462,6 +1530,41 @@
      "baslik": "Convicted murderer Jessica Lancini swaps places with daughter to escape Belgian prison in Haren",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2luY2hraE1MSnE3bklWTHJYcFRTY1pzQld1TkFnMDNMMnRESmFtN0oxVnEtbXlKVklNRnFBNzRiNmcwZ05xTEh2eDZQNWJ3SVdaY3lnR0txaWo2M3VPUFplZzI3T184V3ZkNWh1ZzkxYndYWmlYVHIxNEtnWUNzb25WQ0pfMUMxcU81ZzNHTnhDeVpvOGplUURfdFE5Q1prYVFIcUpHUm9VNXFoOFFndG1yRFlmV1HSAbwBQVVfeXFMTkJCWXl3MVhLTjVTLS1vMEZ4bUp6VVZfVDNIcEk1WVBHVXVnaWhGNTB3aHZaU0UxMzFCVlZ3d0k1S2RaU29oZXFpZGh2dk4tUHNWaDFxYWE0a2NZWl93N0VocjF4cGpEc3VvLW1relJzS3VSZTZ0RWRyamE2WEdUQzJEQXJOQ0pHeFI2eHV0LXVwQmk2V2RKWEdJRWR3TlQwRm5LN3YteEFfUVNCVFpQMXRZUmNmMnhENVB5RGU?oc=5",
      "zaman": "2026-12-08T02:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Iran says oil tanker caught fire after hitting mine east of Strait of Hormuz",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Middle East Eye"
+   ],
+   "ilk": "2026-12-07T15:45+00:00",
+   "son": "2026-12-08T08:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi",
+    "petrol-akaryakit"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Iran’s navy says oil tanker caught fire after hitting naval mine east of Strait of Hormuz",
+     "link": "https://www.aa.com.tr/en/middle-east/iran-s-navy-says-oil-tanker-caught-fire-after-hitting-naval-mine-east-of-strait-of-hormuz/4150740",
+     "zaman": "2026-12-07T15:45+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Oil tanker hits mine, catches fire in Hormuz",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdVAwcnl6eDhHeml4bC00eklmamJDN1FrMFdYZ1FvYVRQNXZPaU5ibHU5QTc3dUNXWGlYaXhZcjdTZXpMcy10TmRjWnRKS012M0xSam5tYklTVVlhV1RxVGVDM0QtdnVUSkF1NXo2Y0RwN1hVckRxTnNGc19wSVNvRUJPdkNoWDQ4dWdJbExWTEwwMUIzaTdPTGNGTlJyUQ?oc=5",
+     "zaman": "2026-12-07T15:45+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Iran says oil tanker caught fire after hitting mine east of Strait of Hormuz",
+     "link": "https://www.aa.com.tr/en/middle-east/iran-says-oil-tanker-caught-fire-after-hitting-mine-east-of-strait-of-hormuz/4151423",
+     "zaman": "2026-12-08T08:01+00:00"
     }
    ]
   },
@@ -2679,39 +2782,6 @@
    ]
   },
   {
-   "baslik": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-07T15:15+00:00",
-   "son": "2026-12-08T00:45+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "CNBC",
-     "baslik": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83VnRKNmpDbDlKbG94dTBFcXhTejNwTW53cXY1cXU3MnlRMFFidmd2ek1vOVRRQkJaNXdOUlo3OUVxSUFvRFRETnNUZnJiRTM2LVdSQS1hZ1czeTYzUTY0Mm9tZFdTLXJLU1lWZDNqb0ZIbGdWQkt5UWo3d3HSAYIBQVVfeXFMTjhhNUV4dGFEb3E2V1V0c3pBVGZsdnBGN2JpYzFRZEVyR2QxVkFJREEzeS1OcndUS0Y5Q1NoUFNnMnpkbHRCOFlFUU5GTzVsanlSWGNDdkdGa0l4Rl9VTGxPbGVKWi1QY2pwM19xbEprZkxUMkkwV3BLa2lXNkFjb0xqUQ?oc=5",
-     "zaman": "2026-12-07T15:15+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-     "link": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
-     "zaman": "2026-12-08T00:45+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-     "link": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
-     "zaman": "2026-12-08T00:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Canadian pilot who dropped leaflets over Cuba makes emergency landing in Everglades, officials say",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2774,72 +2844,6 @@
      "baslik": "Pakistan accuses India's spy agency of masterminding copper mine attack",
      "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-07T22:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "England named provisional host of 2027 UEFA Nations League finals",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)",
-    "Reuters"
-   ],
-   "ilk": "2026-12-07T15:15+00:00",
-   "son": "2026-12-07T21:30+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "England to host Nations League finals if Tuchel's side qualify",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSlAzQXVyVzJOeW83QUJsUmszaHdRUGpWaW91enBXU3pJeU5PM0FmUm9EZk1veTRVWEFnOXZ1b2hrQk1TQjlCaG5ONDJmSThjcklTVHJVVF92YXlGU2lpdWZpd28tRVRPWXRnMGs0Ujd0ZldETGR5SzdQdUhscjFUZWZvdDFHMzIxQ1VfR2JIUHk5NDdvTjNCUkE3dU9XLXUtbVdlTFNxc25feGND?oc=5",
-     "zaman": "2026-12-07T15:15+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "England chosen to host UEFA Nations League finals",
-     "link": "https://www.aljazeera.com/sports/2026/12/7/england-chosen-to-host-uefa-nations-league-finals?traffic_source=rss",
-     "zaman": "2026-12-07T16:01+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "England named provisional host of 2027 UEFA Nations League finals",
-     "link": "https://www.aa.com.tr/en/sports/england-named-provisional-host-of-2027-uefa-nations-league-finals/4151189",
-     "zaman": "2026-12-07T21:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Türk müziğinin usta bestekarı Erol Sayan hayatını kaybetti",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Cumhuriyet",
-    "Hürriyet",
-    "Milliyet"
-   ],
-   "ilk": "2026-12-07T15:15+00:00",
-   "son": "2026-12-07T18:30+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "Cumhuriyet",
-     "baslik": "Türk sanat müziğinin acı kaybı: Erol Sayan hayatını kaybetti",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZW9fTzZPQWRFWUZKaFljdk4tX2FSa2xSVmd1dXVyWl9NOGVmNzI5QVBsUXExd3JPYnlzamxyTExSRnJWWXowRkE5eGMwcTBxZ2x4Z3NBSzJEQ28yZFFtR0R6VWduQmdnMzk0MW1TNjVUQWNPSkFHdUthcWQ1a3huaVZ0MzJXUl9aNlhxVTNKTW5DX1NVdnlTUXBZeTdyYnBPWklOMFZ0N0RVWXVVdE8w?oc=5",
-     "zaman": "2026-12-07T15:15+00:00"
-    },
-    {
-     "kaynak": "Milliyet",
-     "baslik": "Türk sanat müziğinin acı kaybı! Usta bestekar Erol Sayan hayatını kaybetti",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTlFtUk1sNFQ3OGNWUUVXU2RQX0JLYzFjT0wyNGVfTXNPbHlldk4yV3dRaHE3VC1YZkhDVlZvdGdFV2JFaU5tbDlrN0k3M1BRa2Z6dWRqN0xlaEVXb0JoTkxtdHY2WkxXN0JKcXhfT04tUUh0X3RNV1NGdzNBSU5RUVdrUjd0WjY5NWUzTzdUQ1pVS3c0bDlYMi1vdV9KV2haQ19KQmktaVdSNVN5bDk2dHlCWmlaMk8y?oc=5",
-     "zaman": "2026-12-07T17:45+00:00"
-    },
-    {
-     "kaynak": "Hürriyet",
-     "baslik": "Türk müziğinin usta bestekarı Erol Sayan hayatını kaybetti",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa3dlY3F0WTFqMFR5RkczWnhFTFI0b050OC03N09NbmYxUTJ6dmVQQmdJM3p4LWZudm95UEs2elBfQ2Z1WWJWWXFZVVFvZkZ5cXpmREx5WW5UY0UyVXFwelgwZDY3Ny1VcWdYd3RxTnZ5b1pZdHNuczZvU0ctazRXNTRHbTRwWWQ5bkV5OGd6Y3B0Z0lmZVV6ZXRDcXJHNUpDNFNrMFBfd2lKZHN0WUE?oc=5",
-     "zaman": "2026-12-07T18:30+00:00"
     }
    ]
   },
@@ -3656,34 +3660,6 @@
    ]
   },
   {
-   "baslik": "Zelenskyy says UK to provide Ukraine with additional Storm Shadow missiles",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Euronews"
-   ],
-   "ilk": "2026-12-07T18:15+00:00",
-   "son": "2026-12-07T20:30+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "UK to provide Ukraine with 'significant' new package of Storm Shadow missiles",
-     "link": "https://www.euronews.com/2026/12/07/uk-to-provide-ukraine-with-significant-new-package-of-storm-shadow-missiles",
-     "zaman": "2026-12-07T18:15+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Zelenskyy says UK to provide Ukraine with additional Storm Shadow missiles",
-     "link": "https://www.aa.com.tr/en/russia-ukraine-war/zelenskyy-says-uk-to-provide-ukraine-with-additional-storm-shadow-missiles/4151127",
-     "zaman": "2026-12-07T20:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Florida Pension Cuts Stock Holdings on AI Concentration Risk",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3910,40 +3886,6 @@
    ]
   },
   {
-   "baslik": "Ukraine war latest: UK to supply Ukraine with new Storm Shadow missiles from January, Burnham says",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Guardian World",
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-07T15:15+00:00",
-   "son": "2026-12-07T19:33+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "UK to supply Ukraine with new Storm Shadow missiles from January, Burnham says",
-     "link": "https://kyivindependent.com/uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
-     "zaman": "2026-12-07T15:15+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – as it happened",
-     "link": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
-     "zaman": "2026-12-07T18:12+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Ukraine war latest: UK to supply Ukraine with new Storm Shadow missiles from January, Burnham says",
-     "link": "https://kyivindependent.com/ukraine-war-latest-uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
-     "zaman": "2026-12-07T19:33+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "NSA is weighing restrictions on AI-powered cryptography work",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4002,34 +3944,6 @@
      "kaynak": "Reuters",
      "baslik": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5",
-     "zaman": "2026-12-07T19:33+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Vance: US not in major combat operations with Iran after downed jet near Hormuz Strait",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Reuters"
-   ],
-   "ilk": "2026-12-07T19:33+00:00",
-   "son": "2026-12-07T19:33+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Vance says US not considering major combat operations despite rising tensions near Strait of Hormuz",
-     "link": "https://www.aa.com.tr/en/americas/vance-says-us-not-considering-major-combat-operations-despite-rising-tensions-near-strait-of-hormuz/4151043",
-     "zaman": "2026-12-07T19:33+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Vance: US not in major combat operations with Iran after downed jet near Hormuz Strait",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVBFelBqcDlKaHg3Uk1DaHBnYndfYkZIQnZFTHBqdjE1NTJLazRCNnZ6ZE1kcm1WYlNnR0NsV2ZrSEFTQWVfN0Y3dXlvWDhCT0toV2djN2Z0blpBT3pnSjRQUGdkMU15dWIxWjNZZUpKU2lqWGs0RkprOXVoRlg0OWhBN0xEY2s2bkhjWHZpYm9Db2lDN3RUWVZvSXlvQUpUdU96Z2x0b3A4NGptNjRKWkNlX0VhSmhf?oc=5",
      "zaman": "2026-12-07T19:33+00:00"
     }
    ]
@@ -4260,31 +4174,80 @@
    ]
   },
   {
-   "baslik": "Oil tanker hits mine, catches fire in Hormuz",
+   "baslik": "'Oscar'ın habercisi' Altın Küre adayları açıklandı: The Odyssey'e dokuz adaylık",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Anadolu (EN)",
-    "Middle East Eye"
+    "BBC",
+    "BBC Türkçe"
    ],
-   "ilk": "2026-12-07T15:45+00:00",
-   "son": "2026-12-07T15:45+00:00",
-   "hikaye": [
-    "abd-iran-savasi",
-    "petrol-akaryakit"
-   ],
-   "puan": 5.5,
+   "ilk": "2026-12-08T01:30+00:00",
+   "son": "2026-12-08T08:01+00:00",
+   "hikaye": [],
+   "puan": 5,
    "linkler": [
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Iran’s navy says oil tanker caught fire after hitting naval mine east of Strait of Hormuz",
-     "link": "https://www.aa.com.tr/en/middle-east/iran-s-navy-says-oil-tanker-caught-fire-after-hitting-naval-mine-east-of-strait-of-hormuz/4150740",
-     "zaman": "2026-12-07T15:45+00:00"
+     "kaynak": "BBC",
+     "baslik": "'Oscar'ın habercisi' Altın Küre adayları açıklandı: The Odyssey'e dokuz adaylık",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsMGtoN0dTSXBlX2x2b0t3TGJkNlpWY3AzRG95UVV4SUdfMnhPQnRlZjFPSHUzVmlLLWdrdmNMZEpQSmVFNDVETFVZaWF0ZlVsdlgweHlRM0pCeTFudFHSAWNBVV95cUxPT2l3LXlpc0JmM3VOT3BFQWxvSmJ3YzE4VWRwZVZXMGl3UzlnY0dBTDI5R19kY1lpeTlubXdxR3AyYVVEYzhLWFJGUGJQOUx5TmRLLTUzV3otdmFXVVRqanFSOFE?oc=5",
+     "zaman": "2026-12-08T01:30+00:00"
     },
     {
-     "kaynak": "Middle East Eye",
-     "baslik": "Oil tanker hits mine, catches fire in Hormuz",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdVAwcnl6eDhHeml4bC00eklmamJDN1FrMFdYZ1FvYVRQNXZPaU5ibHU5QTc3dUNXWGlYaXhZcjdTZXpMcy10TmRjWnRKS012M0xSam5tYklTVVlhV1RxVGVDM0QtdnVUSkF1NXo2Y0RwN1hVckRxTnNGc19wSVNvRUJPdkNoWDQ4dWdJbExWTEwwMUIzaTdPTGNGTlJyUQ?oc=5",
-     "zaman": "2026-12-07T15:45+00:00"
+     "kaynak": "BBC Türkçe",
+     "baslik": "'Oscar'ın habercisi' Altın Küre adayları açıklandı: The Odyssey'e dokuz adaylık",
+     "link": "https://www.bbc.com/turkce/articles/c6792jrg718qo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-08T08:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump demands 'retribution,' calls juvenile suspect 'animal' after fatal US subway attack",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-08T06:30+00:00",
+   "son": "2026-12-08T08:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Trump demands ‘retribution’ over fatal subway attack",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss",
+     "zaman": "2026-12-08T06:30+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Trump demands 'retribution,' calls juvenile suspect 'animal' after fatal US subway attack",
+     "link": "https://www.aa.com.tr/en/americas/trump-demands-retribution-calls-juvenile-suspect-animal-after-fatal-us-subway-attack/4151388",
+     "zaman": "2026-12-08T08:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Two years after Assad’s fall, Syrians rebuild largely on their own",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Reuters",
+    "© Screengrab FRANCE 24"
+   ],
+   "ilk": "2026-12-08T07:30+00:00",
+   "son": "2026-12-08T08:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "© Screengrab FRANCE 24",
+     "baslik": "Two years after Assad’s fall, Syrians face rebuilding challenges",
+     "link": "https://www.france24.com/en/middle-east/20261208-two-years-after-assad-fall-syrians-face-rebuilding-challenges",
+     "zaman": "2026-12-08T07:30+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Two years after Assad’s fall, Syrians rebuild largely on their own",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPby15Ym1WUE82ZnZyTndJZWtEd3lVWmhMa3BtTHJqS1pNOWRGN3RnVm0ydEhYdVFqVjhNME9Dc0d0eThRUG0yUmZQLVRJbzlZcVE5QmdGUXAzVGtfSkhGTV9NWFdwMVFRd09nZGlSSVlJZGxFTEhMNWxPQmRqNEhPU3hwUXFFZVZicmxpX3JYM0YwWEUtR29rclM3WlNUSjBRVFFKd0h3?oc=5",
+     "zaman": "2026-12-08T08:01+00:00"
     }
    ]
   },
@@ -4545,32 +4508,6 @@
      "baslik": "\"Justice for Jacky\": Protests after Chinese chef dies in New York subway attack",
      "link": "https://www.euronews.com/video/2026/12/07/justice-for-jacky-protests-after-chinese-chef-dies-in-new-york-subway-attack",
      "zaman": "2026-12-08T06:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trump demands ‘retribution’ over fatal subway attack",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-07T15:15+00:00",
-   "son": "2026-12-08T06:30+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump Offers to Help NYC With Crime After Fatal Subway Attack",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaFZ1eDlvOFhtS0tlYzlSNVhSRUFlaWV5eEpaZnBIVG0wOHJWdkR1b2NGeERwcjdCT2E2aWtCMVVfNHlyV251dHVYem1UTXUwWk9SWmR3OXNfQ3BVeXJfU3NDWWcyRGdURlBtMVgxeHdFM1BERDkxYzZJdHdHeXF5SjFBVzlHclFIYjdzMTgxbmJUSFpxTmlPU3JPZ1g0d3dISF9aZno1MHRmWS1iMWxIUG53?oc=5",
-     "zaman": "2026-12-07T15:15+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Trump demands ‘retribution’ over fatal subway attack",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss",
-     "zaman": "2026-12-08T06:30+00:00"
     }
    ]
   },
@@ -5385,28 +5322,284 @@
    ]
   },
   {
-   "baslik": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
-   "kaynak_sayisi": 2,
+   "baslik": "ABD Başkan Yardımcısı Vance, Hürmüz'de geniş çaplı askeri operasyon düşünmediklerini söyledi | Dış Haberler",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
+    "Habertürk"
    ],
-   "ilk": "2026-12-08T01:45+00:00",
-   "son": "2026-12-08T01:45+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-08T07:45+00:00",
+   "son": "2026-12-08T08:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "CNBC Top",
-     "baslik": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
-     "link": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
-     "zaman": "2026-12-08T01:45+00:00"
+     "kaynak": "Habertürk",
+     "baslik": "ABD Başkan Yardımcısı Vance, Hürmüz'de geniş çaplı askeri operasyon düşünmediklerini söyledi",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa1c1NlVVYzZ1aU5WRjloTjBJVFhrMVdkSUdRTzVNNktzSFhJVEZLUUtoRHZ4dFZ0UnRWVU5tWTVBRmtuVjlqYm14b25iSU1SbkJEemJaWHQ4Q0tqbTFJNG9BY1QyNGotbTZtMjJNbjQ3M0xWNXNRZEs5eVNkdEJrdS1yUHNVNGFpeG1MRzNyMUJxcmNQZzVQbXlNVGdhbjdwVnhPNHFyX2s5RGdhTlN0dzlQUlA0enpQNHdFS2xFWXBUc3dlMV8tVWtqbw?oc=5",
+     "zaman": "2026-12-08T07:45+00:00"
     },
     {
-     "kaynak": "CNBC World",
-     "baslik": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
-     "link": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
-     "zaman": "2026-12-08T01:45+00:00"
+     "kaynak": "Habertürk",
+     "baslik": "ABD Başkan Yardımcısı Vance, Hürmüz'de geniş çaplı askeri operasyon düşünmediklerini söyledi | Dış Haberler",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa1c1NlVVYzZ1aU5WRjloTjBJVFhrMVdkSUdRTzVNNktzSFhJVEZLUUtoRHZ4dFZ0UnRWVU5tWTVBRmtuVjlqYm14b25iSU1SbkJEemJaWHQ4Q0tqbTFJNG9BY1QyNGotbTZtMjJNbjQ3M0xWNXNRZEs5eVNkdEJrdS1yUHNVNGFpeG1MRzNyMUJxcmNQZzVQbXlNVGdhbjdwVnhPNHFyX2s5RGdhTlN0dzlQUlA0enpQNHdFS2xFWXBUc3dlMV8tVWtqbw?oc=5",
+     "zaman": "2026-12-08T08:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "BBC World"
+   ],
+   "ilk": "2026-12-08T08:01+00:00",
+   "son": "2026-12-08T08:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+     "link": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-08T08:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Tesla's Shanghai factory reaches 5M vehicle production milestone",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-08T08:01+00:00",
+   "son": "2026-12-08T08:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Tesla's Shanghai factory reaches 5M vehicle production milestone",
+     "link": "https://www.aa.com.tr/en/economy/teslas-shanghai-factory-reaches-5m-vehicle-production-milestone/4151417",
+     "zaman": "2026-12-08T08:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Pakistani premier offers condolences to Australia's Albanese over citizen's death in attack on mining site",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-08T08:01+00:00",
+   "son": "2026-12-08T08:01+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Pakistani premier offers condolences to Australia's Albanese over citizen's death in attack on mining site",
+     "link": "https://www.aa.com.tr/en/asia-pacific/pakistani-premier-offers-condolences-to-australias-albanese-over-citizens-death-in-attack-on-mining-site/4151415",
+     "zaman": "2026-12-08T08:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Australia's Woolworths halts online services after detecting further potential cyber breach",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-08T08:01+00:00",
+   "son": "2026-12-08T08:01+00:00",
+   "hikaye": [
+    "siber-saldirilar",
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Australia's Woolworths halts online services after detecting further potential cyber breach",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTFZLbGNwNHBJbUIwRXNLV1JhYzlEUThEUE1COFdUQWJQQTlUd1FRQ3Y1V1FzdTV1M1VOQ3lEMkk2X3VpTndONkJqbmR6ZW1WMUNxSGFmUWdHVlRfMGd0c1lHSXZUYVJDUzhJbmo3SFg2YXRpU2N0YjQ4YmY5enA3UF9nNFMtejJCb011S25SVmJUTVZ1LUNKQXJZSENvaGcwaGRtS2ZNUkdUY3NMWmVqWWwtRFlQeG9YcDFBNWd0cG9BNWFvYjl3UnlDUHRYQXVT?oc=5",
+     "zaman": "2026-12-08T08:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "How Australia's investigation into an accountant accused of spying for China unfolded",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-08T08:01+00:00",
+   "son": "2026-12-08T08:01+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "How Australia's investigation into an accountant accused of spying for China unfolded",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOS1tWlNZQVU3VGxlbmdxUFRCcnlUTzVUVHY1YjM3MmRGakRqQVVRZDdTbHNmbUxlMW9BS2VDcHNLYW9pMVFPellVYkRoSF9MaE4tbWhSQzVGd1dBVHl5MTVZMzJjaHE5a29id0NnUGxtZF9yd3dUOFM2RlpxaWZkcWloNXJ5SGdSWGYya0xyckNmYk9rNmpOc2l2VUEyN2cwU2Z3NjFoQmYxZWU0NkRBX3Fza1BvaGgyY2ZqVWwyME5FMm8?oc=5",
+     "zaman": "2026-12-08T08:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "ECB would only help France if market panics, Lane says",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-08T08:01+00:00",
+   "son": "2026-12-08T08:01+00:00",
+   "hikaye": [
+    "fransa-siyaset"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "ECB would only help France if market panics, Lane says",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb0FybktsYllzdFgydzhXMG1nZjl5dUZHUEd4QUZydGVXY0dGOW5TMVpNc3VZTDlaNkZzdjhXUUJJc3pjcFFMTWhZLUJZNHNOQ0tJeGljdDhSZ1lzNFI2RmMwbGtnUDk5RXIxZGtMMnBfZzV6dzJuVjlvaU1HLUJRU1RHYnY2b1dIdjZ1YS1rYktsY1daeGZZZC1rNnU1cEI0MHN1RmZ0QWpnUQ?oc=5",
+     "zaman": "2026-12-08T08:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "COMMENTARY: China's crude oil imports roar in November, but may whimper by January",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-08T08:01+00:00",
+   "son": "2026-12-08T08:01+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "COMMENTARY: China's crude oil imports roar in November, but may whimper by January",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaGdkRmVmMUlmdnNCUkNqVUdiQzVsTGRDVjNHak1PNzVIUW9sUFhIUTZGWmszTlVuYnpnWkZNblNZVmxoamdpY1hEZFY1eEJsUVE2TXZQb0FjdUgxc3drbXRmdFFsMGJaUFUxNFlIc3B3S3dtMzhndTl6X2pqXy1FZURwbHpZWXVKS0I5bVlYcFY5V3hjbnBhcGVDb1YtZmNzcFlLaWs4ZXZfbUJIYVlBd0NSOEttbGRaTFRlX0x1UkZCSzFBMmU5S2FB?oc=5",
+     "zaman": "2026-12-08T08:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "27 images of North Korea's oddest architectural marvels",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-08T08:01+00:00",
+   "son": "2026-12-08T08:01+00:00",
+   "hikaye": [
+    "kore-yarimadasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "27 images of North Korea's oddest architectural marvels",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSGh1RjVRY25WYllYX1I4cjZEYVBhMU14RE1zVGJILUM1aGNXSk1zdHQzWnVLcHp4VXlEMlcxYlZLak04MW5tbm9iSmZ3dExZcl9fdTJ5N0x0RXN1dEVZbzNYNXBtbXNHQTl1b1RYaWhudGROVlRYNjk0UnFLbUFiTzBuQTgyWjdDMXpWc1lvbkJvUWVpZXc?oc=5",
+     "zaman": "2026-12-08T08:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Watch AI Trade Steadies After Nvidia Turmoil",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-08T08:01+00:00",
+   "son": "2026-12-08T08:01+00:00",
+   "hikaye": [
+    "petrol-akaryakit",
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch AI Trade Steadies After Nvidia Turmoil",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVTAyalNkOV9HclVybFlTN2dnSWNMczdnQTFTTFd3OC1WSlo5MmFSbFN3bExVLVZWMXU2ai0yOURTd3RXYzhMemJtQTY2QTJHbjJCb003SWE0Y3ZYbjVMc2t5VEt1VHBNd3VoamhjNGpHdU52WUhpbnZUT1k1c0xpNTFyOUR3MnYw?oc=5",
+     "zaman": "2026-12-08T08:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Watch Australia’s Worst Housing Slump Since the 1980s Has Further to Fall",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-08T08:01+00:00",
+   "son": "2026-12-08T08:01+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch Australia’s Worst Housing Slump Since the 1980s Has Further to Fall",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd0VLVzRPZ292aFBBaENpNkN0aVVsQlJnZlJKRm5hOXJBYTFLQ2hsd1JnaC1Ba2U0ZVBRdy1qX3o3dzlBaXgyMGh2dWp3Ykt3c3M2ZlFPTEIxUTRXSTBzMklfWDZfSTEwSjBZdjFCUHlEOGpYeFF5ZUhUVXBHcjFCSTN5Z0l5VzBtVVZlNXcwYzNHdVcwZi1vWWpPUXR4QQ?oc=5",
+     "zaman": "2026-12-08T08:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "G20 Zirvesi öncesi diplomatik fırtına... Putin gelmiyor, Zelenskiy’ye davet yok",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Odatv"
+   ],
+   "ilk": "2026-12-08T08:01+00:00",
+   "son": "2026-12-08T08:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Odatv",
+     "baslik": "G20 Zirvesi öncesi diplomatik fırtına... Putin gelmiyor, Zelenskiy’ye davet yok",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNzRrVlo0Nktlc1lMTzZrMXV0dGc5MG5SSm5ZbHQ2LUJPQWdOa1JEM1owYzFMY0JoNWxHOW9jVVV1aVFwclZMa3ZrYUdyWmxOb29hVE50U3Q2eERRLUpPcHNKNjdVS0hqckdDZXo2RVhwLXBnNGEydnF6U3diYkVobFBNSVpaM0xkNlVzLVpHaU5uVVVPTS1sUUFxU2tySEx2TndVeWQwTGlHRTVqekxOTHFLVmk?oc=5",
+     "zaman": "2026-12-08T08:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Motorine indirim geldi: Güncel akaryakıt fiyatları",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Diken"
+   ],
+   "ilk": "2026-12-08T08:01+00:00",
+   "son": "2026-12-08T08:01+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Diken",
+     "baslik": "Motorine indirim geldi: Güncel akaryakıt fiyatları",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaGFfZWMyc3lnNlVsYVhEVWpuaTZhUXNCU2FWcVVFdDZmSk5QRVZnbDVJTldfVW8wRGlUdG53b2dQMXI0OGZHY0dad3NaUmRuRHBSOUxLM2dUUEtiZngyOVFwNmYzUjVpbTU3b1JaaTVGVFRHa2lzdDN2czJVM3hIZjR2UXU?oc=5",
+     "zaman": "2026-12-08T08:01+00:00"
     }
    ]
   },
@@ -5608,27 +5801,6 @@
      "kaynak": "Bloomberg.com",
      "baslik": "Watch France’s Le Pen Says Bad Budget Preferable to No Budget",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNREYwT1VaUWNxV0lSU0U5WlRxVWluLW9BU250UkFGdnNES1NSX19TMUFoRmkwanBjazRMWVY2ZUtKRDFhRDZZMmhoNFZrZWY5cU9IYVRFR0FzbTQ0QWFxbkhNTm13WkJsSURRa0RCS3QxaEZVYnNrUzFtY0xURDRwMW9GQUFNMERCWEstanlYcDZiWFc0ZUZRRDNRZkhYYURZTmV0QkhtS2hzbGRVQlJR?oc=5",
-     "zaman": "2026-12-08T07:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "ABD Başkan Yardımcısı Vance, Hürmüz'de geniş çaplı askeri operasyon düşünmediklerini söyledi",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Habertürk"
-   ],
-   "ilk": "2026-12-08T07:45+00:00",
-   "son": "2026-12-08T07:45+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Habertürk",
-     "baslik": "ABD Başkan Yardımcısı Vance, Hürmüz'de geniş çaplı askeri operasyon düşünmediklerini söyledi",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa1c1NlVVYzZ1aU5WRjloTjBJVFhrMVdkSUdRTzVNNktzSFhJVEZLUUtoRHZ4dFZ0UnRWVU5tWTVBRmtuVjlqYm14b25iSU1SbkJEemJaWHQ4Q0tqbTFJNG9BY1QyNGotbTZtMjJNbjQ3M0xWNXNRZEs5eVNkdEJrdS1yUHNVNGFpeG1MRzNyMUJxcmNQZzVQbXlNVGdhbjdwVnhPNHFyX2s5RGdhTlN0dzlQUlA0enpQNHdFS2xFWXBUc3dlMV8tVWtqbw?oc=5",
      "zaman": "2026-12-08T07:45+00:00"
     }
    ]
@@ -5888,199 +6060,6 @@
      "baslik": "Oil Supertankers Bound for Fujairah U-Turn After Recent Attacks",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMGl1Ynktd2pNVnhVanZUTUZiV3QzQUh1WVZoOWk4Qnl3cnNnNE8zcEF5ZjBuNUlrYS1uQkswQUhrcjJnY1FERXRJNmY5SGhZTWFtTi14VkgzMGtCTUs3c3Juc0l5T2tKVEVySE9YRjFpaXZLZTJoV2l1ZnZnRHNORnVlVW1RMEk1ejY5OUtBdTBqMzU3cC0yeVo1ZTV5aVVNeVFSbE13Zi1wMHRxUmZwcVRvdzU?oc=5",
      "zaman": "2026-12-08T07:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Watch Oil Prices Hold Decline Even as Tankers Attacked Near Hormuz",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-08T07:30+00:00",
-   "son": "2026-12-08T07:30+00:00",
-   "hikaye": [
-    "abd-iran-savasi",
-    "petrol-akaryakit"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Oil Prices Hold Decline Even as Tankers Attacked Near Hormuz",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVnh0eU5pejFEZ19TR05IRnIxTWE5RlB0TlcwbXBENTVXVHcxa0Y0dlMzWlJhRzJXTFYtalJVdl9IZE9fMVIwR2liWm0yeklkNlNibDFwMVFjaHNVWFJwVHozWWJtR201YmtzQ2E3MDlNeC11VE5IdkJEcXphN3Y0eUdMNGtDZ05rdEVuck1qZDI1R0d6RVZJM2swaEtZUDYteGlwRnp5WURvV3NsaUE?oc=5",
-     "zaman": "2026-12-08T07:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Watch Can Crypto Survive the AI and Quantum Computing Threat?",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-08T07:30+00:00",
-   "son": "2026-12-08T07:30+00:00",
-   "hikaye": [
-    "rusya-ukrayna",
-    "yz-ekonomisi",
-    "kripto"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Can Crypto Survive the AI and Quantum Computing Threat?",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTU94OVNtNnBhcV9OU0h5RWpJNm02eVVNVWxZcjVzV1FkY281MlMwdUVJTDN1Y0NHdEl0QzhXdUhFbHlLc0Fib2VicTdWTldZUlFBVkk1QndGUVNITXFteE1pb2lzMUs5X3c5RlpYQTRrVGlZQl9jX2tHZjZTZ3lzXzk2OTh6eXZsUVVKWmEwZUNHM0hRS1AyLU9QdkQwWWV2T2JBWVVaWGpoU01jTVE?oc=5",
-     "zaman": "2026-12-08T07:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Pope on war in Ukraine: No reason can justify violence against civilians",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Vatican News"
-   ],
-   "ilk": "2026-12-08T07:30+00:00",
-   "son": "2026-12-08T07:30+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Vatican News",
-     "baslik": "Pope on war in Ukraine: No reason can justify violence against civilians",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcXY2TWYxV3dLRmJsMTBhWWNOcjFVS3FyTEFiaE9JUWYxMlAwRm9WUm9RWEgtbFlURXNWTTJrclNQUWVMMjVRd3dPOWgwdzBrV21YMVVCcXNUS1NWQjZzNkp1OWxvRzd1Wm1ELTlHdC05bWZwaUxjOTBRbzE5b01OVlpUYzdaNGlzaTBETVJEYk9BdVNCU3BiQlpSR0xjSHpabUp5M1d6U2R0YnlSTEJGb0thbzZiQQ?oc=5",
-     "zaman": "2026-12-08T07:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "US encryption push unnerves Europe’s cybersecurity apparatus",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "POLITICO.eu"
-   ],
-   "ilk": "2026-12-08T07:30+00:00",
-   "son": "2026-12-08T07:30+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "POLITICO.eu",
-     "baslik": "US encryption push unnerves Europe’s cybersecurity apparatus",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOa1BaRUY3OEdVMk1qeGlXRFVkSmtSakhBcUhkSG9XS1NDdXI3T01mczM4NkY4NksxMzYyMTMxNDBxQm11OGo5aXlpY190M3F2VDJvWm9nRk1MUUNfdnVDU25sVXNLQXR1bjFSWnJSUnh3cHRFZ2NRZDFqSEtSdTROc2Y3OGJWS3FsSFFRR0FGR1daeXlrSFE?oc=5",
-     "zaman": "2026-12-08T07:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "South Korea says US asked for $7.6 billion second payment for Texas AI power plant",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-08T07:15+00:00",
-   "son": "2026-12-08T07:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "South Korea says US asked for $7.6 billion second payment for Texas AI power plant",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZGFmMnBpQ1ZMZ3JsVjB5c1FXal9rYl9kVGZfeVlTMGcwTUFOd2JXWTZkS2prV0oxRURYSk01MWJTX1lVY1h2U1ZjRjlxWlpaaFJBM1ljX25qWDJRUDJ1TGpyUnJnWlJwaEJ4WjZXaWw2R1gzR1hUcVd6c0pTNnhNczUzZVhxTjZQREkzWnFGUF96Y2FocjdabVhUeml6Rkhfclc0MlVaVXVscDZuUXhIaWhXZVZ3cWtra2lET3Vn?oc=5",
-     "zaman": "2026-12-08T07:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Russian wheat export prices gain as demand picks up, weather risks loom",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-08T07:15+00:00",
-   "son": "2026-12-08T07:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Russian wheat export prices gain as demand picks up, weather risks loom",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTnlvelA3cW1LRm5sbDJoMVpmSnFNYk9qc3dVeHR6Tjd3Um1UT3pwb0Q0cW92WjMzeTFjYzZ1QWlLN3JZWXItSkJMN0NqRThpT1JaV1hwSFZnXzk1RWJoaENVOXNMZWw5V3BKYms5T1JvR0ZKRy16TVZiNVpRV0hmOGtDU3h4bXhHTmhaS1V1RjBfTFRCbkdueENURTBTOFNlWG1Ec1M3amx2TUZ4eTFFa3F6SDVzS094U1RR?oc=5",
-     "zaman": "2026-12-08T07:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "EXCLUSIVE: Russia readies ground for central bank chief to stay on and handle Ukraine war fallout",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-08T07:15+00:00",
-   "son": "2026-12-08T07:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "EXCLUSIVE: Russia readies ground for central bank chief to stay on and handle Ukraine war fallout",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbTBEbVVxR2htLXN4UkJqaWQ0Vy1CWGtma08wN0J0SEl2WjBlc0VDcWdGY2tyTzhDelNET3JDcUdPQkVOT3ZJNURHOF9IYkVLNF82a3dnSmhBMGZ4enl0c2dOOEs0czlGVGV3ZjIxbGVsNXNxdGFKM0IyMXExSHVZaG9tMXZLQmJ2M1N4QXpRRHAzTFJ0emRDN1pQSmxOczRCNnJ4dmU3MkVWSjZmb29pUWZHbEdNUUo1T05RREtsUmt3alU?oc=5",
-     "zaman": "2026-12-08T07:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Australia's Monash IVF finds cyberattack compromised sensitive information",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-08T07:15+00:00",
-   "son": "2026-12-08T07:15+00:00",
-   "hikaye": [
-    "siber-saldirilar",
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Australia's Monash IVF finds cyberattack compromised sensitive information",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYmxjQ2pzaVhyaDhvQjFDNkJNU0F0RElJMWdmbXZVYVNlNk1fT1RndGxPNC1EcHJlYXdLTk5DMmRDR0ZjSkx2MmJJT0w0TWl4M0dRWklybmdZa080V1NFNms5ZUdTQ3BvTGlJd0xtZDJUWERmSFlYVFdRd1MtQnlOUy1SN0RRVlVRTHVPS0J3d2pZei1Fam1ucVZDWjlmZXRXaDdLN3JJS1FVR0Zpa0xhTExaSFlpN0F3enlkOUN1V1hGUDNY?oc=5",
-     "zaman": "2026-12-08T07:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "JPMorgan Slashes Korean Stock Target by 42% as AI Trade Stutters",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-08T07:15+00:00",
-   "son": "2026-12-08T07:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "JPMorgan Slashes Korean Stock Target by 42% as AI Trade Stutters",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUVkZXJuVFNPVzhwdDRlOThFXzRLdUMxNGZrNVgzWHJfdWU1emhMUWRMM29YcEVsT3IwU0liQzdibDJqd1JibWg5LW9uU2JJelp6VWZFY0Y2Um1pUWxRY2h0ZG0yU19FcG5PRlNiR2ZJdV9EZFc4Wl94QU92cGxhd2dJYWpveUZLWkhxZjdxb0ZGeU92dTdxWUJNLVQ3c3l4NlN6TUhrMGJ0RmtPMDVleA?oc=5",
-     "zaman": "2026-12-08T07:15+00:00"
     }
    ]
   }
