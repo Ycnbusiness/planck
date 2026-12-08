@@ -1,11 +1,13 @@
 {
- "guncelleme": "2026-12-08T18:45+00:00",
+ "guncelleme": "2026-12-08T19:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2197,
+ "kume_sayisi": 2200,
  "hatali_akislar": {
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 242,
+ "iki_kaynakli": 244,
  "kumeler": [
   {
    "baslik": "New York Times Sues SpaceX’s AI Unit for Copyright Infringement",
@@ -130,13 +132,13 @@
    "baslik": "Trump says US could halt Ukraine aid, withdraw troops overseas if government shuts down",
    "kaynak_sayisi": 5,
    "kaynaklar": [
+    "BBC World",
     "CNBC Top",
     "CNBC World",
-    "DW",
     "Kyiv Independent",
     "© Alex Brandon, AP"
    ],
-   "ilk": "2026-12-08T04:45+00:00",
+   "ilk": "2026-12-08T06:15+00:00",
    "son": "2026-12-08T13:15+00:00",
    "hikaye": [
     "rusya-ukrayna"
@@ -144,16 +146,10 @@
    "puan": 12.5,
    "linkler": [
     {
-     "kaynak": "© Alex Brandon, AP",
-     "baslik": "Live: Trump threatens troop, Ukraine cuts if US government shuts down",
-     "link": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
-     "zaman": "2026-12-08T04:45+00:00"
-    },
-    {
-     "kaynak": "DW",
-     "baslik": "Trump threatens Ukraine aid cuts if US government shuts down",
-     "link": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-08T04:53+00:00"
+     "kaynak": "BBC World",
+     "baslik": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+     "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-08T06:15+00:00"
     },
     {
      "kaynak": "© Alex Brandon, AP",
@@ -372,7 +368,49 @@
    ]
   },
   {
-   "baslik": "Prosecutors Name Megaspeed in Scheme to Divert Nvidia Chips to China",
+   "baslik": "Nvidia investor sues board for damages caused by rehiring Jensen Huang",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Bloomberg",
+    "Reuters",
+    "The Guardian",
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-08T13:01+00:00",
+   "son": "2026-12-08T19:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Nvidia investor sues board for damage caused by rehiring Huang",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRlJCd3labkNmMEl0cUU2cXE3OG1Dby1WbE9pVmhBS0VIQ3JIMmQ2eHdMYWNWN2RZdFZfOTFEcGRFaF9JYzd1YUNiNnFFQVVjTVhVd0FIQmZaNFBjSEJxYzJaOVRselVZVERmU1ZVcHUteUVRc3I0dTFBeGw2STBIS1c5d2lfdk9LSko5d29sMzZOVDk0N21GUWlFN1ZmWVF2OGRkR2ItN2gxZw?oc=5",
+     "zaman": "2026-12-08T13:01+00:00"
+    },
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Nvidia board sued by investor for rehiring Huang after affairs",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVVRGdFlXQno0Z0JtRzQyYkhOcy13Z3dwQUpRMUlsRThlUl9FMDVhWTBVSmZxdF9ZSC1rZXRIa1BUM2hZU3JVeE9NbF9ESWQzN0lvSU03M3FIUzVwSlFIcXY3bVRWbXplemxIOEJDdzNMcXV0SXctRTVtZVliZDRVVkF4bTNyLXNiMDNIZFJzV1g2Y2xSTGQyblNTVFA?oc=5",
+     "zaman": "2026-12-08T14:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOUJhNmZ3NWFsZDJFTTg4cEtTWkNyLVBzdTBnSG9RTFRWVUNxVTFYdi1hOUUyVXRJNXh4LVJKaUI1Nk9uQnE5SUFSSWJZS2I4OFhHWG1TY3NRVGtXSUFDNHhGZWtiMEk2NWtYazdkMVMxQzFydmdUSGw4SzJoWkVCLU0wVm5EME13UmFhMjNjWlpYekRCeHljaWdqcFREVmVwRGQzYkJHR3JKdXZrNnNoalpSMA?oc=5",
+     "zaman": "2026-12-08T18:15+00:00"
+    },
+    {
+     "kaynak": "The Guardian",
+     "baslik": "Nvidia investor sues board for damages caused by rehiring Jensen Huang",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQVVob2JETE1NRjQ0eVYwdTBQSlZfcTBCWHJZNHRhMGxBbTREOXk1Q2hydWhrQjYxLU5WbzlIUEk2ck5pUWgxamZfX01yWUkyVm1YcWh0WlFmcHJUaFQ4NHBkSlNSVTFGWng2SUtqVW1rNDlJRWdKOVo1MTVUMzFwMFhzRTFxUGZGVmpWTkZqZ0t3SnYxMGJvVA?oc=5",
+     "zaman": "2026-12-08T19:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
    "kaynak_sayisi": 4,
    "kaynaklar": [
     "BBC Business",
@@ -381,7 +419,7 @@
     "The New York Times"
    ],
    "ilk": "2026-12-08T17:01+00:00",
-   "son": "2026-12-08T18:45+00:00",
+   "son": "2026-12-08T19:01+00:00",
    "hikaye": [
     "abd-cin-teknoloji"
    ],
@@ -416,6 +454,18 @@
      "baslik": "Prosecutors Name Megaspeed in Scheme to Divert Nvidia Chips to China",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc0FyMzRaWnpiOXI5TkN4RXFoN2xYLXVkMkU5aXNlN1dPSkVXRjFWcDRHbng0MWNpYWVzeEZJYWc2bVFFSUMxTmRnQURNMUZpa3NnMjFVSl9DSURuSkstZEZGMWUtemY1NXBVc2RDUUM0elpKU19KZ3J2dkxSbFRvVV9vUFlQTjJRNVVCbElxb25Mdmw1eWc?oc=5",
      "zaman": "2026-12-08T18:45+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+     "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-08T19:01+00:00"
+    },
+    {
+     "kaynak": "BBC Business",
+     "baslik": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+     "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-08T19:01+00:00"
     }
    ]
   },
@@ -689,6 +739,42 @@
    ]
   },
   {
+   "baslik": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com",
+    "Reuters"
+   ],
+   "ilk": "2026-12-08T17:30+00:00",
+   "son": "2026-12-08T19:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0NCZXJ1RkNxNDQtcXpVVFVqdXVSS1NXSUlXdVViX0J1X0h3VG0yUnQ2NFhwbkN4Y05rUkJRRTVOelB1MjVLQjByMmI5R0k5b3NGUzcyM192NGJtRFV3eFh2U1JJdzhYajBWZW9oejVpcUtvc1JPZmZ3OW5IZ1A4Vk1nNWpyU2UwdTk1UDlSVFVjZlc4TUkxOHFqZjBhWm9UOG5hNHlZNFZGdkJxaHNJ?oc=5",
+     "zaman": "2026-12-08T17:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0NCZXJ1RkNxNDQtcXpVVFVqdXVSS1NXSUlXdVViX0J1X0h3VG0yUnQ2NFhwbkN4Y05rUkJRRTVOelB1MjVLQjByMmI5R0k5b3NGUzcyM192NGJtRFV3eFh2U1JJdzhYajBWZW9oejVpcUtvc1JPZmZ3OW5IZ1A4Vk1nNWpyU2UwdTk1UDlSVFVjZlc4TUkxOHFqZjBhWm9UOG5hNHlZNFZGdkJxaHNJ?oc=5",
+     "zaman": "2026-12-08T18:30+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5",
+     "zaman": "2026-12-08T19:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Anthropic Bans Its Claude AI From Attempts to Break Cryptography",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -804,41 +890,6 @@
      "baslik": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
      "link": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
      "zaman": "2026-12-08T18:22+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Bloomberg",
-    "Reuters",
-    "Yahoo Finance"
-   ],
-   "ilk": "2026-12-08T13:01+00:00",
-   "son": "2026-12-08T18:15+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Nvidia investor sues board for damage caused by rehiring Huang",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRlJCd3labkNmMEl0cUU2cXE3OG1Dby1WbE9pVmhBS0VIQ3JIMmQ2eHdMYWNWN2RZdFZfOTFEcGRFaF9JYzd1YUNiNnFFQVVjTVhVd0FIQmZaNFBjSEJxYzJaOVRselVZVERmU1ZVcHUteUVRc3I0dTFBeGw2STBIS1c5d2lfdk9LSko5d29sMzZOVDk0N21GUWlFN1ZmWVF2OGRkR2ItN2gxZw?oc=5",
-     "zaman": "2026-12-08T13:01+00:00"
-    },
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "Nvidia board sued by investor for rehiring Huang after affairs",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVVRGdFlXQno0Z0JtRzQyYkhOcy13Z3dwQUpRMUlsRThlUl9FMDVhWTBVSmZxdF9ZSC1rZXRIa1BUM2hZU3JVeE9NbF9ESWQzN0lvSU03M3FIUzVwSlFIcXY3bVRWbXplemxIOEJDdzNMcXV0SXctRTVtZVliZDRVVkF4bTNyLXNiMDNIZFJzV1g2Y2xSTGQyblNTVFA?oc=5",
-     "zaman": "2026-12-08T14:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOUJhNmZ3NWFsZDJFTTg4cEtTWkNyLVBzdTBnSG9RTFRWVUNxVTFYdi1hOUUyVXRJNXh4LVJKaUI1Nk9uQnE5SUFSSWJZS2I4OFhHWG1TY3NRVGtXSUFDNHhGZWtiMEk2NWtYazdkMVMxQzFydmdUSGw4SzJoWkVCLU0wVm5EME13UmFhMjNjWlpYekRCeHljaWdqcFREVmVwRGQzYkJHR3JKdXZrNnNoalpSMA?oc=5",
-     "zaman": "2026-12-08T18:15+00:00"
     }
    ]
   },
@@ -1179,46 +1230,6 @@
      "baslik": "Four hurt in Houthi drone attack on Saudi gas station",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR3dtSUtqclJfV2JFcEJfSnEyb2haenFGWUdsVEFaMDcxR2NJenZtMnJEdEczM01jdS1JTWJ4UWJDb2hweWRvRjZwd1ZMQnlyel8tVkFtZ2RKSVcyYUJieUxSRTdzU3Nya3hQaTVfaXVfNjBDcXc2MXRsQS1wbE9YVXVkTEJ4ZzhvdWQxWVhwVDlhVzQwemtxNDl0S09LdjA3?oc=5",
      "zaman": "2026-12-08T14:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Necati Akpınar hayatını kaybetti",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Diken",
-    "Gazete Oksijen",
-    "Hürriyet",
-    "NTV Haber"
-   ],
-   "ilk": "2026-12-08T05:01+00:00",
-   "son": "2026-12-08T08:15+00:00",
-   "hikaye": [],
-   "puan": 8,
-   "linkler": [
-    {
-     "kaynak": "Hürriyet",
-     "baslik": "BKM’nin kurucu ortağı Necati Akpınar hayatını kaybetti",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUEhrVFVCd05uRVVBc3lQbVYtVWFlSDNjNklMUFZqeHprQnNPX25zS1ZJZzlaSXh2TkZlOHlMV2hmeHNTbUVtLXZ2YU9pSmdlaEZCTVhxX1dtYTJzUEtjODhaNWRHQU1oS3lSaVlCZndVbk83MUJTeTgtOHRTdUhKZTNxazA5QkhKUFBpTGtiaE9XQjFXcWFCM3JhcTRfSjdUMGFPaFM2dw?oc=5",
-     "zaman": "2026-12-08T05:01+00:00"
-    },
-    {
-     "kaynak": "NTV Haber",
-     "baslik": "Necati Akpınar hayatını kaybetti",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9mNExnYVpSb1BFa2RBY2VzWDlEcnpaRlF2RXBPSHRVT3Q3a0xCanJySERYZElFaHpuaUh2MDc5SUl3SUJuNkNsa1RVdktxbW1VQ280RjZKdjk3S1hub29MSkxYYVdNRVd4c3JDRWhoN1lxWkVWNXh6Rw?oc=5",
-     "zaman": "2026-12-08T05:30+00:00"
-    },
-    {
-     "kaynak": "Gazete Oksijen",
-     "baslik": "BKM'nin kurucusu Necati Akpınar hayatını kaybetti",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWXFIY2s1Vk9uWjdrOFpKVFZBV2VsazBFLWJKOGVhN1R5aGF2SmdLU2FLU0ljMzFxeVhrNlBfWENqNGF1cUJoajFIakktT21URFBUbG5nbUlyMWtZbHBiRGRvLTFtbHFtZnNGZ0JtLWxYczBYZVNIQjVKdnhPdmdVZlY5cGJqdHlRQmtYcw?oc=5",
-     "zaman": "2026-12-08T07:45+00:00"
-    },
-    {
-     "kaynak": "Diken",
-     "baslik": "Necati Akpınar hayatını kaybetti",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qSWlKSTlKT3MxRDVHdVRxS2x6bXB1S2IxTl9oNzlSVk9oc2kwTVNJLVRiQWpXdTN6b0M3Vkt3b01oWWJkc3A5emRLNFJvRHN1T3BMazVCeE03aVhpSFVwQ0xfazhKcmRwZ0E?oc=5",
-     "zaman": "2026-12-08T08:15+00:00"
     }
    ]
   },
@@ -1780,74 +1791,120 @@
    ]
   },
   {
-   "baslik": "SpaceX and Tesla end merger talks over valuation dispute",
-   "kaynak_sayisi": 3,
+   "baslik": "Bloomberg Intelligence: Microsoft Seeks Limits on ‘Most Dangerous’ AI Capabilities",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "CNBC Top",
-    "CNBC World",
-    "Reuters"
+    "Bloomberg",
+    "Bloomberg.com"
    ],
-   "ilk": "2026-12-08T04:45+00:00",
-   "son": "2026-12-08T12:45+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "ilk": "2026-12-08T12:45+00:00",
+   "son": "2026-12-08T19:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "CNBC Top",
-     "baslik": "SpaceX and Tesla terminate merger talks after valuation clash",
-     "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-     "zaman": "2026-12-08T04:45+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "SpaceX and Tesla terminate merger talks after valuation clash",
-     "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-     "zaman": "2026-12-08T04:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5",
-     "zaman": "2026-12-08T11:30+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "SpaceX and Tesla end merger talks over valuation dispute",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RU1FKU25iMkJVRjRzeldIMm1VSkMxR05yZU9OU0RrZ2l1TFpKOU5iY0pTYU02Q0tIenczNjQ3QnNrOHNIZ25tZU9DMko2OFA2cWVXQ0lISXc1NXVDU00wZ1Ezek0tcHFQUWNGU2h4MHV1LVkt?oc=5",
+     "kaynak": "Bloomberg.com",
+     "baslik": "Microsoft Seeks Legal Limits on ‘Most Dangerous’ AI Capabilities",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRFlxY1RVOVdRS18xd1dIT1RxNmxjaFRDZ055ZFB2VE5VMjhTczlqdjlkNlAtcnl6VmdBWWpQbnNHMWRfUGY1VDl0bFoxVG9takZKQ0thNlB0R3dwSkNIR2NaYXB3LVZiTmlmOThRUTMwTnFSOTYzVTR2R1JjUF9fR2l6SU1oU21GTTJxRWFkdzBua0NqTkNWei1lRnRsVXRPRkJvSzVrSUdqQkowSmdSUGU4UQ?oc=5",
      "zaman": "2026-12-08T12:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Microsoft Seeks Limits on ‘Most Dangerous’ AI Capabilities",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRFlxY1RVOVdRS18xd1dIT1RxNmxjaFRDZ055ZFB2VE5VMjhTczlqdjlkNlAtcnl6VmdBWWpQbnNHMWRfUGY1VDl0bFoxVG9takZKQ0thNlB0R3dwSkNIR2NaYXB3LVZiTmlmOThRUTMwTnFSOTYzVTR2R1JjUF9fR2l6SU1oU21GTTJxRWFkdzBua0NqTkNWei1lRnRsVXRPRkJvSzVrSUdqQkowSmdSUGU4UQ?oc=5",
+     "zaman": "2026-12-08T15:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Bloomberg Intelligence: Microsoft Seeks Limits on ‘Most Dangerous’ AI Capabilities",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVEt4eElacjl2MHJIckRCTGluTEdrLXQ3bkRLQTJhUGFTUmZqZUhhT1FhWm41OXBZOG9lR0NnWlFNN29WbV9Od2Ffc2pQS1JfUUVlS2lRY2hfMGZPR3g5LXdCdDlSVzlvb2Rtc3pleklaS1JsOERVYmxTajN4TjVReHUxb3c2M0hJVFBGN3hMeTlOZXVRQTBvRXd6UjNNT1V3Z3dBdlFxcFRCVGc?oc=5",
+     "zaman": "2026-12-08T19:01+00:00"
     }
    ]
   },
   {
-   "baslik": "Murderer swaps places with daughter to escape Belgian prison",
-   "kaynak_sayisi": 3,
+   "baslik": "Watch Nvidia’s Top Lawyer Contradicts Jensen Huang Testimony on Capitol Hill",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Al Jazeera",
-    "BBC World",
-    "Euronews"
+    "Bloomberg",
+    "Bloomberg.com"
    ],
-   "ilk": "2026-12-08T07:01+00:00",
-   "son": "2026-12-08T12:45+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "ilk": "2026-12-08T17:45+00:00",
+   "son": "2026-12-08T19:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "Euronews",
-     "baslik": "Belgian police put convict who swapped clothes with daughter to escape prison on most-wanted list",
-     "link": "https://www.euronews.com/2026/12/08/belgian-police-put-convict-who-swapped-clothes-with-daughter-to-escape-prison-on-most-want",
-     "zaman": "2026-12-08T07:01+00:00"
+     "kaynak": "Bloomberg",
+     "baslik": "Watch Nvidia’s Top Lawyer Contradicts Jensen Huang Testimony on Capitol Hill",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY1prRVVuR0hKQmNvTHRhR1RfMnptZ2dEbTNnNTRVSUdSZ2k4T2s4TF9WbnhtVFhQdHJCMkdQNGxPVVZ1aS1rcW5fT2M0dS15Z1o2MUdDYmVVQmROZzhXZ2xGdTNJUFJyOXpzNTE2SVpXYTVBU05scThpS0xuSGZYVFhZTjU1aDFYYjZEc1BlaldSMzdEOFlFa2FVSWN6WUN2TWlISVB3cw?oc=5",
+     "zaman": "2026-12-08T17:45+00:00"
     },
     {
-     "kaynak": "BBC World",
-     "baslik": "Belgian murderer swaps clothes with daughter to escape prison",
-     "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-08T10:45+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch Nvidia’s Top Lawyer Contradicts Jensen Huang Testimony on Capitol Hill",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTXBVMy1RblJxaUFsU2ZoNXZzcUFkM2dtUVpnTG5RdUV3TUJ1R1ZBZVJyNkM1NGF5Z0M2cmlfNlpLY1FrMlZocW9PY2VPcWNBUVMxZnNfbUhYMGRhbUhvX1p1TmNld2ZjQW51ZXpka09MbmltS0JESXJKNXZ1a2pLM3o1RFVNTk14WEhDMHgwWXM?oc=5",
+     "zaman": "2026-12-08T19:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Anthropic bars use of Claude to develop encryption-breaking methods",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Reuters"
+   ],
+   "ilk": "2026-12-08T18:30+00:00",
+   "son": "2026-12-08T19:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Anthropic bars Claude use for new methods to break encryption",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5",
+     "zaman": "2026-12-08T18:30+00:00"
     },
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "Murderer swaps places with daughter to escape Belgian prison",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaGlSaFpTQVhyMGJlYTdIMDFUUTJOVVA3bE1oRUpfTGNMcWFRb0RBMFYwbmlwbGdKdWc4eTUteDVwS1FDc0JEMmh4c2h0RFVGQjFWdmtrcDY5WWxZd3liODVubXV2Ylc0VXMxVlRDei1rRWlWNmMzQ0tlZTNCYlZfOEl0Q18wbExXUXhoNHlEY0Q3bUZOSFNBMHRQRnVJYllvS2t30gGoAUFVX3lxTFBoeDJxOWV6ZFg3TG85R2lsb1dqSjFlY1lOZk00M2ZUTzE2MHJORTNJTzYzVlRJRGpNUkVvRTE4RExCLUJEd00wZUFTcXpjX2xvYlRjWndrQzIzTE5kRXFBLUEySHFvWTBHR3QxWUdvTjExS1BJNnc0cDNLQkJLTG1NMmFDMkd3VWhJQXo4cXV1bFhObmJNSTk0bnpfMVU3NFV6TndRVVh2LQ?oc=5",
-     "zaman": "2026-12-08T12:45+00:00"
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Anthropic bars use of Claude to develop encryption-breaking methods",
+     "link": "https://www.aa.com.tr/en/science-technology/anthropic-bars-use-of-claude-to-develop-encryption-breaking-methods/4152333",
+     "zaman": "2026-12-08T19:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Saudi-led coalition says Houthis carried out a missile attack on Jazan",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Middle East Eye"
+   ],
+   "ilk": "2026-12-08T19:01+00:00",
+   "son": "2026-12-08T19:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Saudi-led coalition says it destroyed Houthi missile launcher used in attack on Jazan",
+     "link": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-houthi-missile-launcher-used-in-attack-on-jazan/4152331",
+     "zaman": "2026-12-08T19:01+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Saudi-led coalition says Houthis carried out a missile attack on Jazan",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZll4cEdpRGNKREZxZEpmUEFYU2djc3BrQi1wLWE2NTJJZkRrM3NHSVVVSG85NzRTR1V2S3dYRmw4TndORGYxWlNtR0tEelFTdmZyNmxKMnpQMFZyVVNaMFpTVHpXUGVFTGZyMDNVYU1xVG9GUGV2RFV2Skc1S0tteHFwQlhSZTlNX3VOQnBQSVRQYXVPbkREcU9BTHFwbE5NWjBUdU5odEh5SHJWUWRLSlpxSDhlRVBLQllud29odw?oc=5",
+     "zaman": "2026-12-08T19:01+00:00"
     }
    ]
   },
@@ -2027,35 +2084,6 @@
      "kaynak": "Bloomberg.com",
      "baslik": "Watch Bessent Warns Iran of 'Devastating Response' If Tehran Attacks",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm5sRlZiRmFRcGhMdkdTWmxGX3dWWEtGVlU2SFhTN1lCRmdDdUlsUXpndDNVbGFiS011UUc1c1NuSFVlNVZSUFVIZUdPY0szQTd3T1R1OF9CaTVQcjMtbXlqSnV1MkNaOWtHQmM3OF9sQ0J0QkJNLUZCcUZ3NTFuaGJXcTlNQWUySmFjMTBzVXBuSkNFbmwyc1BDOGhfM2FFai1lQ1pRYmE3NHlKZGhMMjFfU1NPejlHUnc?oc=5",
-     "zaman": "2026-12-08T18:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-08T17:30+00:00",
-   "son": "2026-12-08T18:30+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0NCZXJ1RkNxNDQtcXpVVFVqdXVSS1NXSUlXdVViX0J1X0h3VG0yUnQ2NFhwbkN4Y05rUkJRRTVOelB1MjVLQjByMmI5R0k5b3NGUzcyM192NGJtRFV3eFh2U1JJdzhYajBWZW9oejVpcUtvc1JPZmZ3OW5IZ1A4Vk1nNWpyU2UwdTk1UDlSVFVjZlc4TUkxOHFqZjBhWm9UOG5hNHlZNFZGdkJxaHNJ?oc=5",
-     "zaman": "2026-12-08T17:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0NCZXJ1RkNxNDQtcXpVVFVqdXVSS1NXSUlXdVViX0J1X0h3VG0yUnQ2NFhwbkN4Y05rUkJRRTVOelB1MjVLQjByMmI5R0k5b3NGUzcyM192NGJtRFV3eFh2U1JJdzhYajBWZW9oejVpcUtvc1JPZmZ3OW5IZ1A4Vk1nNWpyU2UwdTk1UDlSVFVjZlc4TUkxOHFqZjBhWm9UOG5hNHlZNFZGdkJxaHNJ?oc=5",
      "zaman": "2026-12-08T18:30+00:00"
     }
    ]
@@ -3000,34 +3028,6 @@
    ]
   },
   {
-   "baslik": "Microsoft Seeks Limits on ‘Most Dangerous’ AI Capabilities",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-08T12:45+00:00",
-   "son": "2026-12-08T15:30+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Microsoft Seeks Legal Limits on ‘Most Dangerous’ AI Capabilities",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRFlxY1RVOVdRS18xd1dIT1RxNmxjaFRDZ055ZFB2VE5VMjhTczlqdjlkNlAtcnl6VmdBWWpQbnNHMWRfUGY1VDl0bFoxVG9takZKQ0thNlB0R3dwSkNIR2NaYXB3LVZiTmlmOThRUTMwTnFSOTYzVTR2R1JjUF9fR2l6SU1oU21GTTJxRWFkdzBua0NqTkNWei1lRnRsVXRPRkJvSzVrSUdqQkowSmdSUGU4UQ?oc=5",
-     "zaman": "2026-12-08T12:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Microsoft Seeks Limits on ‘Most Dangerous’ AI Capabilities",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRFlxY1RVOVdRS18xd1dIT1RxNmxjaFRDZ055ZFB2VE5VMjhTczlqdjlkNlAtcnl6VmdBWWpQbnNHMWRfUGY1VDl0bFoxVG9takZKQ0thNlB0R3dwSkNIR2NaYXB3LVZiTmlmOThRUTMwTnFSOTYzVTR2R1JjUF9fR2l6SU1oU21GTTJxRWFkdzBua0NqTkNWei1lRnRsVXRPRkJvSzVrSUdqQkowSmdSUGU4UQ?oc=5",
-     "zaman": "2026-12-08T15:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "AI Boom to Fuel $1.9 Trillion in Debt Through 2029, KBRA Says",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3459,6 +3459,39 @@
    ]
   },
   {
+   "baslik": "Murderer swaps places with daughter to escape Belgian prison",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Al Jazeera",
+    "BBC World",
+    "Euronews"
+   ],
+   "ilk": "2026-12-08T07:01+00:00",
+   "son": "2026-12-08T12:45+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "Belgian police put convict who swapped clothes with daughter to escape prison on most-wanted list",
+     "link": "https://www.euronews.com/2026/12/08/belgian-police-put-convict-who-swapped-clothes-with-daughter-to-escape-prison-on-most-want",
+     "zaman": "2026-12-08T07:01+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Belgian murderer swaps clothes with daughter to escape prison",
+     "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-08T10:45+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Murderer swaps places with daughter to escape Belgian prison",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaGlSaFpTQVhyMGJlYTdIMDFUUTJOVVA3bE1oRUpfTGNMcWFRb0RBMFYwbmlwbGdKdWc4eTUteDVwS1FDc0JEMmh4c2h0RFVGQjFWdmtrcDY5WWxZd3liODVubXV2Ylc0VXMxVlRDei1rRWlWNmMzQ0tlZTNCYlZfOEl0Q18wbExXUXhoNHlEY0Q3bUZOSFNBMHRQRnVJYllvS2t30gGoAUFVX3lxTFBoeDJxOWV6ZFg3TG85R2lsb1dqSjFlY1lOZk00M2ZUTzE2MHJORTNJTzYzVlRJRGpNUkVvRTE4RExCLUJEd00wZUFTcXpjX2xvYlRjWndrQzIzTE5kRXFBLUEySHFvWTBHR3QxWUdvTjExS1BJNnc0cDNLQkJLTG1NMmFDMkd3VWhJQXo4cXV1bFhObmJNSTk0bnpfMVU3NFV6TndRVVh2LQ?oc=5",
+     "zaman": "2026-12-08T12:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "French billionaire Bollore slapped on entering court as corruption trial begins",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3653,6 +3686,39 @@
      "baslik": "Mercedes staff agree to work more without extra pay to keep German factories open",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOS1pnM01NcGN0a052VkVnUm1Qcmt6azZoTThZSFN4bllvWTZGZnUxZ3RISzFhb2s1YnZjTkhnRlRQNk5uQXBzU2dDX29iNGptcjVGdzd4RnJ6V0VLLWFSdlY0NTAxOEVYbE9DYVhTLVhNTUlyNGtIa3NLZE5pS0RuREVQQUlKUdIBiwFBVV95cUxNVElMb3lZbDFjNTN1VnE3NFB4ZGlQLWlBU1VOZFUyLUJjeDBlczJkd3k5V29PS0xUVmFNOTg0Uk9GQXJDZ2xORzNpeV9wLWRLVVdqZm85TGI0V00wMnNmTndaZ3pobmNUb3FEUlREbURMWWZVS2lBdEtuVWgteUNCNFQ2SV8tRjl5UEY4?oc=5",
      "zaman": "2026-12-08T09:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Necati Akpınar hayatını kaybetti",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Diken",
+    "Gazete Oksijen",
+    "NTV Haber"
+   ],
+   "ilk": "2026-12-08T05:30+00:00",
+   "son": "2026-12-08T08:15+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "NTV Haber",
+     "baslik": "Necati Akpınar hayatını kaybetti",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9mNExnYVpSb1BFa2RBY2VzWDlEcnpaRlF2RXBPSHRVT3Q3a0xCanJySERYZElFaHpuaUh2MDc5SUl3SUJuNkNsa1RVdktxbW1VQ280RjZKdjk3S1hub29MSkxYYVdNRVd4c3JDRWhoN1lxWkVWNXh6Rw?oc=5",
+     "zaman": "2026-12-08T05:30+00:00"
+    },
+    {
+     "kaynak": "Gazete Oksijen",
+     "baslik": "BKM'nin kurucusu Necati Akpınar hayatını kaybetti",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWXFIY2s1Vk9uWjdrOFpKVFZBV2VsazBFLWJKOGVhN1R5aGF2SmdLU2FLU0ljMzFxeVhrNlBfWENqNGF1cUJoajFIakktT21URFBUbG5nbUlyMWtZbHBiRGRvLTFtbHFtZnNGZ0JtLWxYczBYZVNIQjVKdnhPdmdVZlY5cGJqdHlRQmtYcw?oc=5",
+     "zaman": "2026-12-08T07:45+00:00"
+    },
+    {
+     "kaynak": "Diken",
+     "baslik": "Necati Akpınar hayatını kaybetti",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qSWlKSTlKT3MxRDVHdVRxS2x6bXB1S2IxTl9oNzlSVk9oc2kwTVNJLVRiQWpXdTN6b0M3Vkt3b01oWWJkc3A5emRLNFJvRHN1T3BMazVCeE03aVhpSFVwQ0xfazhKcmRwZ0E?oc=5",
+     "zaman": "2026-12-08T08:15+00:00"
     }
    ]
   },
@@ -4089,35 +4155,6 @@
    ]
   },
   {
-   "baslik": "Europe Today: Le Pen urges France, Italy and Spain to reform EU",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Euronews",
-    "Euronews.com"
-   ],
-   "ilk": "2026-12-08T05:01+00:00",
-   "son": "2026-12-08T09:30+00:00",
-   "hikaye": [
-    "fransa-siyaset",
-    "ispanya-siyaset"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Le Pen says she would reform 'technocratic' EU with Spain and Italy",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTF9zZGVtaEdvc0VBNFFfT25oWVRnOHJSTTFFcV9iTGZlbHl3OXU4Tlp3RnJaYWtnTllPQ1JQczlMalVROFhxclJDYi11TFljQnlXaW04Wi02OERUYjV5RDBoa0RWNlRPTjRkWGNseWVtSUpUMHpSX3RzYjNoaGg0TXM4Z2lvZ09zTllwQVM2c21DalVKTE5kMXp6NzlXWG5WUHI4NWk2cmtKMFhtdkpqbA?oc=5",
-     "zaman": "2026-12-08T05:01+00:00"
-    },
-    {
-     "kaynak": "Euronews.com",
-     "baslik": "Europe Today: Le Pen urges France, Italy and Spain to reform EU",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVno4OTUwV0JzUmZDZVZyWDB3WGhpRE1qZzZ0alA4S2ZfOWd2dTBPci1IVWtOTHNBMlkwbmp5UjIxN2FEU0pIbllXc25adnlsWUhCYk52ZTM1X2NlT1hibFpVZlNUQlBUb0Y0ZWpTV2VVdmJwNVhncDJrSHFhSmRhelNHOC1xeXVFM0F1MzJNZzMwZXFhOUs0eVY3RVRqQQ?oc=5",
-     "zaman": "2026-12-08T09:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "‘No real inflation’: Trump says prices going down, calls for Fed to lower interest rate",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4142,34 +4179,6 @@
      "baslik": "‘No real inflation’: Trump says prices going down, calls for Fed to lower interest rate",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTGcyZ3hrWENHNTRZQktQUUtaZG40Nzc0V0l3YjN5dzN5RmphamNLdUR3SzFIeDNCZ01QVnAtN2kzZzhReFhnV3lZMTNQVnBvZzA3UDVnT0dsUHRVWW02dG5yYmFUUGRKcU9QTXFpdnZPMExzQ0tfZWg2TkpIVEw0ME5MaWs0YjU0cjFJV29vUWJFaWNNblp3NXFOV3ZEVHphVHpTb1lZQXFKTWZB?oc=5",
      "zaman": "2026-12-08T09:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ukraine: Zelenskyy says US 'pressure' on Russia can stop the war",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "DW",
-    "Euronews"
-   ],
-   "ilk": "2026-12-08T04:45+00:00",
-   "son": "2026-12-08T09:14+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Zelenskyy: US 'can stop' war in Ukraine by putting pressure on Russia",
-     "link": "https://www.euronews.com/2026/12/07/zelenskyy-us-can-stop-war-in-ukraine-by-putting-pressure-on-russia",
-     "zaman": "2026-12-08T04:45+00:00"
-    },
-    {
-     "kaynak": "DW",
-     "baslik": "Ukraine: Zelenskyy says US 'pressure' on Russia can stop the war",
-     "link": "https://www.dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-08T09:14+00:00"
     }
    ]
   },
@@ -4314,30 +4323,132 @@
    ]
   },
   {
-   "baslik": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+   "baslik": "Germany’s far-right AfD takes power in a state, a first since WWII",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
+    "Al Jazeera",
+    "BBC World"
    ],
-   "ilk": "2026-12-08T05:01+00:00",
-   "son": "2026-12-08T05:01+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 5.5,
+   "ilk": "2026-12-08T08:45+00:00",
+   "son": "2026-12-08T19:01+00:00",
+   "hikaye": [],
+   "puan": 5,
    "linkler": [
     {
-     "kaynak": "CNBC Top",
-     "baslik": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
-     "link": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
-     "zaman": "2026-12-08T05:01+00:00"
+     "kaynak": "BBC World",
+     "baslik": "Germany facing watershed as far-right AfD nears real power for first time",
+     "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-08T08:45+00:00"
     },
     {
-     "kaynak": "CNBC World",
-     "baslik": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
-     "link": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
-     "zaman": "2026-12-08T05:01+00:00"
+     "kaynak": "Al Jazeera",
+     "baslik": "Germany’s far-right AfD takes power in a state, a first since WWII",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss",
+     "zaman": "2026-12-08T19:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "RTÜK 'Susuz Yaz' dizisine inceleme başlattı",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Diken",
+    "Sözcü Gazetesi"
+   ],
+   "ilk": "2026-12-08T14:45+00:00",
+   "son": "2026-12-08T19:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Sözcü Gazetesi",
+     "baslik": "RTÜK'ten 'Susuz Yaz' dizisine inceleme",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzRU1YN2N3bFo2bWN2dnh5NlJCUlpNZmoyOWx5TFphbFZycUd6VFRtMTNVUGdvZWFMSTR4SGxYd21Ua2pyWWIzQ1I2YTNqVThONzc5b0Q1TDBaUTcxY1NIUkg4NmxCRE9Ec2NZRlFyMVE?oc=5",
+     "zaman": "2026-12-08T14:45+00:00"
+    },
+    {
+     "kaynak": "Diken",
+     "baslik": "RTÜK 'Susuz Yaz' dizisine inceleme başlattı",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xNTFLS21JSy1GeUE1LUN2MzB6dWRfbEJub1YyX1ZzcmtGZTBfQWZjSHBsUFFydUlBSjZxTmMyYUZNMWZkTDR2MkRoalF4cmppZGtmd19Jd1Jvb0JJQ2dCb3RYTlJRSHAxa1RUSVVRRFllV1oxdXc?oc=5",
+     "zaman": "2026-12-08T19:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Canada Defense Chief Says He’s Unaware of Any US Plan to Cut War Games",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-08T17:30+00:00",
+   "son": "2026-12-08T19:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Canada Defense Chief Says He’s Unaware of Any US Plan to Cut War Games",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT0wxd0JPaEg5eFRVVFNtUXJfNjltdEIzRG1BcENJNHNRYTcwLU1IaGtIYjVrc0E2S0ktbG1melhYdnQ1SEZYMVk3dVJaY2gyWDdwMGNUSW93dVU1MkZodmhJU3hnNi1FQTVBRjAwQUt5YUY3Q193MWotOGpEa0REYlI3dUV0MGN3SUpLdlFwejVOLXdVMEZucU5FMnI3aDhvdmUxbDNOOWZNZHlvSjhXM200dGE3Q2JBNlQwcWMyLTVudw?oc=5",
+     "zaman": "2026-12-08T17:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Canada Defense Chief Says He’s Unaware of Any US Plan to Cut War Games",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT0wxd0JPaEg5eFRVVFNtUXJfNjltdEIzRG1BcENJNHNRYTcwLU1IaGtIYjVrc0E2S0ktbG1melhYdnQ1SEZYMVk3dVJaY2gyWDdwMGNUSW93dVU1MkZodmhJU3hnNi1FQTVBRjAwQUt5YUY3Q193MWotOGpEa0REYlI3dUV0MGN3SUpLdlFwejVOLXdVMEZucU5FMnI3aDhvdmUxbDNOOWZNZHlvSjhXM200dGE3Q2JBNlQwcWMyLTVudw?oc=5",
+     "zaman": "2026-12-08T19:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Vikings LB Andrew Van Ginkel out for season",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Reuters"
+   ],
+   "ilk": "2026-12-08T18:15+00:00",
+   "son": "2026-12-08T19:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Vikings sack leader Andrew Van Ginkel will miss the rest of the season after shoulder surgery",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSGNYSWc3MXcydWdZSXVzckNqOTBtbXFKOEJueGhpWTdKN1hqM1FiQm1XYkNxaTd5RHBiSjI4emg2aFh5SVE4ak5WM1Q0RjFfRDlVWVNacGdvV0xNc2drbmZPNkdkTVcxbGM2SGJ1NnMtMG5wb0hWQm4xcE1nMkhrUE5FQ3UyQ2lvMjh1LURn?oc=5",
+     "zaman": "2026-12-08T18:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Vikings LB Andrew Van Ginkel out for season",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNejhJLVJ2S005LUpscDlDSFp1SEpXUmVhNjRBLXRpaDRoLVdLdmNqT2JpN01aX1RYMWlwWVlNX1N0dEhQNWQxZ0syc2J5UlRtV1daYlhpOTgzM3lFNVA2YU1sc01nQUlzaHBFMk1TbXVyYms4bDdyQURiTTBFWFFRRm1iREtIdDhTc2ptdDNNdzU?oc=5",
+     "zaman": "2026-12-08T19:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Lululemon to phase out footwear in new CEO's first major move, Bloomberg News reports",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg.com",
+    "Reuters"
+   ],
+   "ilk": "2026-12-08T18:30+00:00",
+   "son": "2026-12-08T19:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Lululemon to Phase Out Footwear in New CEO’s First Major Shift",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX1E0TXp6WFVxLW9kNXQ5ajYwZHVUV2dTbUtLb0JlRjNUdFBWVnlpMVZEMi1RLW91N1Y2b3F4S2FZV29YYzAwbHlhbi11emwzdFVRSHE0dExDVk1fUDV0aHprNTh1cFN0VDlLbmF5TUE4cnE2WWIzby0tS2ZHZmt5d203UXlUNzBzWlhpZWZJY1ZUUjloa1NHTWNpUW9Ia0J4MnB1RFIxR2YtN2JzbGxjNFhpRQ?oc=5",
+     "zaman": "2026-12-08T18:30+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Lululemon to phase out footwear in new CEO's first major move, Bloomberg News reports",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOFJNUWViV2s3aWx2QWhBVXdZVnlGcVgybHF3aHE1VDdha1I2LU11OEdUb2gxTGRkZ2lxN3NSdEZ2elpGV0d2VWtaNTdvcjFybDJ6NmFEYmswaGFWX09IS1NhdzM5VHlFVlF4UmNkcU8ya2lRd2tjOGtPRHREdWJWV1l1dmtHdFM5U3Vhb01yQnd1OWxGcERyLXIwWlRvMjRWcGw4cVI0d0Vsa2JPanFsZE9xN3lEWFVxVUw0MjRFOFRPZG9BN3ZidEk1cERpa0trbWNiVw?oc=5",
+     "zaman": "2026-12-08T19:01+00:00"
     }
    ]
   },
@@ -6345,110 +6456,6 @@
      "kaynak": "Bloomberg",
      "baslik": "SpaceX, Blue Origin Are Tapping Supercooled LNG for Rocket Fuel",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYUI0Tk9saTVyd2Nmb2pleWwtaGdKdmVONXBQemc0eERGZ1RaaWFDeERVWXU3SDRVbVFJZER3NTZhSmxYdWVRSW9zQ3JwdjQ3cnh1SEtiNGZkdkdPXzJpNlJKdThoY0FBT1g3UXpfYUZCYzVpdFZzVG9BZ2pseEFEdE1IeHJ0R202bGtPTi1BYVYwU05oY3haUlAwMHVIMXFM?oc=5",
-     "zaman": "2026-12-08T15:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Brussels Expands US Tech Clampdown to Cloud Providers",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-08T14:15+00:00",
-   "son": "2026-12-08T15:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Brussels Expands US Tech Clampdown to Cloud Providers",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZE40X2t4aG5ScDN3MlhydU1HS0FwMXNrWkxBdzZSRjlPc1ZJMGRwOFRUV3dZakpMMkN5RkFQU1o2a1VuTW1rRkltNFZPdUJxUTFSam1xUmFjbXdMM0ZrdEVQdXAzZGhEQkp6UzRiUDQwUU54RHJKczZNU3hfWS1tUXlGek1xakNhNWlCZHpJYnN2a1RCRUlKN3Z1OHpoUFc3U3lzT3BncmZrc3E0T0lNT29VTEJZS3FkQlQzOGl0RWFUNzdJSGZKNVI0NllmcUk?oc=5",
-     "zaman": "2026-12-08T14:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Brussels Expands US Tech Clampdown to Cloud Providers",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZE40X2t4aG5ScDN3MlhydU1HS0FwMXNrWkxBdzZSRjlPc1ZJMGRwOFRUV3dZakpMMkN5RkFQU1o2a1VuTW1rRkltNFZPdUJxUTFSam1xUmFjbXdMM0ZrdEVQdXAzZGhEQkp6UzRiUDQwUU54RHJKczZNU3hfWS1tUXlGek1xakNhNWlCZHpJYnN2a1RCRUlKN3Z1OHpoUFc3U3lzT3BncmZrc3E0T0lNT29VTEJZS3FkQlQzOGl0RWFUNzdJSGZKNVI0NllmcUk?oc=5",
-     "zaman": "2026-12-08T15:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Wells Fargo Adds Channel So Advisers Can Strike Out on Their Own",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-08T14:30+00:00",
-   "son": "2026-12-08T15:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Wells Fargo Adds Channel So Advisers Can Strike Out on Their Own",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEU1MVlRRUpSbHE2TXdRdC1TNXBmZkd5bFJzbWJ5d2pLWFRCU05uSXZNaUhHX1dIQUQySlVja180cGMzWi11SkwtLTZTeWxWaUdyNU5tWDkwZ1Z4dzZabloxY2gwWWZYdVEwZHRibFVOdm85TEo1WFdTMUExdzBkMWp1dkYxa3EtaGlnXzNxeUFuWFV6UmpqVHNoVHZYbEw4MTMzdzdwc0xickJUNV9IWDJtMk5Rdw?oc=5",
-     "zaman": "2026-12-08T14:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Wells Fargo Adds Channel So Advisers Can Strike Out on Their Own",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEU1MVlRRUpSbHE2TXdRdC1TNXBmZkd5bFJzbWJ5d2pLWFRCU05uSXZNaUhHX1dIQUQySlVja180cGMzWi11SkwtLTZTeWxWaUdyNU5tWDkwZ1Z4dzZabloxY2gwWWZYdVEwZHRibFVOdm85TEo1WFdTMUExdzBkMWp1dkYxa3EtaGlnXzNxeUFuWFV6UmpqVHNoVHZYbEw4MTMzdzdwc0xickJUNV9IWDJtMk5Rdw?oc=5",
-     "zaman": "2026-12-08T15:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Snow and Rain Set for Pacific Northwest as Ocean Storm Sweeps In",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-08T15:01+00:00",
-   "son": "2026-12-08T15:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Snow and Rain Set for Pacific Northwest as Ocean Storm Sweeps In",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN0NzTGt5NVB5NzBnRjEyM0NGcS1ORXBIMzlfNk5PTGRtT1Qwdi1PMGpYRHFUX0xlbmM1em1vN1BEOUJ4WkdNR2t4WmtZMkpzLThVSEVCRG54TUxmWTJLS3dlQ3RfbThScmVhT1NRUXBtVkVycGRjdk1wTy1zZEtTN2N1RkpVajV3TW1hTS1DdVFSTG5tWTVpODlpcWt5c0Z1b1d3MGEzTk5EUjBBRnJmOGRFRzRrQQ?oc=5",
-     "zaman": "2026-12-08T15:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Snow and Rain Set for Pacific Northwest as Ocean Storm Sweeps In",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN0NzTGt5NVB5NzBnRjEyM0NGcS1ORXBIMzlfNk5PTGRtT1Qwdi1PMGpYRHFUX0xlbmM1em1vN1BEOUJ4WkdNR2t4WmtZMkpzLThVSEVCRG54TUxmWTJLS3dlQ3RfbThScmVhT1NRUXBtVkVycGRjdk1wTy1zZEtTN2N1RkpVajV3TW1hTS1DdVFSTG5tWTVpODlpcWt5c0Z1b1d3MGEzTk5EUjBBRnJmOGRFRzRrQQ?oc=5",
-     "zaman": "2026-12-08T15:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ethiopian Airlines to Manage Mozambique’s National Carrier",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-08T15:01+00:00",
-   "son": "2026-12-08T15:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Ethiopian Airlines to Manage Mozambique’s National Carrier",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOckZ2ZFQxZzhhS01lR2dYSndaUTBEY085YWp4VkYyUmt0QUhUejhBRXYtb29rS3RZYWhqUktQSGV2QVlsVUFnQ3dzVV9uMTRvbHJPa2VFc3cxdmJfTVFIMnE4amlTa1NLRmlqUTlPM3RKQjZfWEZLVzdZLXZWby1iMkl3NzhQZFNyN2c4cklmVVBGN3hXN1ZRMUZFSVAxYjFTNVdjZEVDQmdYZHFVRVE?oc=5",
-     "zaman": "2026-12-08T15:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Ethiopian Airlines to Manage Mozambique’s National Carrier",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOckZ2ZFQxZzhhS01lR2dYSndaUTBEY085YWp4VkYyUmt0QUhUejhBRXYtb29rS3RZYWhqUktQSGV2QVlsVUFnQ3dzVV9uMTRvbHJPa2VFc3cxdmJfTVFIMnE4amlTa1NLRmlqUTlPM3RKQjZfWEZLVzdZLXZWby1iMkl3NzhQZFNyN2c4cklmVVBGN3hXN1ZRMUZFSVAxYjFTNVdjZEVDQmdYZHFVRVE?oc=5",
      "zaman": "2026-12-08T15:15+00:00"
     }
    ]
