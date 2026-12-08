@@ -16,6 +16,7 @@ _Doldurulacak._
 | 2026-12-05 | Suudi koalisyonu | 'kesin askerî karşılık' başlattı; Sana'daki yakıt istasyonu için tahliye çağrısı | tırmanma | bedelli | orta | The National, AA, ToI |
 | 2026-12-06 öğle | Husiler / Suudi koalisyonu | Riyad bölgesine en az iki İHA; koalisyon düşürdü | tırmanma (tehdit eyleme döndü) | bedelli (fiilî saldırı) | orta | AA, MEE, Kuwait Times |
 | 2026-12-06 akşam | Husiler | Riyad'da Faysaliye Kulesi vuruldu, Husiler üstlendi; yaralı yok, resmî uçuş durdurma yok | tırmanma | bedelli (fiilî saldırı) | orta | AP/NPR, The National, Reuters, AA |
+| 2026-12-07/08 | Husiler / havayolları | Riyad'a balistik füze, koalisyon düşürdü; IndiGo iptali 31 Aralık'a uzattı | tırmanma | bedelli | zayıf | AFP, Gulf News |
 
 ## Denge
 _Olumlu / olumsuz hangisi ağır basıyor ve neden._
