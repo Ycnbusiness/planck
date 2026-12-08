@@ -789,5 +789,61 @@
   "motor": null,
   "kaynak_turu": null,
   "not": "hesaplanmadı: GVZ yok, ons altın kaynakları çelişkili"
+ },
+ {
+  "tarih": "2026-12-08",
+  "soru": "q-fed-artirim",
+  "motor": 100,
+  "kaynak_turu": "piyasa",
+  "not": "CME Aralık 25bp %94,6 + 50bp %5,4 = %100 artırım (04.12, yeni veri yok); sonrası koşullu %35 data/quant.json'dan"
+ },
+ {
+  "tarih": "2026-12-08",
+  "soru": "q-tcmb-aralik",
+  "motor": 6,
+  "kaynak_turu": "resmi-tahmin",
+  "not": "Forinvest 16 sabit/1 indirim (01.12); CNBC-e 24/24 sabit (03.12, yeni); motor girdisi değişmedi"
+ },
+ {
+  "tarih": "2026-12-08",
+  "soru": "q-nasdaq-25",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: 03.12 sonrası yeni endeks/VIX verisi yok"
+ },
+ {
+  "tarih": "2026-12-08",
+  "soru": "q-tr-tufe-30",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: Aralık aylık TÜFE beklentisi/yıl sonu anketi yok"
+ },
+ {
+  "tarih": "2026-12-08",
+  "soru": "q-usdtry-60",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: güvenilir oynaklık yok"
+ },
+ {
+  "tarih": "2026-12-08",
+  "soru": "q-abd-resesyon",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: ABD 10y/3a kesin değer yok"
+ },
+ {
+  "tarih": "2026-12-08",
+  "soru": "q-brent-110",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: OVX yok"
+ },
+ {
+  "tarih": "2026-12-08",
+  "soru": "q-altin-4500",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: GVZ yok"
  }
 ]

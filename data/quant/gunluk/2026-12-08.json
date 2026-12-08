@@ -1,0 +1,182 @@
+{
+ "tarih": "2026-12-08",
+ "referans_seans": "04.12.2026 Cuma kapanışı. 07.12 (Pazartesi) kapanışı aramada bulunamadı; değerler 4 gün eski, güncel sayılmaz.",
+ "fiyatlar": {
+  "usdtry_tcmb": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "TCMB gösterge kuru sayfası okunmadı; 04.12 Foreks 'TCMB'nin belirlediği' alış 50,8084 gösterge mi efektif mi belirsiz, kaydedilmedi"
+  },
+  "usdtry_piyasa": {
+   "deger": 50.9981,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-4-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3796673",
+   "saat": "04.12.2026 18:29:04 (+03:00)",
+   "not": "tablo satış; metinde 50,99"
+  },
+  "eurtry_piyasa": {
+   "deger": 55.1511,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-4-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3796673",
+   "saat": "04.12.2026 18:29:49 (+03:00)",
+   "not": "tablo satış; sayfa metni 55,28 ile tutmuyor"
+  },
+  "bist100_kapanis": {
+   "deger": 10922.46,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-4-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3796673",
+   "saat": "04.12.2026 18:30 (+03:00)"
+  },
+  "gram_altin_tl": {
+   "deger": 6104.8,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-4-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3796673",
+   "saat": "04.12.2026 (saat sayfada yok)"
+  },
+  "ons_altin_usd": {
+   "deger": 3793.4,
+   "kaynak": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco",
+   "saat": "04.12.2026 seans içi, ABD öğleden sonrası (tam saat metinde yok)",
+   "not": "Kitco spot, kapanış değil; BHT tablosu 3.636,79 (18:29) ile uyuşmuyor, çünkü gün içi 3.650 altından 3.800'e çıkmış"
+  },
+  "brent_usd": {
+   "deger": 90.2,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-4-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3796673",
+   "saat": "04.12.2026 18:30 (+03:00)",
+   "not": "Kitco aynı gün Brent kapanışı 91,63 (saat yok); farklı saat"
+  },
+  "bitcoin_usd": {
+   "deger": 51076,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-4-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3796673",
+   "saat": "04.12.2026 (saat sayfada yok)"
+  },
+  "abd_2y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "kesin oran yok; Kitco 04.12: '%4,80'in altına' (yaklaşık, kaydedilmedi)"
+  },
+  "abd_10y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "kesin 04.12 oranı yok; Kitco: '%5,00'e doğru geriledi' (yaklaşık, kaydedilmedi)"
+  },
+  "tr_2y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "güncel kaynaklı değer bulunamadı"
+  },
+  "tr_10y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "güncel kaynaklı değer bulunamadı"
+  }
+ },
+ "piyasa_fiyatlamasi": {
+  "fed_aralik_2026_9aralik": {
+   "deger": {
+    "artirim_25bp": 94.6,
+    "artirim_50bp": 5.4
+   },
+   "kaynak": "https://www.cmegroup.com/videos/2026/12/04/a-94-6-hike-probability-sets-the-stage-for-the-fed-and-cpi-12-.html",
+   "saat": "04.12.2026 (sayfada saat yok)"
+  },
+  "fed_ocak_2027": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "CME sayısal Ocak olasılığı yayınlamadı; Kalshi %55 29.11 tarihli, güncel değil, kaydedilmedi"
+  },
+  "tcmb_sonraki_ppk": {
+   "deger": {
+    "ppk": "2026-12-10 14:00",
+    "politika_faizi": 36.0,
+    "cnbce_anket": {
+     "katilimci": 24,
+     "sabit": 24,
+     "indirim": 0,
+     "ilk_indirim_beklentisi": "22 katılımcıdan 21'i Mart 2027, 1'i Nisan"
+    },
+    "forinvest_anket": {
+     "katilimci": 17,
+     "sabit": 16,
+     "indirim_100bp": 1
+    }
+   },
+   "kaynak": [
+    "https://www.cnbce.com/haberler/cnbc-e-faiz-anketi-ekonomistler-beklentilerini-guncelledi-h43205",
+    "https://www.foreks.com/haber/detay/6b0ecafd3e59075acef6c787/FRKS/tr/forinvest-haber-anketi-tcmb-nin-aralik-ayi-toplantisinda-politika-faizini-degistirmesi-beklenmiyor-01-12-26/"
+   ],
+   "saat": "CNBC-e 03.12.2026 12:04 (+03); Forinvest 01.12.2026 16:26 (+03)"
+  },
+  "polymarket_kalshi_resesyon": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "Aralık değeri yok; Polymarket %14,5 16.09.2026 tarihli, kaydedilmedi"
+  },
+  "polymarket_kalshi_brent_esik": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "bulunamadı"
+  }
+ },
+ "oynaklik": {
+  "altin_gvz": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "ima edilen oynaklık bulunamadı"
+  },
+  "brent_ovx": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "ima edilen oynaklık bulunamadı"
+  },
+  "bist100_gerceklesen": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "04.12 sonrası yeni kapanış yok; yenilenmedi"
+  },
+  "brent_gerceklesen": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "yeni seri yok; yenilenmedi"
+  },
+  "usdtry_gerceklesen": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "yeni seri yok; yenilenmedi"
+  },
+  "altin_gerceklesen": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "seri karışık kaynaklı (BHT 3.636 / Kitco 3.793); hesaplanmadı"
+  }
+ },
+ "takvim_7gun": {
+  "kaynak": "data/quant/gunluk/2026-12-07.json (Newsquawk haftalık takvim, 04.12 yayını) ve TCMB beklenti sayfaları",
+  "olaylar": [
+   {
+    "tarih": "2026-12-09",
+    "olay": "Fed faiz kararı + SEP; beklenti 25bp artırım (CME %94,6)"
+   },
+   {
+    "tarih": "2026-12-10",
+    "olay": "TCMB PPK 14:00 (politika faizi %36); ABD Kasım TÜFE"
+   },
+   {
+    "tarih": "2026-12-11",
+    "olay": "ABD hükümet fonlama son tarihi; IEA OMR"
+   }
+  ],
+  "bulunamayan": "OPEC+ bu hafta kaynaklı bulunamadı; TÜİK Aralık TÜFE 05.01.2027"
+ },
+ "gozlem": "07.12 kapanışları bulunamadı; fiyatlar 04.12 seansı. Yeni: ons altın (Kitco 3.793,40 seans içi), CNBC-e anketi 24/24 sabit. Toplanamayan: TCMB gösterge kur, ABD 10y/2y kesin, TR 2y/10y, ima edilen oynaklıklar, Fed Ocak, tahmin piyasaları."
+}
