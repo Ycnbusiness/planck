@@ -1,11 +1,14 @@
 {
- "guncelleme": "2026-12-08T19:15+00:00",
+ "guncelleme": "2026-12-08T19:30+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2202,
+ "kume_sayisi": 2205,
  "hatali_akislar": {
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 246,
+ "iki_kaynakli": 243,
  "kumeler": [
   {
    "baslik": "New York Times sues SpaceX over Grok copyright infringement",
@@ -128,61 +131,6 @@
    ]
   },
   {
-   "baslik": "Trump says US could halt Ukraine aid, withdraw troops overseas if government shuts down",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "BBC World",
-    "CNBC Top",
-    "CNBC World",
-    "Kyiv Independent",
-    "© Alex Brandon, AP"
-   ],
-   "ilk": "2026-12-08T06:15+00:00",
-   "son": "2026-12-08T13:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 12.5,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-     "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-08T06:15+00:00"
-    },
-    {
-     "kaynak": "© Alex Brandon, AP",
-     "baslik": "Live: Trump threatens to pull troops, Ukraine cuts if US government shuts down",
-     "link": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
-     "zaman": "2026-12-08T07:01+00:00"
-    },
-    {
-     "kaynak": "© Alex Brandon, AP",
-     "baslik": "Live: Trump threatens to pull troops, cut Ukraine aid if US government shuts down",
-     "link": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
-     "zaman": "2026-12-08T07:15+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
-     "link": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
-     "zaman": "2026-12-08T10:01+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
-     "link": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
-     "zaman": "2026-12-08T10:01+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Trump says US could halt Ukraine aid, withdraw troops overseas if government shuts down",
-     "link": "https://kyivindependent.com/trump-says-us-could-halt-ukraine-aid-withdraw-troops-overseas-if-government-shuts-down/",
-     "zaman": "2026-12-08T13:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Germany's AfD becomes first far-right party to lead a state since WWII",
    "kaynak_sayisi": 6,
    "kaynaklar": [
@@ -239,6 +187,61 @@
      "baslik": "Germany's AfD becomes first far-right party to lead a state since WWII",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObmx0SzBMRVJ0ZWE3bndLVmF4ejhPZ1NCQzRtOEZ5aGpFaHJBdUU5SUxiX2RiaF9YdXpqTmRLZUVqbHhtcW5lQzhkTEFvU1B5aTNtRmlua2pVMXdqenJJalNlcEtxb3A3bTRPRFlOQUJzSFBxNFJYY2N2bGNPd29RMGJ0dkZuRy1xY29sQWRuQUJrRUdVUnJjMk1FeDJYdkd5UG5DbW4wcVg?oc=5",
      "zaman": "2026-12-08T12:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump says US could halt Ukraine aid, withdraw troops overseas if government shuts down",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "BBC World",
+    "CNBC Top",
+    "CNBC World",
+    "Kyiv Independent",
+    "© Alex Brandon, AP"
+   ],
+   "ilk": "2026-12-08T06:15+00:00",
+   "son": "2026-12-08T13:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 11.5,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+     "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-08T06:15+00:00"
+    },
+    {
+     "kaynak": "© Alex Brandon, AP",
+     "baslik": "Live: Trump threatens to pull troops, Ukraine cuts if US government shuts down",
+     "link": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
+     "zaman": "2026-12-08T07:01+00:00"
+    },
+    {
+     "kaynak": "© Alex Brandon, AP",
+     "baslik": "Live: Trump threatens to pull troops, cut Ukraine aid if US government shuts down",
+     "link": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
+     "zaman": "2026-12-08T07:15+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+     "link": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+     "zaman": "2026-12-08T10:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+     "link": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+     "zaman": "2026-12-08T10:01+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "Trump says US could halt Ukraine aid, withdraw troops overseas if government shuts down",
+     "link": "https://kyivindependent.com/trump-says-us-could-halt-ukraine-aid-withdraw-troops-overseas-if-government-shuts-down/",
+     "zaman": "2026-12-08T13:15+00:00"
     }
    ]
   },
@@ -511,6 +514,53 @@
    ]
   },
   {
+   "baslik": "Watch: NASA unveils first images from its new Roman Space Telescope",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Anadolu (EN)",
+    "BBC World",
+    "Euronews",
+    "© NASA"
+   ],
+   "ilk": "2026-12-08T06:30+00:00",
+   "son": "2026-12-08T09:01+00:00",
+   "hikaye": [],
+   "puan": 10,
+   "linkler": [
+    {
+     "kaynak": "© NASA",
+     "baslik": "NASA's new Roman telescope reveals the vast beauty of the universe",
+     "link": "https://www.france24.com/en/americas/20261207-nasa-roman-space-telescope-universe-images",
+     "zaman": "2026-12-08T06:30+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "NASA's Roman Space Telescope unveils its first images of the universe",
+     "link": "https://www.aa.com.tr/en/science-technology/nasas-roman-space-telescope-unveils-its-first-images-of-the-universe/4151326",
+     "zaman": "2026-12-08T07:01+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Nasa publishes first images of the Universe from new space telescope",
+     "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-08T08:01+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "‘Nothing short of magical’: NASA reveals first images from Roman telescope",
+     "link": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
+     "zaman": "2026-12-08T08:15+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Watch: NASA unveils first images from its new Roman Space Telescope",
+     "link": "https://www.euronews.com/video/2026/12/08/watch-nasa-unveils-first-images-from-its-new-roman-space-telescope",
+     "zaman": "2026-12-08T09:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Iran says four oil tankers hit mines, caught fire in Strait of Hormuz",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -554,48 +604,42 @@
    ]
   },
   {
-   "baslik": "First images from NASA’s Roman Space Telescope reveal a dazzling universe",
+   "baslik": "Syrians celebrate two years since ouster of Assad dynasty",
    "kaynak_sayisi": 4,
    "kaynaklar": [
-    "AP News",
-    "Anadolu (EN)",
-    "BBC World",
-    "Euronews"
+    "Al Jazeera",
+    "France 24",
+    "Reuters",
+    "© Louai Beshara, AFP"
    ],
-   "ilk": "2026-12-08T05:15+00:00",
-   "son": "2026-12-08T18:30+00:00",
+   "ilk": "2026-12-08T15:45+00:00",
+   "son": "2026-12-08T19:30+00:00",
    "hikaye": [],
    "puan": 9,
    "linkler": [
     {
-     "kaynak": "Euronews",
-     "baslik": "First photos from NASA's new Roman Space Telescope reveal the vastness of the universe",
-     "link": "https://www.euronews.com/2026/12/08/first-photos-from-nasas-new-roman-space-telescope-reveal-the-vastness-of-the-universe",
-     "zaman": "2026-12-08T05:15+00:00"
+     "kaynak": "© Louai Beshara, AFP",
+     "baslik": "Thousands of Syrians rally in streets to celebrate two years since fall of Assad",
+     "link": "https://www.france24.com/en/middle-east/20261208-thousands-of-syrians-rally-in-streets-to-celebrate-two-years-since-fall-of-assad",
+     "zaman": "2026-12-08T15:45+00:00"
     },
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "NASA's Roman Space Telescope unveils its first images of the universe",
-     "link": "https://www.aa.com.tr/en/science-technology/nasas-roman-space-telescope-unveils-its-first-images-of-the-universe/4151326",
-     "zaman": "2026-12-08T07:01+00:00"
+     "kaynak": "Reuters",
+     "baslik": "Syrians brave winter cold to celebrate two years since Assad's fall",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOXVOdkVTVFBJU3NTUGJ6bkFIZmR2Q2t2ZjVzSHRhaFg4NGIyWEw2elpRamJRdUtYREZVdGR4NXJ3OTBBXzJEajhPTFNBc0RWaWc4NmVxV205bzdZRUtNNGtJdF9wR0JhYlJVaXVlc0QwR1NYckRpSTZNclBRQ05EcUlMVjNBX3dZSEVoZVNPYXV3QVJjcDF6VldINXk0SjhLaU9GZkhoQnl5R0NVcUxKQjk2RWlQSW1a?oc=5",
+     "zaman": "2026-12-08T15:45+00:00"
     },
     {
-     "kaynak": "BBC World",
-     "baslik": "Nasa publishes first images of the Universe from new space telescope",
-     "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-08T08:01+00:00"
+     "kaynak": "France 24",
+     "baslik": "Syrians brave winter cold to celebrate two years since Assad's fall",
+     "link": "https://www.france24.com/en/video/20261208-syrians-brave-winter-cold-to-celebrate-two-years-since-assad-s-fall",
+     "zaman": "2026-12-08T17:01+00:00"
     },
     {
-     "kaynak": "Euronews",
-     "baslik": "Watch: NASA unveils first images from its new Roman Space Telescope",
-     "link": "https://www.euronews.com/video/2026/12/08/watch-nasa-unveils-first-images-from-its-new-roman-space-telescope",
-     "zaman": "2026-12-08T09:01+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "First images from NASA’s Roman Space Telescope reveal a dazzling universe",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdHF2b0hQRUZuZ3oyREJOYVU1YU1XWlVWUU5vWG5GSHpHeUM5b1pjNExXSXkxU2RuSVlFbjJUc0RTVF9GRW9FX1R2MU1ROXJrUWZRWldNOUt4VE55Ukw2cFpSWTNXVlRlWUVtdU5FR2duUktYRlN5SXFia3BqMEVuNy1CZkxkYTR0TnpWeWNqV09oLTdJS1NrLVNEYnV0TkhIU1dQZ3NEbTYtOU0zQmRkakcybFVYXzAxVmpIUnBxVWVDYTVwZ0FOZ211U3c?oc=5",
-     "zaman": "2026-12-08T18:30+00:00"
+     "kaynak": "Al Jazeera",
+     "baslik": "Syrians celebrate two years since ouster of Assad dynasty",
+     "link": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
+     "zaman": "2026-12-08T19:30+00:00"
     }
    ]
   },
@@ -1409,6 +1453,39 @@
    ]
   },
   {
+   "baslik": "First images from NASA’s Roman Space Telescope reveal a dazzling universe",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "AP News",
+    "France 24",
+    "Reuters"
+   ],
+   "ilk": "2026-12-08T10:45+00:00",
+   "son": "2026-12-08T18:30+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "NASA releases stunning first images from flagship space telescope",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TajR0X3czZHBlcC1RZ3Q0cGxmTnpKMnhKalY4eHY2Q20zbXRSMGNhZ2ZjSktxb2xMTkJTMUFLRFF1SFA0ZDg1a2NxSEZpc1ltcVVwUUlyX0U2enBfTnVNMjZRbjRvcVU?oc=5",
+     "zaman": "2026-12-08T10:45+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "NASA: Stunning first images from Nancy Grace Roman Space Telescope",
+     "link": "https://www.france24.com/en/video/20261208-nasa-stunning-first-images-from-nancy-grace-roman-space-telescope",
+     "zaman": "2026-12-08T12:01+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "First images from NASA’s Roman Space Telescope reveal a dazzling universe",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdHF2b0hQRUZuZ3oyREJOYVU1YU1XWlVWUU5vWG5GSHpHeUM5b1pjNExXSXkxU2RuSVlFbjJUc0RTVF9GRW9FX1R2MU1ROXJrUWZRWldNOUt4VE55Ukw2cFpSWTNXVlRlWUVtdU5FR2duUktYRlN5SXFia3BqMEVuNy1CZkxkYTR0TnpWeWNqV09oLTdJS1NrLVNEYnV0TkhIU1dQZ3NEbTYtOU0zQmRkakcybFVYXzAxVmpIUnBxVWVDYTVwZ0FOZ211U3c?oc=5",
+     "zaman": "2026-12-08T18:30+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Comic book icon Frank Miller, creator of ‘Sin City’ and ‘300', dies at 69",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1575,39 +1652,6 @@
      "kaynak": "France 24",
      "baslik": "Alexandria Ocasio-Cortez announces run for US Senate",
      "link": "https://www.france24.com/en/video/20261208-alexandria-ocasio-cortez-announces-run-for-us-senate",
-     "zaman": "2026-12-08T17:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Syrians brave winter cold to celebrate two years since Assad's fall",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "France 24",
-    "Reuters",
-    "© Louai Beshara, AFP"
-   ],
-   "ilk": "2026-12-08T15:45+00:00",
-   "son": "2026-12-08T17:01+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "© Louai Beshara, AFP",
-     "baslik": "Thousands of Syrians rally in streets to celebrate two years since fall of Assad",
-     "link": "https://www.france24.com/en/middle-east/20261208-thousands-of-syrians-rally-in-streets-to-celebrate-two-years-since-fall-of-assad",
-     "zaman": "2026-12-08T15:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Syrians brave winter cold to celebrate two years since Assad's fall",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOXVOdkVTVFBJU3NTUGJ6bkFIZmR2Q2t2ZjVzSHRhaFg4NGIyWEw2elpRamJRdUtYREZVdGR4NXJ3OTBBXzJEajhPTFNBc0RWaWc4NmVxV205bzdZRUtNNGtJdF9wR0JhYlJVaXVlc0QwR1NYckRpSTZNclBRQ05EcUlMVjNBX3dZSEVoZVNPYXV3QVJjcDF6VldINXk0SjhLaU9GZkhoQnl5R0NVcUxKQjk2RWlQSW1a?oc=5",
-     "zaman": "2026-12-08T15:45+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "Syrians brave winter cold to celebrate two years since Assad's fall",
-     "link": "https://www.france24.com/en/video/20261208-syrians-brave-winter-cold-to-celebrate-two-years-since-assad-s-fall",
      "zaman": "2026-12-08T17:01+00:00"
     }
    ]
@@ -1780,78 +1824,6 @@
      "baslik": "US congresswoman Ocasio-Cortez announces 2028 campaign for Senate, passing on a presidential run",
      "link": "https://www.france24.com/en/americas/20261208-us-congresswoman-ocasio-cortez-announces-2028-campaign-for-senate-passing-on-a-presidential-run",
      "zaman": "2026-12-08T15:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Far-right AfD candidate wins landmark vote to lead German state for the first time since World War II",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "Euronews",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-08T09:45+00:00",
-   "son": "2026-12-08T13:15+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "No majority for far-right AfD candidate Ulrich Siegmund in first round of German state vote",
-     "link": "https://www.euronews.com/2026/12/08/saxony-anhalt-parliament-votes-on-afds-siegmund-as-state-premier-amid-protests",
-     "zaman": "2026-12-08T09:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "German Far-Right Fails in First Vote to Secure State Premiership",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPXzRuZ1B3c2dULXBvcHh5NGQzdlVfZGRDMlUydV9keVQzTlFIV1I5N2x6SDEwekJYc3pQSkJqVE1CNmJadDQyWTI1ZXVYTmJWME11cjduWnFLdXZBb1RaMFVrQWV4cXJGSGk0MmFGeDlXT3F4OE1WMlhyeVFnZTl0OEQteEROeWMwTE9BRDFQVTdFeTZfb292bWhsVUkxOWktcTh6SC1qeWxUUXpxeFJxUDNfTGI2UQ?oc=5",
-     "zaman": "2026-12-08T09:45+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Far-right AfD candidate wins landmark vote to lead German state",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcW50R0ttOEgwdGdfSUh1MFFmVXo4dGJLVmE3Ulo4TG1DU3ZwSmJ4VVRnTkF3cXZuTzlOWmtEdjBDci1fdVpwX2oyV0ZJQWROelVfemp4ekhMODc3SDlhRXJ1N2prNmFmNC1ISGd4dkZVZ2hIZlBxcW9tNjJxY2F4eGk3RkJCX1hsRUdNOGh4OGNTZmFXYWQxdW1oZDI3M1piQmpUT2V4UEI0VzZfb2c?oc=5",
-     "zaman": "2026-12-08T13:01+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Far-right AfD candidate wins landmark vote to lead German state for the first time since World War II",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcW50R0ttOEgwdGdfSUh1MFFmVXo4dGJLVmE3Ulo4TG1DU3ZwSmJ4VVRnTkF3cXZuTzlOWmtEdjBDci1fdVpwX2oyV0ZJQWROelVfemp4ekhMODc3SDlhRXJ1N2prNmFmNC1ISGd4dkZVZ2hIZlBxcW9tNjJxY2F4eGk3RkJCX1hsRUdNOGh4OGNTZmFXYWQxdW1oZDI3M1piQmpUT2V4UEI0VzZfb2c?oc=5",
-     "zaman": "2026-12-08T13:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-08T10:30+00:00",
-   "son": "2026-12-08T13:15+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
-     "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-     "zaman": "2026-12-08T10:30+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
-     "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-     "zaman": "2026-12-08T12:01+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9reXR4d1doM3FKQ1JDeWVvTUdiT2ZPS21lRjhuV09mdlFSUTlzaGJLNGpmVjNTMjJxQ3Yxa1NpaVBGWnZuOXRzU2EwV2ZGZ0p5bktPZXcydXR4RWhtZGdUSkN2Njl0U1Z4SE5sVkd0TGxQMG4zUXFHY3J4WdIBgAFBVV95cUxOeHZsN3hHV0t0MDh5bE9IdjF2cnR2N1BVLUU0ZlNzNnk3OHRsSHJ4ZFVsMFp1SXpJUFlDQkF4Q2FNUjBRTkE5cGhHd1FIT2dGaEM0dEtYanUyM2R0TjNweFJOTVpBZG56ZEUxbXhObng4Zm9HZXpIQlFRYVVSVzlxQQ?oc=5",
-     "zaman": "2026-12-08T13:15+00:00"
     }
    ]
   },
@@ -3496,6 +3468,78 @@
    ]
   },
   {
+   "baslik": "Far-right AfD candidate wins landmark vote to lead German state for the first time since World War II",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Bloomberg.com",
+    "Euronews",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-08T09:45+00:00",
+   "son": "2026-12-08T13:15+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "No majority for far-right AfD candidate Ulrich Siegmund in first round of German state vote",
+     "link": "https://www.euronews.com/2026/12/08/saxony-anhalt-parliament-votes-on-afds-siegmund-as-state-premier-amid-protests",
+     "zaman": "2026-12-08T09:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "German Far-Right Fails in First Vote to Secure State Premiership",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPXzRuZ1B3c2dULXBvcHh5NGQzdlVfZGRDMlUydV9keVQzTlFIV1I5N2x6SDEwekJYc3pQSkJqVE1CNmJadDQyWTI1ZXVYTmJWME11cjduWnFLdXZBb1RaMFVrQWV4cXJGSGk0MmFGeDlXT3F4OE1WMlhyeVFnZTl0OEQteEROeWMwTE9BRDFQVTdFeTZfb292bWhsVUkxOWktcTh6SC1qeWxUUXpxeFJxUDNfTGI2UQ?oc=5",
+     "zaman": "2026-12-08T09:45+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Far-right AfD candidate wins landmark vote to lead German state",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcW50R0ttOEgwdGdfSUh1MFFmVXo4dGJLVmE3Ulo4TG1DU3ZwSmJ4VVRnTkF3cXZuTzlOWmtEdjBDci1fdVpwX2oyV0ZJQWROelVfemp4ekhMODc3SDlhRXJ1N2prNmFmNC1ISGd4dkZVZ2hIZlBxcW9tNjJxY2F4eGk3RkJCX1hsRUdNOGh4OGNTZmFXYWQxdW1oZDI3M1piQmpUT2V4UEI0VzZfb2c?oc=5",
+     "zaman": "2026-12-08T13:01+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Far-right AfD candidate wins landmark vote to lead German state for the first time since World War II",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcW50R0ttOEgwdGdfSUh1MFFmVXo4dGJLVmE3Ulo4TG1DU3ZwSmJ4VVRnTkF3cXZuTzlOWmtEdjBDci1fdVpwX2oyV0ZJQWROelVfemp4ekhMODc3SDlhRXJ1N2prNmFmNC1ISGd4dkZVZ2hIZlBxcW9tNjJxY2F4eGk3RkJCX1hsRUdNOGh4OGNTZmFXYWQxdW1oZDI3M1piQmpUT2V4UEI0VzZfb2c?oc=5",
+     "zaman": "2026-12-08T13:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-08T10:30+00:00",
+   "son": "2026-12-08T13:15+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+     "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+     "zaman": "2026-12-08T10:30+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+     "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+     "zaman": "2026-12-08T12:01+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9reXR4d1doM3FKQ1JDeWVvTUdiT2ZPS21lRjhuV09mdlFSUTlzaGJLNGpmVjNTMjJxQ3Yxa1NpaVBGWnZuOXRzU2EwV2ZGZ0p5bktPZXcydXR4RWhtZGdUSkN2Njl0U1Z4SE5sVkd0TGxQMG4zUXFHY3J4WdIBgAFBVV95cUxOeHZsN3hHV0t0MDh5bE9IdjF2cnR2N1BVLUU0ZlNzNnk3OHRsSHJ4ZFVsMFp1SXpJUFlDQkF4Q2FNUjBRTkE5cGhHd1FIT2dGaEM0dEtYanUyM2R0TjNweFJOTVpBZG56ZEUxbXhObng4Zm9HZXpIQlFRYVVSVzlxQQ?oc=5",
+     "zaman": "2026-12-08T13:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Murderer swaps places with daughter to escape Belgian prison",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3723,39 +3767,6 @@
      "baslik": "Mercedes staff agree to work more without extra pay to keep German factories open",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOS1pnM01NcGN0a052VkVnUm1Qcmt6azZoTThZSFN4bllvWTZGZnUxZ3RISzFhb2s1YnZjTkhnRlRQNk5uQXBzU2dDX29iNGptcjVGdzd4RnJ6V0VLLWFSdlY0NTAxOEVYbE9DYVhTLVhNTUlyNGtIa3NLZE5pS0RuREVQQUlKUdIBiwFBVV95cUxNVElMb3lZbDFjNTN1VnE3NFB4ZGlQLWlBU1VOZFUyLUJjeDBlczJkd3k5V29PS0xUVmFNOTg0Uk9GQXJDZ2xORzNpeV9wLWRLVVdqZm85TGI0V00wMnNmTndaZ3pobmNUb3FEUlREbURMWWZVS2lBdEtuVWgteUNCNFQ2SV8tRjl5UEY4?oc=5",
      "zaman": "2026-12-08T09:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Necati Akpınar hayatını kaybetti",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Diken",
-    "Gazete Oksijen",
-    "NTV Haber"
-   ],
-   "ilk": "2026-12-08T05:30+00:00",
-   "son": "2026-12-08T08:15+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "NTV Haber",
-     "baslik": "Necati Akpınar hayatını kaybetti",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9mNExnYVpSb1BFa2RBY2VzWDlEcnpaRlF2RXBPSHRVT3Q3a0xCanJySERYZElFaHpuaUh2MDc5SUl3SUJuNkNsa1RVdktxbW1VQ280RjZKdjk3S1hub29MSkxYYVdNRVd4c3JDRWhoN1lxWkVWNXh6Rw?oc=5",
-     "zaman": "2026-12-08T05:30+00:00"
-    },
-    {
-     "kaynak": "Gazete Oksijen",
-     "baslik": "BKM'nin kurucusu Necati Akpınar hayatını kaybetti",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWXFIY2s1Vk9uWjdrOFpKVFZBV2VsazBFLWJKOGVhN1R5aGF2SmdLU2FLU0ljMzFxeVhrNlBfWENqNGF1cUJoajFIakktT21URFBUbG5nbUlyMWtZbHBiRGRvLTFtbHFtZnNGZ0JtLWxYczBYZVNIQjVKdnhPdmdVZlY5cGJqdHlRQmtYcw?oc=5",
-     "zaman": "2026-12-08T07:45+00:00"
-    },
-    {
-     "kaynak": "Diken",
-     "baslik": "Necati Akpınar hayatını kaybetti",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qSWlKSTlKT3MxRDVHdVRxS2x6bXB1S2IxTl9oNzlSVk9oc2kwTVNJLVRiQWpXdTN6b0M3Vkt3b01oWWJkc3A5emRLNFJvRHN1T3BMazVCeE03aVhpSFVwQ0xfazhKcmRwZ0E?oc=5",
-     "zaman": "2026-12-08T08:15+00:00"
     }
    ]
   },
