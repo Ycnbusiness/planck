@@ -1,11 +1,12 @@
 {
- "guncelleme": "2026-12-09T09:45+00:00",
+ "guncelleme": "2026-12-09T10:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2254,
+ "kume_sayisi": 2250,
  "hatali_akislar": {
-  "GDELT": "HTTP Error 429: Too Many Requests"
+  "Middle East Eye": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 254,
+ "iki_kaynakli": 252,
  "kumeler": [
   {
    "baslik": "Europe Today: Far-right takes power in German state for first time since World War II",
@@ -647,6 +648,77 @@
    ]
   },
   {
+   "baslik": "Cybersecurity concerns: Anthropic bans the use of Claude to break encryption",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Euronews",
+    "Reuters"
+   ],
+   "ilk": "2026-12-08T18:30+00:00",
+   "son": "2026-12-09T10:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi",
+    "siber-saldirilar"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Anthropic bars Claude use for new methods to break encryption",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5",
+     "zaman": "2026-12-08T18:30+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Anthropic bars use of Claude to develop encryption-breaking methods",
+     "link": "https://www.aa.com.tr/en/science-technology/anthropic-bars-use-of-claude-to-develop-encryption-breaking-methods/4152333",
+     "zaman": "2026-12-08T19:01+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Cybersecurity concerns: Anthropic bans the use of Claude to break encryption",
+     "link": "https://www.euronews.com/2026/12/09/cybersecurity-concerns-anthropic-bans-the-use-of-claude-to-break-encryption",
+     "zaman": "2026-12-09T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-08T21:30+00:00",
+   "son": "2026-12-09T10:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC",
+     "baslik": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVbEVuWEVVenZLUUU3bE4tQnE0aUdKYkFnTEZuNDFPY0tYVkRMTmJFUjNXbl9jYTFuaTZCQlpYS2ZSbXZQZUVOQzdZOEg0QmNJQ29iRllyUG9sX0pOdkk4ZS1tcExOQzh2eV9lZVU2WXhNTEEzaXJrUnljRzLSAYIBQVVfeXFMUGdvU2VUNTAwV3Q3emlNZnVlVFdPOUxpM2RCdGlmSmxKRTRoaGpzd2RyaWlrTWJyNENwMTU0UHFJbGkxWmJsSjgxTlV2bVVHTE9XU05KZ1F1LUp6bU9TWnVrbzZidkg1SzVyZHplV1RsVXE4TzgycU5qQjBzUGZIcHJTZw?oc=5",
+     "zaman": "2026-12-08T21:30+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+     "link": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
+     "zaman": "2026-12-09T10:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+     "link": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
+     "zaman": "2026-12-09T10:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -938,48 +1010,6 @@
    ]
   },
   {
-   "baslik": "US indicts Chinese man for diverting Nvidia chips to China on behalf of Megaspeed",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Bloomberg",
-    "France 24",
-    "Guardian World"
-   ],
-   "ilk": "2026-12-08T16:45+00:00",
-   "son": "2026-12-09T00:45+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "URGENT: Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
-     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNMWt3LWxyNmJFRW9aNlRTLUlmU2dRTktNYlo5UWcxZGJOSDBvbnJHZEdnTW9rSU1RalE0ajdXdmV6UFBYQ2NWVEtVZkNJTnBGQTRuRFpfVlZfMGNVTnluREVLVEZVZkJhc3FkMkRZVF9iQ3NEd2dfZWNMeWVCbUstNmU2YzdRM3E5cTdaZXoxWmxlQzd1SFlwb2RycXBJRVRCa1BITHZrc3o1UHRIeEdoQnZoUGdmaFNPY2FVb201alNHQVNUQU4zU1dFS0VqRk5HWG5kRlFkRzJDdEMtM3IzMWUxWG00MGowVXpVZ0pEdll1em4tRE9hSDRSRHRCeUtFYkE?oc=5",
-     "zaman": "2026-12-08T16:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "US Indicts Chinese CEO, Alleges Megaspeed Diverted Nvidia Chips",
-     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNMWt3LWxyNmJFRW9aNlRTLUlmU2dRTktNYlo5UWcxZGJOSDBvbnJHZEdnTW9rSU1RalE0ajdXdmV6UFBYQ2NWVEtVZkNJTnBGQTRuRFpfVlZfMGNVTnluREVLVEZVZkJhc3FkMkRZVF9iQ3NEd2dfZWNMeWVCbUstNmU2YzdRM3E5cTdaZXoxWmxlQzd1SFlwb2RycXBJRVRCa1BITHZrc3o1UHRIeEdoQnZoUGdmaFNPY2FVb201alNHQVNUQU4zU1dFS0VqRk5HWG5kRlFkRzJDdEMtM3IzMWUxWG00MGowVXpVZ0pEdll1em4tRE9hSDRSRHRCeUtFYkE?oc=5",
-     "zaman": "2026-12-08T17:01+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
-     "link": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-     "zaman": "2026-12-08T18:22+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "US indicts Chinese man for diverting Nvidia chips to China on behalf of Megaspeed",
-     "link": "https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed",
-     "zaman": "2026-12-09T00:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1170,13 +1200,19 @@
     "Bloomberg.com",
     "Reuters"
    ],
-   "ilk": "2026-12-08T17:15+00:00",
+   "ilk": "2026-12-08T17:01+00:00",
    "son": "2026-12-08T18:30+00:00",
    "hikaye": [
     "abd-cin-teknoloji"
    ],
    "puan": 7.5,
    "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "US Indicts Chinese CEO, Alleges Megaspeed Diverted Nvidia Chips",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNMWt3LWxyNmJFRW9aNlRTLUlmU2dRTktNYlo5UWcxZGJOSDBvbnJHZEdnTW9rSU1RalE0ajdXdmV6UFBYQ2NWVEtVZkNJTnBGQTRuRFpfVlZfMGNVTnluREVLVEZVZkJhc3FkMkRZVF9iQ3NEd2dfZWNMeWVCbUstNmU2YzdRM3E5cTdaZXoxWmxlQzd1SFlwb2RycXBJRVRCa1BITHZrc3o1UHRIeEdoQnZoUGdmaFNPY2FVb201alNHQVNUQU4zU1dFS0VqRk5HWG5kRlFkRzJDdEMtM3IzMWUxWG00MGowVXpVZ0pEdll1em4tRE9hSDRSRHRCeUtFYkE?oc=5",
+     "zaman": "2026-12-08T17:01+00:00"
+    },
     {
      "kaynak": "Bloomberg",
      "baslik": "US Says Chinese CEO Worked With Megaspeed to Divert Nvidia Chips",
@@ -1574,6 +1610,118 @@
      "baslik": "Afghanistan launches strikes on Pakistan as conflict intensifies",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZWs1TWVZWm5aay1aS0JZWTlsWk5iQlRqeFB4VTNLcmUtMUF2dW5RcU5pTzA4M3M0NHNicXZfRG9XMl9Bb1gzVnhicGw3YmFKMTdXWUZReHdLdDhCY0JZVEp4M09fTnVzNDZySTMwWUtZaW85LWdVdlRheVlrMUNHWmpEVlc5TkthenIxQkJOemlob2UwUzBvaXhodkFTVExpbXRZY3Y5bjdYSi15bHotTU9CNU1LV2x2TGZDcHBKOGNjVTQ?oc=5",
      "zaman": "2026-12-09T07:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russian Death Toll in Ukraine Reaches 700,000, NATO’s Rutte Says",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-09T00:15+00:00",
+   "son": "2026-12-09T10:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Russian Death Toll in Ukraine Reaches 700,000, NATO’s Rutte Says",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQjVvX3JIdG1NWmpvQzVNSkdIVGZ5SklrYnp6d3dadlg0b0pWN283OHBOSWpGREtlajJUZFZoWHpCRHBkdUZvc1BYSktMVjJXMlRKR2NHMWJvUWROaTBOekZ6cEtuYWF3eDZZM3E4bklnNWRpdmJjZFRFM19zWnZGU3RxXzJjV1pUcE5qa25VbWJuTXFuc25mcUNuZW1pdzBZdkxQOGI1QkdpU0VOSkg2YmNBbWc?oc=5",
+     "zaman": "2026-12-09T00:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Russian Death Toll in Ukraine Reaches 700,000, NATO’s Rutte Says",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQjVvX3JIdG1NWmpvQzVNSkdIVGZ5SklrYnp6d3dadlg0b0pWN283OHBOSWpGREtlajJUZFZoWHpCRHBkdUZvc1BYSktMVjJXMlRKR2NHMWJvUWROaTBOekZ6cEtuYWF3eDZZM3E4bklnNWRpdmJjZFRFM19zWnZGU3RxXzJjV1pUcE5qa25VbWJuTXFuc25mcUNuZW1pdzBZdkxQOGI1QkdpU0VOSkg2YmNBbWc?oc=5",
+     "zaman": "2026-12-09T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Watch Nvidia Fears Overshadow the FOMC: Market Analysis",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-09T08:30+00:00",
+   "son": "2026-12-09T10:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch Nvidia Fears Overshadow the FOMC: Market Analysis",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN25MU1FJTGxYUk1tYkZ6eWZ5TkZBbThhUXk5c1BBcDM2OFVzUGZJckMxREZVRURSbnA5Wm1UeVRJR0k1TnlGWUdLQjlNLTNWVExKNVNGZHpuQmltdHJhLTdKbnhzeGZiclczTXVyR0tHeEI3dlZ4SlVMTFNwRFY5TkFTZlBianNQYlplTWVTRkxqZ05rM1dTNnNrY2lZV0ZQamM4Vg?oc=5",
+     "zaman": "2026-12-09T08:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch Nvidia Fears Overshadow the FOMC: Market Analysis",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN25MU1FJTGxYUk1tYkZ6eWZ5TkZBbThhUXk5c1BBcDM2OFVzUGZJckMxREZVRURSbnA5Wm1UeVRJR0k1TnlGWUdLQjlNLTNWVExKNVNGZHpuQmltdHJhLTdKbnhzeGZiclczTXVyR0tHeEI3dlZ4SlVMTFNwRFY5TkFTZlBianNQYlplTWVTRkxqZ05rM1dTNnNrY2lZV0ZQamM4Vg?oc=5",
+     "zaman": "2026-12-09T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Iran shuts government offices, businesses to conserve fuel as war strains energy supplies",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Guardian World",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-09T08:59+00:00",
+   "son": "2026-12-09T10:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Iran shuts government offices and businesses to conserve fuel as war strains energy supplies",
+     "link": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+     "zaman": "2026-12-09T08:59+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Iran shuts government offices, businesses to conserve fuel as war strains energy supplies",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSnN0ZHJqbVpDYXdPNVVfdk9WeDZUaEppbmFxaTBqUGRXbklOOGVVMmJHU1BHY0dRZG1GVEFzeGVNN1NhUmtQVGk1SDZGa3R4OWVjajVFVFZwczBSbmxaVkJIOW9oaWdCbUxUVUdnOENMYk5HMHlfTDhVLWg4cHV4dHBrRmUzdC1td0xVb18ybi1lcTVsd0wwRTFUQUVJYkRrMjhyYldyYlJISEw5VHpxN3o5cHExUGJsMlVkb0RIdElfakJqT2o4RHNmVzJ5MUk?oc=5",
+     "zaman": "2026-12-09T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-09T10:01+00:00",
+   "son": "2026-12-09T10:01+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
+     "link": "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html",
+     "zaman": "2026-12-09T10:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
+     "link": "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html",
+     "zaman": "2026-12-09T10:01+00:00"
     }
    ]
   },
@@ -2053,19 +2201,13 @@
     "France 24",
     "Reuters"
    ],
-   "ilk": "2026-12-08T16:30+00:00",
+   "ilk": "2026-12-08T17:01+00:00",
    "son": "2026-12-09T08:45+00:00",
    "hikaye": [
     "fransa-siyaset"
    ],
    "puan": 6.5,
    "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "France rams social security bill through parliament as RN signals backing",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkl5a3dsRHFrWVRkMU51NG1mZjB1YXc4Q01tNXp6WnBsQjRUNjhqTHRlOFltWl9yV241TnNJWkJOUC1IcXBuSGRkSnFETnhYWWdqOWdWNmZlcENKRVJQRTlvcURvTlZLdUY3TmpjSUl0ekNpOUdkaTFXZzFmY19QNTJmY0dZVXI2Z0FxZlpkRkRLcGtrWGpzUXRCV3RBTlZzUDEyZ1F0bmpIZklUWEE?oc=5",
-     "zaman": "2026-12-08T16:30+00:00"
-    },
     {
      "kaynak": "France 24",
      "baslik": "French PM forces social security bill through parliament",
@@ -2322,34 +2464,6 @@
      "baslik": "Samsung to buy Modexus in record $14.5 billion deal, its latest bet on data centre cooling",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMW9GTThRcjN1WUxKd0hqbk1Bb0c4TUR4Z1dpWUJ3aGZXNm5lYzk5V3RpdGpRYjZMbXJsUWdQR2NndS1TbWdBYUo1Zi10Y3haUEExM3FYb3RzSzJ2UEVMemNhc3ZoVlo0LTRKNEozdXNVMmQ3akRkb09CMFdyNmFuUU1sWnZReVZ3RFJ4Wm91UUdoV2NCOFgtNFhLSnBPZm1pOTJLazJ1ZlNMVGlmSEE?oc=5",
      "zaman": "2026-12-09T08:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Four hurt in Houthi drone attack on Saudi gas station",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Reuters",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-08T16:30+00:00",
-   "son": "2026-12-09T08:00+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Houthi drone injures four, disrupts operations at Saudi gas facility",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNejRITmZwaG9jWFF3aV9rOEdhOHBFb3k1OEMyYkRaeDk2Y3RwbHRSU1ZGWHl4YXZkQjFtOUh4VnN1N0I1dU1YNnhCNHFuMkJRS3ZQcjExMTI2eFN1QVdwRmRGR09sRUdvazBIU1dnZk10SzN5bWN1czFxMGFHWU9WQzBDYndPVl9PLTRnLTZyNmRPVWdmQTRQQkhqZkJUekxRS0cySDBMeDZqb0xqUEFkZTd0dGlDQkU2V2tpakJZNWhyemhzcjVITHAtZw?oc=5",
-     "zaman": "2026-12-08T16:30+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Four hurt in Houthi drone attack on Saudi gas station",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR3dtSUtqclJfV2JFcEJfSnEyb2haenFGWUdsVEFaMDcxR2NJenZtMnJEdEczM01jdS1JTWJ4UWJDb2hweWRvRjZwd1ZMQnlyel8tVkFtZ2RKSVcyYUJieUxSRTdzU3Nya3hQaTVfaXVfNjBDcXc2MXRsQS1wbE9YVXVkTEJ4ZzhvdWQxWVhwVDlhVzQwemtxNDl0S09LdjA3?oc=5",
-     "zaman": "2026-12-09T08:00+00:00"
     }
    ]
   },
@@ -2643,34 +2757,6 @@
      "baslik": "Nvidia Chip Smuggling Charges, US Export Controls, More",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR180ekFGRkFKdE42Q25rRXU1WGkxbjlOVk1OLXJSVU45X2U0ODAxWUs3QjJ5UUo1OUV0eHlrSFRub2NjbEFmVW1kU05rYzFfY0NTSURHV3loUjVfTTk5aDJTa0JVUzV0UHRtVlctVndUWGxRZklzS0pSNXEycTJlbWY2SVI3dFZhMTV0WU82WHpIcXV5UERXVFNYdXRISHpKQzFJ?oc=5",
      "zaman": "2026-12-09T07:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "US radiation-detection aircraft arrives in UK after deadly explosion at Russian nuclear center",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Kyiv Independent",
-    "The Kyiv Independent"
-   ],
-   "ilk": "2026-12-08T16:30+00:00",
-   "son": "2026-12-09T06:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "The Kyiv Independent",
-     "baslik": "US radiation-detection aircraft arrives in UK after deadly explosion at Russian nuclear center",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd1UzbTQ2MFJtODI3ZjZGZVB3YUcydGVlUjlVN2hJLUQyQzlpNlFPYkxfSkxhZnh0b1VZZlRNcEhpSl84M2poRXFZc25tNVlJQVpqeHJSR0dnR1RxenlJcHJIRURjbHJHaGVRTUx2VkUwalBDSWFFTEZ1RmxPelZTR3RuX09vdTBXcUplejY5RWdDY1VrbTZGcW5tREp0STR4a2lfTGJjNEtkb0hPbUFWNXdqOWk0S1doQlVXUVdmbjM?oc=5",
-     "zaman": "2026-12-08T16:30+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "US radiation-detection aircraft arrives in UK after deadly explosion at Russian nuclear center",
-     "link": "https://kyivindependent.com/us-radiation-detection-aircraft-arrives-in-uk-after-deadly-explosion-at-russian-nuclear-center/",
-     "zaman": "2026-12-09T06:45+00:00"
     }
    ]
   },
@@ -3258,91 +3344,6 @@
    ]
   },
   {
-   "baslik": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-09T02:30+00:00",
-   "son": "2026-12-09T03:45+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Saudi Arabia reports 13 wounded in Houthi missile strike on Riyadh tower",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWEJLR1pCajdTaGpmSVNxNm9aSDNPTFdIS2hCZ0hmc2FSdGkyeVJ4aDlZb0JtNXNzYV9CeEtxaW5PbWhnQ0ZSaDBqQzMxOGRjZWhjSTAwdXAtOW52d05hS3BZcTQyLV93bTMzeS1kUFRDWVBjbE1ZcFE5c1p2TW5Bd0ttOFMtUENDdXpRc3Q4YVRHWWFramdRSExESERHYVJucFhCc29zOWZabEpsd1dEaWxxTnBfXzRuZWc?oc=5",
-     "zaman": "2026-12-09T02:30+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
-     "link": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
-     "zaman": "2026-12-09T03:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC Business",
-    "BBC World"
-   ],
-   "ilk": "2026-12-09T03:45+00:00",
-   "son": "2026-12-09T03:45+00:00",
-   "hikaye": [
-    "siber-saldirilar",
-    "abd-tarifeler"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-     "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-09T03:45+00:00"
-    },
-    {
-     "kaynak": "BBC Business",
-     "baslik": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-     "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-09T03:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC Business",
-    "BBC World"
-   ],
-   "ilk": "2026-12-09T03:45+00:00",
-   "son": "2026-12-09T03:45+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-     "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-09T03:45+00:00"
-    },
-    {
-     "kaynak": "BBC Business",
-     "baslik": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-     "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-09T03:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3553,6 +3554,91 @@
    ]
   },
   {
+   "baslik": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-09T02:30+00:00",
+   "son": "2026-12-09T03:45+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Saudi Arabia reports 13 wounded in Houthi missile strike on Riyadh tower",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWEJLR1pCajdTaGpmSVNxNm9aSDNPTFdIS2hCZ0hmc2FSdGkyeVJ4aDlZb0JtNXNzYV9CeEtxaW5PbWhnQ0ZSaDBqQzMxOGRjZWhjSTAwdXAtOW52d05hS3BZcTQyLV93bTMzeS1kUFRDWVBjbE1ZcFE5c1p2TW5Bd0ttOFMtUENDdXpRc3Q4YVRHWWFramdRSExESERHYVJucFhCc29zOWZabEpsd1dEaWxxTnBfXzRuZWc?oc=5",
+     "zaman": "2026-12-09T02:30+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+     "link": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+     "zaman": "2026-12-09T03:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC Business",
+    "BBC World"
+   ],
+   "ilk": "2026-12-09T03:45+00:00",
+   "son": "2026-12-09T03:45+00:00",
+   "hikaye": [
+    "siber-saldirilar",
+    "abd-tarifeler"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+     "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-09T03:45+00:00"
+    },
+    {
+     "kaynak": "BBC Business",
+     "baslik": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+     "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-09T03:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC Business",
+    "BBC World"
+   ],
+   "ilk": "2026-12-09T03:45+00:00",
+   "son": "2026-12-09T03:45+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+     "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-09T03:45+00:00"
+    },
+    {
+     "kaynak": "BBC Business",
+     "baslik": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+     "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-09T03:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3639,34 +3725,6 @@
      "baslik": "US spy chief warns of Iranian plots against US leaders if surveillance law not renewed",
      "link": "https://www.aa.com.tr/en/americas/us-spy-chief-warns-of-iranian-plots-against-us-leaders-if-surveillance-law-not-renewed/4152567",
      "zaman": "2026-12-09T03:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Iran Declares National Holiday to Save Fuel Under US Blockade",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-08T16:45+00:00",
-   "son": "2026-12-09T02:45+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Iran Declares National Holiday to Save Fuel Under US Blockade",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWDUxVTh2alNRSDlLc3NfYVRUT1JRbzhqN05fOU8yZURNa1pvdWtuX1hrdzl3dGhXTklxcWgtUTdYM09hd0wyUDdpekU0SDJUeXdSVzF4bHVVRzRteHprUmNyZC14SEZLQXpleVI3VFU1QUNmcHN6OTgzN0dVNmM3dmw1OExJRjNSVGh4ZlFRbW1PY1VZMmN4Vi15SjdSbnhVTVQtZEZvaDBXQld1WWdMNlNR?oc=5",
-     "zaman": "2026-12-08T16:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Iran Declares National Holiday to Save Fuel Under US Blockade",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWDUxVTh2alNRSDlLc3NfYVRUT1JRbzhqN05fOU8yZURNa1pvdWtuX1hrdzl3dGhXTklxcWgtUTdYM09hd0wyUDdpekU0SDJUeXdSVzF4bHVVRzRteHprUmNyZC14SEZLQXpleVI3VFU1QUNmcHN6OTgzN0dVNmM3dmw1OExJRjNSVGh4ZlFRbW1PY1VZMmN4Vi15SjdSbnhVTVQtZEZvaDBXQld1WWdMNlNR?oc=5",
-     "zaman": "2026-12-09T02:45+00:00"
     }
    ]
   },
@@ -3851,6 +3909,34 @@
    ]
   },
   {
+   "baslik": "US indicts Chinese man for diverting Nvidia chips to China on behalf of Megaspeed",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "France 24",
+    "Reuters"
+   ],
+   "ilk": "2026-12-08T17:01+00:00",
+   "son": "2026-12-09T00:45+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "US charges person working on behalf of Megaspeed with diverting Nvidia technology to China",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
+     "zaman": "2026-12-08T17:01+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "US indicts Chinese man for diverting Nvidia chips to China on behalf of Megaspeed",
+     "link": "https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed",
+     "zaman": "2026-12-09T00:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3959,6 +4045,53 @@
      "kaynak": "Reuters",
      "baslik": "Nvidia directors mull further delay in filing earnings report, Semafor says",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnROTkEtVk1WMjQtRTZqQ2tWcDhrbmlBbHlBaVppd3hCWEx1dzVxZnN2R1BWMGlYXzAwODdQSzF0dXh4NnZTSTRjZ1FicktOUTJzLU9faUdwb0V6WFl2a3dUbWJtS1c5N3B0eWkxZU1mS2J2MkZ6a0xYWXU0akN3X05OWDBHS19CWVM4UWswcEdRUHJXQzFaUmNPNGhZZE5ITnJoR1VjZDFCX05aMmFET252VzZXNDVkUk5LeFdDc2h1UQ?oc=5",
+     "zaman": "2026-12-08T23:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Chinese CEO diverted AI chips on Megaspeed's behalf, US says",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg.com",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-08T18:22+00:00",
+   "son": "2026-12-08T23:15+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+     "link": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+     "zaman": "2026-12-08T18:22+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "US Says Chinese CEO Acted on Megaspeed Behalf to Divert AI Chips",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTWZucUxWSmtyMDJjazRUdXdDcTlESEhfWWtqRWNrc3B4YU9KZ0xJUGNCSVJubzF0NTZ5YkZ1TUY2TU40WVdSenZrQTJ6VGV4cHJmVXoyaVhzNU9LN29pU013TzcxS3dEQjlFYWR1enJsUHJHTVJzTm1xaThZSzBaTWtzVXhPZ1lJZE9HWHhtMzJDdWFiWkFXU09Ka3lBZk9ZSElNZjF6R1lrZ1dNNERJRG9oSkNhQQ?oc=5",
+     "zaman": "2026-12-08T18:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Chinese CEO Diverted AI Chips on Megaspeed’s Behalf, US Says",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTWZucUxWSmtyMDJjazRUdXdDcTlESEhfWWtqRWNrc3B4YU9KZ0xJUGNCSVJubzF0NTZ5YkZ1TUY2TU40WVdSenZrQTJ6VGV4cHJmVXoyaVhzNU9LN29pU013TzcxS3dEQjlFYWR1enJsUHJHTVJzTm1xaThZSzBaTWtzVXhPZ1lJZE9HWHhtMzJDdWFiWkFXU09Ka3lBZk9ZSElNZjF6R1lrZ1dNNERJRG9oSkNhQQ?oc=5",
+     "zaman": "2026-12-08T22:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch Chinese CEO diverted AI chips on Megaspeed's behalf, US says",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcTN0VFZFZzdWd29WSDdXM0tQWFdjRWxTUnRlOU1ERVVMdEVhYmpUMzREMFZ1bTdlYTdpdlNXXzlCUi1Md2pqb3IwMVpkd1FEanlpV2V6N1o4UHVnbWRld2pXck42djhnWE1uRFNFVG9Zam9ZT014cXJMbDVSekFMOU1DNDJDQWxENUdfUExBVHV0QmF2NkxZTWJlYjVwWUxZU09hTkZjdlVJZw?oc=5",
+     "zaman": "2026-12-08T22:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Chinese CEO diverted AI chips on Megaspeed's behalf, US says",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaTd3UDNZNXNnVkJuNXV5cUx2R1psQ1p5ODdGalpqQUxMYzU5NFJaY1RpMHVRSktDYWtERTNLdHdUTXhCckhwRjUxNkR4VU81OEEyc01TMk12dTdHVmk0U25GdW5DalktVjR0U0lnNUJ6Mms5M3lBY2RZOWVpSzNfOWJZQmJwVUw2TnVDdG9MOVJwYmNQTkpqYTUxUWJ1dmIxZF9XMWFJdXdQbnNpYVRrWko3ZEp5Q196RDVzS0hzU25ROENx?oc=5",
      "zaman": "2026-12-08T23:15+00:00"
     }
    ]
@@ -4101,34 +4234,6 @@
      "baslik": "Türkiye condemns attack on Qatari LNG tanker",
      "link": "https://www.aa.com.tr/en/turkiye/turkiye-condemns-attack-on-qatari-lng-tanker/4152505",
      "zaman": "2026-12-08T21:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Iran Fills US Void at Doha Forum With a Show of Gulf Diplomacy",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-08T16:45+00:00",
-   "son": "2026-12-08T21:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Iran Fills US Void at Doha Forum With a Show of Gulf Diplomacy",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeGM2R0FTbWNWcF9YbW85TEJiY28yNjhBZF9mZFNsMFBxa2JrOHlhd0JCM05LZ2Z4Nm1VRHk1Y0dsbWxQb1Y0VG9lWkpxRkpWc0ZpTENOWVJ4ZXRtbUpqN1VSeWoyanowdzJjb284cUZVQ3VNV2FURFpHMklKaURMOWdOczNzUnhjamFhU1hrV3pFYmhYNDZlSVhzTTBxUDNTT3pvYWJBWUlscEdIU09WbHBGMA?oc=5",
-     "zaman": "2026-12-08T16:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Iran Fills US Void at Doha Forum With a Show of Gulf Diplomacy",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeGM2R0FTbWNWcF9YbW85TEJiY28yNjhBZF9mZFNsMFBxa2JrOHlhd0JCM05LZ2Z4Nm1VRHk1Y0dsbWxQb1Y0VG9lWkpxRkpWc0ZpTENOWVJ4ZXRtbUpqN1VSeWoyanowdzJjb284cUZVQ3VNV2FURFpHMklKaURMOWdOczNzUnhjamFhU1hrV3pFYmhYNDZlSVhzTTBxUDNTT3pvYWJBWUlscEdIU09WbHBGMA?oc=5",
-     "zaman": "2026-12-08T21:15+00:00"
     }
    ]
   },
@@ -4280,34 +4385,6 @@
    ]
   },
   {
-   "baslik": "Anthropic bars use of Claude to develop encryption-breaking methods",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Reuters"
-   ],
-   "ilk": "2026-12-08T18:30+00:00",
-   "son": "2026-12-08T19:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Anthropic bars Claude use for new methods to break encryption",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5",
-     "zaman": "2026-12-08T18:30+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Anthropic bars use of Claude to develop encryption-breaking methods",
-     "link": "https://www.aa.com.tr/en/science-technology/anthropic-bars-use-of-claude-to-develop-encryption-breaking-methods/4152333",
-     "zaman": "2026-12-08T19:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Saudi-led coalition says Houthis carried out a missile attack on Jazan",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4420,34 +4497,6 @@
    ]
   },
   {
-   "baslik": "SEC Proposes Tweaks for Brokers to Custody More Cryptoassets",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-08T16:30+00:00",
-   "son": "2026-12-08T18:15+00:00",
-   "hikaye": [
-    "kripto"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "SEC Proposes Tweaks for Brokers to Custody More Cryptoassets",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRnYyNUJJSW9iNU52RklDV0VINF83eWNyZFY5cng4eVJvbURuLWRJNkNqcDVnTkVwaTlYQi1MZzR0VVpCdHZjUmVPRmk1U2R6NzFQQm12QWZNRzhjRDVGcy1rSUJiTkp0QVY4eEVGLWZnUldCYmdmQjR0dDRCN055aDdTV2tjUUtRbkRlY21mQU01VUt5TjlMWUZFcGZXSWpXVjNTVEhtU19MZmcyVU9Ldw?oc=5",
-     "zaman": "2026-12-08T16:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "SEC Proposes Tweaks for Brokers to Custody More Cryptoassets",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRnYyNUJJSW9iNU52RklDV0VINF83eWNyZFY5cng4eVJvbURuLWRJNkNqcDVnTkVwaTlYQi1MZzR0VVpCdHZjUmVPRmk1U2R6NzFQQm12QWZNRzhjRDVGcy1rSUJiTkp0QVY4eEVGLWZnUldCYmdmQjR0dDRCN055aDdTV2tjUUtRbkRlY21mQU01VUt5TjlMWUZFcGZXSWpXVjNTVEhtU19MZmcyVU9Ldw?oc=5",
-     "zaman": "2026-12-08T18:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Amazon Shoppers Bypass Alexa AI in Favor of ChatGPT, Gemini",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4556,6 +4605,116 @@
      "baslik": "World on borrowed time with AI safety, Microsoft warns",
      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-08T17:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Moment French billionaire is slapped in the face as he arrives at court",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC Business",
+    "BBC World"
+   ],
+   "ilk": "2026-12-08T17:30+00:00",
+   "son": "2026-12-09T10:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "BBC Business",
+     "baslik": "Moment French billionaire is slapped in the face as he arrives at court",
+     "link": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-08T17:30+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Moment French billionaire is slapped in the face as he arrives at court",
+     "link": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-09T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Israeli parliament to vote on Eisenkot government as Netanyahu calls for protest",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "© Ohad Zwigenberg, AP"
+   ],
+   "ilk": "2026-12-09T03:01+00:00",
+   "son": "2026-12-09T10:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Netanyahu to join protest outside Israeli parliament to block Eisenkot-led government",
+     "link": "https://www.aa.com.tr/en/middle-east/netanyahu-to-join-protest-outside-israeli-parliament-to-block-eisenkot-led-government/4152563",
+     "zaman": "2026-12-09T03:01+00:00"
+    },
+    {
+     "kaynak": "© Ohad Zwigenberg, AP",
+     "baslik": "Israeli parliament to vote on Eisenkot government as Netanyahu calls for protest",
+     "link": "https://www.france24.com/en/middle-east/20261209-israeli-parliament-to-vote-on-eisenkot-government-as-netanyahu-calls-for-protest",
+     "zaman": "2026-12-09T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Japan, Hong Kong Airports See Delays on Check-In System Issues",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-09T07:01+00:00",
+   "son": "2026-12-09T10:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Japan, Hong Kong Airports See Delays on Check-In System Issues",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNak5YOG5SaUF5cHVSRkZCbVZlVk5peTUtcGk0RUUxSDd5UnlRSXhlUEM5dThPVm1OZUZRRkFqSjRGdkdfUVlVY3J3XzBOYzNwRHJScjZvZVJJRjJJdkU2VThkTGdqRHpLSVFJdVFadkxKUTdXblFfM3h5LVNmcVJCZ1dOMGdMSTA2NDAtalpJWFZSNGtaTllSZlZpNDR2ZTRmTklob1AwMEE?oc=5",
+     "zaman": "2026-12-09T07:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Japan, Hong Kong Airports See Delays on Check-In System Issues",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNak5YOG5SaUF5cHVSRkZCbVZlVk5peTUtcGk0RUUxSDd5UnlRSXhlUEM5dThPVm1OZUZRRkFqSjRGdkdfUVlVY3J3XzBOYzNwRHJScjZvZVJJRjJJdkU2VThkTGdqRHpLSVFJdVFadkxKUTdXblFfM3h5LVNmcVJCZ1dOMGdMSTA2NDAtalpJWFZSNGtaTllSZlZpNDR2ZTRmTklob1AwMEE?oc=5",
+     "zaman": "2026-12-09T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Lebanese army reopens roads blocked by Hezbollah supporters",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "France 24",
+    "© Zohra Bensemra, Reuters"
+   ],
+   "ilk": "2026-12-09T09:01+00:00",
+   "son": "2026-12-09T10:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "France 24",
+     "baslik": "🔴 Live: Lebanese army reopens roads in Beirut region as Hezbollah protests end",
+     "link": "https://www.france24.com/en/middle-east/20261208-live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives-case",
+     "zaman": "2026-12-09T09:01+00:00"
+    },
+    {
+     "kaynak": "© Zohra Bensemra, Reuters",
+     "baslik": "Live: Lebanese army reopens roads in Beirut region as Hezbollah protests end",
+     "link": "https://www.france24.com/en/middle-east/20261208-live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives-case",
+     "zaman": "2026-12-09T09:01+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "Lebanese army reopens roads blocked by Hezbollah supporters",
+     "link": "https://www.france24.com/en/video/20261209-lebanese-army-reopens-roads-blocked-by-hezbollah-supporters",
+     "zaman": "2026-12-09T10:01+00:00"
     }
    ]
   },
@@ -5112,6 +5271,50 @@
    ]
   },
   {
+   "baslik": "EUR to PHP Exchange Rate",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-08T21:30+00:00",
+   "son": "2026-12-09T09:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "SEK to USD Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nUFB1YjJZZGJ6akVPWEY0Vkt3NjNSYW5kTUhfOUhIOUFocXc2ZjZnNXUtX3R3VmN2Q1l1WXVOaTBlZ3RjTGdGajNUQnhEWUwyMGE4aQ?oc=5",
+     "zaman": "2026-12-08T21:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "RON to USD Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxQm1wMVZyaGdlajNSekg3cUU5ZG1BSmxjQnp0WDE3UHhxNHE5OTBzSkpBZi1ITklDMW5OdkN2OWppQ3JTaU51aUREYjQ3cHJNLWlHNw?oc=5",
+     "zaman": "2026-12-08T23:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "USD to VND Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QOV9JRzFqSTV5bGdnMmtpRHVfeVNWeTJBRTFTTEx5WmNESWVKbHNDTy1vS0FMT1dKdjByanBRa3dtdGNkR2Ftd1NqbHlaeUk1UVBGMmR0am4?oc=5",
+     "zaman": "2026-12-08T23:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "USD to EUR Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qNlBQVFB3VU8zSnMzYS0xQlRaVXIyZ1NZQ3piZzZSWkRtcUNXRHM0cUpxU3QzbzVOY1FfcWRPZUlwOFZMYnhocHJnQjhOdFdpbjlENw?oc=5",
+     "zaman": "2026-12-09T06:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "EUR to PHP Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51ZmxuYlNkZjFsMFFYdGFHWXRhRUlOQnpqaHlJelgtTmZ4YVY0bGN6elQ0SHBfdjNlTlNDOF90QUN0Y0VsZ1JhSmstMWpVQmdkS0VZMw?oc=5",
+     "zaman": "2026-12-09T09:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "The Closest Thing You’ll Get to ‘Heated Rivalry’ in 2026",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5190,50 +5393,6 @@
    ]
   },
   {
-   "baslik": "EUR to TWD Exchange Rate",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-09T07:30+00:00",
-   "son": "2026-12-09T09:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "NOK to EUR Exchange Rate",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMeW91UUY2VUpMdnFtR1NSenQ0ZXpndzlBa2lUWVVyS2JaVkNDb2czU2FpUDZTbWszd1pic1NyUERTRUJDVzc1UjZYVktDdGZvaUZjaQ?oc=5",
-     "zaman": "2026-12-09T07:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "NOK to EUR Exchange Rate",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMeW91UUY2VUpMdnFtR1NSenQ0ZXpndzlBa2lUWVVyS2JaVkNDb2czU2FpUDZTbWszd1pic1NyUERTRUJDVzc1UjZYVktDdGZvaUZjaQ?oc=5",
-     "zaman": "2026-12-09T08:00+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "EUR to JPY Exchange Rate",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pTTVESkZSZm5ZMFY4ajAwVFNSdGNOWlNvVUZ4MWlSMHBRUGw0QUcxSnBjVGoweU0td1ZEdFJxZUhCdm96VzNBXzZabkxhSUNjWkhLdg?oc=5",
-     "zaman": "2026-12-09T08:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "EUR to PHP Exchange Rate",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51ZmxuYlNkZjFsMFFYdGFHWXRhRUlOQnpqaHlJelgtTmZ4YVY0bGN6elQ0SHBfdjNlTlNDOF90QUN0Y0VsZ1JhSmstMWpVQmdkS0VZMw?oc=5",
-     "zaman": "2026-12-09T09:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "EUR to TWD Exchange Rate",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qVUxYVnB5N1dwUnNrWnBJV21TbmwzUC1fM0xvMzI3RDRTMjVNbDMwSGdnaWl5UkVId04tUFF6WlBQVlEzbTJzYzFEX05qVGNqWnNwVA?oc=5",
-     "zaman": "2026-12-09T09:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Afghanistan says it struck Pakistan in retaliation for deadly airstrikes",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5307,32 +5466,6 @@
      "kaynak": "Reuters",
      "baslik": "Two dead after suspected shooting in Japan, investigation underway",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0waWJlWldmYzhwSzhfNHJVUlRnaVhrejRMT1lHazRZWVJ1SkJsdVlHWTBwcnpVS2UyanV0dE9Kb1FNaDNOVHg1dHhWN3dPVzhvTmZMZjlqc2k5VHNKWWNxaGVLWXphcWM?oc=5",
-     "zaman": "2026-12-09T09:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Live: Lebanese army reopens roads in Beirut region as Hezbollah protests end",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "France 24",
-    "© Zohra Bensemra, Reuters"
-   ],
-   "ilk": "2026-12-09T09:01+00:00",
-   "son": "2026-12-09T09:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "France 24",
-     "baslik": "🔴 Live: Lebanese army reopens roads in Beirut region as Hezbollah protests end",
-     "link": "https://www.france24.com/en/middle-east/20261208-live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives-case",
-     "zaman": "2026-12-09T09:01+00:00"
-    },
-    {
-     "kaynak": "© Zohra Bensemra, Reuters",
-     "baslik": "Live: Lebanese army reopens roads in Beirut region as Hezbollah protests end",
-     "link": "https://www.france24.com/en/middle-east/20261208-live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives-case",
      "zaman": "2026-12-09T09:01+00:00"
     }
    ]
@@ -5490,6 +5623,68 @@
      "baslik": "Besim Dutlulu'dan çok konuşulan paylaşımı üzerine açıklama: 'En son ilgilendireceği adam Özgür Özel...'",
      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOENpWjhkQTBZaEdvam95ZUpiWTcwcEkyMF9fd3VUT2pCVEt3Z01PdWJCSmh3T0NsRncyOWowVUluSTZDTmIyZTBBdVlPQ2E3V01pM0pOYmxUcXJtcFVGRUpPemUxQmkzNkFmaHVKcGc2NGR6ZjF0dW5FZXg4dVdXRDhUVlpRcDdnZEFYRlpSNjlRa2ZxTmVTWUJCYkJWQ21UY084TTBvNEFpaUQ4a2F2bGxwMVZ4OU85ZW5VNWF1eExtQmR4Y3l3dENtMW1kdnFOZFBnMmJUa05KQmc?oc=5",
      "zaman": "2026-12-09T08:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "EUR to JPY Exchange Rate",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-08T17:15+00:00",
+   "son": "2026-12-09T08:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "HKD to EUR Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyNE1PUWZNNnRCRWNBRzF0TDhLUFRLc3NVX1hycVZWSGlQUGk4ZTdtUE9hZmJlUUozWFc4c1FmVmZvV1hvaE1GbVRFMm1zSFZ5NWl5Zw?oc=5",
+     "zaman": "2026-12-08T17:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "HKD to EUR Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyNE1PUWZNNnRCRWNBRzF0TDhLUFRLc3NVX1hycVZWSGlQUGk4ZTdtUE9hZmJlUUozWFc4c1FmVmZvV1hvaE1GbVRFMm1zSFZ5NWl5Zw?oc=5",
+     "zaman": "2026-12-08T18:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "CNY to EUR Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ScnZpSENJMjRuNjNuUi1TUV9vR2o5ZEw1WW5KMWRCbEVDbDFRSjE0ZzFoRUFOR0YzZ2NOams1ckV1aEdMRmZ1SEN0ek9VWXdGZWVKSA?oc=5",
+     "zaman": "2026-12-08T23:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "HKD to INR Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EMGJNTFMtMDJfWXdmZi1FNVozeGdnR3liNmJDck5VYU5ncUhleHJKUFplRk4zMmJDYTl0bU9xS2V2a0tKckVzWmhHX1UtMUtHMU5oZQ?oc=5",
+     "zaman": "2026-12-08T23:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "CNY to JPY Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zMUZJTzNfUFdpZU9uclBjdHFVVmlOWlgwMU9WVGZER1pVUlFoUWtxRDFsN2lJcEVHYkxqTzRCRGpvWmxNRTNySC1qcTJKdG1yY0ZJYi1FcGw?oc=5",
+     "zaman": "2026-12-09T01:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "NOK to EUR Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMeW91UUY2VUpMdnFtR1NSenQ0ZXpndzlBa2lUWVVyS2JaVkNDb2czU2FpUDZTbWszd1pic1NyUERTRUJDVzc1UjZYVktDdGZvaUZjaQ?oc=5",
+     "zaman": "2026-12-09T07:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "NOK to EUR Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMeW91UUY2VUpMdnFtR1NSenQ0ZXpndzlBa2lUWVVyS2JaVkNDb2czU2FpUDZTbWszd1pic1NyUERTRUJDVzc1UjZYVktDdGZvaUZjaQ?oc=5",
+     "zaman": "2026-12-09T08:00+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "EUR to JPY Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pTTVESkZSZm5ZMFY4ajAwVFNSdGNOWlNvVUZ4MWlSMHBRUGw0QUcxSnBjVGoweU0td1ZEdFJxZUhCdm96VzNBXzZabkxhSUNjWkhLdg?oc=5",
+     "zaman": "2026-12-09T08:15+00:00"
     }
    ]
   },
@@ -6120,56 +6315,6 @@
    ]
   },
   {
-   "baslik": "USD to EUR Exchange Rate",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-08T17:15+00:00",
-   "son": "2026-12-09T06:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "HKD to EUR Exchange Rate",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyNE1PUWZNNnRCRWNBRzF0TDhLUFRLc3NVX1hycVZWSGlQUGk4ZTdtUE9hZmJlUUozWFc4c1FmVmZvV1hvaE1GbVRFMm1zSFZ5NWl5Zw?oc=5",
-     "zaman": "2026-12-08T17:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "HKD to EUR Exchange Rate",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyNE1PUWZNNnRCRWNBRzF0TDhLUFRLc3NVX1hycVZWSGlQUGk4ZTdtUE9hZmJlUUozWFc4c1FmVmZvV1hvaE1GbVRFMm1zSFZ5NWl5Zw?oc=5",
-     "zaman": "2026-12-08T18:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "CNY to EUR Exchange Rate",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ScnZpSENJMjRuNjNuUi1TUV9vR2o5ZEw1WW5KMWRCbEVDbDFRSjE0ZzFoRUFOR0YzZ2NOams1ckV1aEdMRmZ1SEN0ek9VWXdGZWVKSA?oc=5",
-     "zaman": "2026-12-08T23:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "HKD to INR Exchange Rate",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EMGJNTFMtMDJfWXdmZi1FNVozeGdnR3liNmJDck5VYU5ncUhleHJKUFplRk4zMmJDYTl0bU9xS2V2a0tKckVzWmhHX1UtMUtHMU5oZQ?oc=5",
-     "zaman": "2026-12-08T23:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "CNY to JPY Exchange Rate",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zMUZJTzNfUFdpZU9uclBjdHFVVmlOWlgwMU9WVGZER1pVUlFoUWtxRDFsN2lJcEVHYkxqTzRCRGpvWmxNRTNySC1qcTJKdG1yY0ZJYi1FcGw?oc=5",
-     "zaman": "2026-12-09T01:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "USD to EUR Exchange Rate",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qNlBQVFB3VU8zSnMzYS0xQlRaVXIyZ1NZQ3piZzZSWkRtcUNXRHM0cUpxU3QzbzVOY1FfcWRPZUlwOFZMYnhocHJnQjhOdFdpbjlENw?oc=5",
-     "zaman": "2026-12-09T06:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Uzak Şehir 76. bölümde neler oldu? Cihan ile Alya yeniden el ele!",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -6270,110 +6415,6 @@
      "baslik": "Billy Richmond III rings up 23 points as Arkansas routs Oakland",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORnBvY1JJMTg3Z3pjeV8xLTFLQWZSTktRVU9kZ2lFT3haNm9NTG1GZW9MaEJhdndvNUZtUWpkV3doZ1NNTnE3LVAycWdEdHduUUh4SFlxaWRWSVpMUDlaVkhLTGFmaUdTY253XzNEOWpPS0Rad0Y4aVhFeVZXQ1JVLXRSejJlMWl4X2EtdG8ybGc4cmhoU1FpNy1mMndreWVSZlhGQ0I5VFRvMDNqaDRLa0dOVG1CRG5la3o0?oc=5",
      "zaman": "2026-12-09T05:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "No. 3 Texas blows out Jackson State by 42 points",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Reuters"
-   ],
-   "ilk": "2026-12-09T03:30+00:00",
-   "son": "2026-12-09T04:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "No. 3 Texas beats Jackson State 83-41 behind Matas Vokietaitis’ 17 points",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcEo4ZE1aMi1jSnhSY1hubVdQQVpxR3gxSjdaajRVcC1fYnEzM3NrOEdUZWdSQXhZUE9jMVpIU0NRRU5NR0Z3TGxFYi1pQlNZNHRJMTU3M3NaUC1FQnpkY09DNWNBWUxqQ01qV3lzaHRlZFF3UUhmQVJFS21DUWtrdEVwX3ZLcVYtV2lQVnJB?oc=5",
-     "zaman": "2026-12-09T03:30+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "No. 3 Texas blows out Jackson State by 42 points",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNUo1eHVobzQtN3ZMRTFoeFFmV09tdzJnX2ctaWpoU2F6ZUdmY1NZeDFqcmNaQjNqNGE3Vl92bzNOVUJxajFlSHRpR1V4STc3NzBoOER1U1NpNldlenRkanhjNUJRLWpqZ2RWSU9XQUp2UVBSQkk5eTZocldUNVNyMFpCM1F4blZqUUplX2tEVlJ2ZWtKQW1SV2Q2M3hFWGVxUFlMS2ZqZlRtQQ?oc=5",
-     "zaman": "2026-12-09T04:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Supporters of Hezbollah throw fireworks at police during demonstrations in Beirut",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Euronews",
-    "Reuters"
-   ],
-   "ilk": "2026-12-09T04:30+00:00",
-   "son": "2026-12-09T04:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Hezbollah supporters throw flares at security forces in Beirut",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03U0M2d0RIN2E0MlR1YnZXNVpkOUMzRmhpVEZEWUdzVmZDNW5hcFZoT3ZGd1RWM0xjcEM3N05HR2ExRnNiZ0IxLU1la1ZKZG9HeTZET0dONXNkNVZqUGZPdDRHbDc4cEU?oc=5",
-     "zaman": "2026-12-09T04:30+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Supporters of Hezbollah throw fireworks at police during demonstrations in Beirut",
-     "link": "https://www.euronews.com/video/2026/12/08/supporters-of-hezbollah-throw-fireworks-at-police-during-demonstrations-in-beirut",
-     "zaman": "2026-12-09T04:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Masses rally in Syria to celebrate two years since Assad’s fall",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "France 24",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-08T20:45+00:00",
-   "son": "2026-12-09T04:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "France 24",
-     "baslik": "How to rebuild Syria? Still all to do two years after the fall of Assad",
-     "link": "https://www.france24.com/en/tv-shows/the-debate/20261208-how-to-rebuild-syria-still-all-to-do-two-years-after-the-fall-of-assad",
-     "zaman": "2026-12-08T20:45+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Masses rally in Syria to celebrate two years since Assad’s fall",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLWxEWHZWbEYySFhjR2F1aF9qMGZhQUV6T0ZVQXhqNUpmVnVkdjlpUFZjeU1sTmw1RnhpcTJWUGMxNEdrODdfX0lRYmJzbGozSFdGak1KQ3dJb21qY0hLTHZrdUh0ZGhWMHdTWENCNUp6R2M5ZWIySXlnMGFYS0JXZ3N0azFvWW1BSHFOTVdMZm92N0RUQmNsc9IBngFBVV95cUxOYVFISkcxUXRRcC1QMlNzei14Q2RybkIwcmU0V0d0M0xWZHBtdzl6bWVwWDRvTFNlWEV3VmRJenNNeXBPWXdwMmJrMmp4d0lnWXNYbkY2N1UtQzktWThHYnVIZGJaU0NPWVFRZ3FQTnhzcnVaemFlaEhHT1hhT2duRldvbFFOcXpONFozWHpPdEllcXlzTk1XQnhRdkUwdw?oc=5",
-     "zaman": "2026-12-09T04:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Nigeria allows states to form own police forces amid rising attacks",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "DW"
-   ],
-   "ilk": "2026-12-08T17:45+00:00",
-   "son": "2026-12-09T03:46+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Nigeria allows states to form police forces to face rising attacks",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ1czd0VzNzRvOFlRVmVyem10SFdUXzg4QVpaZEN5ZjN3V29BLU4yTDNIOGlObkhhVHZ3cHctcWdKcDZ6bkxQUmdHNGN1MGxxcnNCX0ZmOEZwdS1FSFFZS2RPdVlwSkRfMXBpR3ktem5HdldWZ05RNUNVLVRQQ0s4UUUwMUpGRVlzdnBRV0prNWMtT0N6SWlBTjB0WWJNZWVEU05pd3JwdndlS0FmQjZQb1NFRQ?oc=5",
-     "zaman": "2026-12-08T17:45+00:00"
-    },
-    {
-     "kaynak": "DW",
-     "baslik": "Nigeria allows states to form own police forces amid rising attacks",
-     "link": "https://www.dw.com/en/nigeria-allows-states-to-form-own-police-forces-amid-rising-attacks/a-80174449?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-09T03:46+00:00"
     }
    ]
   }
