@@ -1,0 +1,89 @@
+{
+ "date": "9 ARALIK 2026",
+ "tag": "Körfez",
+ "haber": {
+  "title": "Riyad'da gökdelen bölgesi vuruldu: 13 yaralı",
+  "text": "Riyad'ın merkezindeki bir kule 9 Aralık gecesi saldırıda hasar gördü. Suudi Sivil Savunması saldırıyı Husilere bağladı, 13 kişinin yaralandığını açıkladı. Reuters, merminin Kingdom Tower'ın tabanı yakınına yöneldiğini gördü; kulenin sahibi de hasarı doğruladı.",
+  "kaynak": "REUTERS · AL JAZEERA (AFP) · CBS"
+ },
+ "neden": {
+  "text": "Yemen'deki ateşkes Temmuz'da bitti. Son bir haftada Riyad'ın merkezi üç kez saldırıdan zarar gördü.",
+  "taraflar": [
+   [
+    "Husiler",
+    "Salı günü Kingdom Tower'ı hedef ilan edip boşaltılmasını istediler. Saldırıdan sonra bir Husi yetkilisi kuleyi hedef aldıklarını yazdı."
+   ],
+   [
+    "Suudi koalisyonu",
+    "Riyad'a atılan iki balistik füzeyi düşürdüğünü, bir kulede hasar oluştuğunu söyledi; kulenin adını vermedi."
+   ],
+   [
+    "Havayolları",
+    "Lufthansa, KLM ve British Airways Riyad'a Ocak'a kadar uçmuyor. THY, AJet ve Pegasus ise Riyad'a döneceğini duyurmuştu."
+   ]
+  ]
+ },
+ "senaryolar": {
+  "baslik": "Yıl sonuna kadar Suudi uçuşları: üç yol",
+  "dallar": [
+   {
+    "ad": "Saldırılar sürer, havalimanları açık",
+    "p": 54,
+    "kosul": "Hedef kuleler ve tesisler olur; havalimanları isabet almaz.",
+    "olursa": "Ara ara rötar ve havayolu iptali görülür; resmî durdurma gelmez.",
+    "emsal": "3, 6 ve 9 Aralık: Riyad vuruldu, resmî durdurma duyurusu bulamadık.",
+    "iz": "Suudi havacılık kurumu GACA'nın duyuruları."
+   },
+   {
+    "ad": "Resmî uçuş durdurması",
+    "p": 31,
+    "kosul": "Bir havalimanına isabet ya da enkaz düşer.",
+    "olursa": "Seferler saatlerce ya da günlerce durur; yolcular başka şehre yönlendirilir.",
+    "emsal": "10–25 Ekim 2026: havalimanı vurulunca Riyad'da uçuşlar durduruldu.",
+    "iz": "Havalimanı çevresinden isabet haberi."
+   },
+   {
+    "ad": "Gerilim düşer",
+    "p": 15,
+    "kosul": "Umman ya da BM aracılığıyla görüşme başlar.",
+    "olursa": "Saldırılar seyrekleşir; uçmayan havayolları dönüş tarihi açıklar.",
+    "emsal": "Nisan 2022: BM arabuluculuğuyla ateşkes.",
+    "iz": "Umman ve BM açıklamaları."
+   }
+  ]
+ },
+ "uzman": {
+  "baslik": "Bu tabloyu iki uzman nasıl okur?",
+  "mercekler": [
+   {
+    "kim": "Uluslararası ilişkiler uzmanı",
+    "bakar": "Kimin kapanmadan ne kazandığına.",
+    "bekler": "Husiler için kapanan havalimanı pazarlık kozudur; Riyad içinse açık kalmak itibar meselesidir. Bu yüzden Riyad mecbur kalmadıkça durdurmaz.",
+    "izler": "Koalisyonun Sana havalimanını vurup vurmadığını; karşılık aynı türden gelebilir."
+   },
+   {
+    "kim": "Havacılık güvenliği uzmanı",
+    "bakar": "Saldırının havalimanına uzaklığına.",
+    "bekler": "Şehir merkezindeki isabet pisti kapatmaz. Havalimanına isabet ise durdurmayı saatler içinde getirebilir; halk bunu ani iptal olarak yaşar.",
+    "izler": "31 Aralık'a kadar havayollarının iptal süreleri."
+   }
+  ],
+  "ayrisma": "Biri siyasi çıkara, öteki mesafeye bakar. Sonucu Husilerin yeniden havalimanını hedef alıp almayacağı belirler."
+ },
+ "olasilik": {
+  "q": "Riyad, Cidde ya da Dammam havalimanında uçuşlar Husi saldırısı ya da tehdidi nedeniyle 31 Aralık 2026'ya kadar resmen durdurulur mu?",
+  "motor": 31,
+  "ayar": 0,
+  "ayar_neden": "Motor %31: Eylül ortasından bugüne en az iki resmî durdurma var, ama son 45 günde bulamadık. Claude 0: kule isabeti riski artırır, uçuşların resmen durmaması azaltır. Son yayınımız %38'di (6 Aralık); aynı gerilimin her haberini ayrı kanıt saymıştık, düzelttik.",
+  "p": 31,
+  "frekans": "Eylül ortasından beri en az iki resmî durdurma oldu; ikisi de Ekim'de. 100 benzer durumun 31'inde durdurma bekleriz.",
+  "aralik": "%24 · %31 · %32"
+ },
+ "karne": {
+  "konu": "Husi–Suudi sorularımızdan henüz kapanan yok.",
+  "genel": "Toplam 10 kapanış; az örnek. 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "GACA duyuruları. Peki Biz? THY 31 Aralık'a kadar bir Suudi seferini güvenlik gerekçesiyle iptal eder ya da askıya alır mı? %20 · 100'de 20 (önce %24).",
+  "eylem": "Suudi Arabistan'a biletiniz varsa değişiklik ve iade koşuluna bugün bakın, telefonunuzu rezervasyona ekleyin. Umreye gidecekler acentesine yedek güzergâhı sorabilir."
+ },
+ "question": "Yakın zamanda Suudi Arabistan'a yolculuğunuz var mı?"
+}

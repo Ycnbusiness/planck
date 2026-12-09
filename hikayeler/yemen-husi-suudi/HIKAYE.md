@@ -8,6 +8,10 @@ _Doldurulacak._
 ## Aktörler (ekip/GUC-OKUMA.md §1)
 | Aktör | Rolü (karar verir / engeller / etkiler) | Ne kazanır, ne kaybeder | Yön | Güç (1–3) |
 |---|---|---|---|---|
+| GACA / Suudi hükümeti | Karar verir | Açık kalırsa itibar; isabette can kaybı | − | 3 |
+| Husiler | Tetikler | Kapanma, Sana'ya karşı koz; misilleme yer | + | 3 |
+| Havayolları | Etkiler | Yabancıların çoğu çekildi; yerliler gelir ister | −/nötr | 1 |
+| Umman / BM | Etkiler | Anlaşma tehdidi azaltır; masa tıkalı | zayıf − | 1 |
 
 ## Rüzgâr kaydı (her yeni haber bir satır; bedelli sinyal ağır)
 | Tarih | Kim | Ne (kendi cümlemizle) | Yön | Bedel | Ağırlık | Kaynak |
@@ -17,9 +21,10 @@ _Doldurulacak._
 | 2026-12-06 öğle | Husiler / Suudi koalisyonu | Riyad bölgesine en az iki İHA; koalisyon düşürdü | tırmanma (tehdit eyleme döndü) | bedelli (fiilî saldırı) | orta | AA, MEE, Kuwait Times |
 | 2026-12-06 akşam | Husiler | Riyad'da Faysaliye Kulesi vuruldu, Husiler üstlendi; yaralı yok, resmî uçuş durdurma yok | tırmanma | bedelli (fiilî saldırı) | orta | AP/NPR, The National, Reuters, AA |
 | 2026-12-07/08 | Husiler / havayolları | Riyad'a balistik füze, koalisyon düşürdü; IndiGo iptali 31 Aralık'a uzattı | tırmanma | bedelli | zayıf | AFP, Gulf News |
+| 2026-12-09 | Husiler (Suudi atfı) | Riyad merkezinde kule vuruldu, 13 yaralı; resmî uçuş durdurması bulunamadı | tırmanma | bedelli | orta | Reuters, Al Jazeera |
 
 ## Denge
-_Olumlu / olumsuz hangisi ağır basıyor ve neden._
+(09.12, ayrı Güç Okuma) Durdurmama ağır basıyor: karar veren açık kalmaktan kazanıyor. Bunu bozabilecek olan, Husilerin kulelerden havalimanına dönmesi.
 
 ## Yarışan açıklamalar (2–3 hipotez; hangisi güçleniyor)
 

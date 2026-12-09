@@ -1,0 +1,161 @@
+{
+ "date": "2026-12-09",
+ "scan_window": "08.12 20:20 → 09.12 07:00 TSİ",
+ "yontem": "Yöntem v2.2; eski formül onem_eski alanında",
+ "hakem": {
+  "vadesi_gelen": [],
+  "not": "kapanış yok; Riyad durdurması kriteri karşılayan ikinci kaynak bulunamadı"
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 1,
+  "yesil": 3,
+  "not": "2031 endeksi değişmedi. Yeni soru açılmadı (tavan dolu). Kullanılmadı: Fed kararı (bu akşam 22:00), asgari ücret ilk toplantısı (bugün 11:00, öğle taramasına), Nestlé siber (sayfa okunamadı), Microsoft YZ uyarısı (beyan), İran yakıt tatili (tek kaynak), Sarov (3 Aralık olayı, uçuş bağı belirsiz)."
+ },
+ "events": [
+  {
+   "id": "riyad-kule",
+   "class": "SARI",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-06-suudi-havalimani": [
+     43,
+     31
+    ],
+    "pb-2026-12-06-thy-suudi": [
+     24,
+     20
+    ]
+   },
+   "lr": "LR uygulanmadı: Motor yeniden hesabı + üç geçişin medyanı",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.52,
+   "K": 3,
+   "onem": 1.55,
+   "turkiye_bagi": 2,
+   "onem_eski": "|12| × TR 2 × etki 2 = 48 (≥12)",
+   "uc_hesap": [
+    31,
+    24,
+    32
+   ],
+   "uc_insan_kapisi": [
+    true,
+    true,
+    true
+   ],
+   "bahis_testi": true,
+   "event": "9 Aralık 01:20'de Riyad'ın merkezinde bir kule vuruldu; Suudi Sivil Savunması 13 yaralı açıkladı, Husilere atfetti.",
+   "rationale": "Kule isabeti yeni tırmanma, ama resmî uçuş durdurması bulunamadı; 43, aynı eğilimin art arda LR'lerinden birikmişti. Medyan 31. Düşüş hesap düzeltmesidir; son yayınlanan sayı 38 (6 Aralık). Ana akışa günlük taban kuralıyla da girer.",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+    "https://www.dailymaverick.co.za/article/2026-12-09-saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-a-riyadh-landmark/",
+    "https://www.thenationalnews.com/travel/2026/12/08/saudi-arabia-flight-cancellations-riyadh-dammam/",
+    "https://havahaber.com/ajet-riyad-ucuslarini-yeniden-baslatiyor-thy-de-suudi-arabistan-seferlerine-donuyor/"
+   ],
+   "hikaye": "yemen-husi-suudi",
+   "yonlendirme": "Reel 11:00 + carousel 12:00",
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması)"
+  },
+  {
+   "id": "abd-kapanma-tasari",
+   "class": "YEŞİL",
+   "risk": "kurumlar",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-08-abd-kapanma": [
+     22,
+     22
+    ]
+   },
+   "lr": null,
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "hikaye": "abd-kurumlar",
+   "event": "Temsilciler Meclisi, hükümeti 19 Mart'a kadar açık tutacak geçici bütçe tasarısını yayımladı. Senato daha geniş bir anlaşma istiyor; bugünkü para 11 Aralık gece yarısı bitiyor.",
+   "rationale": "Tasarı açılışta sayılmıştı; sayı değişmedi.",
+   "sources": [
+    "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/",
+    "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
+    "https://www.usnews.com/news/politics/articles/2026-12-08/us-house-tees-up-wednesday-vote-to-extend-government-funding-and-avert-shutdown"
+   ],
+   "yonlendirme": "Günün Dosyası",
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması)"
+  },
+  {
+   "id": "abd-savunma-cip",
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "sorular": {
+    "on-abdcin-h200-iptal": [
+     31,
+     31
+    ]
+   },
+   "lr": null,
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "hikaye": "abd-cin-teknoloji",
+   "event": "8 Aralık'ta yayımlanan savunma tasarısı, gelişmiş çip satışında Kongre'ye yetki veriyor ve şirketlerden çipleri takip etmesini istiyor. Oylama bu hafta olabilir; henüz yasa değil.",
+   "rationale": "Tasarı geçse de izin iptali ayrı bir karar; sayı değişmedi.",
+   "sources": [
+    "https://investing.com/news/stock-market-news/us-house-set-to-consider-defense-bill-with-new-china-chip-restrictions-5075309",
+    "Washington Examiner (editör teyidi)",
+    "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html"
+   ],
+   "yonlendirme": "Günün Dosyası",
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması)"
+  },
+  {
+   "id": "ingiltere-16-yas",
+   "class": "YEŞİL",
+   "risk": null,
+   "delta": 0,
+   "sorular": {},
+   "lr": null,
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "hikaye": null,
+   "event": "Yasak 26 Mayıs 2027'de başlıyor. Instagram, TikTok, YouTube, X ve Discord'un kapsama girmesi bekleniyor; mesajlaşma uygulamaları dışarıda kalıyor.",
+   "rationale": "Yaşı platformlar denetleyecek; uymayana küresel gelirin yüzde 10'una varan ceza var. İngiltere'de yaşayan aileler hesapları şimdiden konuşabilir. İzlenecek: 7 Mayıs'a kadar açıklanacak liste.",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027",
+    "https://www.cp24.com/news/world/2026/12/08/uk-social-media-ban-for-under-16s-set-for-may-2027/",
+    "https://abcnews.com/International/uk-social-media-ban-16s-begin-2027/story?id=138748961"
+   ],
+   "yonlendirme": "Günün Dosyası",
+   "editor": "YAYINLA (ayrı editör alt çalıştırması)"
+  }
+ ]
+}

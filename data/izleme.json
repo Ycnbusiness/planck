@@ -142,7 +142,7 @@
    "id": "hurmuz-uc-tanker-mayin-2",
    "acilis": "2026-11-25",
    "olay": "IRGC Donanması (İran devlet medyası) Hürmüz'de ABD eskortu altındaki üç tankerin mayına çarpıp yandığını açıkladı; CENTCOM ana geçiş rotalarının temiz olduğunu söyleyerek reddetti. Tanker adı ve bağımsız teyit yok. Aynı günlerde ABD Hazinesi İranlı döviz bürolarına ve paravan şirketlere yaptırımları genişletti (CNBC; okunamadı).",
-   "durum": "izleniyor",
+   "durum": "düştü",
    "eksik": "Tanker adları ve Reuters/AP/AFP ya da armatör/UKMTO teyidi",
    "olursa": "pk-2026-11-18-hurmuz-acilis ve Brent soruları için LR değerlendirmesi; Dosya maddesi.",
    "bitis": "2026-11-27",
@@ -153,44 +153,57 @@
    ],
    "notlar": [
     "2026-11-25 akşam: IRGC (IRNA) 25.11 sabahı izinsiz rotada iki tankerin mayına çarpıp yandığını açıkladı (OilPrice); gemi adı, UKMTO/CENTCOM teyidi yok. Ayrıca Tasnim'e göre İran 26 gemiyi (römorkörler dahil) kara listesine ekledi, liste 266 gemi (Bloomberg/Insurance Journal). Doğrulanmadı; olasılık oynamadı.",
-    "26.11: İran ordusu/IRGC 25.11'de yeni mayın iddiaları (tanker + LNG); Reuters doğrulayamadı. Ayrı olgu: UKMTO Dubai batısında mermi patlaması (26.11, hasarsız)."
+    "26.11: İran ordusu/IRGC 25.11'de yeni mayın iddiaları (tanker + LNG); Reuters doğrulayamadı. Ayrı olgu: UKMTO Dubai batısında mermi patlaması (26.11, hasarsız).",
+    "2026-12-09: bitiş tarihi geçti, doğrulama kaydı yok. Düştü."
    ]
   },
   {
    "id": "abd-50-gemi-siber-iran",
    "acilis": "2026-11-25",
    "olay": "WSJ: ABD yetkilileri 50'ye kadar ticari geminin (petrol, LPG, kimyasal) hacklenmesinde İran bağlantısını araştırıyor; Rusya da olası fail; bir ABD yetkilisi İran bağı için kanıt olmadığını söyledi.",
-   "durum": "acik",
+   "durum": "düştü",
    "eksik": "WSJ'den bağımsız ikinci kaynak (resmî ABD açıklaması ya da Reuters/AP kendi haberi)",
    "olursa": "on-siber-yeni-devlet-atfi sorusu yeniden değerlendirilir (LR 1,25 → %60); Dosya maddesi taslağı spec geçmişinde (25.11).",
-   "bitis": "2026-12-02"
+   "bitis": "2026-12-02",
+   "notlar": [
+    "2026-12-09: bitiş tarihi geçti, doğrulama kaydı yok. Düştü."
+   ]
   },
   {
    "id": "nvidia-gda-sevkiyat",
    "acilis": "2026-11-26",
    "olay": "FT: Nvidia, ortaklarına Malezya, Singapur, Tayland ve Endonezya'ya sunucu sevkiyatını durdurmalarını söyledi; Dell ve Supermicro alıcılara siparişlerin çıkmayacağını bildirdi.",
-   "durum": "acik",
+   "durum": "düştü",
    "eksik": "FT'den bağımsız ikinci kaynak (Reuters/Bloomberg kendi haberi) ya da Nvidia/Dell/Supermicro/BIS açıklaması",
    "olursa": "Haber kapısı 5 → Olay ve Cevap adayı; nv-3 ve on-abdcin-* soruları yeniden okunur; 'ABD lisans kuralı kapsamında GDA'ya ilk lisans 90 gün içinde verilir mi?' türü kurum sorusu açılabilir.",
-   "bitis": "2026-12-03"
+   "bitis": "2026-12-03",
+   "notlar": [
+    "2026-12-09: bitiş tarihi geçti, doğrulama kaydı yok. Düştü."
+   ]
   },
   {
    "id": "tcmb-yerli-altin-alimi",
    "acilis": "2026-11-26",
    "olay": "TCMB'nin 26.11'den itibaren yurt içi cevher altını alımına ara verdiği haberi (Cumhuriyet, Sözcü; isimsiz bankacılar).",
-   "durum": "acik",
+   "durum": "düştü",
    "eksik": "TCMB açıklaması ya da Reuters/Bloomberg haberi",
    "olursa": "Signals'a Türkiye ekonomisi notu; fiyat etkisi Quant; News'te ancak haber kapısı ≥4 olursa Dosya maddesi.",
-   "bitis": "2026-11-28"
+   "bitis": "2026-11-28",
+   "notlar": [
+    "2026-12-09: bitiş tarihi geçti, doğrulama kaydı yok. Düştü."
+   ]
   },
   {
    "id": "husi-ras-tanura-hasar",
    "acilis": "2026-11-26",
    "olay": "Husilerin 25.11'de Ras Tanura rafinerisini vurduğu iddiası; Reuters'a bir kişi saldırıyı doğruladı, Suudi/Aramco yorum yok.",
-   "durum": "acik",
+   "durum": "düştü",
    "eksik": "Suudi hükümeti/Aramco hasar ya da üretim açıklaması veya ikinci bağımsız B katmanı haber",
    "olursa": "Brent soruları (pk-2026-11-18-brent-100-dokunma, brent-90-yilsonu) LR 1,25–2 ile güncellenir; petrol-akaryakit hikâyesine rüzgâr satırı.",
-   "bitis": "2026-12-02"
+   "bitis": "2026-12-02",
+   "notlar": [
+    "2026-12-09: bitiş tarihi geçti, doğrulama kaydı yok. Düştü."
+   ]
   },
   {
    "id": "iran-tanker-geri-alma-iddiasi",
@@ -209,20 +222,21 @@
    "id": "israil-netanyahu-eisenkot-rotasyon",
    "acilis": "2026-11-29",
    "olay": "Netanyahu'nun Eisenkot ile birlik hükümetinde rotasyonun ikinci sırasını kabul edebileceği açıklaması (28.11) ve 29.11 sabahki görüşme; koşul anlaşmazlığı (Ynet).",
-   "durum": "acik",
+   "durum": "düştü",
    "eksik": "İkinci bağımsız B katmanı kaynak (Reuters/AP/AFP) ya da tarafların resmî açıklaması; görüşmenin sonucu",
    "olursa": "Olasılıksız Günün Dosyası maddesi (kırmızı çizgi §9-3: kim başbakan olur sorusu açılmaz). İran savaşı bağı varsa abd-iran-savasi hikâyesine rüzgâr satırı.",
    "bitis": "2026-12-01",
    "notlar": [
     "2026-11-29 öğle: yalnız Times of Israel canlı bloğu (Ynet aktarımı) okundu; WaPo 28.11 haberi okunamadı.",
-    "2026-11-30 sabah: Gulf News canlı bloğu (Eisenkot'un partisi aktarımı) görüşmelerin 29.11'de Tel Aviv'de başladığını yazıyor; Reuters/AP/AFP teyidi bulunamadı."
+    "2026-11-30 sabah: Gulf News canlı bloğu (Eisenkot'un partisi aktarımı) görüşmelerin 29.11'de Tel Aviv'de başladığını yazıyor; Reuters/AP/AFP teyidi bulunamadı.",
+    "2026-12-09: bitiş tarihi geçti, doğrulama kaydı yok. Düştü."
    ]
   },
   {
    "id": "hurmuz-iki-tanker-mayin-29kasim",
    "acilis": "2026-11-30",
    "olay": "Devrim Muhafızları donanması: Hürmüz'de 'kuralları ihlal eden' iki petrol tankeri mayına çarparak patladı; İran basınına göre biri Hasab kuzeyinde 2 milyon varilden fazla yüklü süper tanker.",
-   "durum": "acik",
+   "durum": "düştü",
    "eksik": "Gemi adları ve UKMTO/JMIC, armatör ya da Reuters/AP/AFP'nin bağımsız teyidi",
    "olursa": "Enerji hikâyesine rüzgâr satırı; on-enerji-hurmuz-gecis ve Brent sorularında LR değerlendirmesi; teyitle Olay ve Cevap adayı (K 3).",
    "bitis": "2026-12-02",
@@ -230,7 +244,8 @@
     "Kaynaklar: ABC News canlı (IRGC iddiası olarak), Türkiye Today, Mehr; hepsi IRGC açıklamasına dayanıyor.",
     "2026-11-30 (öğle): IRGC (IRNA aracılığıyla) üçüncü bir tankerin Ganam Adası açığında mayına çarpıp terk edildiğini iddia etti; CENTCOM 29.11'de mayın döşediğinden şüphelenilen insansız bir İran teknesini imha ettiğini açıkladı. Gemi adı, UKMTO/JMIC ya da armatör teyidi hâlâ yok; durum değişmedi.",
     "2026-12-01 (öğle): Aynı IRGC iddiası 1.12 sabahı 'salı erken saatler' diye yeniden servis edildi (Tribune/Reuters-AA aktarımı 08:00 UTC, TASS); ABD 'hemen yorum yok'. UKMTO/JMIC, CENTCOM, Umman ya da armatör teyidi ve gemi adı hâlâ yok. Brent ~%2 artışla ~92 $ (Grafa, 07:30 GMT). Bitiş 02.12 değişmedi.",
-    "2026-12-02 (öğle): Reuters 2.12 (07:56 GMT, Brent 95,69 $) yalnız IRGC'nin 1.12 iddialarını aktarıyor; 2.12'de yeni olay yok. UKMTO/JMIC, armatör ya da gemi adı teyidi hâlâ yok. Bitiş bugün; akşam turu teyit yoksa 'düştü' yapsın."
+    "2026-12-02 (öğle): Reuters 2.12 (07:56 GMT, Brent 95,69 $) yalnız IRGC'nin 1.12 iddialarını aktarıyor; 2.12'de yeni olay yok. UKMTO/JMIC, armatör ya da gemi adı teyidi hâlâ yok. Bitiş bugün; akşam turu teyit yoksa 'düştü' yapsın.",
+    "2026-12-09: bitiş tarihi geçti, doğrulama kaydı yok. Düştü."
    ]
   },
   {
@@ -262,12 +277,13 @@
    "id": "irgc-abd-insansiz-arac",
    "acilis": "2026-12-05",
    "olay": "IRGC Donanması Hürmüz'de insansız bir ABD deniz aracına el koyduğunu iddia etti (İran devlet TV); İran F-16 düşüşü için iki çelişkili anlatı verdi (hava savunması / başka ABD uçağı). ABD teyidi yok.",
-   "durum": "açık",
+   "durum": "düştü",
    "eksik": "ABD (CENTCOM/Pentagon) teyidi ya da Reuters/AP/AFP haberi",
    "olursa": "Akşam Dosya'sına Körfez maddesine ekle; Hürmüz sorularında LR değerlendir.",
    "bitis": "2026-12-07",
    "notlar": [
-    "07.12 sabah: taramada ABD teyidi görülmedi; F-16 için dost ateşi resmen açıklandı."
+    "07.12 sabah: taramada ABD teyidi görülmedi; F-16 için dost ateşi resmen açıklandı.",
+    "2026-12-09: bitiş tarihi geçti, doğrulama kaydı yok. Düştü."
    ]
   },
   {
@@ -290,7 +306,7 @@
    "id": "motorin-5-72-indirim",
    "acilis": "2026-12-07",
    "olay": "Motorinde 8 Aralık'ta 5,72 TL indirim beklentisi (gazeteci Olcay Aydilek / adı verilmeyen sektör kaynakları). İstanbul Avrupa 91,50 → ≈85,78 TL olur.",
-   "durum": "açık",
+   "durum": "doğrulandı, işlendi",
    "eksik": "Dağıtıcı fiyat listesi ya da resmî sektör kuruluşu duyurusu",
    "olursa": "pb-2026-11-11-motorin-90 için Motor yeniden hesabı (kesin girdi; 1 Ocak ÖTV adımı dahil). Salı ana akış adayı.",
    "bitis": "2026-12-09",
@@ -319,7 +335,8 @@
    "bitis": "2026-12-11",
    "notlar": [
     "https://tass.com/world/2230963",
-    "https://tass.com/world/2230965"
+    "https://tass.com/world/2230965",
+    "09.12 sabah: GACA ya da Reuters/AP/AFP teyidi yine bulunamadı."
    ]
   }
  ]

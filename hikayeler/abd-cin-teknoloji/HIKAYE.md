@@ -22,6 +22,7 @@ ABD, Kasım'da Çin'e uzaktan hesaplama erişimini kısıtlayan yeni bir çip ku
 | 2026-11-27 | Bloomberg (belge) | Yasaklı Blackwell sunucuları Şanghay'da; teminat olarak kredi | − | yüksek | orta | Bloomberg (TechSpot, Quartz aktarımı) |
 | 2026-12-07 | Nvidia | Tayvan'daki bazı çip sevkiyatlarını ABD kurallarına uyum için inceliyor; Taiex ~%5 düştü | ihracat denetimi riski ↑ | bedelli (piyasa tepkisi) | yüksek | Bloomberg, Taipei Times |
 | 2026-12-07 | Nvidia | Mellanox alımında Çin'e İsrail ekibi sözü ortaya çıktı | kısıtlama baskısı | Çin satış izinleri | düşük | TheNextWeb |
+| 2026-12-08 | ABD Kongresi | Savunma tasarısına çip ihracatında Kongre yetkisi ve çip takibi girdi | sıkılaşma | bedelli | orta | Reuters, Bloomberg |
 
 ## Denge
 Kısıtlama yönü güçleniyor (bedelli kural + kaçakçılık bulgusu), ama Başkan'ın ticaret ateşkesine verdiği önem genel yasağı frenliyor: H200 askıya alma %29.
