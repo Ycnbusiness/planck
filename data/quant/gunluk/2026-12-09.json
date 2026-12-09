@@ -1,0 +1,219 @@
+{
+ "tarih": "2026-12-09",
+ "referans_seans": "07.12.2026 Pazartesi kapanışı. 08.12 (Salı) kapanışı aramada bulunamadı; değerler 1 iş günü eski.",
+ "fiyatlar": {
+  "usdtry_tcmb": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "TCMB gösterge kuru sayfası okunmadı"
+  },
+  "usdtry_piyasa": {
+   "deger": 51.0233,
+   "kaynak": "https://www.bloomberght.com/piyasa-ozeti-7-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3796983",
+   "saat": "07.12.2026 tablo 15:17:30 (metin: 18:30 itibariyle 51,02)",
+   "not": "serbest piyasa satış; alış 51,0214"
+  },
+  "eurtry_piyasa": {
+   "deger": 55.5362,
+   "kaynak": "https://www.bloomberght.com/piyasa-ozeti-7-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3796983",
+   "saat": "07.12.2026 tablo 15:17:30",
+   "not": "serbest piyasa satış; alış 55,5258; metinde 55,50"
+  },
+  "bist100_kapanis": {
+   "deger": 10784.63,
+   "kaynak": "https://www.bloomberght.com/piyasa-ozeti-7-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3796983",
+   "saat": "07.12.2026 18:30",
+   "not": "%-1,26; sayfa 10.784.63 yazıyor, ondalık ayracı çıkarım"
+  },
+  "gram_altin_tl": {
+   "deger": 6165.14,
+   "kaynak": "https://www.bloomberght.com/piyasa-ozeti-7-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3796983",
+   "saat": "07.12.2026 (saat sayfada yok)",
+   "not": "Kapalı Çarşı"
+  },
+  "ons_altin_usd": {
+   "deger": 3777.3,
+   "kaynak": "https://www.kitco.com/news/article/2026-12-07/gold-retreats-below-3800-silver-slides-wall-street-selloff-deepens-kitco-pm",
+   "saat": "07.12.2026 ABD seansı sonu (tam saat yok)",
+   "not": "Kitco spot; BHT 15:17'de 3.767,91/3.768,58, metinde 18:30'da 3.760"
+  },
+  "brent_usd": {
+   "deger": 89.89,
+   "kaynak": "https://www.kitco.com/news/article/2026-12-07/gold-retreats-below-3800-silver-slides-wall-street-selloff-deepens-kitco-pm",
+   "saat": "07.12.2026 Şubat vadeli kapanış (saat yok)",
+   "not": "BHT 18:30'da 91,70; farklı saat/kaynak"
+  },
+  "bitcoin_usd": {
+   "deger": 47264,
+   "kaynak": "https://www.bloomberght.com/piyasa-ozeti-7-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3796983",
+   "saat": "07.12.2026 (saat sayfada yok)"
+  },
+  "abd_2y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "kesin oran yok; Kitco 07.12 'yaklaşık %4,80'e geriledi' (kaydedilmedi)"
+  },
+  "abd_10y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "kesin oran yok; Kitco 07.12 '%5,00 seviyesini test etti' (kaydedilmedi)"
+  },
+  "tr_2y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "güncel kaynaklı değer bulunamadı (BHT sayfasında yok)"
+  },
+  "tr_10y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "güncel kaynaklı değer bulunamadı (BHT sayfasında yok)"
+  },
+  "sp500_kapanis": {
+   "deger": 7222.54,
+   "kaynak": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-1272026-nid07122026/",
+   "saat": "07.12.2026 kapanış (AP)",
+   "not": "%-1,00"
+  },
+  "nasdaq_kapanis": {
+   "deger": 23826.04,
+   "kaynak": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-1272026-nid07122026/",
+   "saat": "07.12.2026 kapanış (AP)",
+   "not": "%-1,5"
+  },
+  "wti_usd": {
+   "deger": 81.21,
+   "kaynak": "https://finviz.com/news/430860/tech-turmoil-drags-stocks-lower-ahead-of-fed-decision",
+   "saat": "07.12.2026 kapanış (saat yok)",
+   "not": "Ocak vadeli, %-2,3; Kitco WTI 81,59 veriyor"
+  },
+  "vix": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "kesin değer yok; Finviz 07.12: 27.11'den bu yana en yüksek kapanış"
+  }
+ },
+ "piyasa_fiyatlamasi": {
+  "fed_aralik_2026_9aralik": {
+   "deger": {
+    "artirim_25bp": 94.6,
+    "artirim_50bp": 5.4
+   },
+   "kaynak": "https://www.cmegroup.com/videos/2026/12/04/a-94-6-hike-probability-sets-the-stage-for-the-fed-and-cpi-12-.html",
+   "saat": "04.12.2026 (yeni CME verisi bulunamadı)"
+  },
+  "fed_aralik_tahmin_piyasasi": {
+   "deger": {
+    "artirim_25bp": 95,
+    "sabit": 3,
+    "artirim_25bp_ustu": 2,
+    "indirim_25bp": 1,
+    "indirim_25bp_ustu": 1
+   },
+   "kaynak": "https://robinhood.com/us/en/prediction-markets/economics/events/fed-rate-decision-in-december-dec-09-2026/",
+   "saat": "saat sayfada yok (09.12 okuma)",
+   "not": "cent fiyatı; borsa adı sayfada belirsiz (Kalshi olabilir); toplam 101, olasılık yaklaşık"
+  },
+  "fed_ocak_2027": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "güncel sayısal Ocak olasılığı okunamadı (247wallst sayfası hata verdi)"
+  },
+  "tcmb_sonraki_ppk": {
+   "deger": {
+    "ppk": "2026-12-10 14:00",
+    "politika_faizi": 36.0,
+    "cnbce_anket": {
+     "katilimci": 24,
+     "sabit": 24,
+     "indirim": 0
+    },
+    "forinvest_anket": {
+     "katilimci": 17,
+     "sabit": 16,
+     "indirim_100bp": 1
+    }
+   },
+   "kaynak": [
+    "https://www.cnbce.com/haber/cnbc-e-faiz-anketi-ekonomistler-beklentilerini-guncelledi-h43205",
+    "https://www.foreks.com/haber/detay/6b0ecafd3e59075acef6c787/FRKS/tr/forinvest-haber-anketi-tcmb-nin-aralik-ayi-toplantisinda-politika-faizini-degistirmesi-beklenmiyor-01-12-26/"
+   ],
+   "saat": "CNBC-e 03.12.2026 12:04; Forinvest 01.12.2026 16:26 (yeni anket yok)"
+  },
+  "polymarket_kalshi_resesyon": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "Aralık değeri bulunamadı"
+  },
+  "polymarket_kalshi_brent_esik": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "bulunamadı"
+  }
+ },
+ "oynaklik": {
+  "altin_gvz": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "ima edilen oynaklık bulunamadı"
+  },
+  "brent_ovx": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "ima edilen oynaklık bulunamadı"
+  },
+  "bist100_gerceklesen": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "temiz günlük kapanış serisi yok (kaynaklar karışık); hesaplanmadı"
+  },
+  "brent_gerceklesen": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "temiz seri yok; hesaplanmadı"
+  },
+  "usdtry_gerceklesen": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "temiz seri yok; hesaplanmadı"
+  },
+  "altin_gerceklesen": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "seri karışık kaynaklı; hesaplanmadı"
+  }
+ },
+ "takvim_7gun": {
+  "kaynak": "https://www.kitco.com/news/article/2026-12-07/gold-retreats-below-3800-silver-slides-wall-street-selloff-deepens-kitco-pm ; önceki günlük dosya (11.12 kalemleri)",
+  "olaylar": [
+   {
+    "tarih": "2026-12-09",
+    "olay": "Fed faiz kararı (TSİ 21:00) + SEP; beklenti 25bp artırım"
+   },
+   {
+    "tarih": "2026-12-10",
+    "olay": "TCMB PPK 14:00 (politika faizi %36); ABD Kasım TÜFE"
+   },
+   {
+    "tarih": "2026-12-11",
+    "olay": "ABD hükümet fonlama son tarihi; IEA OMR (08.12 dosyasından, bu run'da yeniden doğrulanmadı)"
+   }
+  ],
+  "bulunamayan": "OPEC+ bu hafta için kaynaklı bulunamadı; TÜİK Aralık TÜFE 05.01.2027"
+ },
+ "gozlem": "08.12 kapanışı yok; 07.12 seansı kaydedildi. Toplanamayan: TCMB gösterge kur, ABD 2y/10y kesin, TR 2y/10y, VIX, GVZ/OVX, Fed Ocak, tahmin piyasaları (Fed dışı), gerçekleşen oynaklıklar."
+}
