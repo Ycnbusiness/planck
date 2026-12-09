@@ -10,7 +10,8 @@
   "kirmizi": 0,
   "sari": 1,
   "yesil": 3,
-  "not": "2031 endeksi değişmedi. Yeni soru açılmadı (tavan dolu). Kullanılmadı: Fed kararı (bu akşam 22:00), asgari ücret ilk toplantısı (bugün 11:00, öğle taramasına), Nestlé siber (sayfa okunamadı), Microsoft YZ uyarısı (beyan), İran yakıt tatili (tek kaynak), Sarov (3 Aralık olayı, uçuş bağı belirsiz)."
+  "not": "2031 endeksi değişmedi. Yeni soru açılmadı (tavan dolu). Kullanılmadı: Fed kararı (bu akşam 22:00), asgari ücret ilk toplantısı (bugün 11:00, öğle taramasına), Nestlé siber (sayfa okunamadı), Microsoft YZ uyarısı (beyan), İran yakıt tatili (tek kaynak), Sarov (3 Aralık olayı, uçuş bağı belirsiz).",
+  "not_aksam": "Akşam turu (08:00→20:30 TSİ): 4 olay; Knesset sorusu 82→90; 3 Dosya maddesi. Kullanılmadı: Megaspeed çip kaçakçılığı suçlaması (Dosya'da çip maddesi var), Samsung–Modexus, İran ülke çapında tatil (sayfa okunmadı), ABD Senatosu Suudi nükleer anlaşması, AYM Başkanı seçimi (§9)."
  },
  "events": [
   {
@@ -339,6 +340,124 @@
     "NTV Haber (akış kümesi)"
    ],
    "yonlendirme": "yalnız kayıt"
+  },
+  {
+   "id": "knesset-utj",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": null,
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-07-knesset-guvenoyu": [
+     82,
+     90
+    ]
+   },
+   "lr": "LR 2 (orta): UTJ koalisyona katıldı, oylama tarihi kesin",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0.69,
+   "K": 1,
+   "onem": 0.69,
+   "turkiye_bagi": 0,
+   "hikaye": "israil-siyaset",
+   "event": "Birleşik Tevrat Yahudiliği, Eisenkot koalisyonuna katılma anlaşması yaptı; Knesset güvenoyu 10 Aralık perşembe.",
+   "rationale": "Çoğunluk önündeki ana belirsizlik azaldı; 2031 endeksi değişmez.",
+   "sources": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-secures-united-torah-judaism-deal-ahead-knesset-vote",
+    "Euronews/AP/Reuters akış kümesi 09.12"
+   ],
+   "yonlendirme": "Günün Dosyası (akşam eki)"
+  },
+  {
+   "id": "afganistan-pakistan-karsilikli",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {},
+   "lr": null,
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "hikaye": "afganistan-pakistan",
+   "event": "Reko Diq maden saldırısının (5.12, 8 ölü) ardından Pakistan Nimruz'u, Afganistan Nuşki'yi vurduğunu açıkladı; kayıplar çelişkili.",
+   "rationale": "Çatışma endeksi zaten %89-91; soru açılmadı (tavan dolu).",
+   "sources": [
+    "https://www.euronews.com/2026/12/09/taliban-run-afghanistan-claims-strikes-on-pakistan-after-deadly-attack-on-mining-project",
+    "https://www.nbcnews.com/world/asia/afghanistan-pakistan-say-launched-strikes-barrick-mine-attack-rcna613643"
+   ],
+   "yonlendirme": "Günün Dosyası (akşam eki)"
+  },
+  {
+   "id": "yargitay-chp",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": null,
+   "delta": 0,
+   "sorular": {},
+   "lr": null,
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "hikaye": "turkiye-siyaset",
+   "event": "Yargıtay 3. HD, CHP kurultay iptaline dair istinaf kararına temyizi feragat nedeniyle usulden reddetti; mevcut yönetim sürüyor.",
+   "rationale": "Anayasa §9(1): mahkeme kararı, olasılık yok; olasılıksız Dosya maddesi. Oy oranları kaynaklarda çelişkili, metne girmedi.",
+   "sources": [
+    "https://www.aa.com.tr/tr/gundem/yargitaydan-chp-kurultay-davasindaki-mutlak-butlana-iliskin-karar/4152985",
+    "https://tr.euronews.com/2026/12/09/yargitaydan-chpnin-mutlak-butlan-davasinda-karar-kilicdaroglu-gorevini-surdurecek"
+   ],
+   "yonlendirme": "Günün Dosyası (akşam eki)"
+  },
+  {
+   "id": "ingiltere-iran-siber-atif",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "siber",
+   "delta": 0,
+   "sorular": {
+    "on-siber-yeni-devlet-atfi": [
+     55,
+     55
+    ]
+   },
+   "lr": "LR 1: şirket ve sektör açıklanmadı; kriter (enerji/su/ulaşım/sağlık/gıda) karşılanmıyor",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "hikaye": "siber-saldirilar",
+   "event": "İngiltere Güvenlik Bakanı, Temmuz'daki endüstriyel cihaz saldırısını 'yüksek olasılıkla' İran'a atfetti.",
+   "rationale": "Kapıyı geçmedi (3); sektör netleşirse soru kapanabilir, izleniyor.",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says",
+    "Reuters/Guardian akış kümesi 09.12"
+   ],
+   "yonlendirme": "Zayıf sinyal"
   }
  ],
  "ogle_tarama": {

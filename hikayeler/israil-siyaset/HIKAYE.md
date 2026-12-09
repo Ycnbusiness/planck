@@ -24,6 +24,7 @@ Gadi Eisenkot 6 Aralık'ta cumhurbaşkanına hükümeti kurduğunu bildirdi; oyl
 | 2026-12-06 | UTJ başkanı Asher | Anlaşmadan önce oylanırsa "hayır" | − | düşük (pazarlık sözü) | orta | Times of Israel |
 | 2026-12-06 | Peretz, Tropper | Peretz "hayır"ı, Tropper istifayı düşünüyor | − | orta | orta | Times of Israel, Ynet |
 | 2026-12-06 | Ynet | Yemin çarşamba (9.12) planlanıyor; Maariv: tarih kesin değil | + | düşük | orta | Ynet, Maariv |
+| 09.12.2026 | Birleşik Tevrat Yahudiliği (UTJ) | Eisenkot koalisyonuna katılma anlaşması; güvenoyu 10 Aralık perşembe | güvenoyu lehine | bedelli (Likud ittifakından çıkış) | orta | middleeasteye.net live-blog 09.12; Euronews/AP 09.12 |
 
 ## Denge
 **Olumlu sinyaller ağır basıyor:** sayı engelini kaldıracak Arap partileri ve takvimi belirleyen Meclis Başkanı aynı yönde. Zayıf nokta: Ortak Liste yalnız çekimser kalırsa kaba hesap 47+8=55 "evet"e karşı 53–54 "hayır"; bir iki fire sonucu çevirir. Ortak Liste "evet" derse (47+19=66) pay geniş.
