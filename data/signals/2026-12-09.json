@@ -156,6 +156,193 @@
    ],
    "yonlendirme": "Günün Dosyası",
    "editor": "YAYINLA (ayrı editör alt çalıştırması)"
+  },
+  {
+   "id": "asgari-ucret-ilk-toplanti",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": null,
+   "delta": 0,
+   "sorular": {
+    "pk-2026-11-18-asgari-ucret-25": [
+     52,
+     52
+    ]
+   },
+   "lr": "LR 1: rakam konuşulmadı; işçi tarafının yokluğu yönü belirsiz",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 3,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "uc_insan_kapisi": [
+    true,
+    true,
+    true
+   ],
+   "bahis_testi": true,
+   "hikaye": "turkiye-ekonomi",
+   "event": "Asgari Ücret Tespit Komisyonu ilk toplantısını 9 Aralık'ta yaptı. Türk-İş toplantılara katılmayacağını duyurdu; ikinci toplantı 18 Aralık'ta. Rakam açıklanmadı.",
+   "rationale": "Takvim beklenendi; işçi tarafı olmadan sürecin işlemesi yeni bir kırılma ama yönü (düşük mü yüksek mi) belirsiz. Sayı değişmedi. Kapıyı geçer (4), S=0 → Dosya maddesi.",
+   "sources": [
+    "https://t24.com.tr/ekonomi/asgari-ucret-tespit-komisyonu-nun-ilk-toplantisi-basladi,1283063",
+    "https://www.turkiyegazetesi.com.tr/ekonomi/asgari-ucret-toplantisi-basladi-turk-isin-resti-devam-ediyor-iste-ilk-aciklamalar-1755033",
+    "https://www.sozcu.com.tr/asgari-ucrette-ilk-toplanti-sona-erdi-p270554"
+   ],
+   "yonlendirme": "Günün Dosyası (öğle eki)",
+   "editor": "YAYINLA (ayrı editör alt çalıştırması)"
+  },
+  {
+   "id": "fed-beyaz-saray-baskisi",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": null,
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-05-fed-ocak-artirim": [
+     28,
+     28
+    ]
+   },
+   "lr": "LR 1: baskı Fed'in tepki fonksiyonunu değiştirmez; karar bu akşam",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "hikaye": "abd-ekonomi-fed",
+   "uc_insan_kapisi": [
+    true,
+    true,
+    true
+   ],
+   "bahis_testi": true,
+   "event": "Fed'in bu akşamki kararından önce Beyaz Saray'dan Fed yetkililerine faiz indirimi isteyen e-posta gönderildiği bildirildi; ABD Başkanı da dünyanın en düşük faizini istedi. Piyasa bu akşam artırım bekliyor.",
+   "rationale": "Sabah penceresinde (06:01 TSİ) düşmüş, sabah turunda işlenmemiş; öğle turu aldı. Fed bağımsızlığına dair yeni bir adım, ama sayıyı oynatmaz.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+    "https://texomashomepage.com/news/political-news/ap-trump-reportedly-emails-federal-reserve-governors-directly-to-press-for-lower-interest-rates"
+   ],
+   "yonlendirme": "Günün Dosyası (öğle eki)",
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması)"
+  },
+  {
+   "id": "kore-fuze-kapanis",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "risk-catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-01-kore-fuze-aralik": [
+     55,
+     "KAPANDI: evet"
+    ],
+    "pk-2026-12-01-trump-kim-gorusme": [
+     18,
+     18
+    ]
+   },
+   "lr": "kapanış; Trump–Kim sorusunda LR 1",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "hikaye": "kore-yarimadasi",
+   "event": "Güney Kore Genelkurmayı, Kuzey Kore'nin 9 Aralık'ta Pyongyang bölgesinden birden fazla kısa menzilli balistik füze fırlattığını açıkladı.",
+   "rationale": "Sicil: pk-2026-12-01-kore-fuze-aralik EVET kapandı (Dedik %55 · Oldu; posts/2026-12-09-kapandi-…). Olay rutin; haber kapısını geçmez → zayıf sinyal.",
+   "sources": [
+    "https://www.upi.com/Top_News/World-News/2026/12/09/North-Korea-fires-ballistic-missiles-JCS-East-Sea-Japan/3161796804661",
+    "https://www.koreaherald.com/article/10964590",
+    "https://www.yahoo.com/news/world/articles/north-korea-fires-unidentified-projectile-074455117.html"
+   ],
+   "yonlendirme": "Zayıf Sinyal + Dedik/Oldu (cuma)"
+  },
+  {
+   "id": "afgan-pakistan-karsilikli",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "risk-catisma",
+   "delta": 0,
+   "sorular": {},
+   "lr": null,
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "hikaye": null,
+   "event": "Pakistan'ın sınırdaki Barrick maden saldırısının ardından Afganistan'a hava saldırısı düzenlemesine Afganistan karşı saldırıyla cevap verdi (8–9 Aralık).",
+   "rationale": "2026'da Şubat, Haziran ve Eylül'de benzer karşılıklı saldırılar oldu; tekrarlayan örüntü. Sabah penceresinde kalmış, sabah turu işlememiş. Kapıyı geçmez → zayıf sinyal. Maden saldırısının kendisi §9 terör çizgisinde: olasılık yok.",
+   "sources": [
+    "https://www.al-monitor.com/originals/2026/12/afghanistan-pakistan-say-they-launched-strikes-each-other-after-barrick-mine",
+    "https://www.bloomberg.com/news/articles/2026-12-09/afghanistan-pakistan-trade-strikes-after-deadly-mine-attack",
+    "https://www.aa.com.tr/en/asia-pacific/afghanistan-launches-retaliatory-airstrikes-against-pakistan-following-attack/4152574"
+   ],
+   "yonlendirme": "Zayıf Sinyal"
+  },
+  {
+   "id": "israil-guvenoyu",
+   "ogle": true,
+   "class": "KIRMIZI ÇİZGİ",
+   "risk": null,
+   "delta": 0,
+   "sorular": {},
+   "lr": null,
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "event": "İsrail Knesset'i Eisenkot hükümeti için güvenoyuna gidiyor; oylamanın saati kaynaklar arasında tutarsız (bazıları bugün 14:00, Euronews perşembe).",
+   "rationale": "kırmızı çizgi — olasılık yok (siyasetçinin görevi; 29.11 kararıyla aynı). Oylama sonucu ve yeni hükümetin ilk kararları akşam/yarın turunda olgu olarak izlenir.",
+   "sources": [
+    "https://www.euronews.com/2026/12/09/israeli-parliament-to-meet-on-thursday-to-vote-on-eisenkot-government",
+    "Reuters / Bloomberg / Anadolu (akış kümesi)"
+   ],
+   "yonlendirme": "yalnız kayıt"
+  },
+  {
+   "id": "aym-baskan",
+   "ogle": true,
+   "class": "KIRMIZI ÇİZGİ",
+   "risk": null,
+   "delta": 0,
+   "sorular": {},
+   "lr": null,
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "event": "Anayasa Mahkemesi 9 Aralık'ta yeni başkanını seçti.",
+   "rationale": "kırmızı çizgi — olasılık yok (atanmış kamu görevlisinin görevi, §9-3).",
+   "sources": [
+    "https://www.bbc.com/turkce/articles/crd93kgqgjpvo",
+    "NTV Haber (akış kümesi)"
+   ],
+   "yonlendirme": "yalnız kayıt"
   }
- ]
+ ],
+ "ogle_tarama": {
+  "pencere": "09.12 07:00 → 12:30 TSİ",
+  "not": "WebFetch bu çalıştırmada açılmadı (izin yok); doğrulama akış kümeleri (≥2 yayıncı) + WebSearch başlıklarıyla. Ana akış adayı yok. Lübnan'da Hizbullah protestoları sona erdi (zayıf). Ses ve İz formatı 07.12'de kapandığı için aday satırı eklenmedi."
+ }
 }
