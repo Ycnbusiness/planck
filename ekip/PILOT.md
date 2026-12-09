@@ -22,7 +22,7 @@ Yayın turları (sabah 08:00, akşam 20:40) her çalışmada bu dosyayı okur, o
 
 ## Hafta 2 · 24–30 Kas — yeni biçim yayında
 - [x] 05.12 · `scripts/kunye_kontrol.py` yazıldı: her açıklamada ≤2200, eski 'Bu içerik…' satırı yok, künye ve Soru kaydı var mı denetler (1–5 Aralık taramasında 4 eski Reel/story açıklaması yakalandı; yayımlananlar dışında). Turlar planlamadan önce çalıştırır. Eski madde: Yeni sunum standardı + kare dizisi + yeni künye bütün gönderilerde
-- [ ] Pzt Haftanın Soruları ([x] 23.11 ilk Reel, `posts/2026-W48-sorular`; scripts/reel.js kicker/sub/footer parametreli) · Çrş Taban Oranı · Prş ilk Ses ve İz · Cuma ilk Dedik / Oldu ([x] 27.11 haftalık özet dosyası `ekip/haftalik/2026-W48.md`, Dedik/Oldu bölümüyle)
+- [x] 09.12 · Haftalık slotların ilkleri tamam: Pzt Haftanın Soruları (W48, W49, W50 Reel'leri `posts/2026-W4x-sorular`) · Çrş Taban Oranı (05.12 taban story'leri `posts/2026-12-05-taban-1/2`) · Prş Ses ve İz (07.12'de bırakıldı, aşağıda) · Cuma Dedik / Oldu (W48 `ekip/haftalik/2026-W48.md`; W49 yazılmadı, açık). Eski madde: Pzt Haftanın Soruları ([x] 23.11 ilk Reel, `posts/2026-W48-sorular`; scripts/reel.js kicker/sub/footer parametreli) · Çrş Taban Oranı · Prş ilk Ses ve İz · Cuma ilk Dedik / Oldu ([x] 27.11 haftalık özet dosyası `ekip/haftalik/2026-W48.md`, Dedik/Oldu bölümüyle)
 
 ## Hafta 3 · 1–7 Ara
 - [x] İlk "Sen Yüzde Kaç Dersin?" anketi (04–05.12 story anketleri; 0 oy → tek-anket kuralı, ekip/CLAUDE-U-YEN.md)

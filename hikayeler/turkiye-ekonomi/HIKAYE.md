@@ -23,6 +23,7 @@ TCMB'nin Aralık'ta indirim döngüsünü sürdürüp sürdürmeyeceği, dış k
 | 2026-11-26 ~22:20 | TCMB | bir hafta vadeli repo ihalelerine geçici ara; TL zorunlu karşılık faiz telafisi %86→%90; politika faizi %36 değişmedi, fonlama %39'luk gecelik borç verme faizine (~3 puan yukarı) kaydı | sıkılaştırma (Aralık indirimi aleyhine) | bedelli (bankacılık fonlama maliyeti, kredi faizleri) | orta (LR 0,5) | TCMB DUY2026-51/52; BloombergHT |
 | 2026-12-04 | AA Finans anketi | 20 ekonomistin 19'u 10 Aralık'ta %36 sabit bekliyor | sabit | bedelsiz (anket) | yüksek | CNN Türk, TGRT |
 | 09.12 | Asgari Ücret Tespit Komisyonu | ilk toplantı; Türk-İş katılmadı, 2. toplantı 18.12 | belirsiz | bedelsiz | düşük | T24, Türkiye Gazetesi |
+| 2026-12-09 | Asgari Ücret Tespit Komisyonu | İlk toplantı; rakam yok, Türk-İş katılmıyor | belirsiz | 2027 asgari ücret | orta | Akşam, Türkiye Gazetesi |
 
 ## Denge
 Belirsiz, sıkılaşma yönüne kaydı (27.11 öğle): TCMB 26.11'de faizi değiştirmeden fonlamayı ~3 puan pahalılaştırdı; haftalık repo arası verilen son iki durumda sonraki PPK'da indirim gelmedi. TCMB-aralık-35 %60→%45 (Motor 48); denge 3 Aralık TÜFE'si ve repo ihalelerinin yeniden başlayıp başlamamasıyla netleşir.
