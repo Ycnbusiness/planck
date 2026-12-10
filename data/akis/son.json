@@ -1,11 +1,15 @@
 {
- "guncelleme": "2026-12-10T09:15+00:00",
+ "guncelleme": "2026-12-10T09:30+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2177,
+ "kume_sayisi": 2184,
  "hatali_akislar": {
-  "GDELT": "HTTP Error 429: Too Many Requests"
+  "France 24": "HTTP Error 403: Forbidden",
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 315,
+ "iki_kaynakli": 312,
  "kumeler": [
   {
    "baslik": "Nvidia says it may owe large fines related to Taiwan deliveries",
@@ -164,12 +168,6 @@
      "zaman": "2026-12-09T17:30+00:00"
     },
     {
-     "kaynak": "AP News",
-     "baslik": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTVJSNS1iR3JQMVBSa2M0M3Bqd0l3U2wzU3dWVzRIQ3hnMFRJdks3WHA0MFIwMVRzUkZCVTIwcjR6ekxBWVMwakNVZGUybXNRU3FQRGE5SDNRbVNYVG5ULWJiYjh0dVcxR0d5dWZZc29saW5lb2pjWGVHWlZpdllBY24wWG4yWnlkM0xCd3FNVERiV3V5MXhYMG1QcHY?oc=5",
-     "zaman": "2026-12-09T17:30+00:00"
-    },
-    {
      "kaynak": "Euronews",
      "baslik": "Princess Diana’s iconic ‘revenge dress’ sells for nearly €6.5 million",
      "link": "https://www.euronews.com/2026/12/09/princess-dianas-iconic-revenge-dress-sells-for-nearly-65-million",
@@ -305,6 +303,90 @@
      "baslik": "Colombian president says his helicopter was targeted in fatal drone attack",
      "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-10T09:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "AP News",
+    "CNBC Top",
+    "CNBC World",
+    "dailyadvance.com"
+   ],
+   "ilk": "2026-12-09T22:01+00:00",
+   "son": "2026-12-10T09:30+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Rubio calls Zelenskyy ‘ungrateful’ and offers a grim view of talks on the Russia-Ukraine war",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeDR0dVJneVYyQkJYMEVDQ25paURwM2l5Vm5RZlpqcmVxeTBwRWkyWk5CcmRiLTltb29ZVk9JZE1WazFzNEVsWm0xYkVEamwtVk8yTER2aUtKczJoZFRGVjFLNjNOWEtTVlREakhkOGktNGRlZnUtWm0yMkJ0bDM4Q0VqWGlSMUhSS05zcUdzc2pMLUVwT1pSU05vMkx6MVB5ZXdLdzdwV1VQbUVT?oc=5",
+     "zaman": "2026-12-09T22:01+00:00"
+    },
+    {
+     "kaynak": "dailyadvance.com",
+     "baslik": "Rubio calls Zelenskyy  ungrateful  and offers a grim view of talks on the Russia - Ukraine war",
+     "link": "http://www.dailyadvance.com/news/national/rubio-calls-zelenskyy-ungrateful-and-offers-a-grim-view-of-talks-on-the-russia-ukraine/article_b28a5fd9-162c-539d-baf8-6d2002f93edf.html",
+     "zaman": "2026-12-09T23:45+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
+     "link": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
+     "zaman": "2026-12-10T09:30+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
+     "link": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
+     "zaman": "2026-12-10T09:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Plan 'is working': Australia marks one year of under-16 social media ban",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Anadolu (EN)",
+    "BBC World",
+    "Reuters"
+   ],
+   "ilk": "2026-12-09T23:15+00:00",
+   "son": "2026-12-10T09:30+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "One year on, has Australia’s social media ban for under-16s worked?",
+     "link": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss",
+     "zaman": "2026-12-09T23:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Australia marks first year of world-first teen social media ban with mixed results",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNmdjcUF2QzkxOFJIWTdva3BGQno1UXhCXzBycWN0bXNvOEU2bFYtYklQWkZNdk5pc2R6Smg3djdFYlRsRXVmWHhPVmQ2OUxweWZXS19Xd2dMWHZ4R3VXQkpmaERzb25aZDlvemdYZFpVaEpWXzlHc0JycHg1NFZZT2g1REt4Z016ekx2Nm1Fak01SEplSkxUbzVhcy1JczdUZnZEQzVyZzRweVJIcnZaWll2bWxhZk5WYjU0TVBxLXpQc1pFLTJxdWowOVM?oc=5",
+     "zaman": "2026-12-10T05:01+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Has Australia's under-16s social media ban worked, one year on?",
+     "link": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-10T06:01+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Plan 'is working': Australia marks one year of under-16 social media ban",
+     "link": "https://www.aa.com.tr/en/asia-pacific/plan-is-working-australia-marks-one-year-of-under-16-social-media-ban/4154169",
+     "zaman": "2026-12-10T09:30+00:00"
     }
    ]
   },
@@ -824,41 +906,6 @@
      "kaynak": "BBC World",
      "baslik": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-10T06:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Has Australia's under-16s social media ban worked, one year on?",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Al Jazeera",
-    "BBC World",
-    "Reuters"
-   ],
-   "ilk": "2026-12-09T23:15+00:00",
-   "son": "2026-12-10T06:01+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "One year on, has Australia’s social media ban for under-16s worked?",
-     "link": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss",
-     "zaman": "2026-12-09T23:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Australia marks first year of world-first teen social media ban with mixed results",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNmdjcUF2QzkxOFJIWTdva3BGQno1UXhCXzBycWN0bXNvOEU2bFYtYklQWkZNdk5pc2R6Smg3djdFYlRsRXVmWHhPVmQ2OUxweWZXS19Xd2dMWHZ4R3VXQkpmaERzb25aZDlvemdYZFpVaEpWXzlHc0JycHg1NFZZT2g1REt4Z016ekx2Nm1Fak01SEplSkxUbzVhcy1JczdUZnZEQzVyZzRweVJIcnZaWll2bWxhZk5WYjU0TVBxLXpQc1pFLTJxdWowOVM?oc=5",
-     "zaman": "2026-12-10T05:01+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Has Australia's under-16s social media ban worked, one year on?",
-     "link": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-10T06:01+00:00"
     }
    ]
@@ -1697,6 +1744,84 @@
    ]
   },
   {
+   "baslik": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "BBC World",
+    "France 24"
+   ],
+   "ilk": "2026-12-09T18:45+00:00",
+   "son": "2026-12-10T09:30+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+     "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-09T18:45+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Princess Diana's iconic 'revenge dress' sells for record $5.8M at auction",
+     "link": "https://www.aa.com.tr/en/world/princess-dianas-iconic-revenge-dress-sells-for-record-58m-at-auction/4153647",
+     "zaman": "2026-12-09T20:01+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "Diana's 'revenge dress' sells for record $5.8 mn at New York auction",
+     "link": "https://www.france24.com/en/video/20261209-diana-s-revenge-dress-sells-for-record-5-8-mn-at-new-york-auction",
+     "zaman": "2026-12-10T01:30+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+     "link": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-10T09:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "EU agrees to fast-track movement of troops, equipment across bloc",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Euronews",
+    "Reuters"
+   ],
+   "ilk": "2026-12-10T04:01+00:00",
+   "son": "2026-12-10T09:30+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "EU agrees deal to speed movement of troops and military equipment across bloc",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWVdWckRCbUlSUjBkLVd3X1RiNTZZNWI3UmJwM2wtdWZXdWE4WTRSV3pyMGFzRHVVV1NQVG5SUnNmRGhIUkd5NHFLWVE1OTNZSV9lVE9NS1JzV3Fwd1VrMm1qVHZLakJ6dEo0dkdYTjdjYjRPNmh3WVU0RVRiSkZ6dWJDdG9XaTJlWXZkeWxrVllYdldiX2NWY25TWGQ1MUJLNWZHbnEzNWlZM1RHTnJXRkhLSk9UOUhBci1qdzB2dEQtalNIUDRYVkVB?oc=5",
+     "zaman": "2026-12-10T04:01+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "EU agrees military mobility deal to speed up troop movement",
+     "link": "https://www.euronews.com/2026/12/10/eu-agrees-military-mobility-deal-to-speed-up-troop-movement",
+     "zaman": "2026-12-10T07:30+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "New EU military mobility deal to speed up troop movement",
+     "link": "https://www.euronews.com/2026/12/10/eu-agrees-military-mobility-deal-to-speed-up-troop-movement",
+     "zaman": "2026-12-10T07:45+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "EU agrees to fast-track movement of troops, equipment across bloc",
+     "link": "https://www.aa.com.tr/en/europe/eu-agrees-to-fast-track-movement-of-troops-equipment-across-bloc/4154183",
+     "zaman": "2026-12-10T09:30+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "UK police say no action will be taken against four men arrested near RAF Fairford",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1726,39 +1851,6 @@
      "baslik": "UK police say no action will be taken against four men arrested near RAF Fairford",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMHVpSmJVaEQ5bHRJdVZVS2JiSWd6QloyWUsxNjFGaTUyZ2V4eDVWY1NEQ0pidjV3SjZQOUdSNGZqbm96eDE3dEF0R2o4MEx0LWZPcVk2LVljcGxRdGhmeGJ5VHdOQWlYV01rQXJ3eE1zT1hqNXZhMHctUERaYlI4MzdFeXNIY29RRzRGbFBSWktVS1lTRm9vN2V5UmhDNEdvZEFCdndnVkNCeHRNMHlZU2tJVDQ1RUI5VHYtVGR1Nk9Zck9Pa1NESg?oc=5",
      "zaman": "2026-12-10T09:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Mega Millions ticket sold in Illinois wins massive $781 million jackpot",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Fox Business",
-    "USA Today",
-    "WGN-TV"
-   ],
-   "ilk": "2026-12-09T17:30+00:00",
-   "son": "2026-12-10T09:01+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "USA Today",
-     "baslik": "Lucky winner takes $781 million Mega Millions jackpot",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY25GQ3N5VWFQTVVZeFVsWjRVUW96YTVWOUROVVhoNlB1a0FLMzhRTWtKc1BNNzl2bXpUczRnMXh2bTZyWWxCbGFZaGh4YkMtYXpUT0M1T1UxenR3RUVsTVAwazRaS0FIOENNU2RvU0NjMlpmVFlhX1ZVNHp6UVZPTWNPc2o4M216cEZJOW5hNnlHdGF2aEZVOWQ5NFFLQnRuVDlDLWdaZUpEZw?oc=5",
-     "zaman": "2026-12-09T17:30+00:00"
-    },
-    {
-     "kaynak": "Fox Business",
-     "baslik": "Lucky Illinois lottery player lands massive $783 million Mega Millions jackpot",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONzYyZmRJLUo4VnFXVkRIMk1Jc3p3eDNyYW9BX2NOZHFOWEVxNTByV0cwbUI0aTFzT3VnZFByUmxpdWowWjFFNklQYzhiOW9sQWFicGZhZHpZY3p1QWhrcXQxOUJPTzhQUm9zSktfVDNDS3BhX0xHYk1DUndQOGlGT3dGNUlscjI4N2pISV9oVGloVVVuamhFZVdlWGlHRGxjU3YtUXkzQkotekdTNldnX2ZqUGptUdIBuwFBVV95cUxOaE16V1dRTkVtLXUwRXd3UjR1QzJfMVRzY3V1bHBTTzZuSzFlN0tjZ29yNnF5Ti1LQUkyRjBaVHQxdHlpbU1tTnMtVmt6dFhfN2p5a3VXNk9vbUtXbkhJQkMxdDhadUt2WmxyM2tIZ1Zxb3BZa01kUTB2WE9UWENSNUR5Z3JBeUxYRGQtbWNla3lFdTVHUk9fbmNJd21XS1VoeG1CdzUtZkNJOGRrcGNqeWdFS0xHcm12ZDNF?oc=5",
-     "zaman": "2026-12-10T02:45+00:00"
-    },
-    {
-     "kaynak": "WGN-TV",
-     "baslik": "Mega Millions ticket sold in Illinois wins massive $781 million jackpot",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaXR4ZXNFcXZ4bzc1VDhFWkxvQUNVLU9uaklYNy0xbDdNX0s1b1JtMWxoblprYlMxVFJfLWh4eXF3elN0VWpqMEtjNUYzTERKNVl6dzYtNlM5X012WUZ2c0lScDJXMXNKcnhnSzNpVjdBemwxSkxlWE5TdFQ2amZpZjVhNlU2Z1A0VEJIWnRtZnNaQWFDb1FBLWJn0gGfAUFVX3lxTFBMNzl5c1poVWNvNzA4bFBDV2NhZDNGZExqVmpSNHJZOHhWSDM4cGxpLUV6dTlQQVNoeVNVLVRGX1FkVEg1ckdnVUtnYW5xc1RaRVNBQnVyYlpzUkREc1lSaXFHTlFCOG5nY2FkMGtQMHRyYjNzckFhSGNmbkk3WVNsWERYV0lLX2NuTGU5a0pDR0Q3bENOTlFxbnlVWGVxaw?oc=5",
-     "zaman": "2026-12-10T09:01+00:00"
     }
    ]
   },
@@ -2033,35 +2125,30 @@
    ]
   },
   {
-   "baslik": "Missouri Files Antitrust Suit Against Top Fertilizer Makers",
-   "kaynak_sayisi": 3,
+   "baslik": "Putin’s annual year-end press conference begins in Moscow",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com",
-    "Reuters"
+    "Anadolu (EN)",
+    "DW"
    ],
-   "ilk": "2026-12-09T20:45+00:00",
-   "son": "2026-12-10T03:15+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "ilk": "2026-12-10T09:25+00:00",
+   "son": "2026-12-10T09:30+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "Reuters",
-     "baslik": "Top fertilizer makers face antitrust allegations from Missouri",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmdReEt0MjBfcy0zbk5xQ0lpLTZiR18wN2F3dzJTUkltZWMyS29uNGFKUEdjNkRwTVp4SmNVb01McVRacDhTTzJCZXd0WmZPLVQwZkpEcDBMaHVLcndiWk5TSVdlaGl4d19MeW9RajhwWFVmZEJzNXlybGtYY1YyakFwUlZvLUoxdkl6UXpZc0t0cVdQa0Fod0NPcDFoQjdiRXFrQ3ZzTFFOUXpZUnkw?oc=5",
-     "zaman": "2026-12-09T20:45+00:00"
+     "kaynak": "DW",
+     "baslik": "Russia's Putin responds to questions in annual press conference",
+     "link": "https://www.dw.com/en/russia-s-putin-responds-to-questions-in-annual-press-conference/a-80187081?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-10T09:25+00:00"
     },
     {
-     "kaynak": "Bloomberg",
-     "baslik": "Missouri Files Antitrust Suit Against Top Fertilizer Makers",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWG9aaDE2d3hHTkhmSTZ6YzVoUzVsdUVKWkVLRU9pdGd0VWhRNU9UTW4tclRnU3NMa05iV2FzUDFONzRMQk9hQ01ZMXhwTVc2YS05cXlBWDRXT1B6TmVfWkJfOUNhX0drc3M3ajY4MWlRVlo1clA4ekl1TTNtdnpuMmdiaHB2VVBHX0E3cWwyLVpKR3BNRXhZN2tsUjVlOHN4Tkt1aXBzZUZwQ01adlVNY3ZDamlOd0paaDJwY2hHUQ?oc=5",
-     "zaman": "2026-12-09T21:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Missouri Files Antitrust Suit Against Top Fertilizer Makers",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWG9aaDE2d3hHTkhmSTZ6YzVoUzVsdUVKWkVLRU9pdGd0VWhRNU9UTW4tclRnU3NMa05iV2FzUDFONzRMQk9hQ01ZMXhwTVc2YS05cXlBWDRXT1B6TmVfWkJfOUNhX0drc3M3ajY4MWlRVlo1clA4ekl1TTNtdnpuMmdiaHB2VVBHX0E3cWwyLVpKR3BNRXhZN2tsUjVlOHN4Tkt1aXBzZUZwQ01adlVNY3ZDamlOd0paaDJwY2hHUQ?oc=5",
-     "zaman": "2026-12-10T03:15+00:00"
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Putin’s annual year-end press conference begins in Moscow",
+     "link": "https://www.aa.com.tr/en/eurasia/putin-s-annual-year-end-press-conference-begins-in-moscow/4154184",
+     "zaman": "2026-12-10T09:30+00:00"
     }
    ]
   },
@@ -3215,58 +3302,34 @@
    ]
   },
   {
-   "baslik": "What Chip Prices Are Signaling About the Memory Supercycle and AI Trade",
-   "kaynak_sayisi": 2,
+   "baslik": "Missouri Files Antitrust Suit Against Top Fertilizer Makers",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
     "Bloomberg",
-    "Bloomberg.com"
+    "Bloomberg.com",
+    "Reuters"
    ],
-   "ilk": "2026-12-09T22:45+00:00",
+   "ilk": "2026-12-09T20:45+00:00",
    "son": "2026-12-10T03:15+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
+   "hikaye": [],
+   "puan": 6,
    "linkler": [
     {
+     "kaynak": "Reuters",
+     "baslik": "Top fertilizer makers face antitrust allegations from Missouri",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmdReEt0MjBfcy0zbk5xQ0lpLTZiR18wN2F3dzJTUkltZWMyS29uNGFKUEdjNkRwTVp4SmNVb01McVRacDhTTzJCZXd0WmZPLVQwZkpEcDBMaHVLcndiWk5TSVdlaGl4d19MeW9RajhwWFVmZEJzNXlybGtYY1YyakFwUlZvLUoxdkl6UXpZc0t0cVdQa0Fod0NPcDFoQjdiRXFrQ3ZzTFFOUXpZUnkw?oc=5",
+     "zaman": "2026-12-09T20:45+00:00"
+    },
+    {
      "kaynak": "Bloomberg",
-     "baslik": "What Chip Prices Are Signaling About the Memory Supercycle and AI Trade",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdm1BODBNenkwblJ5Q19DUS1xMGpESGRCZUo5TXVZVzVZNmFOUjZ2S09EU1lkVTQ2WHJncmNNRXV3TG82N2tsckhGaUpUa3dyTkJweWpTVE1GT1BCWXNpbVY5Wjk3ZzliTHl0Mmh2UTVPeVloeDd0ZHJDWVNidXZQQW1rWm9vQlVCdTB4dlBhb05jVk9oQ3loMTREWmhBZzF6UW8tT0RmdHkxTVNRdF9xSVFxRXpYRW5pRzZOOElzUmpBckk?oc=5",
-     "zaman": "2026-12-09T22:45+00:00"
+     "baslik": "Missouri Files Antitrust Suit Against Top Fertilizer Makers",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWG9aaDE2d3hHTkhmSTZ6YzVoUzVsdUVKWkVLRU9pdGd0VWhRNU9UTW4tclRnU3NMa05iV2FzUDFONzRMQk9hQ01ZMXhwTVc2YS05cXlBWDRXT1B6TmVfWkJfOUNhX0drc3M3ajY4MWlRVlo1clA4ekl1TTNtdnpuMmdiaHB2VVBHX0E3cWwyLVpKR3BNRXhZN2tsUjVlOHN4Tkt1aXBzZUZwQ01adlVNY3ZDamlOd0paaDJwY2hHUQ?oc=5",
+     "zaman": "2026-12-09T21:01+00:00"
     },
     {
      "kaynak": "Bloomberg.com",
-     "baslik": "What Chip Prices Are Signaling About the Memory Supercycle and AI Trade",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdm1BODBNenkwblJ5Q19DUS1xMGpESGRCZUo5TXVZVzVZNmFOUjZ2S09EU1lkVTQ2WHJncmNNRXV3TG82N2tsckhGaUpUa3dyTkJweWpTVE1GT1BCWXNpbVY5Wjk3ZzliTHl0Mmh2UTVPeVloeDd0ZHJDWVNidXZQQW1rWm9vQlVCdTB4dlBhb05jVk9oQ3loMTREWmhBZzF6UW8tT0RmdHkxTVNRdF9xSVFxRXpYRW5pRzZOOElzUmpBckk?oc=5",
-     "zaman": "2026-12-10T03:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Golds Holds Gain as Traders Assess Fed Signals on Rate Hikes",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-10T00:01+00:00",
-   "son": "2026-12-10T03:15+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Golds Holds Gain as Traders Assess Fed Signals on Rate Hikes",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWXdONVdHb1JiaFhoc2FORllYVGFmRmpaVTd6YXBqbkVHY19wY3hNQ3NQWS1nb3R0VERkN29TNkJMa0dJcXVUV0lWYXpHMEFfLXdxTlJhWFIyamlldjNVSmFLenhhODJRNkp5OExJREh6QTN4cEVRUHVTVHZ1TVRHb0QwTXc1R3k5c3plSFhYSVdWcmhNaUhTS0daczhKRjdkckZuVVduanRWZDZ0ZVQ3MA?oc=5",
-     "zaman": "2026-12-10T00:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Golds Holds Gain as Traders Assess Fed Signals on Rate Hikes",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWXdONVdHb1JiaFhoc2FORllYVGFmRmpaVTd6YXBqbkVHY19wY3hNQ3NQWS1nb3R0VERkN29TNkJMa0dJcXVUV0lWYXpHMEFfLXdxTlJhWFIyamlldjNVSmFLenhhODJRNkp5OExJREh6QTN4cEVRUHVTVHZ1TVRHb0QwTXc1R3k5c3plSFhYSVdWcmhNaUhTS0daczhKRjdkckZuVVduanRWZDZ0ZVQ3MA?oc=5",
+     "baslik": "Missouri Files Antitrust Suit Against Top Fertilizer Makers",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWG9aaDE2d3hHTkhmSTZ6YzVoUzVsdUVKWkVLRU9pdGd0VWhRNU9UTW4tclRnU3NMa05iV2FzUDFONzRMQk9hQ01ZMXhwTVc2YS05cXlBWDRXT1B6TmVfWkJfOUNhX0drc3M3ajY4MWlRVlo1clA4ekl1TTNtdnpuMmdiaHB2VVBHX0E3cWwyLVpKR3BNRXhZN2tsUjVlOHN4Tkt1aXBzZUZwQ01adlVNY3ZDamlOd0paaDJwY2hHUQ?oc=5",
      "zaman": "2026-12-10T03:15+00:00"
     }
    ]
@@ -3307,39 +3370,6 @@
      "baslik": "JBS, National Beef Targeted by USDA in New Meatpacker Probe",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMHpNaHhlZ3BPRk5ZUWR2d2g3RG9uWVVyUzgwME1aMGt5dlVmOGVabGNXMWRJQmt0VTM0bUVwMm9oNUhLbW1Vd2Y5M2pTN2tac0ttbC16UzdBV0dqWV9QR08wNVB1YTMtZ09lTUR1SEdrQXYyaFRkcUFrZzM5S19uZWIzdXZ3YWdnWThpTExWck1tenpNdTJaTXNiZV82Q3ctTDlYQVJ3NmRjU0taOXc?oc=5",
      "zaman": "2026-12-10T02:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Diana's 'revenge dress' sells for record $5.8 mn at New York auction",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "BBC World",
-    "France 24"
-   ],
-   "ilk": "2026-12-09T18:45+00:00",
-   "son": "2026-12-10T01:30+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-     "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-09T18:45+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Princess Diana's iconic 'revenge dress' sells for record $5.8M at auction",
-     "link": "https://www.aa.com.tr/en/world/princess-dianas-iconic-revenge-dress-sells-for-record-58m-at-auction/4153647",
-     "zaman": "2026-12-09T20:01+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "Diana's 'revenge dress' sells for record $5.8 mn at New York auction",
-     "link": "https://www.france24.com/en/video/20261209-diana-s-revenge-dress-sells-for-record-5-8-mn-at-new-york-auction",
-     "zaman": "2026-12-10T01:30+00:00"
     }
    ]
   },
@@ -3649,6 +3679,63 @@
      "baslik": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdGlJdUxjelNETVZTamREZ3VtbWdiVjExZkQzWlBnNnVnNDZlM1ZkOVltNGNlMEVxc0pWa1NtUWpMLTBDYzV2MzhJeUhHSzFFaXl6NmY0Z2puU2ExTHZDdW5MbkNPZXoxSUNBcDB1ZnJabHctM3NZcERDZWFXWDFxQ0ZDSFdEUGhua3NMNnlEdWIyRkp2UGxnNnVJS2U5TVRzcThLZEFaWjIxcFVwQmphQtIBtgFBVV95cUxPRmVIQzVNdTJmVlVUUU9sS29zY0o0WnkyREV1V05WTVpmRXdJVTZMTlhOTDd2T0FvLVQyakxYUUVBMFZJZV9GcUNkZ3hZcExMcjQxUXRKSHdYdTdJNzhDWE0zOFZpV3ZvazhjVmY4Mjc5LXZVWnBWWjVmbzk2RlFfTFp5NWk4Zmc5LUxIZ3dTel93X3JnbndMZDJ2Wk02WFpkNTRfQ191QW5FMlVWNWRKUE4yZy0yUQ?oc=5",
      "zaman": "2026-12-09T18:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "What Chip Prices Are Signaling About the Memory Supercycle and AI Trade",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-09T22:45+00:00",
+   "son": "2026-12-10T03:15+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "What Chip Prices Are Signaling About the Memory Supercycle and AI Trade",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdm1BODBNenkwblJ5Q19DUS1xMGpESGRCZUo5TXVZVzVZNmFOUjZ2S09EU1lkVTQ2WHJncmNNRXV3TG82N2tsckhGaUpUa3dyTkJweWpTVE1GT1BCWXNpbVY5Wjk3ZzliTHl0Mmh2UTVPeVloeDd0ZHJDWVNidXZQQW1rWm9vQlVCdTB4dlBhb05jVk9oQ3loMTREWmhBZzF6UW8tT0RmdHkxTVNRdF9xSVFxRXpYRW5pRzZOOElzUmpBckk?oc=5",
+     "zaman": "2026-12-09T22:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "What Chip Prices Are Signaling About the Memory Supercycle and AI Trade",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdm1BODBNenkwblJ5Q19DUS1xMGpESGRCZUo5TXVZVzVZNmFOUjZ2S09EU1lkVTQ2WHJncmNNRXV3TG82N2tsckhGaUpUa3dyTkJweWpTVE1GT1BCWXNpbVY5Wjk3ZzliTHl0Mmh2UTVPeVloeDd0ZHJDWVNidXZQQW1rWm9vQlVCdTB4dlBhb05jVk9oQ3loMTREWmhBZzF6UW8tT0RmdHkxTVNRdF9xSVFxRXpYRW5pRzZOOElzUmpBckk?oc=5",
+     "zaman": "2026-12-10T03:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Golds Holds Gain as Traders Assess Fed Signals on Rate Hikes",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-10T00:01+00:00",
+   "son": "2026-12-10T03:15+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Golds Holds Gain as Traders Assess Fed Signals on Rate Hikes",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWXdONVdHb1JiaFhoc2FORllYVGFmRmpaVTd6YXBqbkVHY19wY3hNQ3NQWS1nb3R0VERkN29TNkJMa0dJcXVUV0lWYXpHMEFfLXdxTlJhWFIyamlldjNVSmFLenhhODJRNkp5OExJREh6QTN4cEVRUHVTVHZ1TVRHb0QwTXc1R3k5c3plSFhYSVdWcmhNaUhTS0daczhKRjdkckZuVVduanRWZDZ0ZVQ3MA?oc=5",
+     "zaman": "2026-12-10T00:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Golds Holds Gain as Traders Assess Fed Signals on Rate Hikes",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWXdONVdHb1JiaFhoc2FORllYVGFmRmpaVTd6YXBqbkVHY19wY3hNQ3NQWS1nb3R0VERkN29TNkJMa0dJcXVUV0lWYXpHMEFfLXdxTlJhWFIyamlldjNVSmFLenhhODJRNkp5OExJREh6QTN4cEVRUHVTVHZ1TVRHb0QwTXc1R3k5c3plSFhYSVdWcmhNaUhTS0daczhKRjdkckZuVVduanRWZDZ0ZVQ3MA?oc=5",
+     "zaman": "2026-12-10T03:15+00:00"
     }
    ]
   },
@@ -4387,34 +4474,6 @@
    ]
   },
   {
-   "baslik": "Fed raises rates, sees potential for more 2027 hikes than expected",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "Reuters"
-   ],
-   "ilk": "2026-12-09T17:30+00:00",
-   "son": "2026-12-10T00:15+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Fed Expected to Raise Rates, Signal 2027 Hikes",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNjVLQnVhaFdhVDBHVTRHOHAtZDRXNU5QNHFyY2ZJUm5sc3E2bGN3RmpTYXAtYTVlSGNVQlVneXh1UVBBYjdzcFpZam9IdVpHUDgtY044Q1pBak1DajdTU0xkcXN2UXd3bElHVVVQd0NJT1dDOFNkZDdGZVczOFRUZGtEbFA2eEtsemd6QVpJQ0ZjTzJpa0htZmpMTjRmSVpYN1E?oc=5",
-     "zaman": "2026-12-09T17:30+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Fed raises rates, sees potential for more 2027 hikes than expected",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rQUlYZGh3M2I1cW9wMkJOTDRFcW0zNW42eFRtUmlPTEUzTmhkN0VtS2RjQ0hpM1JueDFwUG1xa3hkMTF5bS1wZGZoWWVXX2UzVjFZeVBscFk3OWdzS2hJanhubHB1Mk0?oc=5",
-     "zaman": "2026-12-10T00:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Watch Copper Could Rebound After AI Selloff: Gower",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4472,6 +4531,46 @@
      "kaynak": "NBC News",
      "baslik": "Existing home sales tumbled to lowest level since 2010 in November",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ1dZMkNhUG1fSVQxenZyMElqUlhlX0FwRE1aSzV3WlhBSmVGRGlXd1hFWmc1anN0SlhnN2RWTUdMSWp6NjZfZzg3c1YwcHRQNElDMC0zSlRkdERGNDg2TTg3U0xpZmZMX3VPY3ZQWENIZ0VCa3ptd005RV9NZVNHS3Z2WU5lWVlHZ3RKVGwtVy05MktBbkt3ZnBDWXJSZw?oc=5",
+     "zaman": "2026-12-10T00:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Fed raises rates, sees potential for more 2027 hikes than expected",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Reuters"
+   ],
+   "ilk": "2026-12-09T22:45+00:00",
+   "son": "2026-12-10T00:15+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch Fed Raises Interest Rates, Signals More Hikes on the Way",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVWVwSFNrLUlLY3JGM1hvdE1ZMEtyZEJYSzd4SjBPRnNXVmRGckFpMkFTcFk1bHphTEVUNzlSUUpPT1poa255T0plRVZvQUUwSXl5SlBDTTJGemtJRFhQQ0dyMlNFZjVtd3RfZUF0SVJnWTJYR1JhSko4aVhiZWxQV1l2RFNDSTdxeS1LNnJTTlBNYnJfQ0dGdVBod29BNmJBRW4wMnFvRklqUklJd1Nv?oc=5",
+     "zaman": "2026-12-09T22:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch Fed Raises Rates as Warsh Signals More Hikes in 2027",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WM2dZVkxadXhNQ2dfRUdiOU5LUmVudmNwUDh4TW14eHA3ZUxadHFLbU9vM045M0NrVlllSk1nc3pIMFJhSnMxeTc0bG82VU1Ec2V0bGQ3ekVnLXVWYm12eUZiencyOExOUjV6TU5FQ3Fua3Nwb3BZMWtNYi1qSVE?oc=5",
+     "zaman": "2026-12-09T23:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch Fed Raises Interest Rates and Signals More To Come",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZW9DU2FVOU9lQkR5UWF0VXE4bzBpVU55bHktbEVlZ3Z3bEMzYXpQWEFOX0VfMVIxcEdtRHBnVTRtMWw2andtVkNGbEk1alRWUV9FQjZLeVJiWTJncVVBNnB4N0RaaFBDVDE1aTg2SGdXQ290SWVDNTV1QXp5OURTOTlwQk1tNkZSeTZOeDJQT0tEVktSZzJjRjBHWjdPMUUxb0ZFWG1R?oc=5",
+     "zaman": "2026-12-10T00:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Fed raises rates, sees potential for more 2027 hikes than expected",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rQUlYZGh3M2I1cW9wMkJOTDRFcW0zNW42eFRtUmlPTEUzTmhkN0VtS2RjQ0hpM1JueDFwUG1xa3hkMTF5bS1wZGZoWWVXX2UzVjFZeVBscFk3OWdzS2hJanhubHB1Mk0?oc=5",
      "zaman": "2026-12-10T00:15+00:00"
     }
    ]
@@ -4702,34 +4801,6 @@
      "kaynak": "kesq.com",
      "baslik": "Iran imposes public - sector shutdown amid gas shortages as US ramps up economic pressure",
      "link": "https://kesq.com/news/national-world/cnn-world/2026/12/09/iran-imposes-public-sector-shutdown-amid-gas-shortages-as-us-ramps-up-economic-pressure/",
-     "zaman": "2026-12-09T23:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Rubio calls Zelenskyy  ungrateful  and offers a grim view of talks on the Russia - Ukraine war",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "dailyadvance.com"
-   ],
-   "ilk": "2026-12-09T22:01+00:00",
-   "son": "2026-12-09T23:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Rubio calls Zelenskyy ‘ungrateful’ and offers a grim view of talks on the Russia-Ukraine war",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeDR0dVJneVYyQkJYMEVDQ25paURwM2l5Vm5RZlpqcmVxeTBwRWkyWk5CcmRiLTltb29ZVk9JZE1WazFzNEVsWm0xYkVEamwtVk8yTER2aUtKczJoZFRGVjFLNjNOWEtTVlREakhkOGktNGRlZnUtWm0yMkJ0bDM4Q0VqWGlSMUhSS05zcUdzc2pMLUVwT1pSU05vMkx6MVB5ZXdLdzdwV1VQbUVT?oc=5",
-     "zaman": "2026-12-09T22:01+00:00"
-    },
-    {
-     "kaynak": "dailyadvance.com",
-     "baslik": "Rubio calls Zelenskyy  ungrateful  and offers a grim view of talks on the Russia - Ukraine war",
-     "link": "http://www.dailyadvance.com/news/national/rubio-calls-zelenskyy-ungrateful-and-offers-a-grim-view-of-talks-on-the-russia-ukraine/article_b28a5fd9-162c-539d-baf8-6d2002f93edf.html",
      "zaman": "2026-12-09T23:45+00:00"
     }
    ]
@@ -5867,34 +5938,6 @@
    ]
   },
   {
-   "baslik": "UK summons Iranian ambassador after dual national charged with spying on Foreign Office staff",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Guardian World",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-09T17:19+00:00",
-   "son": "2026-12-09T18:45+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Iranian ambassador summoned by foreign secretary after man charged with spying on UK staff",
-     "link": "https://www.theguardian.com/uk-news/2026/dec/09/siavash-rastinifard-spying-uk-foreign-office-iran",
-     "zaman": "2026-12-09T17:19+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "UK summons Iranian ambassador after dual national charged with spying on Foreign Office staff",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN1JkTXYtTUpac2Iya1ZnU1BiMEdoelpyWExaMXdUdTFLRUdtWnZiMTJ3bDBRTXhrVktvdlRZQUs3dVRZdjhRb1pkcHZrT2I5SXROWTZKYm85c0FRYUFpTVllZm5sX0NDVFZ3MkVqcFptc0FpaEhzdWZfZ21VTTJzV1BLRDl2d2h2RWs2QVgtMUhWbTdDNjRxa0gyRlpLVTl3bXhlZ2stZ3d3Q1hVOGl2eHVfaDNLVzhwSUEySjRyWmh5WjctY04xbVlWSnA3RElFZTVhQTln?oc=5",
-     "zaman": "2026-12-09T18:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -6090,6 +6133,32 @@
      "baslik": "Chinese graduates are paying to secure office jobs - only to find it's not what they signed up for",
      "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-10T09:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Mega Millions ticket sold in Illinois wins massive $781 million jackpot",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Fox Business",
+    "WGN-TV"
+   ],
+   "ilk": "2026-12-10T02:45+00:00",
+   "son": "2026-12-10T09:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Fox Business",
+     "baslik": "Lucky Illinois lottery player lands massive $783 million Mega Millions jackpot",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONzYyZmRJLUo4VnFXVkRIMk1Jc3p3eDNyYW9BX2NOZHFOWEVxNTByV0cwbUI0aTFzT3VnZFByUmxpdWowWjFFNklQYzhiOW9sQWFicGZhZHpZY3p1QWhrcXQxOUJPTzhQUm9zSktfVDNDS3BhX0xHYk1DUndQOGlGT3dGNUlscjI4N2pISV9oVGloVVVuamhFZVdlWGlHRGxjU3YtUXkzQkotekdTNldnX2ZqUGptUdIBuwFBVV95cUxOaE16V1dRTkVtLXUwRXd3UjR1QzJfMVRzY3V1bHBTTzZuSzFlN0tjZ29yNnF5Ti1LQUkyRjBaVHQxdHlpbU1tTnMtVmt6dFhfN2p5a3VXNk9vbUtXbkhJQkMxdDhadUt2WmxyM2tIZ1Zxb3BZa01kUTB2WE9UWENSNUR5Z3JBeUxYRGQtbWNla3lFdTVHUk9fbmNJd21XS1VoeG1CdzUtZkNJOGRrcGNqeWdFS0xHcm12ZDNF?oc=5",
+     "zaman": "2026-12-10T02:45+00:00"
+    },
+    {
+     "kaynak": "WGN-TV",
+     "baslik": "Mega Millions ticket sold in Illinois wins massive $781 million jackpot",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaXR4ZXNFcXZ4bzc1VDhFWkxvQUNVLU9uaklYNy0xbDdNX0s1b1JtMWxoblprYlMxVFJfLWh4eXF3elN0VWpqMEtjNUYzTERKNVl6dzYtNlM5X012WUZ2c0lScDJXMXNKcnhnSzNpVjdBemwxSkxlWE5TdFQ2amZpZjVhNlU2Z1A0VEJIWnRtZnNaQWFDb1FBLWJn0gGfAUFVX3lxTFBMNzl5c1poVWNvNzA4bFBDV2NhZDNGZExqVmpSNHJZOHhWSDM4cGxpLUV6dTlQQVNoeVNVLVRGX1FkVEg1ckdnVUtnYW5xc1RaRVNBQnVyYlpzUkREc1lSaXFHTlFCOG5nY2FkMGtQMHRyYjNzckFhSGNmbkk3WVNsWERYV0lLX2NuTGU5a0pDR0Q3bENOTlFxbnlVWGVxaw?oc=5",
+     "zaman": "2026-12-10T09:01+00:00"
     }
    ]
   },
@@ -6306,18 +6375,36 @@
    "kaynak_sayisi": 2,
    "kaynaklar": [
     "Al Jazeera",
-    "Anadolu (EN)"
+    "The Times of Israel"
    ],
-   "ilk": "2026-12-09T17:30+00:00",
+   "ilk": "2026-12-09T18:15+00:00",
    "son": "2026-12-10T08:15+00:00",
    "hikaye": [],
    "puan": 5,
    "linkler": [
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Israeli Prime Minister-designate Eisenkot all set to take vote of confidence",
-     "link": "https://www.aa.com.tr/en/middle-east/israeli-prime-minister-designate-eisenkot-all-set-to-take-vote-of-confidence/4153506",
-     "zaman": "2026-12-09T17:30+00:00"
+     "kaynak": "The Times of Israel",
+     "baslik": "Pivotal Knesset vote on Eisenkot government set for 3:30 p.m. Thursday",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUElnSW9UeUN0b0ZKVnJVWWtYU3AtbGRwdjZVNFBPdDg0OE9TdDVmaXFBNEJYTHd4bDRUdlhaM3lMUlZEWXFJdVNkSTZianI1eXY0LVlHQnFwRVdNcnJ5c2Zyb0JNVWxkYW1saVpIdGJyUEQ0bG9ZVVl2T2JxZFh4VmlLZHNyRmFmODlGclBiT0d2QzJFclZ1TzA4VmFqbWp0VnBGVWdXZDhsY2x6RmpCMTR5bW95QlJoTzJPWnhB0gHDAUFVX3lxTE5vMkQ4VlFxUU9PQlVkTjczLV9PU19ibHRIRDU2QjVKanNlM3FjSGFtU0psWFdXUEFUZlVLcXpoMjdteDY5ZTZjS01lQm1wV2s2cmlTMG5yYnZueVUzMEw1UmZKdjFXc3RaNmplYU1SVVFLanVpRkI4c0pwVHdMMlBIQWdKY2s2V2lCQnpWY3hyckZTZzl3NmFOSkZ4cVdRMldBOEJYVjRDeUZPeFhVS3gwRHZMNVdKMVpzNXJLZTRSWjVncw?oc=5",
+     "zaman": "2026-12-09T18:15+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Pivotal Knesset vote on Eisenkot government set for 5:30 p.m. Thursday",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUElnSW9UeUN0b0ZKVnJVWWtYU3AtbGRwdjZVNFBPdDg0OE9TdDVmaXFBNEJYTHd4bDRUdlhaM3lMUlZEWXFJdVNkSTZianI1eXY0LVlHQnFwRVdNcnJ5c2Zyb0JNVWxkYW1saVpIdGJyUEQ0bG9ZVVl2T2JxZFh4VmlLZHNyRmFmODlGclBiT0d2QzJFclZ1TzA4VmFqbWp0VnBGVWdXZDhsY2x6RmpCMTR5bW95QlJoTzJPWnhB0gHDAUFVX3lxTE5vMkQ4VlFxUU9PQlVkTjczLV9PU19ibHRIRDU2QjVKanNlM3FjSGFtU0psWFdXUEFUZlVLcXpoMjdteDY5ZTZjS01lQm1wV2s2cmlTMG5yYnZueVUzMEw1UmZKdjFXc3RaNmplYU1SVVFLanVpRkI4c0pwVHdMMlBIQWdKY2s2V2lCQnpWY3hyckZTZzl3NmFOSkZ4cVdRMldBOEJYVjRDeUZPeFhVS3gwRHZMNVdKMVpzNXJLZTRSWjVncw?oc=5",
+     "zaman": "2026-12-09T21:15+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Knesset vote on formation of Eisenkot government set for tomorrow at 2 p.m.",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc0dwSXBXRHFSUF9UMHByaXBsRHZkVk9lZHdlc3BNVlRZUHB4bXdqUFRRRWhhVnZJUHdsRkQ2dDJYcXBkU2JvamtQRUJwNWdscFJNVzJhVkppVXJ6SGlXWHRRWmJ1NmFiUEtEY2xZaTNIQnAxbW50d3J3SlNKbTZaOG16QXFMcFRScnlKX19PQkxHU3kxb3N1UEZDNUc0ZmVtLXpLNHFvNWxYX2ozalNhYTd4UVU5clJhT1dHQQ?oc=5",
+     "zaman": "2026-12-09T21:45+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Knesset confidence vote on Eisenkot government moved to 5:30 p.m. on Thursday",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUmQxUS1xNndxSlpLTkhucWpvclBRaF9CNENYRm9VVXlvMVE3b1pYSHBpdWkyR2NaSVlaamgxVmZpb1FKRExUSF8xOHpacy1HWmVqQllaYkdGb1pqanVNbFRuLUdQempWWkhpVV9XcDJKZVk3OWNwSngwZEpMNm1aWENjMnlaSnJDWVROV09hRXRkdXNlVW1iSXQ5VjRxcnFHbVZmd3MwdlRBVk1UYmJOMWtqZ1VlMDRRMHhnQ1l3?oc=5",
+     "zaman": "2026-12-09T22:30+00:00"
     },
     {
      "kaynak": "Al Jazeera",
@@ -6454,50 +6541,6 @@
      "baslik": "Frasers Reinstates Guidance, Expects Record Profit This Year",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeG0yRzdjZHZ1aHVsNDBxbnhSTHB6VUtTSk5xdTZ5dzJ1OGRGTjRLSzdWUWY0Z21PdlB0Y2RzU2pmLWZlTHdCWXl4OFViVjF5Mk5uMlBMRkpuOTFFYlFEZGdyUW43X0RWUnF1SWtSQlNkb21zLXAwM1NqLUJMMTg5dXF5TVNYX2VZZE16OEIySlBWUHlhTXZmN2txX3l3a1NuRE1kMlpKaDFwbm1iQUFv?oc=5",
      "zaman": "2026-12-10T08:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "India, Canada Near Trade, Defense Pacts for Modi Visit",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-09T18:15+00:00",
-   "son": "2026-12-10T08:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "India, Canada Near Trade and Defense Pacts Ahead of Modi Visit",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNU5XeW1QNk1kVnhkajUwSTRRZV9EOURLMmdSMGJYZV9DNDdRcVVJWDNtd0oyTEZDQldLSjkwWXZIZV9yUU9sanN3WnpveGgzamI4XzVmWlVTTTJfRl9XQi1MWDJibHVTcVJIX2s1a2o2RVpLSEphYnhRTEhtVFJOUmlpSEtlUUNCWFJzUXpyZ1VsOEZoVF9YTVA5R01tWkFWQ2l0cTdZSUk0aHo0YmZxWUFwTTRWUS1IYVdnREtsMGxzWXdsazZV?oc=5",
-     "zaman": "2026-12-09T18:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "India, Canada Near Trade and Defense Pacts Ahead of Modi Visit",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNU5XeW1QNk1kVnhkajUwSTRRZV9EOURLMmdSMGJYZV9DNDdRcVVJWDNtd0oyTEZDQldLSjkwWXZIZV9yUU9sanN3WnpveGgzamI4XzVmWlVTTTJfRl9XQi1MWDJibHVTcVJIX2s1a2o2RVpLSEphYnhRTEhtVFJOUmlpSEtlUUNCWFJzUXpyZ1VsOEZoVF9YTVA5R01tWkFWQ2l0cTdZSUk0aHo0YmZxWUFwTTRWUS1IYVdnREtsMGxzWXdsazZV?oc=5",
-     "zaman": "2026-12-09T19:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "India, Canada Near Trade, Defense Pacts Ahead of Modi Visit",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNU5XeW1QNk1kVnhkajUwSTRRZV9EOURLMmdSMGJYZV9DNDdRcVVJWDNtd0oyTEZDQldLSjkwWXZIZV9yUU9sanN3WnpveGgzamI4XzVmWlVTTTJfRl9XQi1MWDJibHVTcVJIX2s1a2o2RVpLSEphYnhRTEhtVFJOUmlpSEtlUUNCWFJzUXpyZ1VsOEZoVF9YTVA5R01tWkFWQ2l0cTdZSUk0aHo0YmZxWUFwTTRWUS1IYVdnREtsMGxzWXdsazZV?oc=5",
-     "zaman": "2026-12-09T22:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "India, Canada Near Trade, Defense Pacts for Modi Visit",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNU5XeW1QNk1kVnhkajUwSTRRZV9EOURLMmdSMGJYZV9DNDdRcVVJWDNtd0oyTEZDQldLSjkwWXZIZV9yUU9sanN3WnpveGgzamI4XzVmWlVTTTJfRl9XQi1MWDJibHVTcVJIX2s1a2o2RVpLSEphYnhRTEhtVFJOUmlpSEtlUUNCWFJzUXpyZ1VsOEZoVF9YTVA5R01tWkFWQ2l0cTdZSUk0aHo0YmZxWUFwTTRWUS1IYVdnREtsMGxzWXdsazZV?oc=5",
-     "zaman": "2026-12-10T07:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "India, Canada Near Trade, Defense Pacts for Modi Visit",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNU5XeW1QNk1kVnhkajUwSTRRZV9EOURLMmdSMGJYZV9DNDdRcVVJWDNtd0oyTEZDQldLSjkwWXZIZV9yUU9sanN3WnpveGgzamI4XzVmWlVTTTJfRl9XQi1MWDJibHVTcVJIX2s1a2o2RVpLSEphYnhRTEhtVFJOUmlpSEtlUUNCWFJzUXpyZ1VsOEZoVF9YTVA5R01tWkFWQ2l0cTdZSUk0aHo0YmZxWUFwTTRWUS1IYVdnREtsMGxzWXdsazZV?oc=5",
-     "zaman": "2026-12-10T08:01+00:00"
     }
    ]
   }
