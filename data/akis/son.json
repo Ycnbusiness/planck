@@ -1,11 +1,13 @@
 {
- "guncelleme": "2026-12-10T10:45+00:00",
+ "guncelleme": "2026-12-10T11:01+00:00",
  "haber_sayisi": 3000,
  "kume_sayisi": 2204,
  "hatali_akislar": {
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 295,
+ "iki_kaynakli": 294,
  "kumeler": [
   {
    "baslik": "Nvidia says it may owe large fines related to Taiwan deliveries",
@@ -258,7 +260,7 @@
    ]
   },
   {
-   "baslik": "Colombian president says his helicopter was targeted in fatal drone attack",
+   "baslik": "Colombian president says his helicopter was targeted in drone attack that killed woman",
    "kaynak_sayisi": 5,
    "kaynaklar": [
     "Al Jazeera",
@@ -268,7 +270,7 @@
     "Guardian World"
    ],
    "ilk": "2026-12-09T23:29+00:00",
-   "son": "2026-12-10T09:15+00:00",
+   "son": "2026-12-10T11:01+00:00",
    "hikaye": [],
    "puan": 11,
    "linkler": [
@@ -301,6 +303,12 @@
      "baslik": "Colombian president says his helicopter was targeted in fatal drone attack",
      "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-10T09:15+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+     "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-10T11:01+00:00"
     }
    ]
   },
@@ -832,6 +840,46 @@
    ]
   },
   {
+   "baslik": "Princess Diana’s iconic ‘revenge dress’ sells for nearly €6.5 million",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Al Jazeera",
+    "CNBC Top",
+    "CNBC World",
+    "Euronews"
+   ],
+   "ilk": "2026-12-09T22:45+00:00",
+   "son": "2026-12-10T11:01+00:00",
+   "hikaye": [],
+   "puan": 9,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Princess Diana’s ‘revenge dress’ sells for $7.2m, setting a world record",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss",
+     "zaman": "2026-12-09T22:45+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
+     "link": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
+     "zaman": "2026-12-10T04:45+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
+     "link": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
+     "zaman": "2026-12-10T04:45+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Princess Diana’s iconic ‘revenge dress’ sells for nearly €6.5 million",
+     "link": "https://www.euronews.com/2026/12/09/princess-dianas-iconic-revenge-dress-sells-for-nearly-65-million",
+     "zaman": "2026-12-10T11:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -1141,41 +1189,6 @@
    ]
   },
   {
-   "baslik": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-10T03:15+00:00",
-   "son": "2026-12-10T04:45+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-     "link": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-     "zaman": "2026-12-10T03:15+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-     "link": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-     "zaman": "2026-12-10T03:15+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzTjR6THFhMHlqM0NSSC1mWjZBTnU1Z3FUazNPLWZiV01UcTRCdGpwTWlnMW16MERHRkF3aUF1dGc2SEtfTE9zR0U1NERyZUlzN1lTNG9TaXIySXBVa2p3WUdTTXVyeFA00gFuQVVfeXFMT2Jla0RHODFsdURna2tpWF9ZMmJUVXRGNGZtQ2c1dEUtZVo1aXg2Ui03LU5OTWRIV3BJZjZXWW9RMzNySmQ3Y2oyQ3ZJU2RRQ2Y0ODZiZzV3UGF4emxlZDlLaVBkMU9tUk9pTmxtUFE?oc=5",
-     "zaman": "2026-12-10T04:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "US House votes to avert shutdown as Senate struggles to align on strategy",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -1258,6 +1271,41 @@
      "baslik": "Cousin of Chinese chef killed in New York says family is struggling to accept his death",
      "link": "http://www.goskagit.com/news/nation/cousin-of-chinese-chef-killed-in-new-york-says-family-is-struggling-to-accept-his/article_1cdfadce-ee65-553d-af77-639fd7650a3c.html",
      "zaman": "2026-12-09T23:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-10T03:15+00:00",
+   "son": "2026-12-10T04:45+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+     "link": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+     "zaman": "2026-12-10T03:15+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+     "link": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+     "zaman": "2026-12-10T03:15+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzTjR6THFhMHlqM0NSSC1mWjZBTnU1Z3FUazNPLWZiV01UcTRCdGpwTWlnMW16MERHRkF3aUF1dGc2SEtfTE9zR0U1NERyZUlzN1lTNG9TaXIySXBVa2p3WUdTTXVyeFA00gFuQVVfeXFMT2Jla0RHODFsdURna2tpWF9ZMmJUVXRGNGZtQ2c1dEUtZVo1aXg2Ui03LU5OTWRIV3BJZjZXWW9RMzNySmQ3Y2oyQ3ZJU2RRQ2Y0ODZiZzV3UGF4emxlZDlLaVBkMU9tUk9pTmxtUFE?oc=5",
+     "zaman": "2026-12-10T04:45+00:00"
     }
    ]
   },
@@ -1666,41 +1714,6 @@
    ]
   },
   {
-   "baslik": "House Passes Shutdown Stopgap While Iran War Fight Stalls Senate",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com",
-    "Guardian World"
-   ],
-   "ilk": "2026-12-09T18:50+00:00",
-   "son": "2026-12-09T20:01+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "House passes stopgap spending bill to avoid government shutdown, setting up fight with Senate – US politics live",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
-     "zaman": "2026-12-09T18:50+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "House Passes Shutdown Stopgap While Iran War Fight Stalls Senate",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbFAzOWhYcGVVOFREeFVoeFRVOXBLRG1zTDViZGJadTQ2RzBzTUdvQUZaOWhTWjFZZ1A2ZjZVbl8waE01Ymw4em9ZUEtiUmhlR3hsUkR1U25DY2NadFkxSUZiOWE2MTFueWFVd2w1OHlwY0FUd2FnOVpGeGp1RzVTVVlJajJjdWhIbG1XcVd0eWJyQ2x1M2JLcHdoS244bEphZGNGdjkzRlhrR2dXR2RyVU8tbHFwdw?oc=5",
-     "zaman": "2026-12-09T19:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "House Passes Shutdown Stopgap While Iran War Fight Stalls Senate",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbFAzOWhYcGVVOFREeFVoeFRVOXBLRG1zTDViZGJadTQ2RzBzTUdvQUZaOWhTWjFZZ1A2ZjZVbl8waE01Ymw4em9ZUEtiUmhlR3hsUkR1U25DY2NadFkxSUZiOWE2MTFueWFVd2w1OHlwY0FUd2FnOVpGeGp1RzVTVVlJajJjdWhIbG1XcVd0eWJyQ2x1M2JLcHdoS244bEphZGNGdjkzRlhrR2dXR2RyVU8tbHFwdw?oc=5",
-     "zaman": "2026-12-09T20:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Fed Unanimously Raises Rates 25 BPS, House Passes Stopgap Bill",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1908,17 +1921,11 @@
     "BBC World",
     "France 24"
    ],
-   "ilk": "2026-12-09T18:45+00:00",
+   "ilk": "2026-12-09T20:01+00:00",
    "son": "2026-12-10T09:30+00:00",
    "hikaye": [],
    "puan": 7,
    "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-     "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-09T18:45+00:00"
-    },
     {
      "kaynak": "Anadolu (EN)",
      "baslik": "Princess Diana's iconic 'revenge dress' sells for record $5.8M at auction",
@@ -2144,35 +2151,37 @@
    ]
   },
   {
-   "baslik": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
-   "kaynak_sayisi": 3,
+   "baslik": "Bloomberg Daybreak: Nvidia Warns of ‘Material’ Fines",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Al Jazeera",
-    "CNBC Top",
-    "CNBC World"
+    "Bloomberg",
+    "Bloomberg.com"
    ],
-   "ilk": "2026-12-09T22:45+00:00",
-   "son": "2026-12-10T04:45+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "ilk": "2026-12-09T23:30+00:00",
+   "son": "2026-12-10T11:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "tayvan-siyaset"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "Princess Diana’s ‘revenge dress’ sells for $7.2m, setting a world record",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss",
-     "zaman": "2026-12-09T22:45+00:00"
+     "kaynak": "Bloomberg",
+     "baslik": "Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnVYaGMyazlZMWFqZHVoMFVCRWRSNlhRQTNGT2cxeXp2c2w5SWV3bk05bDA4Z2l3cmk0U2lzNnU3TGl3VzJrNTRlSFBLZmo1OEY1U1pkcjVTaG04eTBCb0dVOVRsN3gyTWFFNjFhRGhtVTNFcHc4NzJRODFBUlk4SmVCNHA1aVQ1RHNhNk5nSDNtRm0zSU1PVkF3THF3akRmdnA3aE5rSkZZLUYyZ0NFNHZDTQ?oc=5",
+     "zaman": "2026-12-09T23:30+00:00"
     },
     {
-     "kaynak": "CNBC Top",
-     "baslik": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
-     "link": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
-     "zaman": "2026-12-10T04:45+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnVYaGMyazlZMWFqZHVoMFVCRWRSNlhRQTNGT2cxeXp2c2w5SWV3bk05bDA4Z2l3cmk0U2lzNnU3TGl3VzJrNTRlSFBLZmo1OEY1U1pkcjVTaG04eTBCb0dVOVRsN3gyTWFFNjFhRGhtVTNFcHc4NzJRODFBUlk4SmVCNHA1aVQ1RHNhNk5nSDNtRm0zSU1PVkF3THF3akRmdnA3aE5rSkZZLUYyZ0NFNHZDTQ?oc=5",
+     "zaman": "2026-12-10T04:01+00:00"
     },
     {
-     "kaynak": "CNBC World",
-     "baslik": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
-     "link": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
-     "zaman": "2026-12-10T04:45+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Bloomberg Daybreak: Nvidia Warns of ‘Material’ Fines",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbXZhRGpLSDJ2TS1hbG8wU21haHJ2MjNyZE9XVlVfYmI4YkhsR1lsNTZ1OVAwbE8zTl9Qa3piWHBydWpwTE1ybm1jdmJRMkxINHdVZU5vSnJ0LW9oUDRYcHl6eHBDczFtTldia3JuYjhYalF4cU4ycGd1NWt4elFiaVBkdk9BTkRLZGlLMGo4OUtMSXZLaThqMEwyRHFGb3hhVzM2SHNWcWg?oc=5",
+     "zaman": "2026-12-10T11:01+00:00"
     }
    ]
   },
@@ -3387,41 +3396,6 @@
    ]
   },
   {
-   "baslik": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Investor's Business Daily",
-    "investors.com"
-   ],
-   "ilk": "2026-12-09T23:45+00:00",
-   "son": "2026-12-10T04:45+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "abd-ekonomi-fed"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "investors.com",
-     "baslik": "Dow Jones Futures : Nvidia Files 10 - Q , Broadcom Earnings Strong After Stocks Erase Fed Losses",
-     "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/",
-     "zaman": "2026-12-09T23:45+00:00"
-    },
-    {
-     "kaynak": "Investor's Business Daily",
-     "baslik": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5",
-     "zaman": "2026-12-10T01:01+00:00"
-    },
-    {
-     "kaynak": "Investor's Business Daily",
-     "baslik": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5",
-     "zaman": "2026-12-10T04:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Missouri Files Antitrust Suit Against Top Fertilizer Makers",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3731,6 +3705,41 @@
    ]
   },
   {
+   "baslik": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Investor's Business Daily",
+    "investors.com"
+   ],
+   "ilk": "2026-12-09T23:45+00:00",
+   "son": "2026-12-10T04:45+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "abd-ekonomi-fed"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "investors.com",
+     "baslik": "Dow Jones Futures : Nvidia Files 10 - Q , Broadcom Earnings Strong After Stocks Erase Fed Losses",
+     "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/",
+     "zaman": "2026-12-09T23:45+00:00"
+    },
+    {
+     "kaynak": "Investor's Business Daily",
+     "baslik": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5",
+     "zaman": "2026-12-10T01:01+00:00"
+    },
+    {
+     "kaynak": "Investor's Business Daily",
+     "baslik": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5",
+     "zaman": "2026-12-10T04:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "So Much For Trying to Influence the Fed",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3754,35 +3763,6 @@
      "kaynak": "Bloomberg.com",
      "baslik": "So Much For Trying to Influence the Fed",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWEU1Q3F3Tk9FdVU4Ty1qMVVjWUlEaXAwckRkSFpIOW5qOTdITGt5UFdQSzhnZjdic3hlOHhmbWdNaHg0bE9Yc2ZKSWRmSzN5WFRtekFRbXB6cmNZdS1lVmp2MjJGVEppZ0JMdElzT2licWFiN2hham9UdWVCSG1ScU9nYld2VUxUR2dyUHFmb2tOeWYweFFEMFNBLVk?oc=5",
-     "zaman": "2026-12-10T04:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-09T23:30+00:00",
-   "son": "2026-12-10T04:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "tayvan-siyaset"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnVYaGMyazlZMWFqZHVoMFVCRWRSNlhRQTNGT2cxeXp2c2w5SWV3bk05bDA4Z2l3cmk0U2lzNnU3TGl3VzJrNTRlSFBLZmo1OEY1U1pkcjVTaG04eTBCb0dVOVRsN3gyTWFFNjFhRGhtVTNFcHc4NzJRODFBUlk4SmVCNHA1aVQ1RHNhNk5nSDNtRm0zSU1PVkF3THF3akRmdnA3aE5rSkZZLUYyZ0NFNHZDTQ?oc=5",
-     "zaman": "2026-12-09T23:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnVYaGMyazlZMWFqZHVoMFVCRWRSNlhRQTNGT2cxeXp2c2w5SWV3bk05bDA4Z2l3cmk0U2lzNnU3TGl3VzJrNTRlSFBLZmo1OEY1U1pkcjVTaG04eTBCb0dVOVRsN3gyTWFFNjFhRGhtVTNFcHc4NzJRODFBUlk4SmVCNHA1aVQ1RHNhNk5nSDNtRm0zSU1PVkF3THF3akRmdnA3aE5rSkZZLUYyZ0NFNHZDTQ?oc=5",
      "zaman": "2026-12-10T04:01+00:00"
     }
    ]
@@ -5420,6 +5400,34 @@
    ]
   },
   {
+   "baslik": "House Passes Shutdown Stopgap While Iran War Fight Stalls Senate",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-09T19:01+00:00",
+   "son": "2026-12-09T20:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "House Passes Shutdown Stopgap While Iran War Fight Stalls Senate",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbFAzOWhYcGVVOFREeFVoeFRVOXBLRG1zTDViZGJadTQ2RzBzTUdvQUZaOWhTWjFZZ1A2ZjZVbl8waE01Ymw4em9ZUEtiUmhlR3hsUkR1U25DY2NadFkxSUZiOWE2MTFueWFVd2w1OHlwY0FUd2FnOVpGeGp1RzVTVVlJajJjdWhIbG1XcVd0eWJyQ2x1M2JLcHdoS244bEphZGNGdjkzRlhrR2dXR2RyVU8tbHFwdw?oc=5",
+     "zaman": "2026-12-09T19:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "House Passes Shutdown Stopgap While Iran War Fight Stalls Senate",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbFAzOWhYcGVVOFREeFVoeFRVOXBLRG1zTDViZGJadTQ2RzBzTUdvQUZaOWhTWjFZZ1A2ZjZVbl8waE01Ymw4em9ZUEtiUmhlR3hsUkR1U25DY2NadFkxSUZiOWE2MTFueWFVd2w1OHlwY0FUd2FnOVpGeGp1RzVTVVlJajJjdWhIbG1XcVd0eWJyQ2x1M2JLcHdoS244bEphZGNGdjkzRlhrR2dXR2RyVU8tbHFwdw?oc=5",
+     "zaman": "2026-12-09T20:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5557,6 +5565,84 @@
      "baslik": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
      "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
      "zaman": "2026-12-09T19:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "LASK Linz Fenerbahçe maçı canlı anlatım - Maç Skoru ve Önemli Pozisyonlar (UEFA Şampiyonlar Ligi)",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Habertürk",
+    "Hürriyet"
+   ],
+   "ilk": "2026-12-09T19:45+00:00",
+   "son": "2026-12-10T11:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Hürriyet",
+     "baslik": "Canlı anlatım: LASK Linz - Fenerbahçe maçı",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSElxeFR2VHI2dTRBUU9xcVV6REFNTVVIemRHOVBSdS0xbHE1eEhXbGxVMmtSQVZPRzg3NUZqajRjUmQ5TnJKMU9zWWtkS28xVC1tT3ZBNEFiR2dpMmUyTENmNjg1UERSWEFzblpQME5lbmE0VldJSV9pNXhQTlVHbXVyUlhSR2tYR3RiS3F3d280eVo5VWc?oc=5",
+     "zaman": "2026-12-09T19:45+00:00"
+    },
+    {
+     "kaynak": "Habertürk",
+     "baslik": "LASK Linz Fenerbahçe maçı canlı anlatım - Maç Skoru ve Önemli Pozisyonlar (UEFA Şampiyonlar Ligi)",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWDQ4VVhkRmR5YmZCN3FjUWVhdWxnMVNaR3JPNmdiVkNsT0VqdUpaTWV3WVZwdHdReW9hX3U2ZzRCNGFfeldTQUNvMk16X3V6YS1aN0gybmFtdzI4U3VRMmh5dHptN1JSWThscElMd1ZvRnBnOHYzM2w1ZERyU2dOeWhKcnIzY3BUZVJFSWE3dmdDVmZ5N0NWOUd2aTF6dWFHNmpsQWRQb3RpT0VtZkYzbWx0cDJVQWxBdWxEbGs3OGVYNnR1bXM2S0JsanZVdzIxV0wtMg?oc=5",
+     "zaman": "2026-12-10T11:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "UK prosecutors charge Andrew Tate with four new counts of sexual activity with a minor",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "HuffPost",
+    "© Marta Lavandier, AP"
+   ],
+   "ilk": "2026-12-09T22:15+00:00",
+   "son": "2026-12-10T11:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "HuffPost",
+     "baslik": "Andrew Tate Charged With 4 New Counts Of Sexual Activity With A Minor",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS0RQem9jZG5HbWVfcmxDYnF2UTJfd19Qd2Q2VDlmaHBwNjZMVlFPVUR2eDkwYmt5RVdYWjdXUWdESWUzMzZXNktaQ19wV29HWks0bFZFY3BQSDc1RTlqYlB5Zkhwd3VoMkJyb2hIX250ZUZsNDBUdEhJbEExbTRrY2pfWGJSVWVuZ2kwYXJsd0w2akxnOEJmU2pTMl9hVHZvTC1SUGZ1VGlpZnF5Y1U4WWNkX2x6V1F4UU5ZS2FfWS1IaEpZMGfSAcsBQVVfeXFMTjVLX2x6Q2dVQWtRZ1F2VVdyRWsyb3BmMzhsRUtwYlRJeEFMazE1Y0YwcWN6emFMSkpjbXZhZnlOT3ZiSmg2cTVweEJLbHNPaHAweVpKRVpiS2Z1TzY4dFd6anZBMjFyOG9rc1lwNVNKaVoyckpqMHdKQUNsbG9tOXM0WUR2NktaRmNDU3BxNEpzbzB4Q1hjcmctYTJiam14aXJ0Y0F4NTlmVVdyeGVmS096LWsySDgtcXozVHAzZl92TEdYd1VBX0dhZE0?oc=5",
+     "zaman": "2026-12-09T22:15+00:00"
+    },
+    {
+     "kaynak": "© Marta Lavandier, AP",
+     "baslik": "UK prosecutors charge Andrew Tate with four new counts of sexual activity with a minor",
+     "link": "https://www.france24.com/en/europe/20261209-uk-police-charge-misogynist-influencer-andrew-tate-with-four-new-counts-of-sexual-activity",
+     "zaman": "2026-12-10T11:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "What to know about Israel's new government",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "NPR World"
+   ],
+   "ilk": "2026-12-10T07:15+00:00",
+   "son": "2026-12-10T11:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "What to know as Israel's parliament is set to vote on a new government that would replace Netanyahu",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSHlCTllSQllmc0E3ZmNmVUtXWnk2am1nQ1NTa2JmdV9iTEJ4X3NBTXh5aWlSSVZSaUd5WXhMaHZPTnVvcWVRaHNKSzdfMWRCWXFfbkg2WmtwQXVWbGtmcC1vZzdwMi1ydWotbFcwbkdSWkpDUndrQTdnTzNuS0t4NXNIc2R0Y3ByMzFOVkZzY2tNdmRvVC02ZlJ0TGtoR0dlWmlaU3lpWjFIVTVpRnc?oc=5",
+     "zaman": "2026-12-10T07:15+00:00"
+    },
+    {
+     "kaynak": "NPR World",
+     "baslik": "What to know about Israel's new government",
+     "link": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
+     "zaman": "2026-12-10T11:01+00:00"
     }
    ]
   },
@@ -6386,96 +6472,6 @@
      "kaynak": "Bloomberg.com",
      "baslik": "Takaichi’s Dilemma on Defense Spending Is Getting More Urgent",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1RLZm82ZzNzdC1maDU0UHY4ZGVBbXk2YklBRzVJN1ZaYmJLWG53SzVQRVpTeG5hV2t3NkFDNURFMlc4Q2gyV3lVTUxudmNBSC1Ob3A2YlNscUxxVzJ4cWRVRHFRMHpVSVE1V3ItdDhSLUc1RklkUWdHbFF0V1FLVWlaTVFFUUZCbVJPd2g2YjdFR1FMUkJmQjVQUkdPXzZVVS1xNElpbTFDYzA4THhfU1dmaDJPdw?oc=5",
-     "zaman": "2026-12-10T08:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Eisenkot’s minority government set for confidence vote",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-09T21:15+00:00",
-   "son": "2026-12-10T08:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Pivotal Knesset vote on Eisenkot government set for 5:30 p.m. Thursday",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUElnSW9UeUN0b0ZKVnJVWWtYU3AtbGRwdjZVNFBPdDg0OE9TdDVmaXFBNEJYTHd4bDRUdlhaM3lMUlZEWXFJdVNkSTZianI1eXY0LVlHQnFwRVdNcnJ5c2Zyb0JNVWxkYW1saVpIdGJyUEQ0bG9ZVVl2T2JxZFh4VmlLZHNyRmFmODlGclBiT0d2QzJFclZ1TzA4VmFqbWp0VnBGVWdXZDhsY2x6RmpCMTR5bW95QlJoTzJPWnhB0gHDAUFVX3lxTE5vMkQ4VlFxUU9PQlVkTjczLV9PU19ibHRIRDU2QjVKanNlM3FjSGFtU0psWFdXUEFUZlVLcXpoMjdteDY5ZTZjS01lQm1wV2s2cmlTMG5yYnZueVUzMEw1UmZKdjFXc3RaNmplYU1SVVFLanVpRkI4c0pwVHdMMlBIQWdKY2s2V2lCQnpWY3hyckZTZzl3NmFOSkZ4cVdRMldBOEJYVjRDeUZPeFhVS3gwRHZMNVdKMVpzNXJLZTRSWjVncw?oc=5",
-     "zaman": "2026-12-09T21:15+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Knesset vote on formation of Eisenkot government set for tomorrow at 2 p.m.",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc0dwSXBXRHFSUF9UMHByaXBsRHZkVk9lZHdlc3BNVlRZUHB4bXdqUFRRRWhhVnZJUHdsRkQ2dDJYcXBkU2JvamtQRUJwNWdscFJNVzJhVkppVXJ6SGlXWHRRWmJ1NmFiUEtEY2xZaTNIQnAxbW50d3J3SlNKbTZaOG16QXFMcFRScnlKX19PQkxHU3kxb3N1UEZDNUc0ZmVtLXpLNHFvNWxYX2ozalNhYTd4UVU5clJhT1dHQQ?oc=5",
-     "zaman": "2026-12-09T21:45+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Knesset confidence vote on Eisenkot government moved to 5:30 p.m. on Thursday",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUmQxUS1xNndxSlpLTkhucWpvclBRaF9CNENYRm9VVXlvMVE3b1pYSHBpdWkyR2NaSVlaamgxVmZpb1FKRExUSF8xOHpacy1HWmVqQllaYkdGb1pqanVNbFRuLUdQempWWkhpVV9XcDJKZVk3OWNwSngwZEpMNm1aWENjMnlaSnJDWVROV09hRXRkdXNlVW1iSXQ5VjRxcnFHbVZmd3MwdlRBVk1UYmJOMWtqZ1VlMDRRMHhnQ1l3?oc=5",
-     "zaman": "2026-12-09T22:30+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Eisenkot’s minority government set for confidence vote",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss",
-     "zaman": "2026-12-10T08:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Germany’s Ascendant Far Right Prompts Blame Game in Merz’s Party",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-10T06:45+00:00",
-   "son": "2026-12-10T08:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Germany’s Ascendant Far Right Prompts Blame Game in Merz’s Party",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVk5uQUY1aE1KTkJTOGNlb0wxUkVYMXNVWWxsV0dPS19TZkxIM09mOGVfTEtUX0U5eV9McGs4aFNRdXVDOXZ3eEVLNEFhdzVSOVJMUV9VUzg1OFo0SFJEd3dHcHdwVjRhU2cwbVpBM3lWZFBRb1g2LTU0WEgzNV9BQjVIcmVGWExxcHhXYnNoUDhMa21GSDVUMXdyTHRJOUZEUGpkNGYzVWk0N2twdUJjNlNnTkl1dw?oc=5",
-     "zaman": "2026-12-10T06:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Germany’s Ascendant Far Right Prompts Blame Game in Merz’s Party",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVk5uQUY1aE1KTkJTOGNlb0wxUkVYMXNVWWxsV0dPS19TZkxIM09mOGVfTEtUX0U5eV9McGs4aFNRdXVDOXZ3eEVLNEFhdzVSOVJMUV9VUzg1OFo0SFJEd3dHcHdwVjRhU2cwbVpBM3lWZFBRb1g2LTU0WEgzNV9BQjVIcmVGWExxcHhXYnNoUDhMa21GSDVUMXdyTHRJOUZEUGpkNGYzVWk0N2twdUJjNlNnTkl1dw?oc=5",
-     "zaman": "2026-12-10T08:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Watch Israel's Eisenkot Nears Power After Deal With UTJ Party",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-10T06:45+00:00",
-   "son": "2026-12-10T08:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Watch Israel's Eisenkot Nears Power After Deal With UTJ Party",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbi1fRFRKYUctdl9fbmoyaEE4ZlRFdGszRm51YnRLanZjc1Q5NE5adWpSS0tWd0ZSbml6YVdzVF9JU2JmbjFWLVlWUGVUdkhwTkJ6YzE2Y3VXTVlLX3czLW9xc2hmWGVTUzZzZkd2djdUNWkydWpUOU9IVlhSRlNYNXdnTEdPSUl6ZmZWTFllS0VjcTVvRUplWTdfVzJ3YV90N3E4VXN1aW5uWVp4cklR?oc=5",
-     "zaman": "2026-12-10T06:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Israel's Eisenkot Nears Power After Deal With UTJ Party",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbi1fRFRKYUctdl9fbmoyaEE4ZlRFdGszRm51YnRLanZjc1Q5NE5adWpSS0tWd0ZSbml6YVdzVF9JU2JmbjFWLVlWUGVUdkhwTkJ6YzE2Y3VXTVlLX3czLW9xc2hmWGVTUzZzZkd2djdUNWkydWpUOU9IVlhSRlNYNXdnTEdPSUl6ZmZWTFllS0VjcTVvRUplWTdfVzJ3YV90N3E4VXN1aW5uWVp4cklR?oc=5",
      "zaman": "2026-12-10T08:15+00:00"
     }
    ]
