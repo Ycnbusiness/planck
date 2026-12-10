@@ -26,6 +26,7 @@ Fed, enflasyon yeniden hızlanırken faiz artırımına yöneliyor. Ekim tutanak
 | 2026-12-08 | Trump | 11 Aralık bütçe tarihi; kapanmada asker çekme ve Ukrayna yardımı kesme tehdidi | kapanma riski | federal hizmetler | orta | NBC, Axios |
 | 09.12 | Beyaz Saray | Fed yetkililerine indirim talebi e-postası | indirim yönü | bedelsiz | düşük | CNBC, Reuters |
 | 2026-12-08 | Temsilciler Meclisi | 19 Mart'a kadar geçici bütçe tasarısı yayımlandı; Senato daha geniş paket istiyor | kapanma riski düşer ama süre dar | federal hizmetler | orta | The Hill, CBS |
+| 10.12.2026 | FOMC | 25 bp artırım (4,00–4,25), oybirliği; medyan 2027 sonu %4,6 | sıkılaştırma | bedelli | güçlü | Euronews, Schwab |
 
 ## Denge
 05.12: 9 Aralık artırımı için denge değişmedi (artış yönü ağır). Ocak sorusu (%28) için denge aşağı: istihdam −6 bin ve −78 bin revizyon bedelli veri; karşı ağırlık PCE %3,8.

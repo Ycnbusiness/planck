@@ -24,6 +24,7 @@ TCMB'nin Aralık'ta indirim döngüsünü sürdürüp sürdürmeyeceği, dış k
 | 2026-12-04 | AA Finans anketi | 20 ekonomistin 19'u 10 Aralık'ta %36 sabit bekliyor | sabit | bedelsiz (anket) | yüksek | CNN Türk, TGRT |
 | 09.12 | Asgari Ücret Tespit Komisyonu | ilk toplantı; Türk-İş katılmadı, 2. toplantı 18.12 | belirsiz | bedelsiz | düşük | T24, Türkiye Gazetesi |
 | 2026-12-09 | Asgari Ücret Tespit Komisyonu | İlk toplantı; rakam yok, Türk-İş katılmıyor | belirsiz | 2027 asgari ücret | orta | Akşam, Türkiye Gazetesi |
+| 10.12.2026 | TCMB | PPK kararı bugün 14:00; Matriks anketinde 32/32 ekonomist sabit %36 bekliyor | sabit | bedelsiz | orta | Borsagündem, Ekonomist |
 
 ## Denge
 Belirsiz, sıkılaşma yönüne kaydı (27.11 öğle): TCMB 26.11'de faizi değiştirmeden fonlamayı ~3 puan pahalılaştırdı; haftalık repo arası verilen son iki durumda sonraki PPK'da indirim gelmedi. TCMB-aralık-35 %60→%45 (Motor 48); denge 3 Aralık TÜFE'si ve repo ihalelerinin yeniden başlayıp başlamamasıyla netleşir.

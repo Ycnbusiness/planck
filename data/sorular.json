@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "sorular": [
   {
    "id": "risk-catisma",
@@ -473,8 +473,8 @@
    "taban": "Motor %70 (quant/motor.py)",
    "mercekler": [],
    "on_otopsi": "Enflasyon Raporu'nda tahmin yukarı çekilir ve Kurul beklemeyi seçer.",
-   "motor": 6.0,
-   "p": 6,
+   "motor": 4.0,
+   "p": 4,
    "ilk_p": 62,
    "durum": "acik",
    "sonuc": null,
@@ -491,6 +491,12 @@
      "p": 6,
      "motor": 6.0,
      "neden": "08.12 Motor yeniden hesabı: AA Finans anketi (4 Aralık) 20 ekonomistten 19 sabit %36, 1 indirim; ForInvest 1 Aralık 16/1. Güç Okuma: karar PPK'da; 26.11 repo arası bedelli sıkılaştırma sinyali, Fed artırımı aynı yönde, denge sabit. Sicil quant.json (%6) ile eşitlendi; kayıt gecikmeliydi. Sessiz izleme."
+    },
+    {
+     "t": "2026-12-10",
+     "p": 4,
+     "motor": 4.0,
+     "neden": "10.12: Fed artırımı + Matriks 32/32 sabit; LR 0,67"
     }
    ],
    "sessiz": true
@@ -564,9 +570,13 @@
    "motor": 100.0,
    "p": 97,
    "ilk_p": 81,
-   "durum": "acik",
-   "sonuc": null,
-   "kapanis": null,
+   "durum": "kapandi",
+   "sonuc": 1,
+   "kapanis": {
+    "t": "2026-12-10",
+    "kaynak": "https://www.euronews.com/2026/12/09/federal-reserve-raises-rates-and-signals-more-hikes-in-2027-despite-trumps-call-for-cuts",
+    "not": "9 Aralık 2026 FOMC 25 bp artırım, 4,00–4,25; ikinci kaynak Schwab https://www.schwab.com/learn/story/fomc-meeting"
+   },
    "gecmis": [
     {
      "t": "2026-11-10",
@@ -2264,8 +2274,8 @@
     "siyasi-ekonomi"
    ],
    "on_otopsi": "Yanılırsak: Kasım TÜFE yukarı sürpriz yaptıysa ya da kur/rezerv baskısıyla TCMB duraklamayı seçtiyse.",
-   "motor": 6.0,
-   "p": 6,
+   "motor": 4.0,
+   "p": 4,
    "ilk_p": 70,
    "durum": "acik",
    "sonuc": null,
@@ -2306,6 +2316,12 @@
      "p": 6,
      "motor": 6.0,
      "neden": "08.12 Motor yeniden hesabı: AA Finans anketi (4 Aralık) 20 ekonomistten 19 sabit %36, 1 indirim; ForInvest 1 Aralık 16/1. Güç Okuma: karar PPK'da; 26.11 repo arası bedelli sıkılaştırma sinyali, Fed artırımı aynı yönde, denge sabit. Sicil quant.json (%6) ile eşitlendi; kayıt gecikmeliydi. Sessiz izleme."
+    },
+    {
+     "t": "2026-12-10",
+     "p": 4,
+     "motor": 4.0,
+     "neden": "10.12 tarama: Fed 9 Aralık'ta 25 bp artırdı, 2027 için iki-üç artırım işaret etti (Euronews, Schwab). Matriks anketi 32/32 sabit %36 (Borsagündem, Ekonomist). LR 0,67."
     }
    ],
    "sessiz": true
@@ -3664,6 +3680,12 @@
      "p": 28,
      "motor": 35.0,
      "neden": "açılış Üç hesap: dış %35, ritim %20, iç %28; medyan %28."
+    },
+    {
+     "t": "2026-12-10",
+     "p": 28,
+     "motor": 35.0,
+     "neden": "10.12: 9 Aralık artırımı gerçekleşti; medyan 2027 sonu %4,6 (iki artırım), Warsh Ocak için söz vermedi (Schwab, Euronews). Ritim üç ayda bir; değişmedi."
     }
    ],
    "bagli": [
@@ -4015,7 +4037,7 @@
    ],
    "on_otopsi": "Yanılırsak en olası sebep: kısa vadeli uzatmanın usul engeliyle cuma gecesine yetişmemesi.",
    "motor": 25.0,
-   "p": 22,
+   "p": 18,
    "ilk_p": 22,
    "durum": "acik",
    "sonuc": null,
@@ -4038,6 +4060,12 @@
      "p": 22,
      "motor": 25.0,
      "neden": "DÜZELTME (editör 09.12): tasarı açılışta sayılmıştı, yeni kanıt değil; 18 yayınlanmadan 22'ye geri alındı."
+    },
+    {
+     "t": "2026-12-10",
+     "p": 18,
+     "motor": 25.0,
+     "neden": "10.12: Temsilciler Meclisi 9 Aralık'ta geçici bütçeyi kabul etti (Reuters, Al Jazeera, Guardian); Senato strateji tartışıyor. LR 0,8."
     }
    ]
   }

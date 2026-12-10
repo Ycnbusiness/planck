@@ -33,6 +33,7 @@ Kasım'da Batı'da kamu ve ticari altyapıya peş peşe siber olaylar yaşandı:
 | 2026-12-07 | LG Energy Solution | açılan tesis 7'den 10'a çıktı (15 tesis) | toparlanma ↑ | bedelli | orta | Financial News, Asia Economy, News1 |
 | 2026-12-07 | LG Energy Solution | 15 tesisin 10'unda üretim yeniden başladı (ABD, Çin, Polonya) | tedarik riski ↓ | bedelli (fiilî açılış) | yüksek | eSecurityPlanet, TT News |
 | 09.12.2026 | İngiltere Güvenlik Bakanı | Temmuz'daki, endüstriyel cihazları etkileyen ve bir İngiliz şirketini aksatan saldırıyı 'yüksek olasılıkla' İran'a atfetti; şirket ve sektör açıklanmadı | atıf yönünde | bedelsiz (yaptırım yok) | zayıf | aljazeera.com 09.12; Reuters/Guardian (akış kümesi) |
+| 10.12.2026 | Siber Güvenlik Başkanlığı | .NET Framework açığı (NemesIIS) için ulusal tarama ve acil bildirim | savunma | bedelli | zayıf | Sözcü, Gazete Birlik |
 
 ## Denge
 Atıf yönüne hafif eğilim: olay sıklığı artıyor ve gemi hack soruşturması İran'ı adıyla gündeme getirdi; ama resmî atıf süreçleri haftalar-aylar sürüyor ve son üç olayın hiçbirinde atıf yok.

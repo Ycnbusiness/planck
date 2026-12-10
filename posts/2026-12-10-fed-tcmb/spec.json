@@ -1,0 +1,89 @@
+{
+ "date": "10 ARALIK 2026",
+ "tag": "Faiz",
+ "haber": {
+  "title": "Fed faizi artırdı, sıra bugün TCMB'de",
+  "text": "ABD Merkez Bankası Fed, 9 Aralık'ta politika faizini çeyrek puan artırarak %4,00–4,25 aralığına çıkardı; üç ayda ikinci artırım, karar oybirliğiyle alındı. Yetkililerin tahminlerinin medyanı 2027 sonu için %4,6. TCMB yılın son faiz kararını bugün 14:00'te açıklayacak; politika faizi %36.",
+  "kaynak": "EURONEWS · SCHWAB · BORSAGÜNDEM · EKONOMİST"
+ },
+ "neden": {
+  "text": "ABD'de enflasyon yüksek kalıyor: Ekim'de yıllık PCE %3,8, çekirdek %3,3. Fed bu yüzden üç ayda ikinci kez sıkılaştırdı.",
+  "taraflar": [
+   [
+    "Fed",
+    "Enflasyonun yüksek kaldığını söyledi. Başkan Warsh, Ocak toplantısı için taahhütte bulunmadı."
+   ],
+   [
+    "Beyaz Saray",
+    "Başkan Trump, faizin düşmesi gerektiğini yazdı."
+   ],
+   [
+    "Ekonomistler",
+    "Matriks anketine katılan 32 ekonomistin hepsi TCMB'nin bugün faizi %36'da sabit tutmasını bekliyor; bu soruyu yanıtlayan 12 ekonomistin 11'i ilk indirimi Mart 2027'de bekliyor."
+   ]
+  ]
+ },
+ "senaryolar": {
+  "baslik": "TCMB bugün ne yapar? Üç yol",
+  "dallar": [
+   {
+    "ad": "Sabit, sıkı mesaj",
+    "p": 70,
+    "kosul": "Kurul, Fed'den sonra dış finansman baskısını öne çıkarır.",
+    "olursa": "Faiz %36'da kalır; metin indirimin aceleye gelmeyeceğini söyler. Mevduat faizleri yüksek seyreder.",
+    "emsal": "2023 sonrası dönemde kararların çoğu anket medyanı yönünde geldi (kaba sayım).",
+    "iz": "Karar metnindeki ileriye dönük cümle."
+   },
+   {
+    "ad": "Sabit, indirim kapısı açık",
+    "p": 26,
+    "kosul": "Kasım enflasyonu beklenti içinde kalmış görülür.",
+    "olursa": "Faiz değişmez; metin 2027 başında indirim ihtimalini açık bırakır.",
+    "emsal": "Emsal yok; Kurul'un yönlendirme dili her toplantıda yeniden yazılıyor.",
+    "iz": "Ocak 2027 PPK beklenti anketi."
+   },
+   {
+    "ad": "İndirim",
+    "p": 4,
+    "kosul": "Kurul büyümeyi ve iç talebi öncelerse.",
+    "olursa": "Faiz %35'e iner; kur ve rezerv baskısı artabilir.",
+    "emsal": "Ekim 2026: Fed'in Eylül artırımından yaklaşık 5 hafta sonra, 22 Ekim'de TCMB 100 baz puan indirdi.",
+    "iz": "14:00 karar duyurusu."
+   }
+  ]
+ },
+ "uzman": {
+  "baslik": "Bu kararı iki uzman nasıl okur?",
+  "mercekler": [
+   {
+    "kim": "Para politikası ekonomisti",
+    "bakar": "ABD ile Türkiye arasındaki faiz farkına.",
+    "bekler": "Fed artırınca TL varlıkların cazibesini korumak için TCMB'nin indirimi ertelemesini bekler; halk bunu kredi faizlerinin bir süre daha yüksek kalması olarak yaşar.",
+    "izler": "TCMB rezervleri ve 21 Ocak PPK."
+   },
+   {
+    "kim": "Uluslararası finans uzmanı",
+    "bakar": "Doların küresel fiyatına ve gelişmekte olan ülkelere giren paraya.",
+    "bekler": "Fed 2027'de iki-üç artırım daha yaparsa gelişmekte olan ülkelerden para çıkışı hızlanabilir; dış borcu olan şirketler için maliyet artar.",
+    "izler": "Fed'in Ocak 2027 toplantısı ve ABD Aralık enflasyonu."
+   }
+  ],
+  "ayrisma": "Biri yurt içi faiz farkına, öteki küresel para akışına bakar. TCMB'nin 2027 indirim takvimini en çok Fed'in Ocak kararı belirler."
+ },
+ "olasilik": {
+  "q": "TCMB, 10 Aralık 2026 PPK toplantısında politika faizini %35 ya da altına indirir mi?",
+  "motor": 4,
+  "ayar": 0,
+  "ayar_neden": "Motor %4: Matriks anketinde 32 ekonomistin 32'si sabit bekliyor; Fed'in dünkü artırımı indirimi daha da zorlaştırdı. Claude 0. Önceki sayımız %6'ydı.",
+  "p": 4,
+  "frekans": "Anket medyanıyla ters yönde karar bu dönemde nadir. 100 benzer durumun 4'ünde indirim bekleriz; 96'sında faiz indirilmez.",
+  "aralik": "%3 · %4 · %6"
+ },
+ "karne": {
+  "konu": "Fed'in 12 ay içinde faiz artıracağı sorusunu %97 ile kapattık: Oldu.",
+  "genel": "Az örnek: 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "Fed Ocak 2027'de yeniden artırır mı? %28 · 100'de 28 (değişmedi). Peki Biz? TCMB bugün indirir mi? %4 · 100'de 4 (önce %6).",
+  "eylem": "Değişken faizli kredi ya da kart borcu olanlar, faizlerin bir süre yüksek kalacağı varsayımıyla ödeme planına bakabilir. Bugün 14:00'teki karar metnini okuyun."
+ },
+ "question": "Faizler sizin bütçenizi en çok nereden etkiliyor: kredi mi, mevduat mı?"
+}

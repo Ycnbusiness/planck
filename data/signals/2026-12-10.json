@@ -1,0 +1,152 @@
+{
+ "date": "2026-12-10",
+ "scan_window": "09.12 20:30 → 10.12 07:00 TSİ",
+ "yontem": "Yöntem v2.2; eski formül onem_eski alanında",
+ "hakem": {
+  "vadesi_gelen": [],
+  "kapanan": [
+   {
+    "id": "q-fed-artirim",
+    "sonuc": "evet",
+    "kaynak": "https://www.euronews.com/2026/12/09/federal-reserve-raises-rates-and-signals-more-hikes-in-2027-despite-trumps-call-for-cuts"
+   }
+  ],
+  "not": "Fed 9 Aralık'ta artırdı; q-fed-artirim EVET kapandı."
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 1,
+  "yesil": 3,
+  "not": "2031 endeksi değişmedi. Yeni soru açılmadı. Kullanılmadı: İran'da grip ve yakıt kıtlığıyla ülke çapında tatil (Türkiye gaz bağı belirsiz, sayfa okunmadı), Chagos (ölçek düşük), Anthropic şifreleme araştırması kısıtı (tek kaynak türü), AYM Başkanı seçimi (§9), Knesset güvenoyu (oylama bugün; akşam turuna)."
+ },
+ "events": [
+  {
+   "id": "fed-tcmb",
+   "class": "SARI",
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-11-18-tcmb-aralik-35": [
+     6,
+     4
+    ],
+    "q-tcmb-aralik": [
+     6,
+     4
+    ],
+    "pk-2026-12-05-fed-ocak-artirim": [
+     28,
+     28
+    ],
+    "q-fed-artirim": [
+     97,
+     "kapandı: evet"
+    ]
+   },
+   "lr": "0,67 (TCMB)",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.42,
+   "K": 3,
+   "onem": 1.26,
+   "turkiye_bagi": 2,
+   "onem_eski": "|2| × TR 2 × etki 3 = 12 (≥12)",
+   "uc_hesap": [
+    3,
+    4,
+    6
+   ],
+   "bahis_testi": true,
+   "event": "Fed 9 Aralık'ta faizi 25 baz puan artırarak %4,00–4,25'e çıkardı (oybirliği, yılın ikinci artırımı); medyan 2027 sonu %4,6. TCMB kararı bugün 14:00; Matriks anketinde 32/32 sabit %36.",
+   "rationale": "Fed artırımı TCMB'nin indirim alanını daraltır; anket oybirliğiyle sabit bekliyor. S düşük (0,42), ama K 3 ve günlük taban kuralıyla günün en yüksek haber puanlı olayı ana akışa çıkar. 2031 endeksi oynamadı.",
+   "sources": [
+    "https://www.euronews.com/2026/12/09/federal-reserve-raises-rates-and-signals-more-hikes-in-2027-despite-trumps-call-for-cuts",
+    "https://finance.yahoo.com/economy/policy/articles/federal-raises-rates-signals-more-191848978.html",
+    "https://www.schwab.com/learn/story/fomc-meeting",
+    "https://www.borsagundem.com.tr/tcmb-yilin-son-faiz-kararini-10-aralikta-aciklayacak",
+    "https://www.ekonomist.com.tr/ekonomi-haberleri/merkez-bankasi-aralik-ayi-faiz-karari-ne-zaman-saat-kacta-aciklanacak-tcmb-faiz-indirecek-mi-sabit-mi-tutacak--81614"
+   ],
+   "hikaye": "abd-ekonomi-fed",
+   "yonlendirme": "Reel 11:00 + carousel 12:00 (günlük taban kuralı)",
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması)"
+  },
+  {
+   "id": "abd-kurumlar",
+   "class": "YEŞİL",
+   "risk": "kurumlar",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-08-abd-kapanma": [
+     22,
+     18
+    ]
+   },
+   "S": 0.22,
+   "K": 2,
+   "turkiye_bagi": 1,
+   "event": "Temsilciler Meclisi 9 Aralık'ta hükümeti 19 Mart'a kadar açık tutacak geçici bütçeyi kabul etti. Bugünkü para 11 Aralık'ta bitiyor; Senato'da strateji üzerinde uzlaşma yok.",
+   "rationale": "Tasarının bir meclisten geçmesi kapanma ihtimalini azaltır; tabanı yok, bu tür 100 tahminimizin yaklaşık 18'inin gerçekleşmesini bekleriz. ABD'ye uçacaksan havalimanı için ek süre ayır. İzlenecek: Senato oylaması.",
+   "sources": [
+    "https://www.aa.com.tr/en/americas/us-house-passes-stopgap-funding-bill-to-avert-dec-11-shutdown/4153593",
+    "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms",
+    "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill",
+    "Reuters (akış)"
+   ],
+   "hikaye": "abd-kurumlar",
+   "yonlendirme": "Günün Dosyası 21:00",
+   "editor": "DÜZELT → uygulandı"
+  },
+  {
+   "id": "nvidia-huang",
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "sorular": {
+    "nv-3": [
+     47,
+     47
+    ]
+   },
+   "S": 0,
+   "K": 2,
+   "turkiye_bagi": 1,
+   "event": "Nvidia gecikmeli çeyrek raporunda Tayvan'daki bazı ihracat kontrollü çip sevkiyatlarını yeniden incelediğini ve kurallara uyulmadıysa ceza ödeyebileceğini bildirdi. Şirket iç kontrollerde üç maddi zayıflık da açıkladı.",
+   "rationale": "Açıklama şirketin kendi uyumuna dair; yeni bir devlet kararı değil, sayı değişmedi. Bu tür 100 tahminimizin yaklaşık 47'sinin gerçekleşmesini bekleriz. İzlenecek: ABD Ticaret Bakanlığı'nın açıklamaları.",
+   "sources": [
+    "https://letsdatascience.com/news/nvidia-reviews-taiwan-shipments-of-controlled-chips-and-dela-2c8c14cf",
+    "https://hwbusters.com/news/nvidia-delays-its-10-q-and-says-its-financial-controls-failed-over-the-huang-probe/",
+    "AP (akış)"
+   ],
+   "hikaye": "nvidia-huang",
+   "yonlendirme": "BEKLET (editör): A/B katmanı kaynak yok; Dosya'dan çıkarıldı, izleme"
+  },
+  {
+   "id": "siber-saldirilar",
+   "class": "YEŞİL",
+   "risk": "siber",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-W46-1": [
+     40,
+     40
+    ]
+   },
+   "S": 0,
+   "K": 2,
+   "turkiye_bagi": 2,
+   "event": "Siber Güvenlik Başkanlığı, Windows sunuculardaki .NET Framework'ü etkileyen kritik bir açık için ulusal tarama başlattı ve kurumlara acil bildirim gönderdi. Kurumlardan güncellemeyi hemen kurmaları ve kayıtlarını geriye dönük incelemeleri istendi.",
+   "rationale": "Tarama önleyici bir adım; henüz açıklanmış bir saldırı yok, sayı değişmedi. Bu tür 100 tahminimizin yaklaşık 40'ının gerçekleşmesini bekleriz. Şirketinde Windows sunucu varsa BT ekibine güncellemeyi sor.",
+   "sources": [
+    "https://www.sozcu.com.tr/siber-guvenlik-baskanligindan-microsoft-uyarisi-p388252",
+    "https://www.gazetebirlik.com/gundem/siber-guvenlik-baskanligi-microsoft-acigi-nedeniyle-ulke-genelinde-tarama-baslatti/1127479"
+   ],
+   "hikaye": "siber-saldirilar",
+   "yonlendirme": "Günün Dosyası 21:00",
+   "editor": "DÜZELT → uygulandı"
+  }
+ ]
+}
