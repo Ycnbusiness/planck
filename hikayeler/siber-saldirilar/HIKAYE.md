@@ -35,6 +35,7 @@ Kasım'da Batı'da kamu ve ticari altyapıya peş peşe siber olaylar yaşandı:
 | 09.12.2026 | İngiltere Güvenlik Bakanı | Temmuz'daki, endüstriyel cihazları etkileyen ve bir İngiliz şirketini aksatan saldırıyı 'yüksek olasılıkla' İran'a atfetti; şirket ve sektör açıklanmadı | atıf yönünde | bedelsiz (yaptırım yok) | zayıf | aljazeera.com 09.12; Reuters/Guardian (akış kümesi) |
 | 10.12.2026 | Siber Güvenlik Başkanlığı | .NET Framework açığı (NemesIIS) için ulusal tarama ve acil bildirim | savunma | bedelli | zayıf | Sözcü, Gazete Birlik |
 | 2026-12-10 | ABD eyaletleri (işsizlik kurumları) | En az 7 eyalet işsizlik portalını kapattı; AP kaynağına göre 17 eyalet hedef, saldırılar yapay zekâ destekli | kamu hizmeti aleyhine | bedelli (hizmet kesintisi) | orta | AP, CBS Baltimore |
+| 10.12.2026 | Changi Airport Group | bulut ortamına yetkisiz erişim (6.12 tespit); ~1,7 milyon yolcunun pasaport dahil rezervasyon verisi sızdı, kart verisi yok | siber risk yukarı | bedelli (açıklama) | orta | AsiaOne, AP, AA, BBC |
 
 ## Denge
 Atıf yönüne hafif eğilim: olay sıklığı artıyor ve gemi hack soruşturması İran'ı adıyla gündeme getirdi; ama resmî atıf süreçleri haftalar-aylar sürüyor ve son üç olayın hiçbirinde atıf yok.

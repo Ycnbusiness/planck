@@ -264,5 +264,111 @@
  "ogle_tarama": {
   "pencere": "10.12 07:00 → 12:30 TSİ",
   "not": "WebFetch izni yanıtsız kaldı; sayfalar açılamadı, doğrulama WebSearch başlıkları ve akış kümeleriyle yapıldı. Putin yıl sonu basın toplantısı (bugün) içeriği okunamadı; akşam turuna. Knesset güvenoyu ve TCMB kararı (14:00) henüz sonuçlanmadı; akşam turuna."
+ },
+ "aksam_tarama": {
+  "pencere": "10.12 12:30 → 20:30 TSİ",
+  "not": "WebFetch kısmen kapalı; doğrulama okunabilen sayfalar + arama başlıklarıyla.",
+  "kapanan": [
+   {
+    "id": "q-tcmb-aralik",
+    "sonuc": "hayir"
+   },
+   {
+    "id": "pk-2026-11-18-tcmb-aralik-35",
+    "sonuc": "hayir"
+   },
+   {
+    "id": "pk-2026-11-18-abd-tufe-kasim-03",
+    "sonuc": "hayir",
+    "not": "%62 verilmişti; ıska değil (eşik %80)"
+   }
+  ],
+  "events": [
+   {
+    "id": "tcmb-karar",
+    "class": "YEŞİL",
+    "risk": "enerji",
+    "delta": 0,
+    "sorular": {
+     "q-tcmb-aralik": [
+      4,
+      "kapandı: hayır"
+     ],
+     "pk-2026-11-18-tcmb-aralik-35": [
+      4,
+      "kapandı: hayır"
+     ]
+    },
+    "turkiye_bagi": 2,
+    "event": "TCMB politika faizini %36'da sabit tuttu (gecelik borç verme %39, borçlanma %34,5).",
+    "sources": [
+     "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-politika-faizini-degistirmedi/4154348",
+     "https://tr.euronews.com/2026/12/10/tcmb-politika-faizini-yuzde-36da-sabit-tuttu-siki-para-politikasi-surecek"
+    ],
+    "hikaye": "turkiye-ekonomi",
+    "yonlendirme": "Günün Dosyası"
+   },
+   {
+    "id": "abd-tufe-kasim",
+    "class": "YEŞİL",
+    "risk": "enerji",
+    "delta": 0,
+    "sorular": {
+     "pk-2026-11-18-abd-tufe-kasim-03": [
+      62,
+      "kapandı: hayır"
+     ]
+    },
+    "turkiye_bagi": 1,
+    "event": "ABD Kasım TÜFE aylık -%0,1, yıllık %3,7; çekirdek %0,2 / %2,9.",
+    "sources": [
+     "https://finance.yahoo.com/economy/article/november-cpi-report-gas-got-cheaper-but-inflation-trend-still-looks-worrying-141115511.html",
+     "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+     "https://www.aa.com.tr/en/americas/us-consumer-prices-dip-01-month-on-month-in-november-up-37-year-on-year/4154681"
+    ],
+    "hikaye": "abd-ekonomi-fed",
+    "yonlendirme": "Günün Dosyası"
+   },
+   {
+    "id": "abd-kapanma-senato",
+    "class": "YEŞİL",
+    "risk": "kurumlar",
+    "delta": 0,
+    "sorular": {
+     "pk-2026-12-08-abd-kapanma": [
+      18,
+      20
+     ]
+    },
+    "lr": "~1,15",
+    "turkiye_bagi": 1,
+    "event": "Senato'da rakip paket 45-50 ile takıldı; Thune Meclis tasarısı için cloture verdi, oylama cuma, nihai oy hafta sonuna kayabilir.",
+    "sources": [
+     "https://aa.com.tr/en/americas/us-senate-fails-to-advance-government-funding-bill-to-avert-dec-11-shutdown/4153785",
+     "https://thebostonreport.com/2026/12/10/government-shutdown-update-senate-house-stopgap"
+    ],
+    "hikaye": "abd-kurumlar",
+    "yonlendirme": "Günün Dosyası (1. madde güncellendi)"
+   },
+   {
+    "id": "changi-veri",
+    "class": "YEŞİL",
+    "risk": "siber",
+    "delta": 0,
+    "sorular": {},
+    "turkiye_bagi": 0,
+    "kuresel_onem": "|Δ| ~1 × etki 2 = 2",
+    "event": "Changi Airport Group: bulut ortamına yetkisiz erişim (6.12 tespit), ~1,7 milyon yolcunun pasaport dahil rezervasyon verisi sızdı; kart verisi yok, uçuşlar normal; fail açıklanmadı.",
+    "sources": [
+     "https://www.asiaone.com/singapore/changi-airport-passenger-data-breach-cybersecurity-incident",
+     "https://www.yahoo.com/news/articles/singapores-changi-airport-operator-investigating-120016177.html",
+     "https://www.aa.com.tr/en/asia-pacific/cyberattack-at-singapore-s-changi-airport-exposes-data-of-17m-passengers/4154428"
+    ],
+    "hikaye": "siber-saldirilar",
+    "yonlendirme": "Günün Dosyası (pq yok)"
+   }
+  ],
+  "kullanilmadi": "Knesset güvenoyu (oylama ~18:30 GMT, tarama anında sonuç yok; pk-2026-12-07-knesset-guvenoyu %90 açık, yarın sabah kapatılır), ABD-Çin ateşkes uzatma (Trump: 'uzatacağız', süre yok; Al Jazeera + France 24; Pazartesi Trump-Şi görüşmesi izlemede), Putin Kaliningrad savunması (çatışma, Δ 0), Megaspeed yöneticisine Nvidia çip suçlaması (nv-huang hikâyesi, Δ 0), Navi Pillay Nobel töreni.",
+  "yeni_pekibiz": []
  }
 }

@@ -1,22 +1,40 @@
 {
  "date": "10 ARALIK 2026",
- "lede": "ABD'de kapanma oylaması Senato'da, eyalet işsizlik portallarına saldırı, Türkiye'de ulusal siber tarama.",
+ "lede": "TCMB faizi sabit tuttu, ABD'de fiyatlar geriledi, kapanma oylaması cumaya kaldı; siber cephede Changi ve ABD eyaletleri.",
  "items": [
   {
+   "tag": "Türkiye",
+   "title": "TCMB faizi %36'da sabit tuttu",
+   "text": "Merkez Bankası politika faizini %36'da bıraktı; enflasyonun temel eğiliminin düştüğünü, iç talebin zayıfladığını, sıkı duruşun süreceğini söyledi.",
+   "risk": null,
+   "karne": "SORU KAPANDI · İNDİRİM DEDİK %4 · OLMADI",
+   "pq": "",
+   "pp": null,
+   "pdo": "Sabah 'indirim 100'de 4' demiştik; karar beklenen yönde geldi. Kredi ve mevduat faizinde ani değişim beklenmez. Sıradaki PPK 21 Ocak.",
+   "soru": "pk-2026-11-18-tcmb-aralik-35",
+   "hikaye": "turkiye-ekonomi",
+   "kaynaklar": [
+    "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-politika-faizini-degistirmedi/4154348",
+    "https://tr.euronews.com/2026/12/10/tcmb-politika-faizini-yuzde-36da-sabit-tuttu-siki-para-politikasi-surecek"
+   ]
+  },
+  {
    "tag": "ABD",
-   "title": "Geçici bütçe Temsilciler Meclisi'nden geçti",
-   "text": "Temsilciler Meclisi 9 Aralık'ta hükümeti 19 Mart'a kadar açık tutacak geçici bütçeyi kabul etti. Mevcut ödenek 11 Aralık'ta bitiyor; Senato'da strateji tartışması sürüyor.",
+   "title": "Kapanma oylaması Senato'da cumaya kaldı",
+   "text": "Meclis'in 19 Mart'a kadarki geçici bütçesi Senato'ya geldi; rakip paket 9 Aralık'ta 45-50 oyla takıldı. Ödenek 11 Aralık gece yarısı bitiyor, Senato oylaması cuma; nihai oy hafta sonuna kayabilir.",
    "risk": "ABD'de federal hükümet 18 Aralık 2026'ya kadar kısmen ya da tamamen kapanır mı?",
-   "from": 22,
-   "to": 18,
+   "from": 18,
+   "to": 20,
    "deadline": "18.12.2026",
-   "pdo": "Tasarının bir meclisten geçmesi kapanma ihtimalini azaltır; tabanı yok, bu tür 100 tahminimizin yaklaşık 18'inin gerçekleşmesini bekleriz; 82'sinde kapanma olmaz. ABD'ye uçacaksan havalimanı için ek süre ayır. İzlenecek: Senato oylaması.",
+   "pdo": "Oylamanın kayması kısa bir boşluk riskini artırdı; bu tür 100 tahminimizin yaklaşık 20'sinin gerçekleşmesini bekleriz. ABD'ye uçacaksan havalimanı için ek süre ayır.",
    "soru": "pk-2026-12-08-abd-kapanma",
    "hikaye": "abd-kurumlar",
    "kaynaklar": [
     "https://www.aa.com.tr/en/americas/us-house-passes-stopgap-funding-bill-to-avert-dec-11-shutdown/4153593",
     "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms",
-    "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill"
+    "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill",
+    "https://aa.com.tr/en/americas/us-senate-fails-to-advance-government-funding-bill-to-avert-dec-11-shutdown/4153785",
+    "https://thebostonreport.com/2026/12/10/government-shutdown-update-senate-house-stopgap"
    ]
   },
   {
@@ -54,7 +72,41 @@
     "https://www.cp24.com/news/world/2026/12/10/cyberattacks-hit-at-least-17-states-unemployment-systems-prompting-7-to-take-portals-offline-ap-source-says/",
     "https://www.theregister.com/2022/07/01/gsi-cyberattack-state-unemployment/"
    ]
+  },
+  {
+   "tag": "ABD",
+   "title": "ABD'de fiyatlar Kasım'da %0,1 düştü",
+   "text": "Benzindeki %8,6'lık düşüşle tüketici fiyatları aylık %0,1 geriledi; yıllık enflasyon %3,7'de kaldı. Çekirdek enflasyon aylık %0,2, yıllık %2,9.",
+   "risk": null,
+   "karne": "SORU KAPANDI · %0,3+ DEDİK %62 · OLMADI",
+   "pq": "",
+   "pp": null,
+   "pdo": "Kasım için 100'de 62 ihtimalle aylık %0,3 ve üstü demiştik; olmadı. Bu sapma karnemize işlenir. Fed'in Ocak'ta yeniden artırma ihtimaline etkisi sınırlı: çekirdek enflasyon hâlâ yükseliyor.",
+   "soru": "pk-2026-11-18-abd-tufe-kasim-03",
+   "hikaye": "abd-ekonomi-fed",
+   "kaynaklar": [
+    "https://finance.yahoo.com/economy/article/november-cpi-report-gas-got-cheaper-but-inflation-trend-still-looks-worrying-141115511.html",
+    "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+    "https://www.aa.com.tr/en/americas/us-consumer-prices-dip-01-month-on-month-in-november-up-37-year-on-year/4154681"
+   ]
+  },
+  {
+   "tag": "Singapur",
+   "title": "Changi'de 1,7 milyon yolcunun verisi çalındı",
+   "text": "Changi Havalimanı işletmecisi, bulut ortamına yetkisiz erişimle yaklaşık 1,7 milyon yolcunun pasaport bilgisi dahil rezervasyon verisinin sızdığını açıkladı. Kart ve banka bilgisi etkilenmedi; uçuşlar normal.",
+   "risk": null,
+   "nosoru": "FAİL AÇIKLANMADI",
+   "pq": "",
+   "pp": null,
+   "pdo": "Pasaport verisi kimlik dolandırıcılığına yarar. Changi'den uçtuysan havayolu ya da devlet kurumu adına gelen beklenmedik e-posta ve aramalara karşı dikkatli ol.",
+   "hikaye": "siber-saldirilar",
+   "kaynaklar": [
+    "https://www.asiaone.com/singapore/changi-airport-passenger-data-breach-cybersecurity-incident",
+    "https://www.yahoo.com/news/articles/singapores-changi-airport-operator-investigating-120016177.html",
+    "https://www.aa.com.tr/en/asia-pacific/cyberattack-at-singapore-s-changi-airport-exposes-data-of-17m-passengers/4154428",
+    "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o"
+   ]
   }
  ],
- "question": "Çalıştığınız yerde güvenlik güncellemelerini kim takip ediyor?"
+ "question": "Son bir yılda verin sızdı diye bir bildirim aldın mı?"
 }

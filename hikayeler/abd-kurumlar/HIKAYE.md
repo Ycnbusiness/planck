@@ -15,6 +15,7 @@ _Doldurulacak._
 | 2026-12-07 | ABD Başkanı / Kongre | Bütçe son günü 11 Aralık; kapanırsa asker çekme ve Ukrayna yardımını kesme tehdidi; Temsilciler Meclisi sade uzatma düşünüyor; İran savaş fonu pazarlığı tıkalı | kapanma aleyhine hafif | bedelsiz | orta | CNN, The National, Yahoo |
 | 2026-12-08 | Temsilciler Meclisi | 19 Mart'a kadar geçici bütçe tasarısı | kapanma aleyhine | orta | orta | CBS, CNBC |
 | 10.12.2026 | Temsilciler Meclisi | geçici bütçeyi kabul etti, Senato bölünmüş | kapanma aleyhine | bedelli | orta | Reuters, Al Jazeera |
+| 10.12.2026 | ABD Senatosu | rakip paket 45-50 ile takıldı; Thune Meclis'in 19 Mart'a kadarki geçici bütçesi için cloture verdi, oylama cuma | kapanma riski hafif yukarı | bedelli (oy) | orta | AA, The Boston Report |
 
 ## Denge
 _Olumlu / olumsuz hangisi ağır basıyor ve neden._

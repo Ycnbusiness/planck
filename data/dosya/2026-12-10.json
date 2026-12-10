@@ -1,14 +1,26 @@
 [
  {
-  "tag": "ABD",
-  "title": "Geçici bütçe Temsilciler Meclisi'nden geçti",
-  "text": "Temsilciler Meclisi 9 Aralık'ta hükümeti 19 Mart'a kadar açık tutacak geçici bütçeyi kabul etti. Mevcut ödenek 11 Aralık'ta bitiyor; Senato'da strateji tartışması sürüyor.",
-  "risk": "ABD'de federal hükümet 18 Aralık 2026'ya kadar kısmen ya da tamamen kapanır mı?",
-  "from": 22,
-  "to": 18,
+  "tag": "Türkiye",
+  "title": "TCMB faizi %36'da sabit tuttu",
+  "text": "Merkez Bankası politika faizini %36'da bıraktı; enflasyonun temel eğiliminin düştüğünü, iç talebin zayıfladığını, sıkı duruşun süreceğini söyledi.",
+  "risk": null,
+  "from": 4,
+  "to": 0,
   "pq": "",
   "pp": null,
-  "pdo": "Tasarının bir meclisten geçmesi kapanma ihtimalini azaltır; tabanı yok, bu tür 100 tahminimizin yaklaşık 18'inin gerçekleşmesini bekleriz; 82'sinde kapanma olmaz. ABD'ye uçacaksan havalimanı için ek süre ayır. İzlenecek: Senato oylaması.",
+  "pdo": "Sabah 'indirim 100'de 4' demiştik; karar beklenen yönde geldi. Kredi ve mevduat faizinde ani değişim beklenmez. Sıradaki PPK 21 Ocak.",
+  "soru": "pk-2026-11-18-tcmb-aralik-35"
+ },
+ {
+  "tag": "ABD",
+  "title": "Kapanma oylaması Senato'da cumaya kaldı",
+  "text": "Meclis'in 19 Mart'a kadarki geçici bütçesi Senato'ya geldi; rakip paket 9 Aralık'ta 45-50 oyla takıldı. Ödenek 11 Aralık gece yarısı bitiyor, Senato oylaması cuma; nihai oy hafta sonuna kayabilir.",
+  "risk": "ABD'de federal hükümet 18 Aralık 2026'ya kadar kısmen ya da tamamen kapanır mı?",
+  "from": 18,
+  "to": 20,
+  "pq": null,
+  "pp": null,
+  "pdo": "Oylamanın kayması kısa bir boşluk riskini artırdı; bu tür 100 tahminimizin yaklaşık 20'sinin gerçekleşmesini bekleriz. ABD'ye uçacaksan havalimanı için ek süre ayır.",
   "soru": "pk-2026-12-08-abd-kapanma"
  },
  {
@@ -18,7 +30,7 @@
   "risk": "Türkiye'de bir market zinciri, hastane ya da enerji şirketi 31 Mart 2027'ye kadar siber saldırı nedeniyle hizmetinin aksadığını açıklar mı?",
   "from": 40,
   "to": 40,
-  "pq": "",
+  "pq": null,
   "pp": null,
   "pdo": "Tarama önleyici bir adım; henüz açıklanmış bir saldırı yok, sayı değişmedi. Bu tür 100 tahminimizin yaklaşık 40'ının gerçekleşmesini bekleriz. Şirketinde Windows sunucu varsa BT ekibine güncellemeyi sor.",
   "soru": "pb-2026-W46-1"
@@ -30,10 +42,33 @@
   "risk": "ABD ve İngiltere dışında bir ülkede merkezi hükümetin sosyal yardım, emeklilik, işsizlik ya da vergi portalı 31 Ocak 2027'ye kadar siber saldırıyla en az 24 saat kapanır mı?",
   "from": null,
   "to": 30,
-  "pq": "",
+  "pq": null,
   "pp": null,
   "pdo": "2022'de de eyalet işsizlik portalları saldırıyla kapanmıştı; yeni olan yapay zekâ iddiası. İngiltere de Kasım'da DWP saldırısı için aynısını söyledi. Tabanı yok; bu tür 100 tahminimizin yaklaşık 30'unun gerçekleşmesini bekleriz. ABD'de ödenek alıyorsan yalnız eyaletin resmî sitesini izle, 'hesabını doğrula' e-postalarındaki bağlantılara tıklama.",
-  "soru": "pk-2026-12-10-yardim-portali-siber",
-  "ogle": true
+  "soru": "pk-2026-12-10-yardim-portali-siber"
+ },
+ {
+  "tag": "ABD",
+  "title": "ABD'de fiyatlar Kasım'da %0,1 düştü",
+  "text": "Benzindeki %8,6'lık düşüşle tüketici fiyatları aylık %0,1 geriledi; yıllık enflasyon %3,7'de kaldı. Çekirdek enflasyon aylık %0,2, yıllık %2,9.",
+  "risk": null,
+  "from": 62,
+  "to": 0,
+  "pq": "",
+  "pp": null,
+  "pdo": "Kasım için 100'de 62 ihtimalle aylık %0,3 ve üstü demiştik; olmadı. Bu sapma karnemize işlenir. Fed'in Ocak'ta yeniden artırma ihtimaline etkisi sınırlı: çekirdek enflasyon hâlâ yükseliyor.",
+  "soru": "pk-2026-11-18-abd-tufe-kasim-03"
+ },
+ {
+  "tag": "Singapur",
+  "title": "Changi'de 1,7 milyon yolcunun verisi çalındı",
+  "text": "Changi Havalimanı işletmecisi, bulut ortamına yetkisiz erişimle yaklaşık 1,7 milyon yolcunun pasaport bilgisi dahil rezervasyon verisinin sızdığını açıkladı. Kart ve banka bilgisi etkilenmedi; uçuşlar normal.",
+  "risk": null,
+  "from": null,
+  "to": null,
+  "pq": "",
+  "pp": null,
+  "pdo": "Pasaport verisi kimlik dolandırıcılığına yarar. Changi'den uçtuysan havayolu ya da devlet kurumu adına gelen beklenmedik e-posta ve aramalara karşı dikkatli ol.",
+  "soru": null
  }
 ]

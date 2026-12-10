@@ -476,9 +476,13 @@
    "motor": 4.0,
    "p": 4,
    "ilk_p": 62,
-   "durum": "acik",
-   "sonuc": null,
-   "kapanis": null,
+   "durum": "kapandi",
+   "sonuc": 0,
+   "kapanis": {
+    "t": "2026-12-10",
+    "kaynak": "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-politika-faizini-degistirmedi/4154348",
+    "not": "10.12 PPK: %36 sabit (AA + Euronews)"
+   },
    "gecmis": [
     {
      "t": "2026-11-10",
@@ -2277,9 +2281,13 @@
    "motor": 4.0,
    "p": 4,
    "ilk_p": 70,
-   "durum": "acik",
-   "sonuc": null,
-   "kapanis": null,
+   "durum": "kapandi",
+   "sonuc": 0,
+   "kapanis": {
+    "t": "2026-12-10",
+    "kaynak": "https://tr.euronews.com/2026/12/10/tcmb-politika-faizini-yuzde-36da-sabit-tuttu-siki-para-politikasi-surecek",
+    "not": "10.12 PPK: %36 sabit (AA + Euronews)"
+   },
    "gecmis": [
     {
      "t": "2026-11-18",
@@ -2768,9 +2776,13 @@
    "motor": 62,
    "p": 62,
    "ilk_p": 62,
-   "durum": "acik",
-   "sonuc": null,
-   "kapanis": null,
+   "durum": "kapandi",
+   "sonuc": 0,
+   "kapanis": {
+    "t": "2026-12-10",
+    "kaynak": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+    "not": "Kasım TÜFE aylık -%0,1, yıllık %3,7 (CNBC, Yahoo Finance, AA)"
+   },
    "gecmis": [
     {
      "t": "2026-11-18",
@@ -4037,7 +4049,7 @@
    ],
    "on_otopsi": "Yanılırsak en olası sebep: kısa vadeli uzatmanın usul engeliyle cuma gecesine yetişmemesi.",
    "motor": 25.0,
-   "p": 18,
+   "p": 20,
    "ilk_p": 22,
    "durum": "acik",
    "sonuc": null,
@@ -4066,6 +4078,12 @@
      "p": 18,
      "motor": 25.0,
      "neden": "10.12: Temsilciler Meclisi 9 Aralık'ta geçici bütçeyi kabul etti (Reuters, Al Jazeera, Guardian); Senato strateji tartışıyor. LR 0,8."
+    },
+    {
+     "t": "2026-12-10",
+     "p": 20,
+     "motor": 25.0,
+     "neden": "10.12 akşam: Senato'da rakip paket 45-50 ile takıldı; Thune Meclis tasarısı için cloture verdi, oylama cuma; nihai oy hafta sonuna kayabilir, kısa boşluk riski. LR ~1,15"
     }
    ]
   },
