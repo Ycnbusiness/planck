@@ -4068,6 +4068,39 @@
      "neden": "10.12: Temsilciler Meclisi 9 Aralık'ta geçici bütçeyi kabul etti (Reuters, Al Jazeera, Guardian); Senato strateji tartışıyor. LR 0,8."
     }
    ]
+  },
+  {
+   "id": "pk-2026-12-10-yardim-portali-siber",
+   "kanal": "news",
+   "tur": "olay",
+   "q": "ABD ve İngiltere dışında bir ülkede merkezi hükümetin sosyal yardım, emeklilik, işsizlik ya da vergi portalı 31 Ocak 2027'ye kadar siber saldırıyla en az 24 saat kapanır mı?",
+   "acilis": "2026-12-10",
+   "deadline": "2027-01-31",
+   "kriter": "10 Aralık 2026 – 31 Ocak 2027 arasında, ABD ve Birleşik Krallık dışındaki bir ülkenin merkezi hükümet kurumunun işlettiği çevrimiçi sosyal yardım, emeklilik, işsizlik ya da vergi portalı siber saldırı nedeniyle kesintisiz en az 24 saat kullanılamazsa ve bu, kurumun resmî açıklamasıyla ya da Reuters, AP, AFP'den ikisiyle bildirilirse EVET. Bakım, teknik arıza ya da nedeni açıklanmamış kesinti HAYIR. Yerel yönetim portalları sayılmaz.",
+   "kaynak_cozum": "İlgili kurumun resmî açıklaması; Reuters/AP/AFP",
+   "taban": "taban yok: sayılmış referans sınıfı bulunamadı. Küme: Haziran 2022 ABD eyalet işsizlik portalları (yazılım sağlayıcısı üzerinden), Kasım 2026 İngiltere DWP, Aralık 2026 ABD eyalet portalları — küme, sıklık değil. Motor yok; ayar sınırı yarıya iner.",
+   "mercekler": [
+    "Bilgisayar bilimi: yapay zekâ destekli tarama ve kimlik doldurma saldırının maliyetini düşürür; eski kamu sistemleri geniş yüzey — yukarı",
+    "Kriminoloji: dolandırıcılık amaçlı saldırılar kesintiden çok sessiz sızma tercih eder; 24 saatlik kapanma ve resmî açıklama şartı eşiği yükseltir — aşağı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: saldırılar olur ama kurumlar kesintiyi 'bakım' diye açıklar ya da 24 saatten kısa tutar.",
+   "motor": null,
+   "p": 30,
+   "ilk_p": 30,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-12-10",
+     "p": 30,
+     "motor": null,
+     "neden": "açılış (öğle taraması 10.12): ABD'de birden çok eyaletin işsizlik portalı saldırıyla kapatıldı (AP, CBS Baltimore/Maryland); AP kaynağına göre yapay zekâ destekli. Taban yok, tek geçiş (Dosya düzeyi). Editör: DÜZELT → YAYINLA."
+    }
+   ],
+   "bagli": [
+    "risk-siber"
+   ]
   }
  ]
 }

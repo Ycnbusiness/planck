@@ -147,6 +147,122 @@
    "hikaye": "siber-saldirilar",
    "yonlendirme": "Günün Dosyası 21:00",
    "editor": "DÜZELT → uygulandı"
+  },
+  {
+   "id": "abd-issizlik-portallari-siber",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "siber",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-10-yardim-portali-siber": [
+     null,
+     30
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.69,
+   "K": 2,
+   "onem": 1.38,
+   "turkiye_bagi": 0,
+   "uc_insan_kapisi": [
+    true,
+    true,
+    true
+   ],
+   "bahis_testi": true,
+   "hikaye": "siber-saldirilar",
+   "event": "ABD'de birden çok eyaletin işsizlik sigortası portalı siber saldırılar nedeniyle kapatıldı (Maryland dahil). AP'ye konuşan bir hükümet yetkilisine göre son altı günde en az 17 eyalet hedef alındı, 7'si portalını kapattı; yetkili saldırıları yapay zekâ destekli olarak niteledi (resmî açıklama değil).",
+   "rationale": "Haber kapısı 4; sicilde ≤90 günlük soru yoktu → 'tekrar eder mi' sorusu açıldı (EDITOR 19a). Taban yok, S asgari 0,69; K 2 (emsal; ABD'deki okurun ödenek erişimi) → 1,38 → Dosya. Ana akış slotu zaten Fed/TCMB. risk-siber (2031) oynatılmadı.",
+   "sources": [
+    "https://www.yahoo.com/news/us/articles/cyberattacks-hit-least-17-states-010055138.html",
+    "https://cbsnews.com/baltimore/news/maryland-unemployment-portal-taken-offline-in-response-to-cybersecurity-incident",
+    "https://therecord.media/cyberattack-on-dwp-was-ai-enabled-says-pm",
+    "https://www.theregister.com/2022/07/01/gsi-cyberattack-state-unemployment/"
+   ],
+   "yonlendirme": "Günün Dosyası 21:00 (3. madde)",
+   "editor": "DÜZELT → YAYINLA (ayrı editör alt çalıştırması, 2 tur)"
+  },
+  {
+   "id": "mevlut-imamoglu-gozalti",
+   "ogle": true,
+   "class": "KIRMIZI ÇİZGİ",
+   "risk": null,
+   "delta": 0,
+   "sorular": {},
+   "event": "İmamoğlu İnşaat soruşturmasında Mevlüt İmamoğlu hakkında gözaltı kararı verildi ve gözaltına alındı.",
+   "rationale": "Kırmızı çizgi — olasılık yok (§9: süren soruşturma, adı geçen kişi). Yayın yok.",
+   "sources": [
+    "https://www.bbc.com/turkce/articles/cm9w92l0wvg9o",
+    "Hürriyet, NTV, Sözcü, BirGün (akış)"
+   ],
+   "yonlendirme": "yalnız kayıt"
+  },
+  {
+   "id": "azerbaycan-kerimli-ceza",
+   "ogle": true,
+   "class": "KIRMIZI ÇİZGİ",
+   "risk": null,
+   "delta": 0,
+   "sorular": {},
+   "event": "Azerbaycan'da muhalefet lideri Ali Kerimli'ye 17 yıl hapis cezası verildi.",
+   "rationale": "Kırmızı çizgi — olasılık yok (mahkeme kararı, adı geçen kişinin hukuki durumu). Sabah penceresinde (05:31 TSİ) kaçmıştı.",
+   "sources": [
+    "BBC Türkçe (akış)",
+    "BBC (akış)"
+   ],
+   "hikaye": "kafkasya-abd",
+   "yonlendirme": "yalnız kayıt"
+  },
+  {
+   "id": "kolombiya-baskan-dron",
+   "ogle": true,
+   "class": "KIRMIZI ÇİZGİ",
+   "risk": null,
+   "delta": 0,
+   "sorular": {},
+   "event": "Kolombiya Devlet Başkanı, helikopterini hedef alan dron saldırısında bir kişinin öldüğünü açıkladı (9–10 Aralık gecesi).",
+   "rationale": "Kırmızı çizgi — olasılık yok (suikast girişimi iddiası). Sabah taramasında yer almamıştı.",
+   "sources": [
+    "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+    "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him",
+    "Reuters (akış)"
+   ],
+   "yonlendirme": "yalnız kayıt"
+  },
+  {
+   "id": "putin-yil-sonu",
+   "ogle": true,
+   "class": "İZLEME",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-06-dortlu-muzakere": [
+     21,
+     21
+    ],
+    "pb-2026-W46-2": [
+     8,
+     8
+    ]
+   },
+   "event": "Putin yıl sonu basın toplantısını yaptı; Rusya toplantı öncesi bir Ukrayna limanını hedef aldı.",
+   "rationale": "İçerik bu turda okunamadı (sayfa erişimi yok); yeni bir pozisyon olup olmadığı bilinmiyor, sayı oynatılmadı. Akşam turu açıklamaları iki kaynakla okusun.",
+   "sources": [
+    "https://www.france24.com/en/europe/20261210-live-putin-gives-annual-year-end-news-conference-as-ukraine-war-drags-on",
+    "AP (akış)"
+   ],
+   "hikaye": "rusya-ukrayna",
+   "yonlendirme": "akşam turuna"
   }
- ]
+ ],
+ "ogle_tarama": {
+  "pencere": "10.12 07:00 → 12:30 TSİ",
+  "not": "WebFetch izni yanıtsız kaldı; sayfalar açılamadı, doğrulama WebSearch başlıkları ve akış kümeleriyle yapıldı. Putin yıl sonu basın toplantısı (bugün) içeriği okunamadı; akşam turuna. Knesset güvenoyu ve TCMB kararı (14:00) henüz sonuçlanmadı; akşam turuna."
+ }
 }
