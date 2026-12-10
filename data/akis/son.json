@@ -1,9 +1,11 @@
 {
- "guncelleme": "2026-12-10T14:30+00:00",
+ "guncelleme": "2026-12-10T14:45+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2264,
- "hatali_akislar": {},
- "iki_kaynakli": 260,
+ "kume_sayisi": 2265,
+ "hatali_akislar": {
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 264,
  "kumeler": [
   {
    "baslik": "Nvidia says it may owe large fines related to Taiwan deliveries",
@@ -261,6 +263,59 @@
    ]
   },
   {
+   "baslik": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "Al Jazeera",
+    "BBC World",
+    "DW",
+    "Euronews",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-09T23:29+00:00",
+   "son": "2026-12-10T11:01+00:00",
+   "hikaye": [],
+   "puan": 11,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Colombia president says his helicopter targeted in drone attack",
+     "link": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+     "zaman": "2026-12-09T23:29+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Colombia’s president says drone attack targeting his helicopter killed one",
+     "link": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
+     "zaman": "2026-12-10T03:30+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "Colombia president says he was targeted by drone strike",
+     "link": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-10T04:04+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Drone attack on Colombian President De la Espriella's helicopter kills one",
+     "link": "https://www.euronews.com/2026/12/10/drone-attack-on-colombian-president-de-la-espriellas-helicopter-kills-one",
+     "zaman": "2026-12-10T04:15+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Colombian president says his helicopter was targeted in fatal drone attack",
+     "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-10T09:15+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+     "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-10T11:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "US confirms FBI’s Patel made unannounced trip to Russia",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -354,17 +409,11 @@
     "centralwesterndaily.com.au",
     "news.az"
    ],
-   "ilk": "2026-12-09T22:45+00:00",
+   "ilk": "2026-12-09T23:01+00:00",
    "son": "2026-12-10T00:45+00:00",
    "hikaye": [],
    "puan": 10,
    "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "US House passes spending bill as shutdown looms",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zVmREdlZtYndzVzJiOVpUVTRXVnltN0Yzc0hPNXRHdW1zSTZpVnl1em5ybGhUeXNzYldaWEUzdFF5cUp5bFRxd19NREpnOWQtc0pLcG8zVndheklWSXNaajkxMXNDc0E?oc=5",
-     "zaman": "2026-12-09T22:45+00:00"
-    },
     {
      "kaynak": "Anadolu (EN)",
      "baslik": "US House passes stopgap funding bill to avert a government shutdown",
@@ -583,49 +632,6 @@
    ]
   },
   {
-   "baslik": "Siber Güvenlik Başkanlığı'ndan kritik uyarı: Türkiye genelinde tarama başlatıldı",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Ekonomim",
-    "Mynet",
-    "NTV Haber",
-    "Sözcü Gazetesi"
-   ],
-   "ilk": "2026-12-09T22:45+00:00",
-   "son": "2026-12-10T01:01+00:00",
-   "hikaye": [
-    "turkiye-ekonomi",
-    "siber-saldirilar"
-   ],
-   "puan": 9.5,
-   "linkler": [
-    {
-     "kaynak": "NTV Haber",
-     "baslik": "Siber Güvenlik Başkanlığı'ndan kritik uyarı: Ülke genelinde tarama başlatıldı",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeC0xbDhLR290ZFRZVUtsSzRIVFluMlViRkZ6R2tqaDJidGtQUnNLZUZmY3puRmZ6aTlhUG9GTzhadkk4U2E1MjdKWGZGU2QzOEZ2S1hueDVPZ0pYd1VVLXFMLW1UckZybDR5c0JubnY3QlBNei1JTXhvX3d2R2ktRWl0anJ2WW92dWhzVDgxQjJGSm1SMFFhOVg1aFZNTmhfa3hUcGhoMGM2M3RnTzhQaktCY1rSAboBQVVfeXFMUG9iYnUzQkhJSFRlYzJvX3NrdmdGQ1JzckEzT01XRG9CM0ZxQm1iSmVwOXlaT1pNMHdvLVBSb0RMUGVIcWJpZ25FTUtVcUZxQVBublp6VmZ2TmZ5VE53MndxdmRORFFBRlBRVkhHa1VBSWRmMU9Ddk9yNXJLczN5STBkaTdhRnB0X3pKR0traGs2dndmQ0xBR1MxLUE3QW54d2RXaEdXWTktRHMwZmRDZTF6cnItUWtwNXZR?oc=5",
-     "zaman": "2026-12-09T22:45+00:00"
-    },
-    {
-     "kaynak": "Mynet",
-     "baslik": "Siber Güvenlik Başkanlığı'ndan uyarı! \"Ulusal ölçekte güvenlik taramaları başlatıldı\" - Güncel Haberler",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdzVnV0RnVGtieFoyckFQa0l4cGZXSkZBVGo4bWI3aDFkRF9vUXpfMFlwOFBiZFVET0t0Vmx0SEVpOFhjdnR5T0dmY1d4LXMzT2RfNHRCQ29tbUV4YTQ3dWstTVVDVGc1V2lHNUZIRE1QdGhaajk3blB4cVA4YVNmNE9hQ0pkOXdWcGZiRHVzX1lpNWtYLXh0Z2JtRE5XQUFFcXB2M1FnOWdfOVg2c0lEYkJITmc0eUExTzVHY3hNME7SAcYBQVVfeXFMUEZ2MTJJX2tYbDBOLWYzTEQ2TUg0NDltYXpXTzRoRlREY1pSR0FGN1dBR051aFVGUmFaV3hsREh5d2RMWEh2ckJrdEg1bHVQeW9OWWRhMi1TbFRqWC01eDFVQVlpSHVzRVJiZmtkQ1pVVWNEY09CUFE0bmZraDE4NkVkYkJUbE5ZUGd3T3MwZ18tUGs4bkdUaXpsZVZYWkhYZEVYWEstTUVIUlMtOVgzRTdfeW9LTlhYNnBrN2lPMWVNbnRhUTJR?oc=5",
-     "zaman": "2026-12-09T23:15+00:00"
-    },
-    {
-     "kaynak": "Sözcü Gazetesi",
-     "baslik": "Siber Güvenlik Başkanlığı'ndan kritik uyarı: Ulusal ölçekte tarama başlatıldı",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMkJ6S2VJeHNmbm1Wbno3Mlg3bGgzU2o1bUdpclc5RWtCY3BLdGpNeXBoa1lzNm5xZEtlaVo3MDRHd3pIcG01SWNKdS1PUGJWVHpEMDRLdDBzWlZwRG5TQVBzeGRBMF9vYkhZQWxzbW5sQ1BQUmhKZmFGN0pCVnF6VjcyRzZuYVE?oc=5",
-     "zaman": "2026-12-10T00:30+00:00"
-    },
-    {
-     "kaynak": "Ekonomim",
-     "baslik": "Siber Güvenlik Başkanlığı'ndan kritik uyarı: Türkiye genelinde tarama başlatıldı",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMmdoUXZxTVI3LTFDQmJ2N2QwbEViWVlCWnpYR3JMZU9RMDBpVGtNWTdvNFNtM05wYy1yTWVGc0ZOVVZ2MmtsSWtURFpuaDFmVW9wbWJReGJiRHRJTXQ4aFY5aWFEMDlFaUlybU1oNUFyMTNGbkc1cjkxRld4RlVPTkp5c3FnZVlvSkRFZ2hnVUxXMmU5NzBwNENTQ1p0clk5TUxhNlZ5dDd0SmtpVnJIMWVvVXlsQzVlY1dIYUp2NVgtTkk?oc=5",
-     "zaman": "2026-12-10T01:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Federal Reserve lifts key interest rate , signals more hikes to come",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -710,6 +716,46 @@
    ]
   },
   {
+   "baslik": "Israel’s parliament to vote on new government with Eisenkot poised to replace Netanyahu as PM – live",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Bloomberg.com",
+    "Guardian World",
+    "The Guardian"
+   ],
+   "ilk": "2026-12-10T09:15+00:00",
+   "son": "2026-12-10T14:45+00:00",
+   "hikaye": [],
+   "puan": 9,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Israel’s Eisenkot Set to Replace Netanyahu as Knesset Vote Nears",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnBibG1rN3A4VGtlSXhvQXdRbFdWMHRIV2Z2VUltMy1ac3ZZNTZxV29zLVdTNVRtS2h6c01IWm12V0dFRjdjU2VHNkxtbmFjQlQzNVEtR04teFNXdFM0V0ZCRkJxWjY1Q3huWnlhWmhDUFRIX1VQSXRDcmJTbVhGaV82TDl4dG9CbnZRWmNKQVFTS1VQeGJjam9PYjZvSUtQU1dWbW5USlZxWUFPUzZoMmt4eUg2QQ?oc=5",
+     "zaman": "2026-12-10T09:15+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Israel’s parliament to vote on new government with Eisenkot poised to replace Netanyahu as PM – live",
+     "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+     "zaman": "2026-12-10T12:44+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Israel live: Eisenkot faces Knesset vote to form new government",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government?traffic_source=rss",
+     "zaman": "2026-12-10T12:45+00:00"
+    },
+    {
+     "kaynak": "The Guardian",
+     "baslik": "Israel’s parliament to vote on new government with Eisenkot poised to replace Netanyahu as PM – live",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWU1BUmxWR01tTDBTcm85UF9mVS1CUEt1WUZleE5jOTNWNHpoR1JDTEJXeDl6UFAyMkRaRV8tMzBvVHl4QU1WSTUwb1VDc0FyTXJad0E4YjBLeFBKdFl5NkhEa3VDZG5mU2YwZEFyekdjS2s3MHhfQlFvbjR4bHlyV2RCaFdzdHlnbDRpbUVrdnRzREVYYWRYalhfano2Yi02cHI2bzZkbDdJa3ZWUnJOdzZITHJjVGNta04tYmdvcTk?oc=5",
+     "zaman": "2026-12-10T14:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -790,94 +836,72 @@
    ]
   },
   {
-   "baslik": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-   "kaynak_sayisi": 4,
+   "baslik": "Time’s Person of the Year 2026 is Dario Amodei, the co-founder and CEO of AI company Anthropic",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Al Jazeera",
-    "BBC World",
+    "Anadolu (EN)",
     "Euronews",
-    "Guardian World"
+    "Yahoo"
    ],
-   "ilk": "2026-12-09T22:45+00:00",
-   "son": "2026-12-10T11:01+00:00",
-   "hikaye": [],
-   "puan": 9,
+   "ilk": "2026-12-10T13:31+00:00",
+   "son": "2026-12-10T14:45+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 8.5,
    "linkler": [
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "One killed in drone attack that Colombian president says targeted him",
-     "link": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
-     "zaman": "2026-12-09T22:45+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Colombia president says his helicopter targeted in drone attack",
-     "link": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
-     "zaman": "2026-12-09T23:29+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Colombia’s president says drone attack targeting his helicopter killed one",
-     "link": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
-     "zaman": "2026-12-10T03:30+00:00"
-    },
-    {
      "kaynak": "Euronews",
-     "baslik": "Drone attack on Colombian President De la Espriella's helicopter kills one",
-     "link": "https://www.euronews.com/2026/12/10/drone-attack-on-colombian-president-de-la-espriellas-helicopter-kills-one",
-     "zaman": "2026-12-10T04:15+00:00"
+     "baslik": "TIME names Anthropic CEO Dario Amodei as 2026's Person of the Year",
+     "link": "https://www.euronews.com/2026/12/10/time-names-anthropic-ceo-dario-amodei-as-2026s-person-of-the-year",
+     "zaman": "2026-12-10T13:31+00:00"
     },
     {
-     "kaynak": "BBC World",
-     "baslik": "Colombian president says his helicopter was targeted in fatal drone attack",
-     "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-10T09:15+00:00"
+     "kaynak": "Anadolu (EN)",
+     "baslik": "PROFILE - Anthropic CEO Dario Amodei: TIME's 2026 Person of the Year",
+     "link": "https://www.aa.com.tr/en/world/profile-anthropic-ceo-dario-amodei-times-2026-person-of-the-year/4154654",
+     "zaman": "2026-12-10T14:15+00:00"
     },
     {
-     "kaynak": "BBC World",
-     "baslik": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-     "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-10T11:01+00:00"
+     "kaynak": "Yahoo",
+     "baslik": "Time’s Person of the Year 2026 is Dario Amodei, the co-founder and CEO of AI company Anthropic",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdXoxaGg5anQwRlc0Um5GT0xSOC1kSE9QUnlWeHhTa0ZxMHc1alZoX1l1NTFlbFMzdmZEcld1TzQ5ZWVBWDgzc1RvLWItdTZQVm1DenZXVE02WmFHX1NJTHBTQks3b19fU3IwVGhNT0JjYldMdy1sUE1WbVlHdV92NUxmVHBEdjlDNnNTVkZ5VFFJYnJHMDBfcG5NLTFJd3lzamZHSDQ2S3lWSWlrdmJ3V1RPS1RiQnNIMGxlVmFwTjRJWEJHX2FTUVl3ZmpTTVNwZXlMMGk3NHJQVkpDV2c?oc=5",
+     "zaman": "2026-12-10T14:45+00:00"
     }
    ]
   },
   {
-   "baslik": "Princess Diana’s iconic ‘revenge dress’ sells for nearly €6.5 million",
-   "kaynak_sayisi": 4,
+   "baslik": "Trump Says Warsh ‘Doesn’t Want to Take On’ Fed Board Over Rates",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Al Jazeera",
+    "Bloomberg.com",
     "CNBC Top",
-    "CNBC World",
-    "Euronews"
+    "CNBC World"
    ],
-   "ilk": "2026-12-09T22:45+00:00",
-   "son": "2026-12-10T11:01+00:00",
-   "hikaye": [],
-   "puan": 9,
+   "ilk": "2026-12-10T14:30+00:00",
+   "son": "2026-12-10T14:45+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 8.5,
    "linkler": [
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "Princess Diana’s ‘revenge dress’ sells for $7.2m, setting a world record",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss",
-     "zaman": "2026-12-09T22:45+00:00"
-    },
-    {
      "kaynak": "CNBC Top",
-     "baslik": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
-     "link": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
-     "zaman": "2026-12-10T04:45+00:00"
+     "baslik": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+     "link": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+     "zaman": "2026-12-10T14:30+00:00"
     },
     {
      "kaynak": "CNBC World",
-     "baslik": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
-     "link": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
-     "zaman": "2026-12-10T04:45+00:00"
+     "baslik": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+     "link": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+     "zaman": "2026-12-10T14:30+00:00"
     },
     {
-     "kaynak": "Euronews",
-     "baslik": "Princess Diana’s iconic ‘revenge dress’ sells for nearly €6.5 million",
-     "link": "https://www.euronews.com/2026/12/09/princess-dianas-iconic-revenge-dress-sells-for-nearly-65-million",
-     "zaman": "2026-12-10T11:01+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Trump Says Warsh ‘Doesn’t Want to Take On’ Fed Board Over Rates",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMVpRdFVJVTkxR2VfTG5WQXFWUFl3aXlUbjhIUndfRmV4aXV3VkxWRDl0Q3pjQ0tDRHFmUDYzb1o2Nzh4SzUyX0JuMTFGQmZOVkR4RFo2UGdVX29qT0MwdUJhSUE4cHpORkdjNWNqcVhfX0FCVE5VLTNFWk5DTEVaU2RkaXhXMmFTRTRuNXZ4RXltRGxXLTAweXU1YlFVMVFKV0tDX3FMZllzOEVVaWxqbUJ3?oc=5",
+     "zaman": "2026-12-10T14:45+00:00"
     }
    ]
   },
@@ -1368,46 +1392,6 @@
    ]
   },
   {
-   "baslik": "Cousin of Chinese chef killed in New York says family is struggling to accept his death",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "AP News",
-    "goskagit.com",
-    "winknews.com",
-    "wsls.com"
-   ],
-   "ilk": "2026-12-09T22:45+00:00",
-   "son": "2026-12-09T23:45+00:00",
-   "hikaye": [],
-   "puan": 8,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Cousin of Chinese chef killed in New York says family is struggling to accept his death",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN1VlMEZfeVBuSTZ2clBYQTM5NnRoMEZYTGV1VlQ5UU9yMVFhc2tnSXlOemhtOV9EdFcydDd0dWo5Q1RHc1luWE1YV1ZIQjJMajdWRThVa2N4eFlSLVZDTURCS3JpZlJ3bEdmUkU5YUllbTVHQTg4NlRyZ3AyRnJocEx3alRVczdSNUFNVUhyQkJ3Z1Z1UTQ1dEUxRmFQSHYw?oc=5",
-     "zaman": "2026-12-09T22:45+00:00"
-    },
-    {
-     "kaynak": "winknews.com",
-     "baslik": "Cousin of Chinese chef killed in New York says family is struggling to accept his death",
-     "link": "https://www.winknews.com/news/international/cousin-of-chinese-chef-killed-in-new-york-says-family-is-struggling-to-accept-his/article_bb4b5049-9d42-5ef8-8ab8-92ed149b080b.html",
-     "zaman": "2026-12-09T23:45+00:00"
-    },
-    {
-     "kaynak": "wsls.com",
-     "baslik": "Cousin of Chinese chef killed in New York says family is struggling to accept his death",
-     "link": "https://www.wsls.com/news/national/2026/12/09/cousin-of-chinese-chef-killed-in-new-york-says-family-is-struggling-to-accept-his-death/",
-     "zaman": "2026-12-09T23:45+00:00"
-    },
-    {
-     "kaynak": "goskagit.com",
-     "baslik": "Cousin of Chinese chef killed in New York says family is struggling to accept his death",
-     "link": "http://www.goskagit.com/news/nation/cousin-of-chinese-chef-killed-in-new-york-says-family-is-struggling-to-accept-his/article_1cdfadce-ee65-553d-af77-639fd7650a3c.html",
-     "zaman": "2026-12-09T23:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1480,6 +1464,60 @@
      "baslik": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-10T06:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Nvidia Flags Possible Fines, Fed Forecasts More Hikes, More",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com",
+    "Reuters"
+   ],
+   "ilk": "2026-12-09T23:30+00:00",
+   "son": "2026-12-10T05:15+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "abd-ekonomi-fed"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "S&P 500 finishes near flat after Fed raises rates, flags more hikes",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
+     "zaman": "2026-12-09T23:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Nvidia Flags Possible Fines, Fed Hikes Rates, More",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnBOVzVCYXMxMUM5UWJWQlpXbGZRQnRxUWR1NzhUUkZwZ2NnMjFRNG1aLWVzM2stbjM4MFdBTUNRektGR0JMbU45OWN1cGV3NnlXRjF6WElTWmVUMmdKdG5kV2VUZTB2dTVVR2ZZbDlicTVYZW1MemE2dndOalZ6cFBVOVdTZ2pKMEtSX1pURUlzR29ZbzRIb0NYWm8?oc=5",
+     "zaman": "2026-12-10T00:30+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "US stocks close near flat after Fed raises rates, flags more hikes",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93dHYtM3Y1ZTNMeDBRcE9pZTg1NlJOWUozNi1iWGxHMjdwaV9JWC1HY1lRVkRpUmJJd3EzSFZ3a3BGRF9OZk1Ic0I1WjIwX3FHR3laWEVSQmxlTV80djF1QjlQSXNwY3M?oc=5",
+     "zaman": "2026-12-10T01:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Nvidia Flags Possible Fines, Fed Hikes Rates, More",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnBOVzVCYXMxMUM5UWJWQlpXbGZRQnRxUWR1NzhUUkZwZ2NnMjFRNG1aLWVzM2stbjM4MFdBTUNRektGR0JMbU45OWN1cGV3NnlXRjF6WElTWmVUMmdKdG5kV2VUZTB2dTVVR2ZZbDlicTVYZW1MemE2dndOalZ6cFBVOVdTZ2pKMEtSX1pURUlzR29ZbzRIb0NYWm8?oc=5",
+     "zaman": "2026-12-10T02:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Nvidia Flags Possible Fines, Fed Forecasts More Hikes, More",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONnctVi1BZE1ZSmJpWUNlaUo0cTFtbGJadkVMQzAzc3pWVm9QMFVCWHV2T2JOWlhZTUU4WXdYR3pBLVF3NzZnZXQtMzNSWkR3MGVTdW1VSzRGVVNOVlJmdC1vc1J4UzM2ODMwRFJjTzRBNG1JMU5GUi1DZXBrczBFM2F3bVZrc3k2TGJrYnRqNHdTdThTcHNQd3NWbDVMZXJGejJ3eUVsWjc?oc=5",
+     "zaman": "2026-12-10T03:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Nvidia Flags Possible Fines, Fed Forecasts More Hikes, More",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONnctVi1BZE1ZSmJpWUNlaUo0cTFtbGJadkVMQzAzc3pWVm9QMFVCWHV2T2JOWlhZTUU4WXdYR3pBLVF3NzZnZXQtMzNSWkR3MGVTdW1VSzRGVVNOVlJmdC1vc1J4UzM2ODMwRFJjTzRBNG1JMU5GUi1DZXBrczBFM2F3bVZrc3k2TGJrYnRqNHdTdThTcHNQd3NWbDVMZXJGejJ3eUVsWjc?oc=5",
+     "zaman": "2026-12-10T05:15+00:00"
     }
    ]
   },
@@ -1589,6 +1627,42 @@
    ]
   },
   {
+   "baslik": "Siber Güvenlik Başkanlığı'ndan kritik uyarı: Türkiye genelinde tarama başlatıldı",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Ekonomim",
+    "Mynet",
+    "Sözcü Gazetesi"
+   ],
+   "ilk": "2026-12-09T23:15+00:00",
+   "son": "2026-12-10T01:01+00:00",
+   "hikaye": [
+    "turkiye-ekonomi",
+    "siber-saldirilar"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "Mynet",
+     "baslik": "Siber Güvenlik Başkanlığı'ndan uyarı! \"Ulusal ölçekte güvenlik taramaları başlatıldı\" - Güncel Haberler",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdzVnV0RnVGtieFoyckFQa0l4cGZXSkZBVGo4bWI3aDFkRF9vUXpfMFlwOFBiZFVET0t0Vmx0SEVpOFhjdnR5T0dmY1d4LXMzT2RfNHRCQ29tbUV4YTQ3dWstTVVDVGc1V2lHNUZIRE1QdGhaajk3blB4cVA4YVNmNE9hQ0pkOXdWcGZiRHVzX1lpNWtYLXh0Z2JtRE5XQUFFcXB2M1FnOWdfOVg2c0lEYkJITmc0eUExTzVHY3hNME7SAcYBQVVfeXFMUEZ2MTJJX2tYbDBOLWYzTEQ2TUg0NDltYXpXTzRoRlREY1pSR0FGN1dBR051aFVGUmFaV3hsREh5d2RMWEh2ckJrdEg1bHVQeW9OWWRhMi1TbFRqWC01eDFVQVlpSHVzRVJiZmtkQ1pVVWNEY09CUFE0bmZraDE4NkVkYkJUbE5ZUGd3T3MwZ18tUGs4bkdUaXpsZVZYWkhYZEVYWEstTUVIUlMtOVgzRTdfeW9LTlhYNnBrN2lPMWVNbnRhUTJR?oc=5",
+     "zaman": "2026-12-09T23:15+00:00"
+    },
+    {
+     "kaynak": "Sözcü Gazetesi",
+     "baslik": "Siber Güvenlik Başkanlığı'ndan kritik uyarı: Ulusal ölçekte tarama başlatıldı",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMkJ6S2VJeHNmbm1Wbno3Mlg3bGgzU2o1bUdpclc5RWtCY3BLdGpNeXBoa1lzNm5xZEtlaVo3MDRHd3pIcG01SWNKdS1PUGJWVHpEMDRLdDBzWlZwRG5TQVBzeGRBMF9vYkhZQWxzbW5sQ1BQUmhKZmFGN0pCVnF6VjcyRzZuYVE?oc=5",
+     "zaman": "2026-12-10T00:30+00:00"
+    },
+    {
+     "kaynak": "Ekonomim",
+     "baslik": "Siber Güvenlik Başkanlığı'ndan kritik uyarı: Türkiye genelinde tarama başlatıldı",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMmdoUXZxTVI3LTFDQmJ2N2QwbEViWVlCWnpYR3JMZU9RMDBpVGtNWTdvNFNtM05wYy1yTWVGc0ZOVVZ2MmtsSWtURFpuaDFmVW9wbWJReGJiRHRJTXQ4aFY5aWFEMDlFaUlybU1oNUFyMTNGbkc1cjkxRld4RlVPTkp5c3FnZVlvSkRFZ2hnVUxXMmU5NzBwNENTQ1p0clk5TUxhNlZ5dDd0SmtpVnJIMWVvVXlsQzVlY1dIYUp2NVgtTkk?oc=5",
+     "zaman": "2026-12-10T01:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Fed Raises Rates Amid Inflation Concerns | News Radio 920 AM & 104 . 7 FM",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1659,37 +1733,35 @@
    ]
   },
   {
-   "baslik": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+   "baslik": "Formula 1 to return to V8 engines in 2030: FIA",
    "kaynak_sayisi": 3,
    "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "CNBC World"
+    "Al Jazeera",
+    "Anadolu (EN)",
+    "Reuters"
    ],
-   "ilk": "2026-12-09T22:45+00:00",
-   "son": "2026-12-09T23:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 7.5,
+   "ilk": "2026-12-10T12:45+00:00",
+   "son": "2026-12-10T14:45+00:00",
+   "hikaye": [],
+   "puan": 7,
    "linkler": [
     {
-     "kaynak": "CNBC",
-     "baslik": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd1V3S1YwcG9LbU13T3F5ellfWUNjbWwxLWs4Y2lYalVHaURCM0xfTTRDSzg2QnlPSTY4N2RXU1hlajNWNHQzZHZvRGdyV0YzZ0VsWkpLY2NvbU1SQ0IxMGhBNTJVMkgxRFBUOEJwbzRlUkl0QnI5NDg2QkJPbllWODB0MEpoYzVNNlA5Y24zT0liUdIBlwFBVV95cUxQRGJhYlFoTEozZ3BXOUVLVW5QUWQ2ZXp4c2hpZEEya2c0dzB0WDQwM0gtdnI1dmdYSDNBVHRBb3RsUEVkVEtXT0tTRUN3cGhuZndxVWJtdVZhd3d5M0J4dkdEeUJvSWE3eVJxVmZmZFNWcUx2UHI0WUNFSklyaHRlSU5ud3dneThRcHh2RHRuNnEtYjAxb0Jz?oc=5",
-     "zaman": "2026-12-09T22:45+00:00"
+     "kaynak": "Reuters",
+     "baslik": "FIA confirms F1 return of V8 engines for 2030, introduces rally superlicences",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQktLeDhJcFNLN0NOTGZkeUtYdlVaNWJ4REs2ekwyMDBYS2lIQ1ozWGdicnJCX01fRE10NGZRSkhuT2h2VnFDNkFDdWhBVWxJbEhCaF9mNnQ3eEpvNWN4STVnVlQyNzRxQmRnUEhPZmdXMklWNEF3R1RybkcyM3hBRHgtcVg4emNjUzd0UzF5ZmlYTm1kMm9Qc2ZNOElqcXdiS2c4MXhnNkRIaTBadlFOamY4R1RuZGd0emppUHRB?oc=5",
+     "zaman": "2026-12-10T12:45+00:00"
     },
     {
-     "kaynak": "CNBC Top",
-     "baslik": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-     "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-     "zaman": "2026-12-09T23:01+00:00"
+     "kaynak": "Al Jazeera",
+     "baslik": "FIA confirms Formula One return of V8 engines for 2030",
+     "link": "https://www.aljazeera.com/sports/2026/12/10/fia-confirms-formula-one-return-of-v8-engines-for-2030?traffic_source=rss",
+     "zaman": "2026-12-10T14:01+00:00"
     },
     {
-     "kaynak": "CNBC World",
-     "baslik": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-     "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-     "zaman": "2026-12-09T23:01+00:00"
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Formula 1 to return to V8 engines in 2030: FIA",
+     "link": "https://www.aa.com.tr/en/sports/formula-1-to-return-to-v8-engines-in-2030-fia/4154704",
+     "zaman": "2026-12-10T14:45+00:00"
     }
    ]
   },
@@ -1904,39 +1976,6 @@
    ]
   },
   {
-   "baslik": "Israel live: Eisenkot faces Knesset vote to form new government",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Bloomberg.com",
-    "Guardian World"
-   ],
-   "ilk": "2026-12-10T09:15+00:00",
-   "son": "2026-12-10T12:45+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Israel’s Eisenkot Set to Replace Netanyahu as Knesset Vote Nears",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnBibG1rN3A4VGtlSXhvQXdRbFdWMHRIV2Z2VUltMy1ac3ZZNTZxV29zLVdTNVRtS2h6c01IWm12V0dFRjdjU2VHNkxtbmFjQlQzNVEtR04teFNXdFM0V0ZCRkJxWjY1Q3huWnlhWmhDUFRIX1VQSXRDcmJTbVhGaV82TDl4dG9CbnZRWmNKQVFTS1VQeGJjam9PYjZvSUtQU1dWbW5USlZxWUFPUzZoMmt4eUg2QQ?oc=5",
-     "zaman": "2026-12-10T09:15+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Israel’s parliament to vote on new government with Eisenkot poised to replace Netanyahu as PM – live",
-     "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-     "zaman": "2026-12-10T12:44+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Israel live: Eisenkot faces Knesset vote to form new government",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government?traffic_source=rss",
-     "zaman": "2026-12-10T12:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "South Korea parliament votes to impeach Supreme Court chief justice",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2101,6 +2140,39 @@
      "baslik": "İmamoğlu İnşaat'a soruşturma: Mevlüt İmamoğlu gözaltına alındı - Son Dakika Haber",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZmJPVHNsSlJBRW41ekpzeV83a0ZDRGk1ekRtc2FhNUxCdFFaTVFlcUFxTzJvRjNBR0otOGZ1TTc2T00zamVBa0hKOFR5SWxFbGF5anFNeVVaZ1FkNkZWbkF2NzZuenF1ZEh4ZDZGUkFfcVRLaktnTlZUeDhuc0NMeGs1V1ZWU3RMUVg2WnoxbXp0SnQtdmlnX0E1UTNSNzJZcFhKaGdkNVdrNktqbFJfRw?oc=5",
      "zaman": "2026-12-10T11:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Princess Diana’s iconic ‘revenge dress’ sells for nearly €6.5 million",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World",
+    "Euronews"
+   ],
+   "ilk": "2026-12-10T04:45+00:00",
+   "son": "2026-12-10T11:01+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
+     "link": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
+     "zaman": "2026-12-10T04:45+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
+     "link": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
+     "zaman": "2026-12-10T04:45+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Princess Diana’s iconic ‘revenge dress’ sells for nearly €6.5 million",
+     "link": "https://www.euronews.com/2026/12/09/princess-dianas-iconic-revenge-dress-sells-for-nearly-65-million",
+     "zaman": "2026-12-10T11:01+00:00"
     }
    ]
   },
@@ -2276,6 +2348,124 @@
    ]
   },
   {
+   "baslik": "NATO Cyber Chief Urges Governments and Citizens to Go Offline",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-10T07:30+00:00",
+   "son": "2026-12-10T14:45+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "NATO Cyber Chief Urges Governments and Citizens to Go Offline",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSlBDYVlZMjlDazh5U1JRRlZxVXNQTmNUZHFwUi1QSk5UdGJSZ0NlMGVFSlNtOTNpOVJWTlRNX0tac214a3J5LXkxczlGeU81aXc0LUp0Q2UtYWxEbjU4VFJ5dXh0RGFCQXBvb01nSWxaSVp4Y3pJNlMwWk9DSFg0SFNUaEhSNzhOVHJ1SENOVnVRWnJKR0w3NEpENng3R1Ewdk5kd0FuOERfa0tGMlBNUHJn?oc=5",
+     "zaman": "2026-12-10T07:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "NATO Cyber Chief Urges Governments and Citizens to Go Offline",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSlBDYVlZMjlDazh5U1JRRlZxVXNQTmNUZHFwUi1QSk5UdGJSZ0NlMGVFSlNtOTNpOVJWTlRNX0tac214a3J5LXkxczlGeU81aXc0LUp0Q2UtYWxEbjU4VFJ5dXh0RGFCQXBvb01nSWxaSVp4Y3pJNlMwWk9DSFg0SFNUaEhSNzhOVHJ1SENOVnVRWnJKR0w3NEpENng3R1Ewdk5kd0FuOERfa0tGMlBNUHJn?oc=5",
+     "zaman": "2026-12-10T14:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Nvidia Chip Prices Jump 30% in China Black Market After US Curbs",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg.com",
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-10T09:45+00:00",
+   "son": "2026-12-10T14:45+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Nvidia Chip Prices Jump 30% in China Black Market After US Curbs",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdmc0TGJyVnJ5aWVJRWdrQTZ5a0l5RGlxbEhhNUM0YTB1ZHo2NTVsVWZ3emkteUJGbV92LXZYeV9reDRpbXpTdmRBZnJPRW5sMUhTQXBicnh3dFlRZF9NNEc5dTAyclFWb2Vla1czcXFvMUhkZHh6X3FvdGQ4WWFEUnNDbno5MEVldWVFc1NFc2UyZnE5VWlZZTdLWUpmTWRfbkNrM2E4QWdiQU9MRDI5X3hnVmI?oc=5",
+     "zaman": "2026-12-10T09:45+00:00"
+    },
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Nvidia Chip Prices Jump 30% in China Black Market After US Curbs",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM1AzaWNLMGZEai1TQnpHN2Ezdi0yT0ZRYjFuNndGVFBaVUxucHBfRmtEOEIxdnFqVXVDUzd3bDZHWGQ4QkdyeUNLaUZKcjZ4cmx2eGZJbFJka1dINEZxeGtkbVprTDVIZ0lhekQtbHU5aEpqaklRTGNhUzc1aTZ2bGZoSUotaGVLRHdwSnphaVJZTVRh?oc=5",
+     "zaman": "2026-12-10T14:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Middle East Eye",
+    "NPR World"
+   ],
+   "ilk": "2026-12-10T10:01+00:00",
+   "son": "2026-12-10T14:45+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Saudi skyscraper hit by Houthi strike, with at least 13 wounded",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb09URFE0VHZCaWNqWVZKcDBZSWNLTjNqcTdDSkJPZTNlRF9wb3RwUXhtY1FKeXVpNG9TbU9WOGNVSTdYc1ZOd1I0XzVBOFRFYkRjLVpxclNVVTk2ODZ0U1cyMzZxbE5VeWtnRVQ3eVB2a2tlRUk2QVlLMDZ6WHk2ZUhHSFNuRTVXWkVyMmEycGNwdFdFOEpwNUdB?oc=5",
+     "zaman": "2026-12-10T10:01+00:00"
+    },
+    {
+     "kaynak": "NPR World",
+     "baslik": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+     "link": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+     "zaman": "2026-12-10T14:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "EXCLUSIVE: Russian nuclear plant blast killed scientists behind experimental military project, documents show",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Kyiv Independent",
+    "Reuters"
+   ],
+   "ilk": "2026-12-10T10:01+00:00",
+   "son": "2026-12-10T14:45+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "EXCLUSIVE: Russian nuclear plant blast killed scientists behind experimental military project: documents",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSEJYaWotcWpRWktocWhJTzRlZmRWOUEwbnZHN0dWdkFJYjZWSnJOZ0VQazJzUjlyd3cyZDFzZ2VmeXFlNnIzdmVkcHBGSG1NY2ZBeTdSYWp1di16Unc4UlZPMmc4d3RkMkZ3OHVJWXktcEk2eXYzY1NEZjVXaWtxUEs1eUc4WnU5X1V5UXNRQkxQNkNkbTAzV0pXSkRCa1pEeDhBRXJzVHU3VTZmUmFHNnh1Yk1QMGtFT2ZlY3FyVEFOUzJpbmtaY1ZyS25kZTJxWlFB?oc=5",
+     "zaman": "2026-12-10T10:01+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "Scientists developing experimental military technology killed in Russian nuclear plant blast, Reuters reports",
+     "link": "https://kyivindependent.com/scientists-developing-experimental-military-technology-killed-in-russian-nuclear-plant-blast-reuters-reports/",
+     "zaman": "2026-12-10T14:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "EXCLUSIVE: Russian nuclear plant blast killed scientists behind experimental military project, documents show",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSEJYaWotcWpRWktocWhJTzRlZmRWOUEwbnZHN0dWdkFJYjZWSnJOZ0VQazJzUjlyd3cyZDFzZ2VmeXFlNnIzdmVkcHBGSG1NY2ZBeTdSYWp1di16Unc4UlZPMmc4d3RkMkZ3OHVJWXktcEk2eXYzY1NEZjVXaWtxUEs1eUc4WnU5X1V5UXNRQkxQNkNkbTAzV0pXSkRCa1pEeDhBRXJzVHU3VTZmUmFHNnh1Yk1QMGtFT2ZlY3FyVEFOUzJpbmtaY1ZyS25kZTJxWlFB?oc=5",
+     "zaman": "2026-12-10T14:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "UK Labour Party confirms cyber incident affecting internal systems",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2366,30 +2556,36 @@
    ]
   },
   {
-   "baslik": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+   "baslik": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
+    "Guardian World",
+    "NBC News"
    ],
-   "ilk": "2026-12-10T14:30+00:00",
-   "son": "2026-12-10T14:30+00:00",
+   "ilk": "2026-12-10T11:45+00:00",
+   "son": "2026-12-10T14:29+00:00",
    "hikaye": [
-    "abd-ekonomi-fed"
+    "rusya-ukrayna"
    ],
    "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "CNBC Top",
-     "baslik": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-     "link": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
-     "zaman": "2026-12-10T14:30+00:00"
+     "kaynak": "NBC News",
+     "baslik": "Putin boasts of nuclear might and Ukraine advances at annual press conference",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1N3NXRvSnd2WTFZMlR2VUlCTWtwMGFoYnNxbTdCNEZWZndjQkJSTUttNXI4bXluR2VRN09iX1JSYXhMU3lnSXFmSnFXeG4ySF9YYnVFallRS3JOZVhBdUh4OTZRODV1YzdlcmxNTk1EZVJZQTJpMVpKS3pJOHAzYy03bTc0SkZSQVdpeUZnSUoybVEteEVGd3FJVEhaWnVFYklKbEV6TU4xVWY0VWc?oc=5",
+     "zaman": "2026-12-10T11:45+00:00"
     },
     {
-     "kaynak": "CNBC World",
-     "baslik": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-     "link": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
-     "zaman": "2026-12-10T14:30+00:00"
+     "kaynak": "NBC News",
+     "baslik": "Putin boasts of nuclear might and Ukraine advances at annual news conference",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1N3NXRvSnd2WTFZMlR2VUlCTWtwMGFoYnNxbTdCNEZWZndjQkJSTUttNXI4bXluR2VRN09iX1JSYXhMU3lnSXFmSnFXeG4ySF9YYnVFallRS3JOZVhBdUh4OTZRODV1YzdlcmxNTk1EZVJZQTJpMVpKS3pJOHAzYy03bTc0SkZSQVdpeUZnSUoybVEteEVGd3FJVEhaWnVFYklKbEV6TU4xVWY0VWc?oc=5",
+     "zaman": "2026-12-10T13:15+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
+     "link": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
+     "zaman": "2026-12-10T14:29+00:00"
     }
    ]
   },
@@ -2543,34 +2739,6 @@
      "kaynak": "Reuters",
      "baslik": "Putin on Ukraine war, the Russian economy and relations with the US",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWS1CTXFIYmw5RkcyWGlqWjF4c3pRZHVVOW1Bd3JyZEJtNHdFdEVsVXcxUFdaM1dESWVYdjJxeHVvdldPdFcxaFdSbDMyQlNQaUxSeGZjcDhWMU90dnJILUxjdXRyZDQ4T2QxbFR4M20xb1VpXzdQc1g5cG1QSV9LdGJ1OEtNX1Jqem9mMGlEdzF2VlQ3LVhReWVVSEkzZW5KOXVUVGhWZk84aGw4Smk2MG5LU0pwN212TC1mVEFQU3JaTkI4SnI5OA?oc=5",
-     "zaman": "2026-12-10T14:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "PROFILE - Anthropic CEO Dario Amodei: TIME's 2026 Person of the Year",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Euronews"
-   ],
-   "ilk": "2026-12-10T13:31+00:00",
-   "son": "2026-12-10T14:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "TIME names Anthropic CEO Dario Amodei as 2026's Person of the Year",
-     "link": "https://www.euronews.com/2026/12/10/time-names-anthropic-ceo-dario-amodei-as-2026s-person-of-the-year",
-     "zaman": "2026-12-10T13:31+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "PROFILE - Anthropic CEO Dario Amodei: TIME's 2026 Person of the Year",
-     "link": "https://www.aa.com.tr/en/world/profile-anthropic-ceo-dario-amodei-times-2026-person-of-the-year/4154654",
      "zaman": "2026-12-10T14:15+00:00"
     }
    ]
@@ -2940,34 +3108,6 @@
      "baslik": "Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5",
      "zaman": "2026-12-10T13:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Why is the US Fed raising interest rates and will it curb inflation?",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Guardian Business"
-   ],
-   "ilk": "2026-12-09T22:49+00:00",
-   "son": "2026-12-10T12:45+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian Business",
-     "baslik": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
-     "link": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
-     "zaman": "2026-12-09T22:49+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Why is the US Fed raising interest rates and will it curb inflation?",
-     "link": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation?traffic_source=rss",
-     "zaman": "2026-12-10T12:45+00:00"
     }
    ]
   },
@@ -3373,28 +3513,21 @@
    "baslik": "Bloomberg Daybreak: Nvidia Warns of ‘Material’ Fines",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
+    "Bloomberg.com",
+    "Semafor"
    ],
-   "ilk": "2026-12-09T23:30+00:00",
+   "ilk": "2026-12-10T10:45+00:00",
    "son": "2026-12-10T11:01+00:00",
    "hikaye": [
-    "abd-cin-teknoloji",
-    "tayvan-siyaset"
+    "abd-cin-teknoloji"
    ],
    "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "Bloomberg",
-     "baslik": "Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnVYaGMyazlZMWFqZHVoMFVCRWRSNlhRQTNGT2cxeXp2c2w5SWV3bk05bDA4Z2l3cmk0U2lzNnU3TGl3VzJrNTRlSFBLZmo1OEY1U1pkcjVTaG04eTBCb0dVOVRsN3gyTWFFNjFhRGhtVTNFcHc4NzJRODFBUlk4SmVCNHA1aVQ1RHNhNk5nSDNtRm0zSU1PVkF3THF3akRmdnA3aE5rSkZZLUYyZ0NFNHZDTQ?oc=5",
-     "zaman": "2026-12-09T23:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnVYaGMyazlZMWFqZHVoMFVCRWRSNlhRQTNGT2cxeXp2c2w5SWV3bk05bDA4Z2l3cmk0U2lzNnU3TGl3VzJrNTRlSFBLZmo1OEY1U1pkcjVTaG04eTBCb0dVOVRsN3gyTWFFNjFhRGhtVTNFcHc4NzJRODFBUlk4SmVCNHA1aVQ1RHNhNk5nSDNtRm0zSU1PVkF3THF3akRmdnA3aE5rSkZZLUYyZ0NFNHZDTQ?oc=5",
-     "zaman": "2026-12-10T04:01+00:00"
+     "kaynak": "Semafor",
+     "baslik": "Nvidia warns of ‘material’ fines, issues top brass $15 million apiece",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNelBNUnJFVnB2dVBkQUt2eW5Bb1lZcGpzTUNrQUZ4eGhrLWtjZE1xRkhkQlVSaW1wMkFmMXVCSF94UHUzMnRleWROVkYwS2ZLV1pIQmZxSWltZThrVVZKaWFxTzloYUJyRlZzR0hCVGlWTWRiQnMzVjFnUWdOZVRYTWNpdHl2M3EzaHBuaDZkeWgzTU9PM1hlYm96TjhTcnpzaEowR1E1VHBodEUz?oc=5",
+     "zaman": "2026-12-10T10:45+00:00"
     },
     {
      "kaynak": "Bloomberg.com",
@@ -3411,7 +3544,7 @@
     "Bloomberg",
     "Bloomberg.com"
    ],
-   "ilk": "2026-12-10T02:45+00:00",
+   "ilk": "2026-12-10T07:01+00:00",
    "son": "2026-12-10T10:45+00:00",
    "hikaye": [
     "abd-cin-teknoloji",
@@ -3419,18 +3552,6 @@
    ],
    "puan": 6.5,
    "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Nvidia Says It May Owe Fines, Fed Signals More Hikes, More",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTktYY0VsNWpFTlI5dFY0YlZxQkphbEpwY3g1N2l0WEFRV2xfWVBmY0QtZm0xcGZKX1N0Umg4bEMwYUg1QmV6djFnVFpGNWQ3NTFnS3VBektBR2lTM1UtZDJ5MmVzUVRyc3lJWmRKQXBJS2sta0RTM3JqWi13eHdtbVhlaUlTWEdEODdNcklpYzQ2cEk4M00wUjJVWDRNWFNhUEtXTzhPQQ?oc=5",
-     "zaman": "2026-12-10T02:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Nvidia Warns of ‘Material’ Fines, Fed Signals More Hikes, More",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUFNuVk54SkJLVzB6Vk10dkFkWGFlTWNWS2tPVFJyS3ZYdXlQcWVPbTh4ZmI4QW11RGx4UXVFOVlBc25WRnFPbEc4aGJkWTNNSmhBRXZvV0xaeF91NHU4ajk4S0wtQkJnMFFLRUVUbGNKZGIxSXRZTENBanEzelRkbFEzeGdZOU5IRjM0MzBiYjhpa1FLZXQtT2NEdUlUd2lNNnZCS2RWUmROdw?oc=5",
-     "zaman": "2026-12-10T02:45+00:00"
-    },
     {
      "kaynak": "Bloomberg",
      "baslik": "Nvidia Warns Of 'Material' Fines, Fed Shrugs Off Trump, More",
@@ -3678,7 +3799,7 @@
     "Bloomberg",
     "Bloomberg.com"
    ],
-   "ilk": "2026-12-09T22:45+00:00",
+   "ilk": "2026-12-09T23:30+00:00",
    "son": "2026-12-10T08:45+00:00",
    "hikaye": [
     "abd-cin-teknoloji",
@@ -3688,15 +3809,15 @@
    "linkler": [
     {
      "kaynak": "Bloomberg",
-     "baslik": "Watch Nvidia Files Delayed 10-Q Ahead of Final Deadline, Warns of 'Material' Fines",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeGh2b0FXYndGNjR5bmhvLUdaclFTU3JhcmJPZWJaUTZLM1FoZUd4eHA3YnFJMGZQNDFJQ1Z5TTVaSFl2UlEyWG5MUmFuWHBFdUlHbXBNMktKdGJjSVZ4TE1BTTMwek8zQ2tzMFhWOXFKc2JwemJVZjVUbVVSTkN4aWdfM1VZU2ZMUUNfN0VJV2k2ekREYUpoWXR3TXdNd1J4cmE0NFFnVmNTOFZB?oc=5",
-     "zaman": "2026-12-09T22:45+00:00"
+     "baslik": "Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnVYaGMyazlZMWFqZHVoMFVCRWRSNlhRQTNGT2cxeXp2c2w5SWV3bk05bDA4Z2l3cmk0U2lzNnU3TGl3VzJrNTRlSFBLZmo1OEY1U1pkcjVTaG04eTBCb0dVOVRsN3gyTWFFNjFhRGhtVTNFcHc4NzJRODFBUlk4SmVCNHA1aVQ1RHNhNk5nSDNtRm0zSU1PVkF3THF3akRmdnA3aE5rSkZZLUYyZ0NFNHZDTQ?oc=5",
+     "zaman": "2026-12-09T23:30+00:00"
     },
     {
      "kaynak": "Bloomberg.com",
-     "baslik": "Watch Nvidia’s Delayed 10-Q Flags Possible Taiwan Fines",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWUFwYzN5WW5rMlNCank4N1pMUWRxRjgtYWszLWx1QjM1UHZ2WEwtdHlERFQtLUJER3RWOVplM0FObEJxbjBaRF9LNV9lT0FDR3Eyem84ZHp3U0NJbTA1SlFuNGtkSTFEaE5JRDlfaVFnX01feDdNYmxYZTF1Wk5UX3FzLXNWa3NPd25YQU5xdXYyX1RCVnUtdU9ybXpXZjBfalVtT0Y0UQ?oc=5",
-     "zaman": "2026-12-10T03:15+00:00"
+     "baslik": "Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnVYaGMyazlZMWFqZHVoMFVCRWRSNlhRQTNGT2cxeXp2c2w5SWV3bk05bDA4Z2l3cmk0U2lzNnU3TGl3VzJrNTRlSFBLZmo1OEY1U1pkcjVTaG04eTBCb0dVOVRsN3gyTWFFNjFhRGhtVTNFcHc4NzJRODFBUlk4SmVCNHA1aVQ1RHNhNk5nSDNtRm0zSU1PVkF3THF3akRmdnA3aE5rSkZZLUYyZ0NFNHZDTQ?oc=5",
+     "zaman": "2026-12-10T04:01+00:00"
     },
     {
      "kaynak": "Bloomberg",
@@ -3737,63 +3858,6 @@
      "baslik": "Macron rekindles France’s 80-year love affair with nuclear power",
      "link": "https://www.france24.com/en/france/20261209-macron-rekindles-france-s-80-year-love-affair-with-nuclear-power",
      "zaman": "2026-12-10T08:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Huang Salary Cut To $1, Fed Shrugs Off Trump, Maserati's China Tech Bet",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-10T07:01+00:00",
-   "son": "2026-12-10T08:30+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "abd-ekonomi-fed"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Huang Salary Cut To $1, Fed Shrugs Off Trump, Maserati's China Tech Bet",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeFVvamYzMjBtaDNyd1JFQnIwOFNlRHJ1ZV9sY1VvUkJXdU5CM05hV2JkaWNFZWRfMDhWU2JTbEUwV1liTW5BbmpJNk55cTJ6OHliYlBlZ1ZtYWx3VEt1LXM1UW02WjN3SWI5SmVLWmlKNkNDOXU0bWNScXJCNkxkNGhmSVZ3NmlsZXZTSHFXbmpwZkZXWXlIVXk2NTJRbkUxcDBER2dR?oc=5",
-     "zaman": "2026-12-10T07:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Huang Salary Cut To $1, Fed Shrugs Off Trump, Maserati's China Tech Bet",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeFVvamYzMjBtaDNyd1JFQnIwOFNlRHJ1ZV9sY1VvUkJXdU5CM05hV2JkaWNFZWRfMDhWU2JTbEUwV1liTW5BbmpJNk55cTJ6OHliYlBlZ1ZtYWx3VEt1LXM1UW02WjN3SWI5SmVLWmlKNkNDOXU0bWNScXJCNkxkNGhmSVZ3NmlsZXZTSHFXbmpwZkZXWXlIVXk2NTJRbkUxcDBER2dR?oc=5",
-     "zaman": "2026-12-10T08:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Egypt Inflation Quickens for First Time Since July on War Impact",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-10T07:30+00:00",
-   "son": "2026-12-10T08:30+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Egypt Inflation Quickens for First Time Since July on War Impact",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbHd3Ny05Q1Vjd0p3MmhtQ3pxdWZmR24wMEY4RWVBdEtmci1WQ05Zb2VWN0NDY0ZDWWx4ZjNhLWlSUlZMQlpQWmlzemlOdDdSRDI5U0lhd3JDODVUMnQ1WjR6QVZoVDI5eE1kcnpIdDlqNTlzc3ZjUmhpeTF3OFdXRDhWOUtweGdMWDBCLXZESzRVMzkzNjlOT012cjRadjFmSWxHX2NwRjJrOFRUUWxVR1JSZGtSdw?oc=5",
-     "zaman": "2026-12-10T07:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Egypt Inflation Quickens for First Time Since July on War Impact",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbHd3Ny05Q1Vjd0p3MmhtQ3pxdWZmR24wMEY4RWVBdEtmci1WQ05Zb2VWN0NDY0ZDWWx4ZjNhLWlSUlZMQlpQWmlzemlOdDdSRDI5U0lhd3JDODVUMnQ1WjR6QVZoVDI5eE1kcnpIdDlqNTlzc3ZjUmhpeTF3OFdXRDhWOUtweGdMWDBCLXZESzRVMzkzNjlOT012cjRadjFmSWxHX2NwRjJrOFRUUWxVR1JSZGtSdw?oc=5",
-     "zaman": "2026-12-10T08:30+00:00"
     }
    ]
   },
@@ -3897,6 +3961,39 @@
    ]
   },
   {
+   "baslik": "Cousin of Chinese chef killed in New York says family is struggling to accept his death",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "goskagit.com",
+    "winknews.com",
+    "wsls.com"
+   ],
+   "ilk": "2026-12-09T23:45+00:00",
+   "son": "2026-12-09T23:45+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "winknews.com",
+     "baslik": "Cousin of Chinese chef killed in New York says family is struggling to accept his death",
+     "link": "https://www.winknews.com/news/international/cousin-of-chinese-chef-killed-in-new-york-says-family-is-struggling-to-accept-his/article_bb4b5049-9d42-5ef8-8ab8-92ed149b080b.html",
+     "zaman": "2026-12-09T23:45+00:00"
+    },
+    {
+     "kaynak": "wsls.com",
+     "baslik": "Cousin of Chinese chef killed in New York says family is struggling to accept his death",
+     "link": "https://www.wsls.com/news/national/2026/12/09/cousin-of-chinese-chef-killed-in-new-york-says-family-is-struggling-to-accept-his-death/",
+     "zaman": "2026-12-09T23:45+00:00"
+    },
+    {
+     "kaynak": "goskagit.com",
+     "baslik": "Cousin of Chinese chef killed in New York says family is struggling to accept his death",
+     "link": "http://www.goskagit.com/news/nation/cousin-of-chinese-chef-killed-in-new-york-says-family-is-struggling-to-accept-his/article_1cdfadce-ee65-553d-af77-639fd7650a3c.html",
+     "zaman": "2026-12-09T23:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Ireland moves closer to scrapping triple lock for overseas troop deployments",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3959,6 +4056,63 @@
      "baslik": "15 favourite holiday destinations picked by travel writers | The Daily Advertiser",
      "link": "https://www.dailyadvertiser.com.au/story/9406164/15-favourite-holiday-destinations-picked-by-travel-writers/",
      "zaman": "2026-12-09T23:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Huang Salary Cut To $1, Fed Shrugs Off Trump, Maserati's China Tech Bet",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-10T07:01+00:00",
+   "son": "2026-12-10T08:30+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "abd-ekonomi-fed"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Huang Salary Cut To $1, Fed Shrugs Off Trump, Maserati's China Tech Bet",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeFVvamYzMjBtaDNyd1JFQnIwOFNlRHJ1ZV9sY1VvUkJXdU5CM05hV2JkaWNFZWRfMDhWU2JTbEUwV1liTW5BbmpJNk55cTJ6OHliYlBlZ1ZtYWx3VEt1LXM1UW02WjN3SWI5SmVLWmlKNkNDOXU0bWNScXJCNkxkNGhmSVZ3NmlsZXZTSHFXbmpwZkZXWXlIVXk2NTJRbkUxcDBER2dR?oc=5",
+     "zaman": "2026-12-10T07:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Huang Salary Cut To $1, Fed Shrugs Off Trump, Maserati's China Tech Bet",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeFVvamYzMjBtaDNyd1JFQnIwOFNlRHJ1ZV9sY1VvUkJXdU5CM05hV2JkaWNFZWRfMDhWU2JTbEUwV1liTW5BbmpJNk55cTJ6OHliYlBlZ1ZtYWx3VEt1LXM1UW02WjN3SWI5SmVLWmlKNkNDOXU0bWNScXJCNkxkNGhmSVZ3NmlsZXZTSHFXbmpwZkZXWXlIVXk2NTJRbkUxcDBER2dR?oc=5",
+     "zaman": "2026-12-10T08:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Egypt Inflation Quickens for First Time Since July on War Impact",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-10T07:30+00:00",
+   "son": "2026-12-10T08:30+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Egypt Inflation Quickens for First Time Since July on War Impact",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbHd3Ny05Q1Vjd0p3MmhtQ3pxdWZmR24wMEY4RWVBdEtmci1WQ05Zb2VWN0NDY0ZDWWx4ZjNhLWlSUlZMQlpQWmlzemlOdDdSRDI5U0lhd3JDODVUMnQ1WjR6QVZoVDI5eE1kcnpIdDlqNTlzc3ZjUmhpeTF3OFdXRDhWOUtweGdMWDBCLXZESzRVMzkzNjlOT012cjRadjFmSWxHX2NwRjJrOFRUUWxVR1JSZGtSdw?oc=5",
+     "zaman": "2026-12-10T07:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Egypt Inflation Quickens for First Time Since July on War Impact",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbHd3Ny05Q1Vjd0p3MmhtQ3pxdWZmR24wMEY4RWVBdEtmci1WQ05Zb2VWN0NDY0ZDWWx4ZjNhLWlSUlZMQlpQWmlzemlOdDdSRDI5U0lhd3JDODVUMnQ1WjR6QVZoVDI5eE1kcnpIdDlqNTlzc3ZjUmhpeTF3OFdXRDhWOUtweGdMWDBCLXZESzRVMzkzNjlOT012cjRadjFmSWxHX2NwRjJrOFRUUWxVR1JSZGtSdw?oc=5",
+     "zaman": "2026-12-10T08:30+00:00"
     }
    ]
   },
@@ -4364,7 +4518,7 @@
     "Bloomberg",
     "Bloomberg.com"
    ],
-   "ilk": "2026-12-09T23:30+00:00",
+   "ilk": "2026-12-10T02:45+00:00",
    "son": "2026-12-10T05:30+00:00",
    "hikaye": [
     "abd-cin-teknoloji",
@@ -4373,46 +4527,22 @@
    "puan": 5.5,
    "linkler": [
     {
-     "kaynak": "Bloomberg",
-     "baslik": "Nvidia Warns of Material Fines, Fed Raises Interest Rates, More",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUmdSUkVRTnJsVkl3UGdpcHFWM1EwcjBEemRXdlFtRi01Rzk3OHZOQS0wVlpqclV4d29HQzVxbVNzNXJtUlFpdEN2UnRJRmEyUlJtb3Q4YXNLbm1mOUxYRkhhUENpRXlnUVB0TllDaGtQZ0dqUEhzRFVwbUtYUF9wT1ZjR0JhVEpmclFFQmZBWWMyZHVTZmtXM2UxNlR1VjJMOUl3WlBzT1U2YU4zckE?oc=5",
-     "zaman": "2026-12-09T23:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Nvidia Flags Possible Fines, Fed Hikes Rates, More",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnBOVzVCYXMxMUM5UWJWQlpXbGZRQnRxUWR1NzhUUkZwZ2NnMjFRNG1aLWVzM2stbjM4MFdBTUNRektGR0JMbU45OWN1cGV3NnlXRjF6WElTWmVUMmdKdG5kV2VUZTB2dTVVR2ZZbDlicTVYZW1MemE2dndOalZ6cFBVOVdTZ2pKMEtSX1pURUlzR29ZbzRIb0NYWm8?oc=5",
-     "zaman": "2026-12-10T00:30+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Nvidia Says It May Owe Fines, Fed Signals More Hikes, More",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTktYY0VsNWpFTlI5dFY0YlZxQkphbEpwY3g1N2l0WEFRV2xfWVBmY0QtZm0xcGZKX1N0Umg4bEMwYUg1QmV6djFnVFpGNWQ3NTFnS3VBektBR2lTM1UtZDJ5MmVzUVRyc3lJWmRKQXBJS2sta0RTM3JqWi13eHdtbVhlaUlTWEdEODdNcklpYzQ2cEk4M00wUjJVWDRNWFNhUEtXTzhPQQ?oc=5",
+     "zaman": "2026-12-10T02:45+00:00"
     },
     {
      "kaynak": "Bloomberg.com",
-     "baslik": "Nvidia Warns of Fines, Fed Raises Rates, More",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU3N3ck5DYjBLRFhROHgyYWV2bk1kdWlOZ0gwWnVXTUx2Sm53MzFIVnFZTDBuZ2dHMlZQaExBTHkzRDJvRXNSbkk1QUtXMUxxTVBkUy1LX2RIdkFCdWxuT1Z3R1JrTFBDN0g1ZEdJbURQdkVQLW1EaUtyWTR0LTNMUldUZkVITmJNTXNvZzBJZ252VVd4M0E?oc=5",
-     "zaman": "2026-12-10T01:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Nvidia Flags Possible Fines, Fed Hikes Rates, More",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnBOVzVCYXMxMUM5UWJWQlpXbGZRQnRxUWR1NzhUUkZwZ2NnMjFRNG1aLWVzM2stbjM4MFdBTUNRektGR0JMbU45OWN1cGV3NnlXRjF6WElTWmVUMmdKdG5kV2VUZTB2dTVVR2ZZbDlicTVYZW1MemE2dndOalZ6cFBVOVdTZ2pKMEtSX1pURUlzR29ZbzRIb0NYWm8?oc=5",
-     "zaman": "2026-12-10T02:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Nvidia Flags Possible Fines, Fed Forecasts More Hikes, More",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONnctVi1BZE1ZSmJpWUNlaUo0cTFtbGJadkVMQzAzc3pWVm9QMFVCWHV2T2JOWlhZTUU4WXdYR3pBLVF3NzZnZXQtMzNSWkR3MGVTdW1VSzRGVVNOVlJmdC1vc1J4UzM2ODMwRFJjTzRBNG1JMU5GUi1DZXBrczBFM2F3bVZrc3k2TGJrYnRqNHdTdThTcHNQd3NWbDVMZXJGejJ3eUVsWjc?oc=5",
-     "zaman": "2026-12-10T03:45+00:00"
+     "baslik": "Nvidia Warns of ‘Material’ Fines, Fed Signals More Hikes, More",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUFNuVk54SkJLVzB6Vk10dkFkWGFlTWNWS2tPVFJyS3ZYdXlQcWVPbTh4ZmI4QW11RGx4UXVFOVlBc25WRnFPbEc4aGJkWTNNSmhBRXZvV0xaeF91NHU4ajk4S0wtQkJnMFFLRUVUbGNKZGIxSXRZTENBanEzelRkbFEzeGdZOU5IRjM0MzBiYjhpa1FLZXQtT2NEdUlUd2lNNnZCS2RWUmROdw?oc=5",
+     "zaman": "2026-12-10T02:45+00:00"
     },
     {
      "kaynak": "Bloomberg.com",
      "baslik": "Nvidia Warns of Possible Fines, Fed Delivers Rate Hike, More",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYXdFTzVQaHEwcUd0YjBqb3phdGxxbVo3cVlocmFPYXBGSk16bVhFbVpiVEtxc1Y1RmFHQVBQcjNaWERPcjl6dGpmaXgtUTJhQW1ad3YtTGdGcnZHelVFSHE1MFJIcS1RODI3c3REcERpbTNaZjIycWZ6aGpSVkpMOEhHRFVvblZVSkpDWGlGbDR3VXlMRTE1cFpNMHlkX3loZFJDNDNGOFlVdw?oc=5",
      "zaman": "2026-12-10T04:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Nvidia Flags Possible Fines, Fed Forecasts More Hikes, More",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONnctVi1BZE1ZSmJpWUNlaUo0cTFtbGJadkVMQzAzc3pWVm9QMFVCWHV2T2JOWlhZTUU4WXdYR3pBLVF3NzZnZXQtMzNSWkR3MGVTdW1VSzRGVVNOVlJmdC1vc1J4UzM2ODMwRFJjTzRBNG1JMU5GUi1DZXBrczBFM2F3bVZrc3k2TGJrYnRqNHdTdThTcHNQd3NWbDVMZXJGejJ3eUVsWjc?oc=5",
-     "zaman": "2026-12-10T05:15+00:00"
     },
     {
      "kaynak": "Bloomberg",
@@ -4649,35 +4779,6 @@
    ]
   },
   {
-   "baslik": "What Chip Prices Are Signaling About the Memory Supercycle and AI Trade",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-09T22:45+00:00",
-   "son": "2026-12-10T03:15+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "What Chip Prices Are Signaling About the Memory Supercycle and AI Trade",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdm1BODBNenkwblJ5Q19DUS1xMGpESGRCZUo5TXVZVzVZNmFOUjZ2S09EU1lkVTQ2WHJncmNNRXV3TG82N2tsckhGaUpUa3dyTkJweWpTVE1GT1BCWXNpbVY5Wjk3ZzliTHl0Mmh2UTVPeVloeDd0ZHJDWVNidXZQQW1rWm9vQlVCdTB4dlBhb05jVk9oQ3loMTREWmhBZzF6UW8tT0RmdHkxTVNRdF9xSVFxRXpYRW5pRzZOOElzUmpBckk?oc=5",
-     "zaman": "2026-12-09T22:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "What Chip Prices Are Signaling About the Memory Supercycle and AI Trade",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdm1BODBNenkwblJ5Q19DUS1xMGpESGRCZUo5TXVZVzVZNmFOUjZ2S09EU1lkVTQ2WHJncmNNRXV3TG82N2tsckhGaUpUa3dyTkJweWpTVE1GT1BCWXNpbVY5Wjk3ZzliTHl0Mmh2UTVPeVloeDd0ZHJDWVNidXZQQW1rWm9vQlVCdTB4dlBhb05jVk9oQ3loMTREWmhBZzF6UW8tT0RmdHkxTVNRdF9xSVFxRXpYRW5pRzZOOElzUmpBckk?oc=5",
-     "zaman": "2026-12-10T03:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Golds Holds Gain as Traders Assess Fed Signals on Rate Hikes",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4730,34 +4831,6 @@
      "baslik": "Oil Steadies as Robust Supply Outlook Outweighs Tanker Attacks",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVjJvcUF6YU1nck9Ma3hJVDA3OC1Wb2t4VTlxd2xpak1DcEttdlZlajJrSmtIZjA5WVdjMEtGUGdRcTZ1VXUycGdEMXJZbFgxMnBPb3JsTXM4NE5LR2lPZEZpTk5WckhJLVI5b3A2aEUyOWJ2N3JYUXkxdXNfbkNYZ3VHNjJoRno4R19SQnk5U2dHWDB4ZUIzNVhaSzlkZw?oc=5",
      "zaman": "2026-12-10T02:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "JPMorgan Is Building Its Own AI ‘Foundation Models’",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-09T23:01+00:00",
-   "son": "2026-12-10T02:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "JPMorgan Is Building Its Own AI ‘Foundation Models’",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbE9wTVJnNWQxMnU0bVdYZUJBeGYwc0FMMjhRa2tKSHZpQkFOdWt4WXpDNnlobUJkOHZHc0Myc0d3cUhxbVQzbmJoRDE4NDVVZF9LSGdqV25Ibm1aNGlpMG90UURKV1lhcjVybU5CcFlYZUJHRDBjMTBrS01kc0EtZmNmd294MmNvVHpqUmRUcE1aVTh2MVJWcHRXcFd4OWVFUEpVRUJrVTM0dEdyRGlqM3FtdnZzODVQdkE?oc=5",
-     "zaman": "2026-12-09T23:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "JPMorgan Is Building Its Own AI ‘Foundation Models’",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbE9wTVJnNWQxMnU0bVdYZUJBeGYwc0FMMjhRa2tKSHZpQkFOdWt4WXpDNnlobUJkOHZHc0Myc0d3cUhxbVQzbmJoRDE4NDVVZF9LSGdqV25Ibm1aNGlpMG90UURKV1lhcjVybU5CcFlYZUJHRDBjMTBrS01kc0EtZmNmd294MmNvVHpqUmRUcE1aVTh2MVJWcHRXcFd4OWVFUEpVRUJrVTM0dEdyRGlqM3FtdnZzODVQdkE?oc=5",
-     "zaman": "2026-12-10T02:01+00:00"
     }
    ]
   },
@@ -4939,6 +5012,41 @@
    ]
   },
   {
+   "baslik": "Nvidia Warns of Fines, Fed Raises Rates, More",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-09T23:30+00:00",
+   "son": "2026-12-10T01:45+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "abd-ekonomi-fed"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Nvidia Warns of Material Fines, Fed Raises Interest Rates, More",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUmdSUkVRTnJsVkl3UGdpcHFWM1EwcjBEemRXdlFtRi01Rzk3OHZOQS0wVlpqclV4d29HQzVxbVNzNXJtUlFpdEN2UnRJRmEyUlJtb3Q4YXNLbm1mOUxYRkhhUENpRXlnUVB0TllDaGtQZ0dqUEhzRFVwbUtYUF9wT1ZjR0JhVEpmclFFQmZBWWMyZHVTZmtXM2UxNlR1VjJMOUl3WlBzT1U2YU4zckE?oc=5",
+     "zaman": "2026-12-09T23:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch Fed Raises Interest Rates and Signals More To Come",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZW9DU2FVOU9lQkR5UWF0VXE4bzBpVU55bHktbEVlZ3Z3bEMzYXpQWEFOX0VfMVIxcEdtRHBnVTRtMWw2andtVkNGbEk1alRWUV9FQjZLeVJiWTJncVVBNnB4N0RaaFBDVDE1aTg2SGdXQ290SWVDNTV1QXp5OURTOTlwQk1tNkZSeTZOeDJQT0tEVktSZzJjRjBHWjdPMUUxb0ZFWG1R?oc=5",
+     "zaman": "2026-12-10T00:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Nvidia Warns of Fines, Fed Raises Rates, More",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU3N3ck5DYjBLRFhROHgyYWV2bk1kdWlOZ0gwWnVXTUx2Sm53MzFIVnFZTDBuZ2dHMlZQaExBTHkzRDJvRXNSbkk1QUtXMUxxTVBkUy1LX2RIdkFCdWxuT1Z3R1JrTFBDN0g1ZEdJbURQdkVQLW1EaUtyWTR0LTNMUldUZkVITmJNTXNvZzBJZ252VVd4M0E?oc=5",
+     "zaman": "2026-12-10T01:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Asia Stocks Sentiment Upbeat After Fed Hikes Rates, Analysts Say",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5051,30 +5159,36 @@
    ]
   },
   {
-   "baslik": "Fed rate hike will hit those with credit card debt hardest – NBC Los Angeles",
+   "baslik": "Fed raises rates, sees potential for more 2027 hikes than expected",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "AP News",
-    "nbclosangeles.com"
+    "Bloomberg",
+    "Reuters"
    ],
-   "ilk": "2026-12-09T22:45+00:00",
-   "son": "2026-12-09T23:45+00:00",
+   "ilk": "2026-12-09T23:15+00:00",
+   "son": "2026-12-10T00:15+00:00",
    "hikaye": [
     "abd-ekonomi-fed"
    ],
    "puan": 5.5,
    "linkler": [
     {
-     "kaynak": "AP News",
-     "baslik": "Fed rate hike will hit those with credit card debt hardest",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYXZkRURmRDV2Z013WExxMVZfMmhaNWNKLW1NSmpZRXN5MzRycThkWXdvNVJ0Umd4OFh6MWxzY2RiRHp5Z3E2bE5iU1B6Y0JZSXpSYWVYdzJjV1AwR3FqRmRCNWpxRktOMHgteE9aOGtuYmEyZnBWM1E2SkdwMm8xTFhCTXByTGhPU3dHQUV3a0dCY0ZyQkhpY1ZfcjduT24yMHlVeA?oc=5",
-     "zaman": "2026-12-09T22:45+00:00"
+     "kaynak": "Reuters",
+     "baslik": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+     "zaman": "2026-12-09T23:15+00:00"
     },
     {
-     "kaynak": "nbclosangeles.com",
-     "baslik": "Fed rate hike will hit those with credit card debt hardest – NBC Los Angeles",
-     "link": "https://www.nbclosangeles.com/news/national-international/fed-rate-hike-will-hit-those-with-credit-card-debt-hardest/3980601/",
-     "zaman": "2026-12-09T23:45+00:00"
+     "kaynak": "Bloomberg",
+     "baslik": "Watch Fed Raises Rates as Warsh Signals More Hikes in 2027",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WM2dZVkxadXhNQ2dfRUdiOU5LUmVudmNwUDh4TW14eHA3ZUxadHFLbU9vM045M0NrVlllSk1nc3pIMFJhSnMxeTc0bG82VU1Ec2V0bGQ3ekVnLXVWYm12eUZiencyOExOUjV6TU5FQ3Fua3Nwb3BZMWtNYi1qSVE?oc=5",
+     "zaman": "2026-12-09T23:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Fed raises rates, sees potential for more 2027 hikes than expected",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rQUlYZGh3M2I1cW9wMkJOTDRFcW0zNW42eFRtUmlPTEUzTmhkN0VtS2RjQ0hpM1JueDFwUG1xa3hkMTF5bS1wZGZoWWVXX2UzVjFZeVBscFk3OWdzS2hJanhubHB1Mk0?oc=5",
+     "zaman": "2026-12-10T00:15+00:00"
     }
    ]
   },
@@ -5327,6 +5441,112 @@
      "baslik": "Nvidia cuts CEO Jensen Huang’s salary to $1, bars new awards through fiscal 2028",
      "link": "https://www.aa.com.tr/en/americas/nvidia-cuts-ceo-jensen-huang-s-salary-to-1-bars-new-awards-through-fiscal-2028/4153775",
      "zaman": "2026-12-09T23:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-09T23:01+00:00",
+   "son": "2026-12-09T23:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+     "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+     "zaman": "2026-12-09T23:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+     "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+     "zaman": "2026-12-09T23:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Knesset confidence vote on Eisenkot government moved to 5:30 p.m. on Thursday",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-10T10:01+00:00",
+   "son": "2026-12-10T14:45+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset?",
+     "link": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset?traffic_source=rss",
+     "zaman": "2026-12-10T10:01+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Knesset confidence vote on Eisenkot government moved to 5:30 p.m. on Thursday",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUmQxUS1xNndxSlpLTkhucWpvclBRaF9CNENYRm9VVXlvMVE3b1pYSHBpdWkyR2NaSVlaamgxVmZpb1FKRExUSF8xOHpacy1HWmVqQllaYkdGb1pqanVNbFRuLUdQempWWkhpVV9XcDJKZVk3OWNwSngwZEpMNm1aWENjMnlaSnJDWVROV09hRXRkdXNlVW1iSXQ5VjRxcnFHbVZmd3MwdlRBVk1UYmJOMWtqZ1VlMDRRMHhnQ1l3?oc=5",
+     "zaman": "2026-12-10T14:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "UK imposes sweeping visa ban on Eritrea over refusal to accept migrant returns",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Euronews"
+   ],
+   "ilk": "2026-12-10T12:15+00:00",
+   "son": "2026-12-10T14:45+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Britain hits Eritrea with a sweeping visa ban over refused migrant returns",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObVcxMlBQS3RwV1Q5VGZmN1RSaVJTRHAxekFRNzF6VDdqdXlwTG9KUDh1Z19PUzNlOG5RNW5SblVGUGJEcTdBcnRQc1hLUVVQRElPNDE3a3l2SUVuUXBZV0VHUEtqcnEyZFlMUzBUV01qODhXdmwtZk9PbU5UM2ZXUVkwSUVOT3VuOTF2TEdWZXZWNHkza25aNFB0em5nZw?oc=5",
+     "zaman": "2026-12-10T12:15+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "UK imposes sweeping visa ban on Eritrea over refusal to accept migrant returns",
+     "link": "https://www.euronews.com/2026/12/10/uk-imposes-sweeping-visa-ban-on-eritrea-over-refusal-to-accept-migrant-returns",
+     "zaman": "2026-12-10T14:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ajda Pekkan’ın 373 şarkısı için telif krizi: Tazminat davası gündemde",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Cumhuriyet",
+    "Gazete Oksijen"
+   ],
+   "ilk": "2026-12-10T14:01+00:00",
+   "son": "2026-12-10T14:45+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Cumhuriyet",
+     "baslik": "Ajda Pekkan ve yapımcılar arasında telif krizi: 373 şarkı için ihtarname",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSXNmcFBnT2FMWnJRUWdSNUZfZ2I1cE4tQi1NaURpSWNqZGRxNUgtd3M3Nkd3MlR4Z2hTeU1aYjZmVy1RWThvQnc5RTNGeUxkUVJScDBLcTlSRU4yZkxwMjFmNDFpN3pzVUd3X2FiSEpHdUNDUGxkOWVCRlhtQVdrWVU5cXNvUEVMaTRIaVprUmgtVlg0OFY1ZlRrc1ZwVlVJMENoczJETG5CdnVWSF9weWdkM05iaWk0?oc=5",
+     "zaman": "2026-12-10T14:01+00:00"
+    },
+    {
+     "kaynak": "Gazete Oksijen",
+     "baslik": "Ajda Pekkan’ın 373 şarkısı için telif krizi: Tazminat davası gündemde",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYmpKS3JNUHk1RE9tcE4yTkxOa1JSRlRrN3MzRXVvNXFYWGFKRVJscFNnQkpLN293YTZzNHdmT2QtcnBFeTkyeVpnUU4yb3ZadG5QRXVZYVBvNHBtNGh1NXNkenBpdzMzWG9meUdCOGRKaEZSVC1aNTB4djBKTmNxY3hiUUROaWtvSERLUk5zNlBPSWRpUVJ1Q1huREdreHFGMEUtM2Zn?oc=5",
+     "zaman": "2026-12-10T14:45+00:00"
     }
    ]
   },
@@ -5602,32 +5822,6 @@
      "kaynak": "Reuters",
      "baslik": "Eight areas in South Sudan at risk of famine next year, hunger monitor says",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWEh5bDVWLW13Z1hlX1NNUGNndmhyM1JiOU5ENzBlQmJjaU5SUmlYMGMxTUpLRUJ0aUdmamVFd3BlSk5hdF9NWmZSSFc4U0t0bjUxcFVkc282ekdxdFhmSXl0alp3VUxRS2QxdExfeHpWc19LbkVIaUxPMENrMlc5bmQ5aDZNVXNiOGREQ0dsS1lJd2k5MDJMa19LQmpNTVFGMFVhZ1JQdEhfc2dQeEl6ZHg0Rnd1Vm1rNWUwZ3pHdVFiN2s?oc=5",
-     "zaman": "2026-12-10T14:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "FIA confirms Formula One return of V8 engines for 2030",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Reuters"
-   ],
-   "ilk": "2026-12-10T12:45+00:00",
-   "son": "2026-12-10T14:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "FIA confirms F1 return of V8 engines for 2030, introduces rally superlicences",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQktLeDhJcFNLN0NOTGZkeUtYdlVaNWJ4REs2ekwyMDBYS2lIQ1ozWGdicnJCX01fRE10NGZRSkhuT2h2VnFDNkFDdWhBVWxJbEhCaF9mNnQ3eEpvNWN4STVnVlQyNzRxQmRnUEhPZmdXMklWNEF3R1RybkcyM3hBRHgtcVg4emNjUzd0UzF5ZmlYTm1kMm9Qc2ZNOElqcXdiS2c4MXhnNkRIaTBadlFOamY4R1RuZGd0emppUHRB?oc=5",
-     "zaman": "2026-12-10T12:45+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "FIA confirms Formula One return of V8 engines for 2030",
-     "link": "https://www.aljazeera.com/sports/2026/12/10/fia-confirms-formula-one-return-of-v8-engines-for-2030?traffic_source=rss",
      "zaman": "2026-12-10T14:01+00:00"
     }
    ]
@@ -6315,194 +6509,6 @@
      "baslik": "DeepSeek Plans IPO at $250 Billion Valuation, Report Says",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTzlsZFNNVmFLRFVBYUxIY3NkWjdxaVZQN2UzUnhiTU5LelFENUtDemlSZVp6NzEzVmt5c3hjYXpZUUxpNS03UkN0OFhXeWNIZ3F3UG5TZ0tPZ2sxZEFtTkszSXRCc2hjOGkxaTBGb1N0YnlxOXhmamZYOGdUNUx6V3YxbmJTS3JsRzVWZ3Y0ZjFmQ0dPLVB2dGU1dFRINmt0NnotUm1VUzYtdTFJNTVv?oc=5",
      "zaman": "2026-12-10T09:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "EU reaches key agreement on digital euro",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "DW"
-   ],
-   "ilk": "2026-12-10T02:15+00:00",
-   "son": "2026-12-10T09:40+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "EU reaches agreement on digital euro, stronger safeguards for cash payments",
-     "link": "https://www.aa.com.tr/en/economy/eu-reaches-agreement-on-digital-euro-stronger-safeguards-for-cash-payments/4153796",
-     "zaman": "2026-12-10T02:15+00:00"
-    },
-    {
-     "kaynak": "DW",
-     "baslik": "EU reaches key agreement on digital euro",
-     "link": "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-10T09:40+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trump celebrates Hanukkah at White House, hails support for Israel",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Reuters"
-   ],
-   "ilk": "2026-12-10T03:15+00:00",
-   "son": "2026-12-10T09:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Trump invites two Democrats who bucked their party over Israel to White House Hanukkah receptions",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOajREYjR1SklGTlc2UTg5T3JnQW5LWUt3UUJpdWNxak0xbnlSRnYtU1AtQzNhT3FBbFFjMUE2alJNcV9XQkdCTXNmTExhUFNqUGZ0cU83SUNNOXYxVXNaWFVzbF9rYzh6eTRieEtsam5iNlp0akFiQ1NpeWJXSDI2MW5ZNXkzUHVUTXNuNGFPVWdHUWZjblFnTFZJNFFHTWJMTmdSZQ?oc=5",
-     "zaman": "2026-12-10T03:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Trump touts support for Israel at White House Hanukkah party",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SZGg4WHR1UUNvTDJxUS1IZ3c3RkpETFhjbGh3WTJZN1JXUEE3UjF0QURUcHhRc3UzMXRET1Z4QXFiU1AtcV9xRi1LaGFmM2xGa2UxTTUxTmdQdlFfN3l2Z0YtSHgySnM?oc=5",
-     "zaman": "2026-12-10T04:39+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Trump celebrates Hanukkah at White House, hails support for Israel",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLUZwcXltenloR1ZBSEljbDE0SnFFRGRhck1UVmRRd2s4dkY2TndIczI1TnVCQzY5WGUxWmpkYUtRTjduazhKZzJSYVIwZXcyWkNYU0huTDhZdm9vdk52NXFLdDNVWTdtOFlqblBybDdabU5fd0NBWHE3Qjd4d19waVVmQ2NNdnFVc1dLeWV6YXVEVHNyRU9nbnBfb3poVHV1VHlWbzUtZDZrbjgtU0VFZDh0d3M3NEVJRnYyZE5PYjA?oc=5",
-     "zaman": "2026-12-10T09:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "AfD takes power in Saxony-Anhalt",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "France 24",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-10T07:01+00:00",
-   "son": "2026-12-10T09:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "As AfD takes power in Saxony-Anhalt, Jewish leaders weigh how to engage without legitimizing it",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdFpLZFRpUC1DZDAtR0EwMlR5bHF6SXJpNGh0U3g4NGxXNkI4a0xFeHVfc1cwczFoWEhrVkxMYUdULThSblNPZWowR2M1QXpBUU9CN0c2N2FUX1VfUmxuZkdyWW54RFgxUHNRd2ZPSEs5Nm5McEV1cUtBWVE3dWVyNnVGZlA4N3I5dWxZQ1VLTVUtMllabm5JbU56aS1jdk1ENUdqN19LaHYydGh3QWNVNk1ldzVYaFlLMHdsRnN1S25NUlnSAcgBQVVfeXFMT0VFd2p6WWFKeFdfSG1WQk5tYTMzRzlPaXhKeDluNGIxdGdBcHBhMER1ckdELVB0RmNpUjFIdDZmUGM1aVpHcEVYQ0NReHJZVXNDTXBYSERwZU5Qd1IybXVMSXNEd1ZYMmJYTUYwTnVlWXZaR1VzUjdYV1lhNjZ6dURHZFozU3hfenJPTUdyUHZwYUptWEJFRGhUTHJEbEZ0UDVHUjhOTm5VZWFLZHBhYlJhdnVQNG5iRGlvNHhLM1BVa08zS1dfZVY?oc=5",
-     "zaman": "2026-12-10T07:01+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "AfD takes power in Saxony-Anhalt",
-     "link": "https://www.france24.com/en/video/20261209-afd-takes-power-in-saxony-anhalt",
-     "zaman": "2026-12-10T09:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Mega Millions ticket sold in Illinois wins massive $781 million jackpot",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Fox Business",
-    "WGN-TV"
-   ],
-   "ilk": "2026-12-10T02:45+00:00",
-   "son": "2026-12-10T09:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Fox Business",
-     "baslik": "Lucky Illinois lottery player lands massive $783 million Mega Millions jackpot",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONzYyZmRJLUo4VnFXVkRIMk1Jc3p3eDNyYW9BX2NOZHFOWEVxNTByV0cwbUI0aTFzT3VnZFByUmxpdWowWjFFNklQYzhiOW9sQWFicGZhZHpZY3p1QWhrcXQxOUJPTzhQUm9zSktfVDNDS3BhX0xHYk1DUndQOGlGT3dGNUlscjI4N2pISV9oVGloVVVuamhFZVdlWGlHRGxjU3YtUXkzQkotekdTNldnX2ZqUGptUdIBuwFBVV95cUxOaE16V1dRTkVtLXUwRXd3UjR1QzJfMVRzY3V1bHBTTzZuSzFlN0tjZ29yNnF5Ti1LQUkyRjBaVHQxdHlpbU1tTnMtVmt6dFhfN2p5a3VXNk9vbUtXbkhJQkMxdDhadUt2WmxyM2tIZ1Zxb3BZa01kUTB2WE9UWENSNUR5Z3JBeUxYRGQtbWNla3lFdTVHUk9fbmNJd21XS1VoeG1CdzUtZkNJOGRrcGNqeWdFS0xHcm12ZDNF?oc=5",
-     "zaman": "2026-12-10T02:45+00:00"
-    },
-    {
-     "kaynak": "WGN-TV",
-     "baslik": "Mega Millions ticket sold in Illinois wins massive $781 million jackpot",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaXR4ZXNFcXZ4bzc1VDhFWkxvQUNVLU9uaklYNy0xbDdNX0s1b1JtMWxoblprYlMxVFJfLWh4eXF3elN0VWpqMEtjNUYzTERKNVl6dzYtNlM5X012WUZ2c0lScDJXMXNKcnhnSzNpVjdBemwxSkxlWE5TdFQ2amZpZjVhNlU2Z1A0VEJIWnRtZnNaQWFDb1FBLWJn0gGfAUFVX3lxTFBMNzl5c1poVWNvNzA4bFBDV2NhZDNGZExqVmpSNHJZOHhWSDM4cGxpLUV6dTlQQVNoeVNVLVRGX1FkVEg1ckdnVUtnYW5xc1RaRVNBQnVyYlpzUkREc1lSaXFHTlFCOG5nY2FkMGtQMHRyYjNzckFhSGNmbkk3WVNsWERYV0lLX2NuTGU5a0pDR0Q3bENOTlFxbnlVWGVxaw?oc=5",
-     "zaman": "2026-12-10T09:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "German Far-Right State Premier Issues Warnings in Berlin Debut",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "DW"
-   ],
-   "ilk": "2026-12-10T08:37+00:00",
-   "son": "2026-12-10T09:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "DW",
-     "baslik": "Germany news: Far-right state premier makes Berlin debut",
-     "link": "https://www.dw.com/en/germany-news-far-right-state-premier-makes-berlin-debut/live-80186628?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-10T08:37+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "German Far-Right State Premier Issues Warnings in Berlin Debut",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN1drRGNlbHIwejE0WDhtVGFjd0FiQ3F3MDhDT083N053RFRPd0w5REdfY3V0SHgwWEphemxFeGEzemJ0UzlDMFdKRHd0N1FOZ0RDY2N4UHR2MUtsYmxFSEpaQnZOUzJNcHpLdUFBYXZtaTNmcTZaMXZ4YTVXS1BEU3ZMM0c1M0FQMXFLY0RVT0NDTjFvUnZDdGdWRkNuN3ZRTTN5Z0VOY29FcEhMTERldzhpYw?oc=5",
-     "zaman": "2026-12-10T09:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Meta Loses Top Court Spat Over EU’s Antitrust Document Demands",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "Reuters"
-   ],
-   "ilk": "2026-12-10T09:01+00:00",
-   "son": "2026-12-10T09:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Meta loses court fight in data spat with EU antitrust regulators",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXc5OFV5THlKSnU4N1hoSGlOSDc2d0xKWmdKLXBKRmVLaE1CdjZKdURkOXhWM1RGRUduT2dDazBSWjBLSFR1X2ZraEpyY01tLTU5Z3BHRDZUVmhjQklEcWVOZXZhSHlUNzZ0X3Y0SFhRNThXbS12X3UtTC0tc3RBaHZlZ0lpTFFMSXYzTGhrWFJCaEdMbVlYZ1RiWDRzVVJoekROOVZB?oc=5",
-     "zaman": "2026-12-10T09:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Meta Loses Top Court Spat Over EU’s Antitrust Document Demands",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTUNGc0tBR1NZaFR4XzF0RHEycWJGU2psR2R6YmxVRXVtbV9Xc1laSHNTNFBRSWRzcjNrNW11VDhuMjdEcFBNdk9jbW51R1hIUENRVHNXNlQzN1hrMTlETlUxTVB3NTBGUUgwLWxrN0RyMks5OXRFNjZqYjFmWVFDZUlldEF3MDNkRXA3WWY5TVhBVjVKV0hiMTJpaVR2S2daWWhBV1BaNE1VZGpGRTVaY0tzZw?oc=5",
-     "zaman": "2026-12-10T09:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Valor Equity Backs Drone Startup Auterion at $1.8 Billion Value",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-10T07:15+00:00",
-   "son": "2026-12-10T08:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Valor Equity Backs Drone Startup Auterion at $1.8 Billion Value",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb3otaF9OOTlHZUdHM1NJQjRhenJYNkFrVlcxbm5yX3ZKS21fVmQxM0FJWU1OcGxDUko3NWFJZEFseG8wOW8zNEhScjhWNlFWcHBmZmxVcTJNSklLSFpHTWJvQ0xjZXlHQURoaEJvRVdDbmJIT0Y1VHBGbjhZR1NCdHAzOVA0OTBPLWtjNUJyNUQxQlJGWkM4eXo3LWoxdHhBQVNzWGl2RDQxeVVUZVMtZVA1Zw?oc=5",
-     "zaman": "2026-12-10T07:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Valor Equity Backs Drone Startup Auterion at $1.8 Billion Value",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb3otaF9OOTlHZUdHM1NJQjRhenJYNkFrVlcxbm5yX3ZKS21fVmQxM0FJWU1OcGxDUko3NWFJZEFseG8wOW8zNEhScjhWNlFWcHBmZmxVcTJNSklLSFpHTWJvQ0xjZXlHQURoaEJvRVdDbmJIT0Y1VHBGbjhZR1NCdHAzOVA0OTBPLWtjNUJyNUQxQlJGWkM4eXo3LWoxdHhBQVNzWGl2RDQxeVVUZVMtZVA1Zw?oc=5",
-     "zaman": "2026-12-10T08:45+00:00"
     }
    ]
   }
