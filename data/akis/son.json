@@ -1,9 +1,11 @@
 {
- "guncelleme": "2026-12-10T01:01+00:00",
+ "guncelleme": "2026-12-10T01:15+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2237,
- "hatali_akislar": {},
- "iki_kaynakli": 281,
+ "kume_sayisi": 2229,
+ "hatali_akislar": {
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 284,
  "kumeler": [
   {
    "baslik": "Nvidia says it may owe large fines related to Taiwan deliveries",
@@ -229,6 +231,48 @@
      "baslik": "Atlanta Zoo Welcomes Back Pandas At New $6M Habitat | News Radio 920 AM & 104 . 7 FM",
      "link": "https://newsradiori.iheart.com/content/2026-12-09-atlanta-zoo-welcomes-back-pandas-at-new-6m-habitat/",
      "zaman": "2026-12-09T23:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Australia hits TikTok with first fine over social media ban",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "BBC World",
+    "Nikkei Asia",
+    "Reuters"
+   ],
+   "ilk": "2026-12-09T16:45+00:00",
+   "son": "2026-12-10T01:15+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Australia fines TikTok in first enforcement action under social media ban",
+     "link": "https://www.aa.com.tr/en/world/australia-fines-tiktok-in-first-enforcement-action-under-social-media-ban/4153452",
+     "zaman": "2026-12-09T16:45+00:00"
+    },
+    {
+     "kaynak": "Nikkei Asia",
+     "baslik": "Australia hits TikTok with first penalty under teen social media ban",
+     "link": "https://asia.nikkei.com/business/technology/australia-hits-tiktok-with-first-penalty-under-teen-social-media-ban",
+     "zaman": "2026-12-10T00:30+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "TikTok first company to be fined under Australia's social media ban",
+     "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-10T00:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Australia hits TikTok with first fine over social media ban",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc2F5eWJpUFZwdzZBaDFlRGZvUjl6OWxJSWdkazJMRmt2czdBeVByOVlSMVVNZFh3RGQ1VTdLQmM1ZE5FOGUzejMzdGg4NGxTa1poaDF3SWNnRS05c0JZdFRpNUJKakthMVRfem5LVXBoNDFhSkhqRkdIaWdZb19RWUJDd3JSYW15VUNsMGhGZnRyc3pxTHg1WEgtd3RuRkVwU2xUTnM2UjJraTNpcE5nZEZFS0I?oc=5",
+     "zaman": "2026-12-10T01:15+00:00"
     }
    ]
   },
@@ -953,41 +997,6 @@
      "kaynak": "BBC World",
      "baslik": "World on borrowed time with AI safety, Microsoft warns",
      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-10T00:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "TikTok first company to be fined under Australia's social media ban",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "BBC World",
-    "Nikkei Asia"
-   ],
-   "ilk": "2026-12-09T16:45+00:00",
-   "son": "2026-12-10T00:45+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Australia fines TikTok in first enforcement action under social media ban",
-     "link": "https://www.aa.com.tr/en/world/australia-fines-tiktok-in-first-enforcement-action-under-social-media-ban/4153452",
-     "zaman": "2026-12-09T16:45+00:00"
-    },
-    {
-     "kaynak": "Nikkei Asia",
-     "baslik": "Australia hits TikTok with first penalty under teen social media ban",
-     "link": "https://asia.nikkei.com/business/technology/australia-hits-tiktok-with-first-penalty-under-teen-social-media-ban",
-     "zaman": "2026-12-10T00:30+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "TikTok first company to be fined under Australia's social media ban",
-     "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-10T00:45+00:00"
     }
    ]
@@ -2015,6 +2024,35 @@
      "baslik": "Germany: Merz vows to protect rights of everyone, including minorities",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR0loNzhPVjB1YThxRHNCZ2pJbUd3MHgxMFFZcmI4enJjZFNFQWRsNzdnTUh6SlZVUDQ4MG5jcndDd0kyR1U3WHBkM3JFQkNMT2RrNlYxenF2b0plR1g4bm1nVUd0TlRVWVJubHY0VDJrMjFqNG5ITlRfOVdKVVZLY1JSV245T3FfLTRFMTduUHQtZjJYVzFYZFlsYjd6eGFWYXRaNXQzWQ?oc=5",
      "zaman": "2026-12-09T19:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Anthropic Bans Claude From Cryptography Work",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Newser"
+   ],
+   "ilk": "2026-12-09T14:15+00:00",
+   "son": "2026-12-10T01:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi",
+    "kripto"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Anthropic restricts Claude’s cryptography work as concerns mount over AI's rapid development",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSE5BVWxVSHhOT1BpZ3NOVXpXaHl4RVRuZldfM0x5aHpJWXJsN2k0SlVqM19HTzkyNVJIdUdDaGlOSVUwQkwzMFNnUzJYUHFlSDQtR1g0ZjZCSjVWZ0Q5V2M5a015andaMlVFM2w3bkY5WUhMNVpJMG0zUFNiY2p3cW9kSGRsdDVVRklXVTFsNDl0TTRaXzBxbXRYaGFmQjJLY19PcTdBUWJoUF84X01MQmJlSzZOcjBXVjhUUV9fbmQ3T21GNkNkblpEeUtNWWQ3VmZDVi1ZWUVIVEZQSHk1RDd3?oc=5",
+     "zaman": "2026-12-09T14:15+00:00"
+    },
+    {
+     "kaynak": "Newser",
+     "baslik": "Anthropic Bans Claude From Cryptography Work",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTlNBSHF6MEM4YmIybXh2bkVTemNNaDU2dHhJQm9aSlBiS1Zib2hYRW84dXZIWHZiOTZuY0J6ck5VWld1dlJuZFpsNjRiNlRnZjFxREplYVpBS0xMa3lpSGdRVkhFWWpsZ21MMzdOY1lFMThXWVQya0pUaTRvRFJWQjhnNm1ER2hDZHFrUll3WQ?oc=5",
+     "zaman": "2026-12-10T01:15+00:00"
     }
    ]
   },
@@ -5255,6 +5293,190 @@
    ]
   },
   {
+   "baslik": "Serbia’s students pick medical doctor as PM candidate",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Reuters"
+   ],
+   "ilk": "2026-12-09T12:01+00:00",
+   "son": "2026-12-10T01:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Serbia's students pick little-known doctor as their candidate for PM",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMldNdWYwNEdsTy0zeTd0M0N0SVpoYk8zRndBZEh3RVdhZll6Smx0NkhSNjV1d25ubnJ6X05GM1NFcnV1QzIzWi1Cd3d2OHpxR0FyajFRYm9lc29mSHBlbGJvejk3S3AwM0M4R2w1Tk1xVW5sVnEyZS1VSU9uVDdUNVhLVTBmQXVobGdrQUU3YndDeFZYblY2bFQ3elhseHk1RzlhMTUzUUZ1NnY3bFdr?oc=5",
+     "zaman": "2026-12-09T12:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Serbia's students pick little-known doctor as candidate for PM",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMldNdWYwNEdsTy0zeTd0M0N0SVpoYk8zRndBZEh3RVdhZll6Smx0NkhSNjV1d25ubnJ6X05GM1NFcnV1QzIzWi1Cd3d2OHpxR0FyajFRYm9lc29mSHBlbGJvejk3S3AwM0M4R2w1Tk1xVW5sVnEyZS1VSU9uVDdUNVhLVTBmQXVobGdrQUU3YndDeFZYblY2bFQ3elhseHk1RzlhMTUzUUZ1NnY3bFdr?oc=5",
+     "zaman": "2026-12-09T14:01+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Serbia’s students pick medical doctor as PM candidate",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/serbias-students-pick-medical-doctor-as-pm-candidate?traffic_source=rss",
+     "zaman": "2026-12-10T01:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "PLN to USD Exchange Rate",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-09T12:30+00:00",
+   "son": "2026-12-10T01:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "USD to QAR Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10ejJPdTZ1SVFVdldjRHo4VDF6VWVKcXMyb1didEFYNU9zWWFIWWh4X3JvbFkwWklSUkZRMDBOMWw3Qi1VZEsyNWctQjZRX2o4V2Y4VA?oc=5",
+     "zaman": "2026-12-09T12:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "USD to AED Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBld1BNSU5PYjVKR2lXVU1NamNTZUMweU9FMlN4bkpXWW8yaUd1bmVfOWg2dGdSbUVKSjVfcUR2ZjZ6MUxTdmx3OC1iYXl1bEJsUFlkdg?oc=5",
+     "zaman": "2026-12-09T13:32+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "PLN to USD Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oWUw5VjNnNmtGSzA5M0o1enl4a0xQOUdjcXphNEJVT2pHSk0yeUJ6aUJPaU9KSnN2bWlvOXk1RzhPcHVlbWRDajFKenZ4Z3BybEdmNQ?oc=5",
+     "zaman": "2026-12-09T14:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "USD to OMR Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OU3F2TDZ0SFdaZ1dyR2JvYlBRaEppX2N4WUcxdzdhVGRXSmFzTml1eEdrQkR2SXJraHRoTUgzNXNuQ1lHS2R6Q09rekJna05tQWhyag?oc=5",
+     "zaman": "2026-12-09T14:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "QAR to USD Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Pb3BBTHJjQ0RLT0NhTlk4TE92MDFWY3BqeWpJSkExU2J4OTFHdUtqU2JjbzJJU05Fc0syWHJjanJvLV83c2JzS2w1Y3k3bGkzX2U0WA?oc=5",
+     "zaman": "2026-12-09T14:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "NGN to USD Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRS2VXZFBKOGZKNlFIZ0NjVzl4YWFVaC12VENZOEp0T0NncEQzZ0o0T1NBZU1zRG1INjVQSEExZTlfQmxXYzZuT01IbWVEMlFDVVZ4MA?oc=5",
+     "zaman": "2026-12-09T14:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "PLN to USD Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oWUw5VjNnNmtGSzA5M0o1enl4a0xQOUdjcXphNEJVT2pHSk0yeUJ6aUJPaU9KSnN2bWlvOXk1RzhPcHVlbWRDajFKenZ4Z3BybEdmNQ?oc=5",
+     "zaman": "2026-12-10T01:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "EUR to CAD Exchange Rate",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-09T14:45+00:00",
+   "son": "2026-12-10T01:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "BRL to CAD Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5RTVrNWVzWGkyYTFFTEJOSl9OZGR1ckxKcDRMZTVka3ZaT3FUVGphT1NNd21yTGdGZjNOQktidkhqbmphTE5rZUNkeHpNRHBMakkzSQ?oc=5",
+     "zaman": "2026-12-09T14:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "EUR to CAD Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5bU1sZE9SUU1lME5GZEhLb3RfenJwcFBhcmJvZ0IwLUdDWkJSNDhTa1NhdEQ4VnczTDFaMjZPVl9OUTJEM2djelFSdjJBbm9uVTBRUw?oc=5",
+     "zaman": "2026-12-10T01:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "RON to USD Exchange Rate",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-09T19:30+00:00",
+   "son": "2026-12-10T01:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "USD to BWP Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4eXZGWmNWQm5yamI4bUI4UU4wWXk1QU82Nl9NMVA4ZGM1bmEyRWZRSlJmdUVzZ0V4NTAyUGhiWTlrQUl1TFBSQldXYThZVmZNYmEzTA?oc=5",
+     "zaman": "2026-12-09T19:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "USD to MKD Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTSm8xTHdQTnRJNWpTTHNVY0xJdjlGS2t6QVJwZGQ5TkZpRC1iZlZqa2VOSTgyQ2llSHBUWV8tUVJoS2VTTC1FeTJpa1ZpNDlaZEgxYQ?oc=5",
+     "zaman": "2026-12-09T20:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "USD to KES Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HX0pCNTNMcGN0TW91bGwxQUQ0UmwyVWR5YUtDWGthcWFQakxBazV4b1p1d3NRQnVSS2FxV0dWV2FPYnJwNGNVa1BJRFF1WmxhRkcySg?oc=5",
+     "zaman": "2026-12-09T21:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "ILS to USD Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1VnpxM0YyUzRwOUJDQTA4UjBEcm1IeGxESDNpVjZlYUowYzRBZ1ZYV2QxMWJsTmhUQkhmbS1tWklYRkNhWUc0dFJRNUJtajVrRW4waw?oc=5",
+     "zaman": "2026-12-09T21:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "RON to USD Exchange Rate",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxQm1wMVZyaGdlajNSekg3cUU5ZG1BSmxjQnp0WDE3UHhxNHE5OTBzSkpBZi1ITklDMW5OdkN2OWppQ3JTaU51aUREYjQ3cHJNLWlHNw?oc=5",
+     "zaman": "2026-12-10T01:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Germany's AfD becomes first far-right party to lead a state since WWII",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "NPR World",
+    "dw.com"
+   ],
+   "ilk": "2026-12-09T19:45+00:00",
+   "son": "2026-12-10T01:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "NPR World",
+     "baslik": "A far-right party will lead a German state for the first time since the Nazi era",
+     "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+     "zaman": "2026-12-09T19:45+00:00"
+    },
+    {
+     "kaynak": "dw.com",
+     "baslik": "Germany's AfD becomes first far-right party to lead a state since WWII",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObmx0SzBMRVJ0ZWE3bndLVmF4ejhPZ1NCQzRtOEZ5aGpFaHJBdUU5SUxiX2RiaF9YdXpqTmRLZUVqbHhtcW5lQzhkTEFvU1B5aTNtRmlua2pVMXdqenJJalNlcEtxb3A3bTRPRFlOQUJzSFBxNFJYY2N2bGNPd29RMGJ0dkZuRy1xY29sQWRuQUJrRUdVUnJjMk1FeDJYdkd5UG5DbW4wcVg?oc=5",
+     "zaman": "2026-12-10T01:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Birleşik Tevrat Yahudiliği: Netanyahu iktidarına son verebilecek Ultra Ortodoks ittifak",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -6321,174 +6543,6 @@
      "baslik": "Supreme Court unanimously rules against Paramount in dispute over scope of 1980s video privacy law",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU3lpMjhQZVk1Sms1RFlwRDVwMUN1SUZKblVfR1hwRi02cHFZSnlTM1o5ZmpZTkREaUlEMk5tRXllSWZsSzB1d3VzOGlIdlFMdTlKNFgxTjVfV3pUb0ROdVdsY3RxVmphcXFKZTRRaDd0QlE4VndPUVN3M1I3VTNoa0poVDIwREppcGpRNUJSQ3BkdjNmRlJRUjFWSFJhNzJfVjNB0gGoAUFVX3lxTE5LVUNpY1hfdV9xVnpOYmk2UWRXWUxYeXpSSlhUeklyblNNS2N1aWVza0M3a3pZZmtNU3FNRDZwQTY2OVVIRkZkUkdWNkdrUldIMHZyMWI3eHprcmdUOTEyTkk0LWVNc00tZkNrbndTMGpRV1prZ2QzcklDbmdvdFJMSi1VWFlkZWt6MGttNHFpOTdFdXkxYzBtY0M5ejc4Y0ZUMDdUYTk4SQ?oc=5",
      "zaman": "2026-12-09T22:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "US House passes spending bill as shutdown looms",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Guardian World",
-    "Reuters"
-   ],
-   "ilk": "2026-12-09T19:42+00:00",
-   "son": "2026-12-09T22:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "House passes stopgap spending bill but Rubio says White House prefers rival Senate proposal as shutdown looms – live",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
-     "zaman": "2026-12-09T19:42+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "US House passes spending bill as shutdown looms",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zVmREdlZtYndzVzJiOVpUVTRXVnltN0Yzc0hPNXRHdW1zSTZpVnl1em5ybGhUeXNzYldaWEUzdFF5cUp5bFRxd19NREpnOWQtc0pLcG8zVndheklWSXNaajkxMXNDc0E?oc=5",
-     "zaman": "2026-12-09T22:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Knesset confidence vote on Eisenkot government moved to 5:30 p.m. on Thursday",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Middle East Eye",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-09T11:45+00:00",
-   "son": "2026-12-09T22:30+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Israel’s Eisenkot faces confidence vote on Thursday",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUVJEYXgwcl9kdGtrRmVSNXIza1pUS3IwcDVuYW55M0tZeWlMVm1hOV9vckxDS3JyaV9pR0NTeFUwT0JkQ0EzUUpYZFllNElhb0pDa3E5SWxUMkx0VU01bkhwdjU4dFA0bmVLRUdHaU5BMHdKSlhqU0Y4NXFRUk9PaFlpNVlCRDRPYnJrazFLWmVEVFBnZFBEd3o2VDN6Q2xxbklMclpyYw?oc=5",
-     "zaman": "2026-12-09T11:45+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Knesset confidence vote on Eisenkot government moved to 5:30 p.m. on Thursday",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUmQxUS1xNndxSlpLTkhucWpvclBRaF9CNENYRm9VVXlvMVE3b1pYSHBpdWkyR2NaSVlaamgxVmZpb1FKRExUSF8xOHpacy1HWmVqQllaYkdGb1pqanVNbFRuLUdQempWWkhpVV9XcDJKZVk3OWNwSngwZEpMNm1aWENjMnlaSnJDWVROV09hRXRkdXNlVW1iSXQ5VjRxcnFHbVZmd3MwdlRBVk1UYmJOMWtqZ1VlMDRRMHhnQ1l3?oc=5",
-     "zaman": "2026-12-09T22:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Senate turns down resolution to reject Trump’s nuclear deal with Saudi Arabia",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "PBS",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-09T12:30+00:00",
-   "son": "2026-12-09T22:30+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "GOP-led Senate beats back effort to reject Trump’s nuclear deal with Saudi Arabia",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWjAwREI1Yk1hbmI0WXFvWUxBUExqV3RiLVFySEtBQy13UG9wdUdIdXlWUmdaSG5uUnA1ZWRTWGhoV2RUZDJaQmxfM2FESzFwdTM0WmV2WUczVU0zajhvRnhDVVFrLXFDMm1OeUNULXFLRmQyU2xBeEJqZWlSaU5yM2Q4WVJEUnBBUk5hVmlvVzJGV0F0bWNLd0xNY21USXJOQmxhUHc4Y2FQVlBrR3FRekdwaDFkOWpjdVVtd2N0OTZSTG1l?oc=5",
-     "zaman": "2026-12-09T12:30+00:00"
-    },
-    {
-     "kaynak": "PBS",
-     "baslik": "Senate turns down resolution to reject Trump’s nuclear deal with Saudi Arabia",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWEUxTTdqdy1CYVA4ekw2RUg0VENZbnlwanhfSmNlRDdveDJWWEZqeGF2VHI0MDNDemV5NlM4ZC1aOVhZTVViTWNVVThvSGI3a3luekJlanNkdC1VV2tsV2xHYUFLV0kyNUZhaDVVYUFTUGxuZFVGX1NOY2J4OTBidzU5djdIQXB6UEtFcFFPQktQODg5WUVvSWxIaDctREFzZFI5YnZWVUE2OFpBSGs4c2NKUEo?oc=5",
-     "zaman": "2026-12-09T22:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Macklem Says ‘Neutral Is a Good Place to Be’ for Canada’s Rate Policy",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-09T18:15+00:00",
-   "son": "2026-12-09T22:30+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLXMwNTNUajZiNHVMSFdjenY1cGJLcHhHa01vREVZWFM1S3F6dk42QzdYVUR6OXQ2TDd0MW9VdW9EcWVyd1hiNllxbGRkRXFtN0FHMHFxSk5kU29lMGpMWUFyQ3JETUtPX3BQTU5uS2swRV9yelpyUF9aQlNpMVNGaUM2QmxRaE03aGg3aHpxSFNDa0JfX25mcHhBQVF5MFQtNzBBaVFCQ213SzN4R0E?oc=5",
-     "zaman": "2026-12-09T18:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLXMwNTNUajZiNHVMSFdjenY1cGJLcHhHa01vREVZWFM1S3F6dk42QzdYVUR6OXQ2TDd0MW9VdW9EcWVyd1hiNllxbGRkRXFtN0FHMHFxSk5kU29lMGpMWUFyQ3JETUtPX3BQTU5uS2swRV9yelpyUF9aQlNpMVNGaUM2QmxRaE03aGg3aHpxSFNDa0JfX25mcHhBQVF5MFQtNzBBaVFCQ213SzN4R0E?oc=5",
-     "zaman": "2026-12-09T19:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Macklem Says ‘Neutral Is a Good Place to Be’ for Canada’s Rate Policy",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmk5UFJTcTdwRE1aLXR6VXZ6VGE5WEdfdTN5U0VXbzRQRWs1Ym40LWlwT1kxRFdPUDdZNkR1Ym5na201SGFTSFF1RmYzd2VSeEIxbDZDN28tWU9zT0dlbk5lWUhUWklRbjR3QzVhZF9RUTBPdnBxVzlFLVFTUWotZmVIR0Z6X2RCcHRLcGRNcjZPMlo4WTF4QlpXVUFKY2RORS1scVZvVXlfdWIyVmNNUG9UeklsVDI3?oc=5",
-     "zaman": "2026-12-09T22:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ex-NBA Player Beasley Pleads Guilty in Sports Gambling Case",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Reuters"
-   ],
-   "ilk": "2026-12-09T20:45+00:00",
-   "son": "2026-12-09T22:30+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Former NBA player Malik Beasley pleads guilty in bet-rigging case",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSVljMlVZWUNoeWNIN2pfSldkTDBQbHRoZnRhd0VZbnl3U0hlN3FuUTVzT3hkRDJ5S1Rxc09vVUhMejU2V3JsS0VBSWMwNjZGUzRTNUltVnpTcVNnSFo5anpYSW1aTmxpcHJPSXRhZWU2Zi1Hb2hGUHA2WDNMc3l0REVOVWhJT3lDQm01YWdFLWhXWHBnZ2dJclFyQjBYNURVaFFVcmhna1V5STRPZy1KYnhTcVh2QQ?oc=5",
-     "zaman": "2026-12-09T20:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Ex-NBA Player Beasley Pleads Guilty in US Sports Gambling Case",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQlVyN1NFcnVYdFM0UnZXRVlUWTg4VGNVX09aQlBwR0p1LUcwV1lpbkNDLUVYNVFka2JUaVZRQ2c5Q0cyN2pONFNtUkJzZjJlODF5M3MzMjZJSWdjemJLSTliMVZISC1BRUNJRl9sQm13aWVLOWd5Qk1FVElUT1lKdkw3Mng1WkxDS1FPZUFMRGFBaEUwdG9kTXZnSjVINU9zLTZLVkNRVzM2VGx6NFdUd1dFcw?oc=5",
-     "zaman": "2026-12-09T21:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Ex-NBA Player Beasley Pleads Guilty in Sports Gambling Case",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQlVyN1NFcnVYdFM0UnZXRVlUWTg4VGNVX09aQlBwR0p1LUcwV1lpbkNDLUVYNVFka2JUaVZRQ2c5Q0cyN2pONFNtUkJzZjJlODF5M3MzMjZJSWdjemJLSTliMVZISC1BRUNJRl9sQm13aWVLOWd5Qk1FVElUT1lKdkw3Mng1WkxDS1FPZUFMRGFBaEUwdG9kTXZnSjVINU9zLTZLVkNRVzM2VGx6NFdUd1dFcw?oc=5",
-     "zaman": "2026-12-09T22:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Guardian World"
-   ],
-   "ilk": "2026-12-09T18:30+00:00",
-   "son": "2026-12-09T22:21+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaFh0YWtkNHFNaFlycXk4QUloSURvbmw5QTQ5REFzb2R1TzIzLXRoY19TUldKX05fOFBnZkV3MzNPdERLWnFXaWh1U3czcVNGOGg5QXhNeHdXVDZUQVdOa2d5T1dJVmxHb0ZGNlZVcU5Uc2xzY013Yk1qUlZmWkxCUE12TEZ2RGZ1SnNnSXRlVzJwOTczV3draDJsNG8zWlU5Z2MyUnV1SE51WmFI?oc=5",
-     "zaman": "2026-12-09T18:30+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
-     "link": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
-     "zaman": "2026-12-09T22:21+00:00"
     }
    ]
   }
