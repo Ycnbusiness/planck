@@ -1,10 +1,17 @@
-name: Instagram'a yayınla
+name: Instagram'a yayınla (API)
 
+# Saati gelen "yayin": "api" öğelerini data/kuyruk/ içinden yayınlar.
+# Asıl tetik: cron-job.org birkaç dakikada bir "Run workflow" çağırır (GitHub'ın kendi zamanlayıcısı gecikebiliyor).
+# Aşağıdaki schedule yalnız yedek; anahtar tanımlı değilse ya da saati gelen öğe yoksa hiçbir şey yapmadan biter.
 on:
-  push:
-    branches: [main]
-    paths: ["queue/**"]
   workflow_dispatch:
+    inputs:
+      mod:
+        description: "yayinla | kuru (yayın yapmadan göster) | anahtar (yalnız anahtarı doğrula)"
+        required: false
+        default: "yayinla"
+  schedule:
+    - cron: "*/15 * * * *"
 
 concurrency:
   group: instagram-publish
@@ -16,16 +23,21 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: Kuyruktaki gönderileri yayınla
+      - name: Görsel dönüştürücü (PNG → JPEG)
+        run: python3 -m pip install --quiet pillow
+      - name: Saati gelenleri yayınla
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
-        run: python3 scripts/publish.py
-      - name: Yayın kaydını depoya yaz
+          MOD: ${{ github.event.inputs.mod || 'yayinla' }}
         run: |
           git config user.name "planck-bot"
           git config user.email "planck-bot@users.noreply.github.com"
-          git add -A queue published
-          git diff --cached --quiet || (git commit -m "Yayın kaydı" && git push)
+          case "$MOD" in
+            kuru) python3 scripts/publish.py --kuru ;;
+            anahtar) python3 scripts/publish.py --anahtar ;;
+            *) python3 scripts/publish.py ;;
+          esac
