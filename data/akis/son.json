@@ -1,9 +1,12 @@
 {
- "guncelleme": "2026-12-10T23:30+00:00",
+ "guncelleme": "2026-12-10T23:45+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2278,
- "hatali_akislar": {},
- "iki_kaynakli": 253,
+ "kume_sayisi": 2276,
+ "hatali_akislar": {
+  "France 24": "not well-formed (invalid token): line 10, column 92",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 258,
  "kumeler": [
   {
    "baslik": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
@@ -359,59 +362,6 @@
    ]
   },
   {
-   "baslik": "Trump says House and Senate should ‘fight it out’ over funding impasse; US to extend China trade truce – US politics live",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "AP News",
-    "Bloomberg.com",
-    "Guardian World",
-    "Reuters",
-    "The Guardian"
-   ],
-   "ilk": "2026-12-10T14:45+00:00",
-   "son": "2026-12-10T17:31+00:00",
-   "hikaye": [],
-   "puan": 11,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump Says US Will Extend Its Trade Truce With China",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
-     "zaman": "2026-12-10T14:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Trump says US will extend trade truce with China",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
-     "zaman": "2026-12-10T15:01+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
-     "zaman": "2026-12-10T15:01+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Trump says US will extend trade truce with China – US politics live",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
-     "zaman": "2026-12-10T15:08+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Trump says House and Senate should ‘fight it out’ over funding impasse; US to extend China trade truce – US politics live",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
-     "zaman": "2026-12-10T15:41+00:00"
-    },
-    {
-     "kaynak": "The Guardian",
-     "baslik": "Trump says House and Senate should ‘fight it out’ over funding impasse; US to extend China trade truce – US politics live",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcG45WWVzVVhIbkJpQTh3Q3ZTNUcxeHVYY181TUhJMG5MVjBpUU5qdmstVTFIdWhCSno5ZEJSNkhfT3c2SzR6VkszTnZBR1laOGZnZVROblprdDVHMHA4MDQwa2Ftay1HUUpqZGUtLVN3ZW1lbVpEWXFRWGRoa0JkNTZ5VldwNmFrX3p1ZE43Wl9CakhReHJSa3EweGVKUGJwbWVKdG5SQnJtdldTdTNFcnZidU9JZW00Zy1ZNnd0bW9qTURVVkNXandDMktPeEdOQ3BfX21tVGtpWWdaMlZTYWhDTXA?oc=5",
-     "zaman": "2026-12-10T17:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -520,45 +470,54 @@
    ]
   },
   {
-   "baslik": "Fed warns AI cyberattacks are risk to financial system as states take unemployment systems offline",
-   "kaynak_sayisi": 4,
+   "baslik": "Trump says House and Senate should ‘fight it out’ over funding impasse; US to extend China trade truce – US politics live",
+   "kaynak_sayisi": 5,
    "kaynaklar": [
-    "ABC News - Breaking News, Latest News and Videos",
-    "Anadolu (EN)",
-    "Fox News",
-    "The Seattle Times"
+    "AP News",
+    "Bloomberg.com",
+    "Guardian World",
+    "Reuters",
+    "The Guardian"
    ],
-   "ilk": "2026-12-10T09:15+00:00",
+   "ilk": "2026-12-10T14:45+00:00",
    "son": "2026-12-10T17:31+00:00",
-   "hikaye": [
-    "yz-ekonomisi",
-    "abd-ekonomi-fed",
-    "siber-saldirilar"
-   ],
-   "puan": 10.5,
+   "hikaye": [],
+   "puan": 10,
    "linkler": [
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Cyberattacks hit unemployment insurance systems in at least 17 US states",
-     "link": "https://www.aa.com.tr/en/americas/cyberattacks-hit-unemployment-insurance-systems-in-at-least-17-us-states/4154156",
-     "zaman": "2026-12-10T09:15+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Trump Says US Will Extend Its Trade Truce With China",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
+     "zaman": "2026-12-10T14:45+00:00"
     },
     {
-     "kaynak": "The Seattle Times",
-     "baslik": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSmN4eWJKQTdIYjZFRXAzRlBPanFheE1aLXdKN3JLMVJmOGlnQ29yblJxUUh4VWU3c0N3MnFxajh3bEZTR2h0ekVxWnV2TTNNNDFXVzJXV29haklXY2tINFotcDRESW9WY2txVXFXLTBoWl96d1FOVWxKckphbTJzcW9YaVp3VW43RlYyTV9wRldTOEZXTWxlX2NpWVBsbTNEZUxIV1JwaEZUNS1oSmZhdmxxN0tfXzJva2JDU2tXTkl2ZTl3QXkzcTgtQTlBUXJZZmhRSGItbTR5NEM5?oc=5",
-     "zaman": "2026-12-10T10:30+00:00"
+     "kaynak": "Reuters",
+     "baslik": "Trump says US will extend trade truce with China",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
+     "zaman": "2026-12-10T15:01+00:00"
     },
     {
-     "kaynak": "ABC News - Breaking News, Latest News and Videos",
-     "baslik": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX3o1MVJpSXNZdW1kdnZ0NERqN0NGdERhYzZKQmVRUU9PdmF3QVFnMEpORW5zQkkyUlN2VVpDb0x3N0hjVkduU2JVWUd1R3JpRDVXT1ZYeFU0YWRGVkl5bUVnaE9COXpNU0dTMVk1ZWJ2ZjV5TlVMMUMtUnJfcjJNMGdSeGxYOEozclRCTkl4Yzh5ZzE50gGaAUFVX3lxTE5VUnFFR1V4WHViSl9VQ3lsbENPNnVUTGs3a0xwRnZCcmxpTHFBT1Fra001bHdhbjZVdzY3YW9GYWtQRHRIemkyVzBUWFBSTnpOeXNTU014X3E1eFhOejdaTzRFQ3VjOXd4WWZhSTFXOEV3WHNsUW91eHdwdW1jNU9YQnBFRUc0Z1o2UnQxVlBIb2ZFT2twdmFUaEE?oc=5",
-     "zaman": "2026-12-10T13:45+00:00"
+     "kaynak": "AP News",
+     "baslik": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
+     "zaman": "2026-12-10T15:01+00:00"
     },
     {
-     "kaynak": "Fox News",
-     "baslik": "Fed warns AI cyberattacks are risk to financial system as states take unemployment systems offline",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOODdjT29adk5rcmEtQ3VzdXFVXzhJUGJFSzc5RmRxRkhRY29mX0VQLTdFeGUwZy1qOUpQb3JBUkpqd28wZzJic082OVpvdldFTWZfN1FaVEdaMUlxbWd5dmplYVhyZDRlRnJ0NnR3cUwyQ1NqS1NFM0VRSGlZUTVHR1RBSWRGdmtTS1Uw?oc=5",
+     "kaynak": "Guardian World",
+     "baslik": "Trump says US will extend trade truce with China – US politics live",
+     "link": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+     "zaman": "2026-12-10T15:08+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Trump says House and Senate should ‘fight it out’ over funding impasse; US to extend China trade truce – US politics live",
+     "link": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+     "zaman": "2026-12-10T15:41+00:00"
+    },
+    {
+     "kaynak": "The Guardian",
+     "baslik": "Trump says House and Senate should ‘fight it out’ over funding impasse; US to extend China trade truce – US politics live",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcG45WWVzVVhIbkJpQTh3Q3ZTNUcxeHVYY181TUhJMG5MVjBpUU5qdmstVTFIdWhCSno5ZEJSNkhfT3c2SzR6VkszTnZBR1laOGZnZVROblprdDVHMHA4MDQwa2Ftay1HUUpqZGUtLVN3ZW1lbVpEWXFRWGRoa0JkNTZ5VldwNmFrX3p1ZE43Wl9CakhReHJSa3EweGVKUGJwbWVKdG5SQnJtdldTdTNFcnZidU9JZW00Zy1ZNnd0bW9qTURVVkNXandDMktPeEdOQ3BfX21tVGtpWWdaMlZTYWhDTXA?oc=5",
      "zaman": "2026-12-10T17:31+00:00"
     }
    ]
@@ -567,12 +526,12 @@
    "baslik": "Putin takes questions on Ukraine war at annual press conference and phone-in",
    "kaynak_sayisi": 4,
    "kaynaklar": [
-    "Anadolu (EN)",
-    "DW",
     "France 24",
+    "Guardian World",
+    "NBC News",
     "Reuters"
    ],
-   "ilk": "2026-12-10T09:25+00:00",
+   "ilk": "2026-12-10T10:30+00:00",
    "son": "2026-12-10T16:15+00:00",
    "hikaye": [
     "rusya-ukrayna"
@@ -580,22 +539,28 @@
    "puan": 9.5,
    "linkler": [
     {
-     "kaynak": "DW",
-     "baslik": "Russia's Putin responds to questions in annual press conference",
-     "link": "https://www.dw.com/en/russia-s-putin-responds-to-questions-in-annual-press-conference/a-80187081?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-10T09:25+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Putin’s annual year-end press conference begins in Moscow",
-     "link": "https://www.aa.com.tr/en/eurasia/putin-s-annual-year-end-press-conference-begins-in-moscow/4154184",
-     "zaman": "2026-12-10T09:30+00:00"
-    },
-    {
      "kaynak": "Reuters",
      "baslik": "Putin takes questions on Ukraine war at annual press conference and phone-in",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWS1CTXFIYmw5RkcyWGlqWjF4c3pRZHVVOW1Bd3JyZEJtNHdFdEVsVXcxUFdaM1dESWVYdjJxeHVvdldPdFcxaFdSbDMyQlNQaUxSeGZjcDhWMU90dnJILUxjdXRyZDQ4T2QxbFR4M20xb1VpXzdQc1g5cG1QSV9LdGJ1OEtNX1Jqem9mMGlEdzF2VlQ3LVhReWVVSEkzZW5KOXVUVGhWZk84aGw4Smk2MG5LU0pwN212TC1mVEFQU3JaTkI4SnI5OA?oc=5",
      "zaman": "2026-12-10T10:30+00:00"
+    },
+    {
+     "kaynak": "NBC News",
+     "baslik": "Putin boasts of nuclear might and Ukraine advances at annual press conference",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1N3NXRvSnd2WTFZMlR2VUlCTWtwMGFoYnNxbTdCNEZWZndjQkJSTUttNXI4bXluR2VRN09iX1JSYXhMU3lnSXFmSnFXeG4ySF9YYnVFallRS3JOZVhBdUh4OTZRODV1YzdlcmxNTk1EZVJZQTJpMVpKS3pJOHAzYy03bTc0SkZSQVdpeUZnSUoybVEteEVGd3FJVEhaWnVFYklKbEV6TU4xVWY0VWc?oc=5",
+     "zaman": "2026-12-10T11:45+00:00"
+    },
+    {
+     "kaynak": "NBC News",
+     "baslik": "Putin boasts of nuclear might and Ukraine advances at annual news conference",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1N3NXRvSnd2WTFZMlR2VUlCTWtwMGFoYnNxbTdCNEZWZndjQkJSTUttNXI4bXluR2VRN09iX1JSYXhMU3lnSXFmSnFXeG4ySF9YYnVFallRS3JOZVhBdUh4OTZRODV1YzdlcmxNTk1EZVJZQTJpMVpKS3pJOHAzYy03bTc0SkZSQVdpeUZnSUoybVEteEVGd3FJVEhaWnVFYklKbEV6TU4xVWY0VWc?oc=5",
+     "zaman": "2026-12-10T13:15+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
+     "link": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
+     "zaman": "2026-12-10T14:29+00:00"
     },
     {
      "kaynak": "France 24",
@@ -814,46 +779,6 @@
      "baslik": "Judge rules Luigi Mangione can face state murder trial",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM3RmZWtZaU14aFk5SG1obXo5TGRBZEM3YUczaGMwSFF5eTlYcXdwbHMyRm1vRzZsNFN5ZHVCN0tuNFdRQ1BOQW54Zk9zZjNEbWhad0RGVkVCdzl6MXRua3EyS2c3d0RwalNxeFphZVhZNFloUWpkcXVkbVplZVNIM09RY1FHN3hKMHJBSDhzRjdPSGFkQWRVZzZ2Sml1YktZeTV5elNOVkg2MlFvdmh2ZUFR?oc=5",
      "zaman": "2026-12-10T18:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "CNBC",
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-10T13:45+00:00",
-   "son": "2026-12-10T17:31+00:00",
-   "hikaye": [],
-   "puan": 9,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-     "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-     "zaman": "2026-12-10T13:45+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-     "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-     "zaman": "2026-12-10T13:45+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "US consumer prices dip 0.1% month-on-month in November, up 3.7% year-on-year",
-     "link": "https://www.aa.com.tr/en/americas/us-consumer-prices-dip-01-month-on-month-in-november-up-37-year-on-year/4154681",
-     "zaman": "2026-12-10T14:30+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92THdnQWZqbTVEUE9wVl9nUXJZLVpiNXZ5dnJMenhySjZRYmxnQ0JBRm0yREpLYXlBcWJablU5MmR6dmZ0RFRKU1R0VlZhd2dNWXBQVmRMMm9GVHlhMEx2dWNuMkJTX1J4LXJqckM2TGRkRnFYODZuTENOONIBgAFBVV95cUxPeUxHM1AyWUh0NGFWSlNPYjhjOF91cnM5andNM1l1SnRYWDJ3dy1QVzVncFFtT3ktVDdxXy1FcmpYQ3dERjNjLUJKRDFaeUJac09Eb1FsdXhkMHlDTWljZ2dCMllKcmw3RFhQZlhjcWNmbXRGbEE3Q3R1YXBPbkRKRQ?oc=5",
-     "zaman": "2026-12-10T17:31+00:00"
     }
    ]
   },
@@ -1483,6 +1408,81 @@
    ]
   },
   {
+   "baslik": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Guardian Business",
+    "Guardian World",
+    "The Guardian"
+   ],
+   "ilk": "2026-12-10T15:14+00:00",
+   "son": "2026-12-10T18:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+     "link": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
+     "zaman": "2026-12-10T15:14+00:00"
+    },
+    {
+     "kaynak": "Guardian Business",
+     "baslik": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+     "link": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
+     "zaman": "2026-12-10T15:14+00:00"
+    },
+    {
+     "kaynak": "The Guardian",
+     "baslik": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGYycGtYdUxuNUNnR2FHYlpuV1VZSmV5YkYyZVV3VDdKaE96T0JIT3pXc21kQWFHMEJxdF9ZQmxHMU9LYWgtVmh5X3VPVnlqYllVQ2VYMndPWnVUX3MtQ0hZZmV3V1RYYldFUWN0eS1seE9BT0RSdjBCbUpYS1BPMUVtWWJ6aWd0ejNvaEo2STBPaUZsYWVOWWx4UlZXa0dRNmc?oc=5",
+     "zaman": "2026-12-10T18:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "CNBC",
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-10T13:45+00:00",
+   "son": "2026-12-10T17:31+00:00",
+   "hikaye": [],
+   "puan": 8,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+     "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+     "zaman": "2026-12-10T13:45+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+     "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+     "zaman": "2026-12-10T13:45+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "US consumer prices dip 0.1% month-on-month in November, up 3.7% year-on-year",
+     "link": "https://www.aa.com.tr/en/americas/us-consumer-prices-dip-01-month-on-month-in-november-up-37-year-on-year/4154681",
+     "zaman": "2026-12-10T14:30+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92THdnQWZqbTVEUE9wVl9nUXJZLVpiNXZ5dnJMenhySjZRYmxnQ0JBRm0yREpLYXlBcWJablU5MmR6dmZ0RFRKU1R0VlZhd2dNWXBQVmRMMm9GVHlhMEx2dWNuMkJTX1J4LXJqckM2TGRkRnFYODZuTENOONIBgAFBVV95cUxPeUxHM1AyWUh0NGFWSlNPYjhjOF91cnM5andNM1l1SnRYWDJ3dy1QVzVncFFtT3ktVDdxXy1FcmpYQ3dERjNjLUJKRDFaeUJac09Eb1FsdXhkMHlDTWljZ2dCMllKcmw3RFhQZlhjcWNmbXRGbEE3Q3R1YXBPbkRKRQ?oc=5",
+     "zaman": "2026-12-10T17:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Who is Navi Pillay, the South African judge awarded the Nobel Peace Prize?",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -1814,6 +1814,72 @@
    ]
   },
   {
+   "baslik": "New Zealand finds design problems with an Airbus jet switch that killed an engine during a flight",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "AP News",
+    "NBC News",
+    "PBS"
+   ],
+   "ilk": "2026-12-10T13:15+00:00",
+   "son": "2026-12-10T23:45+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "New Zealand finds design problems with an Airbus jet switch that killed an engine during a flight",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTlpmRTdORkhjeHdqS0lHQlM1Z3dCVG1NZDZ6enR1QklBT2N3ejFMLXphMnVXNW5QelJQX2ZKdWMyYlZtVmlkWERQTGN0VWpwbHMwZkZEZlhOUllhOVEydGNzdWdSay1tU3FaUURqb0F4eE9BbmpiSnJ4a2pCd1lGcVBCVUhFLVNzR1Q3UF94UFZDMEJla1VkSURPSW9lRWp4SVBCY2FaVXZmQQ?oc=5",
+     "zaman": "2026-12-10T13:15+00:00"
+    },
+    {
+     "kaynak": "PBS",
+     "baslik": "New Zealand finds design problems in Airbus jet switch that killed an engine during a flight",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbEgwcDR0RkE2QmtmUmxhNnZTMjZZSW03eVNkbTM2TW1aaThEeFhrTmNmSGxITnp3WkZWWjdOUUszakYzSjlsS0d6cWg0ZUZqQ1lMbFViMUl6VGNiUVY1al9uMUlELWFVU2JOOWF5Nk5ZSXBxVm9RVlNGckFHU3RORGlNQ2pxaG90UHFkaG9tQjhEMnlxOUpGakgyQmpZd2c4REZMSXhVUTRaZHFzM2R4WXFpYWVTMmJfTi1sbmw0R0ZfaWJSN05N?oc=5",
+     "zaman": "2026-12-10T16:15+00:00"
+    },
+    {
+     "kaynak": "NBC News",
+     "baslik": "New Zealand finds design problems with an Airbus jet switch that killed an engine during a flight",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOajVRUi1LcTNicVZjMXhWVGVzN1NaSWx1NV90cnFTN2c2WVNVMlozTVliakhQaUFYNDJBRWIzeDBOcW9MOUZlcDhKZUc2Vl9kTW5CTk1Wa2RBYVJUbmRTcWR0cnJFMlZHNVRKRGxXVzAxdWhBWks0SjI4NVI3MG1lRjQ3VFdaU1BNZzVYY3BPNjVVcGx4bnRRbVZ1VUJtS1lsTng3UGY0TjVxUEdscS1pY3FoM2Z3V3p5NmJ0ZFpR?oc=5",
+     "zaman": "2026-12-10T23:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump congratulates Israel's new PM Eisenkot",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Middle East Eye",
+    "Reuters",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-10T23:01+00:00",
+   "son": "2026-12-10T23:45+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Trump congratulates Eisenkot in phone call",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbUlFcERkLTJqZ2QxT19TQkhzS3Z2NG5XUlltYXJlZENKY29pMlc1VVZuSVBhZUFNbWNfNFk1bFE2NTFhWWo2UVg1dVBueFVwOS10WnM1Y0FPazRFSTN0M05qY3RVSG5vV19rUGs5YzVfanhHbHIwV2R1TEtxbTBieERDd014d2x1Q0tZS1NoWDhZZw?oc=5",
+     "zaman": "2026-12-10T23:01+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Trump congratulates Israel's new PM Eisenkot, Axios reports",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVHlkaExicnk5c0hiZnIxaExhcXdBNmhIbjlNb0tPYlloUVlNMEVHLWJya1Q1SjFWTkVfbHNFMlRLQXVBYWZiSmtpWTQ0Vk4wai1vOG9UbEEwRnhDZTNKdUpiT2ttY0VBckppZVZXTmxWZWhlNFJUdUVXWW1YX1J2OFZEZEpSaTlQX2h5U1R1REhLYkI0aXF5S0JZdWdhZk5BVGxDaXhkZlR2Y3RoS2dOa2kxX2o?oc=5",
+     "zaman": "2026-12-10T23:30+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Trump congratulates Israel's new PM Eisenkot",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZE1mbnlMYVRiVXZsYzE3clVDcmYzekx4dXQyNGhPOENLQm9Ga3hNN19qOVlPMkFFRFRKclB3U0EyejlNc2pTWjVpaHhUMU1fLWJITkZweDYxaWVQV19RVmptcXZDSHFqb1UwTzhLcWZJOTVwcWhuXzhPNmJqZHk5WUxUcjJ0cjNBNVUxS19pTEtHUQ?oc=5",
+     "zaman": "2026-12-10T23:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2008,24 +2074,30 @@
    "kaynaklar": [
     "Al Jazeera",
     "Anadolu (EN)",
-    "The Times of Israel"
+    "NBC News"
    ],
-   "ilk": "2026-12-10T10:01+00:00",
+   "ilk": "2026-12-10T10:45+00:00",
    "son": "2026-12-10T20:15+00:00",
    "hikaye": [],
    "puan": 7,
    "linkler": [
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset?",
-     "link": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset?traffic_source=rss",
-     "zaman": "2026-12-10T10:01+00:00"
+     "kaynak": "NBC News",
+     "baslik": "Eisenkot faces crucial vote to oust Netanyahu and form new Israeli government",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcGNGOWJ4NkxMNkVGWXhxSmp5R21PZFhzRTZEV1FMbk42UG9EWm45VU1NLW0wYVppZTNobXdaTE44TWZzNHVVbWJwb0JxQnU5bFhrVUw3Sy1tSnd0UVBtazFIMGlPWDZ0SnNCNFRXNVNhV1N2VHRaRVhhMmRuWEI5YmpObkZZS3FCLVIzYTlZeXFYa2JWbUhMbmpfZUJwT3MwdkYwZTd3QXl0UFJTdDd2OUktM0VlOVNYaENOaDFtZjg?oc=5",
+     "zaman": "2026-12-10T10:45+00:00"
     },
     {
-     "kaynak": "The Times of Israel",
-     "baslik": "Knesset confidence vote on Eisenkot government moved to 5:30 p.m. on Thursday",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUmQxUS1xNndxSlpLTkhucWpvclBRaF9CNENYRm9VVXlvMVE3b1pYSHBpdWkyR2NaSVlaamgxVmZpb1FKRExUSF8xOHpacy1HWmVqQllaYkdGb1pqanVNbFRuLUdQempWWkhpVV9XcDJKZVk3OWNwSngwZEpMNm1aWENjMnlaSnJDWVROV09hRXRkdXNlVW1iSXQ5VjRxcnFHbVZmd3MwdlRBVk1UYmJOMWtqZ1VlMDRRMHhnQ1l3?oc=5",
-     "zaman": "2026-12-10T14:45+00:00"
+     "kaynak": "Al Jazeera",
+     "baslik": "Israel live: Eisenkot faces Knesset vote to form new government",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government?traffic_source=rss",
+     "zaman": "2026-12-10T12:45+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Israel live: Eisenkot faces confidence vote, Netanyahu ouster imminent",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government?traffic_source=rss",
+     "zaman": "2026-12-10T13:31+00:00"
     },
     {
      "kaynak": "Anadolu (EN)",
@@ -2195,32 +2267,26 @@
    "baslik": "Netanyahu attacks Eisenkot’s incoming government in Knesset speech ahead of confidence vote",
    "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Al Jazeera",
     "Anadolu (EN)",
-    "France 24"
+    "Bloomberg.com",
+    "The Times of Israel"
    ],
-   "ilk": "2026-12-10T16:15+00:00",
+   "ilk": "2026-12-10T10:01+00:00",
    "son": "2026-12-10T17:45+00:00",
    "hikaye": [],
    "puan": 7,
    "linkler": [
     {
-     "kaynak": "France 24",
-     "baslik": "🔴Live: Eisenkot addresses the Knesset ahead of vote on new government",
-     "link": "https://www.france24.com/en/middle-east/20261210-live-israel-on-brink-of-new-era-as-parliament-set-to-vote-on-eisenkot-government",
-     "zaman": "2026-12-10T16:15+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch Eisenkot Faces Knesset Confidence Vote Thursday in Bid to Replace Netanyahu",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUJ4aEpOWjZXVEwzQzJrTEpDSWdaMk9XMEVUR3J3TFdBUzlCN2trV2VJWjZwel9iSF9KalZTTk5CTUsySEVVMVNuTTY1WWpXclRtRnZKTUNqamhlX0VDTkxHdUpYQi1nLU1tV2dCSGNHazZCR0pzNkQtQ21fYTNCU1BqaEtMNllCN3RTcEFPNzFTbjRqaS04Zg?oc=5",
+     "zaman": "2026-12-10T10:01+00:00"
     },
     {
-     "kaynak": "France 24",
-     "baslik": "REPLAY: Israel’s Eisenkot addresses Knesset ahead of vote on new govt",
-     "link": "https://www.france24.com/en/video/20261210-replay-israel-s-eisenkot-addresses-knesset-ahead-of-vote-on-new-govt",
-     "zaman": "2026-12-10T17:01+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss",
-     "zaman": "2026-12-10T17:31+00:00"
+     "kaynak": "The Times of Israel",
+     "baslik": "Knesset confidence vote on Eisenkot government moved to 5:30 p.m. on Thursday",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUmQxUS1xNndxSlpLTkhucWpvclBRaF9CNENYRm9VVXlvMVE3b1pYSHBpdWkyR2NaSVlaamgxVmZpb1FKRExUSF8xOHpacy1HWmVqQllaYkdGb1pqanVNbFRuLUdQempWWkhpVV9XcDJKZVk3OWNwSngwZEpMNm1aWENjMnlaSnJDWVROV09hRXRkdXNlVW1iSXQ5VjRxcnFHbVZmd3MwdlRBVk1UYmJOMWtqZ1VlMDRRMHhnQ1l3?oc=5",
+     "zaman": "2026-12-10T14:45+00:00"
     },
     {
      "kaynak": "Anadolu (EN)",
@@ -2264,41 +2330,58 @@
    ]
   },
   {
-   "baslik": "Netanyahu on brink as parliament meets for vote on new government",
-   "kaynak_sayisi": 3,
+   "baslik": "US House backs resolution seeking to end Iran war",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "AP News",
-    "Euronews",
+    "Middle East Eye",
     "Reuters"
    ],
-   "ilk": "2026-12-10T14:30+00:00",
-   "son": "2026-12-10T17:31+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "ilk": "2026-12-10T23:15+00:00",
+   "son": "2026-12-10T23:45+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
      "kaynak": "Reuters",
-     "baslik": "Netanyahu on brink with parliament set for tight vote on new government",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
-     "zaman": "2026-12-10T14:30+00:00"
+     "baslik": "US House backs resolution seeking to end Iran war",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTU1b1FsbnFMd0tGWk1XQ3RQem1yR0hyQ3BmOUZlX04ybXk1MURkbzVqbk1VLTFYSENlM29yOGtZWVR5Q0VwVDFQQ19mUnlaTk9JRlZvc1NKZ3hMVFZZN3lkY0JHOVFaaFMyUEJpTlJMOEtKY3RIcW5jdFROVnBpbkN1Y1hpcVotQXc4UE5fLTRxM3RSeUE?oc=5",
+     "zaman": "2026-12-10T23:15+00:00"
     },
     {
-     "kaynak": "AP News",
-     "baslik": "The Latest: Israel’s parliament is set to vote on a new government that would replace Netanyahu",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1FMVXdUeVpteFBZYlFSc3hnbUlfU2JVdXVoc3VQZEM0cFA2eE55Sjl1dWozXzJQd0RuaGZyengyR0R6b3kybzUtQTIteEQ3LXd2UTEwX1FWSVJJMjhZb3NYTXp6VmVBM255c2k5RWx0ZTNOckxWMXE1VzNFVUNkeGh5VHlBWlZlOElXSkFiUFRqTlBVSkF4cER2TWFyaXpOYkVETW1Qcm10aGhRdFE?oc=5",
-     "zaman": "2026-12-10T15:15+00:00"
+     "kaynak": "Middle East Eye",
+     "baslik": "US House backs resolution seeking to end Iran war",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYVB3YnBTR1preVB1V3piU2FpSnRQaHpJdkFEaGZnZFNCeXl6Ti14TGktUnZScEhWQ3lGbmd4OS04bE5JRU9Da0plMnROa0JGNUlCV3RVX2Ffd0NJRlh0RDUxUUtBZXRfUFhqOFlRZU5tS2J4RTRsa3hDVnJRaXh3R0xJQjZxbi12ZUVSOGk5SnE5N3QyTHBjOXlOc05jWGNRMmF4UzR3?oc=5",
+     "zaman": "2026-12-10T23:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Healey refuses to pledge public sector pay rises in line with inflation next year",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Guardian Business",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-10T17:35+00:00",
+   "son": "2026-12-10T23:21+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Healey refuses to pledge public sector pay rises in line with inflation next year",
+     "link": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
+     "zaman": "2026-12-10T17:35+00:00"
     },
     {
-     "kaynak": "Euronews",
-     "baslik": "Israeli parliament to vote on new government that could replace Netanyahu",
-     "link": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
-     "zaman": "2026-12-10T17:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Netanyahu on brink as parliament meets for vote on new government",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
-     "zaman": "2026-12-10T17:31+00:00"
+     "kaynak": "Guardian Business",
+     "baslik": "Healey refuses to pledge public sector pay rises in line with inflation next year",
+     "link": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
+     "zaman": "2026-12-10T23:21+00:00"
     }
    ]
   },
@@ -2670,6 +2753,34 @@
    ]
   },
   {
+   "baslik": "Jensen Huang expresses regret in testimony before House intelligence committee",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Guardian Business",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-10T20:24+00:00",
+   "son": "2026-12-10T20:24+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Jensen Huang expresses regret in testimony before House intelligence committee",
+     "link": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
+     "zaman": "2026-12-10T20:24+00:00"
+    },
+    {
+     "kaynak": "Guardian Business",
+     "baslik": "Jensen Huang expresses regret in testimony before House intelligence committee",
+     "link": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
+     "zaman": "2026-12-10T20:24+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Deadly Ukrainian air strike hits Russian port city of Taganrog, local governor says",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2873,6 +2984,34 @@
    ]
   },
   {
+   "baslik": "France to spend €100bn on nuclear power as EDF gives projects green light",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Guardian Business",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-10T18:59+00:00",
+   "son": "2026-12-10T18:59+00:00",
+   "hikaye": [
+    "fransa-siyaset"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "France to spend €100bn on nuclear power as EDF gives projects green light",
+     "link": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
+     "zaman": "2026-12-10T18:59+00:00"
+    },
+    {
+     "kaynak": "Guardian Business",
+     "baslik": "France to spend €100bn on nuclear power as EDF gives projects green light",
+     "link": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
+     "zaman": "2026-12-10T18:59+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Jensen Huang’s Scandal Costs Him Up To $189 Million In Nvidia Stock Awards—And Cuts His Salary To $1",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3037,46 +3176,6 @@
    ]
   },
   {
-   "baslik": "Watch Odd Lots: Bloomberg’s Chief US Economist on a New Way to Track Inflation",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-10T09:15+00:00",
-   "son": "2026-12-10T18:15+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUxuNUNWQ3dsZzdtVXRGSjNub1pGSXNreTlhdlFHbFpUZGdwbXE4Tm5DaVVxZ3ZwRmZ0V3g3NnZ3QkV6Y0Z4U3hWSENhNGJCMmRiYXZRUjdDTGhPWExneUlNdTBaTERMd0FiVTViOEZDSE1NWmREUHRyRVRpY0hNRFpmTUtyOVhxaTd1cFMtZlFfMkRxUTBxY1MzMXloSHdMaGpXXzZhY2Z2TUctR0k5eWduREI2cTVI?oc=5",
-     "zaman": "2026-12-10T09:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Odd Lots: How Bloomberg Economics Built a Totally New Way to Track Inflation",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1pPakFTMUxhY3ExUHBxNWhVby1GbmRLVk9HQUR0ZG9kMWFtTmdRQ3djN25MNlBEYWU5M2lyVEdGTnQwWHlBajdRcWdJTXBrWjY0blM3aDFEdWpqZ3c4VU1Ia0Vuc2ZZSDltUXJyV1c5Y0lUVGtqTzlLaVhFQ1RkczFzSzlYM0Vmd1FWX3RyRFJURFlRT01WV0c5OUtIUnE3T2tLRUt5UEc?oc=5",
-     "zaman": "2026-12-10T09:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Odd Lots: Bloomberg’s Chief US Economist on a New Way to Track Inflation",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWHRMRG1UT0MyTkFvQVRWOHRSNjFueGdvUVhJcUNrc1A5M1dUOXNKNnBOTlRvVHFsSURnTDV6UklYN3JueF9mdmxIT2Z0ZDZxUkRwQlJueWFXY3RWUVp2UVo5TnlPeGIxbzFKTlBMUUtqMmF3YVNQMllMbFZHVFhMQWluRmhZYmVfLWNoSUdfeHlwTTgxV2xnN0w5Z01HeGMzOE9MOEdxandnZ3hWNWhv?oc=5",
-     "zaman": "2026-12-10T16:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Watch Odd Lots: Bloomberg’s Chief US Economist on a New Way to Track Inflation",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWHRMRG1UT0MyTkFvQVRWOHRSNjFueGdvUVhJcUNrc1A5M1dUOXNKNnBOTlRvVHFsSURnTDV6UklYN3JueF9mdmxIT2Z0ZDZxUkRwQlJueWFXY3RWUVp2UVo5TnlPeGIxbzFKTlBMUUtqMmF3YVNQMllMbFZHVFhMQWluRmhZYmVfLWNoSUdfeHlwTTgxV2xnN0w5Z01HeGMzOE9MOEdxandnZ3hWNWhv?oc=5",
-     "zaman": "2026-12-10T18:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "AI Funding Fears Send Tech Stocks Tumbling",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3196,6 +3295,34 @@
    ]
   },
   {
+   "baslik": "Watch Odd Lots: Bloomberg’s Chief US Economist on a New Way to Track Inflation",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-10T16:30+00:00",
+   "son": "2026-12-10T18:15+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch Odd Lots: Bloomberg’s Chief US Economist on a New Way to Track Inflation",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWHRMRG1UT0MyTkFvQVRWOHRSNjFueGdvUVhJcUNrc1A5M1dUOXNKNnBOTlRvVHFsSURnTDV6UklYN3JueF9mdmxIT2Z0ZDZxUkRwQlJueWFXY3RWUVp2UVo5TnlPeGIxbzFKTlBMUUtqMmF3YVNQMllMbFZHVFhMQWluRmhZYmVfLWNoSUdfeHlwTTgxV2xnN0w5Z01HeGMzOE9MOEdxandnZ3hWNWhv?oc=5",
+     "zaman": "2026-12-10T16:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch Odd Lots: Bloomberg’s Chief US Economist on a New Way to Track Inflation",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWHRMRG1UT0MyTkFvQVRWOHRSNjFueGdvUVhJcUNrc1A5M1dUOXNKNnBOTlRvVHFsSURnTDV6UklYN3JueF9mdmxIT2Z0ZDZxUkRwQlJueWFXY3RWUVp2UVo5TnlPeGIxbzFKTlBMUUtqMmF3YVNQMllMbFZHVFhMQWluRmhZYmVfLWNoSUdfeHlwTTgxV2xnN0w5Z01HeGMzOE9MOEdxandnZ3hWNWhv?oc=5",
+     "zaman": "2026-12-10T18:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Caterpillar Shares Drop as Nscale Pause Raises AI Trade Fears",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3220,34 +3347,6 @@
      "baslik": "Caterpillar Shares Drop as Nscale Pause Raises AI Trade Fears",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSHZsN2NnRXQ2ellRS2Q5cWFfdDR0VjVxQ1RWaDJmVTFWQUJxZHp5b3VxYm1jOF9tTkRaOVlTUEYyMFlMS1ExMTdfeGp5S2tETVBoUEV3WUdjblNzZ1pSc3JHZHdtZGtXMFBzZEEtUlFKR1QySWxfNkxldm9OeHhTMF9wTWlGRWpyanFsc0d3by1zSkgyR0xSeGIzb2s1alI0NFV5alJhcFh0amszcndTZkZn?oc=5",
      "zaman": "2026-12-10T18:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Guardian World",
-    "The Guardian"
-   ],
-   "ilk": "2026-12-10T15:14+00:00",
-   "son": "2026-12-10T18:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
-     "link": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
-     "zaman": "2026-12-10T15:14+00:00"
-    },
-    {
-     "kaynak": "The Guardian",
-     "baslik": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGYycGtYdUxuNUNnR2FHYlpuV1VZSmV5YkYyZVV3VDdKaE96T0JIT3pXc21kQWFHMEJxdF9ZQmxHMU9LYWgtVmh5X3VPVnlqYllVQ2VYMndPWnVUX3MtQ0hZZmV3V1RYYldFUWN0eS1seE9BT0RSdjBCbUpYS1BPMUVtWWJ6aWd0ejNvaEo2STBPaUZsYWVOWWx4UlZXa0dRNmc?oc=5",
-     "zaman": "2026-12-10T18:01+00:00"
     }
    ]
   },
@@ -3448,116 +3547,86 @@
    ]
   },
   {
-   "baslik": "Treasuries Slip as CPI Data Backs the Case for More Fed Hikes",
-   "kaynak_sayisi": 2,
+   "baslik": "Netanyahu on brink as parliament meets for vote on new government",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
+    "AP News",
+    "Euronews",
+    "Reuters"
    ],
-   "ilk": "2026-12-10T14:15+00:00",
+   "ilk": "2026-12-10T14:30+00:00",
    "son": "2026-12-10T17:31+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 6.5,
+   "hikaye": [],
+   "puan": 6,
    "linkler": [
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Treasuries Slip as CPI Data Backs the Case for More Fed Hikes",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVWRjTE1waHJIaHZ0eUdmWjVTQ19IZFlvNXVhcW1YV2Z4ZHFXZjU0N21KTDdzRExHOWdUai1oaTZqLUF3bnFzbDlFNF8yWW5ybFFHZklRdWdJZktyNlEyVDducWwySVpoSmFyVHlmNUdGaUpGSVN0V3VEcm5LR2xFQUJJSXhKU3VJYzBzUVYySVdDaDZPLWpWcl9fRXlXcDBFNTJSR0RmY3hENUxfOXRGVGRn?oc=5",
-     "zaman": "2026-12-10T14:15+00:00"
+     "kaynak": "Reuters",
+     "baslik": "Netanyahu on brink with parliament set for tight vote on new government",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
+     "zaman": "2026-12-10T14:30+00:00"
     },
     {
-     "kaynak": "Bloomberg",
-     "baslik": "Treasuries Slip as CPI Data Backs the Case for More Fed Hikes",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVWRjTE1waHJIaHZ0eUdmWjVTQ19IZFlvNXVhcW1YV2Z4ZHFXZjU0N21KTDdzRExHOWdUai1oaTZqLUF3bnFzbDlFNF8yWW5ybFFHZklRdWdJZktyNlEyVDducWwySVpoSmFyVHlmNUdGaUpGSVN0V3VEcm5LR2xFQUJJSXhKU3VJYzBzUVYySVdDaDZPLWpWcl9fRXlXcDBFNTJSR0RmY3hENUxfOXRGVGRn?oc=5",
+     "kaynak": "AP News",
+     "baslik": "The Latest: Israel’s parliament is set to vote on a new government that would replace Netanyahu",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1FMVXdUeVpteFBZYlFSc3hnbUlfU2JVdXVoc3VQZEM0cFA2eE55Sjl1dWozXzJQd0RuaGZyengyR0R6b3kybzUtQTIteEQ3LXd2UTEwX1FWSVJJMjhZb3NYTXp6VmVBM255c2k5RWx0ZTNOckxWMXE1VzNFVUNkeGh5VHlBWlZlOElXSkFiUFRqTlBVSkF4cER2TWFyaXpOYkVETW1Qcm10aGhRdFE?oc=5",
+     "zaman": "2026-12-10T15:15+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Israeli parliament to vote on new government that could replace Netanyahu",
+     "link": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
+     "zaman": "2026-12-10T17:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Netanyahu on brink as parliament meets for vote on new government",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
      "zaman": "2026-12-10T17:31+00:00"
     }
    ]
   },
   {
-   "baslik": "Bloomberg Surveillance: Nvidia Concerns and Inflation Data",
-   "kaynak_sayisi": 2,
+   "baslik": "JP Morgan to build giant glass pyramid by Thames for London HQ",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
+    "Guardian Business",
+    "Guardian World",
+    "The Guardian"
    ],
-   "ilk": "2026-12-10T16:01+00:00",
-   "son": "2026-12-10T17:31+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "abd-ekonomi-fed"
-   ],
-   "puan": 6.5,
+   "ilk": "2026-12-10T14:18+00:00",
+   "son": "2026-12-10T16:15+00:00",
+   "hikaye": [],
+   "puan": 6,
    "linkler": [
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Bloomberg Surveillance: Nvidia Concerns and Inflation Data",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ2drWXBvOWhISW9ha01pUkJQTG84UW9VQjVLejNrSHcycXJNQUxBZ01kS2ZTMm1hcXBkS1dqWlN1ZHJWNTdkZEs4VDVfd193U0Y1RmRXYWh2bmgybzZmUHlEdUgtMHJCYWhic3Y4bHpnX3IyWkJnbXJxSDZvdHkyZ0I0V3hFUFNlLTJ1SjFlblk1TC1PeEprRDQ0QnNCaDVyNFowUGNWQQ?oc=5",
-     "zaman": "2026-12-10T16:01+00:00"
+     "kaynak": "Guardian World",
+     "baslik": "JP Morgan to build giant glass pyramid on Thames for London HQ",
+     "link": "https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq",
+     "zaman": "2026-12-10T14:18+00:00"
     },
     {
-     "kaynak": "Bloomberg",
-     "baslik": "Bloomberg Surveillance: Nvidia Concerns and Inflation Data",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ2drWXBvOWhISW9ha01pUkJQTG84UW9VQjVLejNrSHcycXJNQUxBZ01kS2ZTMm1hcXBkS1dqWlN1ZHJWNTdkZEs4VDVfd193U0Y1RmRXYWh2bmgybzZmUHlEdUgtMHJCYWhic3Y4bHpnX3IyWkJnbXJxSDZvdHkyZ0I0V3hFUFNlLTJ1SjFlblk1TC1PeEprRDQ0QnNCaDVyNFowUGNWQQ?oc=5",
-     "zaman": "2026-12-10T17:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Big US Bank Stocks on Track for Bear Market After CPI, Fed Hike",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-10T16:01+00:00",
-   "son": "2026-12-10T17:31+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Big US Bank Stocks On Track for Bear Market After CPI, Fed Hike",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPczhVTTZpYjQ3d1NrWTJKWll4MlVtVTRvNG1RODM5SjlrQzFGUVNhVFVTbkVObzdxaG9HN2JicUZWM25wUFdPdDkwWFdTWTltZnhEVDA4a1RRM0xpNFdYZnRqRWlDYW1Rd3ZkYzV4ZGFaUXdUSURVWHh5Um1YR0lQQi02bXQzMWppWjhld1A4YVhaZzRfR05uVUd1ajdXckJmaFZHVGJpNWdsY2tLWmdLUFEyNA?oc=5",
-     "zaman": "2026-12-10T16:01+00:00"
+     "kaynak": "Guardian World",
+     "baslik": "JP Morgan to build giant glass pyramid by Thames for London HQ",
+     "link": "https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq",
+     "zaman": "2026-12-10T14:18+00:00"
     },
     {
-     "kaynak": "Bloomberg",
-     "baslik": "Big US Bank Stocks on Track for Bear Market After CPI, Fed Hike",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPczhVTTZpYjQ3d1NrWTJKWll4MlVtVTRvNG1RODM5SjlrQzFGUVNhVFVTbkVObzdxaG9HN2JicUZWM25wUFdPdDkwWFdTWTltZnhEVDA4a1RRM0xpNFdYZnRqRWlDYW1Rd3ZkYzV4ZGFaUXdUSURVWHh5Um1YR0lQQi02bXQzMWppWjhld1A4YVhaZzRfR05uVUd1ajdXckJmaFZHVGJpNWdsY2tLWmdLUFEyNA?oc=5",
-     "zaman": "2026-12-10T17:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "How AI Is Making Cyberattacks a Bigger Threat",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-10T16:15+00:00",
-   "son": "2026-12-10T17:31+00:00",
-   "hikaye": [
-    "yz-ekonomisi",
-    "siber-saldirilar"
-   ],
-   "puan": 6.5,
-   "linkler": [
+     "kaynak": "The Guardian",
+     "baslik": "JP Morgan to build giant glass pyramid on Thames for London HQ",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSlpWcGl2WFdGblE0VWxPWktYeG9fa2p0bU1SY2I1N0JNVUFxellqazYxZ0ljdnhua2w1NGh2M1czdzlycUh4c2lETTBWSmtJN3FOVUhKUEwyYWZfWlpNaWxGai1WcjBZY19MTThSeGxCZklrRjI1c3ZuNFNLR0ljZXdzVXRCNHZEaVMxQU1PZEtnV3N5WldFTlhCcw?oc=5",
+     "zaman": "2026-12-10T15:15+00:00"
+    },
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "How AI Is Making Cyberattacks a Bigger Threat",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZDVDTHNqMkd3QjBBbWFITTd2Y2N0TDVyc1Y1QmprRkxxVVdEX2d1eWg1czNnNzlISThFdGRCWlNzek8wcE9hRWF4cEt6QTJvWmM3VHdmQ015c2pjVnZEYVM5VTRLbVQ5LWJ3OFBKWVVmbnQ0WmUxbU13endBNFZqUldlLWs2RTZ3T2hWbmlIcW05aTJaelNFcUhPaGJ3bnVObm53UU13OE9FUDNWaDlIcFlfZWRFUQ?oc=5",
+     "kaynak": "Guardian Business",
+     "baslik": "JP Morgan to build giant glass pyramid by Thames for London HQ",
+     "link": "https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq",
+     "zaman": "2026-12-10T15:50+00:00"
+    },
+    {
+     "kaynak": "The Guardian",
+     "baslik": "JP Morgan to build giant glass pyramid by Thames for London HQ",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSlpWcGl2WFdGblE0VWxPWktYeG9fa2p0bU1SY2I1N0JNVUFxellqazYxZ0ljdnhua2w1NGh2M1czdzlycUh4c2lETTBWSmtJN3FOVUhKUEwyYWZfWlpNaWxGai1WcjBZY19MTThSeGxCZklrRjI1c3ZuNFNLR0ljZXdzVXRCNHZEaVMxQU1PZEtnV3N5WldFTlhCcw?oc=5",
      "zaman": "2026-12-10T16:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "How AI Is Making Cyberattacks a Bigger Threat",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZDVDTHNqMkd3QjBBbWFITTd2Y2N0TDVyc1Y1QmprRkxxVVdEX2d1eWg1czNnNzlISThFdGRCWlNzek8wcE9hRWF4cEt6QTJvWmM3VHdmQ015c2pjVnZEYVM5VTRLbVQ5LWJ3OFBKWVVmbnQ0WmUxbU13endBNFZqUldlLWs2RTZ3T2hWbmlIcW05aTJaelNFcUhPaGJ3bnVObm53UU13OE9FUDNWaDlIcFlfZWRFUQ?oc=5",
-     "zaman": "2026-12-10T17:31+00:00"
     }
    ]
   },
@@ -3696,6 +3765,120 @@
      "baslik": "South Korea parliament votes to impeach Supreme Court chief justice",
      "link": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice?traffic_source=rss",
      "zaman": "2026-12-10T12:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Treasuries Slip as CPI Data Backs the Case for More Fed Hikes",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-10T14:15+00:00",
+   "son": "2026-12-10T17:31+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Treasuries Slip as CPI Data Backs the Case for More Fed Hikes",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVWRjTE1waHJIaHZ0eUdmWjVTQ19IZFlvNXVhcW1YV2Z4ZHFXZjU0N21KTDdzRExHOWdUai1oaTZqLUF3bnFzbDlFNF8yWW5ybFFHZklRdWdJZktyNlEyVDducWwySVpoSmFyVHlmNUdGaUpGSVN0V3VEcm5LR2xFQUJJSXhKU3VJYzBzUVYySVdDaDZPLWpWcl9fRXlXcDBFNTJSR0RmY3hENUxfOXRGVGRn?oc=5",
+     "zaman": "2026-12-10T14:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Treasuries Slip as CPI Data Backs the Case for More Fed Hikes",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVWRjTE1waHJIaHZ0eUdmWjVTQ19IZFlvNXVhcW1YV2Z4ZHFXZjU0N21KTDdzRExHOWdUai1oaTZqLUF3bnFzbDlFNF8yWW5ybFFHZklRdWdJZktyNlEyVDducWwySVpoSmFyVHlmNUdGaUpGSVN0V3VEcm5LR2xFQUJJSXhKU3VJYzBzUVYySVdDaDZPLWpWcl9fRXlXcDBFNTJSR0RmY3hENUxfOXRGVGRn?oc=5",
+     "zaman": "2026-12-10T17:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Bloomberg Surveillance: Nvidia Concerns and Inflation Data",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-10T16:01+00:00",
+   "son": "2026-12-10T17:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "abd-ekonomi-fed"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Bloomberg Surveillance: Nvidia Concerns and Inflation Data",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ2drWXBvOWhISW9ha01pUkJQTG84UW9VQjVLejNrSHcycXJNQUxBZ01kS2ZTMm1hcXBkS1dqWlN1ZHJWNTdkZEs4VDVfd193U0Y1RmRXYWh2bmgybzZmUHlEdUgtMHJCYWhic3Y4bHpnX3IyWkJnbXJxSDZvdHkyZ0I0V3hFUFNlLTJ1SjFlblk1TC1PeEprRDQ0QnNCaDVyNFowUGNWQQ?oc=5",
+     "zaman": "2026-12-10T16:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Bloomberg Surveillance: Nvidia Concerns and Inflation Data",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ2drWXBvOWhISW9ha01pUkJQTG84UW9VQjVLejNrSHcycXJNQUxBZ01kS2ZTMm1hcXBkS1dqWlN1ZHJWNTdkZEs4VDVfd193U0Y1RmRXYWh2bmgybzZmUHlEdUgtMHJCYWhic3Y4bHpnX3IyWkJnbXJxSDZvdHkyZ0I0V3hFUFNlLTJ1SjFlblk1TC1PeEprRDQ0QnNCaDVyNFowUGNWQQ?oc=5",
+     "zaman": "2026-12-10T17:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Big US Bank Stocks on Track for Bear Market After CPI, Fed Hike",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-10T16:01+00:00",
+   "son": "2026-12-10T17:31+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Big US Bank Stocks On Track for Bear Market After CPI, Fed Hike",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPczhVTTZpYjQ3d1NrWTJKWll4MlVtVTRvNG1RODM5SjlrQzFGUVNhVFVTbkVObzdxaG9HN2JicUZWM25wUFdPdDkwWFdTWTltZnhEVDA4a1RRM0xpNFdYZnRqRWlDYW1Rd3ZkYzV4ZGFaUXdUSURVWHh5Um1YR0lQQi02bXQzMWppWjhld1A4YVhaZzRfR05uVUd1ajdXckJmaFZHVGJpNWdsY2tLWmdLUFEyNA?oc=5",
+     "zaman": "2026-12-10T16:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Big US Bank Stocks on Track for Bear Market After CPI, Fed Hike",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPczhVTTZpYjQ3d1NrWTJKWll4MlVtVTRvNG1RODM5SjlrQzFGUVNhVFVTbkVObzdxaG9HN2JicUZWM25wUFdPdDkwWFdTWTltZnhEVDA4a1RRM0xpNFdYZnRqRWlDYW1Rd3ZkYzV4ZGFaUXdUSURVWHh5Um1YR0lQQi02bXQzMWppWjhld1A4YVhaZzRfR05uVUd1ajdXckJmaFZHVGJpNWdsY2tLWmdLUFEyNA?oc=5",
+     "zaman": "2026-12-10T17:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "How AI Is Making Cyberattacks a Bigger Threat",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-10T16:15+00:00",
+   "son": "2026-12-10T17:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi",
+    "siber-saldirilar"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "How AI Is Making Cyberattacks a Bigger Threat",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZDVDTHNqMkd3QjBBbWFITTd2Y2N0TDVyc1Y1QmprRkxxVVdEX2d1eWg1czNnNzlISThFdGRCWlNzek8wcE9hRWF4cEt6QTJvWmM3VHdmQ015c2pjVnZEYVM5VTRLbVQ5LWJ3OFBKWVVmbnQ0WmUxbU13endBNFZqUldlLWs2RTZ3T2hWbmlIcW05aTJaelNFcUhPaGJ3bnVObm53UU13OE9FUDNWaDlIcFlfZWRFUQ?oc=5",
+     "zaman": "2026-12-10T16:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "How AI Is Making Cyberattacks a Bigger Threat",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZDVDTHNqMkd3QjBBbWFITTd2Y2N0TDVyc1Y1QmprRkxxVVdEX2d1eWg1czNnNzlISThFdGRCWlNzek8wcE9hRWF4cEt6QTJvWmM3VHdmQ015c2pjVnZEYVM5VTRLbVQ5LWJ3OFBKWVVmbnQ0WmUxbU13endBNFZqUldlLWs2RTZ3T2hWbmlIcW05aTJaelNFcUhPaGJ3bnVObm53UU13OE9FUDNWaDlIcFlfZWRFUQ?oc=5",
+     "zaman": "2026-12-10T17:31+00:00"
     }
    ]
   },
@@ -4139,40 +4322,6 @@
    ]
   },
   {
-   "baslik": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Guardian World",
-    "NBC News"
-   ],
-   "ilk": "2026-12-10T11:45+00:00",
-   "son": "2026-12-10T14:29+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "NBC News",
-     "baslik": "Putin boasts of nuclear might and Ukraine advances at annual press conference",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1N3NXRvSnd2WTFZMlR2VUlCTWtwMGFoYnNxbTdCNEZWZndjQkJSTUttNXI4bXluR2VRN09iX1JSYXhMU3lnSXFmSnFXeG4ySF9YYnVFallRS3JOZVhBdUh4OTZRODV1YzdlcmxNTk1EZVJZQTJpMVpKS3pJOHAzYy03bTc0SkZSQVdpeUZnSUoybVEteEVGd3FJVEhaWnVFYklKbEV6TU4xVWY0VWc?oc=5",
-     "zaman": "2026-12-10T11:45+00:00"
-    },
-    {
-     "kaynak": "NBC News",
-     "baslik": "Putin boasts of nuclear might and Ukraine advances at annual news conference",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1N3NXRvSnd2WTFZMlR2VUlCTWtwMGFoYnNxbTdCNEZWZndjQkJSTUttNXI4bXluR2VRN09iX1JSYXhMU3lnSXFmSnFXeG4ySF9YYnVFallRS3JOZVhBdUh4OTZRODV1YzdlcmxNTk1EZVJZQTJpMVpKS3pJOHAzYy03bTc0SkZSQVdpeUZnSUoybVEteEVGd3FJVEhaWnVFYklKbEV6TU4xVWY0VWc?oc=5",
-     "zaman": "2026-12-10T13:15+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
-     "link": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
-     "zaman": "2026-12-10T14:29+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "U.S. stock futures dip on AI funding fears; CPI data awaited",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4253,6 +4402,34 @@
      "baslik": "US inflation remains stubbornly high as consumer prices rise",
      "link": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
      "zaman": "2026-12-10T13:47+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "ABC News - Breaking News, Latest News and Videos",
+    "The Seattle Times"
+   ],
+   "ilk": "2026-12-10T10:30+00:00",
+   "son": "2026-12-10T13:45+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "The Seattle Times",
+     "baslik": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSmN4eWJKQTdIYjZFRXAzRlBPanFheE1aLXdKN3JLMVJmOGlnQ29yblJxUUh4VWU3c0N3MnFxajh3bEZTR2h0ekVxWnV2TTNNNDFXVzJXV29haklXY2tINFotcDRESW9WY2txVXFXLTBoWl96d1FOVWxKckphbTJzcW9YaVp3VW43RlYyTV9wRldTOEZXTWxlX2NpWVBsbTNEZUxIV1JwaEZUNS1oSmZhdmxxN0tfXzJva2JDU2tXTkl2ZTl3QXkzcTgtQTlBUXJZZmhRSGItbTR5NEM5?oc=5",
+     "zaman": "2026-12-10T10:30+00:00"
+    },
+    {
+     "kaynak": "ABC News - Breaking News, Latest News and Videos",
+     "baslik": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX3o1MVJpSXNZdW1kdnZ0NERqN0NGdERhYzZKQmVRUU9PdmF3QVFnMEpORW5zQkkyUlN2VVpDb0x3N0hjVkduU2JVWUd1R3JpRDVXT1ZYeFU0YWRGVkl5bUVnaE9COXpNU0dTMVk1ZWJ2ZjV5TlVMMUMtUnJfcjJNMGdSeGxYOEozclRCTkl4Yzh5ZzE50gGaAUFVX3lxTE5VUnFFR1V4WHViSl9VQ3lsbENPNnVUTGs3a0xwRnZCcmxpTHFBT1Fra001bHdhbjZVdzY3YW9GYWtQRHRIemkyVzBUWFBSTnpOeXNTU014X3E1eFhOejdaTzRFQ3VjOXd4WWZhSTFXOEV3WHNsUW91eHdwdW1jNU9YQnBFRUc0Z1o2UnQxVlBIb2ZFT2twdmFUaEE?oc=5",
+     "zaman": "2026-12-10T13:45+00:00"
     }
    ]
   },
@@ -4668,6 +4845,38 @@
    ]
   },
   {
+   "baslik": "Thomas Markle pleads not guilty in Los Angeles to child sex abuse material charges",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-10T21:45+00:00",
+   "son": "2026-12-10T23:45+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Thomas Markle to be arraigned in Los Angeles on child sex abuse material charges",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY0VkbklyZk9UYmpWc2ZWQVlWdWpMbmVZMTlXVzd3QWwyOG91aUNMRTJlWEtFR1hzdjNKX3ZHNjVXaUVaMVFCTGNfQUpLSF9iUlRIYlFic0Ewd3R3U1l0SHFEbmlqbWVXbUNRLXJBSjlRT1EyM2JYZW11b25nQVc1N28yTjA5eG96NERFX1dPWjdBTW12SEZaclRtTDA3NWxkUDlGRmN3?oc=5",
+     "zaman": "2026-12-10T21:45+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Thomas Markle, Meghan’s father, pleads not guilty to child sexual abuse material charges",
+     "link": "https://www.theguardian.com/us-news/2026/dec/10/thomas-markle-meghan-plea",
+     "zaman": "2026-12-10T22:37+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Thomas Markle pleads not guilty in Los Angeles to child sex abuse material charges",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY0VkbklyZk9UYmpWc2ZWQVlWdWpMbmVZMTlXVzd3QWwyOG91aUNMRTJlWEtFR1hzdjNKX3ZHNjVXaUVaMVFCTGNfQUpLSF9iUlRIYlFic0Ewd3R3U1l0SHFEbmlqbWVXbUNRLXJBSjlRT1EyM2JYZW11b25nQVc1N28yTjA5eG96NERFX1dPWjdBTW12SEZaclRtTDA3NWxkUDlGRmN3?oc=5",
+     "zaman": "2026-12-10T23:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4753,32 +4962,6 @@
      "kaynak": "Anadolu (EN)",
      "baslik": "Canada congratulates Gadi Eisenkot on becoming Israel's new prime minister",
      "link": "https://www.aa.com.tr/en/americas/canada-congratulates-gadi-eisenkot-on-becoming-israels-new-prime-minister/4155226",
-     "zaman": "2026-12-10T23:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trump congratulates Israel's new PM Eisenkot, Axios reports",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Middle East Eye",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-10T23:01+00:00",
-   "son": "2026-12-10T23:30+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Trump congratulates Eisenkot in phone call",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbUlFcERkLTJqZ2QxT19TQkhzS3Z2NG5XUlltYXJlZENKY29pMlc1VVZuSVBhZUFNbWNfNFk1bFE2NTFhWWo2UVg1dVBueFVwOS10WnM1Y0FPazRFSTN0M05qY3RVSG5vV19rUGs5YzVfanhHbHIwV2R1TEtxbTBieERDd014d2x1Q0tZS1NoWDhZZw?oc=5",
-     "zaman": "2026-12-10T23:01+00:00"
-    },
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Trump congratulates Israel's new PM Eisenkot, Axios reports",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVHlkaExicnk5c0hiZnIxaExhcXdBNmhIbjlNb0tPYlloUVlNMEVHLWJya1Q1SjFWTkVfbHNFMlRLQXVBYWZiSmtpWTQ0Vk4wai1vOG9UbEEwRnhDZTNKdUpiT2ttY0VBckppZVZXTmxWZWhlNFJUdUVXWW1YX1J2OFZEZEpSaTlQX2h5U1R1REhLYkI0aXF5S0JZdWdhZk5BVGxDaXhkZlR2Y3RoS2dOa2kxX2o?oc=5",
      "zaman": "2026-12-10T23:30+00:00"
     }
    ]
@@ -4954,32 +5137,6 @@
      "baslik": "Trump congratulates incoming Israeli Prime Minister Eisenkot on formation of new government: Report",
      "link": "https://www.aa.com.tr/en/americas/trump-congratulates-incoming-israeli-prime-minister-eisenkot-on-formation-of-new-government-report/4155212",
      "zaman": "2026-12-10T22:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Thomas Markle, Meghan’s father, pleads not guilty to child sexual abuse material charges",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Guardian World"
-   ],
-   "ilk": "2026-12-10T21:45+00:00",
-   "son": "2026-12-10T22:37+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Thomas Markle to be arraigned in Los Angeles on child sex abuse material charges",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY0VkbklyZk9UYmpWc2ZWQVlWdWpMbmVZMTlXVzd3QWwyOG91aUNMRTJlWEtFR1hzdjNKX3ZHNjVXaUVaMVFCTGNfQUpLSF9iUlRIYlFic0Ewd3R3U1l0SHFEbmlqbWVXbUNRLXJBSjlRT1EyM2JYZW11b25nQVc1N28yTjA5eG96NERFX1dPWjdBTW12SEZaclRtTDA3NWxkUDlGRmN3?oc=5",
-     "zaman": "2026-12-10T21:45+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Thomas Markle, Meghan’s father, pleads not guilty to child sexual abuse material charges",
-     "link": "https://www.theguardian.com/us-news/2026/dec/10/thomas-markle-meghan-plea",
-     "zaman": "2026-12-10T22:37+00:00"
     }
    ]
   },
@@ -5732,12 +5889,6 @@
    "puan": 5,
    "linkler": [
     {
-     "kaynak": "Middle East Eye",
-     "baslik": "Israel’s parliament set to vote to approve Eisenkot’s new government",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT1hqXzhWMDRkT3VRdXhKdFBFdVJfUVRHU0pHZUlYQjMwYzhZVWxNS0NuN1FicDYtanhlUXRoM1FZcU5mYUZHVG8zcGRSdmV0YmFxSUNkbmRRNkZJUE1sdGlIb0VnRW9Jd0s1WHJDRUJDUVhNSXAtRWZyS3o5MTdqcmlFSTBuRm5wQWJEczB4U2tuaGpzbmRXSFNkaUJ6Y2w1WTRQbnlkazl6bl85U2VXUlNONTJWdUtD?oc=5",
-     "zaman": "2026-12-10T20:15+00:00"
-    },
-    {
      "kaynak": "Reuters",
      "baslik": "Israeli parliament begins vote on Eisenkot government, Netanyahu's fate",
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVThaSk5VSUVTRXU4RDcyVGcybXFNaDY3UlBBeWJndXhXTUtzZ0dPaWlEOHVKV3d5OFA4ZGFMV1JIRGZOMkF6WnBQQ3hPZXRxWTdtUktIVnVfREtjMDJZQkFtWXE2dFNPSHJGOFhmMEtWbl9vQ2k2cUNYa2RmZFcyejZtS3Nsa2JnaS1jOEl2aGs4T2pfZEhlcGluSnhycENwUm5kMTJ2Xy1jVy1DXzRpcTM0WXZ1M2hwZElETw?oc=5",
@@ -5810,6 +5961,32 @@
    ]
   },
   {
+   "baslik": "Israel’s parliament set to vote to approve Eisenkot’s new government",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Middle East Eye"
+   ],
+   "ilk": "2026-12-10T19:45+00:00",
+   "son": "2026-12-10T20:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Israel’s Eisenkot Set to Replace Netanyahu as Knesset Vote Nears",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnBibG1rN3A4VGtlSXhvQXdRbFdWMHRIV2Z2VUltMy1ac3ZZNTZxV29zLVdTNVRtS2h6c01IWm12V0dFRjdjU2VHNkxtbmFjQlQzNVEtR04teFNXdFM0V0ZCRkJxWjY1Q3huWnlhWmhDUFRIX1VQSXRDcmJTbVhGaV82TDl4dG9CbnZRWmNKQVFTS1VQeGJjam9PYjZvSUtQU1dWbW5USlZxWUFPUzZoMmt4eUg2QQ?oc=5",
+     "zaman": "2026-12-10T19:45+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Israel’s parliament set to vote to approve Eisenkot’s new government",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT1hqXzhWMDRkT3VRdXhKdFBFdVJfUVRHU0pHZUlYQjMwYzhZVWxNS0NuN1FicDYtanhlUXRoM1FZcU5mYUZHVG8zcGRSdmV0YmFxSUNkbmRRNkZJUE1sdGlIb0VnRW9Jd0s1WHJDRUJDUVhNSXAtRWZyS3o5MTdqcmlFSTBuRm5wQWJEczB4U2tuaGpzbmRXSFNkaUJ6Y2w1WTRQbnlkazl6bl85U2VXUlNONTJWdUtD?oc=5",
+     "zaman": "2026-12-10T20:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5858,38 +6035,6 @@
      "baslik": "Canada has been quietly building its first ever foreign spy service, Carney says",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1TjRsWVkzdDBSNEtqNlJWbTVoY3pJYV9MTlZsc0c3Ty1PbUR5eFJleUJXZmdDNHVkOEJmMDg5RTFoREhNUVZTbUhzVkQtWEE4SnNhZTdNRFBRdVk?oc=5",
      "zaman": "2026-12-10T20:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Israel’s Eisenkot Set to Replace Netanyahu as Knesset Vote Nears",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-10T09:15+00:00",
-   "son": "2026-12-10T19:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Israel’s Eisenkot Set to Replace Netanyahu as Knesset Vote Nears",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnBibG1rN3A4VGtlSXhvQXdRbFdWMHRIV2Z2VUltMy1ac3ZZNTZxV29zLVdTNVRtS2h6c01IWm12V0dFRjdjU2VHNkxtbmFjQlQzNVEtR04teFNXdFM0V0ZCRkJxWjY1Q3huWnlhWmhDUFRIX1VQSXRDcmJTbVhGaV82TDl4dG9CbnZRWmNKQVFTS1VQeGJjam9PYjZvSUtQU1dWbW5USlZxWUFPUzZoMmt4eUg2QQ?oc=5",
-     "zaman": "2026-12-10T09:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Eisenkot Faces Knesset Confidence Vote Thursday in Bid to Replace Netanyahu",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUJ4aEpOWjZXVEwzQzJrTEpDSWdaMk9XMEVUR3J3TFdBUzlCN2trV2VJWjZwel9iSF9KalZTTk5CTUsySEVVMVNuTTY1WWpXclRtRnZKTUNqamhlX0VDTkxHdUpYQi1nLU1tV2dCSGNHazZCR0pzNkQtQ21fYTNCU1BqaEtMNllCN3RTcEFPNzFTbjRqaS04Zg?oc=5",
-     "zaman": "2026-12-10T10:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Israel’s Eisenkot Set to Replace Netanyahu as Knesset Vote Nears",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnBibG1rN3A4VGtlSXhvQXdRbFdWMHRIV2Z2VUltMy1ac3ZZNTZxV29zLVdTNVRtS2h6c01IWm12V0dFRjdjU2VHNkxtbmFjQlQzNVEtR04teFNXdFM0V0ZCRkJxWjY1Q3huWnlhWmhDUFRIX1VQSXRDcmJTbVhGaV82TDl4dG9CbnZRWmNKQVFTS1VQeGJjam9PYjZvSUtQU1dWbW5USlZxWUFPUzZoMmt4eUg2QQ?oc=5",
-     "zaman": "2026-12-10T19:45+00:00"
     }
    ]
   },
@@ -6350,136 +6495,6 @@
      "baslik": "Bloomberg Talks: Kevin Hasset",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcEFjeUN4cUhWUXpBU2xzVy1SUHlZRmZPLUs4czFlRzl0Y2NFOXZoWVR3UmFkQ1JDaVdycGVsTTN0cHEwRlZuVjViMTVhc3cwQ081bXgyWno5MVJjMTdYajk4aGk3UEEyeE1fZTRMM0ZhRWJidW9wR3ZXempzLWY2Y2pGWjBKaDZmVTJPRQ?oc=5",
      "zaman": "2026-12-10T18:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "What ETF Investors Are Buying and Selling This Year",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-10T17:01+00:00",
-   "son": "2026-12-10T18:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "What ETF Investors Are Buying and Selling This Year",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSGdabFRJTjZHRUVmLVpLTVJXWnExOTN6WGFLbVRjRm11b3dydFJkMWhNUVVlQXIyUjRkQk5QRkd1cXRoY0RSdzFfVDhyMTVMM2JMVU1OclE3SmZ5OHVfbHhMOWVpVEhkd1IyX19YVzN4dUcyaGNVampBQ1Nvc3pqSHh6ajlkazVFaEk0ZC1lYVZOOXY2Z2RBLWVwRDh5WThFLVYtanI0NjhIeUxReGZ3UE9kY1Q2bzlL?oc=5",
-     "zaman": "2026-12-10T17:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "What ETF Investors Are Buying and Selling This Year",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSGdabFRJTjZHRUVmLVpLTVJXWnExOTN6WGFLbVRjRm11b3dydFJkMWhNUVVlQXIyUjRkQk5QRkd1cXRoY0RSdzFfVDhyMTVMM2JMVU1OclE3SmZ5OHVfbHhMOWVpVEhkd1IyX19YVzN4dUcyaGNVampBQ1Nvc3pqSHh6ajlkazVFaEk0ZC1lYVZOOXY2Z2RBLWVwRDh5WThFLVYtanI0NjhIeUxReGZ3UE9kY1Q2bzlL?oc=5",
-     "zaman": "2026-12-10T18:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Mamdani and Council Reach a Deal on Controversial Amazon Bill",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "ABC7 New York",
-    "The City Reporter"
-   ],
-   "ilk": "2026-12-10T17:01+00:00",
-   "son": "2026-12-10T18:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "ABC7 New York",
-     "baslik": "NYC Delivery Protection Act: Mamdani, City Council reach deal on Amazon delivery regulations",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT3VuQmIwSURUR0lhay14S3RMdlNHYi1XOUdhWFVacTdYemdPeGtnT2JzLUN4RjNLUnozTkJ0Q3N1TU1XMlpEQ0VIM0lHczJWU3hiQjQ4MXFkM0wxN1Y3ZkdCeHl6UnpCZXVaRndLVDZjdGltTWxtN28zUzh1WG5xdEs4V3lOaFlINWZqQnBrZWVJeUlsRzZyaDVUbzl3TlAtTEQ3ZkVfNUg0OG56cUZ3eUlR0gG3AUFVX3lxTE9aLTJ3ZFcxeElJVTAyMXAxYU5ucjV2NmhoeGxYdERZTnF4NVZTNWM1RVp2c3gtUWZ4SThTSXUxRlhCYzV4dUZNZkdZWnV2enN0OXpPYlRzNDhmWEJvMDQ5TFkyS2F4N2pZM0NVWkhINnkzdXFlbGllQkt6ZlFpMElzLUlnOW95MV80YVZLbHJKVUFXVS1yNkZtVmdsNnhJSjFRajk5ZmlKN1dpUi13MEZfbGV4a1ZIdw?oc=5",
-     "zaman": "2026-12-10T17:01+00:00"
-    },
-    {
-     "kaynak": "The City Reporter",
-     "baslik": "Mamdani and Council Reach a Deal on Controversial Amazon Bill",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2tMUXpnV0h6QmxzUGV1YUtZX1VhSk80ZGl3MUhjR0dzY1o3ekZmNDA0aFktX2VyczE4eGZNYmZwSHVPUXcxNGlCTjBNTlBXX18yeXZzRVQ1Y1N1VWtyc1V0bVdNdlBlME95Ri1OdWNGT3dBUDhyeTl0VnlvUXVjVFF2QWJ4OG0zMXdILWZTVWZYQQ?oc=5",
-     "zaman": "2026-12-10T18:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Eyüpspor-Galatasaray maçının stadı resmen değişti",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Fanatik",
-    "NTVSpor"
-   ],
-   "ilk": "2026-12-10T13:15+00:00",
-   "son": "2026-12-10T18:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "NTVSpor",
-     "baslik": "TFF'den resmi açıklama geldi! Eyüpspor-Galatasaray maçının stadı değişti",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMy11bWtSdWdkVTZocnVFQ3ZUOHlLa2RtYmpkd0R4cEVTaXhLNzZVdlh2SWdRM0ItSUU2czN1NW1mc3B0N0ZROTZCUjR6bGktNi1TUGgwMjNjSjAxUDVhRTRZdFNtNWMxWXZpUWJFNXFuX0E0UzlCRlk3RHlwRjNyWUNHNHRpd3RadjVCZ1Y4bmRsYlZzYTJGS1BsdEIxRkw3eXI2ZnFrZlJ1bVpscUNmRTVjYnd3QdIBuwFBVV95cUxPWmdwNzJBb2k2a0QwTHJrQWNxbnJNb3UzRWw1eGFtV3RaTFJuMTlLV0ZTVzhlNE5UcWhyb0hzcVd2cFBHamZhbzlSalFrczUyS05pRHlDcFJmUlJlNVdaa1BKa2wxMjMtOVlkcnFJWTI5cXhmVFVxMEdYamxTWjEySTdDeWZXMF9iUjlZc2FIekZwX2ZTR0drQ2lxT1JYS3pqeUVJVEE3cVo4akl5WDJlalVBOEU0RGU0RzhF?oc=5",
-     "zaman": "2026-12-10T13:15+00:00"
-    },
-    {
-     "kaynak": "Fanatik",
-     "baslik": "Eyüpspor-Galatasaray maçının stadı resmen değişti",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV0ozYTVBQllNbUtFRGJ2N2hZWXBTUHBINXROWHRKdDFCdXlkZUNVb0J6X21SbW5WcWtMb1Rzc3VSc0hNY2NRYnZ0SVJiajRPTk53TUdQaFo4NDJjSkJjdnVFRmp5cUU0dmw0SDNuamVpQzBIVzMxZUxHbmRBQ1NNb0VPNzJ4V1lENFcycWlxQXI4ZWVhZmc?oc=5",
-     "zaman": "2026-12-10T18:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "US terminating deportation protections for Lebanese nationals",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Reuters",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-10T17:01+00:00",
-   "son": "2026-12-10T18:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "US terminating deportation protections for Lebanese nationals",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSnJXU19XMGdFQkVNT2dDdldsS1A5U0VPWG1XR24wMEViVGVMWlVVdXJDaGRFYUpfYUl6S1lLSzZwYmxpNkZNVklMX0lSZDFwdld5cjA3ZXFrdnlaRURsV2dVZEc1YV9GaVZaeXBUZmw1MmdPY0I4VEEzS0FyNHZkQ3JSVWN0bk9pNC1PeWNLcnZXcWtIVmI4c05nY1FoLS0tSHlnYmw2TjVlT3M5c183RA?oc=5",
-     "zaman": "2026-12-10T17:01+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "US terminating deportation protections for Lebanese nationals",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUFI5dkROd1NkbW1mQ2FEaG50dlhkb2tyZ1dKWGdjbkN3cklhbFZSTlZ5OGFRRGM0bE4tYlpxX1RwdG80bksya1EzSjRleGNWWkd0OTdjMmdsWVZuVC1PWFk2ZlpSd0twWDFtOXRDbEZZOEYyZUNWUkVQX1FpS1RQMmlwOEwtNXhqY09JYWR2MlhmdWF1dUdnSG1Wam5rTnBhaGZSaW5vZXBpcDg?oc=5",
-     "zaman": "2026-12-10T18:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Costa Rica's famed 'Blue Zone' is losing its longevity",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Reuters",
-    "Yahoo"
-   ],
-   "ilk": "2026-12-10T11:30+00:00",
-   "son": "2026-12-10T17:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Costa Rica's famed 'Blue Zone' is losing its longevity",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS3p4Zjd4cmJua2Z3eFNHVkxQc2wzZXRHLWZ4ZEt2cHh3ZlhiMFBVWDl1T0did3l3aTdwVDZBTzM3cEkxT3ZjeERfRkdXQlE4OUlfMjYxVUpXRDBpeEtaMjJfSlQ1Ymx1RW1aT1c0V0ltU2s3bDVBVzRkbmJPcGJZV0pfUXJMU1U1ZV9WRUlCMzlsdnJIZzIwYUZPdVR5eEFFc1dIa2g4aGNkcTJ0?oc=5",
-     "zaman": "2026-12-10T11:30+00:00"
-    },
-    {
-     "kaynak": "Yahoo",
-     "baslik": "Costa Rica's famed 'Blue Zone' is losing its longevity",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd2pLV18zajRTeXdNcGp1eThrTGlReklxd2NfcHc4SU9VQjdWczBLUjB6ZHUwNlIwTEhTRzk5Q0t4LU9kMXptbFFIS2l1dlhISWdHQVY2aGpXdy1ERW9VblFMYjE5a2oteWRZXy1XLWJWNGZveFpUM1lMVHcxVDRhQXZuRkJWSGx5UmF4Sw?oc=5",
-     "zaman": "2026-12-10T17:45+00:00"
     }
    ]
   }
