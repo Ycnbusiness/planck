@@ -1,12 +1,12 @@
 {
- "guncelleme": "2026-12-11T17:15+00:00",
+ "guncelleme": "2026-12-11T17:31+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2261,
+ "kume_sayisi": 2267,
  "hatali_akislar": {
-  "France 24": "HTTP Error 403: Forbidden",
-  "GDELT": "HTTP Error 429: Too Many Requests"
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 278,
+ "iki_kaynakli": 277,
  "kumeler": [
   {
    "baslik": "Car Blast Kills Four in Central Kyiv as Russia Ramps Up Strikes",
@@ -123,7 +123,7 @@
    "kaynaklar": [
     "AP News",
     "BBC World",
-    "CBS News",
+    "DW",
     "Financial Times"
    ],
    "ilk": "2026-12-11T12:45+00:00",
@@ -140,6 +140,12 @@
      "zaman": "2026-12-11T12:45+00:00"
     },
     {
+     "kaynak": "DW",
+     "baslik": "Ukrainian general among those killed in car blast in Kyiv",
+     "link": "https://www.dw.com/en/ukrainian-general-among-those-killed-in-car-blast-in-kyiv/a-80200258?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-11T12:55+00:00"
+    },
+    {
      "kaynak": "BBC World",
      "baslik": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
@@ -150,12 +156,6 @@
      "baslik": "Car bomb in central Kyiv kills 4, including a senior Ukrainian military commander",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNVdDLVN2QzFSQ0JRWDhNX21zQUtQV09TUFZPOWwxT3lCYnR6S2UwZVFLYWdGUTZQZjhQUVlrYVg1UHE2RUpMdWQzdzRMV1dTNk84Njl1cHAxd0RnbkdSVzVKQnE0RHF5ZUM4TlNSeVhrOGQ4SWZjVktwVjM3SzVFc3ZsSlRjRGhWYjhMR3l0cTV2WTNmTGYwV2FuMC02RDNwWk5SUmxLamE3dWltazZF?oc=5",
      "zaman": "2026-12-11T15:01+00:00"
-    },
-    {
-     "kaynak": "CBS News",
-     "baslik": "Car explodes in central Kyiv, killing 4 people, including Ukrainian general",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOUUY5ZjRVQ3V3TDBHSWtVNUtNalpMeTgwNU5pdXRNZ1JhclhlMEhvdVIwNmhkeFVhZ3M1MEM0aGszcUY2cXhmSzYyM1NBM01NZTFXRldGbWVNY3BDZ05LV1JITnhES0FtWFZmbjMzQjBtM0NGQ2VkYUpqVG1WdzQ?oc=5",
-     "zaman": "2026-12-11T15:15+00:00"
     },
     {
      "kaynak": "Financial Times",
@@ -549,54 +549,43 @@
    ]
   },
   {
-   "baslik": "Yeni Parti Genel Başkan Yardımcısı partisinden istifa etti",
-   "kaynak_sayisi": 4,
+   "baslik": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
-    "BBC",
-    "BBC Türkçe",
-    "Hürriyet",
-    "Medyascope"
+    "France 24",
+    "Kyiv Independent",
+    "The Kyiv Independent"
    ],
-   "ilk": "2026-12-11T05:30+00:00",
-   "son": "2026-12-11T11:30+00:00",
-   "hikaye": [],
-   "puan": 9,
+   "ilk": "2026-12-11T15:01+00:00",
+   "son": "2026-12-11T17:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 8.5,
    "linkler": [
     {
-     "kaynak": "Hürriyet",
-     "baslik": "Son dakika... Yeni Parti Genel Başkan Yardımcısı Yardımcısı Deniz Yavuzyılmaz istifa etti",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZTBIWktjSUVkSnpSSzcwVWNyci1zSGtibmRFNVVxMHhCMWZEWTNSWngxUV9hdW5BT0Z2bUJTVXlSRXRTOHJoQ0cwLXFCbXltc0xxeGVIOUJjWFdQY3VqNTJpOWZLdHJkVDZuczR1eGV3SWMwanRUTjFYYlFSVEhiaDRzQkQ3X1BPVnU3cG5YYlNCWGdPamExYnRqdnBTcFhlNm9tOXFFa05NbWZjN2hvcVlOX1hydXd3VTlrQ1lEN2trcDBwVUhxLWJB?oc=5",
-     "zaman": "2026-12-11T05:30+00:00"
+     "kaynak": "Kyiv Independent",
+     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 13",
+     "link": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
+     "zaman": "2026-12-11T15:01+00:00"
     },
     {
-     "kaynak": "BBC Türkçe",
-     "baslik": "Yeni Parti Genel Başkan Yardımcısı Deniz Yavuzyılmaz partisinden istifa etti",
-     "link": "https://www.bbc.com/turkce/articles/c6ewvqpw749ro?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-11T07:15+00:00"
+     "kaynak": "Kyiv Independent",
+     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 16",
+     "link": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
+     "zaman": "2026-12-11T15:15+00:00"
     },
     {
-     "kaynak": "Medyascope",
-     "baslik": "Deniz Yavuzyılmaz, YENİ Parti’den istifa etti",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcXhydnZ3emstbEtjQVRSNFVqNm1EM0JEb0R5VVhHVm05QVJPd3A0aUJpZlZCTkE4SHFPQlZYc3RjSmotUVV3dWstSDBfbTVrT2lCZnB0aWV3U3RtbGpQT0xfVk55c3RnOElUM0h5NWdqS3FrLW5HVU5KbkppaE4tMTlNWQ?oc=5",
-     "zaman": "2026-12-11T09:01+00:00"
+     "kaynak": "The Kyiv Independent",
+     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 16",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdnVuZkFQbzdaWlFSZFFkMl9BenluYlRjcW5mdnd6bnF6R1BwcEZ5OFNHYUw5dndCQXZndl80QXJkOXBLMkFBYTJqMTgzWmZ3cFlLbVpPYnpEWUV6QmxqU3lqYjJ5M1psV2ZWclF1cXpYTzRVYmpWcC1RUmJpdk5NV1VvSVl1SU5PemFZSFBETkI4T3BrbWIwNmFzRQ?oc=5",
+     "zaman": "2026-12-11T16:15+00:00"
     },
     {
-     "kaynak": "Hürriyet",
-     "baslik": "Son dakika... Yeni Parti Genel Başkan Yardımcısı Deniz Yavuzyılmaz istifa etti",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZTBIWktjSUVkSnpSSzcwVWNyci1zSGtibmRFNVVxMHhCMWZEWTNSWngxUV9hdW5BT0Z2bUJTVXlSRXRTOHJoQ0cwLXFCbXltc0xxeGVIOUJjWFdQY3VqNTJpOWZLdHJkVDZuczR1eGV3SWMwanRUTjFYYlFSVEhiaDRzQkQ3X1BPVnU3cG5YYlNCWGdPamExYnRqdnBTcFhlNm9tOXFFa05NbWZjN2hvcVlOX1hydXd3VTlrQ1lEN2trcDBwVUhxLWJB?oc=5",
-     "zaman": "2026-12-11T10:01+00:00"
-    },
-    {
-     "kaynak": "BBC",
-     "baslik": "Yeni Parti Genel Başkan Yardımcısı Deniz Yavuzyılmaz partisinden istifa etti",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92RWQ5Z1lncUdYVTlzekc5Y3lyT3pPOXg2ZTN0TnhQcms4czZPNEdBdDAzQTdOVkNjeWlzR0xEbkZ1bHdJQ1ZqX3p1VWw0ZjI2emE4WC1fVWIwZ0JGLUE?oc=5",
-     "zaman": "2026-12-11T11:15+00:00"
-    },
-    {
-     "kaynak": "BBC",
-     "baslik": "Yeni Parti Genel Başkan Yardımcısı partisinden istifa etti",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92RWQ5Z1lncUdYVTlzekc5Y3lyT3pPOXg2ZTN0TnhQcms4czZPNEdBdDAzQTdOVkNjeWlzR0xEbkZ1bHdJQ1ZqX3p1VWw0ZjI2emE4WC1fVWIwZ0JGLUHSAWNBVV95cUxPOHFjZTVzeFNlb1ZCU2RtVXlaQzZheFkzUVlOU3ptWnc0VFJDWE5ya3ZNOEk0a1VVaC1JbW95U09kMUhaNXlERTVuXzJKZWIxWXVGTEtlZmQwZWhSOEJ0SnRSWVE?oc=5",
-     "zaman": "2026-12-11T11:30+00:00"
+     "kaynak": "France 24",
+     "baslik": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
+     "link": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25",
+     "zaman": "2026-12-11T17:31+00:00"
     }
    ]
   },
@@ -1152,6 +1141,58 @@
    ]
   },
   {
+   "baslik": "Yeni Parti Genel Başkan Yardımcısı partisinden istifa etti",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "BBC",
+    "BBC Türkçe",
+    "Hürriyet",
+    "Medyascope"
+   ],
+   "ilk": "2026-12-11T05:30+00:00",
+   "son": "2026-12-11T11:30+00:00",
+   "hikaye": [],
+   "puan": 8,
+   "linkler": [
+    {
+     "kaynak": "Hürriyet",
+     "baslik": "Son dakika... Yeni Parti Genel Başkan Yardımcısı Yardımcısı Deniz Yavuzyılmaz istifa etti",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZTBIWktjSUVkSnpSSzcwVWNyci1zSGtibmRFNVVxMHhCMWZEWTNSWngxUV9hdW5BT0Z2bUJTVXlSRXRTOHJoQ0cwLXFCbXltc0xxeGVIOUJjWFdQY3VqNTJpOWZLdHJkVDZuczR1eGV3SWMwanRUTjFYYlFSVEhiaDRzQkQ3X1BPVnU3cG5YYlNCWGdPamExYnRqdnBTcFhlNm9tOXFFa05NbWZjN2hvcVlOX1hydXd3VTlrQ1lEN2trcDBwVUhxLWJB?oc=5",
+     "zaman": "2026-12-11T05:30+00:00"
+    },
+    {
+     "kaynak": "BBC Türkçe",
+     "baslik": "Yeni Parti Genel Başkan Yardımcısı Deniz Yavuzyılmaz partisinden istifa etti",
+     "link": "https://www.bbc.com/turkce/articles/c6ewvqpw749ro?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-11T07:15+00:00"
+    },
+    {
+     "kaynak": "Medyascope",
+     "baslik": "Deniz Yavuzyılmaz, YENİ Parti’den istifa etti",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcXhydnZ3emstbEtjQVRSNFVqNm1EM0JEb0R5VVhHVm05QVJPd3A0aUJpZlZCTkE4SHFPQlZYc3RjSmotUVV3dWstSDBfbTVrT2lCZnB0aWV3U3RtbGpQT0xfVk55c3RnOElUM0h5NWdqS3FrLW5HVU5KbkppaE4tMTlNWQ?oc=5",
+     "zaman": "2026-12-11T09:01+00:00"
+    },
+    {
+     "kaynak": "Hürriyet",
+     "baslik": "Son dakika... Yeni Parti Genel Başkan Yardımcısı Deniz Yavuzyılmaz istifa etti",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZTBIWktjSUVkSnpSSzcwVWNyci1zSGtibmRFNVVxMHhCMWZEWTNSWngxUV9hdW5BT0Z2bUJTVXlSRXRTOHJoQ0cwLXFCbXltc0xxeGVIOUJjWFdQY3VqNTJpOWZLdHJkVDZuczR1eGV3SWMwanRUTjFYYlFSVEhiaDRzQkQ3X1BPVnU3cG5YYlNCWGdPamExYnRqdnBTcFhlNm9tOXFFa05NbWZjN2hvcVlOX1hydXd3VTlrQ1lEN2trcDBwVUhxLWJB?oc=5",
+     "zaman": "2026-12-11T10:01+00:00"
+    },
+    {
+     "kaynak": "BBC",
+     "baslik": "Yeni Parti Genel Başkan Yardımcısı Deniz Yavuzyılmaz partisinden istifa etti",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92RWQ5Z1lncUdYVTlzekc5Y3lyT3pPOXg2ZTN0TnhQcms4czZPNEdBdDAzQTdOVkNjeWlzR0xEbkZ1bHdJQ1ZqX3p1VWw0ZjI2emE4WC1fVWIwZ0JGLUE?oc=5",
+     "zaman": "2026-12-11T11:15+00:00"
+    },
+    {
+     "kaynak": "BBC",
+     "baslik": "Yeni Parti Genel Başkan Yardımcısı partisinden istifa etti",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92RWQ5Z1lncUdYVTlzekc5Y3lyT3pPOXg2ZTN0TnhQcms4czZPNEdBdDAzQTdOVkNjeWlzR0xEbkZ1bHdJQ1ZqX3p1VWw0ZjI2emE4WC1fVWIwZ0JGLUHSAWNBVV95cUxPOHFjZTVzeFNlb1ZCU2RtVXlaQzZheFkzUVlOU3ptWnc0VFJDWE5ya3ZNOEk0a1VVaC1JbW95U09kMUhaNXlERTVuXzJKZWIxWXVGTEtlZmQwZWhSOEJ0SnRSWVE?oc=5",
+     "zaman": "2026-12-11T11:30+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "482 Drones, 2 Strategic Targets: Fires Reported at Russian Chemical Plant and Baltic Sea Port",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1164,7 +1205,7 @@
    "hikaye": [
     "rusya-ukrayna"
    ],
-   "puan": 8.5,
+   "puan": 7.5,
    "linkler": [
     {
      "kaynak": "Kyiv Independent",
@@ -1683,17 +1724,11 @@
     "France 24",
     "The Times of Israel"
    ],
-   "ilk": "2026-12-11T00:15+00:00",
+   "ilk": "2026-12-11T01:01+00:00",
    "son": "2026-12-11T14:30+00:00",
    "hikaye": [],
    "puan": 7,
    "linkler": [
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Gadi Eisenkot sworn in as Israel’s 15th prime minister, ending Netanyahu era",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb25UdWdROVJDSEd1TWtYNmJ6NU1zNW5DUi14VTdkeGs1Vm9mLVRDTU8zb3RqM1dVQlJuLWtjYkJsak04WlVYMk13S3JaanIwMy02a1dpcTJZMnZTR0l6Mll2UUtGdkpEVlQzMkV1cHR2VERMZ2dOV3hZQTVlVXNjaGI1VDgwWWN1emQyajlHZExiQlJvVGExb2ZIMlh5dnNqRERmRkFPZHDSAa4BQVVfeXFMTUdyZ2ZLUEl5VEtCOHI1NXVGVzZodjJHZzE3c2VUYUUtaHR1aDhvd2dPM2szWXBQc1RGTEdWRkdxODhUVTRNaDkycUxyNmF1TmdNYlVDTFJmMXpkSW03ajdGZWVhZ2tRRTdCcW1WMWdhT0pNX1VjeUpJM3FQUV9nelhvbDhZS1pxSUJTaTNnekh1QWEtR2xMcVJmZXF3UXpvallrSk1oR1F6QlFndzRR?oc=5",
-     "zaman": "2026-12-11T00:15+00:00"
-    },
     {
      "kaynak": "AP News",
      "baslik": "Gadi Eisenkot becomes Israel’s prime minister, in photos",
@@ -2009,47 +2044,58 @@
    ]
   },
   {
-   "baslik": "French Premier Lecornu survives no-confidence motions in parliament",
-   "kaynak_sayisi": 3,
+   "baslik": "EU agrees on new sanctions package against Russia",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
     "Anadolu (EN)",
-    "© Kenzo Tribouillard, AFP",
-    "© Thibault Camus, AP"
+    "Kyiv Independent"
    ],
-   "ilk": "2026-12-11T10:45+00:00",
-   "son": "2026-12-11T11:30+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "ilk": "2026-12-11T16:01+00:00",
+   "son": "2026-12-11T17:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "© Kenzo Tribouillard, AFP",
-     "baslik": "French PM  survives first of two no-confidence motions in parliament",
-     "link": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget",
-     "zaman": "2026-12-11T10:45+00:00"
-    },
-    {
-     "kaynak": "© Kenzo Tribouillard, AFP",
-     "baslik": "French PM  survives second no-confidence motions in parliament",
-     "link": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget",
-     "zaman": "2026-12-11T11:01+00:00"
-    },
-    {
-     "kaynak": "© Kenzo Tribouillard, AFP",
-     "baslik": "French PM Lecornu survives two no-confidence motions in parliament",
-     "link": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget",
-     "zaman": "2026-12-11T11:15+00:00"
-    },
-    {
-     "kaynak": "© Thibault Camus, AP",
-     "baslik": "French PM Lecornu survives two no-confidence motions in parliament",
-     "link": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget",
-     "zaman": "2026-12-11T11:30+00:00"
+     "kaynak": "Kyiv Independent",
+     "baslik": "EU ambassadors agree on 22nd package of Russia sanctions",
+     "link": "https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/",
+     "zaman": "2026-12-11T16:01+00:00"
     },
     {
      "kaynak": "Anadolu (EN)",
-     "baslik": "French Premier Lecornu survives no-confidence motions in parliament",
-     "link": "https://www.aa.com.tr/en/europe/french-premier-lecornu-survives-no-confidence-motions-in-parliament/4155659",
-     "zaman": "2026-12-11T11:30+00:00"
+     "baslik": "EU agrees on new sanctions package against Russia",
+     "link": "https://www.aa.com.tr/en/world/eu-agrees-on-new-sanctions-package-against-russia/4156142",
+     "zaman": "2026-12-11T17:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-11T17:31+00:00",
+   "son": "2026-12-11T17:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Trump says Putin agrees to holiday ceasefires, prisoner swap with Ukraine",
+     "link": "https://www.aa.com.tr/en/world/trump-says-putin-agrees-to-holiday-ceasefires-prisoner-swap-with-ukraine/4156157",
+     "zaman": "2026-12-11T17:31+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZXhRZjd3U29KTHlxVnpLVXpTXzFwT1JhN1pDQlJjTmdLRWlKd1JKQnREaDZVWTNBN21mcHZBYUpreDdsYlVjeXp3RTNzeWZnMTZJVWtsZnBtS0haMWFrNE1paGNDTUsyc0lKVmRtVEU5TWE0bHM1a3JscHBlcUhKRk5HNHdqNHFtdXFZU3ZoLTdZUQ?oc=5",
+     "zaman": "2026-12-11T17:31+00:00"
     }
    ]
   },
@@ -2217,40 +2263,6 @@
      "kaynak": "BBC Business",
      "baslik": "What Jensen Huang's $1 Nvidia salary actually means",
      "link": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-11T16:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 16",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Kyiv Independent",
-    "The Kyiv Independent"
-   ],
-   "ilk": "2026-12-11T15:01+00:00",
-   "son": "2026-12-11T16:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 13",
-     "link": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
-     "zaman": "2026-12-11T15:01+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 16",
-     "link": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
-     "zaman": "2026-12-11T15:15+00:00"
-    },
-    {
-     "kaynak": "The Kyiv Independent",
-     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 16",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdnVuZkFQbzdaWlFSZFFkMl9BenluYlRjcW5mdnd6bnF6R1BwcEZ5OFNHYUw5dndCQXZndl80QXJkOXBLMkFBYTJqMTgzWmZ3cFlLbVpPYnpEWUV6QmxqU3lqYjJ5M1psV2ZWclF1cXpYTzRVYmpWcC1RUmJpdk5NV1VvSVl1SU5PemFZSFBETkI4T3BrbWIwNmFzRQ?oc=5",
      "zaman": "2026-12-11T16:15+00:00"
     }
    ]
@@ -3488,86 +3500,47 @@
    ]
   },
   {
-   "baslik": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-11T01:15+00:00",
-   "son": "2026-12-11T11:15+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
-     "link": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
-     "zaman": "2026-12-11T01:15+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
-     "link": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
-     "zaman": "2026-12-11T11:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Iran's security chief hails Netanyahu's ouster, calls him ‘butcher of Gaza’",
-   "kaynak_sayisi": 2,
+   "baslik": "French Premier Lecornu survives no-confidence motions in parliament",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
     "Anadolu (EN)",
-    "The Times of Israel"
+    "© Kenzo Tribouillard, AFP",
+    "© Thibault Camus, AP"
    ],
-   "ilk": "2026-12-11T06:01+00:00",
-   "son": "2026-12-11T11:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 6.5,
+   "ilk": "2026-12-11T10:45+00:00",
+   "son": "2026-12-11T11:30+00:00",
+   "hikaye": [],
+   "puan": 6,
    "linkler": [
     {
-     "kaynak": "The Times of Israel",
-     "baslik": "Iran security chief hails ‘defeat’ of Netanyahu, ‘butcher of Gaza’",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSVVZZFFQVXNFdUNxYkhYRXBYbktUcXQyeVkta05EWjJpSHBGYkE4bl9obDdjMUpRbVJ0bkFfWmtiR0EtR2JqUVVKT0NBLTg5bXNGN2tUQlptX0N1cnNTSlV0aFNFNmN0QXJyOGVMWjdRN2NKRnFiSlFYR1pEU0dCSEVPdjNQNmQyMnpmTHVITW1ITVU2Qmk0ZmtvWkc4YUxpcWlyR0c0M0F3c3M?oc=5",
-     "zaman": "2026-12-11T06:01+00:00"
+     "kaynak": "© Kenzo Tribouillard, AFP",
+     "baslik": "French PM  survives first of two no-confidence motions in parliament",
+     "link": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget",
+     "zaman": "2026-12-11T10:45+00:00"
+    },
+    {
+     "kaynak": "© Kenzo Tribouillard, AFP",
+     "baslik": "French PM  survives second no-confidence motions in parliament",
+     "link": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget",
+     "zaman": "2026-12-11T11:01+00:00"
+    },
+    {
+     "kaynak": "© Kenzo Tribouillard, AFP",
+     "baslik": "French PM Lecornu survives two no-confidence motions in parliament",
+     "link": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget",
+     "zaman": "2026-12-11T11:15+00:00"
+    },
+    {
+     "kaynak": "© Thibault Camus, AP",
+     "baslik": "French PM Lecornu survives two no-confidence motions in parliament",
+     "link": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget",
+     "zaman": "2026-12-11T11:30+00:00"
     },
     {
      "kaynak": "Anadolu (EN)",
-     "baslik": "Iran's security chief hails Netanyahu's ouster, calls him ‘butcher of Gaza’",
-     "link": "https://www.aa.com.tr/en/middle-east/irans-security-chief-hails-netanyahus-ouster-calls-him-butcher-of-gaza-/4155650",
-     "zaman": "2026-12-11T11:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Here's the inflation breakdown for November 2026 — in one chart",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-11T11:15+00:00",
-   "son": "2026-12-11T11:15+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Here's the inflation breakdown for November 2026 — in one chart",
-     "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
-     "zaman": "2026-12-11T11:15+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Here's the inflation breakdown for November 2026 — in one chart",
-     "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
-     "zaman": "2026-12-11T11:15+00:00"
+     "baslik": "French Premier Lecornu survives no-confidence motions in parliament",
+     "link": "https://www.aa.com.tr/en/europe/french-premier-lecornu-survives-no-confidence-motions-in-parliament/4155659",
+     "zaman": "2026-12-11T11:30+00:00"
     }
    ]
   },
@@ -3710,6 +3683,90 @@
    ]
   },
   {
+   "baslik": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-11T01:15+00:00",
+   "son": "2026-12-11T11:15+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+     "link": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+     "zaman": "2026-12-11T01:15+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+     "link": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+     "zaman": "2026-12-11T11:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Iran's security chief hails Netanyahu's ouster, calls him ‘butcher of Gaza’",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-11T06:01+00:00",
+   "son": "2026-12-11T11:15+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Iran security chief hails ‘defeat’ of Netanyahu, ‘butcher of Gaza’",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSVVZZFFQVXNFdUNxYkhYRXBYbktUcXQyeVkta05EWjJpSHBGYkE4bl9obDdjMUpRbVJ0bkFfWmtiR0EtR2JqUVVKT0NBLTg5bXNGN2tUQlptX0N1cnNTSlV0aFNFNmN0QXJyOGVMWjdRN2NKRnFiSlFYR1pEU0dCSEVPdjNQNmQyMnpmTHVITW1ITVU2Qmk0ZmtvWkc4YUxpcWlyR0c0M0F3c3M?oc=5",
+     "zaman": "2026-12-11T06:01+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Iran's security chief hails Netanyahu's ouster, calls him ‘butcher of Gaza’",
+     "link": "https://www.aa.com.tr/en/middle-east/irans-security-chief-hails-netanyahus-ouster-calls-him-butcher-of-gaza-/4155650",
+     "zaman": "2026-12-11T11:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Here's the inflation breakdown for November 2026 — in one chart",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-11T11:15+00:00",
+   "son": "2026-12-11T11:15+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Here's the inflation breakdown for November 2026 — in one chart",
+     "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+     "zaman": "2026-12-11T11:15+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Here's the inflation breakdown for November 2026 — in one chart",
+     "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+     "zaman": "2026-12-11T11:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "4 killed in suspected terror attack after car explosion rocks central Kyiv",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3818,6 +3875,34 @@
      "baslik": "UCAP: United Capital PLC Stock Price Quote - Nigerian Exc - Bloomberg",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ndGgtb2NGdVpoWGU3ZDFnMVhveGx4am9rN0JodkkteGtEYUNrR3FGazBsQWFER25DWGhRTDQ5ZzBkd3lQWC1GU3ZhUjZuVFZK?oc=5",
      "zaman": "2026-12-11T09:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "B500VT:IND | Bloomberg 500 Value Total Return Index | Indices | Bloomberg Professional Services",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-11T01:01+00:00",
+   "son": "2026-12-11T09:15+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Bloomberg US Treasury 25+Y Total Return Index Value Unhedged USD",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSbzRWby16X3h4eFMzcXFVMHBUSWVsazl4TUJsQ3kxMU9NZHBvSkNFcjdxbHBOWXFLVUYya2tLUXUxNTlnQzVPczE1a3JkNlcyZHFZVnJUbFI5NWs0QmlleWFvQjMzZ0ZsYkM0N2hydmxzbnp2RzlQTlVjSFlKNzg?oc=5",
+     "zaman": "2026-12-11T01:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "B500VT:IND | Bloomberg 500 Value Total Return Index | Indices | Bloomberg Professional Services",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9nM3ZDcDlfbmtuMGtKT09DSUVURk51REU3Zkt2VC1BNFQ4YVVoUXEzbHRnbUJnWWtlUmxjdFZNMUoxZUNkRmFwQ2dkMnk1ZVp0bHk1eHMxZ3pxaEJubkQ4dDZuM2RTX3lUb3p4ZUxKOHBZWjhHb2RGU1RJbEQ?oc=5",
+     "zaman": "2026-12-11T09:15+00:00"
     }
    ]
   },
@@ -3997,40 +4082,6 @@
    ]
   },
   {
-   "baslik": "Gold Extends Drop as Stubborn US Inflation Fuels Rate-Hike Bets",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-11T00:15+00:00",
-   "son": "2026-12-11T07:30+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Gold Holds Decline as Stubborn US Inflation Fuels Rate-Hike Bets",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbE9EalBwZmJGdDZmaUs4dWFYcWFqM2pQLTJXaXVrV3JYSTNHb01ULTZoRTA3MmwyU282cUR6YnRrVzNjQ05EbWZvcnZJcHBlMTVkUXV0bWJvSmN1ekdNZ3FVSnR2WFpPOFJ1aEoxeVV4UkhBTTFnUTQtSWxhcEI5eFJXYkl6QzBFcGhsU2RwMjRhVzk1dEh0V3FjN3FyOVNmOWR4Mzh5TlNlYWdkVGhOT2xWckFzZw?oc=5",
-     "zaman": "2026-12-11T00:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Gold Holds Decline as Stubborn US Inflation Fuels Rate-Hike Bets",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbE9EalBwZmJGdDZmaUs4dWFYcWFqM2pQLTJXaXVrV3JYSTNHb01ULTZoRTA3MmwyU282cUR6YnRrVzNjQ05EbWZvcnZJcHBlMTVkUXV0bWJvSmN1ekdNZ3FVSnR2WFpPOFJ1aEoxeVV4UkhBTTFnUTQtSWxhcEI5eFJXYkl6QzBFcGhsU2RwMjRhVzk1dEh0V3FjN3FyOVNmOWR4Mzh5TlNlYWdkVGhOT2xWckFzZw?oc=5",
-     "zaman": "2026-12-11T03:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Gold Extends Drop as Stubborn US Inflation Fuels Rate-Hike Bets",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbE9EalBwZmJGdDZmaUs4dWFYcWFqM2pQLTJXaXVrV3JYSTNHb01ULTZoRTA3MmwyU282cUR6YnRrVzNjQ05EbWZvcnZJcHBlMTVkUXV0bWJvSmN1ekdNZ3FVSnR2WFpPOFJ1aEoxeVV4UkhBTTFnUTQtSWxhcEI5eFJXYkl6QzBFcGhsU2RwMjRhVzk1dEh0V3FjN3FyOVNmOWR4Mzh5TlNlYWdkVGhOT2xWckFzZw?oc=5",
-     "zaman": "2026-12-11T07:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Iran closes schools in more than half of provinces to save energy",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4111,34 +4162,6 @@
      "baslik": "Singapore Vows to Strengthen Cyber-Defenses After Airport Data Hack",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVXhoUVBhMWhCWGJxMXlFVXhHOHU1Q2ZJaUdveDlSbTd2clFSclc3MTc4Y0V5dG4xaVJmRHlQa3I5T1BPRXgxVmF6RkEyR1lPWTFmallqTFFQMUoyV1ZvYk9hYTJ1RzhSSVdMUFM3UkhMUDRqNk5QZkM0Sm1LcldZT0Y3djUtSkNIT01XanlNTUQ2SlNkdFBVc0U4VVEzWUwyeTU0THdHMlZkajl5c3QzZEpZM1VpN1pIU1VvSXk3dUlxNTg?oc=5",
      "zaman": "2026-12-11T06:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Tim Teter, Nvidia Corp: Profile and Biography",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-11T00:15+00:00",
-   "son": "2026-12-11T05:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Tim Teter, Nvidia Corp: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zZUx4X3pPREZWV0lGbXhibXhKRVp1c1FWM3B6N3BQdDR0MUxKRmtmejFHWE1WRFFQRlBFZzdHUDhndlJYZUhFbnR0V05Ld19YUHFUOWRJa2tKWGoz?oc=5",
-     "zaman": "2026-12-11T00:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Tim Teter, Nvidia Corp: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zZUx4X3pPREZWV0lGbXhibXhKRVp1c1FWM3B6N3BQdDR0MUxKRmtmejFHWE1WRFFQRlBFZzdHUDhndlJYZUhFbnR0V05Ld19YUHFUOWRJa2tKWGoz?oc=5",
-     "zaman": "2026-12-11T05:01+00:00"
     }
    ]
   },
@@ -4527,30 +4550,124 @@
    ]
   },
   {
-   "baslik": "Australian court rules in favour of controversial Woodside LNG plant extension",
+   "baslik": "What could Israel’s new Eisenkot government mean for Palestinian territories?",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Bloomberg",
-    "Reuters"
+    "Anadolu (EN)",
+    "© Leo Correa, AP"
    ],
-   "ilk": "2026-12-11T00:15+00:00",
-   "son": "2026-12-11T01:15+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 5.5,
+   "ilk": "2026-12-11T14:45+00:00",
+   "son": "2026-12-11T17:31+00:00",
+   "hikaye": [],
+   "puan": 5,
    "linkler": [
     {
-     "kaynak": "Bloomberg",
-     "baslik": "Australian Court Rejects Bid to Block Woodside LNG Extension",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazdoVEtDLXBUZUVaR0JYWWRUQVhYY3dNSTEwcHhhUXBEVjF2SzQzLWNOc3dIaVVCWTJoLUdscFNxOGJaRGxYRmR3SnhHOWpEeTV0ODRJY2hzYlVWQWtFWThPMUltemJSS014ek5JdUd4T0FWM19sei1GZWJFeVZsQ0JvT295bE9TdmdWQkhGUjdXTVpubWc2VURGS0pTQ3NGN29rdkRmTnBGdXZ6QW1YTw?oc=5",
-     "zaman": "2026-12-11T00:15+00:00"
+     "kaynak": "© Leo Correa, AP",
+     "baslik": "What could Eisenkot’s new government mean for Palestinian territories?",
+     "link": "https://www.france24.com/en/middle-east/20261211-what-could-eisenkot-new-government-mean-for-palestinian-territories",
+     "zaman": "2026-12-11T14:45+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "EXPLAINER - What could an Eisenkot government mean for Democrats in the US?",
+     "link": "https://www.aa.com.tr/en/middle-east/explainer-what-could-an-eisenkot-government-mean-for-democrats-in-the-us/4155981",
+     "zaman": "2026-12-11T14:45+00:00"
+    },
+    {
+     "kaynak": "© Leo Correa, AP",
+     "baslik": "What could Israel’s new Eisenkot government mean for Palestinian territories?",
+     "link": "https://www.france24.com/en/middle-east/20261211-what-could-eisenkot-new-government-mean-for-palestinian-territories",
+     "zaman": "2026-12-11T17:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "UK watchdog opens probe into BDO audits of Manchester City",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Reuters"
+   ],
+   "ilk": "2026-12-11T15:01+00:00",
+   "son": "2026-12-11T17:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Britain's auditing watchdog opens probe into Manchester City Football Club audits",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZFJJZ2dPSkNuV0h3OVdTRTNhLV9pWnkwWUx0bDN3NDE1WWZneVFNbkc3RHo3VFltNV9HeU5KRXlyT2dCenBlc3FoZ01tdUp0c0ozSUhCNTBTcENlZWlJMDliNVNjNF9MNVphTms0a085ZVUzRTh5R3BGQnlTWnRvdmJhanZkSzBaY2lKRFd5bG41T2tWSE1GNEFkbVpxT2d0ZWVUbXhEbXpsT3dhSUg1OWF4XzZua1prT1poRW51UG1Za0U?oc=5",
+     "zaman": "2026-12-11T15:01+00:00"
     },
     {
      "kaynak": "Reuters",
-     "baslik": "Australian court rules in favour of controversial Woodside LNG plant extension",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWExZeFhDUy10RWZPd04zaW12ODJMYURUaVlRLW16bjVJUExxdzRLdHNOWS1YVjlrR2o1VUhRdXVxQ1dnRGk0cUx5Qk45RWFNUWNmLWR3NFpfeUc3d0V3WEdDWU5IWEo0OURseThkd2hveVZQckJ2aGZnVlF4RGxVSXhuV0VLR3VKazlLeUhjMW41MmRuUWNaLTAtRWJHbE5FcWNYMG1FRHNrMG05eFJ6emFHMXpmdjZXU2o2WFJGd2U3UQ?oc=5",
-     "zaman": "2026-12-11T01:15+00:00"
+     "baslik": "UK watchdog opens probe into BDO audits of Manchester City",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZFJJZ2dPSkNuV0h3OVdTRTNhLV9pWnkwWUx0bDN3NDE1WWZneVFNbkc3RHo3VFltNV9HeU5KRXlyT2dCenBlc3FoZ01tdUp0c0ozSUhCNTBTcENlZWlJMDliNVNjNF9MNVphTms0a085ZVUzRTh5R3BGQnlTWnRvdmJhanZkSzBaY2lKRFd5bG41T2tWSE1GNEFkbVpxT2d0ZWVUbXhEbXpsT3dhSUg1OWF4XzZua1prT1poRW51UG1Za0U?oc=5",
+     "zaman": "2026-12-11T15:30+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "UK watchdog opens probe into BDO audits of Manchester City",
+     "link": "https://www.aljazeera.com/sports/2026/12/11/uk-watchdog-opens-probe-into-bdo-audits-of-manchester-city?traffic_source=rss",
+     "zaman": "2026-12-11T17:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Guardian World",
+    "The Guardian"
+   ],
+   "ilk": "2026-12-11T16:07+00:00",
+   "son": "2026-12-11T17:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Power plants for Elon Musk’s giant datacenter in Tennessee produce plume of air pollution visible from space",
+     "link": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+     "zaman": "2026-12-11T16:07+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+     "link": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+     "zaman": "2026-12-11T16:07+00:00"
+    },
+    {
+     "kaynak": "The Guardian",
+     "baslik": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWFJKZ2tLbk9xVEpTcDFieFp3cHJQM1JYTUFOWmdhSEo5aXpySi1Zd0t6S0xVTGwwY21OSkxGMDdmTEFrOEoyRE5DVTBnSHA4TzdUZWFTUzVhOXFYTmJxNjFpQUEzbDVOczZ1eUZpVGNQMXhVVi1Da1RGNVl3NzNKaVpPbl8tMHFhUmhoWkx3RC1MMUt4TElVNjFpX1hjVzFPemxV?oc=5",
+     "zaman": "2026-12-11T17:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Chelsea’s Alonso speaks to Palmer, Rogers over reported hotel incident",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Reuters"
+   ],
+   "ilk": "2026-12-11T16:15+00:00",
+   "son": "2026-12-11T17:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Chelsea's Alonso speaks to Palmer, Rogers over reported hotel incident",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY2ZmbWNzYWZDazhvX3Nfd0JfREFfUi1ndjJQRVFad3ZRVFROdjJ4aUJINGhWWFNSWHJ3OTJ4NGtTajZtTmFUWXMyRkV6bmtyMmpsLWpLLWtCTmlzSUdhdk9SQy1EaTEyeXJCUVBBZUxLWHZBZ0txNkp4bFl4WVZLOTQtTzFRMlZEUUVfb0pTOGlGbFJCdHN4RzJES0NGTlhIYVBoWG9NZWNLVlhEbzhLbUNBTDRudw?oc=5",
+     "zaman": "2026-12-11T16:15+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Chelsea’s Alonso speaks to Palmer, Rogers over reported hotel incident",
+     "link": "https://www.aljazeera.com/sports/2026/12/11/chelseas-alonso-speaks-to-palmer-rogers-over-reported-hotel-incident?traffic_source=rss",
+     "zaman": "2026-12-11T17:31+00:00"
     }
    ]
   },
@@ -5533,32 +5650,6 @@
    ]
   },
   {
-   "baslik": "EXPLAINER - What could an Eisenkot government mean for Democrats in the US?",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "© Leo Correa, AP"
-   ],
-   "ilk": "2026-12-11T14:45+00:00",
-   "son": "2026-12-11T14:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "© Leo Correa, AP",
-     "baslik": "What could Eisenkot’s new government mean for Palestinian territories?",
-     "link": "https://www.france24.com/en/middle-east/20261211-what-could-eisenkot-new-government-mean-for-palestinian-territories",
-     "zaman": "2026-12-11T14:45+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "EXPLAINER - What could an Eisenkot government mean for Democrats in the US?",
-     "link": "https://www.aa.com.tr/en/middle-east/explainer-what-could-an-eisenkot-government-mean-for-democrats-in-the-us/4155981",
-     "zaman": "2026-12-11T14:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -6241,84 +6332,6 @@
      "baslik": "The Justice Department Is No Place for Cranks",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY1FWWklmVEgyRjJubENTNTlNTEN6bGJVcDFBa3c5ZzA1WEdtRDJzN01RLTgxTExHX2Fac3NhS0pPcTRRXzNUdEkxVnNWa0VkRFhxYi1uNVpQZkc5M1VPQk1QVlVNWFl2Y3hhRThQWnBLNlVkUmJZbWRYU2xsSmdoajNzSTdsSzJ1QXpKdTBFR296cUZtb1c0VlJieGtkMzFUbEhrVjJvOFp4Q3NYMFBZVUVNYkYwQ3lS?oc=5",
      "zaman": "2026-12-11T12:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Nordic Wealth Boom Attracts Private Bankers From BNP and JPMorgan",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-11T11:15+00:00",
-   "son": "2026-12-11T12:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Nordic Wealth Boom Attracts Private Bankers From BNP and JPMorgan",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQUp1eE5OZ0dmSDRhS2xRNFpEbFo1cnNMVmloZC1HM1hONmkyeEJkZkpVdG83ZlhWNkdrSUcwN1hOQ3pQUW9TdzFrMllob0JlZFlCWXV2MFhGWjJndTBhSHhnYk9mZlV4cGFZVV90RnBJQy1Ra1lvcGdPeUVITzdqNjdyWWVvNXV3UE5va2pHR29pMEtnY3ZPWmlxVG9IRmxz?oc=5",
-     "zaman": "2026-12-11T11:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Nordic Wealth Boom Attracts Private Bankers From BNP and JPMorgan",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQUp1eE5OZ0dmSDRhS2xRNFpEbFo1cnNMVmloZC1HM1hONmkyeEJkZkpVdG83ZlhWNkdrSUcwN1hOQ3pQUW9TdzFrMllob0JlZFlCWXV2MFhGWjJndTBhSHhnYk9mZlV4cGFZVV90RnBJQy1Ra1lvcGdPeUVITzdqNjdyWWVvNXV3UE5va2pHR29pMEtnY3ZPWmlxVG9IRmxz?oc=5",
-     "zaman": "2026-12-11T12:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "EU Countries Back First Tobacco Tax Overhaul in Over a Decade",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-11T11:01+00:00",
-   "son": "2026-12-11T12:30+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "EU Countries Back First Tobacco Tax Overhaul in Over a Decade",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM1lBeG9Vbi1HLUxfZEdyMUJQTzVWOU9reEY5QndqSzF0U1ZGcTg2N2xPekUzUnlMeHdfYkVXS1NyWU5fT1ZMUi16OHVUNHdodG5kVS1kdXozREROd3pxOTV6UnAwWENOd1VuMEFocF82cDZlYWZSd19GVFZJQkt6R1pVZng2YS1WMEhBT0hPQm5fZXYzSHdCUDl2X3pmcDRvdGNoRXdLSTZZMU4wZmRLREtFcDZaVTh6Q3BTb21PTEtTdlVfRDBXZVhlb0xKZw?oc=5",
-     "zaman": "2026-12-11T11:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "EU Countries Back First Tobacco Tax Overhaul in Over a Decade",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVlJlcVJCWFRnOEY3bHVpMDk3SlA5eHRuRnhOb0lfcVNQZ3k4a21Xci1SSlFTRDdqN21SSEdwblNiSEdJNVE0NzE3Tmg2ajY2LXA0Wi1YUmhkQkdyZjRoOWF6TW53OXg1MU5VcHpCN2VackVVZnZjbHVTYXRpMFI2RkQ2OWZDdWpZMy1ENDEwdnBUMmRsc1A4SERmSUxQNEVlVzNOMEtqX2lRTmc4SnJ2VWxn?oc=5",
-     "zaman": "2026-12-11T12:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Chinese Lithium Miners Ask Zimbabwe to Delay Upcoming Export Ban",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-11T11:01+00:00",
-   "son": "2026-12-11T12:30+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Chinese Lithium Miners Ask Zimbabwe to Delay Upcoming Export Ban",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUXVnWVBTTTZWcDVBRXNzZFFSVDRGSVpHYzBrU2JwaFlvM0FWZTE5cVpsaVQxSWo1MXl6Qmo5MVo1bXpzbjNzX3ZUckZzdGZqQjJicC14NjhnZHNzcmQwd1NXY29RMWxKNUpGMHBySHZlc1NLbFVtMlhVUFpLSFpvNVYyWDZWS1diNVFmZ2lJb001akVOa3dlQTVfXzlOMGUyX2xxUktHMi0xbXB4c1l0dHhicFBUQQ?oc=5",
-     "zaman": "2026-12-11T11:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Chinese Lithium Miners Ask Zimbabwe to Delay Upcoming Export Ban",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUXVnWVBTTTZWcDVBRXNzZFFSVDRGSVpHYzBrU2JwaFlvM0FWZTE5cVpsaVQxSWo1MXl6Qmo5MVo1bXpzbjNzX3ZUckZzdGZqQjJicC14NjhnZHNzcmQwd1NXY29RMWxKNUpGMHBySHZlc1NLbFVtMlhVUFpLSFpvNVYyWDZWS1diNVFmZ2lJb001akVOa3dlQTVfXzlOMGUyX2xxUktHMi0xbXB4c1l0dHhicFBUQQ?oc=5",
-     "zaman": "2026-12-11T12:30+00:00"
     }
    ]
   }
