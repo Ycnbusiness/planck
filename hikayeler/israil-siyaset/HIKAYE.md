@@ -26,6 +26,7 @@ Gadi Eisenkot 6 Aralık'ta cumhurbaşkanına hükümeti kurduğunu bildirdi; oyl
 | 2026-12-06 | Ynet | Yemin çarşamba (9.12) planlanıyor; Maariv: tarih kesin değil | + | düşük | orta | Ynet, Maariv |
 | 09.12.2026 | Birleşik Tevrat Yahudiliği (UTJ) | Eisenkot koalisyonuna katılma anlaşması; güvenoyu 10 Aralık perşembe | güvenoyu lehine | bedelli (Likud ittifakından çıkış) | orta | middleeasteye.net live-blog 09.12; Euronews/AP 09.12 |
 | 2026-12-09 | Birleşik Tevrat Yahudiliği | Eisenkot koalisyonuna katılma anlaşması; güvenoyu 10 Aralık | Netanyahu sonrası hükümet | Likud ittifakı biter | yüksek | Washington Post, JTA |
+| 2026-12-10 | Knesset genel kurulu | Eisenkot hükümetine güvenoyu verdi; Eisenkot 15. başbakan olarak yemin etti, Arap milletvekillerinin desteğiyle | Netanyahu sonrası hükümet | bedelli (oylama) | belirleyici | AA, Al Jazeera, AP, JPost, BBC Türkçe |
 
 ## Denge
 **Olumlu sinyaller ağır basıyor:** sayı engelini kaldıracak Arap partileri ve takvimi belirleyen Meclis Başkanı aynı yönde. Zayıf nokta: Ortak Liste yalnız çekimser kalırsa kaba hesap 47+8=55 "evet"e karşı 53–54 "hayır"; bir iki fire sonucu çevirir. Ortak Liste "evet" derse (47+19=66) pay geniş.
@@ -39,3 +40,5 @@ Gadi Eisenkot 6 Aralık'ta cumhurbaşkanına hükümeti kurduğunu bildirdi; oyl
 
 ## Analist notu (en son akşam turu)
 07.12 · Güç Okuma: **%86** (açılış 78, Motor 85). Kayıp payının yaklaşık yarısı takvim (14 Aralık'ı aşma), yarısı fire. İzlenecek: Kahana'nın genel kurula duyurusu, Peretz ve Tropper'ın kararı, Ortak Liste'nin "evet" mi çekimser mi kalacağı. Not: Al Jazeera'nın "61 gerekir" ifadesi Times of Israel, Maariv ve Ynet ile çelişiyor; basit çoğunluk esas alındı.
+
+07.12 sonrası · 11.12 Güç Okuma (Türkiye–İsrail üst temas): **%22**, yayınlanan 25 (açılış 28). Denge hafif olumsuz: fırsat yapısal (Netanyahu gitti, ABD köprü olabilir), ama iki karar verici de temasın iç siyasi bedelini taşıyor ve bedelli olumlu sinyal yok. İzlenecek: Erdoğan'ın Eisenkot hakkındaki ilk açıklaması, yeni İsrail dışişleri bakanının Türkiye söylemi, ABD'nin üçlü format önerisi.

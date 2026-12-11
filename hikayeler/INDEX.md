@@ -4,9 +4,9 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 
 | Hikâye | Alan | Sorular | Gönderiler | Son güncelleme |
 |---|---|---|---|---|
-| [ABD–Çin teknoloji ve ticaret rekabeti (çip, nadir toprak, Tayvan)](abd-cin-teknoloji/HIKAYE.md) | jeopolitik | 7 açık / 7 | 3 | 2026-12-09 |
+| [ABD–Çin teknoloji ve ticaret rekabeti (çip, nadir toprak, Tayvan)](abd-cin-teknoloji/HIKAYE.md) | jeopolitik | 7 açık / 7 | 3 | 2026-12-11 |
 | [ABD ekonomisi ve Fed](abd-ekonomi-fed/HIKAYE.md) | şirketler/piyasa | 3 açık / 6 | 5 | 2026-12-10 |
-| [ABD–İran savaşı, Körfez ve Hürmüz](abd-iran-savasi/HIKAYE.md) | jeopolitik | 7 açık / 7 | 10 | 2026-12-08 |
+| [ABD–İran savaşı, Körfez ve Hürmüz](abd-iran-savasi/HIKAYE.md) | jeopolitik | 7 açık / 7 | 10 | 2026-12-11 |
 | [ABD'de demokratik kurumlar ve basın özgürlüğü](abd-kurumlar/HIKAYE.md) | göç ve toplum | 3 açık / 3 | 1 | 2026-12-10 |
 | [ABD tarifeleri ve küresel ticaret](abd-tarifeler/HIKAYE.md) | Ekonomi | 1 açık / 1 | 1 | 2026-11-25 |
 | [Afganistan–Pakistan sınır çatışması](afganistan-pakistan/HIKAYE.md) | catisma | 0 açık / 0 | 0 | 2026-12-09 |
@@ -17,7 +17,7 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 | [Gazze ateşkesi, İstikrar Gücü ve yeniden yapılanma](gazze-ateskes/HIKAYE.md) | jeopolitik | 1 açık / 1 | 0 | 2026-11-30 |
 | [İklim: COP31 Antalya ve küresel müzakereler](iklim-cop31/HIKAYE.md) | iklim | 0 açık / 0 | 2 | 2026-11-23 |
 | [İspanya: 29 Kasım erken seçimi ve hükümet kurma](ispanya-siyaset/HIKAYE.md) | avrupa | 2 açık / 2 | 2 | 2026-11-30 |
-| [İsrail'de hükümet kurulması](israil-siyaset/HIKAYE.md) | jeopolitik | 1 açık / 1 | 2 | 2026-12-09 |
+| [İsrail'de hükümet kurulması](israil-siyaset/HIKAYE.md) | jeopolitik | 1 açık / 2 | 4 | 2026-12-11 |
 | [ABD–Azerbaycan ve Güney Kafkasya](kafkasya-abd/HIKAYE.md) | jeopolitik | 1 açık / 1 | 1 | 2026-12-02 |
 | [Kore Yarımadası: Kuzey Kore, Çin ve ABD diplomasisi](kore-yarimadasi/HIKAYE.md) | jeopolitik | 1 açık / 2 | 1 | 2026-12-03 |
 | [Mekke Ortak Savunma Anlaşması: Türkiye, Pakistan, Suudi Arabistan](mekke-savunma-pakti/HIKAYE.md) | jeopolitik | 1 açık / 1 | 1 | 2026-12-03 |
@@ -25,7 +25,7 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 | [Otonom silahlar için uluslararası kural süreci](otonom-silahlar/HIKAYE.md) | teknoloji | 0 açık / 0 | 1 | 2026-11-23 |
 | [Petrol fiyatı ve Türkiye'de akaryakıt](petrol-akaryakit/HIKAYE.md) | enerji | 7 açık / 9 | 9 | 2026-12-08 |
 | [Rusya–NATO deniz ve hava sınırı gerilimi (Baltık, Polonya, Akdeniz)](rusya-nato-deniz/HIKAYE.md) | jeopolitik | 1 açık / 1 | 3 | 2026-12-05 |
-| [Rusya–Ukrayna savaşı ve ateşkes arayışı](rusya-ukrayna/HIKAYE.md) | jeopolitik | 4 açık / 4 | 6 | 2026-12-06 |
+| [Rusya–Ukrayna savaşı ve ateşkes arayışı](rusya-ukrayna/HIKAYE.md) | jeopolitik | 4 açık / 4 | 6 | 2026-12-11 |
 | [Salgınlar ve küresel sağlık (kızamık, kuş gribi, DSÖ)](salgin-saglik/HIKAYE.md) | sağlık | 1 açık / 1 | 0 | 2026-11-23 |
 | [Kritik altyapıya siber saldırılar ve devlet atıfları](siber-saldirilar/HIKAYE.md) | teknoloji | 8 açık / 8 | 7 | 2026-12-10 |
 | [Tayvan iç siyaseti ve Çin baskısı](tayvan-siyaset/HIKAYE.md) | siyaset | 0 açık / 0 | 0 | 2026-11-28 |
@@ -36,4 +36,4 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 | [Türkiye iç siyaseti](turkiye-siyaset/HIKAYE.md) | kurumlar | 0 açık / 0 | 0 | 2026-12-09 |
 | [Uzay: Starship ve ay programı](uzay-starship/HIKAYE.md) | uzay | 2 açık / 2 | 0 | 2026-11-23 |
 | [Husi–Suudi cephesi](yemen-husi-suudi/HIKAYE.md) | catisma | 2 açık / 2 | 3 | 2026-12-09 |
-| [Yapay zekâ ekonomisi: yatırım dalgası, piyasa, istihdam](yz-ekonomisi/HIKAYE.md) | teknoloji | 5 açık / 5 | 4 | 2026-12-07 |
+| [Yapay zekâ ekonomisi: yatırım dalgası, piyasa, istihdam](yz-ekonomisi/HIKAYE.md) | teknoloji | 5 açık / 5 | 4 | 2026-12-11 |

@@ -1,0 +1,89 @@
+{
+ "date": "11 ARALIK 2026",
+ "tag": "İsrail · Türkiye",
+ "haber": {
+  "title": "İsrail'de Netanyahu dönemi bitti",
+  "text": "İsrail parlamentosu Knesset, 10 Aralık'ta Gadi Eisenkot'un kurduğu hükümete güvenoyu verdi. Eski genelkurmay başkanı Eisenkot, İsrail'in yeni başbakanı olarak yemin etti; hükümet Arap milletvekillerinin desteğiyle onaylandı. Benjamin Netanyahu'nun başbakanlığı sona erdi.",
+  "kaynak": "AA · AL JAZEERA · AP · BBC TÜRKÇE"
+ },
+ "neden": {
+  "text": "Kasım'da yemin eden yeni mecliste Netanyahu'nun bloğu hükümet kuramadı. Eisenkot muhalefet partilerini bir araya getirdi ve dışarıdan Arap milletvekillerinin desteğini aldı.",
+  "taraflar": [
+   [
+    "Eisenkot",
+    "Toplumdaki yaraları sarmayı ve askerî kazanımları diplomatik sonuca çevirmeyi öncelik olarak anlattı."
+   ],
+   [
+    "Netanyahu",
+    "Oylama öncesi Knesset konuşmasında yeni hükümeti sert biçimde eleştirdi."
+   ],
+   [
+    "Türkiye başlığı",
+    "Eisenkot daha önce Türkiye ve Katar'ın Gazze düzenlemelerine katılmasını hata olarak nitelendirdi; Türkiye ile uzun vadeli ittifakı ise dışlamadığını söyledi."
+   ]
+  ]
+ },
+ "senaryolar": {
+  "baslik": "Türkiye–İsrail hattı: 31 Mart 2027'ye kadar üç yol",
+  "dallar": [
+   {
+    "ad": "Buzlar sürüyor",
+    "p": 75,
+    "kosul": "Gazze'deki istikrar gücünde Türk rolü ve Suriye anlaşmazlığı çözülmez.",
+    "olursa": "Üst düzey temas olmaz; ticaret kısıtı ve büyükelçisiz ilişki sürer.",
+    "emsal": "2010 ve 2018 kopuşlarından sonra ilk üst düzey temas yaklaşık üç yıl sürdü.",
+    "iz": "Ankara'nın ticaret kısıtına dair açıklamaları."
+   },
+   {
+    "ad": "Telefonla açılış",
+    "p": 18,
+    "kosul": "Liderler ya da bakanlar Gazze veya Suriye gerekçesiyle resmî bir görüşme yapar.",
+    "olursa": "Temas başlar ama ticaret ve büyükelçi konusu hemen değişmez.",
+    "emsal": "Temmuz 2021'de Erdoğan, göreve yeni başlayan İsrail Cumhurbaşkanı Herzog'u tebrik için aradı; bu kez öyle bir vesile yok.",
+    "iz": "İletişim Başkanlığı ve İsrail Cumhurbaşkanlığı duyuruları."
+   },
+   {
+    "ad": "Masaya dönüş",
+    "p": 7,
+    "kosul": "ABD arabuluculuğuyla Suriye ve Gazze görüşmeleri bakan düzeyine çıkar.",
+    "olursa": "Yüz yüze bakan görüşmesi; ticaret kısıtı ve büyükelçiler gündeme gelir.",
+    "emsal": "Mart 2022: İsrail Cumhurbaşkanı Herzog, hükümet değişiminden dokuz ay sonra Ankara'yı ziyaret etti.",
+    "iz": "Barış Kurulu toplantıları ve Suriye'de çatışmayı önleme görüşmeleri."
+   }
+  ]
+ },
+ "uzman": {
+  "baslik": "Bu değişimi iki uzman nasıl okur?",
+  "mercekler": [
+   {
+    "kim": "Uluslararası ilişkiler uzmanı",
+    "bakar": "Başbakan değişiminin İsrail'in güvenlik çizgisini ne kadar değiştirdiğine.",
+    "bekler": "Türkiye politikası büyük ölçüde güvenlik kurumlarında belirlenir; eski bir genelkurmay başkanıyla değişimin üslupta olmasını, Gazze ve Suriye'deki temel çizgide sınırlı kalmasını bekler.",
+    "izler": "Yeni güvenlik kabinesinin ilk kararları ve Suriye'de çatışmayı önleme görüşmeleri."
+   },
+   {
+    "kim": "Dış ticaret ekonomisti",
+    "bakar": "2024'ten beri süren ticaret kısıtına ve iki ülkenin ekonomik çıkarına.",
+    "bekler": "Siyasi temas başlamadan kısıtın kalkmasını beklemez; halk için ilk somut değişim fiyatlarda değil, siyasi açıklamalarda görülür.",
+    "izler": "Ticaret Bakanlığı açıklamaları ve TÜİK dış ticaret verisi."
+   }
+  ],
+  "ayrisma": "Biri güvenlik kurumlarının sürekliliğine, öteki ekonomik çıkarın baskısına bakar. Yakın vadede sonucu Gazze'deki istikrar gücü ve Suriye düzenlemesi belirler."
+ },
+ "olasilik": {
+  "q": "Türkiye ile İsrail arasında 31 Mart 2027'ye kadar bakan ya da lider düzeyinde ikili görüşme (yüz yüze ya da telefon) resmen duyurulur mu?",
+  "motor": 30,
+  "ayar": -5,
+  "ayar_neden": "Motor %30: hükümet değişimi temas için fırsat. Claude −5: kopuş 2021'dekinden derin (ticaret kesik), iki tarafta da temasın iç siyasi bedeli var; Güç Okuma %22.",
+  "p": 25,
+  "frekans": "Ekim 2023'ten beri dört aylık 9 dönemin hiçbirinde görüşme duyurulmadı. Bu tür 100 tahminin yaklaşık 25'inde görüşme olur; 75'inde olmaz.",
+  "aralik": "%24 · %28 · %30"
+ },
+ "karne": {
+  "konu": "Knesset'in 14 Aralık'a kadar yeni hükümete güvenoyu vereceği sorusunu %90 ile kapattık: Oldu.",
+  "genel": "Az örnek: 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "Gazze'de İstikrar Gücü askerleri 28 Şubat 2027'ye kadar konuşlanır mı? %48 · 100'de 48 (değişmedi).",
+  "eylem": "İsrail'le iş bağlantısı olan şirketler planlarını ticaret kısıtının süreceği varsayımıyla yapabilir. Bireysel olarak yapılacak başka bir şey yok; izlenecek gösterge ilk resmî görüşme duyurusu."
+ },
+ "question": "Sizce ilk temas hangi başlıktan gelir: Gazze mi, Suriye mi, ticaret mi?"
+}

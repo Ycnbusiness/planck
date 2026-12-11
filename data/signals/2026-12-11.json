@@ -1,0 +1,197 @@
+{
+ "date": "2026-12-11",
+ "scan_window": "10.12 07:00 → 11.12 07:30 TSİ",
+ "yontem": "Yöntem v2.2; eski formül onem_eski alanında",
+ "hakem": {
+  "vadesi_gelen": [],
+  "kapanan": [
+   {
+    "id": "pk-2026-12-07-knesset-guvenoyu",
+    "sonuc": "evet",
+    "kaynak": "https://aa.com.tr/en/world/israeli-knesset-approves-eisenkot-s-government-ending-netanyahu-s-rule/4155106"
+   }
+  ],
+  "not": "Knesset 10 Aralık'ta güvenoyu verdi."
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 1,
+  "yesil": 4,
+  "not": "2031 endeksi değişmedi. 1 yeni soru açıldı. Bu turda WebFetch izni yoktu (zamanlanmış çalıştırma, onaysız alan adları); olgular akış kümelerindeki çok yayıncılı başlıklar ve WebSearch sonuçlarıyla teyit edildi, rakam kullanımı buna göre kısıldı. Kullanılmadı: Time Yılın Kişisi Dario Amodei (çıkar çatışması, karar ilgisi düşük), Mardin/Siirt görevlendirmeleri (§9 siyasetçi görevi), Nvidia Huang Kongre ifadeleri ve maaş kesintisi (hikâye sürüyor; yeni soru oynamadı), ABD kapanma oylaması (Senato bugün; akşam turuna), Von der Leyen üçüncü dönem istemiyor (2029; düşük ilgi), FBI veri sızıntısı (tek yayıncı kümesi), Kyiv füze saldırısı (tek yayıncı)."
+ },
+ "events": [
+  {
+   "id": "israil-eisenkot",
+   "class": "SARI",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-07-knesset-guvenoyu": [
+     90,
+     "kapandı: evet"
+    ],
+    "pk-2026-12-11-tr-israil-ust-temas": [
+     null,
+     25
+    ],
+    "pk-2026-11-30-isf-gazze-konuslanma": [
+     48,
+     48
+    ]
+   },
+   "lr": "yeni soru (açılış); ISF LR 1 (yön belirsiz)",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 6
+   },
+   "S": 0.69,
+   "K": 2,
+   "onem": 1.38,
+   "turkiye_bagi": 2,
+   "onem_eski": "|Δ 0| (2031 endeksi oynamadı); TR bağı 2, etki 2",
+   "uc_hesap": [
+    24,
+    28,
+    30
+   ],
+   "bahis_testi": true,
+   "event": "Knesset 10 Aralık'ta Gadi Eisenkot'un hükümetine güvenoyu verdi; Eisenkot yeni başbakan olarak yemin etti, hükümet Arap milletvekillerinin desteğiyle onaylandı; Netanyahu'nun başbakanlığı sona erdi.",
+   "rationale": "Haber puanı 6 (günün en yükseği). Güvenoyu sorusu EVET kapandı. Türkiye–İsrail üst düzey temas sorusu açıldı (üç geçiş 30/24/28, medyan 28; Motor 30, Claude −2). S×K=1,38 eşiğin hemen altında; günlük taban kuralıyla ana akış. Oy dağılımı (58-50) yalnız C katmanı kaynaklarda, içerikte kullanılmadı. Güç Okuma (ayrı çalıştırma) %22; yayınlanan 25 (açılış 28 ile Güç Okuma ortası), Motor 30, Claude −5.",
+   "sources": [
+    "https://aa.com.tr/en/world/israeli-knesset-approves-eisenkot-s-government-ending-netanyahu-s-rule/4155106",
+    "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+    "https://www.nbcnews.com/world/middle-east/gadi-eisenkot-key-vote-israels-new-leader-netanyahu-rcna612331",
+    "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917786",
+    "https://www.bbc.com/turkce/articles/cmqx51gy4n8no",
+    "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+    "https://tr.euronews.com/2026/12/07/israilde-basbakanliga-hazirlanan-eisenkot-turkiye-hakkinda-neler-soyledi"
+   ],
+   "hikaye": "israil-siyaset",
+   "yonlendirme": "Reel 11:00 + carousel 12:00 (günlük taban)",
+   "guc_okuma": 22,
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması): '15.' ibaresi kaldırıldı, Reel from=null, frekans tabanla yazıldı, Güç Okuma eklendi."
+  },
+  {
+   "id": "abd-cin-ateskes",
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "Trump, Ocak'ta dolacak ABD–Çin ticaret ateşkesinin Şi görüşmesi öncesinde uzatılacağını söyledi; süre açıklanmadı.",
+   "rationale": "Beklenen adım; 2031 endeksi oynamadı. Dosya maddesi (Neden önemli).",
+   "sources": [
+    "https://www.aa.com.tr/en/asia-pacific/us-to-extend-trade-truce-with-china-beyond-january-expiration-trump/4154875",
+    "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
+    "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting"
+   ],
+   "hikaye": "abd-cin-teknoloji",
+   "yonlendirme": "Dosya"
+  },
+  {
+   "id": "putin-yilsonu",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-06-dortlu-muzakere": [
+     21,
+     21
+    ]
+   },
+   "lr": "~0,9 (<1,2 eşik; Zayıf Sinyal)",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 0,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "Putin yıl sonu basın toplantısında savaşın bitişi için takvim vermedi; Kaliningrad'da askerî varlığın güçlendirileceğini söyledi.",
+   "rationale": "Beklenen tutum, sayı oynamadı. Kyiv'e balistik füze saldırısı tek yayıncı (Kyiv Independent) kümesinde, kullanılmadı.",
+   "sources": [
+    "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference",
+    "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference",
+    "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin",
+    "https://www.bbc.co.uk/news/articles/cxvg2mq375leo"
+   ],
+   "hikaye": "rusya-ukrayna",
+   "yonlendirme": "Dosya"
+  },
+  {
+   "id": "abd-iran-savas-yetkisi",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-11-18-abd-iran-ateskes": [
+     10,
+     10
+    ]
+   },
+   "lr": "1 (önceki üç karar sahayı değiştirmedi)",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 0,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "ABD Temsilciler Meclisi İran savaşını sona erdirmeyi amaçlayan dördüncü savaş yetkileri kararını kabul etti.",
+   "rationale": "Senato ve veto aşaması belirsiz; sayı oynamadı.",
+   "sources": [
+    "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
+    "https://www.cbsnews.com/news/house-iran-war-powers-4th-vote-trump/"
+   ],
+   "hikaye": "abd-iran-savasi",
+   "yonlendirme": "Dosya"
+  },
+  {
+   "id": "nscale-anthropic",
+   "class": "YEŞİL",
+   "risk": "yz-issizlik",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-11-21-bulut-capex-kesinti": [
+     13,
+     13
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Nscale, Anthropic için kurduğu veri merkezinde çalışmayı finansman baskısı nedeniyle durdurdu.",
+   "rationale": "Çıkar beyanı: Planck'i hazırlayan Claude, Anthropic'in modelidir; Dosya'da açıkça yazıldı. Tek altyapı şirketi; büyük bulut şirketlerinin bütçe sorusu oynamadı.",
+   "sources": [
+    "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
+    "Bloomberg 10.12.2026 (Google News bağlantısı data/dosya'da)"
+   ],
+   "hikaye": "yz-ekonomisi",
+   "yonlendirme": "Dosya"
+  }
+ ]
+}
