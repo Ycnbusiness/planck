@@ -1,24 +1,26 @@
 {
- "guncelleme": "2026-12-11T06:15+00:00",
+ "guncelleme": "2026-12-11T06:30+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2263,
- "hatali_akislar": {},
- "iki_kaynakli": 280,
+ "kume_sayisi": 2268,
+ "hatali_akislar": {
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 276,
  "kumeler": [
   {
    "baslik": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
    "kaynak_sayisi": 8,
    "kaynaklar": [
     "Anadolu (EN)",
-    "Euronews",
     "Guardian World",
     "New York Post",
+    "Reuters",
     "The Guardian",
     "The Independent",
     "The Washington Post",
     "Yahoo"
    ],
-   "ilk": "2026-12-10T13:31+00:00",
+   "ilk": "2026-12-10T14:15+00:00",
    "son": "2026-12-10T19:45+00:00",
    "hikaye": [
     "yz-ekonomisi"
@@ -26,10 +28,10 @@
    "puan": 17.5,
    "linkler": [
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "PROFILE - Anthropic CEO Dario Amodei: TIME's 2026 Person of the Year",
-     "link": "https://www.aa.com.tr/en/world/profile-anthropic-ceo-dario-amodei-times-2026-person-of-the-year/4154654",
-     "zaman": "2026-12-10T14:15+00:00"
+     "kaynak": "Reuters",
+     "baslik": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjV6WG1BUDY5eGE1SWFZX1NwTV9WRDVLNEd1b0U5NFZ6UTdZaWVLMEQ2OExRQ2xiLUxmUFlZSVl4V1hRWHF5dkZ3ZzNmUElocXBXWXVmcERvdUFDWnB2ZVVuUlVCN3ZPZWtacEpVd1FVa3JySmRLbkZORGthVUdpekpQaU41YXJFUFlCanFaVE1hUF9IUE1LSTJWWkVQQzF5ejBIVHlTZkpab0ZTX2c?oc=5",
+     "zaman": "2026-12-10T14:30+00:00"
     },
     {
      "kaynak": "Yahoo",
@@ -140,6 +142,48 @@
      "baslik": "Trump Says Warsh Doesn’t Want to Take on Fed Board on Rates",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMVpRdFVJVTkxR2VfTG5WQXFWUFl3aXlUbjhIUndfRmV4aXV3VkxWRDl0Q3pjQ0tDRHFmUDYzb1o2Nzh4SzUyX0JuMTFGQmZOVkR4RFo2UGdVX29qT0MwdUJhSUE4cHpORkdjNWNqcVhfX0FCVE5VLTNFWk5DTEVaU2RkaXhXMmFTRTRuNXZ4RXltRGxXLTAweXU1YlFVMVFKV0tDX3FMZllzOEVVaWxqbUJ3?oc=5",
      "zaman": "2026-12-10T20:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "BBC Business",
+    "BBC World",
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-10T19:01+00:00",
+   "son": "2026-12-11T06:30+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
+     "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+     "zaman": "2026-12-10T19:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
+     "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+     "zaman": "2026-12-10T19:01+00:00"
+    },
+    {
+     "kaynak": "BBC Business",
+     "baslik": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+     "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-10T20:45+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+     "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-11T06:30+00:00"
     }
    ]
   },
@@ -722,54 +766,6 @@
    ]
   },
   {
-   "baslik": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com",
-    "Reuters"
-   ],
-   "ilk": "2026-12-10T13:31+00:00",
-   "son": "2026-12-11T02:45+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
-     "zaman": "2026-12-10T13:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Watch Nscale Pauses Work on Anthropic Data Hub After Cash Crunch",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY3o0alZVLVE3X2hXUXpONVd0aVNxdm9SYmxOa2RhRGlJcElLTWxVZlM0TlU4eXdVTUdUZkQ4a2tGQTNMN2RjTnBjYnJvd1hjdUlwUzJZMnVFdFhHRHJ4T0NUR2tjem5ONXIxaERWUGtZSUpIRlY1QWl6TDlScERHa0FwdENxeXRrOXRVVkQwM0I1YmpSRm5PMkFqVQ?oc=5",
-     "zaman": "2026-12-10T18:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Bloomberg Intelligence: Nscale Pauses Work on Anthropic Data Center After Cash Crunch",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVl9zbTh2d1RSSmxOTnhFWi1xcGFaTDItM2tzaktrM2dhWktTUnJIZzNVTDdoaENqT3dXbm14R0tXcHc1cjJYN2RkTkY0SWJ1UGVuaEhMaks5UFh5WXFocnNNRXR4X2NFc3oyem8zX2hNcDdKODFWR2Vtbm55Nlk4eF94Z1NKNWo4YzVtbzV5UWl1ZDA3V1E2Mm1Yay03X012bkxhM2o0azhucVhKNlE?oc=5",
-     "zaman": "2026-12-10T18:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXo4WGZTcUltZWlqWmhxTXQ1c2wydWcxZjJSWTRLNGhQVDBLLXYyNVllazJya0ljTmtlcm04ZGVBQkhEdGNEb1pLYmZSWHlnVHk0bThrNkxfZmdvei03VVBPYmY2N01PZENGWlRqd0FHcGc3dEdmT3BYR2xkLTZEa0lHNTMwMVJIaXV0NTFyUklGOUlMenZCb2hEdnk2SFlHVWEwRmFKTDRBaDJhX2hOUndSZEU?oc=5",
-     "zaman": "2026-12-10T21:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXo4WGZTcUltZWlqWmhxTXQ1c2wydWcxZjJSWTRLNGhQVDBLLXYyNVllazJya0ljTmtlcm04ZGVBQkhEdGNEb1pLYmZSWHlnVHk0bThrNkxfZmdvei03VVBPYmY2N01PZENGWlRqd0FHcGc3dEdmT3BYR2xkLTZEa0lHNTMwMVJIaXV0NTFyUklGOUlMenZCb2hEdnk2SFlHVWEwRmFKTDRBaDJhX2hOUndSZEU?oc=5",
-     "zaman": "2026-12-11T02:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "US lawmakers blast Nvidia CEO after classified hearing",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1044,6 +1040,110 @@
      "baslik": "Gadi Eisenkot voted in as Israel’s 15th prime minister, ousting Benjamin Netanyahu",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZG5BSWUxVlRMSTBzVnFxRG1laE1aRFNCMFBpanpDQTU4eV8xY2N5VjdMZmE4SThrVFRBdG96QlhxWTkwR0RRQUx0R0JVXzVaMFBWbi1HcEt6OEhiWE90VU95T0ZZRWIzcWZ1SDZPTTJwNVQ4aEc0MkRtUUpFRHJHaEpOR1NmZUhaTFJUUjFlZEdxLUFuOC1HZTEwU1V2dU9rNVF4NTJTT2NudVdJNHhFcHhmUmhXZVhRdjRnOTFVT21NZHpa?oc=5",
      "zaman": "2026-12-10T20:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Israeli parliament begins vote on Eisenkot government, Netanyahu's fate",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Middle East Eye",
+    "Reuters",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-10T14:45+00:00",
+   "son": "2026-12-10T20:30+00:00",
+   "hikaye": [],
+   "puan": 8,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Knesset confidence vote on Eisenkot government moved to 5:30 p.m. on Thursday",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUmQxUS1xNndxSlpLTkhucWpvclBRaF9CNENYRm9VVXlvMVE3b1pYSHBpdWkyR2NaSVlaamgxVmZpb1FKRExUSF8xOHpacy1HWmVqQllaYkdGb1pqanVNbFRuLUdQempWWkhpVV9XcDJKZVk3OWNwSngwZEpMNm1aWENjMnlaSnJDWVROV09hRXRkdXNlVW1iSXQ5VjRxcnFHbVZmd3MwdlRBVk1UYmJOMWtqZ1VlMDRRMHhnQ1l3?oc=5",
+     "zaman": "2026-12-10T14:45+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Israeli Knesset convenes for confidence vote on Eisenkot’s government",
+     "link": "https://www.aa.com.tr/en/middle-east/israeli-knesset-convenes-for-confidence-vote-on-eisenkot-s-government/4154839",
+     "zaman": "2026-12-10T16:01+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Israeli Knesset begins confidence vote on Eisenkot’s government",
+     "link": "https://www.aa.com.tr/en/world/israeli-knesset-begins-confidence-vote-on-eisenkot-s-government/4155068",
+     "zaman": "2026-12-10T20:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Israeli parliament begins vote on Eisenkot government, Netanyahu's fate",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVThaSk5VSUVTRXU4RDcyVGcybXFNaDY3UlBBeWJndXhXTUtzZ0dPaWlEOHVKV3d5OFA4ZGFMV1JIRGZOMkF6WnBQQ3hPZXRxWTdtUktIVnVfREtjMDJZQkFtWXE2dFNPSHJGOFhmMEtWbl9vQ2k2cUNYa2RmZFcyejZtS3Nsa2JnaS1jOEl2aGs4T2pfZEhlcGluSnhycENwUm5kMTJ2Xy1jVy1DXzRpcTM0WXZ1M2hwZElETw?oc=5",
+     "zaman": "2026-12-10T20:15+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Israeli parliament begins vote on Eisenkot government, Netanyahu's fate",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX2ZZX0NpanRNdlVGb0ZGYnpCZ1JPZlAzWERFc0ZhZXVyME5scks0UG4wVWUxbGlsRHVBLTFyblZnM2Q4OWE3RG9JMzZtRkE0UzJvYWNfc3lHOUF3U0VLcC1TTlB2SXRhdFU3d1BrODFCN0V3RWpCOVNzNXNhWmpSU0w1NTJ1dXhwNkdLMjRNdVIzeE8xRzEwMWotejFJRnV3NEtEMVowNFh2OWtaRjhCMWs1dlFGdzdVQW9UaFVDbTI?oc=5",
+     "zaman": "2026-12-10T20:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Eisenkot pledges to ‘heal the wounds’ in Israel amid vote on new government that could oust Netanyahu – live",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "AP News",
+    "Guardian World",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "ilk": "2026-12-10T14:45+00:00",
+   "son": "2026-12-10T20:30+00:00",
+   "hikaye": [],
+   "puan": 8,
+   "linkler": [
+    {
+     "kaynak": "The Guardian",
+     "baslik": "Israel’s parliament to vote on new government with Eisenkot poised to replace Netanyahu as PM – live",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWU1BUmxWR01tTDBTcm85UF9mVS1CUEt1WUZleE5jOTNWNHpoR1JDTEJXeDl6UFAyMkRaRV8tMzBvVHl4QU1WSTUwb1VDc0FyTXJad0E4YjBLeFBKdFl5NkhEa3VDZG5mU2YwZEFyekdjS2s3MHhfQlFvbjR4bHlyV2RCaFdzdHlnbDRpbUVrdnRzREVYYWRYalhfano2Yi02cHI2bzZkbDdJa3ZWUnJOdzZITHJjVGNta04tYmdvcTk?oc=5",
+     "zaman": "2026-12-10T14:45+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "The Latest: Israel’s parliament is set to vote on a new government that would replace Netanyahu",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1FMVXdUeVpteFBZYlFSc3hnbUlfU2JVdXVoc3VQZEM0cFA2eE55Sjl1dWozXzJQd0RuaGZyengyR0R6b3kybzUtQTIteEQ3LXd2UTEwX1FWSVJJMjhZb3NYTXp6VmVBM255c2k5RWx0ZTNOckxWMXE1VzNFVUNkeGh5VHlBWlZlOElXSkFiUFRqTlBVSkF4cER2TWFyaXpOYkVETW1Qcm10aGhRdFE?oc=5",
+     "zaman": "2026-12-10T15:15+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Eisenkot pledges to ‘heal the wounds’ in Israel as parliament prepares to vote on his new government – live",
+     "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+     "zaman": "2026-12-10T16:09+00:00"
+    },
+    {
+     "kaynak": "The Guardian",
+     "baslik": "Eisenkot pledges to ‘heal the wounds’ in Israel as parliament prepares to vote on his new government – live",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWU1BUmxWR01tTDBTcm85UF9mVS1CUEt1WUZleE5jOTNWNHpoR1JDTEJXeDl6UFAyMkRaRV8tMzBvVHl4QU1WSTUwb1VDc0FyTXJad0E4YjBLeFBKdFl5NkhEa3VDZG5mU2YwZEFyekdjS2s3MHhfQlFvbjR4bHlyV2RCaFdzdHlnbDRpbUVrdnRzREVYYWRYalhfano2Yi02cHI2bzZkbDdJa3ZWUnJOdzZITHJjVGNta04tYmdvcTk?oc=5",
+     "zaman": "2026-12-10T16:15+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Eisenkot pledges to ‘heal the wounds’ in Israel amid vote on new government that could oust Netanyahu – live",
+     "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+     "zaman": "2026-12-10T17:29+00:00"
+    },
+    {
+     "kaynak": "The New York Times",
+     "baslik": "Israel’s Parliament to Vote on New Government That Would Oust Netanyahu: Live Updates",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96dTN2NFhTN1dIV1NPazlrdW50YjE5NDJCdmROOE0yaFlhYjA3VlVvclkyY0hNa0xpRy1ubkNWNUk5YlQ3b1M5X2JFb3dtTkF2Qld1Y2dyMVpnclQ5dUltbDhxbnpDUEZHR3oyQzhoVi1rQXZCNUNNRm0xMFo?oc=5",
+     "zaman": "2026-12-10T18:30+00:00"
+    },
+    {
+     "kaynak": "The Guardian",
+     "baslik": "Eisenkot pledges to ‘heal the wounds’ in Israel amid vote on new government that could oust Netanyahu – live",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWU1BUmxWR01tTDBTcm85UF9mVS1CUEt1WUZleE5jOTNWNHpoR1JDTEJXeDl6UFAyMkRaRV8tMzBvVHl4QU1WSTUwb1VDc0FyTXJad0E4YjBLeFBKdFl5NkhEa3VDZG5mU2YwZEFyekdjS2s3MHhfQlFvbjR4bHlyV2RCaFdzdHlnbDRpbUVrdnRzREVYYWRYalhfano2Yi02cHI2bzZkbDdJa3ZWUnJOdzZITHJjVGNta04tYmdvcTk?oc=5",
+     "zaman": "2026-12-10T20:30+00:00"
     }
    ]
   },
@@ -1419,41 +1519,6 @@
    ]
   },
   {
-   "baslik": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "BBC Business",
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-10T19:01+00:00",
-   "son": "2026-12-10T20:45+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
-     "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-     "zaman": "2026-12-10T19:01+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
-     "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-     "zaman": "2026-12-10T19:01+00:00"
-    },
-    {
-     "kaynak": "BBC Business",
-     "baslik": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-     "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-10T20:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Putin gives no timeline to end war on Ukraine in marathon end-of-year news conference",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1660,6 +1725,39 @@
      "baslik": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLTdYWlNrOTVSdzNWeDhTeG5HNU1nLTdid2lfaC1zcGJfLTFuZ3NjU1BzTHIyM1JJU2RrRF9jSVpadHYyOHU2Z1ZrdDBrUDF3SVlFaDN4b1pibmNUcVJLMTJJRnAyRllCN0ZwcllrT3NQQUY2cEhlM0w4cG5TR2h3TU9UQ0d5QlR4bk13MDhwSVRrc2lSUklBcmJWOVJ4R19pNDZjd9IBqgFBVV95cUxPSC1lRG00aXgtSWlsWjJuT0oyTTFaWUszSjBGd0ZWMzZoc21rNnFJUmdLV3ozUzBRMkJvSWNYQ3pRRkNTRUhMTzVvZVIwcDI5OW9FVHdBZXBxOGJSWkp5RDdhMVQxY0NPeEhBZjhUaHlZYjFQVXphY0E0WGZMdXpKNnJwTFM2ZVNIeXBlU3lDaG9mbXZ3QVZQVEI4TkIwOVAxSzBnLWNackQ5UQ?oc=5",
      "zaman": "2026-12-10T16:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Crocodiles used to disappear victims of powerful gang found in Ecuador \"torture center\"",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Al Jazeera",
+    "CBS News",
+    "Euronews"
+   ],
+   "ilk": "2026-12-10T14:15+00:00",
+   "son": "2026-12-11T06:30+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Crocodiles used to ‘disappear’ victims recovered in Ecuador",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/crocodiles-used-to-disappear-victims-recovered-in-ecuador?traffic_source=rss",
+     "zaman": "2026-12-10T14:15+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Video shows crocodiles gang allegedly used to 'disappear' victims in Ecuador",
+     "link": "https://www.euronews.com/video/2026/12/10/video-shows-crocodiles-gang-allegedly-used-to-disappear-victims-in-ecuador",
+     "zaman": "2026-12-10T17:31+00:00"
+    },
+    {
+     "kaynak": "CBS News",
+     "baslik": "Crocodiles used to disappear victims of powerful gang found in Ecuador \"torture center\"",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNmhNbXFNM2M4M3MyTUx5eGxZbHFtakJkZEJGV1lpRzBkbklycXlMRTFVMkk0dVhHVmRlVXpYR1hPcXFZMFNXcVNvbUlnVGVuTTE4VHVZRkFSY1N0bmw2YmI5NTRVYWJfczV3N0plbGVrcVFHb250T29yVzJGeFZ4QUJNQVk2b0tXQURaSlEyZUZUcGFFSkE?oc=5",
+     "zaman": "2026-12-11T06:30+00:00"
     }
    ]
   },
@@ -1901,6 +1999,40 @@
    ]
   },
   {
+   "baslik": "India’s Data Center Boom Faces Backlash",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-10T19:31+00:00",
+   "son": "2026-12-11T06:30+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch AI Data Center Boom Faces Growing Roadblocks",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1BUZW1NYThqNi0zanMwb09DUjlBUnhUcmpDTEVBdmNuODAtUjlSb2JBbldVY1FPWjJtYnc4c1daTDFGUVRGWWVKRmRqbjVKa3UybFVfcHgzTmFBVTZlYmpmTE10VXl2OTNjUHh4dGZYWmkzN19wLWtBWi1lNDF1OHl3ckhBb0Z6RE1GVzBmcWFZengwOWU4NTJvajlyRER0?oc=5",
+     "zaman": "2026-12-10T19:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch India’s Data Center Boom Faces Backlash",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdFFNX1VYbTRkUlZPOEdWRS12bnRGakJFMU5JS2hmNlVSOE5DRTB6U2VCOUJodENmcGluejhqb3h5dDY0a0ROdjZxQTgyUGpmTkZkSjhQZjJ4Y05KS1NtRUR3d3EtQ2VqcmJwQ1JyaFJSUWNHZ2UzMWFaX1hzNFliWFF3cFdMTS10WElubWFpLWRqdzNBQk5zc0tR?oc=5",
+     "zaman": "2026-12-11T05:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "India’s Data Center Boom Faces Backlash",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZGVPSlNuY2J3RmgwdlloLW5xVlV0RlJHWngyWEhkdjNPMHU3Wnd0ZTIwRjBUT1ZCazZOZFpGaW5OaWFYeHRzel9kSmVLSGFfR1c3T0UxZ2FpdFJTNXlERmlkT2RVdjlvWHJuYWNNeENOY19QaTFPUkQ2T3BoZllfeThFVHdKcldtU2E0UXQ5R295Sng4b2dVMW1HNEprd0g2NUY1ZzBpZTBXLTJkSDZER29tMjBfUQ?oc=5",
+     "zaman": "2026-12-11T06:30+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "ABD Başkanı Trump, Cumhurbaşkanı Erdoğan ile Miami'de görüşeceğini belirtti",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -1985,34 +2117,6 @@
    ]
   },
   {
-   "baslik": "Watch India’s Data Center Boom Faces Backlash",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-10T19:31+00:00",
-   "son": "2026-12-11T05:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Watch AI Data Center Boom Faces Growing Roadblocks",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1BUZW1NYThqNi0zanMwb09DUjlBUnhUcmpDTEVBdmNuODAtUjlSb2JBbldVY1FPWjJtYnc4c1daTDFGUVRGWWVKRmRqbjVKa3UybFVfcHgzTmFBVTZlYmpmTE10VXl2OTNjUHh4dGZYWmkzN19wLWtBWi1lNDF1OHl3ckhBb0Z6RE1GVzBmcWFZengwOWU4NTJvajlyRER0?oc=5",
-     "zaman": "2026-12-10T19:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch India’s Data Center Boom Faces Backlash",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdFFNX1VYbTRkUlZPOEdWRS12bnRGakJFMU5JS2hmNlVSOE5DRTB6U2VCOUJodENmcGluejhqb3h5dDY0a0ROdjZxQTgyUGpmTkZkSjhQZjJ4Y05KS1NtRUR3d3EtQ2VqcmJwQ1JyaFJSUWNHZ2UzMWFaX1hzNFliWFF3cFdMTS10WElubWFpLWRqdzNBQk5zc0tR?oc=5",
-     "zaman": "2026-12-11T05:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Inflation in the Supply-Shock Era Pushes Central Banks to Hike Rates",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2037,34 +2141,6 @@
      "baslik": "Inflation in the Supply-Shock Era Pushes Central Banks to Hike Rates",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWk5YS2dxWFNQRFJ2NWxmaDA4dVVReUhnV3ctNVNKUUMzZ3ROUVRPa3hKYW9qZnR0YmtFTDNabXJwRWxtYngtSXU2d3lYVmtBZXhVN1c5dGRDeW9ndV9MT2tuS2VzZmJ4czMtSThST1VOMU1HaVd1Ty01NGJreHFnVWdHaGI1dG55VnBGNTl6eWxpQ3Q3QzZWVG5qQTVfa3JBRGx6bmh4SWhheWRHNkcyNFBrUEVWaHhC?oc=5",
      "zaman": "2026-12-11T05:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "NPR World"
-   ],
-   "ilk": "2026-12-10T13:31+00:00",
-   "son": "2026-12-11T05:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "NPR World",
-     "baslik": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
-     "link": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
-     "zaman": "2026-12-10T13:31+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVzNOMVg3SHFCTzAwclhncW5hbHRiU3hhTDJOVW9sZlNRR2NDZjlzSUVCMDAxb3dfeDhzU1NzMjJPNUpVTndQY3hOMXJaS2dqU2UwSTVoZUVuOXpNN1MxZVNuMnY0UTRQZHZyTmlpT081bmFEVXlnNXl2ZmpFYVVrZ0xzMUFrMUtrOWFBb29xcGNPM2hhaUNiTFQzVFZON1BFYnJn?oc=5",
-     "zaman": "2026-12-11T05:01+00:00"
     }
    ]
   },
@@ -2824,6 +2900,52 @@
    ]
   },
   {
+   "baslik": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-10T18:15+00:00",
+   "son": "2026-12-11T02:45+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch Nscale Pauses Anthropic Data Center Renewing Fears for AI Trade",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjQ1VUhHRS1kVlV4Qm1yYThoVHFMeGNMOUptOUpxSy0tVVROWUVib21kaXFIZmZxV1Q4dHlQZ0FvWnY3aXJYc1E0UlcxR0ZJci00V0JKWnEwSEdmelplQldXZTJOR09DaDZJMWdIeHhzUEZTRmJENXNlU00tTVZ3eVgzYWt1Nkh6bjdvYlVJcEdCZw?oc=5",
+     "zaman": "2026-12-10T18:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch Nscale Pauses Work on Anthropic Data Hub After Cash Crunch",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY3o0alZVLVE3X2hXUXpONVd0aVNxdm9SYmxOa2RhRGlJcElLTWxVZlM0TlU4eXdVTUdUZkQ4a2tGQTNMN2RjTnBjYnJvd1hjdUlwUzJZMnVFdFhHRHJ4T0NUR2tjem5ONXIxaERWUGtZSUpIRlY1QWl6TDlScERHa0FwdENxeXRrOXRVVkQwM0I1YmpSRm5PMkFqVQ?oc=5",
+     "zaman": "2026-12-10T18:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Bloomberg Intelligence: Nscale Pauses Work on Anthropic Data Center After Cash Crunch",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVl9zbTh2d1RSSmxOTnhFWi1xcGFaTDItM2tzaktrM2dhWktTUnJIZzNVTDdoaENqT3dXbm14R0tXcHc1cjJYN2RkTkY0SWJ1UGVuaEhMaks5UFh5WXFocnNNRXR4X2NFc3oyem8zX2hNcDdKODFWR2Vtbm55Nlk4eF94Z1NKNWo4YzVtbzV5UWl1ZDA3V1E2Mm1Yay03X012bkxhM2o0azhucVhKNlE?oc=5",
+     "zaman": "2026-12-10T18:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXo4WGZTcUltZWlqWmhxTXQ1c2wydWcxZjJSWTRLNGhQVDBLLXYyNVllazJya0ljTmtlcm04ZGVBQkhEdGNEb1pLYmZSWHlnVHk0bThrNkxfZmdvei03VVBPYmY2N01PZENGWlRqd0FHcGc3dEdmT3BYR2xkLTZEa0lHNTMwMVJIaXV0NTFyUklGOUlMenZCb2hEdnk2SFlHVWEwRmFKTDRBaDJhX2hOUndSZEU?oc=5",
+     "zaman": "2026-12-10T21:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXo4WGZTcUltZWlqWmhxTXQ1c2wydWcxZjJSWTRLNGhQVDBLLXYyNVllazJya0ljTmtlcm04ZGVBQkhEdGNEb1pLYmZSWHlnVHk0bThrNkxfZmdvei03VVBPYmY2N01PZENGWlRqd0FHcGc3dEdmT3BYR2xkLTZEa0lHNTMwMVJIaXV0NTFyUklGOUlMenZCb2hEdnk2SFlHVWEwRmFKTDRBaDJhX2hOUndSZEU?oc=5",
+     "zaman": "2026-12-11T02:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Inflation Is a Grinch But There Are Reasons for Hope Ahead",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3403,90 +3525,6 @@
    ]
   },
   {
-   "baslik": "Eisenkot pledges to ‘heal the wounds’ in Israel amid vote on new government that could oust Netanyahu – live",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Guardian World",
-    "The Guardian",
-    "The New York Times"
-   ],
-   "ilk": "2026-12-10T16:09+00:00",
-   "son": "2026-12-10T20:30+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Eisenkot pledges to ‘heal the wounds’ in Israel as parliament prepares to vote on his new government – live",
-     "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-     "zaman": "2026-12-10T16:09+00:00"
-    },
-    {
-     "kaynak": "The Guardian",
-     "baslik": "Eisenkot pledges to ‘heal the wounds’ in Israel as parliament prepares to vote on his new government – live",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWU1BUmxWR01tTDBTcm85UF9mVS1CUEt1WUZleE5jOTNWNHpoR1JDTEJXeDl6UFAyMkRaRV8tMzBvVHl4QU1WSTUwb1VDc0FyTXJad0E4YjBLeFBKdFl5NkhEa3VDZG5mU2YwZEFyekdjS2s3MHhfQlFvbjR4bHlyV2RCaFdzdHlnbDRpbUVrdnRzREVYYWRYalhfano2Yi02cHI2bzZkbDdJa3ZWUnJOdzZITHJjVGNta04tYmdvcTk?oc=5",
-     "zaman": "2026-12-10T16:15+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Eisenkot pledges to ‘heal the wounds’ in Israel amid vote on new government that could oust Netanyahu – live",
-     "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-     "zaman": "2026-12-10T17:29+00:00"
-    },
-    {
-     "kaynak": "The New York Times",
-     "baslik": "Israel’s Parliament to Vote on New Government That Would Oust Netanyahu: Live Updates",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96dTN2NFhTN1dIV1NPazlrdW50YjE5NDJCdmROOE0yaFlhYjA3VlVvclkyY0hNa0xpRy1ubkNWNUk5YlQ3b1M5X2JFb3dtTkF2Qld1Y2dyMVpnclQ5dUltbDhxbnpDUEZHR3oyQzhoVi1rQXZCNUNNRm0xMFo?oc=5",
-     "zaman": "2026-12-10T18:30+00:00"
-    },
-    {
-     "kaynak": "The Guardian",
-     "baslik": "Eisenkot pledges to ‘heal the wounds’ in Israel amid vote on new government that could oust Netanyahu – live",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWU1BUmxWR01tTDBTcm85UF9mVS1CUEt1WUZleE5jOTNWNHpoR1JDTEJXeDl6UFAyMkRaRV8tMzBvVHl4QU1WSTUwb1VDc0FyTXJad0E4YjBLeFBKdFl5NkhEa3VDZG5mU2YwZEFyekdjS2s3MHhfQlFvbjR4bHlyV2RCaFdzdHlnbDRpbUVrdnRzREVYYWRYalhfano2Yi02cHI2bzZkbDdJa3ZWUnJOdzZITHJjVGNta04tYmdvcTk?oc=5",
-     "zaman": "2026-12-10T20:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Israeli parliament begins vote on Eisenkot government, Netanyahu's fate",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "Middle East Eye",
-    "Reuters"
-   ],
-   "ilk": "2026-12-10T19:01+00:00",
-   "son": "2026-12-10T20:30+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Israeli parliament set to vote on Eisenkot coalition government",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZC1NcnRDRlgwSlVTSDFSVWtJSlFqOG5SeWdzRVA4OWFJUy1LVnFDZGRlYzlpdUxpekM1cU9OVTZvUm5DM1MzQ0NVc1p3ZmhTN01fLVVNcy13bWJfVXo5bjB4YXNHdFpkbXhSX1RIZHBrbVlISzBlR2tjbzZ4Ny1CVGN2YTM0QTVxM2ZVTHlXUG9KNVdjVUJJZ01kSzQwQ1BKb2FoNjA4MTU4Vi1EUUxmSEJZNFBVWXlqLUx3OHFB?oc=5",
-     "zaman": "2026-12-10T19:01+00:00"
-    },
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Israel’s parliament set to vote to approve Eisenkot’s new government",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT1hqXzhWMDRkT3VRdXhKdFBFdVJfUVRHU0pHZUlYQjMwYzhZVWxNS0NuN1FicDYtanhlUXRoM1FZcU5mYUZHVG8zcGRSdmV0YmFxSUNkbmRRNkZJUE1sdGlIb0VnRW9Jd0s1WHJDRUJDUVhNSXAtRWZyS3o5MTdqcmlFSTBuRm5wQWJEczB4U2tuaGpzbmRXSFNkaUJ6Y2w1WTRQbnlkazl6bl85U2VXUlNONTJWdUtD?oc=5",
-     "zaman": "2026-12-10T20:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Israeli parliament begins vote on Eisenkot government, Netanyahu's fate",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVThaSk5VSUVTRXU4RDcyVGcybXFNaDY3UlBBeWJndXhXTUtzZ0dPaWlEOHVKV3d5OFA4ZGFMV1JIRGZOMkF6WnBQQ3hPZXRxWTdtUktIVnVfREtjMDJZQkFtWXE2dFNPSHJGOFhmMEtWbl9vQ2k2cUNYa2RmZFcyejZtS3Nsa2JnaS1jOEl2aGs4T2pfZEhlcGluSnhycENwUm5kMTJ2Xy1jVy1DXzRpcTM0WXZ1M2hwZElETw?oc=5",
-     "zaman": "2026-12-10T20:15+00:00"
-    },
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Israeli parliament begins vote on Eisenkot government, Netanyahu's fate",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX2ZZX0NpanRNdlVGb0ZGYnpCZ1JPZlAzWERFc0ZhZXVyME5scks0UG4wVWUxbGlsRHVBLTFyblZnM2Q4OWE3RG9JMzZtRkE0UzJvYWNfc3lHOUF3U0VLcC1TTlB2SXRhdFU3d1BrODFCN0V3RWpCOVNzNXNhWmpSU0w1NTJ1dXhwNkdLMjRNdVIzeE8xRzEwMWotejFJRnV3NEtEMVowNFh2OWtaRjhCMWs1dlFGdzdVQW9UaFVDbTI?oc=5",
-     "zaman": "2026-12-10T20:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Carney says Canada to set up first foreign spy agency",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3528,6 +3566,45 @@
      "baslik": "Carney says Canada to set up first foreign spy agency",
      "link": "https://www.aa.com.tr/en/americas/carney-says-canada-unveils-its-first-foreign-intelligence-service/4154985",
      "zaman": "2026-12-10T19:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Israeli parliament set to vote on Eisenkot coalition government",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "AP News",
+    "Euronews",
+    "Reuters"
+   ],
+   "ilk": "2026-12-10T14:30+00:00",
+   "son": "2026-12-10T19:01+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Netanyahu on brink with parliament set for tight vote on new government",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
+     "zaman": "2026-12-10T14:30+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Israeli parliament to vote on new government that could replace Netanyahu",
+     "link": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
+     "zaman": "2026-12-10T17:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Netanyahu on brink as parliament meets for vote on new government",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
+     "zaman": "2026-12-10T17:31+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Israeli parliament set to vote on Eisenkot coalition government",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZC1NcnRDRlgwSlVTSDFSVWtJSlFqOG5SeWdzRVA4OWFJUy1LVnFDZGRlYzlpdUxpekM1cU9OVTZvUm5DM1MzQ0NVc1p3ZmhTN01fLVVNcy13bWJfVXo5bjB4YXNHdFpkbXhSX1RIZHBrbVlISzBlR2tjbzZ4Ny1CVGN2YTM0QTVxM2ZVTHlXUG9KNVdjVUJJZ01kSzQwQ1BKb2FoNjA4MTU4Vi1EUUxmSEJZNFBVWXlqLUx3OHFB?oc=5",
+     "zaman": "2026-12-10T19:01+00:00"
     }
    ]
   },
@@ -3643,45 +3720,6 @@
    ]
   },
   {
-   "baslik": "Netanyahu on brink as parliament meets for vote on new government",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "Euronews",
-    "Reuters"
-   ],
-   "ilk": "2026-12-10T14:30+00:00",
-   "son": "2026-12-10T17:31+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Netanyahu on brink with parliament set for tight vote on new government",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
-     "zaman": "2026-12-10T14:30+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "The Latest: Israel’s parliament is set to vote on a new government that would replace Netanyahu",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1FMVXdUeVpteFBZYlFSc3hnbUlfU2JVdXVoc3VQZEM0cFA2eE55Sjl1dWozXzJQd0RuaGZyengyR0R6b3kybzUtQTIteEQ3LXd2UTEwX1FWSVJJMjhZb3NYTXp6VmVBM255c2k5RWx0ZTNOckxWMXE1VzNFVUNkeGh5VHlBWlZlOElXSkFiUFRqTlBVSkF4cER2TWFyaXpOYkVETW1Qcm10aGhRdFE?oc=5",
-     "zaman": "2026-12-10T15:15+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Israeli parliament to vote on new government that could replace Netanyahu",
-     "link": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
-     "zaman": "2026-12-10T17:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Netanyahu on brink as parliament meets for vote on new government",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
-     "zaman": "2026-12-10T17:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "JP Morgan to build giant glass pyramid by Thames for London HQ",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3756,39 +3794,6 @@
      "baslik": "Why Gen Z is choosing screen-free gifts this holiday season",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIcU1HNHRQVzhmT3JHOWhmN2FBdVFzRlVZTE94QnRIajg1LWZpcXhjSmVvTmtSdVdubjhOdl9hVll1dXd4LVRubnQzblhBVm5TbGxrbU56UTRMbVlkdllFazBpV0Y3dHBldWI5bmd2NVkwdS1MSTA40gF8QVVfeXFMTmpRQThQRjRkWnJRX3c0b3loVkVtak4tRjRfMVZNbF9nUnJPS2lNRDdIZUhlSFFEYzRFM1dQd3dSYm5hNDBoLUxGOVdBRFdnMG1VMWZPbGhaYnRRa3RBRG5fQnpTWHZjbl81NTgwX1lLNUxkNkxQUzNZa29sTA?oc=5",
      "zaman": "2026-12-10T15:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "8.7 million in South Sudan face hunger as famine risk rises in five counties",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "Al Jazeera",
-    "Reuters"
-   ],
-   "ilk": "2026-12-10T13:31+00:00",
-   "son": "2026-12-10T15:31+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Several areas of South Sudan face risk of famine in 2027: Hunger monitor",
-     "link": "https://www.aljazeera.com/news/2026/12/10/several-areas-of-south-sudan-face-risk-of-famine-in-2027-hunger-monitor?traffic_source=rss",
-     "zaman": "2026-12-10T13:31+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Eight areas in South Sudan at risk of famine next year, hunger monitor says",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWEh5bDVWLW13Z1hlX1NNUGNndmhyM1JiOU5ENzBlQmJjaU5SUmlYMGMxTUpLRUJ0aUdmamVFd3BlSk5hdF9NWmZSSFc4U0t0bjUxcFVkc282ekdxdFhmSXl0alp3VUxRS2QxdExfeHpWc19LbkVIaUxPMENrMlc5bmQ5aDZNVXNiOGREQ0dsS1lJd2k5MDJMa19LQmpNTVFGMFVhZ1JQdEhfc2dQeEl6ZHg0Rnd1Vm1rNWUwZ3pHdVFiN2s?oc=5",
-     "zaman": "2026-12-10T14:01+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "8.7 million in South Sudan face hunger as famine risk rises in five counties",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMnpWUWltUHljYjVpelVqYU0xYTNxamtqOVFnczZ3RDBFVTFhZmQ3ZTZFSGdoTFJrb2lLdnI2VGRSR2tiSU40cXZmTGRJVk9JMlF0bGR1ZUJ0ZGRwNWd0RGNidnMtMWpDQS1lWmhBRHBMZkphdjRkU0pjUEdlYVZLSTdaUnd5eWtsOWU3dUQ3aHNKM1Z1SzEwLS1ZT1JlOVlqTWxWS1JkMU1TNGM?oc=5",
-     "zaman": "2026-12-10T15:31+00:00"
     }
    ]
   },
@@ -5042,19 +5047,13 @@
     "BBC World",
     "Reuters"
    ],
-   "ilk": "2026-12-10T13:31+00:00",
+   "ilk": "2026-12-10T15:45+00:00",
    "son": "2026-12-10T16:01+00:00",
    "hikaye": [
     "rusya-ukrayna"
    ],
    "puan": 5.5,
    "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Putin doubles down on Ukraine war aims as Russians ask when it will end",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
-     "zaman": "2026-12-10T13:31+00:00"
-    },
     {
      "kaynak": "BBC World",
      "baslik": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
@@ -5065,41 +5064,6 @@
      "kaynak": "Reuters",
      "baslik": "Putin sticks to Ukraine war demands as Russians ask when it will end",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
-     "zaman": "2026-12-10T16:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "EU delays budget and Ukraine funding talks as Spain unable to negotiate",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Reuters"
-   ],
-   "ilk": "2026-12-10T13:31+00:00",
-   "son": "2026-12-10T16:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna",
-    "ispanya-siyaset"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "EU postpones clash over 2028-2034 budget until January as Spain unable to negotiate",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOTl3QWtsQU9lS0taU0lJRTZ2VS1MZUpDTEJtWktVSlg4NVBHWVAxRVFSY3owV2ttMFBidkE1YWtzTW5ZQVM2S1BFb0xFc0JsOTlmcnUyY2JFQVBidU5EallVTmFUN2hNWmYxb04tV3d1eFJQU2VxN0U1NEgyckVIU0R2SVFZTWszSnRJbVBsX0plN2REM3BQMVp1d1dpMlR5SExyVzVOZV93OTZkZmJ5ZTloalhlQQ?oc=5",
-     "zaman": "2026-12-10T13:31+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "EU delays budget talks to January as Spain unable to negotiate",
-     "link": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate?traffic_source=rss",
-     "zaman": "2026-12-10T15:31+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "EU delays budget and Ukraine funding talks as Spain unable to negotiate",
-     "link": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate?traffic_source=rss",
      "zaman": "2026-12-10T16:01+00:00"
     }
    ]
@@ -5245,30 +5209,54 @@
    ]
   },
   {
-   "baslik": "Five takeaways from Putin’s four-hour press conference. From Ukraine to Coca-Cola",
+   "baslik": "HGS’de yeni dönem! Sistem değişiyor: Bakan Uraloğlu açıkladı",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
+    "Nefes Gazetesi",
+    "Sözcü Gazetesi"
    ],
-   "ilk": "2026-12-10T13:31+00:00",
-   "son": "2026-12-10T13:31+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
+   "ilk": "2026-12-10T21:15+00:00",
+   "son": "2026-12-11T06:30+00:00",
+   "hikaye": [],
+   "puan": 5,
    "linkler": [
     {
-     "kaynak": "CNBC Top",
-     "baslik": "Five takeaways from Putin’s four-hour press conference. From Ukraine to Coca-Cola",
-     "link": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
-     "zaman": "2026-12-10T13:31+00:00"
+     "kaynak": "Nefes Gazetesi",
+     "baslik": "HGS'de ödeme sistemi değişiyor. Bakan Uraloğlu açıkladı",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcVVNaEhURlViOW44b3FkZVYtQUFwdnd0dlhydWxVNnRQZ0Itc2tBbDNFaXpLTjIyN18ySDVtLUhxRllDWVVvTUdmQVdpWmNWWW9XcURaXzBLV0FTTE5POTZOZTZacXVSaUl4YTl4aloxUVRGMkJjZEQxNGtMV2RYMXhEUTR1M1VQcEViaXh3?oc=5",
+     "zaman": "2026-12-10T21:15+00:00"
     },
     {
-     "kaynak": "CNBC World",
-     "baslik": "Five takeaways from Putin’s four-hour press conference. From Ukraine to Coca-Cola",
-     "link": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
-     "zaman": "2026-12-10T13:31+00:00"
+     "kaynak": "Sözcü Gazetesi",
+     "baslik": "HGS’de yeni dönem! Sistem değişiyor: Bakan Uraloğlu açıkladı",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM2tXWGZlNFljX1FTVktzOHZDU1ZmMkdUUUtGd2RlRGp3NWFNTnFCSktRUWhqYU1SYUQtMnh5bFZpMVdDR3FVTEpJWkNvalVCcEYyalBqenUwa3BfQVVDcHV2Qk91WURTSUdSUEhBNmtCcGFsVjJNdXNra2JfNGs5Wl9yeEYwSl9LSU1nUGhyaXBURGp0SWc?oc=5",
+     "zaman": "2026-12-11T06:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Napoleon's sword outlived his empire. Now it could fetch millions",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "NPR",
+    "NPR World"
+   ],
+   "ilk": "2026-12-10T22:01+00:00",
+   "son": "2026-12-11T06:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "NPR World",
+     "baslik": "Napoleon's sword outlived his empire. Now it could fetch millions",
+     "link": "https://www.npr.org/2026/12/10/nx-s1-6071489/napoleon-sword-auction-paris",
+     "zaman": "2026-12-10T22:01+00:00"
+    },
+    {
+     "kaynak": "NPR",
+     "baslik": "Napoleon's sword outlived his empire. Now it could fetch millions",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZSWdfakY0cC03QVFMbGc5YTJkQUhZbXc2UkdEVlg4NTJUcEhFaEVGZmZxY3EwV3Blb1U4MEYxNXZ6SGFFc3FPS0F5azRNdG5YOXVycFVCdzdodlhBczRtUDhOTFF6Y28tVTNtU1NqckdqbVRVYnVhVlBPSnFOQQ?oc=5",
+     "zaman": "2026-12-11T06:30+00:00"
     }
    ]
   },
@@ -6011,16 +5999,22 @@
     "Bloomberg",
     "Bloomberg.com"
    ],
-   "ilk": "2026-12-10T19:45+00:00",
+   "ilk": "2026-12-10T17:15+00:00",
    "son": "2026-12-11T02:31+00:00",
    "hikaye": [],
    "puan": 5,
    "linkler": [
     {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Eisenkot Is One Vote Away from Ending Netanyahu’s Longtime Rule in Israel",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNjMxQVBzeFZ1RVl6VkYwRkdDYTBGLWhGbzBwRlRtS1ZEd29Cd0hLODFONmlpeldzWWJzUnVrRlAzVWhhN2dTN3FXSUYxZlpNRlFUVENySkRDdmh5LXhrcTlpRHpHTGJTWWdHV0VxTFJTMzNwUEZnZ2JnVXZLa3pPVkpaRTFHeEdINkhvazFJcy1MN0c5WE9OSC1nbWt5TTQ5RVZVRXhFbnNnTmg5dHo0VkYtekJ3dzczSWVoblJIU2RMMmNaU1E?oc=5",
+     "zaman": "2026-12-10T17:15+00:00"
+    },
+    {
      "kaynak": "Bloomberg",
-     "baslik": "Israel’s Eisenkot Set to Replace Netanyahu as Knesset Vote Nears",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnBibG1rN3A4VGtlSXhvQXdRbFdWMHRIV2Z2VUltMy1ac3ZZNTZxV29zLVdTNVRtS2h6c01IWm12V0dFRjdjU2VHNkxtbmFjQlQzNVEtR04teFNXdFM0V0ZCRkJxWjY1Q3huWnlhWmhDUFRIX1VQSXRDcmJTbVhGaV82TDl4dG9CbnZRWmNKQVFTS1VQeGJjam9PYjZvSUtQU1dWbW5USlZxWUFPUzZoMmt4eUg2QQ?oc=5",
-     "zaman": "2026-12-10T19:45+00:00"
+     "baslik": "Eisenkot Is One Vote Away from Ending Netanyahu’s Longtime Rule in Israel",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNjMxQVBzeFZ1RVl6VkYwRkdDYTBGLWhGbzBwRlRtS1ZEd29Cd0hLODFONmlpeldzWWJzUnVrRlAzVWhhN2dTN3FXSUYxZlpNRlFUVENySkRDdmh5LXhrcTlpRHpHTGJTWWdHV0VxTFJTMzNwUEZnZ2JnVXZLa3pPVkpaRTFHeEdINkhvazFJcy1MN0c5WE9OSC1nbWt5TTQ5RVZVRXhFbnNnTmg5dHo0VkYtekJ3dzczSWVoblJIU2RMMmNaU1E?oc=5",
+     "zaman": "2026-12-10T17:31+00:00"
     },
     {
      "kaynak": "Bloomberg",
@@ -6449,34 +6443,44 @@
    ]
   },
   {
-   "baslik": "İsrail'de Netanyahu dönemi sona erdi: Eisenkot başbakan oldu",
-   "kaynak_sayisi": 2,
+   "baslik": "Hanukkah candle lightings offer rare glimpse of Jewish life in Iran and Syria",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Hürriyet",
-    "TRT Haber"
+    "The Times of Israel"
    ],
-   "ilk": "2026-12-10T20:30+00:00",
-   "son": "2026-12-11T00:15+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-11T06:30+00:00",
+   "son": "2026-12-11T06:30+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Hürriyet",
-     "baslik": "CANLI Son dakika... İsrail'da Netanyahu devri sona erdi... Yeni başbakan Eisenkot",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMS1jUGNCcFNPTXhZMEtEalNKakQ3c0hydnNvMmE3YnIyTkd1TjJTUHk3ZVFNek02SGpyY1ktbUM1Y3daTjVvamh5REdFQmoteWVWOWZ5Y2VMRGRLb192eUlKQUd1NTYxZ3lwcW01VDR1T1ZHWE02TElrZTNPSjB6NEdKZ3VQc3RQZDMyQVl5NndPT1hwY2VXZ0lMMWRVaVdGOGlmWlo1MUk1VFhoX2IyYjZUTS1MeHM?oc=5",
-     "zaman": "2026-12-10T20:30+00:00"
-    },
+     "kaynak": "The Times of Israel",
+     "baslik": "Hanukkah candle lightings offer rare glimpse of Jewish life in Iran and Syria",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON2tueHh3RE1vMS1yZXRJcGVUQ2dqS2czUzRXdUtNRjhHcGZqcGJWSlNMOC10akhaSFpoME1lM0RJSVlXdWlhb296SUxWRFZCdDVaUDBXZEpjdmVZME8ybHNYX19uc0loNlN6dnRBNXFXZEFBUVAzQkhQdkVPRFFmYkZCWmtVblN2UUN1alFMdnBYRXQ4dkM2dU5XTHU4MzF0UDVBd1ZMOGI2THZi0gGyAUFVX3lxTE0zeG9USlJfeWFTMnpvUktDUTRQQVR5clcwbkR1QTBXWWs3U3QxRjNqZFRGMHFLUk9oQmRlM3FRdUZSbW1iVVJNanRMSV8xR1FJVjZCTlpfaEFRT1RfT1FrTGNYQ2UzS214N3g2MG9WRlNUc2M2YVZsd2xNLVh1bk9xdDEtcGR4ejFVcEFVamJobmVnMWcwMnRWakNoaVJIbkxuWV9sSE9iUkdKLXAzN2FEVFE?oc=5",
+     "zaman": "2026-12-11T06:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Erdoğan; dünden bugüne ‘vefa’",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Sabah"
+   ],
+   "ilk": "2026-12-11T06:30+00:00",
+   "son": "2026-12-11T06:30+00:00",
+   "hikaye": [
+    "turkiye-abd-savunma"
+   ],
+   "puan": 4.5,
+   "linkler": [
     {
-     "kaynak": "Hürriyet",
-     "baslik": "CANLI Son dakika... İsrail'de Netanyahu devri sona erdi... Yeni başbakan Eisenkot",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSnpneEZvaVRqeEpyY05hNzJZQkw4Tm1NckVGVFZ2SU1NSU1OX2lLMmxfaWtjSC1MZFdKWHFDa1FjaUlzaFdMRDVLaGRudkZXcjJJcUdBMTRkRTFHcGdfOER2RWFjUVJxZ05GMTc2dUpyazhoc1pLZGlpLUMxNVZBdzh5Z1VEOWdlOF82V1VRYWdXMzRlWi1OZEo1bEwxcG9scGhlNFhCOGlnSlc5c2FTdkhkRHZDUU0?oc=5",
-     "zaman": "2026-12-10T20:45+00:00"
-    },
-    {
-     "kaynak": "TRT Haber",
-     "baslik": "İsrail'de Netanyahu dönemi sona erdi: Eisenkot başbakan oldu",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMC1mSnRmYjZ3SkxJYm1sOF9RaFFuU3VoUlVXc29qZzlwdDJQM1g0U1FSZGJ0TlMtR2ZMa01jM24xUGYtX1BFOWFhMmhIMFhndmliSE44ZFRLZFJLN040MzhIbTA5TUVYWmU5VVBmbUJLQTdfWU1fdTl3aUtpQjdOVWd5UEZBUlVvS0RpRjEwX01FQXF4OUpqeEI5dXRjaDA3QjYzUmZwajVaelU?oc=5",
-     "zaman": "2026-12-11T00:15+00:00"
+     "kaynak": "Sabah",
+     "baslik": "Erdoğan; dünden bugüne ‘vefa’",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMk1KV3E1WWtlMFU0U2JYb29XVlRJMkJheDFLRThqbi1XUU43ZllaSVhJazBBNkFfUGV4dDVzQS1KRC1na0FpY1VieHBuUTUtbnFKckZQMHpibDZobE5Ib0ZRaHhETTQ3UHZtSXFTOV9Oc2NJRC1mSEZOT1h3VTdrQkIwSlpoVERua3ZGetIBkgFBVV95cUxQSFZsQWMycWZjZ0VtRkhWM1hzSVFUQmh2RDJ5eFB6Rl9OV25wWDROQUZ6RTdlbXZDaVNxdEgyczgzaWt2SEVoYW16V0Q1ZExqSzFnY1c1OTRyMDVfbnhESU9pM3Vpa2RQTXAyVWlKdUl5MHpZS2dNclQ2TEVtMVJFcEN6c0ZnRUE2T1NHU0FRenVUQQ?oc=5",
+     "zaman": "2026-12-11T06:30+00:00"
     }
    ]
   }
