@@ -30,7 +30,7 @@ Yayın turları (sabah 08:00, akşam 20:40) her çalışmada bu dosyayı okur, o
 - [x] 06.12 · Aralık karnesi yeni kalıpla: `ekip/karne/2026-12.md` (10 kapanış, ham döküm; Brier Planck 0,294 / %50 0,250 / Motor'a göre beceri +0,09; yön: olan olaylara ort. %46). Eski madde: Aralık karnesi yeni kalıpla — 7 Aralık pazartesi
 
 ## Hafta 4 · 8–14 Ara — karar
-- [ ] Anlama ve etkinlik anketlerinin tekrarı
+- [ ] Anlama ve etkinlik anketlerinin tekrarı — 11.12: anlama anketi 2. tur hazır (`posts/2026-12-12-anlama-anketi`, 12.12'nin tek anketi, Instagram test çıkartması). Sonuç 13.12'de ekran görüntüsüyle; ≥30 yanıt yoksa ölçüt 'veri yetersiz' yazılır.
 - [x] 07.12 · Ses ve İz: **bırakıldı** (KARAR §2.6 ölçütüyle). Pilotun 2–3. haftasında (24 Kas–6 Ara) hiç sayı çıkmadı (posts/ ve yayin-log'da Ses ve İz kaydı yok); "dört haftanın ikisinde soru yazılamazsa format biter" koşulu kalan iki haftada tutturulamaz. Perşembe slotu Reels'e (BUYUME §1) döner. Yusuf isterse yeniden açılır. Eski madde: Ses ve İz devam/bırak kararı
 - [x] 07.12 · Pilot raporu taslak v0 + Anayasa v3 öneri listesi: `ekip/PILOT-RAPORU.md` (Yusuf'a gönderildi; 14.12'de son hafta verisiyle v1). Eski madde: Pilot raporu + Anayasa v3 taslağı → Yusuf
 - [ ] 15 Aralık: süreç soruları kapısı açılır (Anayasa §9)
