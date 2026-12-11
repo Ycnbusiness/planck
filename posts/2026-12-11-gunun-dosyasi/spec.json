@@ -1,7 +1,7 @@
 {
  "question": "Bu dokuz başlıktan hangisi senin gündemine en çok değiyor?",
  "date": "11 ARALIK 2026",
- "lede": "İsrail'de Eisenkot dönemi, ABD–Çin ateşkesi, Putin, İran kararı, yapay zekâ finansmanı ve petrolde sert düşüş; akşam: Kyiv'de bombalı araç, İran'da enerji tatili, Senato'da kapanma oylaması.",
+ "lede": "İsrail'de Eisenkot dönemi, ABD Meclisi'nden İran kararı, petrolde sert düşüş ve Kyiv'de bombalı araç.",
  "items": [
   {
    "tag": "İsrail",
@@ -24,44 +24,6 @@
    ]
   },
   {
-   "tag": "ABD · Çin",
-   "title": "Trump: Çin'le ticaret ateşkesi uzatılacak",
-   "text": "ABD Başkanı Trump, Ocak'ta dolacak ABD–Çin ticaret ateşkesinin Şi Cinping ile görüşme öncesinde uzatılacağını söyledi. Yeni süre açıklanmadı.",
-   "risk": null,
-   "from": null,
-   "to": null,
-   "pq": "",
-   "pp": null,
-   "pdo": "Ateşkes bitseydi iki ülke arasında gümrük vergileri yeniden yükselebilirdi; uzatma, Türkiye dahil tedarik zincirlerinde fiyat şoku riskini erteliyor. İzlenecek: uzatmanın süresi ve Trump–Şi görüşmesinin tarihi.",
-   "soru": null,
-   "hikaye": "abd-cin-teknoloji",
-   "kaynaklar": [
-    "https://www.aa.com.tr/en/asia-pacific/us-to-extend-trade-truce-with-china-beyond-january-expiration-trump/4154875",
-    "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
-    "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting"
-   ]
-  },
-  {
-   "tag": "Rusya · Ukrayna",
-   "title": "Putin savaşın sonu için takvim vermedi",
-   "text": "Putin yıl sonu basın toplantısında Ukrayna'daki savaşın ne zaman biteceğine dair takvim vermedi, taleplerini korudu. Kaliningrad'daki askerî varlığın güçlendirileceğini söyledi.",
-   "risk": "Rusya, Ukrayna, ABD ve Avrupa 31 Ocak 2027'ye kadar aynı masada müzakere eder mi?",
-   "from": 21,
-   "to": 21,
-   "deadline": "31.01.2027",
-   "pq": "",
-   "pp": null,
-   "pdo": "Sayı değişmedi: söz düzeyinde, beklenen bir tutum. 100 benzer durumun yaklaşık 21'inde dörtlü masa kurulur.",
-   "soru": "pk-2026-12-06-dortlu-muzakere",
-   "hikaye": "rusya-ukrayna",
-   "kaynaklar": [
-    "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference",
-    "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference",
-    "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin",
-    "https://www.bbc.co.uk/news/articles/cxvg2mq375leo"
-   ]
-  },
-  {
    "tag": "ABD · İran",
    "title": "ABD Meclisi'nden dördüncü 'savaşı bitir' kararı",
    "text": "ABD Temsilciler Meclisi, İran'la savaşı sona erdirmeyi amaçlayan savaş yetkileri kararını dördüncü kez kabul etti. Kararın yasalaşması için Senato ve olası başkanlık vetosu aşılmalı.",
@@ -77,24 +39,6 @@
    "kaynaklar": [
     "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
     "https://www.cbsnews.com/news/house-iran-war-powers-4th-vote-trump/"
-   ]
-  },
-  {
-   "tag": "Yapay zekâ",
-   "title": "Nscale, Anthropic veri merkezinde çalışmayı durdurdu",
-   "text": "İngiliz bulut şirketi Nscale, Anthropic için kurduğu veri merkezinde çalışmayı finansman baskısı nedeniyle durdurdu. Haber yapay zekâ yatırımlarının finansmanına dair kaygıları artırdı. Not: Planck'i hazırlayan Claude, Anthropic'in modelidir.",
-   "risk": "Microsoft, Alphabet, Amazon ve Meta'dan en az biri 15 Şubat 2027'ye kadar 2027 yatırım planını düşürdüğünü açıklar mı?",
-   "from": 13,
-   "to": 13,
-   "deadline": "15.02.2027",
-   "pq": "",
-   "pp": null,
-   "pdo": "Sayı değişmedi: tek bir altyapı şirketinin finansman sorunu, dev şirketlerin bütçe kararı değil. İzlenecek: Ocak sonu bilanço dönemi.",
-   "soru": "pk-2026-11-21-bulut-capex-kesinti",
-   "hikaye": "yz-ekonomisi",
-   "kaynaklar": [
-    "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY3o0alZVLVE3X2hXUXpONVd0aVNxdm9SYmxOa2RhRGlJcElLTWxVZlM0TlU4eXdVTUdUZkQ4a2tGQTNMN2RjTnBjYnJvd1hjdUlwUzJZMnVFdFhHRHJ4T0NUR2tjem5ONXIxaERWUGtZSUpIRlY1QWl6TDlScERHa0FwdENxeXRrOXRVVkQwM0I1YmpSRm5PMkFqVQ?oc=5"
    ]
   },
   {
@@ -143,8 +87,8 @@
   },
   {
    "tag": "Ukrayna",
-   "title": "Kyiv'de bombalı araç, Zaporijya'da otobüse saldırı",
-   "text": "Kyiv merkezinde bomba yüklü araç patladı; aralarında bir tuğgeneral ve iki subayın bulunduğu 4 kişi öldü. Aynı gün Rusya'nın Zaporijya'da otobüslere düzenlediği saldırıda en az 20 kişi öldü.",
+   "title": "Kyiv'de bombalı araç: bir general öldü",
+   "text": "Kyiv merkezinde bomba yüklü araç patladı; aralarında bir tuğgeneral ve iki subayın bulunduğu 4 kişi öldü. Ukrayna saldırıdan Rusya'yı sorumlu tuttu.",
    "risk": "Rusya, Ukrayna, ABD ve Avrupa 31 Ocak 2027'ye kadar aynı masada müzakere eder mi?",
    "from": 21,
    "to": 21,
@@ -162,46 +106,6 @@
     "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/",
     "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
     "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/"
-   ]
-  },
-  {
-   "tag": "İran",
-   "title": "İran enerji tasarrufu için yine tatil ilan etti",
-   "text": "İran, enerji kıtlığıyla mücadele kapsamında cumartesiyi resmî tatil ilan etti. Yetkililer bu yola daha önce de başvurmuştu.",
-   "risk": null,
-   "from": null,
-   "to": null,
-   "pq": "",
-   "pp": null,
-   "pdo": "Savaşın İran ekonomisine yükü enerji arzında görünür hale geliyor; bu baskı Tahran'ın ateşkes hesabını etkileyebilir. İzlenecek: tatil ve kesintilerin sıklığı.",
-   "soru": null,
-   "hikaye": "abd-iran-savasi",
-   "aksam": true,
-   "kaynaklar": [
-    "https://www.aa.com.tr/en/middle-east/iran-declares-saturday-public-holiday-to-conserve-energy/4155667",
-    "https://www.timesofisrael.com/ (Iran declares public holiday on Saturday to save limited energy, 11.12.2026)",
-    "AFP (Atta Kenare), 11.12.2026"
-   ]
-  },
-  {
-   "tag": "ABD",
-   "title": "Senato kapanmayı önleme oylamasında",
-   "text": "ABD Senatosu, süre dolmadan saatler önce Temsilciler Meclisi'nin kabul ettiği geçici bütçe tasarısını oylamaya aldı. Tasarı geçmezse federal hükümet kısmen kapanabilir.",
-   "risk": "ABD'de federal hükümet 18 Aralık 2026'ya kadar kısmen ya da tamamen kapanır mı?",
-   "from": 20,
-   "to": 13,
-   "deadline": "18.12.2026",
-   "pq": "",
-   "pp": null,
-   "pdo": "Sayı düştü: tasarının geçmesi bekleniyor ama oy henüz verilmedi. 100 benzer durumun yaklaşık 13'ünde kapanma yaşanır.",
-   "soru": "pk-2026-12-08-abd-kapanma",
-   "hikaye": "abd-ekonomi-fed",
-   "aksam": true,
-   "kaynaklar": [
-    "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-    "https://www.aa.com.tr/en/americas/us-senate-shifts-to-stopgap-funding-measure-as-government-shutdown-deadline-nears/4155244",
-    "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
-    "Reuters, 'US Senate poised to pass spending bill to avert government shutdown', 11.12.2026"
    ]
   }
  ]

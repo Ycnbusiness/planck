@@ -38,6 +38,7 @@ Kasım'da iki hat birlikte ilerledi: masada ABD arabuluculuğunda Abu Dabi gör�
 | 2026-12-05 | Kremlin | Batı ve Ukrayna'nın dörtlü görüşme çağrısına Avrupa'dan netlik istedi, tarih vermedi | müzakere ↔ | ucuz (söz) | orta | Kyiv Post, Anews |
 | 2026-12-10 | Putin | Yıl sonu basın toplantısında savaşın bitişi için takvim vermedi; Kaliningrad'da askerî varlığın güçlendirileceğini söyledi | müzakere aleyhine | düşük (söz) | düşük | AP/France 24, Al Jazeera, Euronews, BBC |
 | 11.12 | bilinmeyen fail / Rusya | Kyiv'de bombalı araçla tuğgeneral dahil 4 ölü; Zaporijya'da otobüslere saldırıda en az 20 ölü | müzakereden uzaklaşma | bedelli | zayıf (LR ~0,9) | BBC, AA, Guardian, Kyiv Independent |
+| 2026-12-11 | Bilinmiyor (Ukrayna Rusya'yı suçladı) | Kyiv'de bombalı araç, bir general dahil 4 ölü | tırmanma | müzakere masası uzaklaşıyor | orta | Kyiv Independent, CP24 |
 
 ## Denge
 Olumsuz ağır basıyor. Bedelli sinyallerin tamamı (büyük saldırılar, altyapı hedefleri, savaşın Baltık ve Akdeniz'e taşması) tırmanma yönünde; olumlu sinyaller (Abu Dabi, Şenzhen) düşük bedelli ve sonuçsuz. Esir takası tek somut adım.
