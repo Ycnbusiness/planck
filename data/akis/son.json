@@ -1,12 +1,13 @@
 {
- "guncelleme": "2026-12-10T23:45+00:00",
+ "guncelleme": "2026-12-11T00:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2276,
+ "kume_sayisi": 2267,
  "hatali_akislar": {
-  "France 24": "not well-formed (invalid token): line 10, column 92",
+  "Middle East Eye": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 258,
+ "iki_kaynakli": 263,
  "kumeler": [
   {
    "baslik": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
@@ -783,6 +784,41 @@
    ]
   },
   {
+   "baslik": "US House backs resolution seeking to end Iran war",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Guardian World",
+    "Middle East Eye",
+    "Reuters"
+   ],
+   "ilk": "2026-12-10T23:15+00:00",
+   "son": "2026-12-10T23:45+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "US House backs resolution seeking to end Iran war",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTU1b1FsbnFMd0tGWk1XQ3RQem1yR0hyQ3BmOUZlX04ybXk1MURkbzVqbk1VLTFYSENlM29yOGtZWVR5Q0VwVDFQQ19mUnlaTk9JRlZvc1NKZ3hMVFZZN3lkY0JHOVFaaFMyUEJpTlJMOEtKY3RIcW5jdFROVnBpbkN1Y1hpcVotQXc4UE5fLTRxM3RSeUE?oc=5",
+     "zaman": "2026-12-10T23:15+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "US House passes fourth war powers resolution in effort to end Iran war",
+     "link": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
+     "zaman": "2026-12-10T23:43+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "US House backs resolution seeking to end Iran war",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYVB3YnBTR1preVB1V3piU2FpSnRQaHpJdkFEaGZnZFNCeXl6Ti14TGktUnZScEhWQ3lGbmd4OS04bE5JRU9Da0plMnROa0JGNUlCV3RVX2Ffd0NJRlh0RDUxUUtBZXRfUFhqOFlRZU5tS2J4RTRsa3hDVnJRaXh3R0xJQjZxbi12ZUVSOGk5SnE5N3QyTHBjOXlOc05jWGNRMmF4UzR3?oc=5",
+     "zaman": "2026-12-10T23:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "NATO Cyber Chief Urges Governments and Citizens to Go Offline",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1036,41 +1072,6 @@
      "baslik": "Cumhurbaşkanı Erdoğan, Ankara'da Bekir Bozdağ'ın ailesine taziye ziyaretinde bulundu",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVW5keWJkbTdBcEt5Q0hWZm9GYnhKRlhYaFBOLXpkQkpqQWhZaXZqZ0NLNVNNQUNiVl9jeFUtazJjQXlSWkFhVndXZUVUNGExU2tSaUNQdUozX3c5NnZWYjNSRkdFbGRtSnpjMHAtN3VEQ0dfLURyMDVHYVQ2N2x4NFNFeHBlRGlzUHJzcWZINEl6N1Q2cFhsaHo3anFXb2xQd3NBVEpsNFpKdnhSd0JIU1pIRTlpNWhPNHdhajI4eFd4UQ?oc=5",
      "zaman": "2026-12-10T21:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Has Australia's under-16s social media ban worked, one year on?",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)",
-    "BBC World"
-   ],
-   "ilk": "2026-12-10T09:30+00:00",
-   "son": "2026-12-10T21:01+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Plan 'is working': Australia marks one year of under-16 social media ban",
-     "link": "https://www.aa.com.tr/en/asia-pacific/plan-is-working-australia-marks-one-year-of-under-16-social-media-ban/4154169",
-     "zaman": "2026-12-10T09:30+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "One year on, has Australia’s social media ban for under-16s worked?",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNemlQSUF0T2k4LThNRHlzTFduWHh0WFFJRFI3QV81bTVvNUpRUXVSNURJZ2JnelJ6a2J5Q2IxNl9Pd3o5TjBtakNDa2pySXpKUFhpZHZTSGNTZ0tTQWQxU3FzNlFMQko3cGRyMjdTZk9fcE44OWxyRWtTWmdHZmcyZ3ViWUpseWp1ME1vWG1pVVNCUEstdUpIWEQ0b2Faa010M1hhV0ZxSkLSAa4BQVVfeXFMUEo3aWFjdFAxaGplTHQ0SjVmQWNXbDJDUzM0R2EtQm1Dc05VRU1EY2dUYXh2VGpZbzFXR3NuM0E1SXdvaGphejlpOFctZlJDU2czTFAyUUY3bW1wdUxsR0ozeDVoYmZVbklzR0hyUkJ6N29tUUFiSUZKbWVzX3lxN052Q1VJa2tyWkhjMjNiRDNsQzFHaFFFaTU1S0xVRDNwR2FDdHpVLXBRN1oyMmln?oc=5",
-     "zaman": "2026-12-10T15:31+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Has Australia's under-16s social media ban worked, one year on?",
-     "link": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-10T21:01+00:00"
     }
    ]
   },
@@ -1369,41 +1370,6 @@
      "baslik": "Fed to Finalize Big Bank Capital Changes in Win for Wall Street",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUwxYkN6d1ByZG9kM2UzMmVSZl91aDBUendXRlhTcTZlb2VEc2hSMHhDTEVlOWVKTDJDeGlFZ185LTZXbVo2VU9IclB2ZHZfMWhZT1RHdXRyd2JHeDMwR005TFZCQ05YOXFlQ3Blck43STE2RGpvSS0zM21VN3NIRWtwbTdCVUF6Y0FPSjRpM1o3V3VwRVpVZC1wcnZITXZnVFYwMjl6Wjd1N2lVRGQ5WEd0Y3I?oc=5",
      "zaman": "2026-12-10T18:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "North Korea fires ballistic missiles into sea for second straight day",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "Al Jazeera",
-    "Reuters"
-   ],
-   "ilk": "2026-12-10T09:30+00:00",
-   "son": "2026-12-10T18:01+00:00",
-   "hikaye": [
-    "kore-yarimadasi"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "North Korea spends second day launching ballistic missiles",
-     "link": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles?traffic_source=rss",
-     "zaman": "2026-12-10T09:30+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "North Korea fires short-range ballistic missiles for a second straight day, Seoul says",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZVZxb1ZVRTFHbFpxa0JMU2d2d2g2TjZmcV9oaTNyU1YtbVV4bGVhbExTcnFfak1fdS11UXUyWXBWaksxMFFfRTEyUGdlVXdvV1JOYndfblhvMzN4dkF5dkhWdkt3ajBVVS1Qa0cwU0FhbE8yUTJqMWh1cFdJSkdRc1F6ZktSb2lKeWdJUG10dXpwcUcwQmhOTm1uam15b3VSQ3g0SDJ0RFdYZ0RaaGMxbFR5U2dxZHUxbE1YeE55dktJZw?oc=5",
-     "zaman": "2026-12-10T10:45+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "North Korea fires ballistic missiles into sea for second straight day",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNVZvUjdYdThwX0o4bUhYLV8wdk00RG1mVkVoWk5lS0dTcU1FcWhUektuZjExOWpvM1lpdUJXOWdZVjBDdkVOMlNZRnFPcWYzM1FoNHRQTlhMblVQX2habWpKbGFQLWNXQ0N0TmdjTzBMVEx0czFiQVRkeHdDb1pEWVg2a1RTQnNCaHM1VFprMDQ?oc=5",
-     "zaman": "2026-12-10T18:01+00:00"
     }
    ]
   },
@@ -1810,6 +1776,45 @@
      "baslik": "Live: Russia to bolster Kaliningrad defences, Putin tells year-end news conference",
      "link": "https://www.france24.com/en/europe/20261210-live-putin-gives-annual-year-end-news-conference-as-ukraine-war-drags-on",
      "zaman": "2026-12-10T10:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Fenerbahçe Tarfin: 86-79 Anadolu Efes maç özeti (EuroLeague)",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Eurohoops",
+    "Fenerbahce.org",
+    "Hürriyet"
+   ],
+   "ilk": "2026-12-10T12:15+00:00",
+   "son": "2026-12-11T00:01+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Eurohoops",
+     "baslik": "Fenerbahçe Tarfin: Anadolu Efes Maçında 2 Eksik, 1 Sevindirici Haber",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVWRxVVlVY09ha3duMFhiTmhveDQ2TE16YkFSWmVNdHFKaW9jN0dUUFBqTVZYcUtacncyOUw3b3V3T2VsVkp2d1VpM3hOTFBxQ2hrMGlVXzdvckNEdktfTXFXeml2bkpCaVc0SU1OdkdiWFVMSEp2d09Ua3U0UDF5bmNKbzRId1JLQXhqSTE5ZTNDS3pxdVE0RGxYTGJZem02RmpMRkVMcEIzTGdxbnFGMWp1Z0FRSDd5c0E?oc=5",
+     "zaman": "2026-12-10T12:15+00:00"
+    },
+    {
+     "kaynak": "Eurohoops",
+     "baslik": "Anadolu Efes: Fenerbahçe Beko’ya Karşı 4 Eksik",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS0ZqZU1CTjRFMktaeTBrVTA2NHB5bl9iallCX0dDSVVkT2NhOFpQNW14Xy1lNktTbG1GaWFKMGoxX0kyWkpZX3NKdFM5dnRCeDFjU2pRdWl0ekZOSDZRT3NsZi10YW5NTXR0ZFM0R0hMb0NFdXlsLUFtNVJTRzNEdnJLZVJSaURYS0dIUGFBQWo3enJNLXlpMmJJY04?oc=5",
+     "zaman": "2026-12-10T13:01+00:00"
+    },
+    {
+     "kaynak": "Fenerbahce.org",
+     "baslik": "Fenerbahçe Tarfin 86-79 Anadolu Efes",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMzk0ZjV5ZDlnVmM4eTRVc3FEU3pldk9tMEczV3VubW1fV1FrNnVFQldXQUVTZklJNmItLTlIdnhfcTNVZFd0VWFFbEJ6OVlQTXpQbDZlV2dnajJJVXJYN2dOVDFJWFFoaVBWUEdYTnRCaFNGWndlUXFydDdTV1JpQzVUVzlZQzBJM3Nka0dnYWE3dmhlVnhDeXNXUUM?oc=5",
+     "zaman": "2026-12-10T23:01+00:00"
+    },
+    {
+     "kaynak": "Hürriyet",
+     "baslik": "Fenerbahçe Tarfin: 86-79 Anadolu Efes maç özeti (EuroLeague)",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd29sTUd1Rjh3bEd5aHItSHBuaXY3cVpFVFFkWGdnQV9YYk1rMHhkZmgzZFlNaHdTZjdZTy1RaVlDRVVNYVh6cEh2T19EZXBhSDBnQk50UEFZbTFKa1lFaS1lQUE2d3lnVFNZbTJ5NXMyMkZqdFNsSXJvVTE4b1pzazE2WTUyZ3JLbDVfTTdBOS1sOE9tazRlVTdOUHJfTmtIa0xLTlBMWQ?oc=5",
+     "zaman": "2026-12-11T00:01+00:00"
     }
    ]
   },
@@ -2264,96 +2269,64 @@
    ]
   },
   {
-   "baslik": "Netanyahu attacks Eisenkot’s incoming government in Knesset speech ahead of confidence vote",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Bloomberg.com",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-10T10:01+00:00",
-   "son": "2026-12-10T17:45+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Eisenkot Faces Knesset Confidence Vote Thursday in Bid to Replace Netanyahu",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUJ4aEpOWjZXVEwzQzJrTEpDSWdaMk9XMEVUR3J3TFdBUzlCN2trV2VJWjZwel9iSF9KalZTTk5CTUsySEVVMVNuTTY1WWpXclRtRnZKTUNqamhlX0VDTkxHdUpYQi1nLU1tV2dCSGNHazZCR0pzNkQtQ21fYTNCU1BqaEtMNllCN3RTcEFPNzFTbjRqaS04Zg?oc=5",
-     "zaman": "2026-12-10T10:01+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Knesset confidence vote on Eisenkot government moved to 5:30 p.m. on Thursday",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUmQxUS1xNndxSlpLTkhucWpvclBRaF9CNENYRm9VVXlvMVE3b1pYSHBpdWkyR2NaSVlaamgxVmZpb1FKRExUSF8xOHpacy1HWmVqQllaYkdGb1pqanVNbFRuLUdQempWWkhpVV9XcDJKZVk3OWNwSngwZEpMNm1aWENjMnlaSnJDWVROV09hRXRkdXNlVW1iSXQ5VjRxcnFHbVZmd3MwdlRBVk1UYmJOMWtqZ1VlMDRRMHhnQ1l3?oc=5",
-     "zaman": "2026-12-10T14:45+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Netanyahu attacks Eisenkot’s incoming government in Knesset speech ahead of confidence vote",
-     "link": "https://www.aa.com.tr/en/middle-east/netanyahu-attacks-eisenkot-s-incoming-government-in-knesset-speech-ahead-of-confidence-vote/4154953",
-     "zaman": "2026-12-10T17:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "South Africa's Navi Pillay receives 2026 Nobel Peace Prize in Oslo",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "Al Jazeera",
-    "Euronews"
-   ],
-   "ilk": "2026-12-10T17:01+00:00",
-   "son": "2026-12-10T17:45+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Navi Pillay receives 2026 Nobel Peace Prize for human rights work",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-navi-pillay-nobel-peace-prize?traffic_source=rss",
-     "zaman": "2026-12-10T17:01+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Nobel Peace winner Navi Pillay receives 2026 prize at ceremony in Oslo",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQTNUdGo1TnBpMXQ5MktELUFBbTJqdW82dE8wTl9wUmY1bFZ5RVJsbUtrczJSUGIyMGpkVkxrN2ZJWG44Z1JKRjJNVGNudzV6al85M0xxU1R5MUdZV09CaDRaMkRvMFJNMXBjYnpkRml6YXFKNXV6ZEg5WmowSVVxWlNGenNYU1htdGhlRmFNSWlLaDY2SDRWRjlqYmgwOXdyTmJscjFaSGhWTXNYUzFvS0pYVmtnNzVVZXdoc2d1b2tWWlBDdHUw?oc=5",
-     "zaman": "2026-12-10T17:01+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "South Africa's Navi Pillay receives 2026 Nobel Peace Prize in Oslo",
-     "link": "https://www.euronews.com/video/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo",
-     "zaman": "2026-12-10T17:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "US House backs resolution seeking to end Iran war",
+   "baslik": "US lawmakers say concerns remain after classified Nvidia CEO hearing",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Middle East Eye",
+    "France 24",
     "Reuters"
    ],
-   "ilk": "2026-12-10T23:15+00:00",
-   "son": "2026-12-10T23:45+00:00",
+   "ilk": "2026-12-10T11:15+00:00",
+   "son": "2026-12-11T00:01+00:00",
    "hikaye": [
-    "abd-iran-savasi"
+    "abd-cin-teknoloji"
    ],
    "puan": 6.5,
    "linkler": [
     {
      "kaynak": "Reuters",
-     "baslik": "US House backs resolution seeking to end Iran war",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTU1b1FsbnFMd0tGWk1XQ3RQem1yR0hyQ3BmOUZlX04ybXk1MURkbzVqbk1VLTFYSENlM29yOGtZWVR5Q0VwVDFQQ19mUnlaTk9JRlZvc1NKZ3hMVFZZN3lkY0JHOVFaaFMyUEJpTlJMOEtKY3RIcW5jdFROVnBpbkN1Y1hpcVotQXc4UE5fLTRxM3RSeUE?oc=5",
+     "baslik": "US lawmakers to grill Nvidia CEO in classified intelligence briefing",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5",
+     "zaman": "2026-12-10T11:15+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "US lawmakers to grill Nvidia CEO in classified intelligence briefing",
+     "link": "https://www.france24.com/en/video/20261210-us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing",
+     "zaman": "2026-12-10T13:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "US lawmakers say concerns remain after classified Nvidia CEO hearing",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GeFZ4QmVyZndJcnNoLXRuODZ6UHhwSG12STB1UFZhVDV6NDJ4bllzSDZYYkEwRnZwVmR3d09QM1hGUUJGODFiTDRhUHFGUUxzbnVjSWpMdGUwdW85TWxfM0lrMDUtMlNja0w3aFhiblR2QWM1WUhKWUJn?oc=5",
+     "zaman": "2026-12-11T00:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "RBNZ urges New Zealanders to have second bank account amid cyber disruption risks",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Reuters"
+   ],
+   "ilk": "2026-12-10T23:15+00:00",
+   "son": "2026-12-11T00:01+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "RBNZ Urges People to Consider Second Bank Account on Cyber Risks",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdFJLMVN2QlVJV192T3RYVnZ4STZWS0RxTnBmQnlPdUcwcElhQzZSQWZrWnRLazl5NTNJYTdMX0lXZFJva0Jsd1lXY01PRGRhWnR4MmpQU2dYQmNkVWRqa0owMlpYX2tmUENDUnp4V2hHakFORWk0TURmekJxaHZwZ2N1c1ZRLXlIQk5VMzJ0NE4wLXljeUYzWnRDaUM0ZjZON1dXSWVWQ2R1YVR0b0RheDRaYUJWdw?oc=5",
      "zaman": "2026-12-10T23:15+00:00"
     },
     {
-     "kaynak": "Middle East Eye",
-     "baslik": "US House backs resolution seeking to end Iran war",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYVB3YnBTR1preVB1V3piU2FpSnRQaHpJdkFEaGZnZFNCeXl6Ti14TGktUnZScEhWQ3lGbmd4OS04bE5JRU9Da0plMnROa0JGNUlCV3RVX2Ffd0NJRlh0RDUxUUtBZXRfUFhqOFlRZU5tS2J4RTRsa3hDVnJRaXh3R0xJQjZxbi12ZUVSOGk5SnE5N3QyTHBjOXlOc05jWGNRMmF4UzR3?oc=5",
-     "zaman": "2026-12-10T23:45+00:00"
+     "kaynak": "Reuters",
+     "baslik": "RBNZ urges New Zealanders to have second bank account amid cyber disruption risks",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQmVPbXZ2UllacGZLNEhURlgtWW5IUXVjVVY5MjdBZEpyR3haZk8xUDhxQ2xlank5OWZRSGRLZzczOXZuTkNraTFVaFQwUDVUU2VXUmdHTERIa3pTdHFGcks3RmdJZU9mdlQwNDVnaFc3SlFoWG5qdFZZcElBU29kYmxZTkxTc2tjMUttQ0llVFVWcUdVX2c1LUhJc3doTTJUVFdGM3dHRzhxWFVwNmI4amgwWk9STjN3ZUF2VldCYW53MUpyS1BiOEp5aw?oc=5",
+     "zaman": "2026-12-11T00:01+00:00"
     }
    ]
   },
@@ -2720,6 +2693,34 @@
      "kaynak": "Bloomberg",
      "baslik": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXo4WGZTcUltZWlqWmhxTXQ1c2wydWcxZjJSWTRLNGhQVDBLLXYyNVllazJya0ljTmtlcm04ZGVBQkhEdGNEb1pLYmZSWHlnVHk0bThrNkxfZmdvei03VVBPYmY2N01PZENGWlRqd0FHcGc3dEdmT3BYR2xkLTZEa0lHNTMwMVJIaXV0NTFyUklGOUlMenZCb2hEdnk2SFlHVWEwRmFKTDRBaDJhX2hOUndSZEU?oc=5",
+     "zaman": "2026-12-10T21:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Has Australia's under-16s social media ban worked, one year on?",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "BBC World"
+   ],
+   "ilk": "2026-12-10T15:31+00:00",
+   "son": "2026-12-10T21:01+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "One year on, has Australia’s social media ban for under-16s worked?",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNemlQSUF0T2k4LThNRHlzTFduWHh0WFFJRFI3QV81bTVvNUpRUXVSNURJZ2JnelJ6a2J5Q2IxNl9Pd3o5TjBtakNDa2pySXpKUFhpZHZTSGNTZ0tTQWQxU3FzNlFMQko3cGRyMjdTZk9fcE44OWxyRWtTWmdHZmcyZ3ViWUpseWp1ME1vWG1pVVNCUEstdUpIWEQ0b2Faa010M1hhV0ZxSkLSAa4BQVVfeXFMUEo3aWFjdFAxaGplTHQ0SjVmQWNXbDJDUzM0R2EtQm1Dc05VRU1EY2dUYXh2VGpZbzFXR3NuM0E1SXdvaGphejlpOFctZlJDU2czTFAyUUY3bW1wdUxsR0ozeDVoYmZVbklzR0hyUkJ6N29tUUFiSUZKbWVzX3lxN052Q1VJa2tyWkhjMjNiRDNsQzFHaFFFaTU1S0xVRDNwR2FDdHpVLXBRN1oyMmln?oc=5",
+     "zaman": "2026-12-10T15:31+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Has Australia's under-16s social media ban worked, one year on?",
+     "link": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-10T21:01+00:00"
     }
    ]
@@ -3351,6 +3352,40 @@
    ]
   },
   {
+   "baslik": "North Korea fires ballistic missiles into sea for second straight day",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Reuters"
+   ],
+   "ilk": "2026-12-10T10:45+00:00",
+   "son": "2026-12-10T18:01+00:00",
+   "hikaye": [
+    "kore-yarimadasi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "North Korea fires short-range ballistic missiles for a second straight day, Seoul says",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZVZxb1ZVRTFHbFpxa0JMU2d2d2g2TjZmcV9oaTNyU1YtbVV4bGVhbExTcnFfak1fdS11UXUyWXBWaksxMFFfRTEyUGdlVXdvV1JOYndfblhvMzN4dkF5dkhWdkt3ajBVVS1Qa0cwU0FhbE8yUTJqMWh1cFdJSkdRc1F6ZktSb2lKeWdJUG10dXpwcUcwQmhOTm1uam15b3VSQ3g0SDJ0RFdYZ0RaaGMxbFR5U2dxZHUxbE1YeE55dktJZw?oc=5",
+     "zaman": "2026-12-10T10:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "North Korea fires multiple ballistic missiles towards sea, South Korea says",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTk5HNC1yMGlxRXVhS3FnYS13N0RRQTdid1VLZUozNmxzanl1WmRVNjVzRU5iNE5aV2FrXzBmUmI0TVdjdDhFZVNLNWVOTkFRTmZhbU45RzdqTWhuczI0azNXR2laNG02bjh6Q29MZG5xTDlwcTVDYjh0SjdITldZMEt0R2t2d0l2UWZ6QTE2aUhUQWcyZDdOcU9ZeU9qWHk3ZUx0X29VWEJCNFNIWHlEa25kUVVnSExHWFZoSW1qck1GZ2h3ek1ZTkJNelI?oc=5",
+     "zaman": "2026-12-10T14:30+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "North Korea fires ballistic missiles into sea for second straight day",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNVZvUjdYdThwX0o4bUhYLV8wdk00RG1mVkVoWk5lS0dTcU1FcWhUektuZjExOWpvM1lpdUJXOWdZVjBDdkVOMlNZRnFPcWYzM1FoNHRQTlhMblVQX2habWpKbGFQLWNXQ0N0TmdjTzBMVEx0czFiQVRkeHdDb1pEWVg2a1RTQnNCaHM1VFprMDQ?oc=5",
+     "zaman": "2026-12-10T18:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Russia plans to form new army of over 40,000 troops in Kaliningrad, Zelensky says",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3407,141 +3442,67 @@
    ]
   },
   {
-   "baslik": "US says California coastal agency biased against SpaceX, oil; suspends funding",
-   "kaynak_sayisi": 2,
+   "baslik": "Netanyahu attacks Eisenkot’s incoming government in Knesset speech ahead of confidence vote",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Guardian World",
-    "Reuters"
+    "Anadolu (EN)",
+    "Bloomberg.com",
+    "The Times of Israel"
    ],
-   "ilk": "2026-12-10T13:30+00:00",
+   "ilk": "2026-12-10T10:01+00:00",
    "son": "2026-12-10T17:45+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Trump administration suspends funding to California coastal commission amid SpaceX dispute",
-     "link": "https://www.theguardian.com/us-news/2026/dec/10/trump-california-coastal-commission-funding",
-     "zaman": "2026-12-10T13:30+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "US says California coastal agency biased against SpaceX, oil; suspends funding",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeFJ0OW05S2ZiSlZFejhfODBzOHNKT3JzS3QtTVppbFpDbjNkdnl1dmx2WjFwM2laWEJESllLMUxBaFdaYUZMVGpHY3RkZmI1cEV1cTRidFVNMGIxdFBPWUhJMmRyeEpJajFCUndzMVoyak8wbXh3T0RPcHV3SG9RYl90VktDYjQ0bWtMdG9qTE1IOGxvZ2hEdVZTcE9iWXhqZjZsTFFxMUpXWFNTQ1JHOHZESlZfWDdIWXVJRFhBeUJKTGJHSXhKWg?oc=5",
-     "zaman": "2026-12-10T17:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ukraine strikes drone factory in Russia's Taganrog, at least 9 killed, 78 injured",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Kyiv Independent",
-    "The Kyiv Independent"
-   ],
-   "ilk": "2026-12-10T13:45+00:00",
-   "son": "2026-12-10T17:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Ukraine strikes drone factory in Russia's Taganrog, at least 9 killed, 78 injured",
-     "link": "https://kyivindependent.com/ukraine-reportedly-strikes-drone-factory-in-russias-taganrog-at-least-27-injured/",
-     "zaman": "2026-12-10T13:45+00:00"
-    },
-    {
-     "kaynak": "The Kyiv Independent",
-     "baslik": "Ukraine strikes drone factory in Russia's Taganrog, at least 9 killed, 78 injured",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYmNBdEtiWkpfcHZVbzJWVlFlNVl0YmxpM1FlLXZidWI3Vm5xaWlOZEdmRkdzMW02UGEweUVBdXFvczV3TVdEWExKa0xfS2Zpdi0zSHlJZk1sNjUyM1kwWUhCd3JIYjI2ZFpaQ1N5TGVET21hakxWQmZoZW4xdGM4V3Zfa2dUYlE3NHlZRUVaQmZ1cFhQTUdlZmtpMGdGbmRUZFBZeGV3bWJsTl9mNGc?oc=5",
-     "zaman": "2026-12-10T17:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "The Toughest Job in Tech: Nvidia’s Compliance Chief",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-10T16:15+00:00",
-   "son": "2026-12-10T17:45+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 6.5,
+   "hikaye": [],
+   "puan": 6,
    "linkler": [
     {
      "kaynak": "Bloomberg.com",
-     "baslik": "The Toughest Job in Tech: Nvidia’s Compliance Chief",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUhUVGFBQzZ5eTBFbTNFb1FqczlLTU1pbDN3S29KR1JSSE5BeEctTVJtdEh3dEJDMWxtYlZTT1Q0MXhPeFpTMUtzLVhvbzJncXhSbG1nd0t5S1R0RlVMTXMzMVVHNmhKaE9tWlg0VTVfN2dIc09sNWtnSXVyelhLT0FTSF8tVmNabEVDaklEOG9UYW9OMkNxSGhTUTJjNW1IRWhJQmtDRGM0Q1U?oc=5",
-     "zaman": "2026-12-10T16:15+00:00"
+     "baslik": "Watch Eisenkot Faces Knesset Confidence Vote Thursday in Bid to Replace Netanyahu",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUJ4aEpOWjZXVEwzQzJrTEpDSWdaMk9XMEVUR3J3TFdBUzlCN2trV2VJWjZwel9iSF9KalZTTk5CTUsySEVVMVNuTTY1WWpXclRtRnZKTUNqamhlX0VDTkxHdUpYQi1nLU1tV2dCSGNHazZCR0pzNkQtQ21fYTNCU1BqaEtMNllCN3RTcEFPNzFTbjRqaS04Zg?oc=5",
+     "zaman": "2026-12-10T10:01+00:00"
     },
     {
-     "kaynak": "Bloomberg",
-     "baslik": "The Toughest Job in Tech: Nvidia’s Compliance Chief",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUhUVGFBQzZ5eTBFbTNFb1FqczlLTU1pbDN3S29KR1JSSE5BeEctTVJtdEh3dEJDMWxtYlZTT1Q0MXhPeFpTMUtzLVhvbzJncXhSbG1nd0t5S1R0RlVMTXMzMVVHNmhKaE9tWlg0VTVfN2dIc09sNWtnSXVyelhLT0FTSF8tVmNabEVDaklEOG9UYW9OMkNxSGhTUTJjNW1IRWhJQmtDRGM0Q1U?oc=5",
+     "kaynak": "The Times of Israel",
+     "baslik": "Knesset confidence vote on Eisenkot government moved to 5:30 p.m. on Thursday",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUmQxUS1xNndxSlpLTkhucWpvclBRaF9CNENYRm9VVXlvMVE3b1pYSHBpdWkyR2NaSVlaamgxVmZpb1FKRExUSF8xOHpacy1HWmVqQllaYkdGb1pqanVNbFRuLUdQempWWkhpVV9XcDJKZVk3OWNwSngwZEpMNm1aWENjMnlaSnJDWVROV09hRXRkdXNlVW1iSXQ5VjRxcnFHbVZmd3MwdlRBVk1UYmJOMWtqZ1VlMDRRMHhnQ1l3?oc=5",
+     "zaman": "2026-12-10T14:45+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Netanyahu attacks Eisenkot’s incoming government in Knesset speech ahead of confidence vote",
+     "link": "https://www.aa.com.tr/en/middle-east/netanyahu-attacks-eisenkot-s-incoming-government-in-knesset-speech-ahead-of-confidence-vote/4154953",
      "zaman": "2026-12-10T17:45+00:00"
     }
    ]
   },
   {
-   "baslik": "FBI Hack Exposed Data on Agents, Judges and White House Staff",
-   "kaynak_sayisi": 2,
+   "baslik": "South Africa's Navi Pillay receives 2026 Nobel Peace Prize in Oslo",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
+    "AP News",
+    "Al Jazeera",
+    "Euronews"
    ],
-   "ilk": "2026-12-10T16:30+00:00",
+   "ilk": "2026-12-10T17:01+00:00",
    "son": "2026-12-10T17:45+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 6.5,
+   "hikaye": [],
+   "puan": 6,
    "linkler": [
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "FBI Hack Exposed Data on Agents, Judges and White House Staff",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa2o1cS11MFMtRkNBWGJtdWtwd0dMZUFXaEpzeHV0azVQTFJCMmE2dmV5TWlOUXg3amhMR25UdXFnYkg3Z3VVMFFPWFZpcGN6T18wWno1Q1NYY2RsT05pTDQ0M3loM0pBSEJuV0taWmFaaldvSXZib2lLb29JWDkySW5RVEw2ZnFzbDl3NTEwU2Rfekd5eVJEX3JRMzk1eXBKYVN1RFc1cEwxQjJTWU1wNg?oc=5",
-     "zaman": "2026-12-10T16:30+00:00"
+     "kaynak": "Al Jazeera",
+     "baslik": "Navi Pillay receives 2026 Nobel Peace Prize for human rights work",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-navi-pillay-nobel-peace-prize?traffic_source=rss",
+     "zaman": "2026-12-10T17:01+00:00"
     },
     {
-     "kaynak": "Bloomberg",
-     "baslik": "FBI Hack Exposed Data on Agents, Judges and White House Staff",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa2o1cS11MFMtRkNBWGJtdWtwd0dMZUFXaEpzeHV0azVQTFJCMmE2dmV5TWlOUXg3amhMR25UdXFnYkg3Z3VVMFFPWFZpcGN6T18wWno1Q1NYY2RsT05pTDQ0M3loM0pBSEJuV0taWmFaaldvSXZib2lLb29JWDkySW5RVEw2ZnFzbDl3NTEwU2Rfekd5eVJEX3JRMzk1eXBKYVN1RFc1cEwxQjJTWU1wNg?oc=5",
-     "zaman": "2026-12-10T17:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Nvidia’s China problem: A map through the indictments",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-10T17:45+00:00",
-   "son": "2026-12-10T17:45+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Nvidia’s China problem: A map through the indictments",
-     "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
-     "zaman": "2026-12-10T17:45+00:00"
+     "kaynak": "AP News",
+     "baslik": "Nobel Peace winner Navi Pillay receives 2026 prize at ceremony in Oslo",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQTNUdGo1TnBpMXQ5MktELUFBbTJqdW82dE8wTl9wUmY1bFZ5RVJsbUtrczJSUGIyMGpkVkxrN2ZJWG44Z1JKRjJNVGNudzV6al85M0xxU1R5MUdZV09CaDRaMkRvMFJNMXBjYnpkRml6YXFKNXV6ZEg5WmowSVVxWlNGenNYU1htdGhlRmFNSWlLaDY2SDRWRjlqYmgwOXdyTmJscjFaSGhWTXNYUzFvS0pYVmtnNzVVZXdoc2d1b2tWWlBDdHUw?oc=5",
+     "zaman": "2026-12-10T17:01+00:00"
     },
     {
-     "kaynak": "CNBC World",
-     "baslik": "Nvidia’s China problem: A map through the indictments",
-     "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+     "kaynak": "Euronews",
+     "baslik": "South Africa's Navi Pillay receives 2026 Nobel Peace Prize in Oslo",
+     "link": "https://www.euronews.com/video/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo",
      "zaman": "2026-12-10T17:45+00:00"
     }
    ]
@@ -3664,6 +3625,39 @@
    ]
   },
   {
+   "baslik": "8.7 million in South Sudan face hunger as famine risk rises in five counties",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "AP News",
+    "Al Jazeera",
+    "Reuters"
+   ],
+   "ilk": "2026-12-10T13:31+00:00",
+   "son": "2026-12-10T15:31+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Several areas of South Sudan face risk of famine in 2027: Hunger monitor",
+     "link": "https://www.aljazeera.com/news/2026/12/10/several-areas-of-south-sudan-face-risk-of-famine-in-2027-hunger-monitor?traffic_source=rss",
+     "zaman": "2026-12-10T13:31+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Eight areas in South Sudan at risk of famine next year, hunger monitor says",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWEh5bDVWLW13Z1hlX1NNUGNndmhyM1JiOU5ENzBlQmJjaU5SUmlYMGMxTUpLRUJ0aUdmamVFd3BlSk5hdF9NWmZSSFc4U0t0bjUxcFVkc282ekdxdFhmSXl0alp3VUxRS2QxdExfeHpWc19LbkVIaUxPMENrMlc5bmQ5aDZNVXNiOGREQ0dsS1lJd2k5MDJMa19LQmpNTVFGMFVhZ1JQdEhfc2dQeEl6ZHg0Rnd1Vm1rNWUwZ3pHdVFiN2s?oc=5",
+     "zaman": "2026-12-10T14:01+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "8.7 million in South Sudan face hunger as famine risk rises in five counties",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMnpWUWltUHljYjVpelVqYU0xYTNxamtqOVFnczZ3RDBFVTFhZmQ3ZTZFSGdoTFJrb2lLdnI2VGRSR2tiSU40cXZmTGRJVk9JMlF0bGR1ZUJ0ZGRwNWd0RGNidnMtMWpDQS1lWmhBRHBMZkphdjRkU0pjUEdlYVZLSTdaUnd5eWtsOWU3dUQ3aHNKM1Z1SzEwLS1ZT1JlOVlqTWxWS1JkMU1TNGM?oc=5",
+     "zaman": "2026-12-10T15:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Britain hits Eritrea with a sweeping visa ban over refused migrant returns",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3730,41 +3724,142 @@
    ]
   },
   {
-   "baslik": "South Korea parliament votes to impeach Supreme Court chief justice",
-   "kaynak_sayisi": 3,
+   "baslik": "US says California coastal agency biased against SpaceX, oil; suspends funding",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)",
+    "Guardian World",
     "Reuters"
    ],
-   "ilk": "2026-12-10T09:30+00:00",
-   "son": "2026-12-10T12:45+00:00",
-   "hikaye": [],
-   "puan": 6,
+   "ilk": "2026-12-10T13:30+00:00",
+   "son": "2026-12-10T17:45+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 5.5,
    "linkler": [
     {
-     "kaynak": "Reuters",
-     "baslik": "South Korea parliament votes to impeach Supreme Court chief justice",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3VFdTgyblVQQng5OU0yUERHMlJvRlJrMU5yNnFCRFNvaUtEZmZHVmZxLXJNdlA1ZUFkZTJmX0k5OW9yOXo0NlRPLURBWDBjRFJGRXl6V05ZeGNjak10MjQ0WVE3ZkJSUTVpR0o3dHFtbDJNaTlYNzRYZDNKWG9WRDZIc3k3dkRJRTdkMUpvOTRyN2hGZkRzdVhKcmpnSl9HcVBTa2x4LWVycUIzZ0k2UHVXT1czZ3hwRXRv?oc=5",
-     "zaman": "2026-12-10T09:30+00:00"
+     "kaynak": "Guardian World",
+     "baslik": "Trump administration suspends funding to California coastal commission amid SpaceX dispute",
+     "link": "https://www.theguardian.com/us-news/2026/dec/10/trump-california-coastal-commission-funding",
+     "zaman": "2026-12-10T13:30+00:00"
     },
     {
      "kaynak": "Reuters",
-     "baslik": "South Korea parliament impeaches chief justice over martial law cases",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3VFdTgyblVQQng5OU0yUERHMlJvRlJrMU5yNnFCRFNvaUtEZmZHVmZxLXJNdlA1ZUFkZTJmX0k5OW9yOXo0NlRPLURBWDBjRFJGRXl6V05ZeGNjak10MjQ0WVE3ZkJSUTVpR0o3dHFtbDJNaTlYNzRYZDNKWG9WRDZIc3k3dkRJRTdkMUpvOTRyN2hGZkRzdVhKcmpnSl9HcVBTa2x4LWVycUIzZ0k2UHVXT1czZ3hwRXRv?oc=5",
-     "zaman": "2026-12-10T09:45+00:00"
+     "baslik": "US says California coastal agency biased against SpaceX, oil; suspends funding",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeFJ0OW05S2ZiSlZFejhfODBzOHNKT3JzS3QtTVppbFpDbjNkdnl1dmx2WjFwM2laWEJESllLMUxBaFdaYUZMVGpHY3RkZmI1cEV1cTRidFVNMGIxdFBPWUhJMmRyeEpJajFCUndzMVoyak8wbXh3T0RPcHV3SG9RYl90VktDYjQ0bWtMdG9qTE1IOGxvZ2hEdVZTcE9iWXhqZjZsTFFxMUpXWFNTQ1JHOHZESlZfWDdIWXVJRFhBeUJKTGJHSXhKWg?oc=5",
+     "zaman": "2026-12-10T17:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ukraine strikes drone factory in Russia's Taganrog, at least 9 killed, 78 injured",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Kyiv Independent",
+    "The Kyiv Independent"
+   ],
+   "ilk": "2026-12-10T13:45+00:00",
+   "son": "2026-12-10T17:45+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "Ukraine strikes drone factory in Russia's Taganrog, at least 9 killed, 78 injured",
+     "link": "https://kyivindependent.com/ukraine-reportedly-strikes-drone-factory-in-russias-taganrog-at-least-27-injured/",
+     "zaman": "2026-12-10T13:45+00:00"
     },
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "South Korea’s parliament approves motion to impeach chief justice in historic first",
-     "link": "https://www.aa.com.tr/en/asia-pacific/south-korea-s-parliament-approves-motion-to-impeach-chief-justice-in-historic-first/4154272",
-     "zaman": "2026-12-10T10:15+00:00"
+     "kaynak": "The Kyiv Independent",
+     "baslik": "Ukraine strikes drone factory in Russia's Taganrog, at least 9 killed, 78 injured",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYmNBdEtiWkpfcHZVbzJWVlFlNVl0YmxpM1FlLXZidWI3Vm5xaWlOZEdmRkdzMW02UGEweUVBdXFvczV3TVdEWExKa0xfS2Zpdi0zSHlJZk1sNjUyM1kwWUhCd3JIYjI2ZFpaQ1N5TGVET21hakxWQmZoZW4xdGM4V3Zfa2dUYlE3NHlZRUVaQmZ1cFhQTUdlZmtpMGdGbmRUZFBZeGV3bWJsTl9mNGc?oc=5",
+     "zaman": "2026-12-10T17:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "The Toughest Job in Tech: Nvidia’s Compliance Chief",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-10T16:15+00:00",
+   "son": "2026-12-10T17:45+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "The Toughest Job in Tech: Nvidia’s Compliance Chief",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUhUVGFBQzZ5eTBFbTNFb1FqczlLTU1pbDN3S29KR1JSSE5BeEctTVJtdEh3dEJDMWxtYlZTT1Q0MXhPeFpTMUtzLVhvbzJncXhSbG1nd0t5S1R0RlVMTXMzMVVHNmhKaE9tWlg0VTVfN2dIc09sNWtnSXVyelhLT0FTSF8tVmNabEVDaklEOG9UYW9OMkNxSGhTUTJjNW1IRWhJQmtDRGM0Q1U?oc=5",
+     "zaman": "2026-12-10T16:15+00:00"
     },
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "South Korea parliament votes to impeach Supreme Court chief justice",
-     "link": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice?traffic_source=rss",
-     "zaman": "2026-12-10T12:45+00:00"
+     "kaynak": "Bloomberg",
+     "baslik": "The Toughest Job in Tech: Nvidia’s Compliance Chief",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUhUVGFBQzZ5eTBFbTNFb1FqczlLTU1pbDN3S29KR1JSSE5BeEctTVJtdEh3dEJDMWxtYlZTT1Q0MXhPeFpTMUtzLVhvbzJncXhSbG1nd0t5S1R0RlVMTXMzMVVHNmhKaE9tWlg0VTVfN2dIc09sNWtnSXVyelhLT0FTSF8tVmNabEVDaklEOG9UYW9OMkNxSGhTUTJjNW1IRWhJQmtDRGM0Q1U?oc=5",
+     "zaman": "2026-12-10T17:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "FBI Hack Exposed Data on Agents, Judges and White House Staff",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-10T16:30+00:00",
+   "son": "2026-12-10T17:45+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "FBI Hack Exposed Data on Agents, Judges and White House Staff",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa2o1cS11MFMtRkNBWGJtdWtwd0dMZUFXaEpzeHV0azVQTFJCMmE2dmV5TWlOUXg3amhMR25UdXFnYkg3Z3VVMFFPWFZpcGN6T18wWno1Q1NYY2RsT05pTDQ0M3loM0pBSEJuV0taWmFaaldvSXZib2lLb29JWDkySW5RVEw2ZnFzbDl3NTEwU2Rfekd5eVJEX3JRMzk1eXBKYVN1RFc1cEwxQjJTWU1wNg?oc=5",
+     "zaman": "2026-12-10T16:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "FBI Hack Exposed Data on Agents, Judges and White House Staff",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa2o1cS11MFMtRkNBWGJtdWtwd0dMZUFXaEpzeHV0azVQTFJCMmE2dmV5TWlOUXg3amhMR25UdXFnYkg3Z3VVMFFPWFZpcGN6T18wWno1Q1NYY2RsT05pTDQ0M3loM0pBSEJuV0taWmFaaldvSXZib2lLb29JWDkySW5RVEw2ZnFzbDl3NTEwU2Rfekd5eVJEX3JRMzk1eXBKYVN1RFc1cEwxQjJTWU1wNg?oc=5",
+     "zaman": "2026-12-10T17:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Nvidia’s China problem: A map through the indictments",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-10T17:45+00:00",
+   "son": "2026-12-10T17:45+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Nvidia’s China problem: A map through the indictments",
+     "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+     "zaman": "2026-12-10T17:45+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Nvidia’s China problem: A map through the indictments",
+     "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+     "zaman": "2026-12-10T17:45+00:00"
     }
    ]
   },
@@ -4462,34 +4557,6 @@
    ]
   },
   {
-   "baslik": "US lawmakers to grill Nvidia CEO in classified intelligence briefing",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "France 24",
-    "Reuters"
-   ],
-   "ilk": "2026-12-10T11:15+00:00",
-   "son": "2026-12-10T13:45+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "US lawmakers to grill Nvidia CEO in classified intelligence briefing",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5",
-     "zaman": "2026-12-10T11:15+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "US lawmakers to grill Nvidia CEO in classified intelligence briefing",
-     "link": "https://www.france24.com/en/video/20261210-us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing",
-     "zaman": "2026-12-10T13:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4817,30 +4884,170 @@
    ]
   },
   {
-   "baslik": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
+   "baslik": "US ends deportation protections for Lebanese nationals, citing eased conflict",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Reuters",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-10T17:01+00:00",
+   "son": "2026-12-11T00:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "US terminating deportation protections for Lebanese nationals",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSnJXU19XMGdFQkVNT2dDdldsS1A5U0VPWG1XR24wMEViVGVMWlVVdXJDaGRFYUpfYUl6S1lLSzZwYmxpNkZNVklMX0lSZDFwdld5cjA3ZXFrdnlaRURsV2dVZEc1YV9GaVZaeXBUZmw1MmdPY0I4VEEzS0FyNHZkQ3JSVWN0bk9pNC1PeWNLcnZXcWtIVmI4c05nY1FoLS0tSHlnYmw2TjVlT3M5c183RA?oc=5",
+     "zaman": "2026-12-10T17:01+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "US terminating deportation protections for Lebanese nationals",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUFI5dkROd1NkbW1mQ2FEaG50dlhkb2tyZ1dKWGdjbkN3cklhbFZSTlZ5OGFRRGM0bE4tYlpxX1RwdG80bksya1EzSjRleGNWWkd0OTdjMmdsWVZuVC1PWFk2ZlpSd0twWDFtOXRDbEZZOEYyZUNWUkVQX1FpS1RQMmlwOEwtNXhqY09JYWR2MlhmdWF1dUdnSG1Wam5rTnBhaGZSaW5vZXBpcDg?oc=5",
+     "zaman": "2026-12-10T18:01+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "US ends deportation protections for Lebanese nationals, citing eased conflict",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2MycTFaZUpJX1RYSWVCMzNPUk96b1hzUjVpaXBKVG1ONjdDMnpvb0J3eHRKYlN1eVFmTDFhSm1ycVZyRWhNTUMyaVZOd0JEN0MzRUhEVzJRWWlVaXdsM0ctMTF4SU84d0pRTm1XU19YVHRjU0FENDdhZlNaRVgtcUtKWElXSGVLNXNaeDVKZXNsNk1kZ1FrVkZfRlB0RVF0ejdBRW5laHFMNWfSAbABQVVfeXFMTUhoNnJuX0czU2xieGFSRm9BWnIxWHFXS0xwQjZ1ZWNzQkE1U0hmNldrVUU3VFhaVWZEblRCZEJtVGljMS1kNTlYVGQ0eDN6bXBuRFNTUmJXVkpYalFPdU03c0RFUHJBdWI2eTFDQTZ4a1hqTXFyaGxuZlRrWDlsckhRN3BKNUVpazNEVTF2UlZ0OUFKUjFKeUpGWEwyTGpMcmVIZFF4bjg2VnhaRUJ3UVM?oc=5",
+     "zaman": "2026-12-11T00:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump awarded honorary FBI agent title despite felony convictions",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-10T18:33+00:00",
+   "son": "2026-12-11T00:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "FBI names Trump an ‘honorary special agent’ despite his 34 felony convictions",
+     "link": "https://www.theguardian.com/us-news/2026/dec/10/trump-fbi-honorary-special-agent",
+     "zaman": "2026-12-10T18:33+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Trump awarded honorary FBI agent title despite felony convictions",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_trump-awarded-honorary-fbi-agent-title-101226?traffic_source=rss",
+     "zaman": "2026-12-11T00:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Author Salman Rushdie’s attacker gets 10 more years tacked onto prison time",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Reuters"
+   ],
+   "ilk": "2026-12-10T20:15+00:00",
+   "son": "2026-12-11T00:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Author Salman Rushdie’s attacker gets 10 more years tacked onto prison term",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdWxGQ0xjeF9WS3FhekF0eFBVaXVCYWVzeC1nQm9NUGZKX3BKc24tLWgwRkU1aG5vT2hIM1Y0bG5qQ09ha25uV3YzVXUxN3JzVUZCMmtycXgyNm9YY1g4M3BESWxZV1I2UkxGazBoYWhadkZhRTFTd196Xy1DUmtZUDRnTV9VR3hqcXZNRldyZGhEMkdfRmhSTVlWOTBNVjBmenc?oc=5",
+     "zaman": "2026-12-10T20:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Salman Rushdie attacker is sentenced to additional 10 years in prison",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbHJzR0hTbDlnXzhKX1g0SU1lbnktWDZhRl9LVmwyRnRVU0UwOU9KZ1NMcVRDZ1pJMlFHQktwVHZhLWtEQTE5MGhSNG5BU3VXUk83XzNtMEUwMFdHLTRabjdjZmNKOTZfYjNNdmUwa3pLSFBUXzVSQ2xsejRBZHNtR1QzeTlad1pkelNzcm5QYnJFSEwtMU5nY2FVSktyNktTdmlENWJvdmE?oc=5",
+     "zaman": "2026-12-10T22:01+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Author Salman Rushdie’s attacker gets 10 more years tacked onto prison time",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdWxGQ0xjeF9WS3FhekF0eFBVaXVCYWVzeC1nQm9NUGZKX3BKc24tLWgwRkU1aG5vT2hIM1Y0bG5qQ09ha25uV3YzVXUxN3JzVUZCMmtycXgyNm9YY1g4M3BESWxZV1I2UkxGazBoYWhadkZhRTFTd196Xy1DUmtZUDRnTV9VR3hqcXZNRldyZGhEMkdfRmhSTVlWOTBNVjBmenc?oc=5",
+     "zaman": "2026-12-11T00:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Gadi Eisenkot İsrail'in yeni başbakanı oldu",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC",
+    "BBC Türkçe"
+   ],
+   "ilk": "2026-12-10T20:30+00:00",
+   "son": "2026-12-11T00:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "BBC Türkçe",
+     "baslik": "Gadi Eisenkot İsrail'in yeni başbakanı oldu",
+     "link": "https://www.bbc.com/turkce/articles/cmqx51gy4n8no?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-10T20:30+00:00"
+    },
+    {
+     "kaynak": "BBC",
+     "baslik": "Gadi Eisenkot İsrail'in yeni başbakanı oldu",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwb3dyY25sd2ZsRXBGWEV4bkpzOHJCMGlfUXlCRUwyVFIzX2hURnJCUUd4c29nOGxBUkowQmRfb2ZQQnZpOTZqWUplLWdJU0w2RDZJNFFsTEhScUxHN0HSAWNBVV95cUxPc0xlR3RFX285MUN6U2dkTTBfc0dudlRYUEs0QTd6RC1GWWpJNEI0OTBrTlo5OXVmemVDQ3d1Q05ZTV9JZVpyWU92bVdsSmZRNVVORHExajRYQWhka3JrbGFCUHc?oc=5",
+     "zaman": "2026-12-11T00:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Cramer's lightning round: Buy Nextpower",
    "kaynak_sayisi": 2,
    "kaynaklar": [
     "CNBC Top",
     "CNBC World"
    ],
-   "ilk": "2026-12-10T09:30+00:00",
-   "son": "2026-12-10T09:30+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
+   "ilk": "2026-12-11T00:01+00:00",
+   "son": "2026-12-11T00:01+00:00",
+   "hikaye": [],
+   "puan": 5,
    "linkler": [
     {
      "kaynak": "CNBC Top",
-     "baslik": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
-     "link": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
-     "zaman": "2026-12-10T09:30+00:00"
+     "baslik": "Cramer's lightning round: Buy Nextpower",
+     "link": "https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html",
+     "zaman": "2026-12-11T00:01+00:00"
     },
     {
      "kaynak": "CNBC World",
-     "baslik": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
-     "link": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
-     "zaman": "2026-12-10T09:30+00:00"
+     "baslik": "Cramer's lightning round: Buy Nextpower",
+     "link": "https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html",
+     "zaman": "2026-12-11T00:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-11T00:01+00:00",
+   "son": "2026-12-11T00:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
+     "link": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
+     "zaman": "2026-12-11T00:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
+     "link": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
+     "zaman": "2026-12-11T00:01+00:00"
     }
    ]
   },
@@ -5077,38 +5284,6 @@
    ]
   },
   {
-   "baslik": "Fenerbahçe Tarfin 86-79 Anadolu Efes",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Eurohoops",
-    "Fenerbahce.org"
-   ],
-   "ilk": "2026-12-10T12:15+00:00",
-   "son": "2026-12-10T23:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Eurohoops",
-     "baslik": "Fenerbahçe Tarfin: Anadolu Efes Maçında 2 Eksik, 1 Sevindirici Haber",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVWRxVVlVY09ha3duMFhiTmhveDQ2TE16YkFSWmVNdHFKaW9jN0dUUFBqTVZYcUtacncyOUw3b3V3T2VsVkp2d1VpM3hOTFBxQ2hrMGlVXzdvckNEdktfTXFXeml2bkpCaVc0SU1OdkdiWFVMSEp2d09Ua3U0UDF5bmNKbzRId1JLQXhqSTE5ZTNDS3pxdVE0RGxYTGJZem02RmpMRkVMcEIzTGdxbnFGMWp1Z0FRSDd5c0E?oc=5",
-     "zaman": "2026-12-10T12:15+00:00"
-    },
-    {
-     "kaynak": "Eurohoops",
-     "baslik": "Anadolu Efes: Fenerbahçe Beko’ya Karşı 4 Eksik",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS0ZqZU1CTjRFMktaeTBrVTA2NHB5bl9iallCX0dDSVVkT2NhOFpQNW14Xy1lNktTbG1GaWFKMGoxX0kyWkpZX3NKdFM5dnRCeDFjU2pRdWl0ekZOSDZRT3NsZi10YW5NTXR0ZFM0R0hMb0NFdXlsLUFtNVJTRzNEdnJLZVJSaURYS0dIUGFBQWo3enJNLXlpMmJJY04?oc=5",
-     "zaman": "2026-12-10T13:01+00:00"
-    },
-    {
-     "kaynak": "Fenerbahce.org",
-     "baslik": "Fenerbahçe Tarfin 86-79 Anadolu Efes",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMzk0ZjV5ZDlnVmM4eTRVc3FEU3pldk9tMEczV3VubW1fV1FrNnVFQldXQUVTZklJNmItLTlIdnhfcTNVZFd0VWFFbEJ6OVlQTXpQbDZlV2dnajJJVXJYN2dOVDFJWFFoaVBWUEdYTnRCaFNGWndlUXFydDdTV1JpQzVUVzlZQzBJM3Nka0dnYWE3dmhlVnhDeXNXUUM?oc=5",
-     "zaman": "2026-12-10T23:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Trump congratulates incoming Israeli Prime Minister Eisenkot on formation of new government: Report",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5272,32 +5447,6 @@
      "kaynak": "Habertürk",
      "baslik": "Pınar Altuğ: Bizim evliliğimiz reklam değil!",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQzVCenBMb2Ztajl1cWcxLTZwR2U2VXBOTFI3N0QwY01NZDBPOHlROWpjZGtXalE1a2lWUTlSeXNtbDZTTU5wTWt3WFlENm5fX0NraDl4RkI2TS1Ud29heDlGcGJ5LUNoSnhNNmFfOVhrRkk3ejFUdGM2WDZwbDJVel9TdkhTNzJsWS1tNTBLZkFidE0?oc=5",
-     "zaman": "2026-12-10T22:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Salman Rushdie attacker is sentenced to additional 10 years in prison",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Reuters"
-   ],
-   "ilk": "2026-12-10T20:15+00:00",
-   "son": "2026-12-10T22:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Author Salman Rushdie’s attacker gets 10 more years tacked onto prison term",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdWxGQ0xjeF9WS3FhekF0eFBVaXVCYWVzeC1nQm9NUGZKX3BKc24tLWgwRkU1aG5vT2hIM1Y0bG5qQ09ha25uV3YzVXUxN3JzVUZCMmtycXgyNm9YY1g4M3BESWxZV1I2UkxGazBoYWhadkZhRTFTd196Xy1DUmtZUDRnTV9VR3hqcXZNRldyZGhEMkdfRmhSTVlWOTBNVjBmenc?oc=5",
-     "zaman": "2026-12-10T20:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Salman Rushdie attacker is sentenced to additional 10 years in prison",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbHJzR0hTbDlnXzhKX1g0SU1lbnktWDZhRl9LVmwyRnRVU0UwOU9KZ1NMcVRDZ1pJMlFHQktwVHZhLWtEQTE5MGhSNG5BU3VXUk83XzNtMEUwMFdHLTRabjdjZmNKOTZfYjNNdmUwa3pLSFBUXzVSQ2xsejRBZHNtR1QzeTlad1pkelNzcm5QYnJFSEwtMU5nY2FVSktyNktTdmlENWJvdmE?oc=5",
      "zaman": "2026-12-10T22:01+00:00"
     }
    ]
@@ -6359,142 +6508,6 @@
      "baslik": "Venezuela’s $238 Billion Debt Pile Looms Over Wild Bond Rally",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTHlJNi1QcjNWVjIwMmptWmIxdFhVTVVFRzFUdEN1WVlKZzR4cFRIa1VlM1E3Q015SnNoR0h4c2FoWklVNmFQLW5iaDNYb1JCeEZ3VFI1NVZ5ZjE2Q1ZkUUg1NFRCcmJsd0xKUFJTZmlJVmh2czFSVm9iaWtrOTg3N3JyRUVleE5uSms2WmtORjM4RFZHb1ZJbndMeFU2UENHYmxpODhGWW9kNDJ0NDZnQg?oc=5",
      "zaman": "2026-12-10T18:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Warsh Pitches Fed’s Interest-Rate Move as a Hike for Main Street",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-10T12:15+00:00",
-   "son": "2026-12-10T18:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Warsh Pitches Fed’s Interest-Rate Move as a Hike for Main Street",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRGQyZTNSam5jaXlhVGV1TElMbWE4VXFMUll4WTJYNFF4c0g4QlFDNDVkOGNmZTEzSlkwWnFaME1oWHVTMG51c1RiRTNTRnlFd25KcjhSaEVnM1B3YTZIWUZ2ZDliSWNEeEpacEJ2YkRQMDA1dGc5V09iTzh2NXM1NHpfM0Q0ZTdya0ViOUtCZjRzdTdMMWxPSE9RTnlUczFnVG5wTVRMQzRMS0MyVEFfQkZDbTNQUkZmdWc?oc=5",
-     "zaman": "2026-12-10T12:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Warsh Pitches Fed’s Interest-Rate Move as a Hike for Main Street",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRGQyZTNSam5jaXlhVGV1TElMbWE4VXFMUll4WTJYNFF4c0g4QlFDNDVkOGNmZTEzSlkwWnFaME1oWHVTMG51c1RiRTNTRnlFd25KcjhSaEVnM1B3YTZIWUZ2ZDliSWNEeEpacEJ2YkRQMDA1dGc5V09iTzh2NXM1NHpfM0Q0ZTdya0ViOUtCZjRzdTdMMWxPSE9RTnlUczFnVG5wTVRMQzRMS0MyVEFfQkZDbTNQUkZmdWc?oc=5",
-     "zaman": "2026-12-10T18:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Battery Swapping Is Helping China’s Big Rigs Go Electric",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-10T12:15+00:00",
-   "son": "2026-12-10T18:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Battery Swapping Is Helping China’s Big Rigs Go Electric",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd0c4SWxoajVkbnV4TkpxWWJNbURXN1pLdm9FMGZyZHlwWUQwX1hvSkJjZ2g2Uk9kbnlmalFnaUdWS1E0V3dxekRMY1FnSFJFVkJHOW83eG1EWDZEOC0wMDVxekJfNjZJMUxNaXU2UmdqMDM0YWp4U2dXNVFfUFpvbkVzZ3ZseXEyWGtjMVRnRHFRWkhpVzNPZ1YwQTFyNmNFZEtoR3JHeWhEMzZsTW5Z?oc=5",
-     "zaman": "2026-12-10T12:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Battery Swapping Is Helping China’s Big Rigs Go Electric",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd0c4SWxoajVkbnV4TkpxWWJNbURXN1pLdm9FMGZyZHlwWUQwX1hvSkJjZ2g2Uk9kbnlmalFnaUdWS1E0V3dxekRMY1FnSFJFVkJHOW83eG1EWDZEOC0wMDVxekJfNjZJMUxNaXU2UmdqMDM0YWp4U2dXNVFfUFpvbkVzZ3ZseXEyWGtjMVRnRHFRWkhpVzNPZ1YwQTFyNmNFZEtoR3JHeWhEMzZsTW5Z?oc=5",
-     "zaman": "2026-12-10T18:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Senate to Vote on House Shutdown Stopgap, GOP Leader Thune Says",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-10T15:45+00:00",
-   "son": "2026-12-10T18:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Senate to Vote on House Shutdown Stopgap, GOP Leader Thune Says",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTU9Uem10NHFPZ3NPaXI3UzhBQWJTSnpuTi0xZTBFY3RiZkE3bjRuay1WQzk5dU9haDR5QlA5VWZUUmh5Rnh3V196ZTludWZycTE5bzc4SlpCT3pUcUV3SzNVOF91YnVHSkNtRGVmem11UHNObGlVeTJyRm95M0lHR1JycWZzWFY0OFdxSEdzc2FSUUc4bExTQWJKclV5VGszRlVlWU1xbUptb3d5anhrT2wtNA?oc=5",
-     "zaman": "2026-12-10T15:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Senate to Vote on House Shutdown Stopgap, GOP Leader Thune Says",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTU9Uem10NHFPZ3NPaXI3UzhBQWJTSnpuTi0xZTBFY3RiZkE3bjRuay1WQzk5dU9haDR5QlA5VWZUUmh5Rnh3V196ZTludWZycTE5bzc4SlpCT3pUcUV3SzNVOF91YnVHSkNtRGVmem11UHNObGlVeTJyRm95M0lHR1JycWZzWFY0OFdxSEdzc2FSUUc4bExTQWJKclV5VGszRlVlWU1xbUptb3d5anhrT2wtNA?oc=5",
-     "zaman": "2026-12-10T18:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Bloomberg Talks: RJ Scaringe",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-10T16:15+00:00",
-   "son": "2026-12-10T18:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Bloomberg Talks: Gary Cohn",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS0hxNFVMVUxsREgyUU95c01aSV8ySzFkRkFGODg1T21ldFR3WFUyeXB2Q2k3R1doNF9zZjlOX0N6T2tQLWhYaHY0WDloeWtfME5hODdJb0lBS1pmbXFTQTlBTFRXMUhXbWEwNmtEbldVdUpCR05pLUppUHZaZEZ3aE9DTy1uQXRV?oc=5",
-     "zaman": "2026-12-10T16:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Bloomberg Talks: Gary Cohn",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS0hxNFVMVUxsREgyUU95c01aSV8ySzFkRkFGODg1T21ldFR3WFUyeXB2Q2k3R1doNF9zZjlOX0N6T2tQLWhYaHY0WDloeWtfME5hODdJb0lBS1pmbXFTQTlBTFRXMUhXbWEwNmtEbldVdUpCR05pLUppUHZaZEZ3aE9DTy1uQXRV?oc=5",
-     "zaman": "2026-12-10T17:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Bloomberg Talks: RJ Scaringe",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3NGZTNjd3RlTGEyWlp3aHFOZEc5TTJoMk9IT1NFNlZjbXNXVjFCN2t6ME1MdVR6NWkzbVNjWE5LNU9IVUF2bzM4OEZtelpuN1NtRktnMjZ6UllCZkdVWTdUZzJqNjU2Y2ZEWjdkWko2dWZvZjRiSnJXbmJkUl83T2h3SGlzRHFtckY4?oc=5",
-     "zaman": "2026-12-10T18:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Bloomberg Talks: Kevin Hasset",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-10T16:45+00:00",
-   "son": "2026-12-10T18:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Bloomberg Talks: Kevin Hasset",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcEFjeUN4cUhWUXpBU2xzVy1SUHlZRmZPLUs4czFlRzl0Y2NFOXZoWVR3UmFkQ1JDaVdycGVsTTN0cHEwRlZuVjViMTVhc3cwQ081bXgyWno5MVJjMTdYajk4aGk3UEEyeE1fZTRMM0ZhRWJidW9wR3ZXempzLWY2Y2pGWjBKaDZmVTJPRQ?oc=5",
-     "zaman": "2026-12-10T16:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Bloomberg Talks: Kevin Hasset",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcEFjeUN4cUhWUXpBU2xzVy1SUHlZRmZPLUs4czFlRzl0Y2NFOXZoWVR3UmFkQ1JDaVdycGVsTTN0cHEwRlZuVjViMTVhc3cwQ081bXgyWno5MVJjMTdYajk4aGk3UEEyeE1fZTRMM0ZhRWJidW9wR3ZXempzLWY2Y2pGWjBKaDZmVTJPRQ?oc=5",
-     "zaman": "2026-12-10T18:15+00:00"
     }
    ]
   }
