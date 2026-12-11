@@ -1,15 +1,61 @@
 {
- "guncelleme": "2026-12-11T14:01+00:00",
+ "guncelleme": "2026-12-11T14:15+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2270,
+ "kume_sayisi": 2273,
  "hatali_akislar": {
-  "Middle East Eye": "HTTP Error 429: Too Many Requests",
-  "Google News: AP": "HTTP Error 429: Too Many Requests",
-  "Google News TR": "HTTP Error 429: Too Many Requests",
-  "GDELT": "<urlopen error timed out>"
+  "France 24": "HTTP Error 403: Forbidden",
+  "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 277,
+ "iki_kaynakli": 274,
  "kumeler": [
+  {
+   "baslik": "Four killed in suspected car bombing in central Kyiv",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Anadolu (EN)",
+    "Euronews",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-11T11:30+00:00",
+   "son": "2026-12-11T14:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "4 killed, 1 injured in car explosion in Kyiv",
+     "link": "https://www.aa.com.tr/en/europe/4-killed-1-injured-in-car-explosion-in-kyiv/4155673",
+     "zaman": "2026-12-11T11:30+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Four killed and one injured in suspected car bombing in central Kyiv",
+     "link": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+     "zaman": "2026-12-11T12:40+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Ukraine: Four killed in car explosion in central Kyiv",
+     "link": "https://www.euronews.com/video/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv",
+     "zaman": "2026-12-11T13:15+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "4 killed, 1 injured in Kyiv car explosion labeled by Ukraine as 'terrorist act'",
+     "link": "https://www.aa.com.tr/en/europe/4-killed-1-injured-in-kyiv-car-explosion-labeled-by-ukraine-as-terrorist-act/4155673",
+     "zaman": "2026-12-11T14:01+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Four killed in suspected car bombing in central Kyiv",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss",
+     "zaman": "2026-12-11T14:15+00:00"
+    }
+   ]
+  },
   {
    "baslik": "Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
    "kaynak_sayisi": 4,
@@ -312,47 +358,6 @@
    ]
   },
   {
-   "baslik": "4 killed, 1 injured in Kyiv car explosion labeled by Ukraine as 'terrorist act'",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Euronews",
-    "Guardian World"
-   ],
-   "ilk": "2026-12-11T11:30+00:00",
-   "son": "2026-12-11T14:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "4 killed, 1 injured in car explosion in Kyiv",
-     "link": "https://www.aa.com.tr/en/europe/4-killed-1-injured-in-car-explosion-in-kyiv/4155673",
-     "zaman": "2026-12-11T11:30+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Four killed and one injured in suspected car bombing in central Kyiv",
-     "link": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
-     "zaman": "2026-12-11T12:40+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Ukraine: Four killed in car explosion in central Kyiv",
-     "link": "https://www.euronews.com/video/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv",
-     "zaman": "2026-12-11T13:15+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "4 killed, 1 injured in Kyiv car explosion labeled by Ukraine as 'terrorist act'",
-     "link": "https://www.aa.com.tr/en/europe/4-killed-1-injured-in-kyiv-car-explosion-labeled-by-ukraine-as-terrorist-act/4155673",
-     "zaman": "2026-12-11T14:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "General, officers killed in Kyiv car bombing attack, source says (Graphic Content)",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -580,21 +585,15 @@
    "kaynaklar": [
     "Al Jazeera",
     "Anadolu (EN)",
-    "DW"
+    "The Times of Israel"
    ],
-   "ilk": "2026-12-10T21:01+00:00",
+   "ilk": "2026-12-10T22:15+00:00",
    "son": "2026-12-11T11:15+00:00",
    "hikaye": [
     "rusya-ukrayna"
    ],
    "puan": 8.5,
    "linkler": [
-    {
-     "kaynak": "DW",
-     "baslik": "Gadi Eisenkot: A former IDF general and Israel's new prime minister",
-     "link": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-10T21:01+00:00"
-    },
     {
      "kaynak": "Al Jazeera",
      "baslik": "Gadi Eisenkot sworn in as Israel’s next prime minister",
@@ -606,6 +605,18 @@
      "baslik": "Canada congratulates Gadi Eisenkot on becoming Israel's new prime minister",
      "link": "https://www.aa.com.tr/en/americas/canada-congratulates-gadi-eisenkot-on-becoming-israels-new-prime-minister/4155226",
      "zaman": "2026-12-10T23:30+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Gadi Eisenkot sworn in as Israel’s 15th prime minister, ending Netanyahu era",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb25UdWdROVJDSEd1TWtYNmJ6NU1zNW5DUi14VTdkeGs1Vm9mLVRDTU8zb3RqM1dVQlJuLWtjYkJsak04WlVYMk13S3JaanIwMy02a1dpcTJZMnZTR0l6Mll2UUtGdkpEVlQzMkV1cHR2VERMZ2dOV3hZQTVlVXNjaGI1VDgwWWN1emQyajlHZExiQlJvVGExb2ZIMlh5dnNqRERmRkFPZHDSAa4BQVVfeXFMTUdyZ2ZLUEl5VEtCOHI1NXVGVzZodjJHZzE3c2VUYUUtaHR1aDhvd2dPM2szWXBQc1RGTEdWRkdxODhUVTRNaDkycUxyNmF1TmdNYlVDTFJmMXpkSW03ajdGZWVhZ2tRRTdCcW1WMWdhT0pNX1VjeUpJM3FQUV9nelhvbDhZS1pxSUJTaTNnekh1QWEtR2xMcVJmZXF3UXpvallrSk1oR1F6QlFndzRR?oc=5",
+     "zaman": "2026-12-11T00:15+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Gadi Eisenkot sworn in as Israel’s 15th prime minister, ousting Netanyahu",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb25UdWdROVJDSEd1TWtYNmJ6NU1zNW5DUi14VTdkeGs1Vm9mLVRDTU8zb3RqM1dVQlJuLWtjYkJsak04WlVYMk13S3JaanIwMy02a1dpcTJZMnZTR0l6Mll2UUtGdkpEVlQzMkV1cHR2VERMZ2dOV3hZQTVlVXNjaGI1VDgwWWN1emQyajlHZExiQlJvVGExb2ZIMlh5dnNqRERmRkFPZHDSAa4BQVVfeXFMTUdyZ2ZLUEl5VEtCOHI1NXVGVzZodjJHZzE3c2VUYUUtaHR1aDhvd2dPM2szWXBQc1RGTEdWRkdxODhUVTRNaDkycUxyNmF1TmdNYlVDTFJmMXpkSW03ajdGZWVhZ2tRRTdCcW1WMWdhT0pNX1VjeUpJM3FQUV9nelhvbDhZS1pxSUJTaTNnekh1QWEtR2xMcVJmZXF3UXpvallrSk1oR1F6QlFndzRR?oc=5",
+     "zaman": "2026-12-11T01:45+00:00"
     },
     {
      "kaynak": "Anadolu (EN)",
@@ -722,116 +733,6 @@
      "baslik": "Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON3dKMlk4WUVlQTFVYnNiM3p6c0R4TzlmektaYnRfX0pRUHpicjAtclNwRnRFeHNYNjNpZlpobEhadkN3Nkh6dW03WkliRnJNeXpkN0Utc0Z5cEloWFNRV2RSSHpjeHFGemF5cEZMSWZjVEhUYmJDNUJqeGV5LVpSUmZTVTNpSzZYVlFZcldfSlU1NDhwcFBnRkJ4M3czU2PSAaQBQVVfeXFMTy0zS1pBSjVROXFIZm03WjdGRk4xLWp5aDcwcExacDNlc2s0S0w0MExPWVlhWmFhSGd3T0RGaW5kck94cnNocFlsYk1FbzRKeUQ0UjNaQjc4SkgxNndYdTRDZ2RCbERieVA2NlFjbjNlNERqcVBSdi13YUhPTm9XTUtkQ1B3MTdwRURXUU40bFE4c2xyS3FXU1Y2T0lIa1FkRlRYeTg?oc=5",
      "zaman": "2026-12-11T06:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Gadi Eisenkot sworn in as Israel’s 15th prime minister, ousting Netanyahu",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Euronews",
-    "France 24",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-10T20:45+00:00",
-   "son": "2026-12-11T01:45+00:00",
-   "hikaye": [],
-   "puan": 8,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Who is Israel’s new prime minister, Gadi Eisenkot?",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
-     "zaman": "2026-12-10T20:45+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
-     "link": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
-     "zaman": "2026-12-10T20:45+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Eisenkot becomes Israel’s 15th prime minister, Netanyahu ousted",
-     "link": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
-     "zaman": "2026-12-10T20:45+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Gadi Eisenkot voted in as Israel’s 15th prime minister, ousting Benjamin Netanyahu",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZG5BSWUxVlRMSTBzVnFxRG1laE1aRFNCMFBpanpDQTU4eV8xY2N5VjdMZmE4SThrVFRBdG96QlhxWTkwR0RRQUx0R0JVXzVaMFBWbi1HcEt6OEhiWE90VU95T0ZZRWIzcWZ1SDZPTTJwNVQ4aEc0MkRtUUpFRHJHaEpOR1NmZUhaTFJUUjFlZEdxLUFuOC1HZTEwU1V2dU9rNVF4NTJTT2NudVdJNHhFcHhmUmhXZVhRdjRnOTFVT21NZHpa?oc=5",
-     "zaman": "2026-12-10T20:45+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "Israel parliament approves Eisenkot as prime minister, ousting Netanyahu",
-     "link": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu",
-     "zaman": "2026-12-10T21:01+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Gadi Eisenkot sworn in as Israel’s 15th prime minister, ending Netanyahu era",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb25UdWdROVJDSEd1TWtYNmJ6NU1zNW5DUi14VTdkeGs1Vm9mLVRDTU8zb3RqM1dVQlJuLWtjYkJsak04WlVYMk13S3JaanIwMy02a1dpcTJZMnZTR0l6Mll2UUtGdkpEVlQzMkV1cHR2VERMZ2dOV3hZQTVlVXNjaGI1VDgwWWN1emQyajlHZExiQlJvVGExb2ZIMlh5dnNqRERmRkFPZHDSAa4BQVVfeXFMTUdyZ2ZLUEl5VEtCOHI1NXVGVzZodjJHZzE3c2VUYUUtaHR1aDhvd2dPM2szWXBQc1RGTEdWRkdxODhUVTRNaDkycUxyNmF1TmdNYlVDTFJmMXpkSW03ajdGZWVhZ2tRRTdCcW1WMWdhT0pNX1VjeUpJM3FQUV9nelhvbDhZS1pxSUJTaTNnekh1QWEtR2xMcVJmZXF3UXpvallrSk1oR1F6QlFndzRR?oc=5",
-     "zaman": "2026-12-11T00:15+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Gadi Eisenkot sworn in as Israel’s 15th prime minister, ousting Netanyahu",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb25UdWdROVJDSEd1TWtYNmJ6NU1zNW5DUi14VTdkeGs1Vm9mLVRDTU8zb3RqM1dVQlJuLWtjYkJsak04WlVYMk13S3JaanIwMy02a1dpcTJZMnZTR0l6Mll2UUtGdkpEVlQzMkV1cHR2VERMZ2dOV3hZQTVlVXNjaGI1VDgwWWN1emQyajlHZExiQlJvVGExb2ZIMlh5dnNqRERmRkFPZHDSAa4BQVVfeXFMTUdyZ2ZLUEl5VEtCOHI1NXVGVzZodjJHZzE3c2VUYUUtaHR1aDhvd2dPM2szWXBQc1RGTEdWRkdxODhUVTRNaDkycUxyNmF1TmdNYlVDTFJmMXpkSW03ajdGZWVhZ2tRRTdCcW1WMWdhT0pNX1VjeUpJM3FQUV9nelhvbDhZS1pxSUJTaTNnekh1QWEtR2xMcVJmZXF3UXpvallrSk1oR1F6QlFndzRR?oc=5",
-     "zaman": "2026-12-11T01:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Eisenkot wins vote to become Israel’s new prime minister, and other Mideast news",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "AP News",
-    "Al Jazeera",
-    "Bloomberg",
-    "The New York Times"
-   ],
-   "ilk": "2026-12-10T21:15+00:00",
-   "son": "2026-12-10T22:01+00:00",
-   "hikaye": [],
-   "puan": 8,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Gadi Eisenkot wins vote to become new prime minister of Israel",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
-     "zaman": "2026-12-10T21:15+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "The Latest: Gadi Eisenkot unseats Netanyahu to become Israel’s prime minister",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1FMVXdUeVpteFBZYlFSc3hnbUlfU2JVdXVoc3VQZEM0cFA2eE55Sjl1dWozXzJQd0RuaGZyengyR0R6b3kybzUtQTIteEQ3LXd2UTEwX1FWSVJJMjhZb3NYTXp6VmVBM255c2k5RWx0ZTNOckxWMXE1VzNFVUNkeGh5VHlBWlZlOElXSkFiUFRqTlBVSkF4cER2TWFyaXpOYkVETW1Qcm10aGhRdFE?oc=5",
-     "zaman": "2026-12-10T21:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Watch Israel’s Eisenkot Unseats Netanyahu After Hard-Fought Vote",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSktONGJPN0JGblZSOFMzWGNrVnBnbTRvcHhpNDZrRlNXdkhTYUZIQ3JLQWJhUmtlWXZpdXIwMVMtdTVBSGlkY2pNMVJzN096SjRyX0RxUzhDdDUtTlp3eld3TUNPU0pJXzNNY1JYSXZIMG1lT2g1MDRmTTJ3eXp1MmJ4T18yUXFvSHpub19YTU1aVW9ZazF6UHdMWVplM01IdFJOd3VNcVIwOTVt?oc=5",
-     "zaman": "2026-12-10T21:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Watch Israel’s Eisenkot Unseats Netanyahu",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMURxZ1lUYUdQVEJuUzFVSDZlVG52N2hHRm9XQXRneGJWNE8wUXZEcU1lMEdIUUU3eEJkaEVXbnRaeTZfa25kbTVGOWJRaU1GcTFfU3RVb1JXaVhPSVplWEl2THVDVTRiNXoxNkR2R25GN2lPSFhrQnM5N2JZWjB1dHU1bUNQaHgyV293bW0yMXdmeXND?oc=5",
-     "zaman": "2026-12-10T21:45+00:00"
-    },
-    {
-     "kaynak": "The New York Times",
-     "baslik": "Israel Live Updates: Eisenkot Replaces Netanyahu as Prime Minister in Landmark Vote",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96dTN2NFhTN1dIV1NPazlrdW50YjE5NDJCdmROOE0yaFlhYjA3VlVvclkyY0hNa0xpRy1ubkNWNUk5YlQ3b1M5X2JFb3dtTkF2Qld1Y2dyMVpnclQ5dUltbDhxbnpDUEZHR3oyQzhoVi1rQXZCNUNNRm0xMFo?oc=5",
-     "zaman": "2026-12-10T21:45+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Eisenkot wins vote to become Israel’s new prime minister, and other Mideast news",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcDR3am5CWldSMzF3ZnQ0Y1ZLNHNlNHZrYllFa29aRVlVeFU5ZXF4VldyWVA5UGJZMFBXSGN4Q1NEMXZsSElVNnRLeWtMY0VKU2lRSENNVzA2REViNkFLUUlIVVBaWHNzQUc5dExfRThZRVptRnc1SXZLOVRMdXEyc3lXa0hSN2Zzb1FIdGg5dlFrRnZxMV9ONEtkTFFOVnVxVWZv?oc=5",
-     "zaman": "2026-12-10T22:01+00:00"
     }
    ]
   },
@@ -1054,6 +955,105 @@
      "baslik": "Michigan auto industry under pressure from China, Southern states",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2MWFreEp2a0RoYW9OcTNHVU0ybVpOR2NidnhkTEdPalAwQmd0dkVlQVpuVEhtRVB4SGkzTDBUX25TR2ZiQlVZRzVFS0NDSmt4RTlWZGRZbmU0a2hxQnBobDdMWnBJNDR3MjF6NzJTY1dUaGpnNE5pNEJ0d9IBgAFBVV95cUxQbUxiNk41ZFlkaDhoTEdWZy1qR3ctNThaMjZicWRZUUZ4NGRvMXJHak5iNEppLUdjZGZ1Qk1XSzZYY2hYbjZFQlBwYUJwMzl1S3VjX0wxSU5FUHZqdDJLVUwtR0RWV1VURVVERU9rUkI2VkFDdXVyc0x3ZUF4aXpURg?oc=5",
      "zaman": "2026-12-10T22:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-11T01:15+00:00",
+   "son": "2026-12-11T14:15+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+     "link": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
+     "zaman": "2026-12-11T01:15+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjQ3hNd0E5cEFGckUtNzQyOGNiaWFtRjZIa3VYMDJicnZuZ3V4eWxPV29JZmtteHBUcVJpblg3cENaWDBqXzhfQWstLVVEOEh2OTE2Z183RlRFVVo5RjlqLTBXNWFtNnZkUmgwYtIBckFVX3lxTE9Fa0FmakdWVGg2THB1YlBHN0ZkeUpJeXlCVlN1Wk9Ra0QtYmNhNDk3UjZMTFhMa0tRaVMwNHJVQklOQ0RqOUE1R2ZfLThfdzZLQXdING40Q3g1T1BVQTRha2JqcjlXVzBnN2VJamExdVlKUQ?oc=5",
+     "zaman": "2026-12-11T01:30+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+     "link": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
+     "zaman": "2026-12-11T14:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Drones and elephants join India’s chaotic hunt for escaped wild tiger",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Al Jazeera",
+    "DW",
+    "Reuters"
+   ],
+   "ilk": "2026-12-11T06:01+00:00",
+   "son": "2026-12-11T14:15+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "India deploys drones, elephants and special forces in the hunt for an escaped tiger",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQURXdTRBdnNuWDNtdFFwUm9DY3pudzlCaHhMUFdBbVR1YjJHalc4WXlZTDBEalRUV0ZyX2NUdF96UkZScTV4V3A3bXQ3dDNKWjI2dkJJNHRYQVgtc1dPU1I5ODl2N0s0YkxlR0YzQ1pmUDV3ZXR6eFNZY0RnMUpObXh0M09ESWV2R3I1UUFBazZla2FRbUswMGRMZnUwbVVwcVB3WDlldDcxOXZBTGc3R3BZWS1VQlpJMlZZM2kxbzVyZw?oc=5",
+     "zaman": "2026-12-11T06:01+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "India searches for escaped tiger with drones, elephants and commandos",
+     "link": "https://www.dw.com/en/india-searches-for-escaped-tiger-with-drones-elephants-and-commandos/a-80196544?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-11T07:54+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Drones and elephants join India’s chaotic hunt for escaped wild tiger",
+     "link": "https://www.aljazeera.com/news/2026/12/11/drones-and-elephants-join-indias-chaotic-hunt-for-escaped-wild-tiger?traffic_source=rss",
+     "zaman": "2026-12-11T14:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Why is Canada launching its first foreign spy agency?",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Al Jazeera",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "ilk": "2026-12-11T06:45+00:00",
+   "son": "2026-12-11T14:15+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "The Guardian",
+     "baslik": "Canada launches first foreign spy agency ‘to determine own destiny’",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM3ZYZVNVdVdmb3VxWG1hNkN5aERTeGl6ZU4yMWw1VXBQaFR0R0RuX19TNG1hM192SE9VRndUME5VOFJGVF9PTlo0ekI3T2RIZUNCT1VYaDVNWU1PX2lpaEFQbnlkT2JUVGNDTkNwRUdvTHBtWGI3Tk4yU29WejR0R3VTdjY4RnhDYTZubm4tYw?oc=5",
+     "zaman": "2026-12-11T06:45+00:00"
+    },
+    {
+     "kaynak": "The New York Times",
+     "baslik": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVEFPZ3dSVl9mcjM5YWZLU2xsM19lWGZoRkJ5WHdTQjQ4VTc3YTdYZlpVeUlicFYtVmJzLUFyVmJ0dmwwdXo4M0RieF80Z3kzLU5hMGFfSWtYT2tGU2gtcENxd3dZdy01SUJacFFRN0VRQUt5Wi1KR3dYdWVELUJIUjhRQWtQNWhFRHZv?oc=5",
+     "zaman": "2026-12-11T13:45+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Why is Canada launching its first foreign spy agency?",
+     "link": "https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency?traffic_source=rss",
+     "zaman": "2026-12-11T14:15+00:00"
     }
    ]
   },
@@ -1354,39 +1354,6 @@
      "baslik": "Goodbye Punch, the monkey who stole the world's heart dies at Ichikawa zoo",
      "link": "https://www.euronews.com/2026/12/11/goodbye-punch-the-monkey-who-stole-the-worlds-heart-dies-at-ichikawa-zoo",
      "zaman": "2026-12-11T10:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet?",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Axios",
-    "Bloomberg"
-   ],
-   "ilk": "2026-12-10T21:45+00:00",
-   "son": "2026-12-11T09:30+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Eisenkot Unseats Netanyahu",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ONE54d3RPZXZuYkwybnFOcmkxblE5N2I2X2gxWTdzMW4wcVY5SzFhUUxlVW05czh2RUVTOHZNWU52dV9sZzl0ZlVmRjlRUnp0VTZkQ3ZDcUlRS0x1MGp2dW43b21OcVFaWHoxdkdrUmx5MVFDeU5kd05CVURfZW8?oc=5",
-     "zaman": "2026-12-10T21:45+00:00"
-    },
-    {
-     "kaynak": "Axios",
-     "baslik": "Eisenkot unseats Netanyahu to become Israeli prime minister",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cem0wdlFIbmFLWEtCNlNHemEzeGtNejRJaU5qanlvM0JCcVRNZm41RzFlcHN6YmtkcEhFeFVBOVR1eU9rVmtIV1kzWTNxWUxsWjhaUUZPZHhDRXlITy1sQXBpUGlSam1scmZqMEJiZU16N2hIaWYxZkc4MW8?oc=5",
-     "zaman": "2026-12-11T01:01+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet?",
-     "link": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss",
-     "zaman": "2026-12-11T09:30+00:00"
     }
    ]
   },
@@ -2916,34 +2883,6 @@
    ]
   },
   {
-   "baslik": "185,7 milyar dolarlık işlem hacmi! 17 yasa dışı bahis platformu için operasyon: 18 gözaltı",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Hürriyet",
-    "Sözcü Gazetesi"
-   ],
-   "ilk": "2026-12-11T07:45+00:00",
-   "son": "2026-12-11T08:01+00:00",
-   "hikaye": [
-    "turkiye-ekonomi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Sözcü Gazetesi",
-     "baslik": "8,1 milyar liralık yasa dışı bahis ağına operasyon! Çok sayıda gözaltı",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRmRFbGdjUUJwOE1ncm5KZVZpRlZoTEw1dnAxNVBFVzRXbHFzekxKSFJXNzFCQWFRS1UzSGVWMXRIWXUxT2YxTXlsUk5vM2ZicWQ1YnUzSE83V1c4RVRjcTY1cDFQb0Zab0drcXlkWkNrTnUyVnVadWpoS3RNZDZ1bERBc194ajZaOHBTQ19xUDE5ZU1fbkVUWXNIdy1lSGRfV0pWdHRB?oc=5",
-     "zaman": "2026-12-11T07:45+00:00"
-    },
-    {
-     "kaynak": "Hürriyet",
-     "baslik": "185,7 milyar dolarlık işlem hacmi! 17 yasa dışı bahis platformu için operasyon: 18 gözaltı",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNThpWGdGSUpDakNDVWk1SlJEUG9xeEI5bTRnb0c5RjZpYjBYV3M1SllyOUtvbmxWTEQ3d1dCLTZ0VXEzMU42aEE0cWljOW1nVkozYUJQajE1c2p3c0ZiWUZuYnJZcW9UaGpoaEU5cTdmTVBUeExTN19yS2o2NkVCRG80TEJQa243dHVzOGN3Z1pzZUREdzNQczVCOTA4TjNhWDBNMXVsUFJmOGEzX3RFNWY1dlJfQ2E1TFExbzA5UEoybHlHSzFYOTNwTkE?oc=5",
-     "zaman": "2026-12-11T08:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3148,6 +3087,73 @@
    ]
   },
   {
+   "baslik": "Eisenkot wins vote to become Israel’s new prime minister, and other Mideast news",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "AP News",
+    "Al Jazeera",
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-10T21:15+00:00",
+   "son": "2026-12-10T22:01+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Gadi Eisenkot wins vote to become new prime minister of Israel",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+     "zaman": "2026-12-10T21:15+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "The Latest: Gadi Eisenkot unseats Netanyahu to become Israel’s prime minister",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1FMVXdUeVpteFBZYlFSc3hnbUlfU2JVdXVoc3VQZEM0cFA2eE55Sjl1dWozXzJQd0RuaGZyengyR0R6b3kybzUtQTIteEQ3LXd2UTEwX1FWSVJJMjhZb3NYTXp6VmVBM255c2k5RWx0ZTNOckxWMXE1VzNFVUNkeGh5VHlBWlZlOElXSkFiUFRqTlBVSkF4cER2TWFyaXpOYkVETW1Qcm10aGhRdFE?oc=5",
+     "zaman": "2026-12-10T21:15+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "European leaders welcome Gadi Eisenkot as Israel’s new prime minister",
+     "link": "https://www.aa.com.tr/en/europe/european-leaders-welcome-gadi-eisenkot-as-israel-s-new-prime-minister/4155163",
+     "zaman": "2026-12-10T21:45+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Eisenkot wins vote to become Israel’s new prime minister, and other Mideast news",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcDR3am5CWldSMzF3ZnQ0Y1ZLNHNlNHZrYllFa29aRVlVeFU5ZXF4VldyWVA5UGJZMFBXSGN4Q1NEMXZsSElVNnRLeWtMY0VKU2lRSENNVzA2REViNkFLUUlIVVBaWHNzQUc5dExfRThZRVptRnc1SXZLOVRMdXEyc3lXa0hSN2Zzb1FIdGg5dlFrRnZxMV9ONEtkTFFOVnVxVWZv?oc=5",
+     "zaman": "2026-12-10T22:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "185,7 milyar dolarlık işlem hacmi! 17 yasa dışı bahis platformu için operasyon: 18 gözaltı",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Hürriyet",
+    "Sözcü Gazetesi"
+   ],
+   "ilk": "2026-12-11T07:45+00:00",
+   "son": "2026-12-11T08:01+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Sözcü Gazetesi",
+     "baslik": "8,1 milyar liralık yasa dışı bahis ağına operasyon! Çok sayıda gözaltı",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRmRFbGdjUUJwOE1ncm5KZVZpRlZoTEw1dnAxNVBFVzRXbHFzekxKSFJXNzFCQWFRS1UzSGVWMXRIWXUxT2YxTXlsUk5vM2ZicWQ1YnUzSE83V1c4RVRjcTY1cDFQb0Zab0drcXlkWkNrTnUyVnVadWpoS3RNZDZ1bERBc194ajZaOHBTQ19xUDE5ZU1fbkVUWXNIdy1lSGRfV0pWdHRB?oc=5",
+     "zaman": "2026-12-11T07:45+00:00"
+    },
+    {
+     "kaynak": "Hürriyet",
+     "baslik": "185,7 milyar dolarlık işlem hacmi! 17 yasa dışı bahis platformu için operasyon: 18 gözaltı",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNThpWGdGSUpDakNDVWk1SlJEUG9xeEI5bTRnb0c5RjZpYjBYV3M1SllyOUtvbmxWTEQ3d1dCLTZ0VXEzMU42aEE0cWljOW1nVkozYUJQajE1c2p3c0ZiWUZuYnJZcW9UaGpoaEU5cTdmTVBUeExTN19yS2o2NkVCRG80TEJQa243dHVzOGN3Z1pzZUREdzNQczVCOTA4TjNhWDBNMXVsUFJmOGEzX3RFNWY1dlJfQ2E1TFExbzA5UEoybHlHSzFYOTNwTkE?oc=5",
+     "zaman": "2026-12-11T08:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Trump: Irak, Türkiye'nin S-400 hava savunma sistemini satın almayı değerlendiriyor",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3243,9 +3249,9 @@
    "kaynak_sayisi": 2,
    "kaynaklar": [
     "CNN Türk",
-    "Sabah"
+    "Habertürk"
    ],
-   "ilk": "2026-12-10T21:01+00:00",
+   "ilk": "2026-12-10T21:15+00:00",
    "son": "2026-12-11T06:45+00:00",
    "hikaye": [
     "turkiye-abd-savunma"
@@ -3253,10 +3259,10 @@
    "puan": 5.5,
    "linkler": [
     {
-     "kaynak": "Sabah",
-     "baslik": "Başkan Erdoğan'dan Bekir Bozdağ'ın ailesine taziye ziyareti",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONU41YVpYdl8wRndXeTFkSF9UTE9zeWFYbnMwX1c1N3o4RGpmQnRuRERCNU1Jd01iRU5TTTQ2N0lfbWd5S2dXd3Zld1pweS1jSjE1RWZoXzU2Y3U0dXZOR0g1VzZwRGIwMnItZTRWYW51WVBTeEFWaUY1TVJfZ29XcXNNUFBFcndPYUZmcjBodlNyUlk1SWljY2ZHQnhBdU5RLWfSAaQBQVVfeXFMUEhVMEFqYUo5UkxFc09NaTdGMGZJa0lFcm9lM0ZoVXBCQ2hwaGtSbjFocGI1LVp1RTNJMUJBWVY4ZmVvUVVoZ25DYWxoTXBDTWFwTHZlUnlJWTJUVHlUeWNlc0ZXSUpFZC1pb25oc3NPU09BT1M0cFJrakVUUHA0RDctUXZMTWlrR2tQZXZlX0F2eFRfVXJ4dVppd2d2dDVBWF9saUc?oc=5",
-     "zaman": "2026-12-10T21:01+00:00"
+     "kaynak": "Habertürk",
+     "baslik": "Cumhurbaşkanı Erdoğan, Ankara'da Bekir Bozdağ'ın ailesine taziye ziyaretinde bulundu",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVW5keWJkbTdBcEt5Q0hWZm9GYnhKRlhYaFBOLXpkQkpqQWhZaXZqZ0NLNVNNQUNiVl9jeFUtazJjQXlSWkFhVndXZUVUNGExU2tSaUNQdUozX3c5NnZWYjNSRkdFbGRtSnpjMHAtN3VEQ0dfLURyMDVHYVQ2N2x4NFNFeHBlRGlzUHJzcWZINEl6N1Q2cFhsaHo3anFXb2xQd3NBVEpsNFpKdnhSd0JIU1pIRTlpNWhPNHdhajI4eFd4UQ?oc=5",
+     "zaman": "2026-12-10T21:15+00:00"
     },
     {
      "kaynak": "CNN Türk",
@@ -3291,34 +3297,6 @@
      "baslik": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
      "link": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
      "zaman": "2026-12-11T06:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC Business",
-    "BBC World"
-   ],
-   "ilk": "2026-12-10T20:45+00:00",
-   "son": "2026-12-11T06:30+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "BBC Business",
-     "baslik": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-     "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-10T20:45+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-     "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-11T06:30+00:00"
     }
    ]
   },
@@ -4210,7 +4188,7 @@
     "CNBC Top",
     "CNBC World"
    ],
-   "ilk": "2026-12-10T20:45+00:00",
+   "ilk": "2026-12-10T21:45+00:00",
    "son": "2026-12-10T21:45+00:00",
    "hikaye": [
     "abd-cin-teknoloji"
@@ -4219,18 +4197,6 @@
    "linkler": [
     {
      "kaynak": "CNBC Top",
-     "baslik": "Defense act containing chip export controls fails to advance in House vote",
-     "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-     "zaman": "2026-12-10T20:45+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Defense act containing chip export controls fails to advance in House vote",
-     "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-     "zaman": "2026-12-10T20:45+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
      "baslik": "Chip export control bills in peril as House fails to advance defense authorization measure",
      "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
      "zaman": "2026-12-10T21:45+00:00"
@@ -4240,34 +4206,6 @@
      "baslik": "Chip export control bills in peril as House fails to advance defense authorization measure",
      "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
      "zaman": "2026-12-10T21:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ukraine National Bank governor resigns, citing strained relationship with Zelensky",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-10T20:45+00:00",
-   "son": "2026-12-10T21:30+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Ukraine’s Central Bank governor resigns",
-     "link": "https://www.aa.com.tr/en/eurasia/ukraine-s-central-bank-governor-resigns/4155121",
-     "zaman": "2026-12-10T20:45+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Ukraine National Bank governor resigns, citing strained relationship with Zelensky",
-     "link": "https://kyivindependent.com/ukraine-national-bank-governor-resigns-citing-strained-relationship-with-zelensky/",
-     "zaman": "2026-12-10T21:30+00:00"
     }
    ]
   },
@@ -4300,6 +4238,146 @@
    ]
   },
   {
+   "baslik": "ChatGPT felç geçiren 60 yaşındaki adamın hayatını kurtardı",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Son Dakika",
+    "TRT Haber"
+   ],
+   "ilk": "2026-12-11T04:15+00:00",
+   "son": "2026-12-11T14:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Son Dakika",
+     "baslik": "ChatGPT bilgisayarına yardım isteyen adamın hayatını kurtardı",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmF3Z3JHRzVsME9BWGdrU19TR2JMWGNkTmVkZGpuREp3eUhlNmV4REsyWEdFZ2FGeEt2VUZXQkNFRlQ1OFNCdWNtZkxhdmdsZkJxNDh0VTFyU2V3eVZWTDgxTWRQY2pSQ0xwT3pQaDlSdnNnbndFc245V0QyZmV6X0FOUzhOUDJVVU8ybk1ERW9odGtTRElzblRzd9IBmAFBVV95cUxPdzZKcjFZaWdLMWFBOUNWZFMzbVQ3QW51RE9iNU9Jbnp3ZGg0TXVGVlFROXhWSGZOeWNHclAyNTdFWVJBMlRiam9tOUYtZXliUVd2b21OVWY3WnRDbk13TzEySnh4ZDVxbFBPOFh0d1pxTUtSa0pvSHBjSjdtZnh0U0g1MHc5M1JGdGcxTlBDX2FIRllkYVVNYw?oc=5",
+     "zaman": "2026-12-11T04:15+00:00"
+    },
+    {
+     "kaynak": "TRT Haber",
+     "baslik": "ChatGPT felç geçiren 60 yaşındaki adamın hayatını kurtardı",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZmdPNzhfdGZHTHZscHZ4aUd1MnlQQXFMcDlBSEtraWp4ZUprY1luYmFqRUtrZmM1QW9UV3Z3eVljUWtVeWlWS1dsOGI3aWppS183UWFTMzR6T3hwTmVlN2ROSU1EYm52VDRtWExnVlN2WmNuLVFYVlZvVVdWcGx2bXRhTlJaSVV2RVZlVmh0SmRiOGdoY2x0RF80YnBqNXl4SkxFZkZhV2k1Nms?oc=5",
+     "zaman": "2026-12-11T14:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Stock Movers: RH, Magnum, Huntington",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-11T09:45+00:00",
+   "son": "2026-12-11T14:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Stock Movers: Nokia, ITV, Magnum",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMXhsMm5DMV9LT05kX29uWFhNSWZPeDUzdnJuMDNnWlVtZ3FsSzNMbWZrVzJFVXFkRE5IY3lYdW5JbG9yY3R0RjB4T0JhMElEZEVUcnFMQTdoc0RLUVZNeVlYcU9RMGkzNEp6bFNCQktIalJVV3FIeDc5ZTJMTFpTeXdqNjJEQll4d2k4UlBB?oc=5",
+     "zaman": "2026-12-11T09:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Stock Movers: Nokia, Stellantis, Magnum",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVllodFFOYy1VQzVVY2U5ZElmN0RQdHg2a0JCdC1GcDY3N1JBc0ZSR0ZZUDR1aUxYUDlUOXVrbVg0WXczNVpjM3lhTHlhMW03enRGVi14SzdJY0tYZjZkdXlWU3p4V1ItUGlsMnVnTUYtYVd6bENZWkxDbjV2MC04cDg0VFp2Rmx4d2Y5bXFmT0Y1NWlIc3Jv?oc=5",
+     "zaman": "2026-12-11T10:32+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Stock Movers: Nokia, Stellantis, Magnum",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVllodFFOYy1VQzVVY2U5ZElmN0RQdHg2a0JCdC1GcDY3N1JBc0ZSR0ZZUDR1aUxYUDlUOXVrbVg0WXczNVpjM3lhTHlhMW03enRGVi14SzdJY0tYZjZkdXlWU3p4V1ItUGlsMnVnTUYtYVd6bENZWkxDbjV2MC04cDg0VFp2Rmx4d2Y5bXFmT0Y1NWlIc3Jv?oc=5",
+     "zaman": "2026-12-11T12:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Stock Movers: RH, Magnum, Huntington",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaXNMcmRQT2dtaGwwbTdJZXVEZENZU3pBMktXaHk2c0tjU1BlcE1ybTJDaDJFZ2xsNkc5V0NNc1NvVUw3eV80LU0xS1U1cGZsbHBjM1J2TGZEVUdFUW5RTy1oZFI1N2RkWHdUWVdETjV4Sy1Dcm5jdDZmNjMtY2hMWmN6N2l4cTlNUnh1Q0lxZnVhLXM?oc=5",
+     "zaman": "2026-12-11T14:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Indonesia elects new vice president as authorities probe alleged plot",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "NPR World"
+   ],
+   "ilk": "2026-12-11T11:01+00:00",
+   "son": "2026-12-11T14:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Indonesia’s parliament elects new vice president as authorities probe alleged plot",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnVjRUFtelJQMzdaUVRVbjlWMjNqV1N6SzZBVkRnSGJHTDBiNFU1V2ZVaFM0c1B6X3FCZTJnTEE2d2h4ZThWazZ4TDB6bDVrMVhfbk5SRHZnNG1xZTkxeGJ2RDlVYzQzeDVtMjR4dmV6VkJneGJ2Y0xUcl9YVGR5TWtDdHJNX3pQYTdrY3lUYUFPekUtbWVSb2Y0QzlzbUduUVE?oc=5",
+     "zaman": "2026-12-11T11:01+00:00"
+    },
+    {
+     "kaynak": "NPR World",
+     "baslik": "Indonesia elects new vice president as authorities probe alleged plot",
+     "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+     "zaman": "2026-12-11T14:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Israel’s Eisenkot Unseats Netanyahu After Hard-Fought Vote",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-10T21:45+00:00",
+   "son": "2026-12-11T14:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch Israel’s Eisenkot Unseats Netanyahu After Hard-Fought Vote",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSktONGJPN0JGblZSOFMzWGNrVnBnbTRvcHhpNDZrRlNXdkhTYUZIQ3JLQWJhUmtlWXZpdXIwMVMtdTVBSGlkY2pNMVJzN096SjRyX0RxUzhDdDUtTlp3eld3TUNPU0pJXzNNY1JYSXZIMG1lT2g1MDRmTTJ3eXp1MmJ4T18yUXFvSHpub19YTU1aVW9ZazF6UHdMWVplM01IdFJOd3VNcVIwOTVt?oc=5",
+     "zaman": "2026-12-10T21:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch Israel’s Eisenkot Unseats Netanyahu",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMURxZ1lUYUdQVEJuUzFVSDZlVG52N2hHRm9XQXRneGJWNE8wUXZEcU1lMEdIUUU3eEJkaEVXbnRaeTZfa25kbTVGOWJRaU1GcTFfU3RVb1JXaVhPSVplWEl2THVDVTRiNXoxNkR2R25GN2lPSFhrQnM5N2JZWjB1dHU1bUNQaHgyV293bW0yMXdmeXND?oc=5",
+     "zaman": "2026-12-10T21:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Eisenkot Unseats Netanyahu",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ONE54d3RPZXZuYkwybnFOcmkxblE5N2I2X2gxWTdzMW4wcVY5SzFhUUxlVW05czh2RUVTOHZNWU52dV9sZzl0ZlVmRjlRUnp0VTZkQ3ZDcUlRS0x1MGp2dW43b21OcVFaWHoxdkdrUmx5MVFDeU5kd05CVURfZW8?oc=5",
+     "zaman": "2026-12-10T21:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Israel’s Eisenkot Unseats Netanyahu After Hard-Fought Vote",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUXFxdWYybFFKbGtSYTlWX09KV3p3cUpnSmtKUlBZV2lJN25wMVBkeEMyMFZnZFQ1dGY4UkptYlF4MFNtaGQxSFVqMS1NdFhvMlprd0pJTlJIaDRqRjBWczl6WDhORWd5Z2JadWRaYW9tVHF5REVKX1U1OFJOQW5raE8zNVJIMlhRcVNBbFRUek9vM0JiN1c1N1hPa3RhQ3B1d1RxdWlMNXdXS2lOanc?oc=5",
+     "zaman": "2026-12-11T02:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch Eisenkot Unseats Netanyahu After Winning Knesset Confidence Vote",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTkJBVS1KTEF0bHRDeks2SGVhOFA3UUF2ak5MOEJCaFBYYjMtSFBIYU5UbEh6cTNYck04RlY5NHRNY1Vnak9raUNQbnVtYV9adGVvWThPZzRZa2IxRUtMeUhoS0VpMVRMNUVqSnBIeFJWS1JqclhGX2xKNExYT3VOb3hiUGYwWHR5cTZIdm01a05PaExUaU5yZA?oc=5",
+     "zaman": "2026-12-11T09:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Israel’s Eisenkot Unseats Netanyahu After Hard-Fought Vote",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUXFxdWYybFFKbGtSYTlWX09KV3p3cUpnSmtKUlBZV2lJN25wMVBkeEMyMFZnZFQ1dGY4UkptYlF4MFNtaGQxSFVqMS1NdFhvMlprd0pJTlJIaDRqRjBWczl6WDhORWd5Z2JadWRaYW9tVHF5REVKX1U1OFJOQW5raE8zNVJIMlhRcVNBbFRUek9vM0JiN1c1N1hPa3RhQ3B1d1RxdWlMNXdXS2lOanc?oc=5",
+     "zaman": "2026-12-11T14:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4322,64 +4400,6 @@
      "baslik": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
      "link": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
      "zaman": "2026-12-11T14:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Israel’s Eisenkot Unseats Netanyahu After Hard-Fought Vote",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-11T02:31+00:00",
-   "son": "2026-12-11T14:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Israel’s Eisenkot Unseats Netanyahu After Hard-Fought Vote",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUXFxdWYybFFKbGtSYTlWX09KV3p3cUpnSmtKUlBZV2lJN25wMVBkeEMyMFZnZFQ1dGY4UkptYlF4MFNtaGQxSFVqMS1NdFhvMlprd0pJTlJIaDRqRjBWczl6WDhORWd5Z2JadWRaYW9tVHF5REVKX1U1OFJOQW5raE8zNVJIMlhRcVNBbFRUek9vM0JiN1c1N1hPa3RhQ3B1d1RxdWlMNXdXS2lOanc?oc=5",
-     "zaman": "2026-12-11T02:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Eisenkot Unseats Netanyahu After Winning Knesset Confidence Vote",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTkJBVS1KTEF0bHRDeks2SGVhOFA3UUF2ak5MOEJCaFBYYjMtSFBIYU5UbEh6cTNYck04RlY5NHRNY1Vnak9raUNQbnVtYV9adGVvWThPZzRZa2IxRUtMeUhoS0VpMVRMNUVqSnBIeFJWS1JqclhGX2xKNExYT3VOb3hiUGYwWHR5cTZIdm01a05PaExUaU5yZA?oc=5",
-     "zaman": "2026-12-11T09:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Israel’s Eisenkot Unseats Netanyahu After Hard-Fought Vote",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUXFxdWYybFFKbGtSYTlWX09KV3p3cUpnSmtKUlBZV2lJN25wMVBkeEMyMFZnZFQ1dGY4UkptYlF4MFNtaGQxSFVqMS1NdFhvMlprd0pJTlJIaDRqRjBWczl6WDhORWd5Z2JadWRaYW9tVHF5REVKX1U1OFJOQW5raE8zNVJIMlhRcVNBbFRUek9vM0JiN1c1N1hPa3RhQ3B1d1RxdWlMNXdXS2lOanc?oc=5",
-     "zaman": "2026-12-11T14:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "The Guardian",
-    "The New York Times"
-   ],
-   "ilk": "2026-12-11T06:45+00:00",
-   "son": "2026-12-11T13:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "The Guardian",
-     "baslik": "Canada launches first foreign spy agency ‘to determine own destiny’",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM3ZYZVNVdVdmb3VxWG1hNkN5aERTeGl6ZU4yMWw1VXBQaFR0R0RuX19TNG1hM192SE9VRndUME5VOFJGVF9PTlo0ekI3T2RIZUNCT1VYaDVNWU1PX2lpaEFQbnlkT2JUVGNDTkNwRUdvTHBtWGI3Tk4yU29WejR0R3VTdjY4RnhDYTZubm4tYw?oc=5",
-     "zaman": "2026-12-11T06:45+00:00"
-    },
-    {
-     "kaynak": "The New York Times",
-     "baslik": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVEFPZ3dSVl9mcjM5YWZLU2xsM19lWGZoRkJ5WHdTQjQ4VTc3YTdYZlpVeUlicFYtVmJzLUFyVmJ0dmwwdXo4M0RieF80Z3kzLU5hMGFfSWtYT2tGU2gtcENxd3dZdy01SUJacFFRN0VRQUt5Wi1KR3dYdWVELUJIUjhRQWtQNWhFRHZv?oc=5",
-     "zaman": "2026-12-11T13:45+00:00"
     }
    ]
   },
@@ -5537,38 +5557,6 @@
      "kaynak": "AP News",
      "baslik": "Wildlife officials dart an escaped tiger in India but it evades capture again",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT01xVXlLV29FaUNsM1pISkl6b0ZWUWRrNnAyNDRnNi1jQlBHX1V5RDFDY2R6eUZySkljbDhLVTZ6ZS1TWnhXZEowZ2FsSTBkd0phNTNtY2hvXzZTengtTDNpb2FlWlVzaUxwWFJLS0daeVpNV2tUMkYwc0NXUTQ3ZlRpbHlyX2FWdE9Nag?oc=5",
-     "zaman": "2026-12-11T12:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Stock Movers: Nokia, Stellantis, Magnum",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-11T09:45+00:00",
-   "son": "2026-12-11T12:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Stock Movers: Nokia, ITV, Magnum",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMXhsMm5DMV9LT05kX29uWFhNSWZPeDUzdnJuMDNnWlVtZ3FsSzNMbWZrVzJFVXFkRE5IY3lYdW5JbG9yY3R0RjB4T0JhMElEZEVUcnFMQTdoc0RLUVZNeVlYcU9RMGkzNEp6bFNCQktIalJVV3FIeDc5ZTJMTFpTeXdqNjJEQll4d2k4UlBB?oc=5",
-     "zaman": "2026-12-11T09:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Stock Movers: Nokia, Stellantis, Magnum",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVllodFFOYy1VQzVVY2U5ZElmN0RQdHg2a0JCdC1GcDY3N1JBc0ZSR0ZZUDR1aUxYUDlUOXVrbVg0WXczNVpjM3lhTHlhMW03enRGVi14SzdJY0tYZjZkdXlWU3p4V1ItUGlsMnVnTUYtYVd6bENZWkxDbjV2MC04cDg0VFp2Rmx4d2Y5bXFmT0Y1NWlIc3Jv?oc=5",
-     "zaman": "2026-12-11T10:32+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Stock Movers: Nokia, Stellantis, Magnum",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVllodFFOYy1VQzVVY2U5ZElmN0RQdHg2a0JCdC1GcDY3N1JBc0ZSR0ZZUDR1aUxYUDlUOXVrbVg0WXczNVpjM3lhTHlhMW03enRGVi14SzdJY0tYZjZkdXlWU3p4V1ItUGlsMnVnTUYtYVd6bENZWkxDbjV2MC04cDg0VFp2Rmx4d2Y5bXFmT0Y1NWlIc3Jv?oc=5",
      "zaman": "2026-12-11T12:01+00:00"
     }
    ]
