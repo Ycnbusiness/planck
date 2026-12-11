@@ -1,0 +1,158 @@
+{
+ "tarih": "2026-12-11",
+ "referans_seans": "Bu run 10.12.2026 kapanış verisine ulaşamadı; aşağıdaki fiyatlar 09.12.2026 kapanışıdır (dünkü dosyayla aynı), yeni değer değildir.",
+ "fiyatlar": {
+  "usdtry_tcmb": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "TCMB gösterge kuru okunmadı"
+  },
+  "usdtry_piyasa": {
+   "deger": 51.0739,
+   "kaynak": "https://www.bloomberght.com/piyasa-ozeti-9-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797162",
+   "saat": "09.12.2026 18:29:26",
+   "not": "serbest piyasa satış; 10.12 değeri bulunamadı"
+  },
+  "eurtry_piyasa": {
+   "deger": 55.6261,
+   "kaynak": "https://www.bloomberght.com/piyasa-ozeti-9-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797162",
+   "saat": "09.12.2026 18:29:22",
+   "not": "serbest piyasa satış"
+  },
+  "bist100_kapanis": {
+   "deger": 10812.17,
+   "kaynak": "https://www.bloomberght.com/piyasa-ozeti-9-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797162",
+   "saat": "09.12.2026 18:30",
+   "not": "+%1,38; sayfa başlığında 10.839 / +%0,25 çelişkisi var"
+  },
+  "gram_altin_tl": {
+   "deger": 6254.76,
+   "kaynak": "https://www.bloomberght.com/piyasa-ozeti-9-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797162",
+   "saat": "09.12.2026 (saat yok)",
+   "not": "Kapalı Çarşı"
+  },
+  "ons_altin_usd": {
+   "deger": 3774.46,
+   "kaynak": "https://www.bloomberght.com/piyasa-ozeti-9-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797162",
+   "saat": "09.12.2026 18:29",
+   "not": "Fed öncesi; ABD kapanışı 3864,9 (dünkü dosya, tek kaynak)"
+  },
+  "brent_usd": {
+   "deger": 91.09,
+   "kaynak": "https://www.bloomberght.com/piyasa-ozeti-9-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797162",
+   "saat": "09.12.2026 18:30",
+   "not": "10.12 değeri bulunamadı"
+  },
+  "bitcoin_usd": {
+   "deger": 50692,
+   "kaynak": "https://www.bloomberght.com/piyasa-ozeti-9-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797162",
+   "saat": "09.12.2026 (saat yok)"
+  },
+  "abd_2y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "kesin oran bulunamadı"
+  },
+  "abd_10y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "10.12 kapanış sayfaları okunamadı (arama dizininde yok / erişim izni alınamadı)"
+  },
+  "tr_2y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "benchmark 2y bulunamadı"
+  },
+  "tr_10y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "güncel kaynaklı değer bulunamadı"
+  }
+ },
+ "piyasa_fiyatlamasi": {
+  "fed_ocak_2027_kalshi": {
+   "deger": {
+    "artirim_25bp": 70,
+    "sabit": 30,
+    "25bp_ustu_artirim": 3,
+    "onceki_8_aralik_artirim": 56
+   },
+   "kaynak": "https://news.kalshi.com/p/fed-interest-rate-odds-january-hike-chances-surge-to-70-after-december-increase",
+   "saat": "09.12.2026 19:24 UTC",
+   "not": "Kalshi KXFEDDECISION-27JAN; Kalshi'nin kendi yayını (tek kaynak); Aralık kararı 25bp artırım, 4,00-4,25, 12-0 olarak aynı sayfada"
+  },
+  "fedwatch_ocak_mart_2027": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "CME FedWatch Ocak/Mart olasılığı okunamadı"
+  },
+  "tcmb_sonraki_ppk": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "10.12 PPK karar sayfası bulunamadı; son doğrulanmış beklenti: Matriks 32/32 sabit (04.12, borsagundem). Sonraki PPK: 2027 takvimi okunmadı"
+  },
+  "polymarket_resesyon": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "bulunamadı"
+  },
+  "polymarket_kalshi_brent_esik": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "bulunamadı"
+  }
+ },
+ "oynaklik": {
+  "altin_gvz": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "ima edilen oynaklık bulunamadı"
+  },
+  "brent_ovx": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "ima edilen oynaklık bulunamadı"
+  },
+  "bist100_gerceklesen": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "30 günlük temiz seri yok; hesaplanmadı"
+  },
+  "brent_gerceklesen": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "30 günlük temiz seri yok; hesaplanmadı"
+  },
+  "usdtry_gerceklesen": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "30 günlük temiz seri yok; hesaplanmadı"
+  },
+  "altin_gerceklesen": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "30 günlük temiz seri yok; hesaplanmadı"
+  }
+ },
+ "takvim_7gun": {
+  "kaynak": [],
+  "olaylar": [],
+  "bulunamayan": "Önümüzdeki 7 günün kaynaklı takvimi bu run'da doğrulanamadı (ABD istihdam, OPEC+, TÜFE, FOMC 2027 takvimi)."
+ },
+ "gozlem": "10.12 kapanış, TCMB PPK sonucu ve ABD Kasım TÜFE bu run'da bulunamadı; web arama dizini 10.12 sayfalarını vermedi. Yeni tek veri: Kalshi Ocak 2027 Fed artırım %70. Vadesi gelen Quant sorusu yok."
+}
