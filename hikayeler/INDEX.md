@@ -5,7 +5,7 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 | Hikâye | Alan | Sorular | Gönderiler | Son güncelleme |
 |---|---|---|---|---|
 | [ABD–Çin teknoloji ve ticaret rekabeti (çip, nadir toprak, Tayvan)](abd-cin-teknoloji/HIKAYE.md) | jeopolitik | 7 açık / 7 | 3 | 2026-12-11 |
-| [ABD ekonomisi ve Fed](abd-ekonomi-fed/HIKAYE.md) | şirketler/piyasa | 3 açık / 6 | 5 | 2026-12-10 |
+| [ABD ekonomisi ve Fed](abd-ekonomi-fed/HIKAYE.md) | şirketler/piyasa | 3 açık / 6 | 5 | 2026-12-11 |
 | [ABD–İran savaşı, Körfez ve Hürmüz](abd-iran-savasi/HIKAYE.md) | jeopolitik | 7 açık / 7 | 10 | 2026-12-11 |
 | [ABD'de demokratik kurumlar ve basın özgürlüğü](abd-kurumlar/HIKAYE.md) | göç ve toplum | 3 açık / 3 | 1 | 2026-12-10 |
 | [ABD tarifeleri ve küresel ticaret](abd-tarifeler/HIKAYE.md) | Ekonomi | 1 açık / 1 | 1 | 2026-11-25 |

@@ -54,6 +54,7 @@ ABD ile İran arasındaki savaş Nisan 2026 ateşkesine rağmen düşük yoğunl
 | 2026-12-07 | UKMTO | Hürmüz içinde bir tanker kimliği belirsiz mermiyle vuruldu; mürettebat güvende | gerilim sürüyor | bedelli | zayıf | Reuters (Arab News), AA |
 | 2026-12-07 | İran (Katar'a göre) | Katar tankeri Umm Slal Hürmüz'de vuruldu | tırmanma | Körfez gaz sevkiyatı riski | orta | Nakilat, UKMTO |
 | 2026-12-10 | ABD Temsilciler Meclisi | İran savaşını sona erdirmeyi amaçlayan dördüncü savaş yetkileri kararını kabul etti; Senato ve veto aşaması belirsiz | savaşı sınırlama | düşük (veto beklenir) | düşük | Guardian, CBS |
+| 11.12 | İran hükümeti | enerji kıtlığı nedeniyle cumartesi yine resmî tatil | ekonomik baskı artıyor | bedelli | zayıf | AA, Times of Israel, AFP |
 
 ## Denge
 Olumsuz sinyaller ağır basıyor: iki taraf da sahada bedelli adımlar atıyor (saldırılar), olumlu sinyaller yalnız sözlü (10 Kasım 'savaş bitti' beyanı). Ateşkes sorusu 18→10'a indi (03.12); iki taraf da sahada bedelli adımlar atıyor, arabuluculukta yeni tarih yok. Bu yön, arabulucudan tarih gelene kadar değişmez görünüyor.

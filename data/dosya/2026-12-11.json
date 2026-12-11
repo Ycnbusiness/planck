@@ -28,7 +28,7 @@
   "to": null,
   "pq": "",
   "pp": null,
-  "pdo": "Neden önemli: ateşkes bitseydi iki ülke arasında gümrük vergileri yeniden yükselebilirdi; uzatma, Türkiye dahil tedarik zincirlerinde fiyat şoku riskini erteliyor. İzlenecek: uzatmanın süresi ve Trump–Şi görüşmesinin tarihi.",
+  "pdo": "Ateşkes bitseydi iki ülke arasında gümrük vergileri yeniden yükselebilirdi; uzatma, Türkiye dahil tedarik zincirlerinde fiyat şoku riskini erteliyor. İzlenecek: uzatmanın süresi ve Trump–Şi görüşmesinin tarihi.",
   "soru": null,
   "hikaye": "abd-cin-teknoloji",
   "kaynaklar": [
@@ -95,8 +95,8 @@
  },
  {
   "tag": "Enerji",
-  "title": "Petrol bir günde yaklaşık %5 düştü",
-  "text": "Brent petrol 11 Aralık'ta gün içinde (Avrupa sabahı) yaklaşık %5 geriledi ve varil başına 86 dolar civarına indi. Piyasalar, ABD Temsilciler Meclisi'nin İran kararını ve İsrail'deki hükümet değişikliğini savaşta gerilimin azalabileceği yönünde okudu.",
+  "title": "Petrol bir günde %5'ten fazla düştü",
+  "text": "Brent petrol 11 Aralık'ta %5'ten fazla geriledi ve gün içinde varil başına 85 doların altına inerek Ağustos'tan bu yana en düşük düzeye geldi. Piyasalar ABD Meclisi'nin İran kararını ve İsrail'deki hükümet değişikliğini gerilimin azalabileceği yönünde okudu.",
   "risk": "İstanbul'da motorin litre fiyatı 31 Ocak 2027'de 90 TL'nin altında olur mu?",
   "from": 52,
   "to": 58,
@@ -108,10 +108,12 @@
   "hikaye": "petrol-akaryakit",
   "kaynaklar": [
    "Reuters, 'Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster', 11.12.2026 08:32 GMT (metin: https://mediaselangor.com/en/2026/12/412272)",
-   "https://www.thenationalnews.com/business/energy/2026/12/11/oil-prices-slid-4-after-netanyahu-departs-as-israeli-pm/"
+   "https://www.thenationalnews.com/business/energy/2026/12/11/oil-prices-slid-4-after-netanyahu-departs-as-israeli-pm/",
+   "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+   "https://www.tradingandinvestmentnews.co.uk/brent-crude-falls-7-peace-hopes/"
   ],
   "ogle": true,
-  "not": "Gün içi fiyat (Reuters 08:32 GMT: 85,62 $, −%5,1). Akşam turu 21:00 öncesi 11.12 uzlaşma fiyatına bakar; düşüş %3'ün altına inmişse başlık/metin ve Brent Motor yeniden hesapları kapanışla güncellenir.",
+  "not": "Gün içi fiyat (Reuters 08:32 GMT: 85,62 $, −%5,1). Akşam turu 21:00 öncesi 11.12 uzlaşma fiyatına bakar; düşüş %3'ün altına inmişse başlık/metin ve Brent Motor yeniden hesapları kapanışla güncellenir. | AKŞAM 11.12: kapanış öncesi kontrol — düşüş %3'ün üstünde kaldı (CNBC '%5'ten fazla', Bloomberg 'Brent 85 $ altı', 16:00 GMT ≈84 $). Başlık/metin güncellendi; Motor sayıları değişmedi.",
   "editor": {
    "hukum": "YAYINLA",
    "onem": {
@@ -134,5 +136,68 @@
    ],
    "gerekce": "Olgu Reuters ve bağımsız The National'da doğrulandı; kırmızı çizgi, bahis dili, hesap hatası yok; künye tam."
   }
+ },
+ {
+  "tag": "Ukrayna",
+  "title": "Kyiv'de bombalı araç, Zaporijya'da otobüse saldırı",
+  "text": "Kyiv merkezinde bomba yüklü araç patladı; aralarında bir tuğgeneral ve iki subayın bulunduğu 4 kişi öldü. Aynı gün Rusya'nın Zaporijya'da otobüslere düzenlediği saldırıda en az 20 kişi öldü.",
+  "risk": "Rusya, Ukrayna, ABD ve Avrupa 31 Ocak 2027'ye kadar aynı masada müzakere eder mi?",
+  "from": 21,
+  "to": 21,
+  "deadline": "31.01.2027",
+  "pq": "",
+  "pp": null,
+  "pdo": "Sayı değişmedi: saldırılar masayı uzaklaştırıyor ama müzakere takvimini doğrudan değiştiren bir karar yok. 100 benzer durumun yaklaşık 21'inde dörtlü masa kurulur.",
+  "soru": "pk-2026-12-06-dortlu-muzakere",
+  "hikaye": "rusya-ukrayna",
+  "aksam": true,
+  "kaynaklar": [
+   "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+   "https://www.aa.com.tr/en/europe/4-killed-1-injured-in-car-explosion-in-kyiv/4155673",
+   "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+   "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/",
+   "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+   "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/"
+  ]
+ },
+ {
+  "tag": "İran",
+  "title": "İran enerji tasarrufu için yine tatil ilan etti",
+  "text": "İran, enerji kıtlığıyla mücadele kapsamında cumartesiyi resmî tatil ilan etti. Yetkililer bu yola daha önce de başvurmuştu.",
+  "risk": null,
+  "from": null,
+  "to": null,
+  "pq": "",
+  "pp": null,
+  "pdo": "Savaşın İran ekonomisine yükü enerji arzında görünür hale geliyor; bu baskı Tahran'ın ateşkes hesabını etkileyebilir. İzlenecek: tatil ve kesintilerin sıklığı.",
+  "soru": null,
+  "hikaye": "abd-iran-savasi",
+  "aksam": true,
+  "kaynaklar": [
+   "https://www.aa.com.tr/en/middle-east/iran-declares-saturday-public-holiday-to-conserve-energy/4155667",
+   "https://www.timesofisrael.com/ (Iran declares public holiday on Saturday to save limited energy, 11.12.2026)",
+   "AFP (Atta Kenare), 11.12.2026"
+  ]
+ },
+ {
+  "tag": "ABD",
+  "title": "Senato kapanmayı önleme oylamasında",
+  "text": "ABD Senatosu, süre dolmadan saatler önce Temsilciler Meclisi'nin kabul ettiği geçici bütçe tasarısını oylamaya aldı. Tasarı geçmezse federal hükümet kısmen kapanabilir.",
+  "risk": "ABD'de federal hükümet 18 Aralık 2026'ya kadar kısmen ya da tamamen kapanır mı?",
+  "from": 20,
+  "to": 13,
+  "deadline": "18.12.2026",
+  "pq": "",
+  "pp": null,
+  "pdo": "Sayı düştü: tasarının geçmesi bekleniyor ama oy henüz verilmedi. 100 benzer durumun yaklaşık 13'ünde kapanma yaşanır.",
+  "soru": "pk-2026-12-08-abd-kapanma",
+  "hikaye": "abd-ekonomi-fed",
+  "aksam": true,
+  "kaynaklar": [
+   "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+   "https://www.aa.com.tr/en/americas/us-senate-shifts-to-stopgap-funding-measure-as-government-shutdown-deadline-nears/4155244",
+   "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+   "Reuters, 'US Senate poised to pass spending bill to avert government shutdown', 11.12.2026"
+  ]
  }
 ]

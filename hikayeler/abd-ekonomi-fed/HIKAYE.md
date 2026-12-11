@@ -29,6 +29,7 @@ Fed, enflasyon yeniden hızlanırken faiz artırımına yöneliyor. Ekim tutanak
 | 10.12.2026 | FOMC | 25 bp artırım (4,00–4,25), oybirliği; medyan 2027 sonu %4,6 | sıkılaştırma | bedelli | güçlü | Euronews, Schwab |
 | 10.12.2026 | BLS | Kasım TÜFE aylık -%0,1, yıllık %3,7; çekirdek aylık %0,2, yıllık %2,9 | Fed artırım baskısı karışık | bedelli (veri) | orta | CNBC, Yahoo Finance, AA |
 | 10.12.2026 | TCMB PPK | politika faizi %36 sabit; temel eğilim düşüşte, sıkı duruş sürecek | beklenen | bedelli (karar) | orta | AA, Euronews |
+| 11.12 | ABD Senatosu | Meclis'in geçici bütçesini süre dolmadan oylamaya aldı; geçmesi bekleniyor | kapanma riski düşüyor | bedelsiz (oy henüz yok) | orta (LR 0,6) | CNBC, AA, NPR, Reuters |
 
 ## Denge
 05.12: 9 Aralık artırımı için denge değişmedi (artış yönü ağır). Ocak sorusu (%28) için denge aşağı: istihdam −6 bin ve −78 bin revizyon bedelli veri; karşı ağırlık PCE %3,8.

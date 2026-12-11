@@ -399,10 +399,103 @@
    "event": "Bir milletvekili YENİ Parti'den istifa etti.",
    "rationale": "kırmızı çizgi — olasılık yok (§9-3, adı geçen siyasetçi).",
    "yonlendirme": "Yalnız kayıt"
+  },
+  {
+   "id": "kyiv-bombali-arac-zaporijya",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-06-dortlu-muzakere": [
+     21,
+     21
+    ]
+   },
+   "lr": "~0,9 (<1,2 eşik)",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Kyiv merkezinde bombalı araç: bir tuğgeneral ve iki subay dahil 4 ölü. Zaporijya'da otobüslere Rus saldırısı: en az 20 ölü.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+    "https://www.aa.com.tr/en/europe/4-killed-1-injured-in-car-explosion-in-kyiv/4155673",
+    "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+    "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/"
+   ],
+   "hikaye": "rusya-ukrayna",
+   "yonlendirme": "Dosya (akşam)"
+  },
+  {
+   "id": "iran-enerji-tatili",
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "kuresel_onem": "|Δ 0| × etki 2 = 0; Dosya'ya savaş baskısı göstergesi olarak alındı",
+   "event": "İran enerji kıtlığı nedeniyle cumartesiyi yine resmî tatil ilan etti.",
+   "sources": [
+    "https://www.aa.com.tr/en/middle-east/iran-declares-saturday-public-holiday-to-conserve-energy/4155667",
+    "Times of Israel (11.12)",
+    "AFP (11.12)"
+   ],
+   "hikaye": "abd-iran-savasi",
+   "yonlendirme": "Dosya (akşam), pq/pp yok"
+  },
+  {
+   "id": "abd-senato-kapanma",
+   "class": "YEŞİL",
+   "risk": "kurumlar",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-08-abd-kapanma": [
+     20,
+     13
+    ]
+   },
+   "lr": "0,6",
+   "S": 0.43,
+   "K": 2,
+   "onem": 0.86,
+   "turkiye_bagi": 0,
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "event": "Senato, Meclis'in geçici bütçe tasarısını süre dolmadan saatler önce oylamaya aldı; geçmesi bekleniyor.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+    "https://www.aa.com.tr/en/americas/us-senate-shifts-to-stopgap-funding-measure-as-government-shutdown-deadline-nears/4155244",
+    "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+   ],
+   "hikaye": "abd-ekonomi-fed",
+   "yonlendirme": "Dosya (akşam)"
   }
  ],
  "ogle": {
   "tarama": "11.12 04:00 → 12:40 TSİ",
   "not": "Öğle taraması: 1 Dosya maddesi (petrol), 4 zayıf sinyal, 1 izleme, 4 kırmızı çizgi kaydı. Kullanılmadı: kasko/trafik sigortası 'yeni dönem' haberleri (Haziran ve 12 Kasım yönetmelikleri, yeni olay değil); 6 ilde kar tatili (rutin hava); Japonya kur uyarısı ve altın düşüşü (Quant alanı); Irak'ın S-400 ilgisi (03:30 TSİ, pencere öncesi; akşam turuna not)."
+ },
+ "aksam": {
+  "scan_window": "11.12 07:30 → 20:30 TSİ",
+  "not": "WebFetch çoğu alan adında izinsiz kaldı; olgular akış kümelerindeki çok yayıncılı başlıklarla ve WebSearch ile teyit edildi. 2031 endeksi değişmedi (Δ 0). Kullanılmadı: Trump'ın Eisenkot'u Beyaz Saray'a daveti (beklenen adım), Rus nükleer tesis patlaması (Reuters özel haberi, bağımsız ikinci kaynak yok), Endonezya yeni cumhurbaşkanı yardımcısı ve Tayland güvenoyu (düşük ilgi), Goolsbee enflasyon yorumu (tek yayıncı)."
  }
 }
