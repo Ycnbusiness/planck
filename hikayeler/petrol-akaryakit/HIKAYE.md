@@ -32,6 +32,7 @@ Brent, Orta Doğu ihracatının toparlanmasıyla Kasım'da üç hafta üst üste
 | 2026-12-02 | Piyasa | Şubat Brent 95,33 $ uzlaştı (+%0,6), iki günlük yükseliş | − (fiyat ↑) | yüksek | orta | Reuters (Business Standard), The Circuitry |
 | 04.12 | EIA/piyasa | Brent −%2,5 ile 92,94 $; ABD üretimi 14,09 mb/g rekor, stok +3,3 mb; İran yeni mayın açıklaması (teyitsiz) | fiyat ↓ | bedelli (veri) | orta | The Nation, NST |
 | 2026-12-08 | Dağıtıcılar / piyasa | Motorine 5,72 TL indirim (İstanbul Avrupa ≈85,78 TL); Brent 89,34 $, dört gündür düşüş; 7.12'de Hürmüz'de LNG tankeri vuruldu | pompa ↓ | bedelli (fiyat) | yüksek | AA/NTV, Reuters, gCaptain |
+| 2026-12-11 | piyasa | Brent gün içinde ≈−%5, ≈85,6 $ (ABD Meclisi İran kararı + İsrail'de hükümet değişikliği) | aşağı | bedelsiz (fiyat tepkisi) | orta | Reuters, The National |
 
 ## Denge
 Kısa vadede aşağı yönlü (arz toparlanıyor) ama vergi takvimi pompa fiyatını yukarı itiyor; Türkiye için belirleyici olan Brent'ten çok ÖTV ve kur.

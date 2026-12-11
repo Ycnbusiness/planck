@@ -1748,7 +1748,7 @@
    ],
    "on_otopsi": "Yanılırsak en olası sebep: Ocak'ta ÖTV veya KDV ayarlaması ya da kurdaki sıçramanın petroldeki düşüşü silmesi; ya da tersine, ani bir İran anlaşmasının petrolü 75 doların altına indirmesi.",
    "motor": 56.0,
-   "p": 52,
+   "p": 58,
    "ilk_p": 25,
    "durum": "acik",
    "sonuc": null,
@@ -1819,6 +1819,12 @@
      "p": 52,
      "motor": 56.0,
      "neden": "08.12 Motor yeniden hesabı (kesin girdi: pompa 91,50→≈85,78 TL, 8 Aralık; AA/NTV). ÖTV 1 Ocak 13,90 TL, kur ayda %1,25, oynaklık %50 → Motor 56. Üç geçiş: dış 56, iç 52, karşı 43; medyan 52. Motor altı −4: Hürmüz saldırıları yukarı sıçrama riski."
+    },
+    {
+     "t": "2026-12-11",
+     "p": 58,
+     "motor": 56.0,
+     "neden": "11.12 öğle: Brent gün içinde ≈−%5 (≈85,7 $; Reuters, CNBC). Pompa fiyatı henüz değişmedi; ürün fiyatına gecikmeli geçiş. LR 1,25 (zayıf): 52→58."
     }
    ],
    "bagli": "risk-enerji"
@@ -2348,8 +2354,8 @@
     "enerji"
    ],
    "on_otopsi": "Yanılırsak: Hürmüz/ABD–İran tarafında beklenmedik ateşkes ya da tersine arz kesintisi.",
-   "motor": 55.0,
-   "p": 54,
+   "motor": 68.0,
+   "p": 66,
    "ilk_p": 42,
    "durum": "acik",
    "sonuc": null,
@@ -2420,6 +2426,12 @@
      "p": 54,
      "motor": 55.0,
      "neden": "08.12 Motor yeniden hesabı: Brent 89,34 $ (Reuters, 01:15 GMT), 23 gün → %55; Claude −1 (Hürmüz)."
+    },
+    {
+     "t": "2026-12-11",
+     "p": 66,
+     "motor": 68.0,
+     "neden": "11.12 öğle, Motor yeniden hesabı: Brent gün içinde ≈−%5 ile ≈85,7 $ (Reuters, CNBC; ABD Meclisi İran kararı + İsrail'de hükümet değişikliği). 14 işlem günü, σ %45 → Motor 68; Claude −2: gün içi fiyat, kapanış değil; Hürmüz/tanker saldırısı yukarı riski (Motor altı ayar)."
     }
    ]
   },
@@ -2806,8 +2818,8 @@
     "enerji"
    ],
    "on_otopsi": "Yanılırsak: oynaklık varsayımı yanlış (savaş primi sönümlendiyse düşük, yeni arz şokunda yüksek).",
-   "motor": 25.0,
-   "p": 25,
+   "motor": 15.0,
+   "p": 15,
    "ilk_p": 52,
    "durum": "acik",
    "sonuc": null,
@@ -2884,6 +2896,12 @@
      "p": 25,
      "motor": 25.0,
      "neden": "08.12 Motor yeniden hesabı: Brent 89,34 $, eşik +%11,9, σ %45 → %25."
+    },
+    {
+     "t": "2026-12-11",
+     "p": 15,
+     "motor": 15.0,
+     "neden": "11.12 öğle, Motor yeniden hesabı: Brent ≈85,7 $ (Reuters, CNBC), eşik +%16,6, 14 işlem günü, σ %45 → %15."
     }
    ]
   },

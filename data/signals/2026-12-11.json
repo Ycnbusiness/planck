@@ -192,6 +192,217 @@
    ],
    "hikaye": "yz-ekonomisi",
    "yonlendirme": "Dosya"
+  },
+  {
+   "ogle": true,
+   "id": "petrol-5-dusus",
+   "class": "SARI",
+   "risk": "petrol-akaryakit",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-11-11-motorin-90": [
+     52,
+     58
+    ],
+    "pk-2026-11-18-brent-90-yilsonu": [
+     54,
+     66
+    ],
+    "pk-2026-11-18-brent-100-dokunma": [
+     25,
+     15
+    ]
+   },
+   "lr": "motorin LR 1,25; Brent soruları Motor yeniden hesabı (σ %45, 14 işlem günü, gün içi 85,7 $)",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 1.36,
+   "K": 3,
+   "onem": 4.08,
+   "turkiye_bagi": 2,
+   "bahis_testi": true,
+   "event": "Brent 11 Aralık'ta gün içinde ≈%5 düşerek ≈85,6 $'a indi (ağustostan beri en düşük); WTI ≈77,6 $. Sebep: ABD Temsilciler Meclisi'nin İran savaş kararı (213–208) ve İsrail'de Eisenkot hükümeti.",
+   "rationale": "Önem 4,08 ana akış eşiği üstü; ancak Anayasa §10.5 (19.12'ye kadar günde 1 ana içerik) ve EDITOR m.21: günün ana akışı Eisenkot ve bu olay aynı hikâye zincirinde → Günün Dosyası 6. madde. Editör: DÜZELT → YAYINLA. Akşam turu kapanış fiyatını kontrol eder.",
+   "sources": [
+    "https://mediaselangor.com/en/2026/12/412272",
+    "https://www.thenationalnews.com/business/energy/2026/12/11/oil-prices-slid-4-after-netanyahu-departs-as-israeli-pm/"
+   ],
+   "hikaye": "petrol-akaryakit",
+   "yonlendirme": "Dosya (21:00) — §10.5 tavanı"
+  },
+  {
+   "ogle": true,
+   "id": "seyahat-verisi-sizintilari",
+   "class": "YEŞİL",
+   "risk": "siber",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-10-yardim-portali-siber": [
+     30,
+     30
+    ]
+   },
+   "lr": "<1,2",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Nijerya, Etiyopya, Gana, Zambiya, Fiji ve Sri Lanka göç/vize sistemlerindeki açıklar milyonlarca pasaport ve vize kaydını açığa çıkardı (Black Hat Europe; WIRED/BBC); Nijerya resmen doğruladı (AP). Ayrıca Singapur Changi'de 1,7 milyon yolcunun verisi çalındı (BBC, Bloomberg).",
+   "rationale": "Haber kapısı 3; Türkiye listede yok; açık sorulara (yardım portalı) uymuyor. Aynı tema tek kanıt → Zayıf Sinyal.",
+   "sources": [
+    "https://www.jpost.com/international/article-917855",
+    "AP (akış): Nigerian authorities confirm large-scale data breach",
+    "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o"
+   ],
+   "yonlendirme": "Zayıf Sinyal"
+  },
+  {
+   "ogle": true,
+   "id": "ercot-veri-merkezi",
+   "class": "YEŞİL",
+   "risk": "yz-issizlik",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-11-21-bulut-capex-kesinti": [
+     13,
+     13
+    ]
+   },
+   "lr": "<1,2",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Teksas şebeke işletmecisi ERCOT incelemesi 18 veri merkezi projesini diskalifiye etti (Reuters, Bloomberg); Asya'da YZ kaygılı hisse satışı, tahvillere talep (Bloomberg).",
+   "rationale": "Nscale ile aynı tema (YZ altyapı finansmanı/enerji darboğazı); dev şirket bütçe sorusu oynamadı. Hisse hareketi Quant alanı.",
+   "sources": [
+    "Reuters (akış): Texas grid operator disqualifies 18 data center projects",
+    "Bloomberg (akış): Texas Grid Delays 18 AI Projects"
+   ],
+   "hikaye": "yz-ekonomisi",
+   "yonlendirme": "Zayıf Sinyal"
+  },
+  {
+   "ogle": true,
+   "id": "ingiltere-ekim-buyume",
+   "class": "YEŞİL",
+   "risk": "makro",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "İngiltere ekonomisi Ekim'de büyümedi (ONS; BBC, Bloomberg).",
+   "rationale": "Haber kapısı 2; BoE 17.12 kararı öncesi veri, açık soru yok.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
+    "Bloomberg (akış)"
+   ],
+   "yonlendirme": "Zayıf Sinyal"
+  },
+  {
+   "ogle": true,
+   "id": "tr-cari-denge-ekim",
+   "class": "YEŞİL",
+   "risk": "turkiye-ekonomi",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 0,
+    "puan": 1
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "event": "TCMB: cari işlemler hesabı Ekim'de 1,04 milyar dolar fazla verdi (Bloomberg HT, Habertürk).",
+   "rationale": "Takvimli veri, beklenen yön; açık soru yok.",
+   "sources": [
+    "Bloomberg HT (akış)",
+    "Habertürk (akış)"
+   ],
+   "yonlendirme": "Zayıf Sinyal"
+  },
+  {
+   "ogle": true,
+   "id": "fransa-guvensizlik",
+   "class": "İZLEME",
+   "risk": "avrupa-siyaset",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-11-10-fransa-butce": [
+     40,
+     40
+    ]
+   },
+   "event": "Başbakan Lecornu 11 Aralık 08:00 GMT'de iki güvensizlik önergesiyle karşı karşıya; RN desteğiyle atlatması bekleniyor, ardından 2027 bütçesi alt mecliste 49.3 ile geçirilecek (Reuters, AFP/France 24). Sonuç bu turda iki kaynakla doğrulanamadı.",
+   "rationale": "izleme.json'a eklendi (bitiş 12.12).",
+   "sources": [
+    "https://www.brecorder.com/news/40453158/french-pm-likely-to-survive-confidence-votes-then-ram-budget-through-parliament",
+    "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget"
+   ],
+   "yonlendirme": "İzleme"
+  },
+  {
+   "ogle": true,
+   "id": "bolu-deprem-4-3",
+   "class": "KIRMIZI ÇİZGİ",
+   "event": "Bolu'da 4,3 büyüklüğünde deprem (AFAD; akışta iki yayıncı).",
+   "rationale": "kırmızı çizgi — olasılık yok (§9-5). Hasar bildirilmedi.",
+   "yonlendirme": "Yalnız kayıt"
+  },
+  {
+   "ogle": true,
+   "id": "marmara-deprem-senaryo",
+   "class": "KIRMIZI ÇİZGİ",
+   "event": "Olası Marmara depremi için yeni can kaybı senaryoları araştırması haberleri.",
+   "rationale": "kırmızı çizgi — olasılık yok (§9-5).",
+   "yonlendirme": "Yalnız kayıt"
+  },
+  {
+   "ogle": true,
+   "id": "yasadisi-bahis-operasyonu",
+   "class": "KIRMIZI ÇİZGİ",
+   "event": "17 yasa dışı bahis platformuna operasyon, 18 gözaltı (185,7 milyar dolar işlem hacmi iddiası).",
+   "rationale": "kırmızı çizgi — olasılık yok (§9-1, süren soruşturma).",
+   "yonlendirme": "Yalnız kayıt"
+  },
+  {
+   "ogle": true,
+   "id": "yeni-parti-istifa",
+   "class": "KIRMIZI ÇİZGİ",
+   "event": "Bir milletvekili YENİ Parti'den istifa etti.",
+   "rationale": "kırmızı çizgi — olasılık yok (§9-3, adı geçen siyasetçi).",
+   "yonlendirme": "Yalnız kayıt"
   }
- ]
+ ],
+ "ogle": {
+  "tarama": "11.12 04:00 → 12:40 TSİ",
+  "not": "Öğle taraması: 1 Dosya maddesi (petrol), 4 zayıf sinyal, 1 izleme, 4 kırmızı çizgi kaydı. Kullanılmadı: kasko/trafik sigortası 'yeni dönem' haberleri (Haziran ve 12 Kasım yönetmelikleri, yeni olay değil); 6 ilde kar tatili (rutin hava); Japonya kur uyarısı ve altın düşüşü (Quant alanı); Irak'ın S-400 ilgisi (03:30 TSİ, pencere öncesi; akşam turuna not)."
+ }
 }
