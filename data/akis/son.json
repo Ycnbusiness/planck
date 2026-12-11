@@ -1,9 +1,15 @@
 {
- "guncelleme": "2026-12-11T04:15+00:00",
+ "guncelleme": "2026-12-11T04:31+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2245,
- "hatali_akislar": {},
- "iki_kaynakli": 286,
+ "kume_sayisi": 2242,
+ "hatali_akislar": {
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News TR": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 288,
  "kumeler": [
   {
    "baslik": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
@@ -573,6 +579,41 @@
    ]
   },
   {
+   "baslik": "Nvidia Chip Prices Jump 30% in China Black Market After US Curbs",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com",
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-10T14:45+00:00",
+   "son": "2026-12-11T04:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Nvidia Chip Prices Jump 30% in China Black Market After US Curbs",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM1AzaWNLMGZEai1TQnpHN2Ezdi0yT0ZRYjFuNndGVFBaVUxucHBfRmtEOEIxdnFqVXVDUzd3bDZHWGQ4QkdyeUNLaUZKcjZ4cmx2eGZJbFJka1dINEZxeGtkbVprTDVIZ0lhekQtbHU5aEpqaklRTGNhUzc1aTZ2bGZoSUotaGVLRHdwSnphaVJZTVRh?oc=5",
+     "zaman": "2026-12-10T14:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Nvidia Chip Prices Jump 30% in China Black Market After US Curbs",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdmc0TGJyVnJ5aWVJRWdrQTZ5a0l5RGlxbEhhNUM0YTB1ZHo2NTVsVWZ3emkteUJGbV92LXZYeV9reDRpbXpTdmRBZnJPRW5sMUhTQXBicnh3dFlRZF9NNEc5dTAyclFWb2Vla1czcXFvMUhkZHh6X3FvdGQ4WWFEUnNDbno5MEVldWVFc1NFc2UyZnE5VWlZZTdLWUpmTWRfbkNrM2E4QWdiQU9MRDI5X3hnVmI?oc=5",
+     "zaman": "2026-12-10T18:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Nvidia Chip Prices Jump 30% in China Black Market After US Curbs",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdmc0TGJyVnJ5aWVJRWdrQTZ5a0l5RGlxbEhhNUM0YTB1ZHo2NTVsVWZ3emkteUJGbV92LXZYeV9reDRpbXpTdmRBZnJPRW5sMUhTQXBicnh3dFlRZF9NNEc5dTAyclFWb2Vla1czcXFvMUhkZHh6X3FvdGQ4WWFEUnNDbno5MEVldWVFc1NFc2UyZnE5VWlZZTdLWUpmTWRfbkNrM2E4QWdiQU9MRDI5X3hnVmI?oc=5",
+     "zaman": "2026-12-11T04:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Russian ballistic missiles rock Kyiv, key infrastructure reportedly hit",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -861,41 +902,6 @@
    ]
   },
   {
-   "baslik": "NVIDIA Stocks Move Lower 0.53% as Delayed 10-Q Discloses SEC, DOJ and Commerce Probes",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World",
-    "Yahoo Finance"
-   ],
-   "ilk": "2026-12-10T15:15+00:00",
-   "son": "2026-12-10T22:15+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-     "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-     "zaman": "2026-12-10T15:15+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-     "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-     "zaman": "2026-12-10T15:15+00:00"
-    },
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "NVIDIA Stocks Move Lower 0.53% as Delayed 10-Q Discloses SEC, DOJ and Commerce Probes",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mREYzMjQtSHg0Vlp0dkdWYVlDYlpIQnJLRV81SDNZaHBkNzhPakVNQzZRdTFTejhTa283MTlnazh0MzNUSjJGdTlvREpZNENxWEV5RnpaQWpDS1JRQ2JpMmdwU25hb1BBa0tsejdYVVZ1aXVDd1UwRWlLS0Q?oc=5",
-     "zaman": "2026-12-10T22:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Gadi Eisenkot voted in as Israel’s 15th prime minister, ousting Benjamin Netanyahu",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -1138,6 +1144,41 @@
      "baslik": "Crocodiles found at alleged gang property in Ecuador",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lbjVtZjktSkUzeW9PeTNpcm5CNjBFU2gzOWRfQjJibXBDS2dWRThveWd5djJyUlFveV9SMFNwXy1FRXE4cUgtRUJ5bVlPMXpPd2oxOENfNVo4TEJ2bGZPbkRDQnlhQnM?oc=5",
      "zaman": "2026-12-10T16:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "NVIDIA Stocks Move Lower 0.53% as Delayed 10-Q Discloses SEC, DOJ and Commerce Probes",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World",
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-10T15:15+00:00",
+   "son": "2026-12-10T22:15+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+     "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+     "zaman": "2026-12-10T15:15+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+     "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+     "zaman": "2026-12-10T15:15+00:00"
+    },
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "NVIDIA Stocks Move Lower 0.53% as Delayed 10-Q Discloses SEC, DOJ and Commerce Probes",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mREYzMjQtSHg0Vlp0dkdWYVlDYlpIQnJLRV81SDNZaHBkNzhPakVNQzZRdTFTejhTa283MTlnazh0MzNUSjJGdTlvREpZNENxWEV5RnpaQWpDS1JRQ2JpMmdwU25hb1BBa0tsejdYVVZ1aXVDd1UwRWlLS0Q?oc=5",
+     "zaman": "2026-12-10T22:15+00:00"
     }
    ]
   },
@@ -3291,62 +3332,6 @@
    ]
   },
   {
-   "baslik": "Mike Rowe met data center electricians under 30 earning up to $290,000. His advice for college grads: ‘Learn to weld’",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Fortune",
-    "Yahoo Finance"
-   ],
-   "ilk": "2026-12-10T20:15+00:00",
-   "son": "2026-12-10T22:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "Mike Rowe met data center electricians under 30 earning up to $290,000. His advice for college grads: ‘Learn to weld’",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ2hDMDhhZU9QVVFrajFYdUpZMUs2VmJRS0F2QnlRdkNzX2lDOUl2NWl5WmlkNGlZclAxTVhuOVdhRjd6emI2QTl2TmlLR21ZYVpZOHRLNTNIZHQ0cWZ6SC11cC1HWDBrOEVtbEhmVWs2YVliT3psb1hDT2V2VU92Wm5tRzctSzAxMXlfNjBobV9jTUlv?oc=5",
-     "zaman": "2026-12-10T20:15+00:00"
-    },
-    {
-     "kaynak": "Fortune",
-     "baslik": "Mike Rowe met data center electricians under 30 earning up to $290,000. His advice for college grads: ‘Learn to weld’",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbmJuNW1QWW15S2xIVmtaSV9oNk40REJGLTNVRmpUNlVmWG1rTjl2SG9wMVBlMDBqa1dQbm9XRnhQMDEzMXUxalNockl2NnZqLTA2eWwzZUJCeXJ2UnNmYS1pZkE2T1BYYUROa0xFRGE2bXR0SzVsdmhzZWhfdnFqWFBuNkFRRkZIUldpMQ?oc=5",
-     "zaman": "2026-12-10T22:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Czech interior ministry faces cyberattack, takes websites offline",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Reuters"
-   ],
-   "ilk": "2026-12-10T21:15+00:00",
-   "son": "2026-12-10T22:15+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Czech Interior Ministry takes systems offline after cyberattack",
-     "link": "https://www.aa.com.tr/en/europe/czech-interior-ministry-takes-systems-offline-after-cyberattack/4155148",
-     "zaman": "2026-12-10T21:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Czech interior ministry faces cyberattack, takes websites offline",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObVhpUFlLeE9ZbVhBMlR3N2hjSnczODdzanFzYXBYSkl2VG5jR0xIQXFjUkJxb2ZRa1NNWE1oeEloZzdONVRTSTZHZGZlbXIxLXZRakh6SkRmTGh2Z09FU3RKOGRCSnZUNWdYSFFXN3RqZHhKNDVWSFF5T000R3R5U0VTTDRkU19hZkRsTlhKcGxDMmhnU191S0k0OTI3NXdmbmZvZlpxSHpNQmwyNXpJNg?oc=5",
-     "zaman": "2026-12-10T22:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Eisenkot pledges to ‘heal the wounds’ in Israel amid vote on new government that could oust Netanyahu – live",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3793,6 +3778,62 @@
      "baslik": "Formula 1 to return to V8 engines in 2030: FIA",
      "link": "https://www.aa.com.tr/en/sports/formula-1-to-return-to-v8-engines-in-2030-fia/4154704",
      "zaman": "2026-12-10T14:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Mike Rowe met data center electricians under 30 earning up to $290,000. His advice for college grads: ‘Learn to weld’",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Fortune",
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-10T20:15+00:00",
+   "son": "2026-12-10T22:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Mike Rowe met data center electricians under 30 earning up to $290,000. His advice for college grads: ‘Learn to weld’",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ2hDMDhhZU9QVVFrajFYdUpZMUs2VmJRS0F2QnlRdkNzX2lDOUl2NWl5WmlkNGlZclAxTVhuOVdhRjd6emI2QTl2TmlLR21ZYVpZOHRLNTNIZHQ0cWZ6SC11cC1HWDBrOEVtbEhmVWs2YVliT3psb1hDT2V2VU92Wm5tRzctSzAxMXlfNjBobV9jTUlv?oc=5",
+     "zaman": "2026-12-10T20:15+00:00"
+    },
+    {
+     "kaynak": "Fortune",
+     "baslik": "Mike Rowe met data center electricians under 30 earning up to $290,000. His advice for college grads: ‘Learn to weld’",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbmJuNW1QWW15S2xIVmtaSV9oNk40REJGLTNVRmpUNlVmWG1rTjl2SG9wMVBlMDBqa1dQbm9XRnhQMDEzMXUxalNockl2NnZqLTA2eWwzZUJCeXJ2UnNmYS1pZkE2T1BYYUROa0xFRGE2bXR0SzVsdmhzZWhfdnFqWFBuNkFRRkZIUldpMQ?oc=5",
+     "zaman": "2026-12-10T22:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Czech interior ministry faces cyberattack, takes websites offline",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Reuters"
+   ],
+   "ilk": "2026-12-10T21:15+00:00",
+   "son": "2026-12-10T22:15+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Czech Interior Ministry takes systems offline after cyberattack",
+     "link": "https://www.aa.com.tr/en/europe/czech-interior-ministry-takes-systems-offline-after-cyberattack/4155148",
+     "zaman": "2026-12-10T21:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Czech interior ministry faces cyberattack, takes websites offline",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObVhpUFlLeE9ZbVhBMlR3N2hjSnczODdzanFzYXBYSkl2VG5jR0xIQXFjUkJxb2ZRa1NNWE1oeEloZzdONVRTSTZHZGZlbXIxLXZRakh6SkRmTGh2Z09FU3RKOGRCSnZUNWdYSFFXN3RqZHhKNDVWSFF5T000R3R5U0VTTDRkU19hZkRsTlhKcGxDMmhnU191S0k0OTI3NXdmbmZvZlpxSHpNQmwyNXpJNg?oc=5",
+     "zaman": "2026-12-10T22:15+00:00"
     }
    ]
   },
@@ -4288,34 +4329,6 @@
      "baslik": "France to spend €100bn on nuclear power as EDF gives projects green light",
      "link": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
      "zaman": "2026-12-10T18:59+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Nvidia Chip Prices Jump 30% in China Black Market After US Curbs",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Yahoo Finance"
-   ],
-   "ilk": "2026-12-10T14:45+00:00",
-   "son": "2026-12-10T18:45+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "Nvidia Chip Prices Jump 30% in China Black Market After US Curbs",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM1AzaWNLMGZEai1TQnpHN2Ezdi0yT0ZRYjFuNndGVFBaVUxucHBfRmtEOEIxdnFqVXVDUzd3bDZHWGQ4QkdyeUNLaUZKcjZ4cmx2eGZJbFJka1dINEZxeGtkbVprTDVIZ0lhekQtbHU5aEpqaklRTGNhUzc1aTZ2bGZoSUotaGVLRHdwSnphaVJZTVRh?oc=5",
-     "zaman": "2026-12-10T14:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Nvidia Chip Prices Jump 30% in China Black Market After US Curbs",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdmc0TGJyVnJ5aWVJRWdrQTZ5a0l5RGlxbEhhNUM0YTB1ZHo2NTVsVWZ3emkteUJGbV92LXZYeV9reDRpbXpTdmRBZnJPRW5sMUhTQXBicnh3dFlRZF9NNEc5dTAyclFWb2Vla1czcXFvMUhkZHh6X3FvdGQ4WWFEUnNDbno5MEVldWVFc1NFc2UyZnE5VWlZZTdLWUpmTWRfbkNrM2E4QWdiQU9MRDI5X3hnVmI?oc=5",
-     "zaman": "2026-12-10T18:45+00:00"
     }
    ]
   },
@@ -5430,6 +5443,58 @@
    ]
   },
   {
+   "baslik": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "BBC World"
+   ],
+   "ilk": "2026-12-11T01:45+00:00",
+   "son": "2026-12-11T04:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Israel’s new PM Eisenkot holds first cabinet meeting",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss",
+     "zaman": "2026-12-11T01:45+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+     "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-11T04:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-11T04:31+00:00",
+   "son": "2026-12-11T04:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+     "link": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
+     "zaman": "2026-12-11T04:31+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+     "link": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
+     "zaman": "2026-12-11T04:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Hundreds celebrate in Tel Aviv as Eisenkot-led government wins confidence vote",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -6490,64 +6555,6 @@
      "baslik": "Cramer's lightning round: Buy Nextpower",
      "link": "https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html",
      "zaman": "2026-12-11T00:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-11T00:01+00:00",
-   "son": "2026-12-11T00:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
-     "link": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
-     "zaman": "2026-12-11T00:01+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
-     "link": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
-     "zaman": "2026-12-11T00:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Thomas Markle pleads not guilty in Los Angeles to child sex abuse material charges",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Guardian World"
-   ],
-   "ilk": "2026-12-10T21:45+00:00",
-   "son": "2026-12-10T23:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Thomas Markle to be arraigned in Los Angeles on child sex abuse material charges",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY0VkbklyZk9UYmpWc2ZWQVlWdWpMbmVZMTlXVzd3QWwyOG91aUNMRTJlWEtFR1hzdjNKX3ZHNjVXaUVaMVFCTGNfQUpLSF9iUlRIYlFic0Ewd3R3U1l0SHFEbmlqbWVXbUNRLXJBSjlRT1EyM2JYZW11b25nQVc1N28yTjA5eG96NERFX1dPWjdBTW12SEZaclRtTDA3NWxkUDlGRmN3?oc=5",
-     "zaman": "2026-12-10T21:45+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Thomas Markle, Meghan’s father, pleads not guilty to child sexual abuse material charges",
-     "link": "https://www.theguardian.com/us-news/2026/dec/10/thomas-markle-meghan-plea",
-     "zaman": "2026-12-10T22:37+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Thomas Markle pleads not guilty in Los Angeles to child sex abuse material charges",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY0VkbklyZk9UYmpWc2ZWQVlWdWpMbmVZMTlXVzd3QWwyOG91aUNMRTJlWEtFR1hzdjNKX3ZHNjVXaUVaMVFCTGNfQUpLSF9iUlRIYlFic0Ewd3R3U1l0SHFEbmlqbWVXbUNRLXJBSjlRT1EyM2JYZW11b25nQVc1N28yTjA5eG96NERFX1dPWjdBTW12SEZaclRtTDA3NWxkUDlGRmN3?oc=5",
-     "zaman": "2026-12-10T23:45+00:00"
     }
    ]
   }
