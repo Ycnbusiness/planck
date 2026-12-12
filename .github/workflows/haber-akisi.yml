@@ -27,5 +27,16 @@ jobs:
           git add data/akis/havuz.json data/akis/son.json
           git diff --cached --quiet && exit 0
           git commit -q -m "akış: $(date -u +%H:%M) UTC"
-          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          # Çakışma olursa (iki çalışma üst üste: GitHub zamanlayıcısı + cron-job.org) rebase'i bırak,
+          # en güncel main'e geç, toplayıcıyı yeniden çalıştır ve tekrar dene.
+          for i in 1 2 3; do
+            if git pull -q --rebase origin main && git push -q origin HEAD:main; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 scripts/akis.py
+            git add data/akis/havuz.json data/akis/son.json
+            git diff --cached --quiet && exit 0
+            git commit -q -m "akış: $(date -u +%H:%M) UTC (yeniden)"
+            sleep 5
+          done
           exit 1
