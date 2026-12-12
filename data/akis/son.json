@@ -1,9 +1,13 @@
 {
- "guncelleme": "2026-12-12T13:45+00:00",
+ "guncelleme": "2026-12-12T14:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2248,
- "hatali_akislar": {},
- "iki_kaynakli": 253,
+ "kume_sayisi": 2247,
+ "hatali_akislar": {
+  "France 24": "HTTP Error 403: Forbidden",
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 251,
  "kumeler": [
   {
    "baslik": "A huge blast at a Serbian explosives factory causes fatalities and injures over 1,000",
@@ -1716,6 +1720,51 @@
    ]
   },
   {
+   "baslik": "Who is Gadi Eisenkot, Israel’s new prime minister?",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-11T14:45+00:00",
+   "son": "2026-12-12T14:01+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Who is Gadi Eisenkot, Israel’s new prime minister?",
+     "link": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
+     "zaman": "2026-12-11T14:45+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Gadi Eisenkot sworn in as Israel’s 15th prime minister, ousting Netanyahu",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb25UdWdROVJDSEd1TWtYNmJ6NU1zNW5DUi14VTdkeGs1Vm9mLVRDTU8zb3RqM1dVQlJuLWtjYkJsak04WlVYMk13S3JaanIwMy02a1dpcTJZMnZTR0l6Mll2UUtGdkpEVlQzMkV1cHR2VERMZ2dOV3hZQTVlVXNjaGI1VDgwWWN1emQyajlHZExiQlJvVGExb2ZIMlh5dnNqRERmRkFPZHDSAa4BQVVfeXFMTUdyZ2ZLUEl5VEtCOHI1NXVGVzZodjJHZzE3c2VUYUUtaHR1aDhvd2dPM2szWXBQc1RGTEdWRkdxODhUVTRNaDkycUxyNmF1TmdNYlVDTFJmMXpkSW03ajdGZWVhZ2tRRTdCcW1WMWdhT0pNX1VjeUpJM3FQUV9nelhvbDhZS1pxSUJTaTNnekh1QWEtR2xMcVJmZXF3UXpvallrSk1oR1F6QlFndzRR?oc=5",
+     "zaman": "2026-12-11T18:45+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "The Blogs: Eisenkot is Israel’s 15th Prime Minister",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4dGFxMVMxLS01MFlTV3ZZRWZfYnB4N0tEX0syb0k3OWR5UWpJbmREZUJ6SU10a0hSeF91aktlZUJIN2JNUHNYMFkxbzhyZWdYZkJDS21iNWtpSjlYS2JCcnJmM1BDVW5HYnB6cXgtXzJTcExCQ0ZvbElGUl8?oc=5",
+     "zaman": "2026-12-11T20:45+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Israel Votes, Part IV: Israel Has a New Prime Minister. Meet Gadi Eisenkot",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMTRyZmpScHYtcnhCZDhJcUYyY3NIYm5GT3JyUHJNNEFfM1o3WVZ3aG9EcllaVEV6R2N5QWRtUm5CZjNXcU02WVBtZzAyTkZ0aFV4a1I1NEcwalZmNmNFaWIxcmZwZGUwME9fdERMLV9qb1JqaEFmcEV4UFk2Nk5rTjhvcWVwS2hXejNXeGNobVRCZmhOb0VXTlFWb2phZTJTY2lvOG5JTQ?oc=5",
+     "zaman": "2026-12-12T12:45+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Who is Gadi Eisenkot, Israel’s new prime minister?",
+     "link": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
+     "zaman": "2026-12-12T14:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,600",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1967,35 +2016,6 @@
      "baslik": "Eski eşine 3 milyon dolarlık villa mı aldı? Özcan Deniz'den açıklama geldi",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUERFZGU3RHdGZThWS1c3T1JMQ0ZPTG5RdWtRUmRFakh0VmJxV0lDMGJiSFZOOXpaODlPeVNiRGpPR1pBRmF6TWF5SFNDT21RQndXYVhNX1lFRWFSWkdDdjhfSUdfbjk5VFBiUEZMaUdYcGl4VFBCRTM5bDRGcDFXWlQ2UGhMTG5HQ2ZjT2FNNGJNTl9uazlGTU1pOC1UVXdRTzFDbHBYdVV0X21iNzQzNXZ3?oc=5",
      "zaman": "2026-12-12T08:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ukraine strikes Ust-Luga oil refinery, General Staff confirms, fires reported at Russian Baltic Sea port",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Kyiv Independent",
-    "The Kyiv Independent"
-   ],
-   "ilk": "2026-12-11T14:45+00:00",
-   "son": "2026-12-12T13:45+00:00",
-   "hikaye": [
-    "petrol-akaryakit",
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Ukraine strikes Ust-Luga oil refinery, General Staff confirms, fires reported at Russian Baltic Sea port",
-     "link": "https://kyivindependent.com/fires-reported-at-russian-baltic-sea-port-near-chemical-plant-amid-overnight-drone-attacks/",
-     "zaman": "2026-12-11T14:45+00:00"
-    },
-    {
-     "kaynak": "The Kyiv Independent",
-     "baslik": "Ukraine strikes Ust-Luga oil refinery, General Staff confirms, fires reported at Russian Baltic Sea port",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTWpsN3h2a2xvZEhXLUFQanVRZlpLU0FiZVhWZjVrTURFNkw2V3NXWEx1bE1TYmd6NDJCSnVWazVZckR0TlR4cjdWQm5vMXF1elhqRW9SOUdYZEpEZnNrc0RWQUNZS1dOZG12NXphZnhrdXc0T0NwYkJrOUxfSW1XT3pKcThVYnU3empwcGhYbmVfMElvQ2pNTm52ZmlSTElybkRLYXpLOEJiMkJDNmg5UmlKTDAxMWtuc2VZ?oc=5",
-     "zaman": "2026-12-12T13:45+00:00"
     }
    ]
   },
@@ -2475,34 +2495,6 @@
      "baslik": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0wxY1BnN093ZURtSGhqY2RKZEFMRVlyWFhmS3JOa3VJcXZLU3hTRE0tOXpPbnZERWNONnk0d01CLVVzaFpZYW5pN29PRE9Zczc1NTQ0a3VqOElpeWp4NGlDZi1VVDBHSkVKdFhiODBWcGN4TG1YTGFnRXItNklwbzV5MUt3RVduYlIxNkxnZnAyNlYxVi1zME4zZ3IzZ2RUUHc?oc=5",
      "zaman": "2026-12-12T08:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "OpenAI confirms it will not reveal its hardware device in 2026 as previously planned.",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Fortune",
-    "Reuters"
-   ],
-   "ilk": "2026-12-12T03:01+00:00",
-   "son": "2026-12-12T07:45+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "OpenAI will not reveal hardware device in 2026 as planned, Fortune reports",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ25NWDNNR0kxZFAta2hQVXN3NnFHREEwQU1lZWQ5Tnc2SWQ1VUJiUUVFcGc5ajJFOTZidmJscGZzM0lhc2ZhRVBQWHJrNTRzWHhYVEFZLUJjN3pmZWhKQ0lMdktfZGVGMXJwSVVBa0pkZzZodEM5Q2dFdkVvVExXZlAwdTVsSk11a2NyQ3FVTGhKdTZDcS10RHFINmZJSEpxR1JiUjJlSWJtQS1kckhhTmVuOW8zOFlXQTA5RGxHU0xrZDZ6Y3E4?oc=5",
-     "zaman": "2026-12-12T03:01+00:00"
-    },
-    {
-     "kaynak": "Fortune",
-     "baslik": "OpenAI confirms it will not reveal its hardware device in 2026 as previously planned.",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONFBXMXFTRHlXc0Q1dk9ocnJlLS1YYWt3S2dmN0drLUNFYWxlc1RZd0VpUC10VmxpNS1PcXJiSjZRamRMZXNnSngyd2ZlaWpRYV84dm5zd3pNTE5XYm1EbUtQVlpralIyVTlTNlBhbXRVaElMUUN1TTFtbllSTFV1NDFsQ1dvSVBkeWJZMnBqeHNNQmhYMWwtZ19ya0wwZUpjYmktSkI4ZGFRMFhuVXc2czAtQnVidlFRNkJwNHVfeUNhMWc2clVSbWRCSUZxREJob0Nn?oc=5",
-     "zaman": "2026-12-12T07:45+00:00"
     }
    ]
   },
@@ -3098,6 +3090,34 @@
    ]
   },
   {
+   "baslik": "OpenAI confirms it will not reveal its hardware device in 2026 as previously planned.",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Fortune",
+    "Reuters"
+   ],
+   "ilk": "2026-12-12T03:01+00:00",
+   "son": "2026-12-12T07:45+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "OpenAI will not reveal hardware device in 2026 as planned, Fortune reports",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ25NWDNNR0kxZFAta2hQVXN3NnFHREEwQU1lZWQ5Tnc2SWQ1VUJiUUVFcGc5ajJFOTZidmJscGZzM0lhc2ZhRVBQWHJrNTRzWHhYVEFZLUJjN3pmZWhKQ0lMdktfZGVGMXJwSVVBa0pkZzZodEM5Q2dFdkVvVExXZlAwdTVsSk11a2NyQ3FVTGhKdTZDcS10RHFINmZJSEpxR1JiUjJlSWJtQS1kckhhTmVuOW8zOFlXQTA5RGxHU0xrZDZ6Y3E4?oc=5",
+     "zaman": "2026-12-12T03:01+00:00"
+    },
+    {
+     "kaynak": "Fortune",
+     "baslik": "OpenAI confirms it will not reveal its hardware device in 2026 as previously planned.",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONFBXMXFTRHlXc0Q1dk9ocnJlLS1YYWt3S2dmN0drLUNFYWxlc1RZd0VpUC10VmxpNS1PcXJiSjZRamRMZXNnSngyd2ZlaWpRYV84dm5zd3pNTE5XYm1EbUtQVlpralIyVTlTNlBhbXRVaElMUUN1TTFtbllSTFV1NDFsQ1dvSVBkeWJZMnBqeHNNQmhYMWwtZ19ya0wwZUpjYmktSkI4ZGFRMFhuVXc2czAtQnVidlFRNkJwNHVfeUNhMWc2clVSbWRCSUZxREJob0Nn?oc=5",
+     "zaman": "2026-12-12T07:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3513,34 +3533,6 @@
      "baslik": "Most data centers planned in Texas ‘have no end-use customer under contract’",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1VHREpadEF1U1B2Rnlwby1OMjJmVFRjV3d0UTJ0ZTlyaVJNbXAxS2d1SUI0SmNjRlpuNzQ5SkZGSkViOHBxN1c2RGtjUURpaFhEa0R4ZWhRdlA4bk9BTE9OX0oyTk4wVkVqM0NMQUlGV25mS3pDZ2tmSHZWS3dCOUd4Q3hrRUVsLXNIdV9tOFU5Wmk3XzRITzFhQ2hPTFhPZ3JTdUdjTTdFUVIzajZoak1XUQ?oc=5",
      "zaman": "2026-12-12T01:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Yemen’s Houthis threaten Saudi capital’s towers, Jeddah port",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Reuters",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-11T14:45+00:00",
-   "son": "2026-12-12T00:45+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Yemen's Houthis threaten Saudi capital's towers, Jeddah port",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlSc1VxNUZod1FSNVZtY2F0SkhSbU1yRWpfLTRTSjBaWS1Sd0R5VHN6ZjFaaEx0SEJZako2ODdVeU1UaWF4OHNmT2h1MEJsV2FHcTZyTE1oYXUyUUNseEVFZV9QbW5odU56LXI2eF9naEg3WUxmcHYzUExLaTlxTEljNkl6YXNMT2dGOG80V2xxMlYzQmRvd1V0UHVzUjNYUTFQTmFPOERVcFpjdFRIeg?oc=5",
-     "zaman": "2026-12-11T14:45+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Yemen’s Houthis threaten Saudi capital’s towers, Jeddah port",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUkQ1bHA1UVViT1V4Z0p6SnlNei15dWRlMXNwUzU2cXFBM09hSEFuZGpmTFB6WW9NeFVORmJpRzFic1V6WVlrM0ViR184UTNUY1ZmSlREOGNRWUZrN2I5SmlKT1dISEJWVVExQ25uUlJQUVZqWGNSY1NWbHNjR3lXSDl4SW9rODd2eXFpVTNuTU5GeGViaWh5Ulk5Ui1rRkpDZmF0bVRB?oc=5",
-     "zaman": "2026-12-12T00:45+00:00"
     }
    ]
   },
@@ -4301,59 +4293,92 @@
    ]
   },
   {
-   "baslik": "Votes and Verdicts: AI and the End of Tax Returns",
+   "baslik": "Coatue’s Peter Wallace Exits Firm, Financial Times Reports",
    "kaynak_sayisi": 2,
    "kaynaklar": [
     "Bloomberg",
     "Bloomberg.com"
    ],
-   "ilk": "2026-12-11T14:45+00:00",
-   "son": "2026-12-11T15:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 5.5,
+   "ilk": "2026-12-12T11:45+00:00",
+   "son": "2026-12-12T14:01+00:00",
+   "hikaye": [],
+   "puan": 5,
    "linkler": [
     {
      "kaynak": "Bloomberg",
-     "baslik": "Votes and Verdicts: AI and the End of Tax Returns",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTEpCUFNROF84TzlrZW5uREE4MUZobHlTMXZXeGtmd1ljR1VfT2xkeXFURHZFaE9MdHNEQmRGMVVTN1lud1dGaE9GUWRRdTUzVnVGOGNkTFF0RWw2VXh3akhpQ2xkOEFlM3JBNjZJaWZ5WVNtXy1qUkhROTBhZ0NqTG1PUU1HSlVPOXY1ZjBEd1hqeUFVN3NxaVYyemlwSTZHaTRuOFVkVEc2U3ktS2c?oc=5",
-     "zaman": "2026-12-11T14:45+00:00"
+     "baslik": "Coatue’s Peter Wallace Exits Firm, Financial Times Reports",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLWQ4NHd4aHNkREJoUE1kZG5GR1pPQUh0bi1nakdWa1l1UTY5U3V2RGEzYUNJekdobGhXVjVtZDg0dlVEUVl2SjNDWmQ2VGpla3daV19CbzlfSXoyNlpBcHVTbHh3VFlWRXpVUE1yWFNCSnQ0cFNKVXlhR09vYUI5NjFfQUxRNWd6b3JtcENzc2Q1TEZVS29PbjN4dkMyN0N1SUowN1Q2MFFfLXVzRjdWT0l1bnhsc0xWMlgyZTFWWVFhZ1pRVE9wXzBKT3VRczA?oc=5",
+     "zaman": "2026-12-12T11:45+00:00"
     },
     {
      "kaynak": "Bloomberg.com",
-     "baslik": "Votes and Verdicts: AI and the End of Tax Returns",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTEpCUFNROF84TzlrZW5uREE4MUZobHlTMXZXeGtmd1ljR1VfT2xkeXFURHZFaE9MdHNEQmRGMVVTN1lud1dGaE9GUWRRdTUzVnVGOGNkTFF0RWw2VXh3akhpQ2xkOEFlM3JBNjZJaWZ5WVNtXy1qUkhROTBhZ0NqTG1PUU1HSlVPOXY1ZjBEd1hqeUFVN3NxaVYyemlwSTZHaTRuOFVkVEc2U3ktS2c?oc=5",
-     "zaman": "2026-12-11T15:01+00:00"
+     "baslik": "Coatue’s Peter Wallace Exits Firm, Financial Times Reports",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc0c0QzZnVHdQTXQzejVjcjQ5LVVTa21ueW9URlA3TjFfMW1zQlQwZGgxQUlyVlZrazdHV1Z6T0NHTU1HOS1CU2RTQ0RRUVVWazhFUGZ0NHBiWkd2TnhUY1Nfd2E0V21aR2h0Uk01TXBCT3JCX1l6MV9HQU9PMG9yT2RLSElvV0VBakVxOVBwbFo5TGZUWUkzbmFqdnVnX0VOcHQ0LWNSZ1dZUHNz?oc=5",
+     "zaman": "2026-12-12T14:01+00:00"
     }
    ]
   },
   {
-   "baslik": "Stocks Open Mixed, Oil Plunges, Nvidia Global Gatekeeper, More",
+   "baslik": "11 killed, over 1,600 injured in massive blast at Serbian explosives factory",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
+    "Anadolu (EN)",
+    "Euronews"
    ],
-   "ilk": "2026-12-11T14:45+00:00",
-   "son": "2026-12-11T15:01+00:00",
-   "hikaye": [
-    "petrol-akaryakit",
-    "abd-cin-teknoloji"
-   ],
-   "puan": 5.5,
+   "ilk": "2026-12-12T12:15+00:00",
+   "son": "2026-12-12T14:01+00:00",
+   "hikaye": [],
+   "puan": 5,
    "linkler": [
     {
-     "kaynak": "Bloomberg",
-     "baslik": "Stocks Open Mixed, Oil Plunges, Nvidia Global Gatekeeper, More",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ0RsZmhMQ21wVGVZZEl0YXl2dThIMXVFN05hV1I4VWNLN2o2RUI5XzQ3SDhDZXRiY3VobXlCemJwbVd3N1NDSlYybnlpeUF4NW1lRmlRS1p4c3NPZmYxR0RXSk5MajJmZlFYb0pnN2lJaDd1amN6cjVDZHdpVVdXYTR5dE9HQTVVVXRrNjV2REZKZVQ2NFJ0eEhCanpJeDFrZUdiQlMwbVZrclk?oc=5",
-     "zaman": "2026-12-11T14:45+00:00"
+     "kaynak": "Anadolu (EN)",
+     "baslik": "More than 1,000 injured in massive blast at Serbian explosives factory: Health Ministry",
+     "link": "https://www.aa.com.tr/en/world/more-than-1-000-injured-in-massive-blast-at-serbian-explosives-factory-health-ministry/4156755",
+     "zaman": "2026-12-12T12:15+00:00"
     },
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Stocks Open Mixed, Oil Plunges, Nvidia Global Gatekeeper, More",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ0RsZmhMQ21wVGVZZEl0YXl2dThIMXVFN05hV1I4VWNLN2o2RUI5XzQ3SDhDZXRiY3VobXlCemJwbVd3N1NDSlYybnlpeUF4NW1lRmlRS1p4c3NPZmYxR0RXSk5MajJmZlFYb0pnN2lJaDd1amN6cjVDZHdpVVdXYTR5dE9HQTVVVXRrNjV2REZKZVQ2NFJ0eEhCanpJeDFrZUdiQlMwbVZrclk?oc=5",
-     "zaman": "2026-12-11T15:01+00:00"
+     "kaynak": "Anadolu (EN)",
+     "baslik": "7 killed, over 1,300 injured in massive blast at Serbian explosives factory",
+     "link": "https://www.aa.com.tr/en/world/7-killed-over-1-300-injured-in-massive-blast-at-serbian-explosives-factory/4156755",
+     "zaman": "2026-12-12T13:30+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "At least eleven killed, more than 1,300 injured in Serbian factory blast",
+     "link": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
+     "zaman": "2026-12-12T14:01+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "11 killed, over 1,600 injured in massive blast at Serbian explosives factory",
+     "link": "https://www.aa.com.tr/en/world/11-killed-over-1-600-injured-in-massive-blast-at-serbian-explosives-factory/4156755",
+     "zaman": "2026-12-12T14:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ertuğrul Özkök | Selda Bağcan, yıllar önce kendisine gönderilen imzasız bir mektubu önceki gece niye açıkladı?",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Ekonomim",
+    "T24"
+   ],
+   "ilk": "2026-12-12T13:30+00:00",
+   "son": "2026-12-12T14:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Ekonomim",
+     "baslik": "Selda Bağcan, yıllar önce kendisine gönderilen imzasız bir mektubu önceki gece niye açıkladı?",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ3QyQ3JuR3RHTVRTemNJclZXZUtGbkhBX1lhY1BrYm5HS2ZpWE15Y2xlYVNjWFZrXzJZQ1pOZG9GV1plb0tKcWpOdlYtdUdSTXMyUHlSNVNOSTc1bmNXdi0ya3ZVM0swS0g4dl9sZktRTmtvRVFSMEpmUVpwUWJKVm1NNEFiMWxQSEdkTnNCSmhzMTZRMnhxRVo1cFNXeWFCYnA0M2dLWVQ1cG1lRXV1bW9WZEphYXM0TEVTdnhPUE9qYWtVNEFaWnd1U0xPR0h4?oc=5",
+     "zaman": "2026-12-12T13:30+00:00"
+    },
+    {
+     "kaynak": "T24",
+     "baslik": "Ertuğrul Özkök | Selda Bağcan, yıllar önce kendisine gönderilen imzasız bir mektubu önceki gece niye açıkladı?",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZmhTMEVGOURmUmhDWjNOeHRkMHU4d1padlFQRGpzZ21jcjBmWTY5SFpwVVdtR3JBVEpfRGVKU0RLXzZKYWpBTE1HUGNURFMyenUtNHZQT1pqRHVyejdCZjRKclZWUjROMFFIM1hoOUpzR0lwVkdOTUFnME1iNnlZdDNoUjFoSHVoMGt2NHVUZVktVFVHazNyT0lFRmRsNHNQRHRQU0YwY0RZSWMwYXJhQjRTdnByZnJfX2s2THd3VTYzcVUyNmp1VmR0TUZvOG1JSEZSQU1qRQ?oc=5",
+     "zaman": "2026-12-12T14:01+00:00"
     }
    ]
   },
@@ -4626,44 +4651,6 @@
      "baslik": "Pet Owners Are Rethinking How to Say Goodbye",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaWk0ZHIxeTVScURFREZoTXN6ME90dzc5MFJpVDFVS1BmaEtzZ1Rkb2lPQXlkc2thMmttQk0xOG11TkJFUWVWX2FJOE9JQzl3ekNOU2Y1d21TWkkxRURjM1c3MVYyT3dWakZRWFdYNXE2emRuYnBTOC1FTXFZRURWWVRtVEc0akIxRFRiTC1Rc09maE1sd19qczF0Y0xZSVdGNHlWTVR3eFJ4Q1hvemJJ?oc=5",
      "zaman": "2026-12-12T13:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Israel Votes, Part IV: Israel Has a New Prime Minister. Meet Gadi Eisenkot",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC World",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-11T14:45+00:00",
-   "son": "2026-12-12T12:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Who is Gadi Eisenkot, Israel’s new prime minister?",
-     "link": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
-     "zaman": "2026-12-11T14:45+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Gadi Eisenkot sworn in as Israel’s 15th prime minister, ousting Netanyahu",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb25UdWdROVJDSEd1TWtYNmJ6NU1zNW5DUi14VTdkeGs1Vm9mLVRDTU8zb3RqM1dVQlJuLWtjYkJsak04WlVYMk13S3JaanIwMy02a1dpcTJZMnZTR0l6Mll2UUtGdkpEVlQzMkV1cHR2VERMZ2dOV3hZQTVlVXNjaGI1VDgwWWN1emQyajlHZExiQlJvVGExb2ZIMlh5dnNqRERmRkFPZHDSAa4BQVVfeXFMTUdyZ2ZLUEl5VEtCOHI1NXVGVzZodjJHZzE3c2VUYUUtaHR1aDhvd2dPM2szWXBQc1RGTEdWRkdxODhUVTRNaDkycUxyNmF1TmdNYlVDTFJmMXpkSW03ajdGZWVhZ2tRRTdCcW1WMWdhT0pNX1VjeUpJM3FQUV9nelhvbDhZS1pxSUJTaTNnekh1QWEtR2xMcVJmZXF3UXpvallrSk1oR1F6QlFndzRR?oc=5",
-     "zaman": "2026-12-11T18:45+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "The Blogs: Eisenkot is Israel’s 15th Prime Minister",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4dGFxMVMxLS01MFlTV3ZZRWZfYnB4N0tEX0syb0k3OWR5UWpJbmREZUJ6SU10a0hSeF91aktlZUJIN2JNUHNYMFkxbzhyZWdYZkJDS21iNWtpSjlYS2JCcnJmM1BDVW5HYnB6cXgtXzJTcExCQ0ZvbElGUl8?oc=5",
-     "zaman": "2026-12-11T20:45+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Israel Votes, Part IV: Israel Has a New Prime Minister. Meet Gadi Eisenkot",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMTRyZmpScHYtcnhCZDhJcUYyY3NIYm5GT3JyUHJNNEFfM1o3WVZ3aG9EcllaVEV6R2N5QWRtUm5CZjNXcU02WVBtZzAyTkZ0aFV4a1I1NEcwalZmNmNFaWIxcmZwZGUwME9fdERMLV9qb1JqaEFmcEV4UFk2Nk5rTjhvcWVwS2hXejNXeGNobVRCZmhOb0VXTlFWb2phZTJTY2lvOG5JTQ?oc=5",
-     "zaman": "2026-12-12T12:45+00:00"
     }
    ]
   },
@@ -5418,28 +5405,191 @@
    ]
   },
   {
-   "baslik": "MR sonuçlarını duyurdu: Beşiktaş'tan Trossard ve Ndidi için sakatlık açıklaması",
-   "kaynak_sayisi": 2,
+   "baslik": "Ex-Catalan president renews independence call after returning to Spain from exile",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Cumhuriyet",
-    "NTVSpor"
+    "BBC World"
    ],
-   "ilk": "2026-12-11T22:01+00:00",
-   "son": "2026-12-12T07:45+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-12T14:01+00:00",
+   "son": "2026-12-12T14:01+00:00",
+   "hikaye": [
+    "ispanya-siyaset"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "NTVSpor",
-     "baslik": "Beşiktaş'tan Trossard ve Ndidi için sakatlık açıklaması: Sahalara ne zaman dönecekler?",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONHM4UUJVWTIyelVVczhESWpSc0VFRlpxUWdoRXVUZXlDX2JnWHFvekNscUxOdzBLVkpBZUwzNUxHbDdFcGRYZmlhd3VZbmtUQ3NDM21OVVJXWUhFSVFzZ1Q2MGJydmRsaHB5QU1EVXZyVzBaVjdIaEhfcFFrZFFVb3BVNU9WQ1J3WjVnUE1wTW1ud2hHUlBGZ0lkcU9HVkZOVHh1N1BaNFRoc1FCZWlkVGFBZDBKNGNiOTZoUXExVlU5U2FoUThv0gHMAUFVX3lxTFAxM1FuOTFIVXNKZ3M5QkMwVlByRWVPR19KcEFEUVBzbmU0WmpHSS0zQ0ZyM0JCbk9WN244YldxV2RzNXVLQ054Z2FzdDZscnBuS09pSndDcVh6R1JaaFE2LXp5Ul9iR2hiM3g1TFRIbHlCR3JfUzZHek1mTmZqYmN1OEZERDhxei1reTZqY1RONHpUOG5FVnBpdkxWSVhEUTdwUlQ3cWtEd2JUT1VJZElDMnl1UDVjLUhueGJQVVNhTWhFMUoxblM4bVl6cQ?oc=5",
-     "zaman": "2026-12-11T22:01+00:00"
-    },
+     "kaynak": "BBC World",
+     "baslik": "Ex-Catalan president renews independence call after returning to Spain from exile",
+     "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-12T14:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Carles Puigdemont returns to Spain, says his return is 'a form of victory'",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Euronews"
+   ],
+   "ilk": "2026-12-12T14:01+00:00",
+   "son": "2026-12-12T14:01+00:00",
+   "hikaye": [
+    "ispanya-siyaset"
+   ],
+   "puan": 4.5,
+   "linkler": [
     {
-     "kaynak": "Cumhuriyet",
-     "baslik": "MR sonuçlarını duyurdu: Beşiktaş'tan Trossard ve Ndidi için sakatlık açıklaması",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTS12TnBLMkZUNVVIdm1mcUpsNWZkX3pXV2kzUUZ0WXA2RVI2YmY0SWJsN0VhNzZFWDZPd1dfeVQ3endDY2JENTdYREtiV0M2SmNpZGZPLTVWVlJmZnRuYWgtZlJ1RVhyTnR2V1lRYk5NT3JuSUp1YmdhSHRzSmllb3RjYzBsV2hTSnNqOGNieXRBS2Q1bHlOcmhIWklNSm9Td1lwX1VjSGdUUUR6bkF6cmFCTkpETEJlRXBKLVVB?oc=5",
-     "zaman": "2026-12-12T07:45+00:00"
+     "kaynak": "Euronews",
+     "baslik": "Carles Puigdemont returns to Spain, says his return is 'a form of victory'",
+     "link": "https://www.euronews.com/2026/12/12/carles-puigdemont-returns-to-spain-says-his-return-is-a-form-of-victory",
+     "zaman": "2026-12-12T14:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Several wounded in Houthi attack on Coast Guard headquarters in Yemen’s Aden: Government",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-12T14:01+00:00",
+   "son": "2026-12-12T14:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Several wounded in Houthi attack on Coast Guard headquarters in Yemen’s Aden: Government",
+     "link": "https://www.aa.com.tr/en/middle-east/several-wounded-in-houthi-attack-on-coast-guard-headquarters-in-yemen-s-aden-government/4156840",
+     "zaman": "2026-12-12T14:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Fifty percent of Iran's gas production capacity restored after damage during war, says official",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Middle East Eye"
+   ],
+   "ilk": "2026-12-12T14:01+00:00",
+   "son": "2026-12-12T14:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Fifty percent of Iran's gas production capacity restored after damage during war, says official",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdXMxM3BWdlN6SlNCcEx3cm1DWnh4UDJXV1hoaURySDJRU0pCVXVIZGJoMDdxSnR6RkFPcVFpdDc2MkY3TXpfUERoQXBuSDBnR0tiX0NjNFVMc05kOE1ldlBEd0dQb0QtenZ0ZWd3MHFlNklrRnRFY2RBRUwwaGxSa1h1UkQtZ3dUNzFWcmFMcUwzYlR2aktNT0gyUHVzRmVEZEtxQXNfVFpoa3BIbDVkRkVIUDk0UlVjUW9FbEpIeGMxTWMx?oc=5",
+     "zaman": "2026-12-12T14:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Azovstal defenders' families suspend promoting rallies across Ukraine after Russian attack in Zaporizhzhia",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Kyiv Independent"
+   ],
+   "ilk": "2026-12-12T14:01+00:00",
+   "son": "2026-12-12T14:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "Azovstal defenders' families suspend promoting rallies across Ukraine after Russian attack in Zaporizhzhia",
+     "link": "https://kyivindependent.com/azovstal-defenders-families-suspend-promoting-rallies-across-ukraine-after-russian-attack-in-zaporizhzhia/",
+     "zaman": "2026-12-12T14:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Mitsui Fudosan to launch quantum industry networking hub in Tokyo",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Nikkei Asia"
+   ],
+   "ilk": "2026-12-12T14:01+00:00",
+   "son": "2026-12-12T14:01+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Nikkei Asia",
+     "baslik": "Mitsui Fudosan to launch quantum industry networking hub in Tokyo",
+     "link": "https://asia.nikkei.com/business/markets/property/mitsui-fudosan-to-launch-quantum-industry-networking-hub-in-tokyo",
+     "zaman": "2026-12-12T14:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "New Zealand edge towards rare win over Australia",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-12T14:01+00:00",
+   "son": "2026-12-12T14:01+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "New Zealand edge towards rare win over Australia",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObnk4OU9pcE9PMVVYYXJDdmhLV2lRNlBtVjZKWmpKSmFweGFVV2xpM2RBeHAySmhxU21qZF9HV0ZpME5WWW9DSnBISWJaS3h3aUJuemNGdzdZUXY5T2VZcXhMZEhkd2I1dnZkRzBYcUpWU01udnZTZmxOSXlIRnZfZGV4N0czOXU0QU0tb3hXSmNjcGVGbkotUlhOUV9UWThk?oc=5",
+     "zaman": "2026-12-12T14:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "LOT Polish Airlines external service provider hit by cyberattack, PGL says",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-12T14:01+00:00",
+   "son": "2026-12-12T14:01+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "LOT Polish Airlines external service provider hit by cyberattack, PGL says",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWFZCSFpoQmp0Wl82YUVjMWs1QUl2TmNkVWFXZE9JbXNiaE0tbzBsY0pvOUNScmFGR2ViczZWVm1oRFpUSGtoZUV6cksxTXB2Z0VRbkdGeUFyOXBXRzhkaF9WUVJKOERMaTEtUW5CX0N0cHlvcmlfZ05sanZKckhNbjFpM1VMeWZIWlRneFAweWNmRUQtbW1ZSlFLeDRuT0lMeV9Cd3hBdkdyVU5IZmxhTWI3MjdTUS1Ua1lZazRDWDVaSnpK?oc=5",
+     "zaman": "2026-12-12T14:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Big Bash breaks new ground as Perth Scorchers beat Melbourne Renegades on Indian soil",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "AP News"
+   ],
+   "ilk": "2026-12-12T14:01+00:00",
+   "son": "2026-12-12T14:01+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Big Bash breaks new ground as Perth Scorchers beat Melbourne Renegades on Indian soil",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNekdweXpzZlVwWE5XZFR6NlBrRTdYVkQ1Vl82RFBDWUY5OGU5bjhrWnlpZnpjbjY3UURlRkZoeEFKRTlXNFRqeDVUUzNiUUExcnE3TFpWTjJlYlBiekRNSXZzVzUtcTBDOUR5bjJEbWQ4c1JfaGpjYkJfNEpwZy1GSEYzanNveExBU1UtYUZlWTBHV0RYd0JQa0xDZ3IyY2pGSnpnenlRU05sUWRxTWs4?oc=5",
+     "zaman": "2026-12-12T14:01+00:00"
     }
    ]
   },
@@ -5481,6 +5631,28 @@
      "kaynak": "CNN Türk Finans",
      "baslik": "Altında dengeleri değiştiren Fed kararı! 2027 beklentisi satış getirdi",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQWw3bGlMbFBEVXp4amh5WlR6Y3ZkWWZZbWU5emhqQk02cFBkZ0l6SVlpc0NMMUxLdjViVnhueTZiTTNCdzdEd3BNUjhCcER2UHZTNmR0S0k0TGVhNW82eWFCcWpuRHNhYVptc2FRbHRJWGlfeFhuRFhadmF6WGRjdzlHRDc0RFJOYUhBSVctTGpJVWJ4T3dmUDhvbjRNeldYalN1WTB2cGVfaGI4WjRiVEtBOWNnNUNna0U0dzJjTzVwUjRaWnc?oc=5",
+     "zaman": "2026-12-12T13:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ukraine strikes Ust-Luga oil refinery, General Staff confirms, fires reported at Russian Baltic Sea port",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "The Kyiv Independent"
+   ],
+   "ilk": "2026-12-12T13:45+00:00",
+   "son": "2026-12-12T13:45+00:00",
+   "hikaye": [
+    "petrol-akaryakit",
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "The Kyiv Independent",
+     "baslik": "Ukraine strikes Ust-Luga oil refinery, General Staff confirms, fires reported at Russian Baltic Sea port",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTWpsN3h2a2xvZEhXLUFQanVRZlpLU0FiZVhWZjVrTURFNkw2V3NXWEx1bE1TYmd6NDJCSnVWazVZckR0TlR4cjdWQm5vMXF1elhqRW9SOUdYZEpEZnNrc0RWQUNZS1dOZG12NXphZnhrdXc0T0NwYkJrOUxfSW1XT3pKcThVYnU3empwcGhYbmVfMElvQ2pNTm52ZmlSTElybkRLYXpLOEJiMkJDNmg5UmlKTDAxMWtuc2VZ?oc=5",
      "zaman": "2026-12-12T13:45+00:00"
     }
    ]
@@ -6152,175 +6324,6 @@
      "baslik": "Cyberattack onslaught has companies shuffling staff and racing to hire",
      "link": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
      "zaman": "2026-12-12T12:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Russia hopes G20 summit will help restore global economic cooperation",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-12T12:15+00:00",
-   "son": "2026-12-12T12:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Russia hopes G20 summit will help restore global economic cooperation",
-     "link": "https://www.aa.com.tr/en/world/russia-hopes-g20-summit-will-help-restore-global-economic-cooperation/4156752",
-     "zaman": "2026-12-12T12:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "BBC Business"
-   ],
-   "ilk": "2026-12-12T12:01+00:00",
-   "son": "2026-12-12T12:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "BBC Business",
-     "baslik": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-     "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-12T12:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ukraine: Four killed in car explosion in central Kyiv",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Euronews"
-   ],
-   "ilk": "2026-12-12T12:01+00:00",
-   "son": "2026-12-12T12:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Ukraine: Four killed in car explosion in central Kyiv",
-     "link": "https://www.euronews.com/video/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv",
-     "zaman": "2026-12-12T12:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Clayton has record test debut but New Zealand still has Australia in strife in 1st cricket test",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "AP News"
-   ],
-   "ilk": "2026-12-12T11:45+00:00",
-   "son": "2026-12-12T11:45+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Clayton has record test debut but New Zealand still has Australia in strife in 1st cricket test",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd0YyRUF0cy1zcHphR09YZEVJRGNlYWVoVzNrbThGZkpOazBWNXY5X0RQSVNBcTBvUExmdWxUYlk5MEx0NW53NVNJbERhVEhva21GMnJsZ3Fkd2Z4WmlreXlSSFFIRWE5R3FDNUg2UGJ2X2hjN1o3dndmdTdjX3VCbFBaMmVqUVZVdnlsVU5MYW5kUVA0QXZXR0JwNzNZSFU?oc=5",
-     "zaman": "2026-12-12T11:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Yılın 10 ayında Türkiye'ye 9,4 milyar dolar uluslararası doğrudan yatırım geldi",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Uzmanpara"
-   ],
-   "ilk": "2026-12-12T11:45+00:00",
-   "son": "2026-12-12T11:45+00:00",
-   "hikaye": [
-    "turkiye-ekonomi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Uzmanpara",
-     "baslik": "Yılın 10 ayında Türkiye'ye 9,4 milyar dolar uluslararası doğrudan yatırım geldi",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcGktdTBYck1uM3FWS0N1eW11bVJGbmQzSWN4eGRhNHBLYnRZSXJYRWpFdEpRN1FHZ3dYSlpwQlMwOWdZQnlSU1d6LTQtbmdFeHBpb05YaEUzVEk3RjBwSzE3RW0xbWlXOUpTcXViNjdlLUtkeFJiR2x4YjUwNlNDOGJUVG5tcUFNdldyZ2RDMHVTdVNxOTZ4Nm1SeE5oUmN5MUMwQ3BIaDR1c3UzQThmRVhEMkZlZ1ZMbXBvWXlHT3AwSjZaTVo3Z1VB?oc=5",
-     "zaman": "2026-12-12T11:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ukraine Intensifies Long-Range Strikes Against Russia’s Weapons Industry",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Kyiv Post"
-   ],
-   "ilk": "2026-12-12T11:45+00:00",
-   "son": "2026-12-12T11:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna",
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Post",
-     "baslik": "Ukraine Intensifies Long-Range Strikes Against Russia’s Weapons Industry",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5WRDFFMW5NQXNFWTF2a2J4X2x1aFhnQ2VfTWZCUHNvQ1NJZm9NUlBoSU54dm1kV2NiSUJfMUVraWo4aEFvN2k5Y3VUbw?oc=5",
-     "zaman": "2026-12-12T11:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Washington’dan peş peşe F-35 sinyalleri! Erdoğan’ın Miami gündeminde iki kritik dosya",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Takvim"
-   ],
-   "ilk": "2026-12-12T11:30+00:00",
-   "son": "2026-12-12T11:30+00:00",
-   "hikaye": [
-    "turkiye-abd-savunma"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Takvim",
-     "baslik": "Washington’dan peş peşe F-35 sinyalleri! Erdoğan’ın Miami gündeminde iki kritik dosya",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb0VhU1k5ZTFRY3hISy1iT2pCNmxBZTZwb0k5QkNjdUJ4cHdwSzk5WjlrZU02RXljSDN2M0ZtTXVpSXFzc3NlcTcycXRwcVE0aUNibEMzRk43SUtUZmVFN2RubHNQalc4aGNycDhWei13cG9mQ25kZjJ6dms2SXVXMmZ2WWtNdV9OWHVJV3NOMG0?oc=5",
-     "zaman": "2026-12-12T11:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "OpenAI GPT-6.3 Astra'yı tanıttı: Rakiplerini geride bıraktı",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "KARAR"
-   ],
-   "ilk": "2026-12-12T11:30+00:00",
-   "son": "2026-12-12T11:30+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "KARAR",
-     "baslik": "OpenAI GPT-6.3 Astra'yı tanıttı: Rakiplerini geride bıraktı",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTlRac3lpWUZ1aVVreG5Ta1hDeVJhQnNaakhNTWRSVDJSeG55SFhiR1licE1WTHJpTGVpSEZDbkNKcUY0cVY4dC12Uy1ua0pCUzdRbzJpNkFWZUxQX09RM3dBa0RhbGptMWZtcGtXR0ptOF8tVURSVEk3TVpQV2p5cGx3ZkxjV2xSbkp6Q3VjTnRKVUZMcG1xbDJ5cnQ4emlIazg4Y2x5SDZBdFk?oc=5",
-     "zaman": "2026-12-12T11:30+00:00"
     }
    ]
   }
