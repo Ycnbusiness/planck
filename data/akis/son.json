@@ -1,10 +1,16 @@
 {
- "guncelleme": "2026-12-12T06:30+00:00",
+ "guncelleme": "2026-12-12T06:45+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2243,
+ "kume_sayisi": 2241,
  "hatali_akislar": {
-  "Middle East Eye": "HTTP Error 429: Too Many Requests",
-  "Google News TR": "HTTP Error 429: Too Many Requests",
+  "Times of Israel": "HTTP Error 503: Service Unavailable",
+  "Middle East Eye": "HTTP Error 503: Service Unavailable",
+  "Google News: Reuters": "HTTP Error 503: Service Unavailable",
+  "Google News: AP": "HTTP Error 503: Service Unavailable",
+  "Google News: Bloomberg": "HTTP Error 503: Service Unavailable",
+  "Google News TR": "HTTP Error 503: Service Unavailable",
+  "Google News World": "HTTP Error 503: Service Unavailable",
+  "Google News Business": "HTTP Error 503: Service Unavailable",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
  "iki_kaynakli": 296,
@@ -587,6 +593,47 @@
    ]
   },
   {
+   "baslik": "Ryanair reports data breach affecting up to 500,000 passengers",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "BBC Business",
+    "DW",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-11T19:46+00:00",
+   "son": "2026-12-12T06:45+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Ryanair data breach exposes details of half a million passengers",
+     "link": "https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers",
+     "zaman": "2026-12-11T19:46+00:00"
+    },
+    {
+     "kaynak": "BBC Business",
+     "baslik": "Ryanair reports data breach, affecting half a million passengers",
+     "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-11T21:45+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "Ryanair data breach exposes personal details of 500,000 passengers",
+     "link": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-12T03:45+00:00"
+    },
+    {
+     "kaynak": "BBC Business",
+     "baslik": "Ryanair reports data breach affecting up to 500,000 passengers",
+     "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-12T06:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -700,41 +747,6 @@
      "baslik": "Maryland Declares Emergency in Cyber Attack",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTnNMd1owTjZ5Skc4U1BqZVlHdlJsczFGMHp4UDRfUE9GWk02RGdZX1liNU9VOFVJakxQNEJzLWpROHBBa1BlM2hXN0JLd2x4dFkzU2xVamJMMXhMUXNZWWM1Z0lEQ1A4bFRZSThReE1WVjlKSkEtOGs0S0w0ejh4cjdYREJFMWl6b1FmWA?oc=5",
      "zaman": "2026-12-12T04:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ryanair data breach exposes personal details of 500,000 passengers",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "BBC Business",
-    "DW",
-    "Guardian World"
-   ],
-   "ilk": "2026-12-11T19:46+00:00",
-   "son": "2026-12-12T03:45+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Ryanair data breach exposes details of half a million passengers",
-     "link": "https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers",
-     "zaman": "2026-12-11T19:46+00:00"
-    },
-    {
-     "kaynak": "BBC Business",
-     "baslik": "Ryanair reports data breach, affecting half a million passengers",
-     "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-11T21:45+00:00"
-    },
-    {
-     "kaynak": "DW",
-     "baslik": "Ryanair data breach exposes personal details of 500,000 passengers",
-     "link": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-12T03:45+00:00"
     }
    ]
   },
@@ -5649,54 +5661,29 @@
    ]
   },
   {
-   "baslik": "Ahmet Türk Mardin Belediyesi'nde: 'Adımları önemsiyoruz ama yeterli görmüyoruz'",
-   "kaynak_sayisi": 2,
+   "baslik": "2027 Women's World Cup: France to face Iceland, Jamaica and Cameroon in group stage",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "BBC",
-    "BBC Türkçe"
+    "© Hans Lucas via AFP"
    ],
-   "ilk": "2026-12-11T12:15+00:00",
-   "son": "2026-12-12T00:30+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-11T19:01+00:00",
+   "son": "2026-12-12T06:45+00:00",
+   "hikaye": [
+    "fransa-siyaset"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "BBC",
-     "baslik": "Ahmet Türk Mardin Belediyesi'nde: 'Adımları önemsiyoruz ama yeterli görmüyoruz'",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNaGxtMFFEYlg2WFotVU01TzRLcmJWdnh3cktBRnBTMmswOXdCMjdnaHdKLTcxM21BdXQtZEZReU9rQjJ4cXBVeXRqSWUwNTJkX2NBUkJNdEI4NkhNWlE?oc=5",
-     "zaman": "2026-12-11T12:15+00:00"
+     "kaynak": "© Hans Lucas via AFP",
+     "baslik": "2027 Women's World Cup: Frace to face Iceland, Jamaica and Cameroon in group stage",
+     "link": "https://www.france24.com/en/sport/20261211-2027-women-s-world-cup-frace-to-face-iceland-jamaica-and-cameroon-in-group-stage",
+     "zaman": "2026-12-11T19:01+00:00"
     },
     {
-     "kaynak": "BBC Türkçe",
-     "baslik": "Ahmet Türk Mardin Belediyesi'nde: 'Adımları önemsiyoruz ama yeterli görmüyoruz'",
-     "link": "https://www.bbc.com/turkce/articles/c64gnyvd81pro?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-12T00:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Millions of biscuits sold at popular fast food chains urgently recalled over deadly bug",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "New York Post",
-    "Yahoo"
-   ],
-   "ilk": "2026-12-12T00:01+00:00",
-   "son": "2026-12-12T00:30+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Yahoo",
-     "baslik": "Millions of biscuits sold at popular fast food chains urgently recalled over deadly bug",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcEhXWTNlUGM3dkFQLU1qNC1TaThDNFd2bENXcUQ3S2JRV3BYVHlpQXhVdE1PcnNWdmhBWE5pX3ZtbjZEeG1EUjdkMkhPTEVIdkZxdEE5YUd5cWhIaFJTWndpaFB0UC1MRGZRSnpqV2MtZkhlaGFBQ3BQTEo5ejh3NzBCSE1keDc1UnNCbWZFczlSdGM?oc=5",
-     "zaman": "2026-12-12T00:01+00:00"
-    },
-    {
-     "kaynak": "New York Post",
-     "baslik": "Millions of biscuits sold at popular fast food chains urgently recalled over deadly bug",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU0VtS21iTVJ3ckRyNHpHWW1uZW1ndml3MUtZMU9ZYW9wMGdvU2I5ejd5cDVTWkdFT25VeWlPNE1mNUdSTjRRVW1jYzBlNE1pUy1feGkyVFJqNEFaNTFUeXItSHYwUXpXcTZzY0lSR05IaVdfWFRtZmMwT1Z0YU9RcDVOZFd3MkttbVVWTzRhVzJ1OF82VTJ4bUl2eG9STGY4SjRCMUk4Y1ZFR2RVd2tubllkM2xrNE0?oc=5",
-     "zaman": "2026-12-12T00:30+00:00"
+     "kaynak": "© Hans Lucas via AFP",
+     "baslik": "2027 Women's World Cup: France to face Iceland, Jamaica and Cameroon in group stage",
+     "link": "https://www.france24.com/en/sport/20261211-2027-women-s-world-cup-frace-to-face-iceland-jamaica-and-cameroon-in-group-stage",
+     "zaman": "2026-12-12T06:45+00:00"
     }
    ]
   },
@@ -6382,6 +6369,27 @@
      "kaynak": "Al Jazeera",
      "baslik": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
+     "zaman": "2026-12-12T04:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Panasonic enjoys tailwind from Nvidia ties, battery capacity",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Nikkei Asia"
+   ],
+   "ilk": "2026-12-12T04:30+00:00",
+   "son": "2026-12-12T04:30+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Nikkei Asia",
+     "baslik": "Panasonic enjoys tailwind from Nvidia ties, battery capacity",
+     "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/panasonic-enjoys-tailwind-from-nvidia-ties-battery-capacity",
      "zaman": "2026-12-12T04:30+00:00"
     }
    ]
