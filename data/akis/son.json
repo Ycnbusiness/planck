@@ -1,12 +1,19 @@
 {
- "guncelleme": "2026-12-12T07:01+00:00",
+ "guncelleme": "2026-12-12T07:15+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2251,
+ "kume_sayisi": 2252,
  "hatali_akislar": {
-  "Google News Business": "HTTP Error 429: Too Many Requests",
+  "Times of Israel": "HTTP Error 503: Service Unavailable",
+  "Middle East Eye": "HTTP Error 503: Service Unavailable",
+  "Google News: Reuters": "HTTP Error 503: Service Unavailable",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 503: Service Unavailable",
+  "Google News TR": "HTTP Error 503: Service Unavailable",
+  "Google News World": "HTTP Error 503: Service Unavailable",
+  "Google News Business": "HTTP Error 503: Service Unavailable",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 292,
+ "iki_kaynakli": 293,
  "kumeler": [
   {
    "baslik": "Trump Says Putin Agrees to ‘Holiday Ceasefire’ in Phone Call",
@@ -243,61 +250,6 @@
      "baslik": "Police respond to shooting at Milwaukee Islamic center, mayor's office says",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzM2cDdDNi1meWFYbUV2ZzRtNEdTQndrLVIxbkVGY051a0NGNzI5ZmFsd1ZRSTB3YVF5dDhTSmFQeVo3d09uM01GalU0Zjh3cDY3bThQRFF1d0xzcnZCYlh2LVN1c2xyTnJsM2E3NHZGUHFrbnZRUEkwNHFKWVFqUndwVnNOLVVudlMzT1ZhdFl5NkR2YkRUanpYdnRkRnVJTEhBekVVdw?oc=5",
      "zaman": "2026-12-11T21:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Four killed in suspected car bombing in central Kyiv",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)",
-    "Euronews",
-    "Guardian World",
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-11T11:01+00:00",
-   "son": "2026-12-11T14:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 11.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "4 killed in suspected terror attack after car explosion rocks central Kyiv",
-     "link": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/",
-     "zaman": "2026-12-11T11:01+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "4 killed, 1 injured in car explosion in Kyiv",
-     "link": "https://www.aa.com.tr/en/europe/4-killed-1-injured-in-car-explosion-in-kyiv/4155673",
-     "zaman": "2026-12-11T11:30+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Four killed and one injured in suspected car bombing in central Kyiv",
-     "link": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
-     "zaman": "2026-12-11T12:40+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Ukraine: Four killed in car explosion in central Kyiv",
-     "link": "https://www.euronews.com/video/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv",
-     "zaman": "2026-12-11T13:15+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "4 killed, 1 injured in Kyiv car explosion labeled by Ukraine as 'terrorist act'",
-     "link": "https://www.aa.com.tr/en/europe/4-killed-1-injured-in-kyiv-car-explosion-labeled-by-ukraine-as-terrorist-act/4155673",
-     "zaman": "2026-12-11T14:01+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Four killed in suspected car bombing in central Kyiv",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss",
-     "zaman": "2026-12-11T14:15+00:00"
     }
    ]
   },
@@ -582,6 +534,107 @@
      "baslik": "Car Blast Kills Four in Central Kyiv as Russia Ramps Up Strikes",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeEhWcXNmNkh5R2I4OWdCRUMxQV9MdW5FZTVMWTJ2VlV0QjF2LXlybDhFeW5RcGtTQTdfakYyMHNnUWdyS0JzbzdsTG8yTTZnakVjREE4bTNUVG40bHhVdlBSdXdSQVB4aFFLNjBvY0J3TVFLNG11SW02blRjZWtiUFh2cFRYV1pBUzJGLW4wdFU2VWFRTVhoVlJvNkZHb3Y1SmI3ak5nYlo0eW1XLUV6THl2anE?oc=5",
      "zaman": "2026-12-11T15:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Four killed in suspected car bombing in central Kyiv",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Anadolu (EN)",
+    "Euronews",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-11T11:30+00:00",
+   "son": "2026-12-11T14:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 9.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "4 killed, 1 injured in car explosion in Kyiv",
+     "link": "https://www.aa.com.tr/en/europe/4-killed-1-injured-in-car-explosion-in-kyiv/4155673",
+     "zaman": "2026-12-11T11:30+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Four killed and one injured in suspected car bombing in central Kyiv",
+     "link": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+     "zaman": "2026-12-11T12:40+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Ukraine: Four killed in car explosion in central Kyiv",
+     "link": "https://www.euronews.com/video/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv",
+     "zaman": "2026-12-11T13:15+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "4 killed, 1 injured in Kyiv car explosion labeled by Ukraine as 'terrorist act'",
+     "link": "https://www.aa.com.tr/en/europe/4-killed-1-injured-in-kyiv-car-explosion-labeled-by-ukraine-as-terrorist-act/4155673",
+     "zaman": "2026-12-11T14:01+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Four killed in suspected car bombing in central Kyiv",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss",
+     "zaman": "2026-12-11T14:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 27, injure 50",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "France 24",
+    "Kyiv Independent",
+    "The Kyiv Independent"
+   ],
+   "ilk": "2026-12-11T15:01+00:00",
+   "son": "2026-12-12T07:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 13",
+     "link": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
+     "zaman": "2026-12-11T15:01+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 16",
+     "link": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
+     "zaman": "2026-12-11T15:15+00:00"
+    },
+    {
+     "kaynak": "The Kyiv Independent",
+     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 16",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdnVuZkFQbzdaWlFSZFFkMl9BenluYlRjcW5mdnd6bnF6R1BwcEZ5OFNHYUw5dndCQXZndl80QXJkOXBLMkFBYTJqMTgzWmZ3cFlLbVpPYnpEWUV6QmxqU3lqYjJ5M1psV2ZWclF1cXpYTzRVYmpWcC1RUmJpdk5NV1VvSVl1SU5PemFZSFBETkI4T3BrbWIwNmFzRQ?oc=5",
+     "zaman": "2026-12-11T16:15+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
+     "link": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25",
+     "zaman": "2026-12-11T17:31+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 26, injure 33",
+     "link": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
+     "zaman": "2026-12-12T00:45+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 27, injure 50",
+     "link": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
+     "zaman": "2026-12-12T07:15+00:00"
     }
    ]
   },
@@ -983,53 +1036,6 @@
      "baslik": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTlQ5OW5tWXFpaWtXeXVUY253ajNfS0ZhdHpJOEk3ZzlLRzBFajQ5Qi1GaU1UV1N3cEVLVG5FVGlIUmQ1N1RablJzOWRJbGhfdHh6dExlUzJHUHhtMjZhY3lORjB4dVFvSkdjNGVOWktJcEZ5eGt6Q0dfUDNRTVdodEFtRlVyQlctTDFv0gGQAUFVX3lxTE5SR215UTZvSGVXWWdiQXVvNUh2ZHJNNjdLUEIzUjA5TzQxUTlxamtxSUhIYjE1MTNvS2cyRDhvNXJDNzJWdERRWUJoTTgxbVJQN2JoNjUyb2FhV0Yya0hOelMwNC1EQU1sSWw5Y0dLdzJaT3VPSnZVbnN6UXd5aDQ3cm9XYS1QaU1mcWhUc3JtQQ?oc=5",
      "zaman": "2026-12-11T18:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 26, injure 33",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "France 24",
-    "Kyiv Independent",
-    "The Kyiv Independent"
-   ],
-   "ilk": "2026-12-11T15:01+00:00",
-   "son": "2026-12-12T00:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 13",
-     "link": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
-     "zaman": "2026-12-11T15:01+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 16",
-     "link": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
-     "zaman": "2026-12-11T15:15+00:00"
-    },
-    {
-     "kaynak": "The Kyiv Independent",
-     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 16",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdnVuZkFQbzdaWlFSZFFkMl9BenluYlRjcW5mdnd6bnF6R1BwcEZ5OFNHYUw5dndCQXZndl80QXJkOXBLMkFBYTJqMTgzWmZ3cFlLbVpPYnpEWUV6QmxqU3lqYjJ5M1psV2ZWclF1cXpYTzRVYmpWcC1RUmJpdk5NV1VvSVl1SU5PemFZSFBETkI4T3BrbWIwNmFzRQ?oc=5",
-     "zaman": "2026-12-11T16:15+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
-     "link": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25",
-     "zaman": "2026-12-11T17:31+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 26, injure 33",
-     "link": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
-     "zaman": "2026-12-12T00:45+00:00"
     }
    ]
   },
@@ -1838,6 +1844,34 @@
      "baslik": "Senate passes funding bill, averting government shutdown with hours to spare",
      "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
      "zaman": "2026-12-12T02:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-12T00:15+00:00",
+   "son": "2026-12-12T07:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+     "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+     "zaman": "2026-12-12T00:15+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+     "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+     "zaman": "2026-12-12T07:15+00:00"
     }
    ]
   },
@@ -6321,33 +6355,6 @@
      "baslik": "Trump orders accelerated effort to use AI to protect against cyberattacks",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWWFxY3FCZ0otTkx6SThpV1huc1g1Y0xQQWphb3NSWndQZFNEY08tbERIZlIxRFgyUWJoOEJoLXBmV05nNDJpd0NGLUUwVjNyWmtUYTRDV2VMUm9rM2cxc2ZvdWJfZ1R5b3E1SDRrTTA3NF9MYmZUNl95RGJja1N5ZUJxRWVHTEJZTGFXTG41S3lfRnFjNnhkSXpuNXRIRmdWQjJKVUN4aDV5NDRtX1pHVGg4d2t0dw?oc=5",
      "zaman": "2026-12-12T04:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Saudi-led coalition intercepts 2 Houthi drones targeting Riyadh, western Saudi Arabia",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-11T14:30+00:00",
-   "son": "2026-12-12T04:30+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Saudi-led coalition intercepts, destroys Houthi drone targeting western region",
-     "link": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-destroys-houthi-drone-targeting-western-region/4155972",
-     "zaman": "2026-12-11T14:30+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Saudi-led coalition intercepts 2 Houthi drones targeting Riyadh, western Saudi Arabia",
-     "link": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-2-houthi-drones-targeting-riyadh-western-saudi-arabia/4156445",
-     "zaman": "2026-12-12T04:30+00:00"
     }
    ]
   }
