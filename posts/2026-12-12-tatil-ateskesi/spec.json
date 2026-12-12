@@ -1,0 +1,88 @@
+{
+ "date": "12 ARALIK 2026",
+ "tag": "Rusya · Ukrayna · Türkiye",
+ "haber": {
+  "title": "Rusya ve Ukrayna'ya tatil ateşkesi",
+  "text": "ABD Başkanı Trump, 11 Aralık'taki telefon görüşmesinde Putin'in Yılbaşı ve Ortodoks Noeli için iki ayrı ateşkese ve Ukrayna ile bir esir takasına onay verdiğini açıkladı. Ukrayna Devlet Başkanı Zelenski tatil ateşkesini desteklediğini söyledi. Açıklama, Zaporijya'da otobüslere yönelik, Ukrayna'nın Rusya'ya atfettiği ve en az 20 kişinin öldüğü saldırıyla aynı gün geldi.",
+  "kaynak": "REUTERS · AP · BLOOMBERG · WASHINGTON POST · EURONEWS"
+ },
+ "neden": {
+  "text": "Abu Dabi'deki ABD aracılı görüşmeler Kasım'da yalnız esir takası ilkesiyle bitmişti; o günden bu yana masada somut bir adım yoktu. Tatil ateşkesi süreli ve sınırlı bir adım; genel ateşkes ya da barış çerçevesi değil.",
+  "taraflar": [
+   [
+    "ABD",
+    "Telefon görüşmesinin ardından iki tatil ateşkesi ve esir takası üzerinde uzlaşıldığını duyurdu."
+   ],
+   [
+    "Ukrayna",
+    "Zelenski tatil ateşkesini desteklediğini söyledi."
+   ],
+   [
+    "Rusya",
+    "Putin yıl sonu basın toplantısında savaşın bitişi için takvim vermedi; ateşkesler bu tutumu değiştiren bir barış önerisi içermiyor."
+   ]
+  ]
+ },
+ "senaryolar": {
+  "baslik": "31 Mart 2027'ye kadar müzakere masası nerede kurulur?",
+  "dallar": [
+   {
+    "ad": "Masa kurulmaz",
+    "p": 46,
+    "kosul": "Ateşkesler tatil bitince sona erer, saldırılar eski hızına döner.",
+    "olursa": "Esir takası tek somut sonuç olarak kalır; yeni bir heyet turu yapılmaz.",
+    "emsal": "2023 Ortodoks Noeli için ilan edilen 36 saatlik tek taraflı ateşkes görüşmeye dönüşmedi.",
+    "iz": "Ateşkes günlerinde cephe hattından gelen ihlal açıklamaları."
+   },
+   {
+    "ad": "Masa yalnız başka yerde",
+    "p": 30,
+    "kosul": "ABD aracılığı sürer, taraflar Körfez ya da Avrupa'da yeni bir tura oturur.",
+    "olursa": "Görüşmeler Abu Dabi çizgisinde devam eder; Türkiye ev sahibi olmaz.",
+    "emsal": "Kasım 2026: dokuz ay aradan sonraki tur Abu Dabi'de yapıldı.",
+    "iz": "ABD özel temsilcilerinin tur ve tarih duyuruları."
+   },
+   {
+    "ad": "Masa Türkiye'de",
+    "p": 24,
+    "kosul": "Abu Dabi kanalı tıkanır ya da taraflar NATO üyesi ama iki tarafla konuşabilen bir ev sahibi arar.",
+    "olursa": "Türkiye 2022 ve 2025'teki gibi heyetleri ağırlar; Karadeniz güvenliği gündeme girer.",
+    "emsal": "Mart 2022 ve 2025 İstanbul turları.",
+    "iz": "Dışişleri Bakanlığı'nın ev sahipliği açıklaması."
+   }
+  ]
+ },
+ "uzman": {
+  "baslik": "Bu ateşkesi iki uzman nasıl okur?",
+  "mercekler": [
+   {
+    "kim": "Uluslararası ilişkiler uzmanı",
+    "bakar": "Ateşkesin kimin önerisiyle, hangi güvenceyle ve ne kadar süreyle kurulduğuna.",
+    "bekler": "Süreli tatil ateşkeslerini güven ölçüsü olarak görür; tek başına barışa yol açmasını beklemez, ancak ihlalsiz geçerse yeni bir masa için zemin hazırlayabilir.",
+    "izler": "Yılbaşı ve 7 Ocak'taki ateşkes günlerinde iki tarafın ihlal açıklamaları."
+   },
+   {
+    "kim": "Enerji ekonomisti",
+    "bakar": "Karadeniz'deki gemi trafiğine ve rafineri ile enerji tesislerine yönelik saldırılara.",
+    "bekler": "Kısa ateşkesin navlun ve sigorta primlerini hemen düşürmesini beklemez; halk için etki ancak saldırılar haftalarca azalırsa yakıt ve gıda fiyatlarında görülür.",
+    "izler": "Karadeniz'de ticari gemilere yönelik saldırı haberleri ve Ocak ayı navlun endeksleri."
+   }
+  ],
+  "ayrisma": "Biri diplomatik süreci, öteki sahadaki ekonomik yükü okur. Ateşkesin ihlalsiz geçmesi ikisinin de beklentisini yukarı çeker; sonucu ateşkes günlerindeki saha belirler."
+ },
+ "olasilik": {
+  "q": "Rusya–Ukrayna görüşmelerinin bir turu 31 Mart 2027'ye kadar Türkiye'de yapılır mı?",
+  "motor": 25,
+  "ayar": -1,
+  "ayar_neden": "Soruyu Kasım'da %20'yle açmıştık. İki tarafın da tatil ateşkesine evet demesi masanın yeniden kurulma ihtimalini artırdı. Mekân için ise somut bir işaret yok; ABD aracılı kanal Körfez'de sürüyor.",
+  "p": 24,
+  "frekans": "2022'den bu yana Rusya ile Ukrayna heyetlerinin yüz yüze görüştüğü dönemlerin yaklaşık yarısında ev sahibi Türkiye'ydi. Son tur ise ABD aracılığıyla Abu Dabi'de yapıldı."
+ },
+ "karne": {
+  "konu": "Bu soruyu 15 Kasım'da %20'yle açtık; bugün ilk kez güncelledik. Henüz kapanmadı.",
+  "genel": "Az örnek: 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "Rusya ile Ukrayna 30 Nisan 2027'ye kadar genel ateşkes ilan eder mi? %13 · 100'de 13 (önce %10). 100'de 87 durumda Nisan sonuna kadar genel ateşkes ilan edilmez.",
+  "eylem": "Yılbaşı ya da Ocak başında Karadeniz üzerinden sevkiyatı olan şirketler planı mevcut sigorta koşullarıyla yapabilir; kısa ateşkes koşulları hemen değiştirmez. Okur için asıl mesele Yılbaşı ve 7 Ocak'ın ihlalsiz geçip geçmeyeceği: ikisi de sessiz geçerse yeni bir görüşme turu konuşulmaya başlar."
+ },
+ "question": "Sizce tatil ateşkesi kalıcı bir masaya dönüşür mü?"
+}

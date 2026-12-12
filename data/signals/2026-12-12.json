@@ -1,0 +1,181 @@
+{
+ "date": "2026-12-12",
+ "scan_window": "11.12 07:30 → 12.12 07:00 TSİ",
+ "yontem": "Yöntem v2.2; eski formül onem_eski alanında",
+ "hakem": {
+  "vadesi_gelen": [],
+  "kapanan": [],
+  "not": "Vadesi gelen soru yok."
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 1,
+  "yesil": 4,
+  "not": "2031 endeksi değişmedi. Yeni soru açılmadı; 4 soru güncellendi. WebFetch bu turda da izinsizdi; olgular çok yayıncılı akış kümeleri ve WebSearch başlıklarıyla teyit edildi, ayrıntı ve rakam kısıldı. Kullanılmadı: Milwaukee İslam merkezi saldırısı (§9 şiddetin kendisi), Kyiv bombalı araç ve Zaporijya (dün Dosya'da), Fed Goolsbee/Waller (tek yayıncı CNBC), Netflix Dünya Kupası hakları ve Lilly ilacı (düşük ilgi / sağlık), GPT-6.3 (çıkar çatışması riski, haber puanı düşük)."
+ },
+ "events": [
+  {
+   "id": "tatil-ateskesi",
+   "class": "SARI",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-11-15-ukrayna-gorusme-turkiye": [
+     20,
+     24
+    ],
+    "pk-2026-12-06-dortlu-muzakere": [
+     21,
+     26
+    ],
+    "on-catisma-rusya-ateskes": [
+     10,
+     13
+    ]
+   },
+   "lr": "1,25 · 1,3 · 1,4",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.82,
+   "K": 2,
+   "onem": 1.64,
+   "turkiye_bagi": 2,
+   "onem_eski": "|Δ 4| × TR 2 × etki 2 = 16",
+   "event": "Trump, 11 Aralık'taki telefon görüşmesinde Putin'in Yılbaşı ve Ortodoks Noeli için iki ateşkese ve bir esir takasına onay verdiğini açıkladı; Zelenski destekledi. Ateşkes süreleri kaynaklarda rakamla yok.",
+   "rationale": "Masa canlanma işareti; mekân için somut işaret yok. 2031 çatışma endeksi oynamadı (süreli, sınırlı ateşkes). S×K=1,64 ≥1,4 → ana akış. Rusya–Ukrayna hikâyesi son iki gün ana akış olmadı (11.12 İsrail, 10.12 Fed–TCMB).",
+   "sources": [
+    "https://www.washingtonpost.com/world/2026/12/11/russia-agrees-holiday-ceasefire-ukraine-after-trump-putin-call/",
+    "https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095",
+    "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+    "https://www.aa.com.tr/en/world/trump-says-putin-agrees-to-holiday-ceasefires-prisoner-swap-with-ukraine/4156157",
+    "https://www.euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap",
+    "https://thehill.com/homenews/administration/6275181-new-year-orthodox-christmas-truce/"
+   ],
+   "hikaye": "rusya-ukrayna",
+   "yonlendirme": "Reel 11:00 + carousel 12:00",
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması)"
+  },
+  {
+   "id": "abd-kapanma-onlendi",
+   "class": "YEŞİL",
+   "risk": "kurumlar",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-08-abd-kapanma": [
+     13,
+     4
+    ]
+   },
+   "lr": "0,25",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 1.39,
+   "K": 1,
+   "onem": 1.39,
+   "turkiye_bagi": 0,
+   "event": "ABD Senatosu, Temsilciler Meclisi'nin geçici bütçe tasarısını kapanma süresinin dolmasına saatler kala kabul etti (85-14 usul oyu, AA). İmza ve yeni bitiş tarihi teyit edilmedi.",
+   "rationale": "Beklenen adım; kapanma sorusu %4. Haber puanı 3 ama soru oynadığı için Dosya maddesi.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+    "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+    "https://www.aa.com.tr/en/americas/us-senate-advances-funding-bill-in-85-14-vote-to-avert-government-shutdown/4156128"
+   ],
+   "hikaye": "abd-kurumlar",
+   "yonlendirme": "Dosya"
+  },
+  {
+   "id": "abd-kuantum-ihracat",
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "ABD bazı kuantum bilişim ve yarı iletken teknolojilerinin ihracatına lisans şartı getireceğini açıkladı.",
+   "rationale": "Entity List sorusuna dokunmuyor; kapsam ayrıntısı okunamadı (WebFetch yok). Dosya.",
+   "sources": [
+    "https://www.aa.com.tr/en/economy/us-tightens-export-controls-on-quantum-computing-semiconductor-technology/4156283",
+    "Reuters ve Bloomberg (Google News kümesi, data/akis/son.json)"
+   ],
+   "hikaye": "abd-cin-teknoloji",
+   "yonlendirme": "Dosya"
+  },
+  {
+   "id": "maryland-siber",
+   "class": "YEŞİL",
+   "risk": "siber",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-10-yardim-portali-siber": [
+     30,
+     30
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Maryland, ABD genelinde kamu sitelerini etkileyen, yapay zekâ destekli olarak nitelendirdiği siber saldırılar nedeniyle olağanüstü hal ilan etti.",
+   "rationale": "Soru ABD dışını soruyor; değişmedi.",
+   "sources": [
+    "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+    "https://www.aa.com.tr/en/americas/maryland-declares-state-of-emergency-over-ai-driven-cyberattacks/4156422"
+   ],
+   "hikaye": "siber-saldirilar",
+   "yonlendirme": "Dosya"
+  },
+  {
+   "id": "fransa-guvensizlik",
+   "class": "YEŞİL",
+   "risk": "avrupa",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-11-10-fransa-butce": [
+     40,
+     40
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 2,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Fransa'da hükümet, 2027 sosyal güvenlik bütçesi için 49.3'e başvurmasının ardından verilen güvensizlik önergelerini atlattı.",
+   "rationale": "Soru devlet bütçesini (PLF) soruyor; kesin kabul yolu netleşmedi, sayı değişmedi.",
+   "sources": [
+    "https://www.dw.com/en/french-pm-survives-no-confidence-votes-to-pass-2027-budget-by-decree/a-80200259",
+    "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget",
+    "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates"
+   ],
+   "hikaye": "fransa-siyaset",
+   "yonlendirme": "Dosya"
+  }
+ ]
+}
