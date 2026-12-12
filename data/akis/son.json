@@ -1,9 +1,16 @@
 {
- "guncelleme": "2026-12-12T02:30+00:00",
+ "guncelleme": "2026-12-12T02:45+00:00",
  "haber_sayisi": 3000,
  "kume_sayisi": 2229,
  "hatali_akislar": {
-  "Google News World": "HTTP Error 429: Too Many Requests",
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Middle East Eye": "HTTP Error 503: Service Unavailable",
+  "Google News: Reuters": "HTTP Error 503: Service Unavailable",
+  "Google News: AP": "HTTP Error 503: Service Unavailable",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "Google News TR": "HTTP Error 503: Service Unavailable",
+  "Google News World": "HTTP Error 503: Service Unavailable",
+  "Google News Business": "HTTP Error 503: Service Unavailable",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
  "iki_kaynakli": 309,
@@ -1018,41 +1025,6 @@
    ]
   },
   {
-   "baslik": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-11T19:15+00:00",
-   "son": "2026-12-11T20:30+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-     "link": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-     "zaman": "2026-12-11T19:15+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-     "link": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-     "zaman": "2026-12-11T19:15+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5",
-     "zaman": "2026-12-11T20:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Japan's Nissan to invest $1.4 billion in three US auto plants",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -1187,6 +1159,41 @@
      "baslik": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTlQ5OW5tWXFpaWtXeXVUY253ajNfS0ZhdHpJOEk3ZzlLRzBFajQ5Qi1GaU1UV1N3cEVLVG5FVGlIUmQ1N1RablJzOWRJbGhfdHh6dExlUzJHUHhtMjZhY3lORjB4dVFvSkdjNGVOWktJcEZ5eGt6Q0dfUDNRTVdodEFtRlVyQlctTDFv0gGQAUFVX3lxTE5SR215UTZvSGVXWWdiQXVvNUh2ZHJNNjdLUEIzUjA5TzQxUTlxamtxSUhIYjE1MTNvS2cyRDhvNXJDNzJWdERRWUJoTTgxbVJQN2JoNjUyb2FhV0Yya0hOelMwNC1EQU1sSWw5Y0dLdzJaT3VPSnZVbnN6UXd5aDQ3cm9XYS1QaU1mcWhUc3JtQQ?oc=5",
      "zaman": "2026-12-11T18:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-11T19:15+00:00",
+   "son": "2026-12-11T20:30+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+     "link": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+     "zaman": "2026-12-11T19:15+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+     "link": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+     "zaman": "2026-12-11T19:15+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5",
+     "zaman": "2026-12-11T20:30+00:00"
     }
    ]
   },
@@ -2992,62 +2999,6 @@
    ]
   },
   {
-   "baslik": "Harry and Meghan among millions whose passport data apparently hacked",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CBS News",
-    "Reuters"
-   ],
-   "ilk": "2026-12-11T12:15+00:00",
-   "son": "2026-12-11T20:30+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Harry and Meghan among millions whose passport data may have been breached",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5",
-     "zaman": "2026-12-11T12:15+00:00"
-    },
-    {
-     "kaynak": "CBS News",
-     "baslik": "Harry and Meghan among millions whose passport data apparently hacked",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fMks0aXhKbWM0N0dpNG91X19sZ2ZoVkNDOWlYaXFfTHBFVzh0elAzSzQ0Rm94am5NQUZjYTV4dFctdjZBX2RVd1B4bXNYazloRXJpWXJ2bFVqNHRuT2hfMkJ4dTBzaHlpZFZqbXN2Y3kwQlFPTWttN24tVQ?oc=5",
-     "zaman": "2026-12-11T20:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Xiaomi 18 Pro Max Türkiye fiyatı açıklandı",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "DonanımHaber",
-    "Teknoloji haberleri - LOG"
-   ],
-   "ilk": "2026-12-11T17:45+00:00",
-   "son": "2026-12-11T20:30+00:00",
-   "hikaye": [
-    "turkiye-ekonomi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Teknoloji haberleri - LOG",
-     "baslik": "Xiaomi 18 Pro ve 18 Pro Max’in resmi Türkiye fiyatları açıklandı",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOG40TUpFOWhXcURqUE1ibFVsR1B4WnVRUktWQXJlcHVRZEtTeVdQdUZRS0RVQldpMUZUTzdONG9WLXkzRm5MRmt1c1ZpLWtSZFpfTXRCWFJUbVp2OU1vdU91T01Ca0wxbnJyU2dUbXZ5d19kUHMxbnV2cUlqV1d5alh3ODE2Zzk5OGx3elJwdVA?oc=5",
-     "zaman": "2026-12-11T17:45+00:00"
-    },
-    {
-     "kaynak": "DonanımHaber",
-     "baslik": "Xiaomi 18 Pro Max Türkiye fiyatı açıklandı",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU2hyV1hDR2hYTGVrd2xfRVZUX0Y3QXY5NUlMdHBFMzFwYkFDUThsYW1BaEdDZW9UdFREblpKUl9jeDhPakpDNG5sOHRpbDJSZTRaRFFjY2NjdnRUSDBjelF0RnhUNGdxQ05UTUl4Y2dLeGs1MWw2b3BSNnZjRUx3bzhkVFd1Zw?oc=5",
-     "zaman": "2026-12-11T20:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "US House passes a 5-year farm bill with rare buy-in from both parties",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3398,6 +3349,62 @@
      "baslik": "French Premier Lecornu survives no-confidence motions in parliament",
      "link": "https://www.aa.com.tr/en/europe/french-premier-lecornu-survives-no-confidence-motions-in-parliament/4155659",
      "zaman": "2026-12-11T11:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Harry and Meghan among millions whose passport data apparently hacked",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CBS News",
+    "Reuters"
+   ],
+   "ilk": "2026-12-11T12:15+00:00",
+   "son": "2026-12-11T20:30+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Harry and Meghan among millions whose passport data may have been breached",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5",
+     "zaman": "2026-12-11T12:15+00:00"
+    },
+    {
+     "kaynak": "CBS News",
+     "baslik": "Harry and Meghan among millions whose passport data apparently hacked",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fMks0aXhKbWM0N0dpNG91X19sZ2ZoVkNDOWlYaXFfTHBFVzh0elAzSzQ0Rm94am5NQUZjYTV4dFctdjZBX2RVd1B4bXNYazloRXJpWXJ2bFVqNHRuT2hfMkJ4dTBzaHlpZFZqbXN2Y3kwQlFPTWttN24tVQ?oc=5",
+     "zaman": "2026-12-11T20:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Xiaomi 18 Pro Max Türkiye fiyatı açıklandı",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "DonanımHaber",
+    "Teknoloji haberleri - LOG"
+   ],
+   "ilk": "2026-12-11T17:45+00:00",
+   "son": "2026-12-11T20:30+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Teknoloji haberleri - LOG",
+     "baslik": "Xiaomi 18 Pro ve 18 Pro Max’in resmi Türkiye fiyatları açıklandı",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOG40TUpFOWhXcURqUE1ibFVsR1B4WnVRUktWQXJlcHVRZEtTeVdQdUZRS0RVQldpMUZUTzdONG9WLXkzRm5MRmt1c1ZpLWtSZFpfTXRCWFJUbVp2OU1vdU91T01Ca0wxbnJyU2dUbXZ5d19kUHMxbnV2cUlqV1d5alh3ODE2Zzk5OGx3elJwdVA?oc=5",
+     "zaman": "2026-12-11T17:45+00:00"
+    },
+    {
+     "kaynak": "DonanımHaber",
+     "baslik": "Xiaomi 18 Pro Max Türkiye fiyatı açıklandı",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU2hyV1hDR2hYTGVrd2xfRVZUX0Y3QXY5NUlMdHBFMzFwYkFDUThsYW1BaEdDZW9UdFREblpKUl9jeDhPakpDNG5sOHRpbDJSZTRaRFFjY2NjdnRUSDBjelF0RnhUNGdxQ05UTUl4Y2dLeGs1MWw2b3BSNnZjRUx3bzhkVFd1Zw?oc=5",
+     "zaman": "2026-12-11T20:30+00:00"
     }
    ]
   },
