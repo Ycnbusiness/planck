@@ -20,6 +20,7 @@ Fransa'da azınlık hükümeti 2027 bütçesini parlamentodan geçirmeye çalı�
 | 2026-11-26 | AB Konseyi | 2028–2034 bütçesinde ve Ukrayna kredisinde anlaşma çıkmadı; 17–18 Aralık zirvesine kaldı | AB içi ayrışma ↑ | bedelli (zirve sonucu) | zayıf | Euronews, EUobserver, US News/Reuters |
 | 2026-12-08 | Hükümet | 2027 sosyal güvenlik bütçesinin ilk bölümünde 49.3 kullanıldı; sol partiler güvensizlik önergesi hazırlıyor | bütçe geçişi ↑ | bedelli (güvensizlik riski) | zayıf | Reuters, Rio Times |
 | 2026-12-11 | Fransa hükümeti | Sosyal güvenlik bütçesinde 49.3 sonrası güvensizlik önergelerini atlattı | istikrar | orta | zayıf | DW, France 24, Guardian |
+| 2026-12 | Lecornu hükümeti | 2027 sosyal güvenlik bütçesine 49.3; güvensizlik önergeleri reddedildi | hükümet ayakta | asıl bütçe hâlâ bekliyor | orta | LCP, Toute l'Europe |
 
 ## Denge
 Olumsuz ağır basıyor: azınlık hükümeti her oylamada muhalefete muhtaç, taviz bütçe açığını büyütüyor; ama fesih Cumhurbaşkanı için de yüksek bedelli olduğu için kısa vadede düşük ihtimal.
