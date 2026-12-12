@@ -1,8 +1,12 @@
 {
- "guncelleme": "2026-12-12T03:45+00:00",
+ "guncelleme": "2026-12-12T04:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2228,
- "hatali_akislar": {},
+ "kume_sayisi": 2221,
+ "hatali_akislar": {
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
  "iki_kaynakli": 306,
  "kumeler": [
   {
@@ -444,7 +448,7 @@
     "rusya-ukrayna",
     "abd-cin-teknoloji"
    ],
-   "puan": 10.5,
+   "puan": 9.5,
    "linkler": [
     {
      "kaynak": "Reuters",
@@ -778,6 +782,41 @@
      "baslik": "Netflix wins US rights for 2030 and 2034 FIFA World Cup, media reports say",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQemJoM2FvVG1XNU5CMmIyV0VOV1dvOXRLdWxuNG1iZUtTODFDR3FuRHVPWGFrc2l5UjNBYU1nNUtUYWNXaGZVS0I1R1JYWXFWdHhJSUE2aWpDVTRHaEpqalVRUHFybmdXbFo0bUhqRnhhU0RHdktjeGJQYW1obTFmeEJhRDBWTkJ6N1R2am9ObVRvVWhielpHeWtDMUduV2JJSU9QQkZCdTlfVFFLZ1BpNThQOFRCQXM?oc=5",
      "zaman": "2026-12-11T22:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ryanair data breach exposes personal details of 500,000 passengers",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "BBC Business",
+    "DW",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-11T19:46+00:00",
+   "son": "2026-12-12T03:45+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Ryanair data breach exposes details of half a million passengers",
+     "link": "https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers",
+     "zaman": "2026-12-11T19:46+00:00"
+    },
+    {
+     "kaynak": "BBC Business",
+     "baslik": "Ryanair reports data breach, affecting half a million passengers",
+     "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-11T21:45+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "Ryanair data breach exposes personal details of 500,000 passengers",
+     "link": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-12T03:45+00:00"
     }
    ]
   },
@@ -2027,39 +2066,6 @@
    ]
   },
   {
-   "baslik": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-11T21:15+00:00",
-   "son": "2026-12-11T21:45+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
-     "link": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html",
-     "zaman": "2026-12-11T21:15+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
-     "link": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html",
-     "zaman": "2026-12-11T21:15+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVEhCR2pYc25hR3FIeTVhOG84Y1FxQVdCbWRQTmt6bXFWSDEya0x2R2QtVl9jZklPa0E1cHV4Yk1heFBmQnZtX2U0Q184RHF1YnNwQ1BmZUxxcExfNHZQbzQ5UlRMMU5PMEZsNjAyODZlUVVJWWZlZXhzQ1U2NXFUaUVaTUViWjJybm1HTjRpTVl0a05SNDhqTjF3LVlTbjlKVzgwY1JCd1VfdHdCUVFLTzZmRjRFOVVWMnfSAb8BQVVfeXFMTTNSamxIN1o3TUZxTGVrOVJ6dFNBeVB6bnkwMXJ5SmRwYzhCQm5QMnBtanA2NmdNVDBsU2Q4VDlaOXFISzdWb3VSUXRtYzQtbExTZlBqT1ZIVXpIMnpIcmFJZEVWUXZxNDdwXzlhTmhwcGFMQ3ZnLTR4R2FLRU50azE2SlhxZmRlSkk2SElKMHdqcktSVExnemNKRWtHUWtEaW9WNkJJZTBPSlhDamJCbjh0UWY1UkNQUV9Mdlh0bFU?oc=5",
-     "zaman": "2026-12-11T21:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Nobel Peace Prize winner Navi Pillay condemns U.S. and Russian attacks on the ICC",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2687,175 +2693,34 @@
    ]
   },
   {
-   "baslik": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
-   "kaynak_sayisi": 2,
+   "baslik": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Al Jazeera",
-    "Euronews"
-   ],
-   "ilk": "2026-12-11T13:30+00:00",
-   "son": "2026-12-11T21:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Five killed and seven injured in Russian strike on Zaporizhzhia",
-     "link": "https://www.euronews.com/2026/12/11/russian-strikes-across-ukraine-kill-at-least-four-people",
-     "zaman": "2026-12-11T13:30+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "20 killed and 11 injured in Russian strike on bus in Zaporizhzhia",
-     "link": "https://www.euronews.com/2026/12/11/russian-strikes-across-ukraine-kill-at-least-four-people",
-     "zaman": "2026-12-11T14:45+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
-     "zaman": "2026-12-11T21:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Texas Advances Plan to Release Treated Oil Wastewater in Rivers",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-11T18:15+00:00",
-   "son": "2026-12-11T21:45+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Texas Advances Plan to Release Treated Oil Wastewater in Rivers",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejE4VFdyQWZIMHhnTEhqUzdJd0lISTNIWU4tVDZINXpjdGpMUkZONVEzaF9GZldRVlctaEpvRDBYOC0zQlN0aXY3X1VkM3dQQ2hkTU54MEs0R1FDM3FtdXQwc2x1Mk9iVkZwSm1pX01kT1pkX2JlVE5vV3d5Vy1jc1FNSkwtSjk2RDJzb19Ca0xTX2dqbGpELVgxMmtHRDBreksxOE9Qb3FQNXRNbUJ2aDVvMzI?oc=5",
-     "zaman": "2026-12-11T18:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Texas Advances Plan to Release Treated Oil Wastewater in Rivers",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejE4VFdyQWZIMHhnTEhqUzdJd0lISTNIWU4tVDZINXpjdGpMUkZONVEzaF9GZldRVlctaEpvRDBYOC0zQlN0aXY3X1VkM3dQQ2hkTU54MEs0R1FDM3FtdXQwc2x1Mk9iVkZwSm1pX01kT1pkX2JlVE5vV3d5Vy1jc1FNSkwtSjk2RDJzb19Ca0xTX2dqbGpELVgxMmtHRDBreksxOE9Qb3FQNXRNbUJ2aDVvMzI?oc=5",
-     "zaman": "2026-12-11T21:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ryanair reports data breach, affecting half a million passengers",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC Business",
-    "Guardian World"
-   ],
-   "ilk": "2026-12-11T19:46+00:00",
-   "son": "2026-12-11T21:45+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Ryanair data breach exposes details of half a million passengers",
-     "link": "https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers",
-     "zaman": "2026-12-11T19:46+00:00"
-    },
-    {
-     "kaynak": "BBC Business",
-     "baslik": "Ryanair reports data breach, affecting half a million passengers",
-     "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-11T21:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Maryland Declares Emergency as Cybersecurity Attacks Hit States",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-11T20:30+00:00",
-   "son": "2026-12-11T21:45+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Maryland Declares Emergency After Cybersecurity Attack on States",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMHkwUGF6bGRseUZxOWliTTBuYzNqbmdKNkpseWtrVDV5RGp1TG9MSzB3LVVTOF9hVTlUdDVSSkZ4VkZzMWtDQk53ZDZSN0ZLbVB4WEJjYWRRaXdYc0NMaE42MS1NZVgyR3FYaVZXRlFPMnh3c0ZCZURONU5WVl9VOTIyM3dGN0JGSlU2TG9rMEdBbXVTdXhkWlNvdFZTbUdOelBCZlpwcWJkcEhHWnVwN2Fkc3BhLXJiSkRqaEItT0hyRXVDSjZSajlR?oc=5",
-     "zaman": "2026-12-11T20:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Maryland Declares Emergency as Cybersecurity Attacks Hit States",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTW5tN3l3alVzNmZReDlXc0MzMGQwVVRLMVVkRzdrNkkwSGVWbnBybXdhU1FDLU1PX2RQeEhueTVTRXljSURVUzdXWFhtUWthLTZEQVFBcGdRVER5NnRleHNseGpfT0FPcmFaam9XSHRYSW16RkVyRTF5dENVQ3hhdFkwVWJQWkR4SmVoTEYxSEcwYWVaa19RZHVPcjRMOURjcEd2OVZJNWFQUllfbkNRU3dsNlpxUQ?oc=5",
-     "zaman": "2026-12-11T21:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
+    "CNBC",
+    "CNBC Top",
+    "CNBC World"
    ],
    "ilk": "2026-12-11T21:15+00:00",
    "son": "2026-12-11T21:45+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 6.5,
+   "hikaye": [],
+   "puan": 6,
    "linkler": [
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVUdOWGN5UFlyUjJSSVlUQnpRcGlrN05ERzZwRUUzQmxSd1k2YTNvem83alFSdTM5dlpJUDEtWGdvcGU4S2tRVm56Um5uOHpfRlc1TWZ6aThvVkdfXzBoNjZCZ3M4enJMdXU0Tjk2WmdiRnk2dWZGNENNazNYREpvMHBFSGwxa2YtcUtodHRNaldPWDh4SVdnbS1saXFiUQ?oc=5",
+     "kaynak": "CNBC Top",
+     "baslik": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
+     "link": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html",
      "zaman": "2026-12-11T21:15+00:00"
     },
     {
-     "kaynak": "Bloomberg",
-     "baslik": "Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVUdOWGN5UFlyUjJSSVlUQnpRcGlrN05ERzZwRUUzQmxSd1k2YTNvem83alFSdTM5dlpJUDEtWGdvcGU4S2tRVm56Um5uOHpfRlc1TWZ6aThvVkdfXzBoNjZCZ3M4enJMdXU0Tjk2WmdiRnk2dWZGNENNazNYREpvMHBFSGwxa2YtcUtodHRNaldPWDh4SVdnbS1saXFiUQ?oc=5",
-     "zaman": "2026-12-11T21:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Fintech With Venezuelan Oil Stakes Is in IPO Talks With Banks",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-11T21:15+00:00",
-   "son": "2026-12-11T21:45+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Fintech With Venezuelan Oil Stakes Is in IPO Talks With Banks",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQUlhMGI5ODVFTmpyNmVRVmRaX1pEdENUUE1oQzdsZUx1MVF0TW9laTUwa2d1Z09nM0pyN012UDQ5NzdRNUlYdm05QzhQQ1c2TVNrandMZlNsN25SRU1vbzI1X3V3OThEMEI0QnVVTjBpbVlXeVI0dHJJYkhKcHJHS2xURV9oQzFHTkNJOU53NTRNVXZoY3BkWmxmLXpZLVZKemlQWTExb0VQYVp5dmxQRjJ3?oc=5",
+     "kaynak": "CNBC World",
+     "baslik": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
+     "link": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html",
      "zaman": "2026-12-11T21:15+00:00"
     },
     {
-     "kaynak": "Bloomberg",
-     "baslik": "Fintech With Venezuelan Oil Stakes Is in IPO Talks With Banks",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQUlhMGI5ODVFTmpyNmVRVmRaX1pEdENUUE1oQzdsZUx1MVF0TW9laTUwa2d1Z09nM0pyN012UDQ5NzdRNUlYdm05QzhQQ1c2TVNrandMZlNsN25SRU1vbzI1X3V3OThEMEI0QnVVTjBpbVlXeVI0dHJJYkhKcHJHS2xURV9oQzFHTkNJOU53NTRNVXZoY3BkWmxmLXpZLVZKemlQWTExb0VQYVp5dmxQRjJ3?oc=5",
+     "kaynak": "CNBC",
+     "baslik": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVEhCR2pYc25hR3FIeTVhOG84Y1FxQVdCbWRQTmt6bXFWSDEya0x2R2QtVl9jZklPa0E1cHV4Yk1heFBmQnZtX2U0Q184RHF1YnNwQ1BmZUxxcExfNHZQbzQ5UlRMMU5PMEZsNjAyODZlUVVJWWZlZXhzQ1U2NXFUaUVaTUViWjJybm1HTjRpTVl0a05SNDhqTjF3LVlTbjlKVzgwY1JCd1VfdHdCUVFLTzZmRjRFOVVWMnfSAb8BQVVfeXFMTTNSamxIN1o3TUZxTGVrOVJ6dFNBeVB6bnkwMXJ5SmRwYzhCQm5QMnBtanA2NmdNVDBsU2Q4VDlaOXFISzdWb3VSUXRtYzQtbExTZlBqT1ZIVXpIMnpIcmFJZEVWUXZxNDdwXzlhTmhwcGFMQ3ZnLTR4R2FLRU50azE2SlhxZmRlSkk2SElKMHdqcktSVExnemNKRWtHUWtEaW9WNkJJZTBPSlhDamJCbjh0UWY1UkNQUV9Mdlh0bFU?oc=5",
      "zaman": "2026-12-11T21:45+00:00"
     }
    ]
@@ -3358,6 +3223,152 @@
      "baslik": "French Premier Lecornu survives no-confidence motions in parliament",
      "link": "https://www.aa.com.tr/en/europe/french-premier-lecornu-survives-no-confidence-motions-in-parliament/4155659",
      "zaman": "2026-12-11T11:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Euronews"
+   ],
+   "ilk": "2026-12-11T13:30+00:00",
+   "son": "2026-12-11T21:45+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "Five killed and seven injured in Russian strike on Zaporizhzhia",
+     "link": "https://www.euronews.com/2026/12/11/russian-strikes-across-ukraine-kill-at-least-four-people",
+     "zaman": "2026-12-11T13:30+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "20 killed and 11 injured in Russian strike on bus in Zaporizhzhia",
+     "link": "https://www.euronews.com/2026/12/11/russian-strikes-across-ukraine-kill-at-least-four-people",
+     "zaman": "2026-12-11T14:45+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
+     "zaman": "2026-12-11T21:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Texas Advances Plan to Release Treated Oil Wastewater in Rivers",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-11T18:15+00:00",
+   "son": "2026-12-11T21:45+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Texas Advances Plan to Release Treated Oil Wastewater in Rivers",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejE4VFdyQWZIMHhnTEhqUzdJd0lISTNIWU4tVDZINXpjdGpMUkZONVEzaF9GZldRVlctaEpvRDBYOC0zQlN0aXY3X1VkM3dQQ2hkTU54MEs0R1FDM3FtdXQwc2x1Mk9iVkZwSm1pX01kT1pkX2JlVE5vV3d5Vy1jc1FNSkwtSjk2RDJzb19Ca0xTX2dqbGpELVgxMmtHRDBreksxOE9Qb3FQNXRNbUJ2aDVvMzI?oc=5",
+     "zaman": "2026-12-11T18:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Texas Advances Plan to Release Treated Oil Wastewater in Rivers",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejE4VFdyQWZIMHhnTEhqUzdJd0lISTNIWU4tVDZINXpjdGpMUkZONVEzaF9GZldRVlctaEpvRDBYOC0zQlN0aXY3X1VkM3dQQ2hkTU54MEs0R1FDM3FtdXQwc2x1Mk9iVkZwSm1pX01kT1pkX2JlVE5vV3d5Vy1jc1FNSkwtSjk2RDJzb19Ca0xTX2dqbGpELVgxMmtHRDBreksxOE9Qb3FQNXRNbUJ2aDVvMzI?oc=5",
+     "zaman": "2026-12-11T21:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Maryland Declares Emergency as Cybersecurity Attacks Hit States",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-11T20:30+00:00",
+   "son": "2026-12-11T21:45+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Maryland Declares Emergency After Cybersecurity Attack on States",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMHkwUGF6bGRseUZxOWliTTBuYzNqbmdKNkpseWtrVDV5RGp1TG9MSzB3LVVTOF9hVTlUdDVSSkZ4VkZzMWtDQk53ZDZSN0ZLbVB4WEJjYWRRaXdYc0NMaE42MS1NZVgyR3FYaVZXRlFPMnh3c0ZCZURONU5WVl9VOTIyM3dGN0JGSlU2TG9rMEdBbXVTdXhkWlNvdFZTbUdOelBCZlpwcWJkcEhHWnVwN2Fkc3BhLXJiSkRqaEItT0hyRXVDSjZSajlR?oc=5",
+     "zaman": "2026-12-11T20:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Maryland Declares Emergency as Cybersecurity Attacks Hit States",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTW5tN3l3alVzNmZReDlXc0MzMGQwVVRLMVVkRzdrNkkwSGVWbnBybXdhU1FDLU1PX2RQeEhueTVTRXljSURVUzdXWFhtUWthLTZEQVFBcGdRVER5NnRleHNseGpfT0FPcmFaam9XSHRYSW16RkVyRTF5dENVQ3hhdFkwVWJQWkR4SmVoTEYxSEcwYWVaa19RZHVPcjRMOURjcEd2OVZJNWFQUllfbkNRU3dsNlpxUQ?oc=5",
+     "zaman": "2026-12-11T21:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-11T21:15+00:00",
+   "son": "2026-12-11T21:45+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVUdOWGN5UFlyUjJSSVlUQnpRcGlrN05ERzZwRUUzQmxSd1k2YTNvem83alFSdTM5dlpJUDEtWGdvcGU4S2tRVm56Um5uOHpfRlc1TWZ6aThvVkdfXzBoNjZCZ3M4enJMdXU0Tjk2WmdiRnk2dWZGNENNazNYREpvMHBFSGwxa2YtcUtodHRNaldPWDh4SVdnbS1saXFiUQ?oc=5",
+     "zaman": "2026-12-11T21:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVUdOWGN5UFlyUjJSSVlUQnpRcGlrN05ERzZwRUUzQmxSd1k2YTNvem83alFSdTM5dlpJUDEtWGdvcGU4S2tRVm56Um5uOHpfRlc1TWZ6aThvVkdfXzBoNjZCZ3M4enJMdXU0Tjk2WmdiRnk2dWZGNENNazNYREpvMHBFSGwxa2YtcUtodHRNaldPWDh4SVdnbS1saXFiUQ?oc=5",
+     "zaman": "2026-12-11T21:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Fintech With Venezuelan Oil Stakes Is in IPO Talks With Banks",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-11T21:15+00:00",
+   "son": "2026-12-11T21:45+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Fintech With Venezuelan Oil Stakes Is in IPO Talks With Banks",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQUlhMGI5ODVFTmpyNmVRVmRaX1pEdENUUE1oQzdsZUx1MVF0TW9laTUwa2d1Z09nM0pyN012UDQ5NzdRNUlYdm05QzhQQ1c2TVNrandMZlNsN25SRU1vbzI1X3V3OThEMEI0QnVVTjBpbVlXeVI0dHJJYkhKcHJHS2xURV9oQzFHTkNJOU53NTRNVXZoY3BkWmxmLXpZLVZKemlQWTExb0VQYVp5dmxQRjJ3?oc=5",
+     "zaman": "2026-12-11T21:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Fintech With Venezuelan Oil Stakes Is in IPO Talks With Banks",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQUlhMGI5ODVFTmpyNmVRVmRaX1pEdENUUE1oQzdsZUx1MVF0TW9laTUwa2d1Z09nM0pyN012UDQ5NzdRNUlYdm05QzhQQ1c2TVNrandMZlNsN25SRU1vbzI1X3V3OThEMEI0QnVVTjBpbVlXeVI0dHJJYkhKcHJHS2xURV9oQzFHTkNJOU53NTRNVXZoY3BkWmxmLXpZLVZKemlQWTExb0VQYVp5dmxQRjJ3?oc=5",
+     "zaman": "2026-12-11T21:45+00:00"
     }
    ]
   },
@@ -4817,14 +4828,14 @@
    ]
   },
   {
-   "baslik": "Anthony Joshua defeats Tyson Fury LIVE: WBA Heavyweight boxing fight",
+   "baslik": "Anthony Joshua defeats Tyson Fury: WBA Heavyweight boxing fight – updates",
    "kaynak_sayisi": 2,
    "kaynaklar": [
     "AP News",
     "Al Jazeera"
    ],
    "ilk": "2026-12-11T20:15+00:00",
-   "son": "2026-12-12T03:45+00:00",
+   "son": "2026-12-12T04:01+00:00",
    "hikaye": [],
    "puan": 5,
    "linkler": [
@@ -4863,6 +4874,70 @@
      "baslik": "Anthony Joshua defeats Tyson Fury LIVE: WBA Heavyweight boxing fight",
      "link": "https://www.aljazeera.com/sports/liveblog/2026/12/11/tyson-fury-vs-anthony-joshua-live-heavyweight-boxing-bout?traffic_source=rss",
      "zaman": "2026-12-12T03:45+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Anthony Joshua defeats Tyson Fury by decision in a heavyweight boxing fight",
+     "link": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight?traffic_source=rss",
+     "zaman": "2026-12-12T04:01+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Anthony Joshua defeats Tyson Fury: WBA Heavyweight boxing fight – updates",
+     "link": "https://www.aljazeera.com/sports/liveblog/2026/12/11/tyson-fury-vs-anthony-joshua-live-heavyweight-boxing-bout?traffic_source=rss",
+     "zaman": "2026-12-12T04:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Milwaukee mosque shooting: What to know about gunman",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "DW"
+   ],
+   "ilk": "2026-12-11T22:45+00:00",
+   "son": "2026-12-12T04:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "DW",
+     "baslik": "Milwaukee shooting: Gunman kills 1, injures 1 outside mosque",
+     "link": "https://www.dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-11T22:45+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Milwaukee mosque shooting: What to know about gunman",
+     "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
+     "zaman": "2026-12-12T04:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Brussels stunned as 'toxic Spanish politics' derails EU budget talks",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Euronews",
+    "Euronews.com"
+   ],
+   "ilk": "2026-12-12T03:15+00:00",
+   "son": "2026-12-12T04:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "Brussels stunned as 'toxic Spanish politics' derails EU budget talks",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPam8xaGtCbWM3VjhHekpCdjJQdTNhNDVFRlhkbkc4UTlwNEYwa1diMXRrcTU1ZllFdmtmWHNPZ1FyeEg2eFVkVlVHWU1tODRqREg5dHdjQnBxLXkyTjhQd1N1eXpOYmVmZ3dXRTdadUlhazBfRXhRdndZYzhOODZpb09URlB2dEczbGlacHJWdlFuU1dPUkdwdkJZSjJNRUE2ekxr?oc=5",
+     "zaman": "2026-12-12T03:15+00:00"
+    },
+    {
+     "kaynak": "Euronews.com",
+     "baslik": "Brussels stunned as 'toxic Spanish politics' derails EU budget talks",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPam8xaGtCbWM3VjhHekpCdjJQdTNhNDVFRlhkbkc4UTlwNEYwa1diMXRrcTU1ZllFdmtmWHNPZ1FyeEg2eFVkVlVHWU1tODRqREg5dHdjQnBxLXkyTjhQd1N1eXpOYmVmZ3dXRTdadUlhazBfRXhRdndZYzhOODZpb09URlB2dEczbGlacHJWdlFuU1dPUkdwdkJZSjJNRUE2ekxr?oc=5",
+     "zaman": "2026-12-12T04:01+00:00"
     }
    ]
   },
@@ -6535,58 +6610,6 @@
      "baslik": "Bloomberg Daybreak Weekend: PPI Data Preview",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYUV4cE1uZGhIbWs4dFF4aDRWOWh1LTRRXzFubzd3cEs5SFl3Z0ZZTlBYSHNwOGlQdUdLREYzaU5ubGs0dllQaV85b01BV1RFeXBBU2dKRzFiNnhkSzJraWNrQnNjd1hvZHRvOGwteHVEdEd4Mld3YkJrRDlWM1dkODIxdVVHOXVfbkRZY1RpaUFkem1FWExyNDc2cFBhalZq?oc=5",
      "zaman": "2026-12-11T22:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Week Ahead: Oracle, Micron, and Nike",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-11T20:30+00:00",
-   "son": "2026-12-11T22:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Week Ahead: Oracle, Micron, and Nike",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWGdpcl9pczVrSHJ2QnZZYzVpVm9PYmNCaVF5aks1LVRIdldGS1dnNDczMTJxektoZ2JLNEV2S3d0V0YxclNXdWZVNlV4TW5KWVlfNzBBVEp6VjFiclFadVp5OHBWVlV5bkRHY2FJOGN1ZG50MWJaeUZ4TGhHRFBpX250aFM4Xzl3R3lZcVU4ZUhsOEE?oc=5",
-     "zaman": "2026-12-11T20:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Week Ahead: Oracle, Micron, and Nike",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWGdpcl9pczVrSHJ2QnZZYzVpVm9PYmNCaVF5aks1LVRIdldGS1dnNDczMTJxektoZ2JLNEV2S3d0V0YxclNXdWZVNlV4TW5KWVlfNzBBVEp6VjFiclFadVp5OHBWVlV5bkRHY2FJOGN1ZG50MWJaeUZ4TGhHRFBpX250aFM4Xzl3R3lZcVU4ZUhsOEE?oc=5",
-     "zaman": "2026-12-11T22:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "HRW urges probe into alleged war crimes in Tigray",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "France 24"
-   ],
-   "ilk": "2026-12-11T17:31+00:00",
-   "son": "2026-12-11T21:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray",
-     "link": "https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray?traffic_source=rss",
-     "zaman": "2026-12-11T17:31+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "HRW urges probe into alleged war crimes in Tigray",
-     "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261211-hrw-urges-probe-into-alleged-war-crimes-in-tigray",
-     "zaman": "2026-12-11T21:45+00:00"
     }
    ]
   }
