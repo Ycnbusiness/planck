@@ -1,11 +1,14 @@
 {
- "guncelleme": "2026-12-12T11:45+00:00",
+ "guncelleme": "2026-12-12T12:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2250,
+ "kume_sayisi": 2249,
  "hatali_akislar": {
+  "Google News TR": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 264,
+ "iki_kaynakli": 260,
  "kumeler": [
   {
    "baslik": "Trump Says Putin Agrees to ‘Holiday Ceasefire’ in Phone Call",
@@ -2056,6 +2059,34 @@
    ]
   },
   {
+   "baslik": "Ukraine: Four killed in car explosion in central Kyiv",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Euronews"
+   ],
+   "ilk": "2026-12-11T14:15+00:00",
+   "son": "2026-12-12T12:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Four killed in suspected car bombing in central Kyiv",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss",
+     "zaman": "2026-12-11T14:15+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Ukraine: Four killed in car explosion in central Kyiv",
+     "link": "https://www.euronews.com/video/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv",
+     "zaman": "2026-12-12T12:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2430,34 +2461,6 @@
      "baslik": "Europe is betting on homegrown energy startups to power its AI ambitions",
      "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
      "zaman": "2026-12-12T07:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ukrayna'da üst düzey askeri yetkililere saldırıda 'ulusal kahraman' hayatını kaybetti",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC",
-    "BBC Türkçe"
-   ],
-   "ilk": "2026-12-11T19:30+00:00",
-   "son": "2026-12-12T05:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "BBC Türkçe",
-     "baslik": "Ukrayna'da üst düzey askeri yetkililere saldırı: 'Ulusal kahraman' hayatını kaybetti",
-     "link": "https://www.bbc.com/turkce/articles/cm1dv157lxlro?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-11T19:30+00:00"
-    },
-    {
-     "kaynak": "BBC",
-     "baslik": "Ukrayna'da üst düzey askeri yetkililere saldırıda 'ulusal kahraman' hayatını kaybetti",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5leE1HM0wxQWE3a3FhX0FnQldTQW5KQnNWOXJMRHZCeEFCNmxvdnR2RUJsdTd2VEtuYUMtLUQwZVJKUTZESlFkNk14NTRmMnpZZ0JoZzdlWXdkdnRDdnfSAWNBVV95cUxQUVpHTDFXUjc3UjdMM1JOdWFldERRXzdrUHh3c094ZHRCSWhsV1dTZEtjYmxLQzhOZ2toZDNPN2lZd3FWaVk4WDQ1QTlzN0xRSC1KV2FOWEtRTmdSWUtJa1o5aUE?oc=5",
-     "zaman": "2026-12-12T05:45+00:00"
     }
    ]
   },
@@ -2953,6 +2956,34 @@
      "baslik": "Why is Canada launching its first foreign spy agency?",
      "link": "https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency?traffic_source=rss",
      "zaman": "2026-12-11T14:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ukrayna'da üst düzey askeri yetkililere saldırıda 'ulusal kahraman' hayatını kaybetti",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC",
+    "BBC Türkçe"
+   ],
+   "ilk": "2026-12-11T19:30+00:00",
+   "son": "2026-12-12T05:45+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "BBC Türkçe",
+     "baslik": "Ukrayna'da üst düzey askeri yetkililere saldırı: 'Ulusal kahraman' hayatını kaybetti",
+     "link": "https://www.bbc.com/turkce/articles/cm1dv157lxlro?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-11T19:30+00:00"
+    },
+    {
+     "kaynak": "BBC",
+     "baslik": "Ukrayna'da üst düzey askeri yetkililere saldırıda 'ulusal kahraman' hayatını kaybetti",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5leE1HM0wxQWE3a3FhX0FnQldTQW5KQnNWOXJMRHZCeEFCNmxvdnR2RUJsdTd2VEtuYUMtLUQwZVJKUTZESlFkNk14NTRmMnpZZ0JoZzdlWXdkdnRDdnfSAWNBVV95cUxQUVpHTDFXUjc3UjdMM1JOdWFldERRXzdrUHh3c094ZHRCSWhsV1dTZEtjYmxLQzhOZ2toZDNPN2lZd3FWaVk4WDQ1QTlzN0xRSC1KV2FOWEtRTmdSWUtJa1o5aUE?oc=5",
+     "zaman": "2026-12-12T05:45+00:00"
     }
    ]
   },
@@ -4308,34 +4339,6 @@
    ]
   },
   {
-   "baslik": "Energy Stocks Slide, Airlines Rally as Growth Concerns Hit Oil",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-11T13:30+00:00",
-   "son": "2026-12-11T15:01+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Energy Stocks Slide, Airlines Rally as Growth Concerns Hit Oil",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjk5SDFMckZVNzNucGNsWUJtWm5sbWxuWWlPMmFTM1NvODh0VVl1bmZCU3FkS2FwZmlFajNZRkFlYm1TY3ZxcDVBMmVsTC1odVphMDZBS3ptV3p1ZzIxVk5OVFF3Wi1BQUFlZi1iN3ZRNmh1Z0k3TnR4ZG9VUVFMd3B1aXN0YmdMbTVNcmREUW5GX3BhTlFhMWstX3NWVE5JTjcydlp4VmIxNkVZeWlUcHNB?oc=5",
-     "zaman": "2026-12-11T13:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Energy Stocks Slide, Airlines Rally as Growth Concerns Hit Oil",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjk5SDFMckZVNzNucGNsWUJtWm5sbWxuWWlPMmFTM1NvODh0VVl1bmZCU3FkS2FwZmlFajNZRkFlYm1TY3ZxcDVBMmVsTC1odVphMDZBS3ptV3p1ZzIxVk5OVFF3Wi1BQUFlZi1iN3ZRNmh1Z0k3TnR4ZG9VUVFMd3B1aXN0YmdMbTVNcmREUW5GX3BhTlFhMWstX3NWVE5JTjcydlp4VmIxNkVZeWlUcHNB?oc=5",
-     "zaman": "2026-12-11T15:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Votes and Verdicts: AI and the End of Tax Returns",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4389,6 +4392,38 @@
      "baslik": "Stocks Open Mixed, Oil Plunges, Nvidia Global Gatekeeper, More",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ0RsZmhMQ21wVGVZZEl0YXl2dThIMXVFN05hV1I4VWNLN2o2RUI5XzQ3SDhDZXRiY3VobXlCemJwbVd3N1NDSlYybnlpeUF4NW1lRmlRS1p4c3NPZmYxR0RXSk5MajJmZlFYb0pnN2lJaDd1amN6cjVDZHdpVVdXYTR5dE9HQTVVVXRrNjV2REZKZVQ2NFJ0eEhCanpJeDFrZUdiQlMwbVZrclk?oc=5",
      "zaman": "2026-12-11T15:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "ASAI1MI Quote - ASN Imbang 1 Fund",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-11T20:30+00:00",
+   "son": "2026-12-12T12:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "ASN Equity Global",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpM3BqMnRjUGtxaUJ4QzJKWXk2MV9CdWJNUllES1NKZlNJWWw0cG10VVpMcE03bnlfUE9SOC0yQXByMXZHaHhMOHdpNm9fZ0lvU1hjeQ?oc=5",
+     "zaman": "2026-12-11T20:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "ASAEGEM Quote - ASN Equity Global Fund",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpM3BqMnRjUGtxaUJ4QzJKWXk2MV9CdWJNUllES1NKZlNJWWw0cG10VVpMcE03bnlfUE9SOC0yQXByMXZHaHhMOHdpNm9fZ0lvU1hjeQ?oc=5",
+     "zaman": "2026-12-12T12:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "ASAI1MI Quote - ASN Imbang 1 Fund",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqS2JkblhjaVJmcGxzcTBvb1JvMjRWbk1DZGxMeF9Nc3h2bmxfbWEzOWhGQ18wSmpOZThMaEcwWFFyV3lNaEE3RkhfM2xYUFl1QTRHdg?oc=5",
+     "zaman": "2026-12-12T12:01+00:00"
     }
    ]
   },
@@ -5149,60 +5184,44 @@
    ]
   },
   {
-   "baslik": "Bloomberg Businessweek Daily",
-   "kaynak_sayisi": 2,
+   "baslik": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
+    "BBC Business"
    ],
-   "ilk": "2026-12-11T20:45+00:00",
-   "son": "2026-12-12T05:45+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-12T12:01+00:00",
+   "son": "2026-12-12T12:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Bloomberg Businessweek Daily",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MM01zc3VqU2J5R0I5UmNRV1ExWGppN1hEN2dfM1hLNUJ0aUpJWDZ5SVBYWWVrbzA1T3lkcWU4ZFN0SHBLYVRfUnVieGxqa1I2MEc1anIxYmk?oc=5",
-     "zaman": "2026-12-11T20:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Bloomberg Businessweek Daily: Goldman Eyes Hiring Cuts",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaExZeURjNXlXZ3dxOEhTWHhmdTJNYllubE8zcEo3UXJHUUdiUmd3em41UUtodzlNb1hjS2lFTElnbzV5bjRfbjA5cEhkV2VrVW9NamhSam9TQ196aXU0bVhSemJBeVlyTTBkNlE4TnJDMXJtb1l2ZHFyZ2RnYW5rRTBWMGpnWFJ0U0VHcS1YMWpQVk96VzdSM2I4eWlkMXptWVRlaGFaME5PN0djb1E?oc=5",
-     "zaman": "2026-12-11T21:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Bloomberg Businessweek Daily",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MM01zc3VqU2J5R0I5UmNRV1ExWGppN1hEN2dfM1hLNUJ0aUpJWDZ5SVBYWWVrbzA1T3lkcWU4ZFN0SHBLYVRfUnVieGxqa1I2MEc1anIxYmk?oc=5",
-     "zaman": "2026-12-12T05:45+00:00"
+     "kaynak": "BBC Business",
+     "baslik": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+     "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-12T12:01+00:00"
     }
    ]
   },
   {
-   "baslik": "The Game Awards 2026 kazananları belli oldu! İşte yılın en iyi oyunu - TREND",
-   "kaynak_sayisi": 2,
+   "baslik": "Why the AI Growth-Boom Scenario Requires a Leap of Faith",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "DonanımHaber",
-    "Mynet"
+    "Bloomberg"
    ],
-   "ilk": "2026-12-12T02:30+00:00",
-   "son": "2026-12-12T05:45+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-12T12:01+00:00",
+   "son": "2026-12-12T12:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "DonanımHaber",
-     "baslik": "The Game Awards 2026 kazananları açıklandı: İşte yılın oyunu!",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZzN4elF6N2t6UGZ4SGJidDB2X1BObEhmN3o0YV9KVEoxY09NSHNQVVY4NllfdVlQaDJrWktBY3NnSk8tZHNRTjRhYnBfdV92YlVtSDczZzZYTlNyMTBtOWFsUGJDWFJuLUJ6UHFYelFWRFJ6WVBDczJxWm9LdFlpQVRLcUVhYTdJa2FXLUp3ZkZIb1F4QkhCRE5iQW0?oc=5",
-     "zaman": "2026-12-12T02:30+00:00"
-    },
-    {
-     "kaynak": "Mynet",
-     "baslik": "The Game Awards 2026 kazananları belli oldu! İşte yılın en iyi oyunu - TREND",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWjhFZmVsV0dKc2F2LTJ5SEh0bmoxMmNzdk1xdlp2TEN6b1JVTjd2MHFwN05pZEk4MHpLTkoxeTNLWmJBUXk4bEVLSnpBdGgwWU9pcVJuSERKVmpYRnJpclZBYnBlcndRNkVnNlNKb01fT2VBN3l0bEk0Z05scDRWMkpnYW1kVnZLbUJEd0ZUVXdaVDlJVjZHSWc1UmtSQXpVOXfSAacBQVVfeXFMTVpOLWFNLVEzZ1RnNm5zYjhvaWY3LXlKODBjUnBSUldPWnYwUEc0QTFBSm5YaDJUVzhCOFdWUWEwVVJ4WFZuMVF2MmpKNDItemdZdlhHMXl5MVBSa2dubDQtQ2lnT3BkcEUwRENyNFgtMXAzWFBhV1ZraF9BR056eldMSHVISm1NazVGNWc4b3E1Yzk3aS1mM3ZXcHFORkE4N1JOV0Fyc1E?oc=5",
-     "zaman": "2026-12-12T05:45+00:00"
+     "kaynak": "Bloomberg",
+     "baslik": "Why the AI Growth-Boom Scenario Requires a Leap of Faith",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObUR1aFRtdGktODdJVVR5NGZOY3lEcHFpTWNycmVqbmJEMTBhdUVXZ1pfN0Jlbm55Y2kzdEJIbC1FOXB6aGRlQWxwSXBENlhqQjZRSHZoMnctODBFV0V3UTBMb2NzNDRwYkVrWHJ6akd2WVBzS2Z2TUl0RzJuWFpBSkpWODdGVlYxNnpMZWJpSC1wTWFubTZla0tPdnJnNXBtOV82XzBLdEtKNUotWHhlbDBhZEtLZTQ?oc=5",
+     "zaman": "2026-12-12T12:01+00:00"
     }
    ]
   },
@@ -6219,27 +6238,6 @@
      "kaynak": "Al Jazeera",
      "baslik": "Houthis cut Taiz communications: What’s happening in Yemen’s besieged city?",
      "link": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city?traffic_source=rss",
-     "zaman": "2026-12-12T09:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Russian attacks kill 31, injure 92 across Ukraine over past day, as Russia strikes Zaporizhzhia public transport",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-12T09:15+00:00",
-   "son": "2026-12-12T09:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Russian attacks kill 31, injure 92 across Ukraine over past day, as Russia strikes Zaporizhzhia public transport",
-     "link": "https://kyivindependent.com/russian-attacks-kill-31-injure-92-across-ukraine-over-past-day-as-russia-strikes-zaporizhzhia-public-transport/",
      "zaman": "2026-12-12T09:15+00:00"
     }
    ]
