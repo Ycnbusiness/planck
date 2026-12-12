@@ -1,13 +1,19 @@
 {
- "guncelleme": "2026-12-12T10:30+00:00",
+ "guncelleme": "2026-12-12T10:45+00:00",
  "haber_sayisi": 3000,
  "kume_sayisi": 2270,
  "hatali_akislar": {
-  "Google News: AP": "HTTP Error 429: Too Many Requests",
-  "Google News Business": "HTTP Error 429: Too Many Requests",
+  "Times of Israel": "HTTP Error 503: Service Unavailable",
+  "Middle East Eye": "HTTP Error 503: Service Unavailable",
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News: AP": "HTTP Error 503: Service Unavailable",
+  "Google News: Bloomberg": "HTTP Error 503: Service Unavailable",
+  "Google News TR": "HTTP Error 503: Service Unavailable",
+  "Google News World": "HTTP Error 503: Service Unavailable",
+  "Google News Business": "HTTP Error 503: Service Unavailable",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 268,
+ "iki_kaynakli": 267,
  "kumeler": [
   {
    "baslik": "Trump Says Putin Agrees to ‘Holiday Ceasefire’ in Phone Call",
@@ -79,7 +85,7 @@
    ]
   },
   {
-   "baslik": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+   "baslik": "Huge blast at Serbian explosives factory injures at least 700 people",
    "kaynak_sayisi": 6,
    "kaynaklar": [
     "AP News",
@@ -90,7 +96,7 @@
     "© Oliver Bunic, AFP"
    ],
    "ilk": "2026-12-12T07:45+00:00",
-   "son": "2026-12-12T10:14+00:00",
+   "son": "2026-12-12T10:29+00:00",
    "hikaye": [
     "abd-tarifeler"
    ],
@@ -137,6 +143,12 @@
      "baslik": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ?oc=5",
      "zaman": "2026-12-12T10:14+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Huge blast at Serbian explosives factory injures at least 700 people",
+     "link": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+     "zaman": "2026-12-12T10:29+00:00"
     }
    ]
   },
@@ -1009,41 +1021,6 @@
    ]
   },
   {
-   "baslik": "Maryland Declares Emergency in Cyber Attack",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com",
-    "Newser"
-   ],
-   "ilk": "2026-12-11T20:30+00:00",
-   "son": "2026-12-12T04:30+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Maryland Declares Emergency After Cybersecurity Attack on States",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMHkwUGF6bGRseUZxOWliTTBuYzNqbmdKNkpseWtrVDV5RGp1TG9MSzB3LVVTOF9hVTlUdDVSSkZ4VkZzMWtDQk53ZDZSN0ZLbVB4WEJjYWRRaXdYc0NMaE42MS1NZVgyR3FYaVZXRlFPMnh3c0ZCZURONU5WVl9VOTIyM3dGN0JGSlU2TG9rMEdBbXVTdXhkWlNvdFZTbUdOelBCZlpwcWJkcEhHWnVwN2Fkc3BhLXJiSkRqaEItT0hyRXVDSjZSajlR?oc=5",
-     "zaman": "2026-12-11T20:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Maryland Declares Emergency as Cybersecurity Attacks Hit States",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTW5tN3l3alVzNmZReDlXc0MzMGQwVVRLMVVkRzdrNkkwSGVWbnBybXdhU1FDLU1PX2RQeEhueTVTRXljSURVUzdXWFhtUWthLTZEQVFBcGdRVER5NnRleHNseGpfT0FPcmFaam9XSHRYSW16RkVyRTF5dENVQ3hhdFkwVWJQWkR4SmVoTEYxSEcwYWVaa19RZHVPcjRMOURjcEd2OVZJNWFQUllfbkNRU3dsNlpxUQ?oc=5",
-     "zaman": "2026-12-11T21:45+00:00"
-    },
-    {
-     "kaynak": "Newser",
-     "baslik": "Maryland Declares Emergency in Cyber Attack",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTnNMd1owTjZ5Skc4U1BqZVlHdlJsczFGMHp4UDRfUE9GWk02RGdZX1liNU9VOFVJakxQNEJzLWpROHBBa1BlM2hXN0JLd2x4dFkzU2xVamJMMXhMUXNZWWM1Z0lEQ1A4bFRZSThReE1WVjlKSkEtOGs0S0w0ejh4cjdYREJFMWl6b1FmWA?oc=5",
-     "zaman": "2026-12-12T04:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -1172,6 +1149,41 @@
      "baslik": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTlQ5OW5tWXFpaWtXeXVUY253ajNfS0ZhdHpJOEk3ZzlLRzBFajQ5Qi1GaU1UV1N3cEVLVG5FVGlIUmQ1N1RablJzOWRJbGhfdHh6dExlUzJHUHhtMjZhY3lORjB4dVFvSkdjNGVOWktJcEZ5eGt6Q0dfUDNRTVdodEFtRlVyQlctTDFv0gGQAUFVX3lxTE5SR215UTZvSGVXWWdiQXVvNUh2ZHJNNjdLUEIzUjA5TzQxUTlxamtxSUhIYjE1MTNvS2cyRDhvNXJDNzJWdERRWUJoTTgxbVJQN2JoNjUyb2FhV0Yya0hOelMwNC1EQU1sSWw5Y0dLdzJaT3VPSnZVbnN6UXd5aDQ3cm9XYS1QaU1mcWhUc3JtQQ?oc=5",
      "zaman": "2026-12-11T18:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Maryland Declares Emergency in Cyber Attack",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com",
+    "Newser"
+   ],
+   "ilk": "2026-12-11T20:30+00:00",
+   "son": "2026-12-12T04:30+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Maryland Declares Emergency After Cybersecurity Attack on States",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMHkwUGF6bGRseUZxOWliTTBuYzNqbmdKNkpseWtrVDV5RGp1TG9MSzB3LVVTOF9hVTlUdDVSSkZ4VkZzMWtDQk53ZDZSN0ZLbVB4WEJjYWRRaXdYc0NMaE42MS1NZVgyR3FYaVZXRlFPMnh3c0ZCZURONU5WVl9VOTIyM3dGN0JGSlU2TG9rMEdBbXVTdXhkWlNvdFZTbUdOelBCZlpwcWJkcEhHWnVwN2Fkc3BhLXJiSkRqaEItT0hyRXVDSjZSajlR?oc=5",
+     "zaman": "2026-12-11T20:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Maryland Declares Emergency as Cybersecurity Attacks Hit States",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTW5tN3l3alVzNmZReDlXc0MzMGQwVVRLMVVkRzdrNkkwSGVWbnBybXdhU1FDLU1PX2RQeEhueTVTRXljSURVUzdXWFhtUWthLTZEQVFBcGdRVER5NnRleHNseGpfT0FPcmFaam9XSHRYSW16RkVyRTF5dENVQ3hhdFkwVWJQWkR4SmVoTEYxSEcwYWVaa19RZHVPcjRMOURjcEd2OVZJNWFQUllfbkNRU3dsNlpxUQ?oc=5",
+     "zaman": "2026-12-11T21:45+00:00"
+    },
+    {
+     "kaynak": "Newser",
+     "baslik": "Maryland Declares Emergency in Cyber Attack",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTnNMd1owTjZ5Skc4U1BqZVlHdlJsczFGMHp4UDRfUE9GWk02RGdZX1liNU9VOFVJakxQNEJzLWpROHBBa1BlM2hXN0JLd2x4dFkzU2xVamJMMXhMUXNZWWM1Z0lEQ1A4bFRZSThReE1WVjlKSkEtOGs0S0w0ejh4cjdYREJFMWl6b1FmWA?oc=5",
+     "zaman": "2026-12-12T04:30+00:00"
     }
    ]
   },
@@ -2448,34 +2460,6 @@
    ]
   },
   {
-   "baslik": "Stock market sell-off extends globally as AI fears mount",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNN",
-    "Yahoo Finance Singapore"
-   ],
-   "ilk": "2026-12-11T14:30+00:00",
-   "son": "2026-12-12T04:30+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "CNN",
-     "baslik": "Stock market sell-off extends globally as AI fears mount",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00NTVvVnItOVpDTDNRdWZTemNQa2l1UjcxVjE4cWhFUmFRTmZPSlBSSnZNUFphMTdDZHZCOE1IeVZWM0lIeTdNN3JvSXZEV2RHV1BxVUZSOEtOR0d4V1pFZFU5Y3psUXdIUmVFYm5idU9HOWc4ZUE?oc=5",
-     "zaman": "2026-12-11T14:30+00:00"
-    },
-    {
-     "kaynak": "Yahoo Finance Singapore",
-     "baslik": "Stock market sell-off extends globally as AI fears mount",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWE5Cb1pGN1FDVm5DNmwzeVBvU1lDNm9RYm9XeG5McHlfUnBmUnZ1c2FCRzJqdWJjUVpsSHNuY1o2NEcxeHhaSjBtS1VIdUNnbFhlQ0pWYjF6LWx4Mk1nWTZsNENNQmZYYVZ6ZXRkUzlFZ2dJN0E2V0Z4Z3hUZjlIelBPbUY?oc=5",
-     "zaman": "2026-12-12T04:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "More than 31 million Nutribullet blenders recalled for burn, cut risks",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3033,6 +3017,34 @@
      "baslik": "Why is Canada launching its first foreign spy agency?",
      "link": "https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency?traffic_source=rss",
      "zaman": "2026-12-11T14:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Stock market sell-off extends globally as AI fears mount",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNN",
+    "Yahoo Finance Singapore"
+   ],
+   "ilk": "2026-12-11T14:30+00:00",
+   "son": "2026-12-12T04:30+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "CNN",
+     "baslik": "Stock market sell-off extends globally as AI fears mount",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00NTVvVnItOVpDTDNRdWZTemNQa2l1UjcxVjE4cWhFUmFRTmZPSlBSSnZNUFphMTdDZHZCOE1IeVZWM0lIeTdNN3JvSXZEV2RHV1BxVUZSOEtOR0d4V1pFZFU5Y3psUXdIUmVFYm5idU9HOWc4ZUE?oc=5",
+     "zaman": "2026-12-11T14:30+00:00"
+    },
+    {
+     "kaynak": "Yahoo Finance Singapore",
+     "baslik": "Stock market sell-off extends globally as AI fears mount",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWE5Cb1pGN1FDVm5DNmwzeVBvU1lDNm9RYm9XeG5McHlfUnBmUnZ1c2FCRzJqdWJjUVpsSHNuY1o2NEcxeHhaSjBtS1VIdUNnbFhlQ0pWYjF6LWx4Mk1nWTZsNENNQmZYYVZ6ZXRkUzlFZ2dJN0E2V0Z4Z3hUZjlIelBPbUY?oc=5",
+     "zaman": "2026-12-12T04:30+00:00"
     }
    ]
   },
@@ -4341,34 +4353,6 @@
    ]
   },
   {
-   "baslik": "Le Pen's rival reaffirms support for Ukraine",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Kyiv Independent",
-    "The Kyiv Independent"
-   ],
-   "ilk": "2026-12-11T12:45+00:00",
-   "son": "2026-12-11T14:30+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Le Pen's rival reaffirms support for Ukraine",
-     "link": "https://kyivindependent.com/le-pens-surging-challenger-reaffirms-frances-support-for-ukraine/",
-     "zaman": "2026-12-11T12:45+00:00"
-    },
-    {
-     "kaynak": "The Kyiv Independent",
-     "baslik": "Le Pen's rival reaffirms support for Ukraine",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNemhiOUpMNVhORzlfTm4xSGsySWtVakRTNktxQ1ZmSmVoNWlvN1VHVnRjN3d1VnBaWVBQOTB6SEd0YkF4d1RJc1ZvWGFfckxadWtjbFpxblIzOC11RTItcVhNcExXdk0tSkZ4cE01dmlBZmRMcUNtX2xsNkZuNWh2SW5GUGthZUI0T2xNNG8zV2NsYmpxMFE0Zw?oc=5",
-     "zaman": "2026-12-11T14:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Ukrainian general among four killed after car explodes in Kyiv city centre, reports say",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5179,54 +5163,24 @@
    ]
   },
   {
-   "baslik": "Bloomberg Business of Sports",
-   "kaynak_sayisi": 2,
+   "baslik": "US-China AI safety talks falter under fresh chip export curbs",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
+    "Nikkei Asia"
    ],
-   "ilk": "2026-12-11T19:30+00:00",
-   "son": "2026-12-12T04:30+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-12T10:45+00:00",
+   "son": "2026-12-12T10:45+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Bloomberg Business of Sports: Stan Kasten",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUnB5cUFVZ3FQUG56NWhlMmVCQVk1NWE1R2M4NlVIYnVjT2RSeXlmcmxjQWNhSnpRUlo4ZTZHMlY1OExrMHpaRE04RWItZmxFRVFXbTNpZnVhVGtZaVlzdFJ4c2NScThXMndQQ3hCSEp6TnZnTF9lQXZLaXphejliZmJhNnhKNklBUk1GNUZNTVozb2xISWg1bml3M1A?oc=5",
-     "zaman": "2026-12-11T19:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Bloomberg Business of Sports",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xUVNCUkNIVXFmRUZtQnEzVEJXaVdVZUZEZWxBYmxhdXpYNGE0WTA2d29OaElKWWwyakFKMDVTNXdTU3hzdWR4Y3dfd28xdlE?oc=5",
-     "zaman": "2026-12-12T04:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "These 16 states are increasing minimum wage in the new year",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "WLWT",
-    "WYFF"
-   ],
-   "ilk": "2026-12-12T00:45+00:00",
-   "son": "2026-12-12T04:30+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "WYFF",
-     "baslik": "These 16 states are increasing minimum wage in the new year",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Hb2ZUMzZuLUxMRTZaNVJQdnNlTEM1NHM0aFdncHFHOFVremF0eUZPeWJIbG52Y3F3SU9fU0JmMFBNcDM0eFphWVl4empvTXpkTUpDNkhnWnBFX3l6THZYVmZZOXVRVTNwWnVnRk5EaExmZWZG?oc=5",
-     "zaman": "2026-12-12T00:45+00:00"
-    },
-    {
-     "kaynak": "WLWT",
-     "baslik": "These 16 states are increasing minimum wage in the new year",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83ZFZWMWVVRFpZTVJpeG1ibktrUy0xejgtbDdCZnBMcnhxV3kxNkctX21Ydmp5cUs4RzdCQ2hzdzlIakhiODZONlozNy1aUnc5QUZfM3IyOTV0bzhVaHBuRjJ4SGdySVBPNzFhWTIxTjR5MGc?oc=5",
-     "zaman": "2026-12-12T04:30+00:00"
+     "kaynak": "Nikkei Asia",
+     "baslik": "US-China AI safety talks falter under fresh chip export curbs",
+     "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs",
+     "zaman": "2026-12-12T10:45+00:00"
     }
    ]
   },
@@ -6246,6 +6200,48 @@
      "kaynak": "Euronews",
      "baslik": "Who is Maria Neira? Spain's candidate to lead the World Health Organization",
      "link": "https://www.euronews.com/2026/12/12/who-is-maria-neira-spains-candidate-to-lead-the-world-health-organization",
+     "zaman": "2026-12-12T08:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "'Stop being obsessed' with the two AI Superpowers, says former Google China President",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Euronews"
+   ],
+   "ilk": "2026-12-12T08:15+00:00",
+   "son": "2026-12-12T08:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "'Stop being obsessed' with the two AI Superpowers, says former Google China President",
+     "link": "https://www.euronews.com/2026/12/12/stop-being-obsessed-with-the-two-ai-superpowers-says-former-google-china-president",
+     "zaman": "2026-12-12T08:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Meet Grogneur, the AI bear attacking all French politicians but one: David Lisnard",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Euronews"
+   ],
+   "ilk": "2026-12-12T08:15+00:00",
+   "son": "2026-12-12T08:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "Meet Grogneur, the AI bear attacking all French politicians but one: David Lisnard",
+     "link": "https://www.euronews.com/2026/12/12/meet-grogneur-the-ai-bear-attacking-all-french-politicians-but-one-david-lisnard",
      "zaman": "2026-12-12T08:15+00:00"
     }
    ]
