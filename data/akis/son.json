@@ -1,9 +1,11 @@
 {
- "guncelleme": "2026-12-12T16:15+00:00",
+ "guncelleme": "2026-12-12T16:30+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2249,
- "hatali_akislar": {},
- "iki_kaynakli": 253,
+ "kume_sayisi": 2247,
+ "hatali_akislar": {
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 249,
  "kumeler": [
   {
    "baslik": "A huge blast at a Serbian explosives factory causes fatalities and injures over 1,000",
@@ -1110,42 +1112,6 @@
    ]
   },
   {
-   "baslik": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-11T17:15+00:00",
-   "son": "2026-12-12T10:15+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC",
-     "baslik": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uTWNaSU1TYWZnOExsSWd6RjZBU1FhZzFwQ2Y0ZF82T1hVVlp0VnYzVUxWM0xhUkNlblVOaGxEbEdKWnRiZXpTOFgzbUNfQ280UDA2SXdLbzdYOGNVR1RKN0ZGNEdwaTNFR0RfTGljR1k5VXk1V3BTYzhuY9IBgAFBVV95cUxOVHlkX09IcHpZZ1Bhc0l5N3FSMnVpQTVSNjRIb3BHXzJCQU9DRFJHZDFXdmE2c1pNRU1QNnlGbGVPcUh0N1pub1NaLU5hbTNENlY2a3FWZVpyVld5cXE5N09yMVBMV2RKY1A2MmsyM0RsMXl1cG4xXzcxWkhucnZLTw?oc=5",
-     "zaman": "2026-12-11T17:15+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-     "link": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
-     "zaman": "2026-12-12T10:15+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-     "link": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
-     "zaman": "2026-12-12T10:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "US Senate passes stopgap funding bill to avert Christmas shutdown",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -1324,6 +1290,42 @@
    ]
   },
   {
+   "baslik": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-11T17:15+00:00",
+   "son": "2026-12-12T10:15+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC",
+     "baslik": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uTWNaSU1TYWZnOExsSWd6RjZBU1FhZzFwQ2Y0ZF82T1hVVlp0VnYzVUxWM0xhUkNlblVOaGxEbEdKWnRiZXpTOFgzbUNfQ280UDA2SXdLbzdYOGNVR1RKN0ZGNEdwaTNFR0RfTGljR1k5VXk1V3BTYzhuY9IBgAFBVV95cUxOVHlkX09IcHpZZ1Bhc0l5N3FSMnVpQTVSNjRIb3BHXzJCQU9DRFJHZDFXdmE2c1pNRU1QNnlGbGVPcUh0N1pub1NaLU5hbTNENlY2a3FWZVpyVld5cXE5N09yMVBMV2RKY1A2MmsyM0RsMXl1cG4xXzcxWkhucnZLTw?oc=5",
+     "zaman": "2026-12-11T17:15+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+     "link": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+     "zaman": "2026-12-12T10:15+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+     "link": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+     "zaman": "2026-12-12T10:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "EU agrees 22nd sanctions package against Russia, targeting athletes and shipping",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1391,47 +1393,6 @@
      "baslik": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
      "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
      "zaman": "2026-12-12T09:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 27, injure 50",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Guardian World",
-    "Kyiv Independent",
-    "The Kyiv Independent"
-   ],
-   "ilk": "2026-12-11T16:15+00:00",
-   "son": "2026-12-12T07:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "The Kyiv Independent",
-     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 16",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdnVuZkFQbzdaWlFSZFFkMl9BenluYlRjcW5mdnd6bnF6R1BwcEZ5OFNHYUw5dndCQXZndl80QXJkOXBLMkFBYTJqMTgzWmZ3cFlLbVpPYnpEWUV6QmxqU3lqYjJ5M1psV2ZWclF1cXpYTzRVYmpWcC1RUmJpdk5NV1VvSVl1SU5PemFZSFBETkI4T3BrbWIwNmFzRQ?oc=5",
-     "zaman": "2026-12-11T16:15+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
-     "link": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-     "zaman": "2026-12-11T16:40+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 26, injure 33",
-     "link": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
-     "zaman": "2026-12-12T00:45+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 27, injure 50",
-     "link": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
-     "zaman": "2026-12-12T07:15+00:00"
     }
    ]
   },
@@ -1846,6 +1807,102 @@
    ]
   },
   {
+   "baslik": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Al Jazeera",
+    "DW",
+    "Reuters"
+   ],
+   "ilk": "2026-12-12T08:45+00:00",
+   "son": "2026-12-12T16:30+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Japan fans mourn death of Punch, the lonely monkey, with flowers",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb0swWEZtUEJOTWhXclRNV3JUa3BKSDA0ZmxVa045bng3RUV4MnpzZHh2RkFRYmMwdUNPSmtHaW1GaHNES0lHVTNJNTdYYUR3ZDFpa3ZUeXd0TkIzakl0bnFnVTFNdmNfcGlvMkVpYWZjWGlrSVRuT0thNDlmTzBISXBYMUxjQVFQbHZndTNnT283VlczVkNRNFVGaGJaQQ?oc=5",
+     "zaman": "2026-12-12T08:45+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Mourners pay tribute to Punch the lonely monkey in Japan",
+     "link": "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss",
+     "zaman": "2026-12-12T11:30+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Mourners of Punch, the lonely monkey, lay flowers at Japan zoo",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OOHRXM0J4VGg1ajloNmRPZnZwMG1lQkt1MUFqZkVLczlTSnFVYzZUVEd6dTktYTFkN1NwSnZ0ZWVUcTUxc2FQS1dmRmVNckZaUVFma0RranRKNkUwTEVib3JMandYTFE?oc=5",
+     "zaman": "2026-12-12T15:45+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "Japan: Fans of Punch gather at zoo to mourn his death",
+     "link": "https://www.dw.com/en/japan-fans-of-punch-gather-at-zoo-to-mourn-his-death/a-80208832?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-12T15:49+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-punch-monkey-dies-japan-fans-mourn?traffic_source=rss",
+     "zaman": "2026-12-12T16:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,700",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "AP News",
+    "DW",
+    "© Djordje Kostic, AP"
+   ],
+   "ilk": "2026-12-12T12:41+00:00",
+   "son": "2026-12-12T16:30+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "DW",
+     "baslik": "Blast at Serbian explosives factory kills 7, injures 1,300",
+     "link": "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-7-injures-1-300/a-80206839?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-12T12:41+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "Blast at Serbian explosives factory  kills 11, injures 1,600",
+     "link": "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-1-600/a-80206839?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-12T12:41+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Huge blast levels Serbian explosives factory, killing 7 and injuring over 1,300",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ?oc=5",
+     "zaman": "2026-12-12T13:01+00:00"
+    },
+    {
+     "kaynak": "© Djordje Kostic, AP",
+     "baslik": "Massive blast at Serbian explosives factory kills at least 11, injuring over 1,600",
+     "link": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
+     "zaman": "2026-12-12T13:30+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,600",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ?oc=5",
+     "zaman": "2026-12-12T13:30+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,700",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ?oc=5",
+     "zaman": "2026-12-12T16:30+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Shooting reported at Islamic center in Milwaukee",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1875,45 +1932,6 @@
      "baslik": "Shooting reported at Islamic center in Milwaukee",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWGt5LThDMXYwRkRVSTlJNy1vbDh5YlJWZlRtUUF4VUpobEtqNTg4NGYwQVVBcmxfVlFDcUcyeWg5cXNXX0hqazBJczVvWk9XdTJNUlJudFJLYkJtT0tDUlhheFdxWkg5MGhKNUNlZUx0d0RzLUVDN01YQkpULURGY3luZ3NNMmp3SWJZZUoxb1kxYWlhS1RZby1n?oc=5",
      "zaman": "2026-12-12T16:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Japan: Fans of Punch gather at zoo to mourn his death",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Al Jazeera",
-    "DW",
-    "Reuters"
-   ],
-   "ilk": "2026-12-12T08:45+00:00",
-   "son": "2026-12-12T15:49+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Japan fans mourn death of Punch, the lonely monkey, with flowers",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb0swWEZtUEJOTWhXclRNV3JUa3BKSDA0ZmxVa045bng3RUV4MnpzZHh2RkFRYmMwdUNPSmtHaW1GaHNES0lHVTNJNTdYYUR3ZDFpa3ZUeXd0TkIzakl0bnFnVTFNdmNfcGlvMkVpYWZjWGlrSVRuT0thNDlmTzBISXBYMUxjQVFQbHZndTNnT283VlczVkNRNFVGaGJaQQ?oc=5",
-     "zaman": "2026-12-12T08:45+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Mourners pay tribute to Punch the lonely monkey in Japan",
-     "link": "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss",
-     "zaman": "2026-12-12T11:30+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Mourners of Punch, the lonely monkey, lay flowers at Japan zoo",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OOHRXM0J4VGg1ajloNmRPZnZwMG1lQkt1MUFqZkVLczlTSnFVYzZUVEd6dTktYTFkN1NwSnZ0ZWVUcTUxc2FQS1dmRmVNckZaUVFma0RranRKNkUwTEVib3JMandYTFE?oc=5",
-     "zaman": "2026-12-12T15:45+00:00"
-    },
-    {
-     "kaynak": "DW",
-     "baslik": "Japan: Fans of Punch gather at zoo to mourn his death",
-     "link": "https://www.dw.com/en/japan-fans-of-punch-gather-at-zoo-to-mourn-his-death/a-80208832?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-12T15:49+00:00"
     }
    ]
   },
@@ -2049,51 +2067,6 @@
      "baslik": "Who is Gadi Eisenkot, Israel’s new prime minister?",
      "link": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
      "zaman": "2026-12-12T14:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,600",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "DW",
-    "© Djordje Kostic, AP"
-   ],
-   "ilk": "2026-12-12T12:41+00:00",
-   "son": "2026-12-12T13:30+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "DW",
-     "baslik": "Blast at Serbian explosives factory kills 7, injures 1,300",
-     "link": "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-7-injures-1-300/a-80206839?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-12T12:41+00:00"
-    },
-    {
-     "kaynak": "DW",
-     "baslik": "Blast at Serbian explosives factory  kills 11, injures 1,600",
-     "link": "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-1-600/a-80206839?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-12T12:41+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Huge blast levels Serbian explosives factory, killing 7 and injuring over 1,300",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ?oc=5",
-     "zaman": "2026-12-12T13:01+00:00"
-    },
-    {
-     "kaynak": "© Djordje Kostic, AP",
-     "baslik": "Massive blast at Serbian explosives factory kills at least 11, injuring over 1,600",
-     "link": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
-     "zaman": "2026-12-12T13:30+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,600",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ?oc=5",
-     "zaman": "2026-12-12T13:30+00:00"
     }
    ]
   },
@@ -2561,46 +2534,6 @@
      "baslik": "Bill Gates'ten 'yapay zeka' uyarısı",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX0xFNjNuUG5ZSkZKOVFkczRPcUs0TnpMVy05TUI1RXRMbXNmRzhGbUk0WFI4b252ZWhXTDlnb3h4dGg3bndlQXNNMzlheHRuZ3hfdVl4Q0pRM2p4Zl80S0l5TUJ0Sy1VMXFsUEZxcVpDRGxndXZWVnNXMFFRVVFaRg?oc=5",
      "zaman": "2026-12-12T11:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space | AI (artificial intelligence)",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Guardian World",
-    "The Guardian"
-   ],
-   "ilk": "2026-12-11T16:07+00:00",
-   "son": "2026-12-12T11:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Power plants for Elon Musk’s giant datacenter in Tennessee produce plume of air pollution visible from space",
-     "link": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
-     "zaman": "2026-12-11T16:07+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
-     "link": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
-     "zaman": "2026-12-11T16:07+00:00"
-    },
-    {
-     "kaynak": "The Guardian",
-     "baslik": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWFJKZ2tLbk9xVEpTcDFieFp3cHJQM1JYTUFOWmdhSEo5aXpySi1Zd0t6S0xVTGwwY21OSkxGMDdmTEFrOEoyRE5DVTBnSHA4TzdUZWFTUzVhOXFYTmJxNjFpQUEzbDVOczZ1eUZpVGNQMXhVVi1Da1RGNVl3NzNKaVpPbl8tMHFhUmhoWkx3RC1MMUt4TElVNjFpX1hjVzFPemxV?oc=5",
-     "zaman": "2026-12-11T17:31+00:00"
-    },
-    {
-     "kaynak": "The Guardian",
-     "baslik": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space | AI (artificial intelligence)",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWFJKZ2tLbk9xVEpTcDFieFp3cHJQM1JYTUFOWmdhSEo5aXpySi1Zd0t6S0xVTGwwY21OSkxGMDdmTEFrOEoyRE5DVTBnSHA4TzdUZWFTUzVhOXFYTmJxNjFpQUEzbDVOczZ1eUZpVGNQMXhVVi1Da1RGNVl3NzNKaVpPbl8tMHFhUmhoWkx3RC1MMUt4TElVNjFpX1hjVzFPemxV?oc=5",
-     "zaman": "2026-12-12T11:15+00:00"
     }
    ]
   },
@@ -3201,34 +3134,6 @@
    ]
   },
   {
-   "baslik": "Death toll from Russian strikes on buses in Ukraine’s Zaporizhzhia rises to 27",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "France 24"
-   ],
-   "ilk": "2026-12-11T17:31+00:00",
-   "son": "2026-12-12T10:14+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "France 24",
-     "baslik": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
-     "link": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25",
-     "zaman": "2026-12-11T17:31+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Death toll from Russian strikes on buses in Ukraine’s Zaporizhzhia rises to 27",
-     "link": "https://www.aa.com.tr/en/world/death-toll-from-russian-strikes-on-buses-in-ukraine-s-zaporizhzhia-rises-to-27/4156655",
-     "zaman": "2026-12-12T10:14+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Putin agrees to holiday ceasefire",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3394,6 +3299,40 @@
      "baslik": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSkc1cTNBWWo5aHk5U2g1Z2pmVGhVWXppRjJFczJXNVRBNVc3d2tUSTBkaGFXQ2hkeDk4T2lpTklyTm1tTzdkQ295NHd6dDNHTjNBR2pHUWFrMU5PdjhhN1NfdEJ4QVlocU9KaTBSV0JVbEdJdTNVVzVBWDd1ZEc2YU1ERExpYWwwRjhDbFFGZ2xsWmRaTm1LWU5CM1BVTGs?oc=5",
      "zaman": "2026-12-12T07:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 27, injure 50",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "France 24",
+    "Kyiv Independent"
+   ],
+   "ilk": "2026-12-11T17:31+00:00",
+   "son": "2026-12-12T07:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "France 24",
+     "baslik": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
+     "link": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25",
+     "zaman": "2026-12-11T17:31+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 26, injure 33",
+     "link": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
+     "zaman": "2026-12-12T00:45+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 27, injure 50",
+     "link": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
+     "zaman": "2026-12-12T07:15+00:00"
     }
    ]
   },
@@ -3826,35 +3765,6 @@
    ]
   },
   {
-   "baslik": "Türkiye'nin yapay zekası \"BİLGE\" kullanıma sunuldu",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu Ajansı",
-    "ShiftDelete.Net"
-   ],
-   "ilk": "2026-12-11T16:15+00:00",
-   "son": "2026-12-11T23:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi",
-    "turkiye-ekonomi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "ShiftDelete.Net",
-     "baslik": "TÜBİTAK BİLGE yapay zeka kullanıma sunuldu: nasıl indirilir?",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rVXl4UW8ycVQwbEZxU1BkM3p1UjlfbUlfWnlEZ3ZQR3BoWFlqbnhPN09raERaQVFOR2F4QVVZYWdwbDlma05tZG8xb2pJTm93YXJqQl9BcDJrLV95aEh0MzNES2hqQVNYeHhRV2RkaGw1RUUzclMxd01Kaw?oc=5",
-     "zaman": "2026-12-11T16:15+00:00"
-    },
-    {
-     "kaynak": "Anadolu Ajansı",
-     "baslik": "Türkiye'nin yapay zekası \"BİLGE\" kullanıma sunuldu",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZjYzRXNuUW1FblhHNGNoS2tnQjVVVHJnZGVhUHlsOVZVbHB5VFllT25NNUZGOVc2UDJqQ1hlVndRajkyaGVRZ1dmaXE0Y1ZOUDRRdlVaLU9rdEJGN2VkOHdBb2V6OTdkYnVjRXRnOU9tQWZBR0NwcGZqaE1VOWw4eVRkOGhTUnFEU05ZM2JkT1lMdWE3Z2Vr?oc=5",
-     "zaman": "2026-12-11T23:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "The Big Problem with the Next Leg of AI funding",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4220,34 +4130,6 @@
    ]
   },
   {
-   "baslik": "‘Living on borrowed time’: Microsoft president Brad Smith says an AI accident could hit critical infrastructure within 60 days",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Fortune",
-    "Yahoo"
-   ],
-   "ilk": "2026-12-11T16:15+00:00",
-   "son": "2026-12-11T18:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Yahoo",
-     "baslik": "‘Living on borrowed time’: Microsoft president Brad Smith says an AI accident could hit critical infrastructure within 60 days",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTmJ1RGlhNEFnSTVkRXZPWUszSWN0T20yNmIwWW8yZ2dEdlBkcnhCellIVWk1Qlh3R0ZrMENOVnVmWFFVelR0VjJRZDAyS2JTWC04YV9KS2VhSmdlVlJYcDlpVGxNY0hVaFlsU0xiZHFMdUkyNHZZMTBfYnExdjFfZjVuSTRoU1pMUDFvNVVQX1dOcUVybUQyV1RPVUROYjMweVE?oc=5",
-     "zaman": "2026-12-11T16:15+00:00"
-    },
-    {
-     "kaynak": "Fortune",
-     "baslik": "‘Living on borrowed time’: Microsoft president Brad Smith says an AI accident could hit critical infrastructure within 60 days",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOWNHaFBMQ2FHbVlYcE1uZkFYeHd5bk0xTk1GbEZibk1KNEpfR2FWZUlfUEIwSDJVZXF4bWJUTWdZbjNFZnBnc1U1c0ZiQUQ3SVdkdjJzalU4TnY0NVB6ZmdGQXVuV3VnTmFIaEFkRTN6QlJvMjBxU05lcm1JTWlodEJwV0dFZlg4S3Joanl3RQ?oc=5",
-     "zaman": "2026-12-11T18:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4306,6 +4188,116 @@
      "baslik": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaHVFWnIwMXVOTEY0OGp4Z3Q5TFVFT2FNZ01WMXlBdlRPaTdBbFRlYzZSY2dLRFJENnExUDRsT2k0NlBJQk5CeFVKMFphWE1GcWZqU2xIcGJuU1JHQnAzcWl4ektGWlZHWHRiOXZmSVB0N2IzbFBBckZTZlpzRTFDMk9kazN1dXlfcE1YUXRheTZEQTlPZUwzVdIBngFBVV95cUxNNTlVVEE5dVVGVWNpUWx4SnVtbjFBLU53Tko0WlVnNG1VdU8zd1oyNm9UOWpnckZSdTBISFBOdEJIeGFvVzh2WjRoZWJqanJ4dWp0Z0FxM1NWb052Nll1ZTBDOVZGYk9wVVVSUkhObnFsYmlUZnBOSHdidWgtSXhvQktENVhTN2RCWVZ3ZG8wZDFRZ0tCMUJWaS1tcGxMZw?oc=5",
      "zaman": "2026-12-11T18:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Over 31 Million Nutribullet Blenders Were Recalled. Here’s How to Check If Yours Is Affected.",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "NBC News",
+    "The New York Times"
+   ],
+   "ilk": "2026-12-11T20:30+00:00",
+   "son": "2026-12-12T16:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "NBC News",
+     "baslik": "31.5 million Nutribullet blenders are recalled — here’s how to tell if yours is one of them",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPRk5kRFVRNXRiRjVZc1ZPUlBERmgtelQ3UzJ1RTdIcGtiNmZXRzh2WDc1Z3FXTFplWWxnakFHcWVicjBBMU1MeFZ6ckZkTGhoSXBUaXhBeUlHSDJLMnNxSm9POGZsMXhoS2RIQ2JKWERIZ3lSZzExWjBVR3RsclE?oc=5",
+     "zaman": "2026-12-11T20:30+00:00"
+    },
+    {
+     "kaynak": "The New York Times",
+     "baslik": "Over 31 Million Nutribullet Blenders Were Recalled. Here’s How to Check If Yours Is Affected.",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTWF6UGdQU1NacmMyYTBBZWwtRHFlTG9lOU5OM0oyT3E1Vkh4SlVURVdDUXZCOWhXOGpqZnZIVjhoSmk1NEhvaUFLdkpzVnZ1NXVid2hqOTFtNDlsZG1tSF9PYWhlcjdFQXVKaGotdlg4enVYZ0Fla253WTEtZkRNREZ2MA?oc=5",
+     "zaman": "2026-12-12T16:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "ABD'de İslami merkeze silahlı saldırı",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "NTV Haber",
+    "TRT Haber"
+   ],
+   "ilk": "2026-12-12T00:01+00:00",
+   "son": "2026-12-12T16:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "NTV Haber",
+     "baslik": "ABD'de camiye silahlı saldırı. En az 1 ölü, 1 yaralı",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa1FKQnNST1JGZjNJZ1V0d293eXkxUy02aHl0UjA2dXJCeC1GVVJqZl9EUmJTeTBGdVAybHFRcjJ0dTJqMXg4eTIzS3BGdlg5UnAyVnpjZXZaSUZ1Q2dlUE1TcVhvMFZ0bTV6SzE0SUhDNzdGN1lENUdlVklEREVaOHZuakFIS096MERNNlRoc3FjX05CdWxTSmNtUnQzaFlYSy11SjJXZlLSAa4BQVVfeXFMUGtTQXNCdlpHODlTMmxxcEFLQUFOYmJLU0FqbnJQY0NBd0hHclY3SlNZOTZkWDNua2ZveF8yMG93aUxDSklkeGNqcUJCMzA3c1F6LUJxb3AyajItVFZNNlJUNlBUcWFDM19zNzJ6c1JZSGtMTUhhQldRbEdpczFQMVRMQUE5R19tQ0ZVN1dlTEVEbWp2WGVxaTFxYks1N2tCd3VlRjcyakM0Zk1CVDJ3?oc=5",
+     "zaman": "2026-12-12T00:01+00:00"
+    },
+    {
+     "kaynak": "TRT Haber",
+     "baslik": "ABD'de İslami merkeze silahlı saldırı",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb21ac0M3RTJxaU1LdW0yMDBHbEZXc2hNckdDVWhlUWdoX3ZEWnY3QUpWQkpxNlhseV9LazRCd1BJSlpJLWN1VWpZMnNoMFNYTzhDRXlSUVV4MmZjVThSWjAySHNEMDVmaHdLMHJfTFNBeVJHOC1NT3lRenQ2dkRCa29NQ0xWN1NnRl9sVjlR?oc=5",
+     "zaman": "2026-12-12T16:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Saudi source denies report Trump holding up nuclear deal until kingdom normalizes ties with Israel",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Middle East Eye",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-12T07:01+00:00",
+   "son": "2026-12-12T16:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Trump puts US-Saudi nuclear deal on hold over Israel ties, report says",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNU8tYzhlYVA4Qk5ramVTTE9DVndOamIyNzFBV19TQm1HOHVvY1NadGdydVdMeXJ0cXBzSkE5YkN0cVRvRkZ4WU9wcC1NbGVMVFRKcEI3SEpkbFFFaDdVNVZULS1QZmx1eEN3UDllOTAzX3NPMGhRR2ZYRGNWWHVzeU9FR2VGaEQ2c3ZEMHRoN0pmeFZ4YlVVMlFvZURjOXNMRjZpVmpvdnN0TXdiNHFLdlNsbUk0MmJlejJUS2FXd3g?oc=5",
+     "zaman": "2026-12-12T07:01+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Trump conditioning authorization of Saudi nuclear deal on Israel normalization – report",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSXA2NzRyWnJ6OHg3ZENmOWRxU3FPN0lzd1d0eXU5MDRGX3VJeW9waUZqa3pCUk15aVhIcW1PYVdQRzNjVU05Q3dIbGdwbnpfOUlwdU14akkyUUZzNEh4NkJMYkpKZlQwbExBZ2dGQUtWY3NSWFlvaTk4UHpJclYzcVNZa3BoeTNZeU1kZkVVMnVEOGFZWjRKS0tCNHB4aW14eTh0TldQUGFNNTY3enc4S2JrZ0FablnSAbwBQVVfeXFMTWRxUlV2bHBZUU8xR0RGSk9uQ0dWdDEtU2NkdkN2M0NkSTItbmRteEM0c0FoVkdla3gwdDNGV29DWFc2a09fUWNDZ2Y5bGMwVndQQ0ROck9ycWJzQm9GVWVjcFpBTDZiRzBNbkRFNHhUZHNFWlRQRGowR2Z1MXdtR0R4RVdTZV9nN3FUOC04ZDRpT2ZEc0V0TGdZNW1MZkhDb3F3cTlRVVBMeWVYVVd3LWpuOVkteXNZSWVvTVQ?oc=5",
+     "zaman": "2026-12-12T09:30+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Saudi source denies report Trump holding up nuclear deal until kingdom normalizes ties with Israel",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdjJtRHZaRUhsZkd0eGcxcUxmWWJrVUI0WC1MQmw1Q1dLY0Z4bjlBc1lDTEhHRVFvWFZxNUVtSkdBRXg2SlFxTGdhNFVpQ1BfWG5Lc0J5MXBkRnE4ZlYzNUROTHNzYXo5S1FtdGNaQjEtYmU0aGl0M1JRVVkxa2FTVmtINS1vcUpxaGx3T0JkS0NPM0lFSVE1MmtBNURWOWlkMWQtcHlVTktTZ1dJaVJNYlhRcUx2RzdTck50ZFNkWGljMFFhSWhJUFhDdFdlaUoyUzFYSl9lem1NUVRl?oc=5",
+     "zaman": "2026-12-12T16:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump to host Xi for dinner at G20 summit, US hopes to extend trade truce with China",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Reuters"
+   ],
+   "ilk": "2026-12-12T15:15+00:00",
+   "son": "2026-12-12T16:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Trump to host Xi for dinner at end of G20 summit",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5",
+     "zaman": "2026-12-12T15:15+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Trump to host Xi for dinner at G20 summit, US hopes to extend trade truce with China",
+     "link": "https://www.aa.com.tr/en/americas/trump-to-host-xi-for-dinner-at-g20-summit-us-hopes-to-extend-trade-truce-with-china/4156960",
+     "zaman": "2026-12-12T16:30+00:00"
     }
    ]
   },
@@ -5360,54 +5352,51 @@
    ]
   },
   {
-   "baslik": "Indonesia's Agriculture Minister Amran Sulaiman sworn in as new VP",
-   "kaynak_sayisi": 2,
+   "baslik": "Ukraine Says It Attacked Russian Plant Used for Missiles",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Al Jazeera",
-    "Nikkei Asia"
+    "Bloomberg.com"
    ],
-   "ilk": "2026-12-11T16:01+00:00",
-   "son": "2026-12-12T10:15+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-12T14:30+00:00",
+   "son": "2026-12-12T16:30+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "Indonesia picks agriculture minister Amran Sulaiman as new vice president",
-     "link": "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president?traffic_source=rss",
-     "zaman": "2026-12-11T16:01+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Ukraine Says It Struck Russian Plant Used in Missile Production",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQemQ2NHM3aUNDY3JKU1Q4NmVwWktpbm1OU0FtQks4MlcxYVFqSjY1LWZMa1gyN1MyUXUxQ0FUM0ZsSHR0N2RZOG9GVjhPaVZEd1ppQnlQbzNLN0FVUVZralBNOC1lbm95cElrdEotTm5tQ3c3ZE8tMjZ6UkNJbnAwNmZ4V0gyQUZsdVgzZjM3OHB5N3Y1ZW00QnozRE9HSWpZRWZVZWQ3NXlUQWFxT0J2dmVBVzY?oc=5",
+     "zaman": "2026-12-12T14:30+00:00"
     },
     {
-     "kaynak": "Nikkei Asia",
-     "baslik": "Indonesia's Agriculture Minister Amran Sulaiman sworn in as new VP",
-     "link": "https://asia.nikkei.com/politics/indonesia-s-agriculture-minister-amran-sulaiman-sworn-in-as-new-vp",
-     "zaman": "2026-12-12T10:15+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Ukraine Says It Attacked Russian Plant Used for Missiles",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQemQ2NHM3aUNDY3JKU1Q4NmVwWktpbm1OU0FtQks4MlcxYVFqSjY1LWZMa1gyN1MyUXUxQ0FUM0ZsSHR0N2RZOG9GVjhPaVZEd1ppQnlQbzNLN0FVUVZralBNOC1lbm95cElrdEotTm5tQ3c3ZE8tMjZ6UkNJbnAwNmZ4V0gyQUZsdVgzZjM3OHB5N3Y1ZW00QnozRE9HSWpZRWZVZWQ3NXlUQWFxT0J2dmVBVzY?oc=5",
+     "zaman": "2026-12-12T16:30+00:00"
     }
    ]
   },
   {
-   "baslik": "Last-mile delivery companies gain ground as retailers diversify carriers",
-   "kaynak_sayisi": 2,
+   "baslik": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
+    "The New York Times"
    ],
-   "ilk": "2026-12-11T16:45+00:00",
-   "son": "2026-12-12T10:15+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-12T16:30+00:00",
+   "son": "2026-12-12T16:30+00:00",
+   "hikaye": [
+    "siber-saldirilar",
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "CNBC World",
-     "baslik": "Last-mile delivery companies gain ground as retailers diversify carriers",
-     "link": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
-     "zaman": "2026-12-11T16:45+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Last-mile delivery companies gain ground as retailers diversify carriers",
-     "link": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
-     "zaman": "2026-12-12T10:15+00:00"
+     "kaynak": "The New York Times",
+     "baslik": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOVk1TUtPaEFEcmY0NklsS1BHOTQ2Qkl3ZHVQM3VBMXM2T3NzcDFFR2FoRHhkbVhQV0R4RktMNmM2X0RhMmpua0VEMnRDVjk4T1dqQXRfZnF0N3RzNHNkeFNkTFJITV84eGhSb01SeVd1MnBKR0tscmRKMDJYaUtBbkF3?oc=5",
+     "zaman": "2026-12-12T16:30+00:00"
     }
    ]
   },
