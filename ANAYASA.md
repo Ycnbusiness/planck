@@ -24,7 +24,7 @@ Haberin birimi **sorudur**: kısa vadeli, sonucu belirsiz, okurun bir kararına 
 6. **Karne herkese açıktır.** Tutanlar da ıskalar da aynı görünürlükte yayınlanır. Büyük ıska ayrıca incelenir (§5).
 7. **Ölçemediğimizi söyleriz.** Taban oranı bulunamayan ya da kapanış kriteri yazılamayan konu "ölçülemiyor" diye etiketlenir; uydurma sayı verilmez. Sessiz gün içerik şişirilerek doldurulmaz.
 8. **Sayı tek başına çıkmaz.** Her olasılık sorusu, son tarihi, 100'de karşılığı ve kaynağıyla yayınlanır (§2.1).
-9. **Eylemsiz tehdit yok.** Okura değen her risk, yapılabilecek bir şeyle ya da "bireysel olarak yapılacak yok; izlenecek gösterge şu" cümlesiyle çıkar.
+9. **Eylemsiz tehdit yok.** Okura değen her risk, yapılabilecek bir şeyle ya da yapılacak bir şey yoksa okurun neye bakması gerektiğiyle çıkar. Bu cümle her seferinde içeriğe göre doğal kurulur, kalıp kopyalanmaz.
 
 ## 2. Soru standardı
 
@@ -52,10 +52,12 @@ Her sayı şu sırayla çıkar; eksik parçayla yayınlanmaz:
 
 1. Soru ve son tarih, sayıyla aynı satırda.
 2. Tam sayı yüzde ve "100'de X" birlikte. Ondalık yok.
-3. Frekans cümlesi. Taban varsa gerçek sayılarla ("Geçmişte benzer 14 durumun 4'ünde oldu."); yoksa "Tabanı yok. Bu tür 100 tahminimizin yaklaşık X'inin gerçekleşmesini bekleriz."
+3. Frekans bilgisi. Geçmiş örnek varsa gerçek sayılarla ("Geçmişte benzer 14 durumun 4'ünde oldu."). Yoksa bu dürüstçe ve doğal bir cümleyle söylenir (ör. "Bunun için sayılabilecek geçmiş örnek yok; sayı bizim tahminimiz."); "Tabanı yok" yazılmaz.
 4. Aralık, yalnız üç geçiş yapılmışsa ve "üç bağımsız hesabın aralığı" adıyla. "Güven aralığı" denmez.
 5. Ters taraf, %80 üstünde ve %20 altında zorunlu: "100'de 12 durumda olmaz."
 6. Eylem satırı (ilke 9).
+
+**Doğal dil kuralı (12.12.2026, Yusuf):** Kurallardaki tırnaklı cümleler örnektir, kalıp değildir; anlamı korunur, cümle her seferinde içeriğe göre yeniden kurulur. Okura giden metinde iç terim yok: "taban", "tabanı yok", LR, Δ, K, "izlenecek gösterge" yazılmaz. Kartta grafiğin zaten gösterdiği sayı ("100'de X") metinde tekrar edilmez. Bir kart tek soru taşır; ikinci soru metne gömülmez, kendi satırında ya da kendi kartında verilir. "Neden Önemli" 2–3 düz cümledir: olay okurun hayatına nasıl yansır, ne ters yönde çalışır, neye bakmak gerekir. Örnek: "Petrol ucuzladı ama pompaya hemen yansımaz. Dağıtıcılar indirimi gecikmeli yapar, kur yükselirse kazancın bir kısmını geri alır. 1 Ocak'taki ÖTV güncellemesi ise fiyatı yukarı iter. Ocak sonuna kadar iki şeye bakmak yeterli: dağıtıcıların indirim duyurusu ve 1 Ocak ÖTV kararı."
 
 Görsel: sabit 10×10 kare dizisi; boyutu hiç değişmez. Kırmızı alarm estetiği ve tek başına sözel ölçek ("yüksek", "olası") yasak. Karne dili "Dedik %X · Oldu / Olmadı"dır; "tuttu/tutmadı" kullanılmaz.
 

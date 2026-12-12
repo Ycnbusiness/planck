@@ -97,7 +97,7 @@
 
 Eşikler geçicidir; birinci hafta 8–15 Kasım sinyalleri üzerinde geriye dönük çalıştırılıp ayarlanır.
 
-**Üç insan kapısı** (hepsi evet olmalı): (1) "Bu sayıyı bilen okur neyi farklı düşünür ya da yapar?" tek cümleyle yazılabiliyor. (2) Yapılabilecek belirli, bu hafta uygulanabilir, düşük bedelli bir şey ya da dürüst bir "bireysel olarak yapılacak yok; izlenecek gösterge şu" cümlesi var. (3) Olay 30 gün sonra hâlâ önemli. Kapılar formülün parçası değil, vetosudur.
+**Üç insan kapısı** (hepsi evet olmalı): (1) "Bu sayıyı bilen okur neyi farklı düşünür ya da yapar?" tek cümleyle yazılabiliyor. (2) Yapılabilecek belirli, bu hafta uygulanabilir, düşük bedelli bir şey ya da yapılacak bir şey yoksa okurun neye bakacağını söyleyen dürüst bir cümle var (doğal kurulur, kalıp kopyalanmaz). (3) Olay 30 gün sonra hâlâ önemli. Kapılar formülün parçası değil, vetosudur.
 
 **Türkiye bağı:** çarpan değil, yönlendirme. Bağ varsa üçüncü sayfa "Peki Biz?", yoksa "Neden Önemli". Küresel olay ana akışa çıkabilir.
 
@@ -117,7 +117,7 @@ Her sayı şu sırayla çıkar; eksik parçayla yayınlanmaz:
 
 1. **Soru ve son tarih** sayıyla aynı satırda.
 2. **Tam sayı yüzde ve "100'de X"** birlikte. Ondalık yok.
-3. **Frekans cümlesi.** Taban varsa gerçek sayılarla: "Geçmişte benzer 14 durumun 4'ünde oldu." Taban yoksa: "Tabanı yok. Bu tür 100 tahminimizin yaklaşık 30'unun gerçekleşmesini bekleriz."
+3. **Frekans cümlesi.** Taban varsa gerçek sayılarla: "Geçmişte benzer 14 durumun 4'ünde oldu." Geçmiş örnek yoksa bu doğal bir cümleyle söylenir; "Tabanı yok" yazılmaz. Grafiğin gösterdiği "100'de X" metinde tekrar edilmez.
 4. **Aralık**, yalnız üç geçiş yapılmışsa ve "üç bağımsız hesabın aralığı" adıyla. Güven aralığı denmez.
 5. **Ters taraf**, %80 üstünde ve %20 altında zorunlu: "100'de 12 durumda olmaz."
 6. **Eylem satırı** (insan kapısı 2).

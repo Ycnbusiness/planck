@@ -136,7 +136,7 @@ Köşeli parantez içindeki sayılar epizot listesi çıkarılmadan doldurulmaya
 - Sınıf: RS-02.
 - İçerik: Faiz artışının sebebi sonucu belirledi. Taper tantrum'da (2013) dolar gelişen ülke paralarına karşı %8,8, 2022 sıkılaşmasında %11,4 değer kazandı. Kırılganlık skoru yüksek ülkeler (cari açık, dış borç, enflasyon) daha çok kaybetti ([Fed 2023](https://www.federalreserve.gov/econres/notes/feds-notes/u-s-interest-rates-and-emerging-market-currencies-taking-stock-10-years-after-the-taper-tantrum-20231004.html)).
 - Bağlı soru: `q-usdtry-60`.
-- Eylem satırı: "Bireysel olarak yapılacak yok; izlenecek gösterge: ABD 2 yıllık getirisi ve TCMB rezervleri."
+- Eylem satırı: "Şimdilik yapılacak bir şey yok; yön için ABD 2 yıllık faizine ve Merkez Bankası rezervlerine bakmak yeterli."
 
 **T4 · "Petrol Şokları Ne Kadar Sürer?"**
 - Sınıf: RS-04 ve RS-05.

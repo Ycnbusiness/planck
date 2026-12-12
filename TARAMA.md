@@ -29,6 +29,8 @@ Sarı yoksa o gün içerik çıkmaz; "sessiz gün" kaydı düşülür. Boşluğu
 ## Ses
 Üçüncü şahıs, resmi, tarafsız. Lider/parti hakkında övgü-yergi yok. "Kesin", "kaçınılmaz", "felaket" yok; emoji ve ünlem yok. Kaynaktan alıntı yok, kendi cümlelerinle. Her içerik "Claude ile hazırlanmıştır" künyesi taşır.
 
+**Doğal dil kuralı (12.12.2026, Yusuf):** Kurallardaki tırnaklı cümleler örnektir, kalıp değildir; anlamı korunur, cümle her seferinde içeriğe göre yeniden kurulur. Okura giden metinde iç terim yok: "taban", "tabanı yok", LR, Δ, K, "izlenecek gösterge" yazılmaz. Kartta grafiğin zaten gösterdiği sayı ("100'de X") metinde tekrar edilmez. Bir kart tek soru taşır; ikinci soru metne gömülmez, kendi satırında ya da kendi kartında verilir. "Neden Önemli" 2–3 düz cümledir: olay okurun hayatına nasıl yansır, ne ters yönde çalışır, neye bakmak gerekir. Örnek: "Petrol ucuzladı ama pompaya hemen yansımaz. Dağıtıcılar indirimi gecikmeli yapar, kur yükselirse kazancın bir kısmını geri alır. 1 Ocak'taki ÖTV güncellemesi ise fiyatı yukarı iter. Ocak sonuna kadar iki şeye bakmak yeterli: dağıtıcıların indirim duyurusu ve 1 Ocak ÖTV kararı."
+
 ## Kart üretimi
 `node scripts/card.js spec.json çıktı.png` — spec alanları dosyanın başında. Çıktı `posts/YYYY-MM-DD-<slug>/01.png` + `caption.txt`.
 Caption şablonu:
@@ -39,8 +41,8 @@ Caption şablonu:
 
 Soru: <soru> (<son tarih>)
 Sayımız: %<yeni> · 100'de <yeni> (önce %<eski>)
-<frekans cümlesi: "Geçmişte benzer N durumun M'sinde oldu." ya da "Tabanı yok.">
-Ne yapabilirsin: <eylem ya da "Bireysel olarak yapılacak yok; izlenecek gösterge: …">
+<frekans cümlesi: "Geçmişte benzer N durumun M'sinde oldu." ya da geçmiş örnek olmadığını söyleyen doğal bir cümle>
+Ne yapabilirsin: <eylem ya da yapılacak bir şey yoksa neye bakılacağı, doğal cümleyle>
 
 Tarama ve hesap: Claude (Anthropic'in yapay zekâ modeli).
 İnsan: Kuralları yazar, itirazları karara bağlar. Bu gönderi yayın öncesi insan onayından geçmedi.

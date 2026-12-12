@@ -27,7 +27,7 @@ Bu okumayla 20 Kasım'da sayı **%45–55** olmalıydı (ayrıntı: `ekip/GUC-OK
 
 - **Güç Okuma** (TARAMA §6b, EDITOR 26a): kişi ya da kurum kararı içeren her soruda aktör tablosu, rüzgâr kaydı (bedelli / bedelsiz sinyal) ve bağ okuma zorunlu.
 - **Hikâye klasörleri** (TARAMA §0a): her olay kendi klasöründe birikir; sayı tek günün haberinden değil, birikmiş kayıttan çıkar.
-- Ölçülmemiş taban "Tabanı yok" diye yazılır; sayı gibi sunulmaz.
+- Ölçülmemiş taban sayı gibi sunulmaz; okura geçmiş örnek olmadığı doğal bir cümleyle söylenir ("Tabanı yok" yazılmaz).
 
 ## Karne etkisi
 

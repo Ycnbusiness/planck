@@ -104,7 +104,7 @@ Ek ilke: **FLAŞ formatı varlık fiyatı için kaldırılmalı.** QUANT.md §5'
 **Örnek 3 · Kayıp sorusu (nasdaq-25, %34)**
 
 > Kötü: *"Nasdaq'ta Çöküş Riski %34"*
-> İyi: *"Nasdaq 12 Ay İçinde Zirvesinden %25 Düşer mi? %34 · 100'de 34; 100'de 66 bu kadar düşmez. Geçmişte [taban: X yılı arası 12 aylık pencerelerin Y'sinde]."* Taban oranı motorun veri setinden gerçek sayıyla doldurulmalı. Bulunamazsa Anayasa §2.1'deki "tabanı yok" cümlesi kullanılmalı. Uydurma referans sınıfı kullanılmamalı.
+> İyi: *"Nasdaq 12 Ay İçinde Zirvesinden %25 Düşer mi? %34 · 100'de 34; 100'de 66 bu kadar düşmez. Geçmişte [taban: X yılı arası 12 aylık pencerelerin Y'sinde]."* Taban oranı motorun veri setinden gerçek sayıyla doldurulmalı. Bulunamazsa geçmiş örnek olmadığı doğal bir cümleyle söylenmeli (Anayasa §2.1, doğal dil kuralı). Uydurma referans sınıfı kullanılmamalı.
 
 **Örnek 4 · Haftalık Δ (altin-4500, %61 → %45)**
 

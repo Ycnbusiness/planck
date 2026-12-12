@@ -48,7 +48,7 @@ Liste sırayla işlenir; bir aşamada REDDET ya da BEKLET çıkarsa sonraki aşa
     - ≥ 1,4 ya da kırmızı → ana akış · 0,4–1,4 → Story ya da Günün Dosyası · < 0,4 → Zayıf Sinyal Defteri, yayın yok.
     - Taslağın gittiği yer bu eşikle uyuşmuyorsa **DÜZELT** (doğru yere yönlendir).
 18. **Kapı 1:** "Bu sayıyı bilen okur neyi farklı düşünür ya da yapar?" tek cümleyle yazılmış mı?
-19. **Kapı 2:** Bu hafta yapılabilecek, düşük bedelli bir eylem ya da dürüst "bireysel olarak yapılacak yok; izlenecek gösterge şu" cümlesi var mı?
+19. **Kapı 2:** Bu hafta yapılabilecek, düşük bedelli bir eylem ya da yapılacak bir şey yoksa okurun neye bakacağını söyleyen doğal bir cümle var mı?
 19a. **Gri haber kuralı:** Okurun yapacağı bir şey yoksa ama olay bir **emsal** ise (bir şey ilk kez oluyor ve dünyanın bir kuralını değiştiriyor: ilk resmi atıf, ilk yaptırım, ilk saldırı türü), kapı 2 "izlenecek gösterge" cümlesiyle geçer ve K en az 2 olur. Emsal olmayan, eylemsiz olay Dosya'dan yukarı çıkmaz. **Emsalin sorusu "tekrar eder mi?"dir** (ör. "90 gün içinde Avrupa'da kritik altyapıya yeni bir saldırı resmen bir devlete atfedilir mi?"), tepki sorusu ("yaptırım gelir mi?") değil; tepki sorusu ancak tepkinin kendisi okura değiyorsa sorulur.
 19b. **İddia ve inkâr:** Suçlama haberinde karşı tarafın cevabı (kabul, ret, sessizlik) aranır ve 2. sayfada ("Neden?") yazılır. Cevap yoksa "henüz yanıt vermedi" yazılır.
 20. **Kapı 3:** Olay 30 gün sonra hâlâ önemli mi?
@@ -69,7 +69,8 @@ Liste sırayla işlenir; bir aşamada REDDET ya da BEKLET çıkarsa sonraki aşa
 
 28. Soru ve son tarih sayıyla aynı satırda mı?
 29. Tam sayı yüzde ve "100'de X" birlikte mi? Ondalık yok mu?
-30. Frekans cümlesi var mı (taban varsa gerçek sayılarla, yoksa "Tabanı yok")?
+30. Frekans bilgisi var mı (geçmiş örnek varsa gerçek sayılarla, yoksa doğal bir cümleyle)?
+30a. **Doğal dil:** Metinde kalıp cümle ya da iç terim ("tabanı yok", "bireysel olarak yapılacak yok", "izlenecek gösterge", LR, Δ) var mı? Grafikteki sayı metinde tekrar ediliyor mu? İkinci soru metne gömülmüş mü? Metin yüksek sesle okununca doğal Türkçe mi? → Değilse **DÜZELT** ve cümleyi baştan kur.
 31. %80 üstü ya da %20 altıysa ters taraf yazılmış mı ("100'de 12 durumda olmaz")?
 32. "Kesin", "kaçınılmaz", "felaket" gibi kelimeler, ünlem, emoji ya da kırmızı alarm estetiği var mı? → Varsa **DÜZELT**.
 33a. Senaryo sayfası (22.11): dallar birbirini dışlıyor mu, ağırlıklar toplamı 100 mü, her dalda koşul–olursa–emsal–iz var mı, emsal uydurma değil mi (yoksa "emsal yok")?
