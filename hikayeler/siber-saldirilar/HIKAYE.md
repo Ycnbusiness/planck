@@ -37,6 +37,7 @@ Kasım'da Batı'da kamu ve ticari altyapıya peş peşe siber olaylar yaşandı:
 | 2026-12-10 | ABD eyaletleri (işsizlik kurumları) | En az 7 eyalet işsizlik portalını kapattı; AP kaynağına göre 17 eyalet hedef, saldırılar yapay zekâ destekli | kamu hizmeti aleyhine | bedelli (hizmet kesintisi) | orta | AP, CBS Baltimore |
 | 10.12.2026 | Changi Airport Group | bulut ortamına yetkisiz erişim (6.12 tespit); ~1,7 milyon yolcunun pasaport dahil rezervasyon verisi sızdı, kart verisi yok | siber risk yukarı | bedelli (açıklama) | orta | AsiaOne, AP, AA, BBC |
 | 2026-12-11 | Maryland | Yapay zekâ destekli siber saldırılar nedeniyle olağanüstü hal | tırmanma | orta | zayıf | Guardian, AA |
+| 2026-12-12 | APEXX (Londra merkezli ödeme işlemcisi) | Ryanair, Wizz Air ve Jet2 müşterilerinin verileri tedarikçi üzerinden çalındı (575 binden fazla yolcu) | tedarikçi zinciri riski yukarı | bedelli (veri koruma bildirimleri, APEXX Ryanair ödemelerinden çekildi) | orta | Reuters/CP24, BBC/Gulf News |
 
 ## Denge
 Atıf yönüne hafif eğilim: olay sıklığı artıyor ve gemi hack soruşturması İran'ı adıyla gündeme getirdi; ama resmî atıf süreçleri haftalar-aylar sürüyor ve son üç olayın hiçbirinde atıf yok.

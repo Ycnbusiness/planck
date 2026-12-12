@@ -4210,6 +4210,45 @@
    "bagli": [
     "catisma"
    ]
+  },
+  {
+   "id": "pk-2026-12-12-havayolu-veri",
+   "kanal": "news",
+   "tur": "olay",
+   "q": "Ryanair, Wizz Air ve Jet2 dışında Avrupa merkezli bir havayolu, 31 Ocak 2027'ye kadar müşteri verilerinin bir siber olayda yetkisiz kişilerce ele geçirildiğini resmen açıklar mı?",
+   "acilis": "2026-12-12",
+   "deadline": "2027-01-31",
+   "kriter": "12 Aralık 2026 – 31 Ocak 2027 arasında, merkezi AB, AEA, Birleşik Krallık, İsviçre ya da Türkiye'de olan bir yolcu havayolu (Ryanair, Wizz Air, Jet2 hariç) müşteri kişisel verilerinin kendi sistemlerinde ya da bir tedarikçisinde siber olay sonucu yetkisiz erişime uğradığını resmen açıklarsa ya da bunu Reuters, AP, AFP, BBC, Bloomberg'den ikisi bildirirse EVET. Yalnız kesinti (veri erişimi yok), havalimanı ya da rezervasyon sistemi şirketinin kendi açıklaması (havayolu adı yoksa) ve doğrulanmamış hacker iddiası HAYIR.",
+   "kaynak_cozum": "Havayolunun resmî açıklaması; Reuters/AP/AFP/BBC/Bloomberg",
+   "taban": "taban yok: sayılmış referans sınıfı bulunamadı. Küme: Ağustos 2025 Air France-KLM (üçüncü taraf), Ekim 2025 Dublin Havalimanı tedarikçisi, Ekim 2026 Amadeus kaynaklı Asya havayolları, Aralık 2026 APEXX (Ryanair, Wizz Air, Jet2) — küme, sıklık değil. Motor yok; ayar sınırı yarıya iner.",
+   "mercekler": [
+    "Bilgisayar bilimi: ödeme ve rezervasyon tedarikçileri birden çok havayoluna hizmet verir; aynı tedarikçinin başka müşterileri sonradan açıklama yapabilir — yukarı",
+    "Hukuk (veri koruma): GDPR 72 saatlik bildirim yükümlülüğü ihlali gizlemeyi zorlaştırır, ama kamuya açıklama zorunlu değil, yalnız etkilenen kişiye bildirim — aşağı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: başka havayolları etkilenir ama yalnız müşterilerine e-posta gönderir, kamuya açıklama ya da iki ajans haberi çıkmaz.",
+   "motor": null,
+   "p": 40,
+   "ilk_p": 40,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-12-12",
+     "p": 40,
+     "motor": null,
+     "neden": "açılış"
+    },
+    {
+     "t": "2026-12-12",
+     "p": 40,
+     "motor": null,
+     "neden": "Düzeltme kaydı (editör 12.12 öğle): Reuters'a göre Wizz Air olayı APEXX'ten ayrı; APEXX kaynaklı olan Ryanair (yaklaşık 500 bin) ve Jet2 (yaklaşık 75 bin). Sayı değişmedi."
+    }
+   ],
+   "bagli": [
+    "risk-siber"
+   ]
   }
  ]
 }
