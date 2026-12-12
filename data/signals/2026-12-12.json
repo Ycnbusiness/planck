@@ -11,7 +11,7 @@
   "kirmizi": 0,
   "sari": 1,
   "yesil": 4,
-  "not": "2031 endeksi değişmedi. Yeni soru açılmadı; 4 soru güncellendi. WebFetch bu turda da izinsizdi; olgular çok yayıncılı akış kümeleri ve WebSearch başlıklarıyla teyit edildi, ayrıntı ve rakam kısıldı. Kullanılmadı: Milwaukee İslam merkezi saldırısı (§9 şiddetin kendisi), Kyiv bombalı araç ve Zaporijya (dün Dosya'da), Fed Goolsbee/Waller (tek yayıncı CNBC), Netflix Dünya Kupası hakları ve Lilly ilacı (düşük ilgi / sağlık), GPT-6.3 (çıkar çatışması riski, haber puanı düşük). | ÖĞLE (12.12 04:00→12:10 TSİ): 6 olay; 1 Dosya maddesi (havayolu veri, yeni soru %40), 4 Zayıf Sinyal, 1 kırmızı çizgi. Ana akış eklenmedi (§10.5 tavan)."
+  "not": "2031 endeksi değişmedi. Yeni soru açılmadı; 4 soru güncellendi. WebFetch bu turda da izinsizdi; olgular çok yayıncılı akış kümeleri ve WebSearch başlıklarıyla teyit edildi, ayrıntı ve rakam kısıldı. Kullanılmadı: Milwaukee İslam merkezi saldırısı (§9 şiddetin kendisi), Kyiv bombalı araç ve Zaporijya (dün Dosya'da), Fed Goolsbee/Waller (tek yayıncı CNBC), Netflix Dünya Kupası hakları ve Lilly ilacı (düşük ilgi / sağlık), GPT-6.3 (çıkar çatışması riski, haber puanı düşük). | ÖĞLE (12.12 04:00→12:10 TSİ): 6 olay; 1 Dosya maddesi (havayolu veri, yeni soru %40), 4 Zayıf Sinyal, 1 kırmızı çizgi. Ana akış eklenmedi (§10.5 tavan). | AKŞAM (12.12 12:10→20:05 TSİ): 4 olay; 1 Dosya maddesi (Belçika hükümeti, soru yok), 3 Zayıf Sinyal. Olasılık değişmedi; ≥12 önemli olay yok. WebFetch yine izinsiz. pk-2026-12-08-abd-kapanma: imza haberi tek kaynakta (fedweek), kapatılmadı."
  },
  "events": [
   {
@@ -336,6 +336,80 @@
    ],
    "hikaye": "ispanya-siyaset",
    "yonlendirme": "Yalnız kayıt"
+  },
+  {
+   "id": "belcika-hukumet-dustu",
+   "class": "YEŞİL",
+   "risk": "avrupa",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Belçika Başbakanı Bart De Wever 2027 bütçesinde uzlaşma sağlanamayınca istifa etti; Kral Philippe kabul etti, hükümet geçici statüde.",
+   "rationale": "Haber kapısı 4; sicilde doğrudan soru yok, 2031 Avrupa parçalanma endeksi oynamadı (Belçika'da hükümet krizi emsalli). WebFetch izinsiz olduğu için sonraki adım (erken seçim/yeni koalisyon) okunamadı; soru açılmadı. Dosya, pq/pp yok.",
+   "sources": [
+    "https://www.aa.com.tr/en/europe/belgian-prime-minister-resigns-after-failing-to-break-budget-deadlock/4156901",
+    "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316",
+    "https://www.france24.com/en/europe/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail",
+    "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation",
+    "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king",
+    "AP (Google News kümesi)"
+   ],
+   "hikaye": "belcika-siyaset",
+   "yonlendirme": "Günün Dosyası 21:00 (7. madde, akşam eki)"
+  },
+  {
+   "id": "ingiltere-nukleer-siber",
+   "class": "YEŞİL",
+   "delta": 0,
+   "sorular": {},
+   "S": 0,
+   "onem": 0,
+   "event": "İngiltere'nin nükleer enerji araştırma kurumu siber ihlal nedeniyle bazı çalışmalarını askıya aldı (bildirildi).",
+   "rationale": "Atıf yok; on-siber-yeni-devlet-atfi oynamadı (25.11 editör emsali: atıfsız olay olasılık oynatmaz). Haber kapısı 3. Zayıf Sinyal; atıf gelirse yeniden bakılır.",
+   "sources": [
+    "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach",
+    "https://www.aa.com.tr/en/europe/cyber-breach-disrupts-work-at-uk-nuclear-energy-agency-report/4156842"
+   ],
+   "yonlendirme": "Zayıf Sinyal"
+  },
+  {
+   "id": "trump-xi-g20",
+   "class": "YEŞİL",
+   "delta": 0,
+   "sorular": {},
+   "S": 0,
+   "onem": 0,
+   "event": "Trump G20 zirvesinin sonunda Xi'yi akşam yemeğinde ağırlayacak; ABD ticaret ateşkesini uzatmayı umuyor.",
+   "rationale": "Beklenen adım, haber kapısı 3. Zirve sonucu izlenecek. Ermenistan–Azerbaycan–Orta Asya bildirisi tek kaynak (AA), ipucu.",
+   "sources": [
+    "Reuters (Google News)",
+    "https://www.aa.com.tr/en/americas/trump-to-host-xi-for-dinner-at-g20-summit-us-hopes-to-extend-trade-truce-with-china/4156960"
+   ],
+   "yonlendirme": "Zayıf Sinyal"
+  },
+  {
+   "id": "yemen-aden-saada",
+   "class": "YEŞİL",
+   "delta": 0,
+   "sorular": {},
+   "S": 0,
+   "onem": 0,
+   "event": "Aden'de sahil güvenlik karargâhına Husi saldırısı (4 ölü) ve Suudi Arabistan'ın Saada'daki Husi cezaevine saldırısı (Husi kaynaklı ölü sayısı).",
+   "rationale": "Süregiden Suudi–Husi çatışmasının devamı; pk-2026-12-06-suudi-havalimani oynamadı. §9 kayıp sayısı yayın konusu değil. Zayıf Sinyal.",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities",
+    "https://www.france24.com/en/houthis-say-55-killed-in-prison-strike"
+   ],
+   "yonlendirme": "Zayıf Sinyal"
   }
  ]
 }
