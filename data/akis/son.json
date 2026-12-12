@@ -1,19 +1,12 @@
 {
- "guncelleme": "2026-12-12T06:45+00:00",
+ "guncelleme": "2026-12-12T07:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2241,
+ "kume_sayisi": 2251,
  "hatali_akislar": {
-  "Times of Israel": "HTTP Error 503: Service Unavailable",
-  "Middle East Eye": "HTTP Error 503: Service Unavailable",
-  "Google News: Reuters": "HTTP Error 503: Service Unavailable",
-  "Google News: AP": "HTTP Error 503: Service Unavailable",
-  "Google News: Bloomberg": "HTTP Error 503: Service Unavailable",
-  "Google News TR": "HTTP Error 503: Service Unavailable",
-  "Google News World": "HTTP Error 503: Service Unavailable",
-  "Google News Business": "HTTP Error 503: Service Unavailable",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 296,
+ "iki_kaynakli": 292,
  "kumeler": [
   {
    "baslik": "Trump Says Putin Agrees to ‘Holiday Ceasefire’ in Phone Call",
@@ -91,7 +84,7 @@
     "Anadolu (EN)",
     "BBC World",
     "Bloomberg",
-    "Bloomberg.com",
+    "Guardian World",
     "Reuters",
     "© Jim Watson, AFP (File)"
    ],
@@ -113,12 +106,6 @@
      "zaman": "2026-12-11T18:45+00:00"
     },
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch US Shutdown: Senate Advances House Stopgap Funding Bill",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSHRORjFRSWxrUFlpcEUzTzZxR2ZNbGFJQkZxckdaZzhqUjVmcGpEZFZ3RlJBMVY1MTRXcWJxSDZsMmR5Nm5TbDIzaXlYUHZFeWZOOGNqQ3FLd2NEWDZvLXRndnlmcjNGbzREWG80a0sxdnRlWGowcjZsZ2kyRWNHLU5GUmVGOUZxeUJRU0FJdDRxQVM3RW9oWFdiQTdhQQ?oc=5",
-     "zaman": "2026-12-11T19:15+00:00"
-    },
-    {
      "kaynak": "Reuters",
      "baslik": "US Senate passes stopgap bill to avert weekend government shutdown",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWh4d0o0LTkxU3g2dkNDdXdHcWZCUzR2R3JOR1ZfcUdRaHd0ZVgyYlV1NGRnS0dmTzZrTklEUThndWR1b3BzSHBrYXFySUZMNWk5UDdmbkJIYmFKN044LThFUVc4ZTA2X3hoN2NyenFES1BEOU5vT0pBWm5ORlIyRVdtdE9pcGFJZmo2UjJuTldvNnIzMDZYUXBQQy1sTExvQ3FGemFOTjE?oc=5",
@@ -129,6 +116,12 @@
      "baslik": "Senate Passes Spending Bill to Avert Government Shutdown",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdm1xb2R4VE11cnpFcWZXUjVMaE13a0UtUFNPNFl5MDVpQVVkOXhfVUp4c1FQWGpVT2hyZ2p4V0NrakhRMF9CTVE2ZGs2NTlJTE9ERWlQaUYwN2dlNkpvRWk5RmhUR0Z6XzdmUEV2eGd3aUpWZThKSE5oZ0J6SjJYRWZKSnk4ZFVYdWc2ejdXU0ljMjJ3U195QktUdi1RSFIyQmIwQnhDOA?oc=5",
      "zaman": "2026-12-12T02:15+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Senate passes short-term spending bill to avert government shutdown – as it happened",
+     "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+     "zaman": "2026-12-12T02:59+00:00"
     },
     {
      "kaynak": "BBC World",
@@ -309,6 +302,54 @@
    ]
   },
   {
+   "baslik": "Iran declares public holiday on Saturday to save limited energy",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "The Times of Israel",
+    "© ATTA KENARE / AFP",
+    "© Atta Kenare, AFP"
+   ],
+   "ilk": "2026-12-11T11:30+00:00",
+   "son": "2026-12-12T07:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Iran declares Saturday public holiday to conserve energy",
+     "link": "https://www.aa.com.tr/en/middle-east/iran-declares-saturday-public-holiday-to-conserve-energy/4155667",
+     "zaman": "2026-12-11T11:30+00:00"
+    },
+    {
+     "kaynak": "© ATTA KENARE / AFP",
+     "baslik": "Iran declares fresh public holiday to save energy",
+     "link": "https://www.france24.com/en/live-news/20261211-iran-declares-fresh-public-holiday-to-save-energy",
+     "zaman": "2026-12-11T14:45+00:00"
+    },
+    {
+     "kaynak": "© Atta Kenare, AFP",
+     "baslik": "Iran declares new public holiday to save energy as war exacerbates shortages",
+     "link": "https://www.france24.com/en/middle-east/20261211-iran-declares-new-public-holiday-to-save-energy-as-war-exacerbates-shortages",
+     "zaman": "2026-12-11T15:01+00:00"
+    },
+    {
+     "kaynak": "© Atta Kenare, AFP",
+     "baslik": "Iran declares another public holiday as authorities fight energy shortages",
+     "link": "https://www.france24.com/en/middle-east/20261211-iran-declares-new-public-holiday-to-save-energy-as-war-exacerbates-shortages",
+     "zaman": "2026-12-11T15:15+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Iran declares public holiday on Saturday to save limited energy",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcW9adlRneHVmc0lFcVpxYlpJZVlFaS1RNWo0NHo0RXRoNDUtaXpKMlZQTVdkV1g5bkJUd1E5eVBYOEtJcEEzcjdZZ3J1TUEyVjl0VTBKaDRnOVFQQ0xLb1d0NElBcXBPNXRZbVpGSEx6SWZwLUZaWWxRY0ROOGhNUE9FM1oyM3Z4Rm1MdkJtVjlPTEJhdFBJUGxwOWY1UEFSN3RHWVJlMVdvdTVLQlE?oc=5",
+     "zaman": "2026-12-12T07:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Fed governor on Trump’s email: ‘I read it and deleted it’",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -390,54 +431,6 @@
      "baslik": "‘There will be something happening every week’: Bill Gates warns of relentless wave of cyberattacks by 2027",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaWV3ZGV3LW9FNTlUMkRSejJVTFhJWHhkUVowTnI3b0RmT1pORF9mV2ZxaHVCQnpqNXY2STNDU0hFVEhRSWdQSmpOUWJCcG9LT0ZSWDRLTnF4NEVVZlBxSGZHOUUxLU9VNElYeEZacjBuVndHcWlqVUlPNVBHNEtNVTlkeTUyN0xMbmtj?oc=5",
      "zaman": "2026-12-11T23:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Senate Advances House Stopgap Bill as US Shutdown Odds Dwindle",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com",
-    "Guardian World",
-    "Reuters"
-   ],
-   "ilk": "2026-12-11T17:42+00:00",
-   "son": "2026-12-11T22:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 9.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "US Senate advances short-term funding bill to avert government shutdown",
-     "link": "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances",
-     "zaman": "2026-12-11T17:42+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "US Senate advances stopgap bill to avert weekend government shutdown",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ05lbHk4S2dtM0VoWVNKZ0dJYloxdW00c2dPV1BmQ3ZqWXZ0R01reGpEMDZHX2ZkWjBUN1B0aV9URXh4VUtLRUFoanlkaEdfdnd6VVZPSlBxTVpIM0FVd1Y3bkRGV0VKdjBBdVl4Z1p1SGhKdDg2MTYyalotenlJWnVYRU9SMzZUNHJGeVJsU1Y1LW9TaG56cWo2aDRxRmw4bzk5a1FGbWczSWs0cGpCLXlEWDRQLWwwMFE?oc=5",
-     "zaman": "2026-12-11T17:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Senate Advances House Stopgap Bill as US Shutdown Odds Dwindle",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRDBXbzhsY2NndzA1eHlBcUJtQ0NGTTJOeVM5UVY5U3B6cnk2ZkJUMmpDR0hWZk9FdF9EbTJ0cHNMQl9weWEzemNDT3BkT1drcnlnSWtDczlSZWlGdFh6SW1ZS3hIYlRMaEtmOXhzODZzVFhCQlFmMWxOc3hOX1pxLWJpVlFUVHJRYjczOEY2eDRVVGVyMHU4dlI4WWs2SWZZYzNRTWJoMXZWeFQwc1lNYng0VQ?oc=5",
-     "zaman": "2026-12-11T17:45+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-     "zaman": "2026-12-11T17:49+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Senate Advances House Stopgap Bill as US Shutdown Odds Dwindle",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRDBXbzhsY2NndzA1eHlBcUJtQ0NGTTJOeVM5UVY5U3B6cnk2ZkJUMmpDR0hWZk9FdF9EbTJ0cHNMQl9weWEzemNDT3BkT1drcnlnSWtDczlSZWlGdFh6SW1ZS3hIYlRMaEtmOXhzODZzVFhCQlFmMWxOc3hOX1pxLWJpVlFUVHJRYjczOEY2eDRVVGVyMHU4dlI4WWs2SWZZYzNRTWJoMXZWeFQwc1lNYng0VQ?oc=5",
-     "zaman": "2026-12-11T22:15+00:00"
     }
    ]
   },
@@ -593,7 +586,7 @@
    ]
   },
   {
-   "baslik": "Ryanair reports data breach affecting up to 500,000 passengers",
+   "baslik": "Ryanair reports data breach affecting 500,000 passengers",
    "kaynak_sayisi": 3,
    "kaynaklar": [
     "BBC Business",
@@ -601,7 +594,7 @@
     "Guardian World"
    ],
    "ilk": "2026-12-11T19:46+00:00",
-   "son": "2026-12-12T06:45+00:00",
+   "son": "2026-12-12T07:01+00:00",
    "hikaye": [
     "siber-saldirilar"
    ],
@@ -630,6 +623,12 @@
      "baslik": "Ryanair reports data breach affecting up to 500,000 passengers",
      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-12T06:45+00:00"
+    },
+    {
+     "kaynak": "BBC Business",
+     "baslik": "Ryanair reports data breach affecting 500,000 passengers",
+     "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-12T07:01+00:00"
     }
    ]
   },
@@ -856,53 +855,6 @@
    ]
   },
   {
-   "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 26, injure 33",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "France 24",
-    "Kyiv Independent",
-    "The Kyiv Independent"
-   ],
-   "ilk": "2026-12-11T15:01+00:00",
-   "son": "2026-12-12T00:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 13",
-     "link": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
-     "zaman": "2026-12-11T15:01+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 16",
-     "link": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
-     "zaman": "2026-12-11T15:15+00:00"
-    },
-    {
-     "kaynak": "The Kyiv Independent",
-     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 16",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdnVuZkFQbzdaWlFSZFFkMl9BenluYlRjcW5mdnd6bnF6R1BwcEZ5OFNHYUw5dndCQXZndl80QXJkOXBLMkFBYTJqMTgzWmZ3cFlLbVpPYnpEWUV6QmxqU3lqYjJ5M1psV2ZWclF1cXpYTzRVYmpWcC1RUmJpdk5NV1VvSVl1SU5PemFZSFBETkI4T3BrbWIwNmFzRQ?oc=5",
-     "zaman": "2026-12-11T16:15+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
-     "link": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25",
-     "zaman": "2026-12-11T17:31+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 26, injure 33",
-     "link": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
-     "zaman": "2026-12-12T00:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -1031,6 +983,53 @@
      "baslik": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTlQ5OW5tWXFpaWtXeXVUY253ajNfS0ZhdHpJOEk3ZzlLRzBFajQ5Qi1GaU1UV1N3cEVLVG5FVGlIUmQ1N1RablJzOWRJbGhfdHh6dExlUzJHUHhtMjZhY3lORjB4dVFvSkdjNGVOWktJcEZ5eGt6Q0dfUDNRTVdodEFtRlVyQlctTDFv0gGQAUFVX3lxTE5SR215UTZvSGVXWWdiQXVvNUh2ZHJNNjdLUEIzUjA5TzQxUTlxamtxSUhIYjE1MTNvS2cyRDhvNXJDNzJWdERRWUJoTTgxbVJQN2JoNjUyb2FhV0Yya0hOelMwNC1EQU1sSWw5Y0dLdzJaT3VPSnZVbnN6UXd5aDQ3cm9XYS1QaU1mcWhUc3JtQQ?oc=5",
      "zaman": "2026-12-11T18:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 26, injure 33",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "France 24",
+    "Kyiv Independent",
+    "The Kyiv Independent"
+   ],
+   "ilk": "2026-12-11T15:01+00:00",
+   "son": "2026-12-12T00:45+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 13",
+     "link": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
+     "zaman": "2026-12-11T15:01+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 16",
+     "link": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
+     "zaman": "2026-12-11T15:15+00:00"
+    },
+    {
+     "kaynak": "The Kyiv Independent",
+     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 16",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdnVuZkFQbzdaWlFSZFFkMl9BenluYlRjcW5mdnd6bnF6R1BwcEZ5OFNHYUw5dndCQXZndl80QXJkOXBLMkFBYTJqMTgzWmZ3cFlLbVpPYnpEWUV6QmxqU3lqYjJ5M1psV2ZWclF1cXpYTzRVYmpWcC1RUmJpdk5NV1VvSVl1SU5PemFZSFBETkI4T3BrbWIwNmFzRQ?oc=5",
+     "zaman": "2026-12-11T16:15+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
+     "link": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25",
+     "zaman": "2026-12-11T17:31+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 26, injure 33",
+     "link": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
+     "zaman": "2026-12-12T00:45+00:00"
     }
    ]
   },
@@ -1582,47 +1581,6 @@
    ]
   },
   {
-   "baslik": "Iran declares another public holiday as authorities fight energy shortages",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "© ATTA KENARE / AFP",
-    "© Atta Kenare, AFP"
-   ],
-   "ilk": "2026-12-11T11:30+00:00",
-   "son": "2026-12-11T15:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Iran declares Saturday public holiday to conserve energy",
-     "link": "https://www.aa.com.tr/en/middle-east/iran-declares-saturday-public-holiday-to-conserve-energy/4155667",
-     "zaman": "2026-12-11T11:30+00:00"
-    },
-    {
-     "kaynak": "© ATTA KENARE / AFP",
-     "baslik": "Iran declares fresh public holiday to save energy",
-     "link": "https://www.france24.com/en/live-news/20261211-iran-declares-fresh-public-holiday-to-save-energy",
-     "zaman": "2026-12-11T14:45+00:00"
-    },
-    {
-     "kaynak": "© Atta Kenare, AFP",
-     "baslik": "Iran declares new public holiday to save energy as war exacerbates shortages",
-     "link": "https://www.france24.com/en/middle-east/20261211-iran-declares-new-public-holiday-to-save-energy-as-war-exacerbates-shortages",
-     "zaman": "2026-12-11T15:01+00:00"
-    },
-    {
-     "kaynak": "© Atta Kenare, AFP",
-     "baslik": "Iran declares another public holiday as authorities fight energy shortages",
-     "link": "https://www.france24.com/en/middle-east/20261211-iran-declares-new-public-holiday-to-save-energy-as-war-exacerbates-shortages",
-     "zaman": "2026-12-11T15:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Anthropic CEO Dario Amodei named Time’s ‘Person of the Year’ — citing historic AI moves",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1884,41 +1842,58 @@
    ]
   },
   {
-   "baslik": "Supreme Court to weigh Trump administration moves to keep US attorneys in charge without Senate OK",
-   "kaynak_sayisi": 3,
+   "baslik": "Europe is betting on homegrown energy startups to power its AI ambitions",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "AP News",
-    "Bloomberg",
-    "Bloomberg.com"
+    "CNBC Top",
+    "CNBC World"
    ],
-   "ilk": "2026-12-11T21:15+00:00",
-   "son": "2026-12-12T00:45+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "ilk": "2026-12-12T07:01+00:00",
+   "son": "2026-12-12T07:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Supreme Court to Weigh Trump’s Power to Tap Acting US Attorneys",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbWJKTVA4N0Zrc0FLZGY0bjFPTkE2UHhkNlZtSWkyRW9lM1hiel8yaEMwQ0hBVmlnak1YanVYWW1pZDNmM2trQUdYblBOZjczWEc3ZVZENV9zdUdJb0hWdW9GQmFZaVRLY2VUQnVnLU1uZUhaWGVROE5WU240S2hlN2Z1Rm01ZDJvMzBqQWVDRWVpYm0wb2hrWDF2bE9fa252QWg2NFdJeGdDaDJxeXo3b2puMXM?oc=5",
-     "zaman": "2026-12-11T21:15+00:00"
+     "kaynak": "CNBC Top",
+     "baslik": "Europe is betting on homegrown energy startups to power its AI ambitions",
+     "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+     "zaman": "2026-12-12T07:01+00:00"
     },
     {
-     "kaynak": "AP News",
-     "baslik": "Supreme Court to weigh Trump bid to keep US attorneys in power without Senate approval",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdElpVFFTWk5OUVF0N1VxUlpCNGxSb20zRnNGU3pTc2Njd0p4bGlvcTg5dENNVFpfNnl4QWpDNjZaYXEyb3pTTXVzbjFfRVo4Zno0ajBrM2pLa2JNLUEyVzNfM2lwZXFCMTR0R2ZNMXVtTGpULWpmRTN5VGV1MUhkN1FKWVNwdUFPREgzbG1TUi1fU2RyWC00UmQ5ZFdpV0lIM2o3dFk4c2o?oc=5",
-     "zaman": "2026-12-11T21:30+00:00"
+     "kaynak": "CNBC World",
+     "baslik": "Europe is betting on homegrown energy startups to power its AI ambitions",
+     "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+     "zaman": "2026-12-12T07:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "A pro-business mayor is shaking up France’s presidential race",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-12T07:01+00:00",
+   "son": "2026-12-12T07:01+00:00",
+   "hikaye": [
+    "fransa-siyaset"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "A pro-business mayor is shaking up France’s presidential race",
+     "link": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
+     "zaman": "2026-12-12T07:01+00:00"
     },
     {
-     "kaynak": "Bloomberg",
-     "baslik": "Supreme Court to Weigh Trump’s Power to Tap Acting US Attorneys",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbWJKTVA4N0Zrc0FLZGY0bjFPTkE2UHhkNlZtSWkyRW9lM1hiel8yaEMwQ0hBVmlnak1YanVYWW1pZDNmM2trQUdYblBOZjczWEc3ZVZENV9zdUdJb0hWdW9GQmFZaVRLY2VUQnVnLU1uZUhaWGVROE5WU240S2hlN2Z1Rm01ZDJvMzBqQWVDRWVpYm0wb2hrWDF2bE9fa252QWg2NFdJeGdDaDJxeXo3b2puMXM?oc=5",
-     "zaman": "2026-12-11T21:45+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Supreme Court to weigh Trump administration moves to keep US attorneys in charge without Senate OK",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdElpVFFTWk5OUVF0N1VxUlpCNGxSb20zRnNGU3pTc2Njd0p4bGlvcTg5dENNVFpfNnl4QWpDNjZaYXEyb3pTTXVzbjFfRVo4Zno0ajBrM2pLa2JNLUEyVzNfM2lwZXFCMTR0R2ZNMXVtTGpULWpmRTN5VGV1MUhkN1FKWVNwdUFPREgzbG1TUi1fU2RyWC00UmQ5ZFdpV0lIM2o3dFk4c2o?oc=5",
-     "zaman": "2026-12-12T00:45+00:00"
+     "kaynak": "CNBC World",
+     "baslik": "A pro-business mayor is shaking up France’s presidential race",
+     "link": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
+     "zaman": "2026-12-12T07:01+00:00"
     }
    ]
   },
@@ -2201,6 +2176,34 @@
    ]
   },
   {
+   "baslik": "US Senate passes bill to avert government shutdown, sending it to Trump",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Reuters"
+   ],
+   "ilk": "2026-12-12T02:15+00:00",
+   "son": "2026-12-12T03:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Senate Passes Bill to Avert Shutdown, Delaying Fight on Iran War",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLTN0d3pORnlOWGVVZzJuZ19Fa0xwekJsVWRBOEZXdkpoZVFiVGt2UWZ0QzlwVzROQXFSVV9Xb01FdFV4MndLVjZIYXFZY1NBUlpqMnVvSmh3cjVqa2Q3RExMUy1oOVlkOF9oX2c3SlNoMVhJQ3JsY1JXRTJBaS0tY1lXRzVyTlFxVjVPSnNPdWl3QXFpUEhHbFFDY01CS29DaHpjakgzT2xxdVFyUzlLeEdzb0o?oc=5",
+     "zaman": "2026-12-12T02:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "US Senate passes bill to avert government shutdown, sending it to Trump",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
+     "zaman": "2026-12-12T03:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Ryanair confirms data breach affecting 500,000 customers",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2314,29 +2317,86 @@
    ]
   },
   {
-   "baslik": "Yemen’s Houthis threaten Saudi capital’s towers, Jeddah port",
+   "baslik": "Senate passes short-term spending bill to avert government shutdown – US politics live",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Reuters",
-    "The Times of Israel"
+    "Guardian World",
+    "Reuters"
    ],
-   "ilk": "2026-12-11T14:45+00:00",
-   "son": "2026-12-12T00:45+00:00",
+   "ilk": "2026-12-11T11:45+00:00",
+   "son": "2026-12-12T01:58+00:00",
    "hikaye": [
-    "abd-iran-savasi"
+    "rusya-ukrayna"
    ],
    "puan": 6.5,
    "linkler": [
     {
      "kaynak": "Reuters",
-     "baslik": "Yemen's Houthis threaten Saudi capital's towers, Jeddah port",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlSc1VxNUZod1FSNVZtY2F0SkhSbU1yRWpfLTRTSjBaWS1Sd0R5VHN6ZjFaaEx0SEJZako2ODdVeU1UaWF4OHNmT2h1MEJsV2FHcTZyTE1oYXUyUUNseEVFZV9QbW5odU56LXI2eF9naEg3WUxmcHYzUExLaTlxTEljNkl6YXNMT2dGOG80V2xxMlYzQmRvd1V0UHVzUjNYUTFQTmFPOERVcFpjdFRIeg?oc=5",
-     "zaman": "2026-12-11T14:45+00:00"
+     "baslik": "US Senate poised to pass spending bill to avert government shutdown",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
+     "zaman": "2026-12-11T11:45+00:00"
     },
     {
-     "kaynak": "The Times of Israel",
-     "baslik": "Yemen’s Houthis threaten Saudi capital’s towers, Jeddah port",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUkQ1bHA1UVViT1V4Z0p6SnlNei15dWRlMXNwUzU2cXFBM09hSEFuZGpmTFB6WW9NeFVORmJpRzFic1V6WVlrM0ViR184UTNUY1ZmSlREOGNRWUZrN2I5SmlKT1dISEJWVVExQ25uUlJQUVZqWGNSY1NWbHNjR3lXSDl4SW9rODd2eXFpVTNuTU5GeGViaWh5Ulk5Ui1rRkpDZmF0bVRB?oc=5",
+     "kaynak": "Guardian World",
+     "baslik": "US Senate advances short-term funding bill to avert government shutdown",
+     "link": "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances",
+     "zaman": "2026-12-11T17:42+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "US Senate advances stopgap bill to avert weekend government shutdown",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ05lbHk4S2dtM0VoWVNKZ0dJYloxdW00c2dPV1BmQ3ZqWXZ0R01reGpEMDZHX2ZkWjBUN1B0aV9URXh4VUtLRUFoanlkaEdfdnd6VVZPSlBxTVpIM0FVd1Y3bkRGV0VKdjBBdVl4Z1p1SGhKdDg2MTYyalotenlJWnVYRU9SMzZUNHJGeVJsU1Y1LW9TaG56cWo2aDRxRmw4bzk5a1FGbWczSWs0cGpCLXlEWDRQLWwwMFE?oc=5",
+     "zaman": "2026-12-11T17:45+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
+     "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+     "zaman": "2026-12-11T17:49+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Senate passes short-term spending bill to avert government shutdown – US politics live",
+     "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+     "zaman": "2026-12-12T01:58+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Supreme Court to weigh Trump administration moves to keep US attorneys in charge without Senate OK",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "AP News",
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-11T21:15+00:00",
+   "son": "2026-12-12T00:45+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Supreme Court to Weigh Trump’s Power to Tap Acting US Attorneys",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbWJKTVA4N0Zrc0FLZGY0bjFPTkE2UHhkNlZtSWkyRW9lM1hiel8yaEMwQ0hBVmlnak1YanVYWW1pZDNmM2trQUdYblBOZjczWEc3ZVZENV9zdUdJb0hWdW9GQmFZaVRLY2VUQnVnLU1uZUhaWGVROE5WU240S2hlN2Z1Rm01ZDJvMzBqQWVDRWVpYm0wb2hrWDF2bE9fa252QWg2NFdJeGdDaDJxeXo3b2puMXM?oc=5",
+     "zaman": "2026-12-11T21:15+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Supreme Court to weigh Trump bid to keep US attorneys in power without Senate approval",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdElpVFFTWk5OUVF0N1VxUlpCNGxSb20zRnNGU3pTc2Njd0p4bGlvcTg5dENNVFpfNnl4QWpDNjZaYXEyb3pTTXVzbjFfRVo4Zno0ajBrM2pLa2JNLUEyVzNfM2lwZXFCMTR0R2ZNMXVtTGpULWpmRTN5VGV1MUhkN1FKWVNwdUFPREgzbG1TUi1fU2RyWC00UmQ5ZFdpV0lIM2o3dFk4c2o?oc=5",
+     "zaman": "2026-12-11T21:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Supreme Court to Weigh Trump’s Power to Tap Acting US Attorneys",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbWJKTVA4N0Zrc0FLZGY0bjFPTkE2UHhkNlZtSWkyRW9lM1hiel8yaEMwQ0hBVmlnak1YanVYWW1pZDNmM2trQUdYblBOZjczWEc3ZVZENV9zdUdJb0hWdW9GQmFZaVRLY2VUQnVnLU1uZUhaWGVROE5WU240S2hlN2Z1Rm01ZDJvMzBqQWVDRWVpYm0wb2hrWDF2bE9fa252QWg2NFdJeGdDaDJxeXo3b2puMXM?oc=5",
+     "zaman": "2026-12-11T21:45+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Supreme Court to weigh Trump administration moves to keep US attorneys in charge without Senate OK",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdElpVFFTWk5OUVF0N1VxUlpCNGxSb20zRnNGU3pTc2Njd0p4bGlvcTg5dENNVFpfNnl4QWpDNjZaYXEyb3pTTXVzbjFfRVo4Zno0ajBrM2pLa2JNLUEyVzNfM2lwZXFCMTR0R2ZNMXVtTGpULWpmRTN5VGV1MUhkN1FKWVNwdUFPREgzbG1TUi1fU2RyWC00UmQ5ZFdpV0lIM2o3dFk4c2o?oc=5",
      "zaman": "2026-12-12T00:45+00:00"
     }
    ]
@@ -2910,17 +2970,11 @@
     "© Kenzo Tribouillard, AFP",
     "© Thibault Camus, AP"
    ],
-   "ilk": "2026-12-11T10:45+00:00",
+   "ilk": "2026-12-11T11:01+00:00",
    "son": "2026-12-11T11:30+00:00",
    "hikaye": [],
    "puan": 6,
    "linkler": [
-    {
-     "kaynak": "© Kenzo Tribouillard, AFP",
-     "baslik": "French PM  survives first of two no-confidence motions in parliament",
-     "link": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget",
-     "zaman": "2026-12-11T10:45+00:00"
-    },
     {
      "kaynak": "© Kenzo Tribouillard, AFP",
      "baslik": "French PM  survives second no-confidence motions in parliament",
@@ -2944,6 +2998,34 @@
      "baslik": "French Premier Lecornu survives no-confidence motions in parliament",
      "link": "https://www.aa.com.tr/en/europe/french-premier-lecornu-survives-no-confidence-motions-in-parliament/4155659",
      "zaman": "2026-12-11T11:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Yemen’s Houthis threaten Saudi capital’s towers, Jeddah port",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Reuters",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-11T14:45+00:00",
+   "son": "2026-12-12T00:45+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Yemen's Houthis threaten Saudi capital's towers, Jeddah port",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlSc1VxNUZod1FSNVZtY2F0SkhSbU1yRWpfLTRTSjBaWS1Sd0R5VHN6ZjFaaEx0SEJZako2ODdVeU1UaWF4OHNmT2h1MEJsV2FHcTZyTE1oYXUyUUNseEVFZV9QbW5odU56LXI2eF9naEg3WUxmcHYzUExLaTlxTEljNkl6YXNMT2dGOG80V2xxMlYzQmRvd1V0UHVzUjNYUTFQTmFPOERVcFpjdFRIeg?oc=5",
+     "zaman": "2026-12-11T14:45+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Yemen’s Houthis threaten Saudi capital’s towers, Jeddah port",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUkQ1bHA1UVViT1V4Z0p6SnlNei15dWRlMXNwUzU2cXFBM09hSEFuZGpmTFB6WW9NeFVORmJpRzFic1V6WVlrM0ViR184UTNUY1ZmSlREOGNRWUZrN2I5SmlKT1dISEJWVVExQ25uUlJQUVZqWGNSY1NWbHNjR3lXSDl4SW9rODd2eXFpVTNuTU5GeGViaWh5Ulk5Ui1rRkpDZmF0bVRB?oc=5",
+     "zaman": "2026-12-12T00:45+00:00"
     }
    ]
   },
@@ -3540,7 +3622,7 @@
     "CNBC Top",
     "CNBC World"
    ],
-   "ilk": "2026-12-11T10:45+00:00",
+   "ilk": "2026-12-11T14:01+00:00",
    "son": "2026-12-11T20:01+00:00",
    "hikaye": [
     "abd-iran-savasi",
@@ -3548,18 +3630,6 @@
    ],
    "puan": 5.5,
    "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-     "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-     "zaman": "2026-12-11T10:45+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-     "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-     "zaman": "2026-12-11T10:45+00:00"
-    },
     {
      "kaynak": "CNBC Top",
      "baslik": "Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
@@ -3876,34 +3946,6 @@
      "baslik": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
      "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
      "zaman": "2026-12-11T16:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Finland’s government survives no-confidence vote over nature conservation",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Reuters"
-   ],
-   "ilk": "2026-12-11T11:01+00:00",
-   "son": "2026-12-11T15:45+00:00",
-   "hikaye": [
-    "fransa-siyaset"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "France's government survives first no-confidence vote",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ0pYbk1rdzdrdTJTd28wbW9IRmhaM2FkRlhiRDRzQzROZFl2RUp4SHJjTk1uc3pkMEVnLUtQamYwYWpaRFRXSUk4QV9RTVh6a0ZnWmZFeE9YbExXU0c4MnpzN2dWZ25wT2gtSHlsWENYNDNMT25jQkZoWnJJbS1HdVFKTGZkaWRJdUNnTnpLRklnYmNvbjFmNFFB?oc=5",
-     "zaman": "2026-12-11T11:01+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Finland’s government survives no-confidence vote over nature conservation",
-     "link": "https://www.aa.com.tr/en/europe/finland-s-government-survives-no-confidence-vote-over-nature-conservation/4156056",
-     "zaman": "2026-12-11T15:45+00:00"
     }
    ]
   },
@@ -4341,7 +4383,7 @@
     "Bloomberg",
     "Bloomberg.com"
    ],
-   "ilk": "2026-12-11T11:01+00:00",
+   "ilk": "2026-12-11T11:45+00:00",
    "son": "2026-12-11T13:01+00:00",
    "hikaye": [
     "petrol-akaryakit",
@@ -4349,12 +4391,6 @@
    ],
    "puan": 5.5,
    "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Tech Rout Rolls On, Nvidia Chip Controls, More",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa2p5NlEwYVFMTHY3WWZQOHNxYXNsWFdnQzBqZGNxRkRqbF9yamVJLVppbTRpMkhYdTlWb3hSNHdlUXprSjMyazYwbjVyTGtGamZndnIwQ28tNWRteHRnZjFieTFhdy0xNjlqQlA0RTlabTREcjN4VzlvYnVuR2lsVlVjUF9jLXYyTHNBem9aVmFDX251SHhJ?oc=5",
-     "zaman": "2026-12-11T11:01+00:00"
-    },
     {
      "kaynak": "Bloomberg.com",
      "baslik": "Tech Rout Loses Steam, Huang's New Chip Controls, More",
@@ -4463,34 +4499,6 @@
      "baslik": "The UN May Be Defanged by Trump and Putin",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUzZQbjJ3X3pxd1lHcmJ4eS0wYzlqZmg2NTdCWjdldTFSQ1JyRFBDOW9OaGtrVzlZRGx2UVhZU3pRNHozNU9pX2dmM2ZXbmNNekZ0eEFON2dZeFlCYjlXN05wLTlxWFR5T0YtSGtrcFhLeDFPdlhuaGxEb2tXdEtNRTFyOWpqaUtBd1gyV0ZiY3YxR1BUMHNqTFdTdw?oc=5",
      "zaman": "2026-12-11T12:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Brent Oil Dives Below $85 as Surplus Outlook Compounds Tech Rout",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-11T11:01+00:00",
-   "son": "2026-12-11T12:15+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Brent Oil Dives Below $85 as Surplus Outlook Compounds Tech Rout",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObHlza1FfNi1wNUZrcWo1VHR0YUFxelpKTWFteEJ3RnkzWGxMN0N4Y25HeWpiZFZ0SkNWWkduejY5VGpPUWpMVVBWMXlvQWlwN0l3cnlYc1VBWVZ5ZWxrX04za2hTdi1FaWdHeThJbjZZSHNrM0JOS0dDSHVLVlltcG5ZU1RmdTRya3RqWnZGdUlEZlUwREhNTjhRR1Zrd0xwSGhzUzQwUzczRDRtZTdtLTFwc2w?oc=5",
-     "zaman": "2026-12-11T11:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Brent Oil Dives Below $85 as Surplus Outlook Compounds Tech Rout",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObHlza1FfNi1wNUZrcWo1VHR0YUFxelpKTWFteEJ3RnkzWGxMN0N4Y25HeWpiZFZ0SkNWWkduejY5VGpPUWpMVVBWMXlvQWlwN0l3cnlYc1VBWVZ5ZWxrX04za2hTdi1FaWdHeThJbjZZSHNrM0JOS0dDSHVLVlltcG5ZU1RmdTRya3RqWnZGdUlEZlUwREhNTjhRR1Zrd0xwSGhzUzQwUzczRDRtZTdtLTFwc2w?oc=5",
-     "zaman": "2026-12-11T12:15+00:00"
     }
    ]
   },
@@ -4635,30 +4643,54 @@
    ]
   },
   {
-   "baslik": "AI is about to bestow income inequality we’ve never seen before",
+   "baslik": "Sam Dickinson, Sharks separate from Kings to split back-to-back set",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Guardian Business",
-    "Guardian World"
+    "AP News",
+    "Reuters"
    ],
-   "ilk": "2026-12-11T11:00+00:00",
-   "son": "2026-12-11T11:00+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 5.5,
+   "ilk": "2026-12-12T06:15+00:00",
+   "son": "2026-12-12T07:01+00:00",
+   "hikaye": [],
+   "puan": 5,
    "linkler": [
     {
-     "kaynak": "Guardian World",
-     "baslik": "AI is about to bestow income inequality we’ve never seen before",
-     "link": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-     "zaman": "2026-12-11T11:00+00:00"
+     "kaynak": "AP News",
+     "baslik": "Sharks beat the Kings 5-2 to split a home-and-home set",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMmNleE5mYWROVWs2Tlpwc3F2TF9RbFlsQU9FaG9wWG5HX2JDdTJXM1JMeTlMdU1fR1diMno3NHZkQ0RxWE9LczdzaWlqdFlFdFVZUlY1SVdWdGFBSjNhUUNYTXM1MWZmZkFDbmoyVHNNN1dTa25hcEhDXy02YXVIeG9HWVU?oc=5",
+     "zaman": "2026-12-12T06:15+00:00"
     },
     {
-     "kaynak": "Guardian Business",
-     "baslik": "AI is about to bestow income inequality we’ve never seen before",
-     "link": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-     "zaman": "2026-12-11T11:00+00:00"
+     "kaynak": "Reuters",
+     "baslik": "Sam Dickinson, Sharks separate from Kings to split back-to-back set",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOThENEFKUVlNN082bVRvcklYMUU5UFBwNUVfamxMRHdWaUJuWlpFU2hodllHMm9PNFd2R0g2WWk0aEpodG1KemVYTS1mTUNUekNYVWRvaW14Ml9JeTEtOHZWeFFEN0tNQUttazVqRlNrbkFaQ0Jfa1U2cWRXc2VJSUdTaVJMSGo2c2pXdDE0VnBsUEc1cXV5YVBTRWpWRTZyQzk3dl9Ibkl5eUZDd3VZ?oc=5",
+     "zaman": "2026-12-12T07:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "A huge blast at a Serbian explosives factory injures many, forcing evacuations",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "DW"
+   ],
+   "ilk": "2026-12-12T06:40+00:00",
+   "son": "2026-12-12T07:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "DW",
+     "baslik": "Blast at Serbian explosives factory leaves many injured",
+     "link": "https://www.dw.com/en/blast-at-serbian-explosives-factory-leaves-many-injured/a-80206839?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-12T06:40+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "A huge blast at a Serbian explosives factory injures many, forcing evacuations",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ?oc=5",
+     "zaman": "2026-12-12T07:01+00:00"
     }
    ]
   },
@@ -5307,38 +5339,6 @@
    ]
   },
   {
-   "baslik": "US Senate passes bill to avert government shutdown, sending it to Trump",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Guardian World",
-    "Reuters"
-   ],
-   "ilk": "2026-12-12T02:00+00:00",
-   "son": "2026-12-12T03:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "US Senate passes short-term measure to avoid government shutdown",
-     "link": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
-     "zaman": "2026-12-12T02:00+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Senate passes short-term spending bill to avert government shutdown – as it happened",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-     "zaman": "2026-12-12T02:59+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "US Senate passes bill to avert government shutdown, sending it to Trump",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
-     "zaman": "2026-12-12T03:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "No. 2 Michigan mashes No. 16 Maryland in Big Ten opener",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5507,44 +5507,6 @@
    ]
   },
   {
-   "baslik": "Senate passes short-term spending bill to avert government shutdown – US politics live",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Guardian World",
-    "Reuters"
-   ],
-   "ilk": "2026-12-11T10:55+00:00",
-   "son": "2026-12-12T01:58+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Senate races to pass funding bill ahead of government shutdown deadline – US politics live",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-     "zaman": "2026-12-11T10:55+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "US Senate poised to pass spending bill to avert government shutdown",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
-     "zaman": "2026-12-11T11:45+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Senate races to pass funding bill ahead of government shutdown deadline; farm bill passes House – US politics live",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-     "zaman": "2026-12-11T16:01+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Senate passes short-term spending bill to avert government shutdown – US politics live",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-     "zaman": "2026-12-12T01:58+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "China congratulates Israel’s new government",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5635,28 +5597,65 @@
    ]
   },
   {
-   "baslik": "Four Takeaways From All-Night Stock Market’s First Week",
-   "kaynak_sayisi": 2,
+   "baslik": "S-400 boşluğu nasıl dolacak?",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
+    "Habertürk"
    ],
-   "ilk": "2026-12-11T17:01+00:00",
-   "son": "2026-12-12T00:45+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-12T07:01+00:00",
+   "son": "2026-12-12T07:01+00:00",
+   "hikaye": [
+    "turkiye-abd-savunma"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Four Takeaways From All-Night Stock Market’s First Week",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUVhtbzF3ZTlWUjR0QkdZdWU5UkUtcEFLYXdVdDlYVHF5QWZSdGk1eE9SWHhGWDdaYS1jUllET3RkN3kxaDN1aVVuWGJKQ3RPX2pfZXRxQWxOVjBGSjBYdEswemlkWWJaTVd1Z0R3VXg1VWhoU3dVU0EyRlFfVHlZZjVVU2Rac280aW5XYV9rZ2ZyaV9zeTNRTFFtVU1XZEl0T0diWENLc1pSalgzTzREbU13?oc=5",
-     "zaman": "2026-12-11T17:01+00:00"
-    },
+     "kaynak": "Habertürk",
+     "baslik": "S-400 boşluğu nasıl dolacak?",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWFhXZ1duVmRYRTZBNDU5bHhGWmdRT0VIbjlZYkxxaG9OWjdfNUZ6X2FmUUdJZTVfQ0oyUVRlbWc0NENrcEY3dlNsenoxcTk1dFNzZ2pPR3dfVVNNSzBKLUtEOGxfRk9Qdm44ZkJBbVBYY2VYSnhpekhtX2RkWC1tdC0wQmpaeDhHSE9ZUlhGdWVZR05ZMnFVMFcwcw?oc=5",
+     "zaman": "2026-12-12T07:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "İnternetten alışveriş yapan herkesi ilgilendiriyor: Tek hamlede 4 bin lira ceza kesiliyor",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Sözcü Gazetesi"
+   ],
+   "ilk": "2026-12-12T07:01+00:00",
+   "son": "2026-12-12T07:01+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
+   "linkler": [
     {
-     "kaynak": "Bloomberg",
-     "baslik": "Four Takeaways From All-Night Stock Market’s First Week",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUVhtbzF3ZTlWUjR0QkdZdWU5UkUtcEFLYXdVdDlYVHF5QWZSdGk1eE9SWHhGWDdaYS1jUllET3RkN3kxaDN1aVVuWGJKQ3RPX2pfZXRxQWxOVjBGSjBYdEswemlkWWJaTVd1Z0R3VXg1VWhoU3dVU0EyRlFfVHlZZjVVU2Rac280aW5XYV9rZ2ZyaV9zeTNRTFFtVU1XZEl0T0diWENLc1pSalgzTzREbU13?oc=5",
-     "zaman": "2026-12-12T00:45+00:00"
+     "kaynak": "Sözcü Gazetesi",
+     "baslik": "İnternetten alışveriş yapan herkesi ilgilendiriyor: Tek hamlede 4 bin lira ceza kesiliyor",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWUxmR2E4NElyb3pJeFIyN1VVSjVNbjZyWTBmaklCLV9SRzE1N1otVndoenZuUDhMZms5VDI5aFI2bEFUWmdUWmZCUWVkNkw3THRKSUlPb25ucVRlMVpGeXZsRGtCSWVjazJwSHVTVGY1OVluN253aWJubUhrSXBLWE05MW5WTVFQNEk4VlR1TkMyLUVOM1JlbGFHejlZZ21BQTB5N0VXNVRnSVJ6TGtaZGp1VEZSZTJmWmVlQzVn?oc=5",
+     "zaman": "2026-12-12T07:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "The Ukraine war is among the deadliest in two centuries",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "The Economist"
+   ],
+   "ilk": "2026-12-12T07:01+00:00",
+   "son": "2026-12-12T07:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "The Economist",
+     "baslik": "The Ukraine war is among the deadliest in two centuries",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcUR4MWZVaFRvNVdwZmlxR3V2VFVYLW5scEdnV21RNm1LRUhIYTZXYV8xOUxIWXVJb2pNclRPaDBRTlBMSkppMXYzV25lS09WekljY3NZSTBuQlFOQlFpN3kwcFRIYlI0NlRkOUplNlZBSm9Yd0NqWDlYX1BobEg2QWl6UnlzRXBENU9ERHV0eEFFQTdXODgzalEwVFloYVd0Y0RHSl9VOHZWTjQ?oc=5",
+     "zaman": "2026-12-12T07:01+00:00"
     }
    ]
   },
@@ -6348,48 +6347,6 @@
      "kaynak": "Anadolu (EN)",
      "baslik": "Saudi-led coalition intercepts 2 Houthi drones targeting Riyadh, western Saudi Arabia",
      "link": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-2-houthi-drones-targeting-riyadh-western-saudi-arabia/4156445",
-     "zaman": "2026-12-12T04:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Al Jazeera"
-   ],
-   "ilk": "2026-12-12T04:30+00:00",
-   "son": "2026-12-12T04:30+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
-     "zaman": "2026-12-12T04:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Panasonic enjoys tailwind from Nvidia ties, battery capacity",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Nikkei Asia"
-   ],
-   "ilk": "2026-12-12T04:30+00:00",
-   "son": "2026-12-12T04:30+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Nikkei Asia",
-     "baslik": "Panasonic enjoys tailwind from Nvidia ties, battery capacity",
-     "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/panasonic-enjoys-tailwind-from-nvidia-ties-battery-capacity",
      "zaman": "2026-12-12T04:30+00:00"
     }
    ]
