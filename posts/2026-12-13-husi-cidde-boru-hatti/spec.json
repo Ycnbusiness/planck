@@ -1,0 +1,84 @@
+{
+ "date": "13 ARALIK 2026",
+ "tag": "Yemen · Suudi Arabistan · Türkiye",
+ "haber": {
+  "title": "Husilerden Cidde ve Riyad'a yeni saldırı iddiası",
+  "text": "Husiler 12 Aralık akşamı Cidde limanına, Riyad'daki finans merkezine, Doğu-Batı petrol boru hattının bir pompa istasyonuna ve başkenti besleyen bir gaz tesisine saldırdıklarını açıkladı. Suudi Arabistan ilk saatlerde iddiaları doğrulamadı; hasar bilgisi yok.",
+  "kaynak": "REUTERS · AP · AA · MIDDLE EAST EYE · TIMES OF ISRAEL"
+ },
+ "neden": {
+  "text": "İddia, Husilerin Suudi koalisyonunu Saada'daki bir cezaevini vurmakla suçlamasının ardından geldi. Hedef listesinde bu kez Doğu-Batı boru hattı da var. Bu hat, Suudi petrolünü Hürmüz'e uğramadan Kızıldeniz'deki Yanbu limanına taşıyor.",
+  "taraflar": [
+   [
+    "Husiler",
+    "Saada'daki saldırıya karşılık beş ayrı hedefi vurduklarını ve bir tesiste yangın çıktığını söylüyor; Saada'da onlarca kişinin öldüğünü açıkladılar."
+   ],
+   [
+    "Suudi Arabistan",
+    "Yeni iddialara ilk saatlerde yanıt vermedi; hasar ya da önleme açıklaması yapmadı."
+   ]
+  ]
+ },
+ "senaryolar": {
+  "baslik": "31 Aralık'a kadar Suudi havalimanlarında ne olur?",
+  "dallar": [
+   {
+    "ad": "Uçuşlar sürer",
+    "p": 48,
+    "kosul": "Saldırıların çoğu önlenir, iddialar doğrulanmaz.",
+    "olursa": "Havalimanları açık kalır; bazı havayollarının tek tek iptalleri sürebilir.",
+    "emsal": "25 Ekim'den bu yana Riyad'daki isabetler resmî durdurmaya yol açmadı.",
+    "iz": "Suudi sivil havacılık kurumunun duyuruları."
+   },
+   {
+    "ad": "Uçuşlar sürer, hasar doğrulanır",
+    "p": 16,
+    "kosul": "Suudi Arabistan boru hattında ya da limanda hasar doğrular.",
+    "olursa": "Gerilim enerji altyapısına kayar; petrol taşımacılığının sigorta maliyeti artar, havalimanları açık kalır.",
+    "emsal": "Eylül 2019'daki Abkayk saldırısı Suudi petrol üretiminin yaklaşık yarısını geçici olarak durdurdu; üretim iki hafta içinde toparlandı.",
+    "iz": "Aramco ve Suudi Enerji Bakanlığı açıklamaları."
+   },
+   {
+    "ad": "Resmî durdurma",
+    "p": 36,
+    "kosul": "Bir füze ya da İHA parçası havalimanı çevresine düşer ya da yoğun bir dalga gelir.",
+    "olursa": "Riyad, Cidde ya da Dammam'da saatler ya da günler süren resmî durdurma; havayolları seferlerini yeniden planlar.",
+    "emsal": "Riyad'da 8 Ekim'deki durdurma ve 10–25 Ekim'deki iki haftalık kapanış.",
+    "iz": "Havalimanı duyuruları ve uluslararası havayollarının iptal kararları."
+   }
+  ]
+ },
+ "uzman": {
+  "baslik": "Bu iddiaları iki uzman nasıl okur?",
+  "mercekler": [
+   {
+    "kim": "Askerî analist",
+    "bakar": "Hedeflerin seçimine ve Suudi hava savunmasının önleme oranına.",
+    "bekler": "Hürmüz'ü atlayan boru hattının hedef listesine girmesini tırmanma işareti sayar. Saldırıların çoğu önlenmiş olabilir, ama tek bir isabetin bile hesabı değiştireceğini düşünür.",
+    "izler": "Koalisyonun önleme açıklamaları ve hasar görüntülerinin bağımsız teyidi."
+   },
+   {
+    "kim": "Enerji ekonomisti",
+    "bakar": "Doğu-Batı boru hattına: Hürmüz'deki aksaklık sürerken Suudi petrolünün ana çıkış yolu olmasına.",
+    "bekler": "Hasar doğrulanmazsa fiyat etkisinin sınırlı kalmasını bekler. Doğrulanırsa etkinin halka akaryakıt fiyatları üzerinden birkaç hafta içinde ulaşacağını düşünür.",
+    "izler": "Pazartesi petrol piyasasının açılışı ve Yanbu limanındaki yükleme verileri."
+   }
+  ],
+  "ayrisma": "Askerî analist hedef listesini, enerji ekonomisti petrol akışını okur. Sonucu Suudi tarafının hasar açıklaması belirler: sessizlik sürerse ikisi de sınırlı etki bekler."
+ },
+ "olasilik": {
+  "q": "Riyad, Cidde ya da Dammam'da ticari uçuşlar 31 Aralık'a kadar resmî duyuruyla durdurulur mu?",
+  "motor": 31,
+  "ayar": 5,
+  "ayar_neden": "Husiler aynı gecede Cidde'yi, Riyad'ı ve enerji tesislerini hedef aldığını söylüyor; saldırıların sıklığı artıyor. Suudi tarafı iddiaları doğrulamadığı için ayarı küçük tuttuk.",
+  "p": 36,
+  "frekans": "Eylül ortasından bu yana Riyad'da iki kez resmî uçuş durdurması oldu. 25 Ekim'den bu yana ise isabetlere rağmen hiç olmadı."
+ },
+ "karne": {
+  "konu": "Bu soruyu 6 Aralık'ta açtık. 9 Aralık'taki kule isabetinden sonra yeniden hesaplayıp %31'e indirmiştik. Henüz kapanmadı.",
+  "genel": "17 soru kapandı. Az örnek: 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "Peki Biz? THY 31 Aralık'a kadar Suudi Arabistan seferlerini güvenlik gerekçesiyle iptal eder mi? %24 · 100'de 24 (önce %20).",
+  "eylem": "Aralık'ta Riyad, Cidde ya da Dammam'a uçacaklar bileti değişiklik ve iade koşullarına bakarak alabilir, uçuştan önceki gün havayolunun duyurusunu kontrol edebilir."
+ },
+ "question": "Körfez'deki gerilim sizin seyahat planınızı etkiler mi?"
+}

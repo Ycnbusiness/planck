@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "sorular": [
   {
    "id": "risk-catisma",
@@ -3783,7 +3783,7 @@
    ],
    "on_otopsi": "Yanılırsak en olası sebep: bir İHA ya da füze parçasının havalimanı çevresine düşmesiyle kısa süreli resmî durdurma.",
    "motor": 31.0,
-   "p": 31,
+   "p": 36,
    "ilk_p": 23,
    "durum": "acik",
    "sonuc": null,
@@ -3818,6 +3818,12 @@
      "p": 31,
      "motor": 31.0,
      "neden": "09.12: Riyad kule isabeti (13 yaralı), resmî durdurma yok. Motor yeniden hesabı %31 (Eylül ortasından beri 2 durdurma → %41; son 45 günde 0 → %22; ortalama). Üç geçiş: dış 31, iç 24, karşı 32 → medyan 31. Önceki 43, aynı eğilimin art arda LR'leriyle birikmişti."
+    },
+    {
+     "t": "2026-12-13",
+     "p": 36,
+     "motor": 31.0,
+     "neden": "13.12 sabah: Husiler 12 Aralık akşamı Cidde limanı, Riyad finans merkezi, Doğu-Batı boru hattı pompa istasyonu ve bir Gasco gaz tesisine saldırı iddia etti (Reuters, AA, MEE, ToI, AP/France24); Suudi tarafından henüz doğrulama/yorum yok. Tetik: Suudi koalisyonunun Saada'daki Husi cezaevine saldırısı (Husi kaynaklı 41–55 ölü). LR 1,25 (zayıf: iddia, resmî doğrulama yok). Motor 31, Claude +5."
     }
    ],
    "bagli": [
@@ -3850,7 +3856,7 @@
    ],
    "on_otopsi": "Yanılırsak en olası sebep: Riyad'a yönelik yeni bir dalgada uluslararası havayollarının toplu askıya alma kararı.",
    "motor": 20.0,
-   "p": 20,
+   "p": 24,
    "ilk_p": 17,
    "durum": "acik",
    "sonuc": null,
@@ -3879,6 +3885,12 @@
      "p": 20,
      "motor": 20.0,
      "neden": "09.12: ana soruyla tutarlı (43→31); THY Kasım'da dönüş duyurdu, o günden beri güvenlik iptali bulunamadı. Motor 20, ayar 0."
+    },
+    {
+     "t": "2026-12-13",
+     "p": 24,
+     "motor": 20.0,
+     "neden": "13.12 sabah: ana soruyla tutarlı (31→36); Husilerin Cidde ve Riyad hedefli yeni saldırı iddiası. THY güvenlik iptali bulunamadı. LR 1,25. Motor 20, Claude +4."
     }
    ],
    "bagli": [
@@ -4091,9 +4103,13 @@
    "motor": 25.0,
    "p": 4,
    "ilk_p": 22,
-   "durum": "acik",
-   "sonuc": null,
-   "kapanis": null,
+   "durum": "kapandi",
+   "sonuc": 0,
+   "kapanis": {
+    "t": "2026-12-13",
+    "kaynak": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown",
+    "not": "12.12: Trump geçici bütçe tasarısını imzaladı (AP, Bloomberg, Al Jazeera, AA); 18 Aralık'a kadar bütçe yetkisi sona eren kurum yok. Tarihinden önce kesinleşti. Sabah taraması 13.12."
+   },
    "gecmis": [
     {
      "t": "2026-12-08",

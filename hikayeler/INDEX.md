@@ -5,10 +5,10 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 | Hikâye | Alan | Sorular | Gönderiler | Son güncelleme |
 |---|---|---|---|---|
 | [ABD–Çin teknoloji ve ticaret rekabeti (çip, nadir toprak, Tayvan)](abd-cin-teknoloji/HIKAYE.md) | jeopolitik | 7 açık / 7 | 3 | 2026-12-12 |
-| [ABD ekonomisi ve Fed](abd-ekonomi-fed/HIKAYE.md) | şirketler/piyasa | 3 açık / 6 | 5 | 2026-12-11 |
+| [ABD ekonomisi ve Fed](abd-ekonomi-fed/HIKAYE.md) | şirketler/piyasa | 3 açık / 6 | 5 | 2026-12-12 |
 | [ABD–İran savaşı, Körfez ve Hürmüz](abd-iran-savasi/HIKAYE.md) | jeopolitik | 7 açık / 7 | 10 | 2026-12-11 |
-| [ABD'de demokratik kurumlar ve basın özgürlüğü](abd-kurumlar/HIKAYE.md) | göç ve toplum | 3 açık / 3 | 1 | 2026-12-12 |
-| [ABD tarifeleri ve küresel ticaret](abd-tarifeler/HIKAYE.md) | Ekonomi | 1 açık / 1 | 1 | 2026-11-25 |
+| [ABD'de demokratik kurumlar ve basın özgürlüğü](abd-kurumlar/HIKAYE.md) | göç ve toplum | 2 açık / 3 | 2 | 2026-12-13 |
+| [ABD tarifeleri ve küresel ticaret](abd-tarifeler/HIKAYE.md) | Ekonomi | 1 açık / 1 | 2 | 2026-12-13 |
 | [Afganistan–Pakistan sınır çatışması](afganistan-pakistan/HIKAYE.md) | catisma | 0 açık / 0 | 0 | 2026-12-09 |
 | [Asya piyasalarında satış ve müdahaleler](asya-piyasalar/HIKAYE.md) | şirketler/piyasa | 0 açık / 0 | 1 | 2026-11-26 |
 | [Belçika: hükümet ve bütçe krizi](belcika-siyaset/HIKAYE.md) | Avrupa siyaseti | 0 açık / 0 | 1 | 2026-12-12 |
@@ -36,5 +36,5 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 | [Türkiye–İran gaz sözleşmesi](turkiye-iran-gaz/HIKAYE.md) | enerji | 2 açık / 2 | 1 | 2026-11-28 |
 | [Türkiye iç siyaseti](turkiye-siyaset/HIKAYE.md) | kurumlar | 0 açık / 0 | 0 | 2026-12-09 |
 | [Uzay: Starship ve ay programı](uzay-starship/HIKAYE.md) | uzay | 2 açık / 2 | 0 | 2026-11-23 |
-| [Husi–Suudi cephesi](yemen-husi-suudi/HIKAYE.md) | catisma | 2 açık / 2 | 3 | 2026-12-09 |
+| [Husi–Suudi cephesi](yemen-husi-suudi/HIKAYE.md) | catisma | 2 açık / 2 | 5 | 2026-12-13 |
 | [Yapay zekâ ekonomisi: yatırım dalgası, piyasa, istihdam](yz-ekonomisi/HIKAYE.md) | teknoloji | 5 açık / 5 | 4 | 2026-12-11 |

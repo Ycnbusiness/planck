@@ -17,6 +17,7 @@ ABD Ticaret Temsilciliği (USTR), Section 301 aşırı kapasite soruşturmasınd
 | Tarih | Kim | Ne (kendi cümlemizle) | Yön | Bedel | Ağırlık | Kaynak |
 |---|---|---|---|---|---|---|
 | 2026-11-25 | USTR | Section 301 aşırı kapasite soruşturmasında 14 ekonomiye önerilen ek tarife oranlarını açıkladı (Çin ≤%20, AB %15, Vietnam ≤%35, Hindistan ≤%25); yorumlar 5 Ocak, duruşmalar 25 Ocak 2027; yürürlük tarihi yok; Meksika ve Norveç için karar yok; Türkiye listede yok | tarife yönünde | bedelli (resmî bildirim, takvim bağlayıcı) | orta | Baker McKenzie, MLex, Trend&Ticker |
+| 2026-12-12 | Kanada / Hindistan | Kanada Başbakanı Carney, Hindistan ile ticaretin %95'inden fazlasında gümrük vergisini düşüren ya da kaldıran anlaşma müzakerelerinin tamamlandığını açıkladı | ABD dışı ticaret ağları ↑ | bedelli (müzakere sonucu) | orta | AP, Reuters, AA, DW, CBS |
 
 ## Denge
 Hafif tarife yönünde: resmî bildirim ve takvim bedelli sinyal, ama yürürlük tarihinin olmaması ve yorum süreci önerinin pazarlık aracı olarak tutulabileceğini gösteriyor.

@@ -22,6 +22,8 @@ _Doldurulacak._
 | 2026-12-06 akşam | Husiler | Riyad'da Faysaliye Kulesi vuruldu, Husiler üstlendi; yaralı yok, resmî uçuş durdurma yok | tırmanma | bedelli (fiilî saldırı) | orta | AP/NPR, The National, Reuters, AA |
 | 2026-12-07/08 | Husiler / havayolları | Riyad'a balistik füze, koalisyon düşürdü; IndiGo iptali 31 Aralık'a uzattı | tırmanma | bedelli | zayıf | AFP, Gulf News |
 | 2026-12-09 | Husiler (Suudi atfı) | Riyad merkezinde kule vuruldu, 13 yaralı; resmî uçuş durdurması bulunamadı | tırmanma | bedelli | orta | Reuters, Al Jazeera |
+| 2026-12-11/12 | Suudi koalisyonu / Husiler | Koalisyon Riyad'a yönelen füze ve İHA'ları düşürdüğünü açıkladı; Saada'daki Husi cezaevine Suudi saldırısı (Husi kaynaklı 41–55 ölü); Aden'de sahil güvenlik karargâhına Husi saldırısı, 4 ölü | tırmanma | bedelli (fiilî saldırı) | orta | MEE, ToI, France 24, AA, Al Jazeera |
+| 2026-12-12 akşam | Husiler | Cidde limanı, Riyad finans merkezi, Doğu-Batı boru hattı pompa istasyonu ve Riyad'ı besleyen Gasco gaz tesisine beş saldırı iddiası (Saba); Suudi yorum yok, hasar doğrulanmadı | tırmanma (hedef enerji altyapısına kaydı) | bedelli ama teyitsiz | orta | Reuters, AA, MEE, ToI, AP/France 24 |
 
 ## Denge
 (09.12, ayrı Güç Okuma) Durdurmama ağır basıyor: karar veren açık kalmaktan kazanıyor. Bunu bozabilecek olan, Husilerin kulelerden havalimanına dönmesi.
