@@ -336,10 +336,100 @@
    ],
    "yonlendirme": "kirmizi-cizgi",
    "hikaye": "turkiye-siyaset"
+  },
+  {
+   "id": "iran-hurmuz-bes-tanker",
+   "class": "YEŞİL",
+   "aksam": true,
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-11-18-hurmuz-acilis": [
+     12,
+     11
+    ]
+   },
+   "lr": "0,9",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.1,
+   "K": 3,
+   "onem": 0.32,
+   "turkiye_bagi": 2,
+   "onem_eski": "|Δ 1| × TR 2 × etki 3 = 6",
+   "event": "IRGC Deniz Kuvvetleri iki açıklamada 13 Aralık'ta Hürmüz'de beş tankerin mayına çarpıp yandığını, gemilerin izinsiz rotada olduğunu açıkladı. Gemi adı/bayrak/kayıp yok; Reuters ve Al Arabiya bağımsız doğrulayamadı.",
+   "rationale": "İddia, olgu değil; IRGC 14.11, 02.12, 04.12'de de benzer iddialar yaptı, uluslararası denizcilik kurumları doğrulamadı. Günlük sayı en yüksek. Zayıf LR 0,9. S×K <0,4 ama haber kapısı 5 → Dosya maddesi (v2.2 §4). Hafta sonu piyasa kapalı; brent soruları oynatılmadı, pazartesi açılış izlenecek. ≥12 eşiği yok (eski ölçekte 6).",
+   "sources": [
+    "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/",
+    "https://english.alarabiya.net/News/middle-east/2026/12/13/iran-says-three-tankers-struck-mines-caught-fire-in-strait-of-hormuz",
+    "https://www.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-says-2-more-oil-tankers-struck-mines-in-strait-of-hormuz/4157551",
+    "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"
+   ],
+   "hikaye": "abd-iran-savasi",
+   "yonlendirme": "Dosya"
+  },
+  {
+   "id": "sarmat-muharebe-gorevi",
+   "class": "YEŞİL",
+   "aksam": true,
+   "risk": "",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "onem_eski": "Küresel önem: |Δ 0| × etki 2 = 0 (v2.2 haber kapısı 4 ile Dosya)",
+   "event": "Putin 13 Aralık'ta Sarmat kıtalararası balistik füze sisteminin muharebe görevine alındığını açıkladı.",
+   "rationale": "Beklenen ama yıllarca ertelenen eşik (konuşlanma yıl sonuna planlanmıştı). Sicilde dokunduğu soru yok; ölçülebilir yakın tarihli sonuç olmadığı için soru açılmadı. Dosya, Neden Önemli; pq/pp yok.",
+   "sources": [
+    "https://aa.com.tr/en/world/putin-says-russia-has-placed-new-sarmat-missile-system-on-combat-duty/4157289",
+    "https://tass.com/politics/2234221",
+    "Bloomberg, Kyiv Independent (akış kümesi)"
+   ],
+   "hikaye": "rusya-ukrayna",
+   "yonlendirme": "Dosya"
+  },
+  {
+   "id": "fransa-yesiller-melenchon",
+   "class": "YEŞİL",
+   "aksam": true,
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "onem": 0,
+   "event": "Fransız Yeşiller, 2027 cumhurbaşkanlığı seçiminde Mélenchon'u desteklemeye oy verdi.",
+   "rationale": "Aralık başında açıklanan anlaşmanın onayı; beklenen adım. Zayıf Sinyal.",
+   "sources": [
+    "France 24 / akış kümesi 13.12",
+    "https://brusselssignal.eu/2026/12/french-greens-drop-presidential-bid-to-back-melenchon-in-historic-pact-with-lfi/"
+   ],
+   "yonlendirme": "zayif-sinyal",
+   "hikaye": "fransa-siyaset"
   }
  ],
  "ogle_taramasi": {
   "pencere": "13.12 04:00 → 12:30 TSİ",
   "not": "Sabah taramasından sonra ana akış ya da Dosya eşiğini geçen olay yok. Husi iddiasına Suudi resmî teyit/yalanlama gelmedi (12:20 TSİ); kuyruk değişmedi. Kaynaklar: data/akis/son.json (09:01 UTC), Grokbot PLANCK-AKIS 07:41, WebSearch. Ses ve İz 07.12'de kapandığı için aday listesine ekleme yapılmadı."
+ },
+ "aksam_taramasi": {
+  "pencere": "13.12 08:05 → 20:30 TSİ",
+  "not": "Yeni iki Dosya maddesi (Hürmüz mayın iddiası, Sarmat). Önemi ≥12 yeni olay yok; Olay ve Cevap üretilmedi. Husi iddiasına Suudi resmî teyit/yalanlama bulunamadı. Tek kaynaklı kümeler (ABD–Çin YZ diyaloğu çıkmazı, Vietnam gümrük, İran'ın 12. ABD İHA'sı iddiası) kullanılmadı. Dosya 3→5 madde; Hürmüz ve Sarmat maddeleri editörden geçmedi."
  }
 }

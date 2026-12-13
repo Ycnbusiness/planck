@@ -56,6 +56,7 @@ ABD ile İran arasındaki savaş Nisan 2026 ateşkesine rağmen düşük yoğunl
 | 2026-12-10 | ABD Temsilciler Meclisi | İran savaşını sona erdirmeyi amaçlayan dördüncü savaş yetkileri kararını kabul etti; Senato ve veto aşaması belirsiz | savaşı sınırlama | düşük (veto beklenir) | düşük | Guardian, CBS |
 | 11.12 | İran hükümeti | enerji kıtlığı nedeniyle cumartesi yine resmî tatil | ekonomik baskı artıyor | bedelli | zayıf | AA, Times of Israel, AFP |
 | 2026-12-10 | ABD Temsilciler Meclisi | 4. savaş yetkileri kararı kabul | Kongre baskısı | Senato ve veto engeli | orta | Euronext, NewsBytes |
+| 13.12.2026 | IRGC Deniz Kuvvetleri | Hürmüz'de bir günde beş tankerin mayına çarpıp yandığını açıkladı; teyit yok | tırmanma | bedelsiz (iddia) | zayıf | Reuters/gCaptain, Al Arabiya, AA |
 
 ## Denge
 Olumsuz sinyaller ağır basıyor: iki taraf da sahada bedelli adımlar atıyor (saldırılar), olumlu sinyaller yalnız sözlü (10 Kasım 'savaş bitti' beyanı). Ateşkes sorusu 18→10'a indi (03.12); iki taraf da sahada bedelli adımlar atıyor, arabuluculukta yeni tarih yok. Bu yön, arabulucudan tarih gelene kadar değişmez görünüyor.
