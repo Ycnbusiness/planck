@@ -136,6 +136,210 @@
    ],
    "hikaye": "",
    "yonlendirme": "Zayıf Sinyal"
+  },
+  {
+   "id": "putin-g20-sanal",
+   "class": "YEŞİL",
+   "ogle": true,
+   "delta": 0,
+   "sorular": {},
+   "S": 0,
+   "onem": 0,
+   "event": "Trump, Putin'in 14–15 Aralık Miami G20 zirvesine video bağlantısıyla katılacağını söyledi (13.12 sabah). Kremlin 4 Aralık'ta Putin'in zirveye gitmeyeceğini açıklamıştı; Şi Cinping pazar sabahı Pekin'den yola çıktı.",
+   "rationale": "Haber kapısı 3 (ölçek 2 · yenilik 0: Putin 2020, 2021 ve 2023'te G20'ye uzaktan katıldı · açık uç 1). pk-2026-12-06-dortlu-muzakere'yi oynatmaz (LR<1,2; Avrupa katılımı ve müzakere turu yok). Zayıf Sinyal. G20 sonuçları (ortak bildiri, Trump–Şi) yarınki taramada.",
+   "sources": [
+    "https://www.aljazeera.com (akış kümesi 'Trump says Putin will join G20 summit via video call', 13.12 08:15 UTC)",
+    "https://www.aa.com.tr (akış kümesi, 06:01 UTC)",
+    "Bloomberg (Grokbot TEYİTLİ, x.com/business/status/2131949741244096625)",
+    "Kyiv Independent, Times of Israel (akış)"
+   ],
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "yonlendirme": "zayif-sinyal",
+   "hikaye": "rusya-ukrayna"
+  },
+  {
+   "id": "bessent-iran-cin-petrol",
+   "class": "YEŞİL",
+   "ogle": true,
+   "delta": 0,
+   "sorular": {},
+   "S": 0,
+   "onem": 0,
+   "event": "ABD Hazine Bakanı Bessent, deniz ablukasının İran'ın Çin'e petrol ihracatını fiilen kestiğini söyledi (12–13.12 gecesi); İran aynı gün hava savunmasını yenilediğini açıkladı.",
+   "rationale": "Bakan beyanı, ölçülmüş veri değil; CIA direktörünün 06.12 değerlendirmesiyle aynı tema (aynı olgu yeni kanıt değil). on-catisma-abd-iran-anlasma ve pk-2026-11-18-brent-90-yilsonu oynatılmadı. Haber kapısı 3. Zayıf Sinyal; doğrulama IEA Ocak raporu / tanker takip verisi.",
+   "sources": [
+    "Al Jazeera (x.com/AJEnglish/status/2131913255585284415)",
+    "CNBC akış kümesi 'U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue'"
+   ],
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "yonlendirme": "zayif-sinyal",
+   "hikaye": "abd-iran-savasi"
+  },
+  {
+   "id": "vance-kuresellik-ceo",
+   "class": "YEŞİL",
+   "ogle": true,
+   "delta": 0,
+   "sorular": {},
+   "S": 0,
+   "onem": 0,
+   "event": "ABD Başkan Yardımcısı Vance G20 öncesi CEO'lara 'küreselcilik çağının bittiğini' söyledi, ücret artışı ve çalışan çocukları için Trump hesaplarına katkı istedi.",
+   "rationale": "Söylem; yeni politika ya da karar yok. Haber kapısı 2. Zayıf Sinyal.",
+   "sources": [
+    "Reuters (x.com/Reuters/status/2131917060603064330)",
+    "WSJ; Al Jazeera ve Times of Israel akış kümesi"
+   ],
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "yonlendirme": "zayif-sinyal"
+  },
+  {
+   "id": "kingdom-riyad-bank",
+   "class": "YEŞİL",
+   "ogle": true,
+   "delta": 0,
+   "sorular": {},
+   "S": 0,
+   "onem": 0,
+   "event": "Kingdom Holding, Riyad Bank'ın %17'sini yaklaşık 3,8 milyar dolara almayı planladığını açıkladı.",
+   "rationale": "Bölgesel kurumsal işlem; haber kapısı 2. Zayıf Sinyal.",
+   "sources": [
+    "Reuters ve Bloomberg (akış kümesi 13.12 07:15 UTC)"
+   ],
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "yonlendirme": "zayif-sinyal"
+  },
+  {
+   "id": "lilly-foundayo-t2d",
+   "class": "YEŞİL",
+   "ogle": true,
+   "delta": 0,
+   "sorular": {},
+   "S": 0,
+   "onem": 0,
+   "event": "FDA, Eli Lilly'nin obezite hapı Foundayo'nun tip 2 diyabette kullanımını onayladı.",
+   "rationale": "Beklenen endikasyon genişlemesi; sicilde ilgili soru yok. Haber kapısı 3 (ölçek 2 · yenilik 0 · açık uç 1). Zayıf Sinyal; GLP-1 fiyat/erişim teması haftalık değerlendirmede.",
+   "sources": [
+    "CNBC (akış kümesi 13.12 06:31 UTC, iki CNBC akışı — tek yayıncı; ikinci bağımsız kaynak bu turda bulunmadı)"
+   ],
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "yonlendirme": "zayif-sinyal",
+   "not": "Tek yayıncı; olgu olarak kullanılmadan önce ikinci kaynak gerekir."
+  },
+  {
+   "id": "kuzey-kore-japonya-uyari",
+   "class": "YEŞİL",
+   "ogle": true,
+   "delta": 0,
+   "sorular": {},
+   "S": 0,
+   "onem": 0,
+   "event": "Kuzey Kore, Japonya'nın füze konuşlandırmalarının stratejik silahlarının hedefi olacağını açıkladı.",
+   "rationale": "Söylem; Kuzey Kore'nin bilinen tepkisi. Haber kapısı 2. Zayıf Sinyal.",
+   "sources": [
+    "Reuters (x.com/Reuters/status/2131898170783219976)",
+    "FirstSquawk aktarımı"
+   ],
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "yonlendirme": "zayif-sinyal"
+  },
+  {
+   "id": "ssa-issizlik-baglanti",
+   "class": "İZLEME",
+   "ogle": true,
+   "delta": 0,
+   "sorular": {},
+   "S": 0,
+   "onem": 0,
+   "event": "CNN'e göre ABD Sosyal Güvenlik İdaresi, eyalet işsizlik sistemlerine yönelik siber saldırılar nedeniyle bu sistemlerle bilgisayar bağlantılarını kesti (13.12 04:29 UTC).",
+   "rationale": "Tek kaynak (CNN; Kalshi aynı habere dayanıyor). Arka plan (en az 17 eyalette işsizlik portalı saldırısı, 10–11.12) önceki taramalarda. data/izleme.json'a girdi.",
+   "sources": [
+    "CNN (x.com/FirstSquawk/status/2131969744790323205 aktarımı)"
+   ],
+   "yonlendirme": "izleme",
+   "hikaye": "siber-saldirilar"
+  },
+  {
+   "id": "trump-zelenskiy-moskova",
+   "class": "İZLEME",
+   "ogle": true,
+   "delta": 0,
+   "sorular": {},
+   "S": 0,
+   "onem": 0,
+   "event": "FT'ye göre Trump 50 dakikalık gergin bir görüşmede Zelenskiy'den Moskova'da Putin'le doğrudan görüşmesini istedi.",
+   "rationale": "Tek kaynak (FT; Fox aktarımı ayrı olgu). Kişi görüşmesi değil, müzakere süreci olarak izlenir; doğrulanırsa pk-2026-12-06-dortlu-muzakere ve pb-2026-11-15-ukrayna-gorusme-turkiye bakılır.",
+   "sources": [
+    "FT (x.com/FirstSquawk/status/2131957449607569449 aktarımı)"
+   ],
+   "yonlendirme": "izleme",
+   "hikaye": "rusya-ukrayna"
+  },
+  {
+   "id": "sozcu-kayyum-arsiv",
+   "class": "KIRMIZI ÇİZGİ",
+   "ogle": true,
+   "delta": 0,
+   "sorular": {},
+   "S": 0,
+   "onem": 0,
+   "event": "Medyascope'a göre Sözcü'ye atanan kayyum yönetimi gazetenin 19 yıllık dijital arşivini sildi (iddia; Diken önceki günlerde manşet ve köşe yazılarına müdahaleyi yazdı).",
+   "rationale": "Kırmızı çizgi — olasılık yok (Anayasa §9(1): süren soruşturma ve kayyum süreci). Tek kaynak; olgu olarak kullanılmaz.",
+   "sources": [
+    "https://x.com/medyascope/status/2131909468422390059",
+    "https://www.diken.com.tr/kayyimdan-sozcunun-manset-ve-kose-yazilarina-sansur/"
+   ],
+   "yonlendirme": "kirmizi-cizgi",
+   "hikaye": "turkiye-siyaset"
+  },
+  {
+   "id": "belediye-baskani-iade",
+   "class": "KIRMIZI ÇİZGİ",
+   "ogle": true,
+   "delta": 0,
+   "sorular": {},
+   "S": 0,
+   "onem": 0,
+   "event": "İçişleri Bakanı Çiftçi, görevine iade edilen belediye başkanlarıyla ilgili 'yeni iadeler olabilir' dedi.",
+   "rationale": "Kırmızı çizgi — olasılık yok (Anayasa §9(3): seçilmiş kamu görevlisinin görevi; §9(1) süren soruşturmalar).",
+   "sources": [
+    "Cumhuriyet ve Hürriyet (akış kümesi 13.12 02:15 UTC)"
+   ],
+   "yonlendirme": "kirmizi-cizgi",
+   "hikaye": "turkiye-siyaset"
   }
- ]
+ ],
+ "ogle_taramasi": {
+  "pencere": "13.12 04:00 → 12:30 TSİ",
+  "not": "Sabah taramasından sonra ana akış ya da Dosya eşiğini geçen olay yok. Husi iddiasına Suudi resmî teyit/yalanlama gelmedi (12:20 TSİ); kuyruk değişmedi. Kaynaklar: data/akis/son.json (09:01 UTC), Grokbot PLANCK-AKIS 07:41, WebSearch. Ses ve İz 07.12'de kapandığı için aday listesine ekleme yapılmadı."
+ }
 }
