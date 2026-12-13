@@ -42,6 +42,7 @@ Kasım'da iki hat birlikte ilerledi: masada ABD arabuluculuğunda Abu Dabi gör�
 | 2026-12-11 | ABD, Rusya, Ukrayna | Trump–Putin görüşmesi: Yılbaşı ve Ortodoks Noeli için iki tatil ateşkesi ve esir takası; Zelenski destekledi | müzakere lehine | orta (süreli ateşkes, ihlal bedeli) | orta (LR 1,25–1,4) | Reuters, AP, Bloomberg, WaPo, Euronews |
 | 2026-12-11 | Trump–Putin | Yılbaşı ve Ortodoks Noeli için iki ateşkes + esir takası | gerilim azalması (geçici) | müzakere turu ihtimali | orta | Axios, ABC, NBC |
 | 13.12.2026 | Putin | Sarmat kıtalararası füzesinin muharebe görevine alındığını açıkladı | caydırma sinyali | bedelli (konuşlanma) | orta | AA, TASS, Bloomberg, Kyiv Independent |
+| 2026-12-12 | Putin | Sarmat KBF muharebe görevine alındı | nükleer caydırıcılık mesajı | müzakere havası | düşük | AA, Moscow Times |
 
 ## Denge
 Olumsuz ağır basıyor. Bedelli sinyallerin tamamı (büyük saldırılar, altyapı hedefleri, savaşın Baltık ve Akdeniz'e taşması) tırmanma yönünde; olumlu sinyaller (Abu Dabi, Şenzhen) düşük bedelli ve sonuçsuz. Esir takası tek somut adım.
