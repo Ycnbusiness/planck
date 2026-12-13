@@ -1,19 +1,13 @@
 {
- "guncelleme": "2026-12-13T02:45+00:00",
+ "guncelleme": "2026-12-13T03:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2301,
+ "kume_sayisi": 2306,
  "hatali_akislar": {
-  "Times of Israel": "HTTP Error 503: Service Unavailable",
-  "Middle East Eye": "HTTP Error 503: Service Unavailable",
-  "Google News: Reuters": "HTTP Error 503: Service Unavailable",
-  "Google News: AP": "HTTP Error 503: Service Unavailable",
-  "Google News: Bloomberg": "HTTP Error 503: Service Unavailable",
-  "Google News TR": "HTTP Error 503: Service Unavailable",
-  "Google News World": "HTTP Error 503: Service Unavailable",
-  "Google News Business": "HTTP Error 503: Service Unavailable",
+  "Google News TR": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 219,
+ "iki_kaynakli": 216,
  "kumeler": [
   {
    "baslik": "Catalan separatist leader Puigdemont returns from nine-year exile",
@@ -737,6 +731,42 @@
    ]
   },
   {
+   "baslik": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "France 24",
+    "The Times of Israel",
+    "© Baraa Anwer, AP"
+   ],
+   "ilk": "2026-12-12T22:15+00:00",
+   "son": "2026-12-13T03:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi",
+    "petrol-akaryakit"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "© Baraa Anwer, AP",
+     "baslik": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+     "link": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
+     "zaman": "2026-12-12T22:15+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Houthis claim strikes on key Saudi oil sites after deadly bombing of Yemen prison",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnFqMEJOY0tpeXNYTmdFalJXdWJUcG0xWXNqNHZMd2hRUWI2Ri0wUmNoTnJqaGtFa1RpOFV2X0o5VWNhUVdTcUhGVkJMcm1lYWJJZi1uWFB0X19yMV9JNy1lQWF3ZDFqVnhjZlV6QTV5eC1yRWRyWHBESFh0dU53MUxnNEhoWmhSWlNteVhRSGdpWVJsWFhnMXRWNTlfQ29jVmxTaC1JT0FoUzg5RHo5MW5n0gG3AUFVX3lxTFBKeThkdHBuV3BFaGZsY1RZOFdXTWk5ZzNoMEZjSXJsSnFacWg2TEtXUHFKYUFPVzByNVNMWndvenlFaGlkc09Zb19GcFpydUtYWUhqdWRFVHhyUWw1NWNiUF9VNHV6cmxFeGhndUNVQUE1VEVPdHltbnEwOWx0LXFTemRyeFMwRk5ST0tfWmtNaXZTd0dxRTFpeXNTVVhmZndoYmxQYzNBZFlLSi14aHc1WldOeXJVQQ?oc=5",
+     "zaman": "2026-12-12T22:30+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzdlakhfMDlIcC03Rml6NnhzYVkwaHZDNkYtbGtTSDFpU2hrcjRWaUZLLTJWZHoxZW1oa2pMXzVjMnJYU1JrdWowcnc0R3JxN1FRR2dWd29VVFo3NElVSmJic2JUQUl2MF9ldWxLRE9iV3Q3ZGQ0ZWVicVRteEZOaFRPWjZzS2l5b3FsMXlPWkdhT0NFWTB4NW5OS1A2eUYwQW5oVXlfakxRaG15S1E?oc=5",
+     "zaman": "2026-12-13T03:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "MASTERCHEF 3. ELEME ADAYI KİM OLDU? (11 Aralık 2026 Cuma Son Bölüm) | Dün akşam MasterChef potaya kim gitti, 3. dokunulmazlık oyununu kim, hangi takım kazandı? İşte MasterChef haftanın eleme adayları!",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -845,41 +875,6 @@
      "baslik": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
      "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
      "zaman": "2026-12-12T23:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-12T20:01+00:00",
-   "son": "2026-12-12T20:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine, finalized prisoner exchange",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWUhWV1VmOGtPRzlRY3QwbE1wcDlsQlJhQm9yVmZEV0NXM3JONkJ1dlo4ZnBJaDFROGFEaHcyT0NfUG5JYmZrNzVlRHJFTEgwS2FhdnJvakgxN2h4X1V4VDd4ZXpLTXduRzRsRDNCWDVMTmMxdWtURjZWT0JKbW5HNXN3bjR6d0RfVGhkTUt4VVJkZTV3di13dVBmbUtyZ1dVcVE0bWh0VGJuVjZ3STQ3M2JhanFtZUI5NHJz0gHAAUFVX3lxTE5BNXUzSUdBcW1meDdNVF85ZkJOU2tUNmttM0NzdDFlVzhRVEFsYUhhRXZtcFpNdFJrNC1hcldvZVlVSzZMa1gwdGQxNlE1b0NrNFlnRmNpSnMwSFNwcTZNbzdpNVVacWItRzYtVzQzOGVxbkF3UVRheEkwRGFuYTlnRHFUcVo3cXkwX0ZKNHJaOXNreWNIcWUxdUU0ZDlNMEdhTjlZUGtKSHg4d0kxNHZuMmJDVUxDLXJkTjh1WllkbQ?oc=5",
-     "zaman": "2026-12-12T20:01+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
-     "link": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
-     "zaman": "2026-12-12T20:30+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
-     "link": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
-     "zaman": "2026-12-12T20:45+00:00"
     }
    ]
   },
@@ -1048,6 +1043,93 @@
      "baslik": "Several dead, over 1,300 hurt by Serbian explosives factory blast",
      "link": "https://www.dw.com/en/several-dead-over-1-300-hurt-by-serbian-explosives-factory-blast/a-80206839?maca=en-rss-en-all-1573-rdf",
      "zaman": "2026-12-12T12:41+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Two dead, including gunman, in shooting at Milwaukee Islamic centre",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "AP News",
+    "Al Jazeera",
+    "Euronews",
+    "© Bryan Olin Dozier, Anadolu via AFP"
+   ],
+   "ilk": "2026-12-11T21:15+00:00",
+   "son": "2026-12-11T23:30+00:00",
+   "hikaye": [],
+   "puan": 8,
+   "linkler": [
+    {
+     "kaynak": "© Bryan Olin Dozier, Anadolu via AFP",
+     "baslik": "Two people, including suspected shooter, reported dead at Milwaukee Islamic Center",
+     "link": "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office",
+     "zaman": "2026-12-11T21:15+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "2 dead, including suspected shooter, after shooting at Milwaukee mosque, AP source says",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHFOeGJieHJ0VTIyTGlFQWNlWTJqMUxkRThSUDBsRzlhUzdSa25vMUlzT1hlMWFLcWpxR29LMjhSSXdhQjhkVEI1VHdhUVhZc3BOTi1sWW9nS04yYlV0d3FMLXhsYk9PcnhVdk9jWGswWkFaVDdLTmI2bF96dlBZSURqNUo2cjMydGNMa3phZ3ZDV2FQQWhwdw?oc=5",
+     "zaman": "2026-12-11T21:30+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Two dead, including suspected gunman, in Milwaukee mosque shooting",
+     "link": "https://www.euronews.com/2026/12/11/multiple-victims-feared-in-milwaukee-islamic-centre-shooting",
+     "zaman": "2026-12-11T21:45+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Shooting at Milwaukee mosque leaves 2 dead, including the suspected shooter, AP sources say",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHFOeGJieHJ0VTIyTGlFQWNlWTJqMUxkRThSUDBsRzlhUzdSa25vMUlzT1hlMWFLcWpxR29LMjhSSXdhQjhkVEI1VHdhUVhZc3BOTi1sWW9nS04yYlV0d3FMLXhsYk9PcnhVdk9jWGswWkFaVDdLTmI2bF96dlBZSURqNUo2cjMydGNMa3phZ3ZDV2FQQWhwdw?oc=5",
+     "zaman": "2026-12-11T21:45+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Shooting at Milwaukee mosque leaves 2 dead, including the suspect, AP sources say",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHFOeGJieHJ0VTIyTGlFQWNlWTJqMUxkRThSUDBsRzlhUzdSa25vMUlzT1hlMWFLcWpxR29LMjhSSXdhQjhkVEI1VHdhUVhZc3BOTi1sWW9nS04yYlV0d3FMLXhsYk9PcnhVdk9jWGswWkFaVDdLTmI2bF96dlBZSURqNUo2cjMydGNMa3phZ3ZDV2FQQWhwdw?oc=5",
+     "zaman": "2026-12-11T22:15+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Two dead, including gunman, in shooting at Milwaukee Islamic centre",
+     "link": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+     "zaman": "2026-12-11T23:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-12T20:01+00:00",
+   "son": "2026-12-12T20:45+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine, finalized prisoner exchange",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWUhWV1VmOGtPRzlRY3QwbE1wcDlsQlJhQm9yVmZEV0NXM3JONkJ1dlo4ZnBJaDFROGFEaHcyT0NfUG5JYmZrNzVlRHJFTEgwS2FhdnJvakgxN2h4X1V4VDd4ZXpLTXduRzRsRDNCWDVMTmMxdWtURjZWT0JKbW5HNXN3bjR6d0RfVGhkTUt4VVJkZTV3di13dVBmbUtyZ1dVcVE0bWh0VGJuVjZ3STQ3M2JhanFtZUI5NHJz0gHAAUFVX3lxTE5BNXUzSUdBcW1meDdNVF85ZkJOU2tUNmttM0NzdDFlVzhRVEFsYUhhRXZtcFpNdFJrNC1hcldvZVlVSzZMa1gwdGQxNlE1b0NrNFlnRmNpSnMwSFNwcTZNbzdpNVVacWItRzYtVzQzOGVxbkF3UVRheEkwRGFuYTlnRHFUcVo3cXkwX0ZKNHJaOXNreWNIcWUxdUU0ZDlNMEdhTjlZUGtKSHg4d0kxNHZuMmJDVUxDLXJkTjh1WllkbQ?oc=5",
+     "zaman": "2026-12-12T20:01+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+     "link": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+     "zaman": "2026-12-12T20:30+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+     "link": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+     "zaman": "2026-12-12T20:45+00:00"
     }
    ]
   },
@@ -1737,35 +1819,6 @@
    ]
   },
   {
-   "baslik": "Houthis claim strikes on key Saudi oil sites after deadly bombing of Yemen prison",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "The Times of Israel",
-    "© Baraa Anwer, AP"
-   ],
-   "ilk": "2026-12-12T22:15+00:00",
-   "son": "2026-12-12T22:30+00:00",
-   "hikaye": [
-    "abd-iran-savasi",
-    "petrol-akaryakit"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "© Baraa Anwer, AP",
-     "baslik": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
-     "link": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
-     "zaman": "2026-12-12T22:15+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Houthis claim strikes on key Saudi oil sites after deadly bombing of Yemen prison",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnFqMEJOY0tpeXNYTmdFalJXdWJUcG0xWXNqNHZMd2hRUWI2Ri0wUmNoTnJqaGtFa1RpOFV2X0o5VWNhUVdTcUhGVkJMcm1lYWJJZi1uWFB0X19yMV9JNy1lQWF3ZDFqVnhjZlV6QTV5eC1yRWRyWHBESFh0dU53MUxnNEhoWmhSWlNteVhRSGdpWVJsWFhnMXRWNTlfQ29jVmxTaC1JT0FoUzg5RHo5MW5n0gG3AUFVX3lxTFBKeThkdHBuV3BFaGZsY1RZOFdXTWk5ZzNoMEZjSXJsSnFacWg2TEtXUHFKYUFPVzByNVNMWndvenlFaGlkc09Zb19GcFpydUtYWUhqdWRFVHhyUWw1NWNiUF9VNHV6cmxFeGhndUNVQUE1VEVPdHltbnEwOWx0LXFTemRyeFMwRk5ST0tfWmtNaXZTd0dxRTFpeXNTVVhmZndoYmxQYzNBZFlLSi14aHc1WldOeXJVQQ?oc=5",
-     "zaman": "2026-12-12T22:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Trump orders federal cybersecurity review as AI-fueled attacks hit states",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2237,39 +2290,6 @@
    ]
   },
   {
-   "baslik": "Shooting reported at Islamic center in Milwaukee",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Al Jazeera",
-    "The Times of Israel",
-    "© Bryan Olin Dozier, Anadolu via AFP"
-   ],
-   "ilk": "2026-12-11T21:15+00:00",
-   "son": "2026-12-12T16:01+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "© Bryan Olin Dozier, Anadolu via AFP",
-     "baslik": "Two people, including suspected shooter, reported dead at Milwaukee Islamic Center",
-     "link": "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office",
-     "zaman": "2026-12-11T21:15+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Two dead, including gunman, in shooting at Milwaukee Islamic centre",
-     "link": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
-     "zaman": "2026-12-11T23:30+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Shooting reported at Islamic center in Milwaukee",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWGt5LThDMXYwRkRVSTlJNy1vbDh5YlJWZlRtUUF4VUpobEtqNTg4NGYwQVVBcmxfVlFDcUcyeWg5cXNXX0hqazBJczVvWk9XdTJNUlJudFJLYkJtT0tDUlhheFdxWkg5MGhKNUNlZUx0d0RzLUVDN01YQkpULURGY3luZ3NNMmp3SWJZZUoxb1kxYWlhS1RZby1n?oc=5",
-     "zaman": "2026-12-12T16:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "ABD'de bir camiye düzenlenen silahlı saldırıda bir kişi hayatını kaybetti",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2609,51 +2629,6 @@
    ]
   },
   {
-   "baslik": "One killed in shooting at Milwaukee Islamic centre in US; suspect shot dead",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)",
-    "Guardian World"
-   ],
-   "ilk": "2026-12-11T21:30+00:00",
-   "son": "2026-12-12T06:01+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "1 killed, another wounded in shooting at Milwaukee Islamic center",
-     "link": "https://www.aa.com.tr/en/americas/1-killed-another-wounded-in-shooting-at-milwaukee-islamic-center/4156372",
-     "zaman": "2026-12-11T21:30+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center",
-     "link": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
-     "zaman": "2026-12-11T22:01+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "At least one killed in shooting at Milwaukee Islamic centre",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
-     "zaman": "2026-12-11T23:30+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
-     "link": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
-     "zaman": "2026-12-11T23:37+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "One killed in shooting at Milwaukee Islamic centre in US; suspect shot dead",
-     "link": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
-     "zaman": "2026-12-12T06:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Senate passes short-term spending bill to avert government shutdown – as it happened",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2699,40 +2674,40 @@
    ]
   },
   {
-   "baslik": "Supreme Court to weigh Trump administration moves to keep US attorneys in charge without Senate OK",
+   "baslik": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
    "kaynak_sayisi": 3,
    "kaynaklar": [
-    "AP News",
-    "Bloomberg",
-    "Reuters"
+    "Anadolu (EN)",
+    "BBC World",
+    "Guardian World"
    ],
-   "ilk": "2026-12-11T21:15+00:00",
+   "ilk": "2026-12-11T21:30+00:00",
    "son": "2026-12-12T00:45+00:00",
    "hikaye": [],
    "puan": 6,
    "linkler": [
     {
-     "kaynak": "Reuters",
-     "baslik": "Supreme Court to weigh Trump bid to keep allies as top federal prosecutors",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcEE5Q2hiT2wxaUN6amhqTVlWTXpQM0VHSzRpQXc0OTJQdWQ0RWpGYjJDUlJaNC1tYjJWeWFldXdmaXNRZkNvaXN3WUY1b2JFT3FKMW1SSnd1TWJ6dGYxNjJyd0x0WlAtNWNSRlpsbGZvNTIwbzhwVXF0WFV4WG0tckxMVnV0UTRRNkNSUEFvcFpQR3laX2QweXRZejNvQVo4Sk5yc1NGVmlCd1k?oc=5",
-     "zaman": "2026-12-11T21:15+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Supreme Court to weigh Trump bid to keep US attorneys in power without Senate approval",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdElpVFFTWk5OUVF0N1VxUlpCNGxSb20zRnNGU3pTc2Njd0p4bGlvcTg5dENNVFpfNnl4QWpDNjZaYXEyb3pTTXVzbjFfRVo4Zno0ajBrM2pLa2JNLUEyVzNfM2lwZXFCMTR0R2ZNMXVtTGpULWpmRTN5VGV1MUhkN1FKWVNwdUFPREgzbG1TUi1fU2RyWC00UmQ5ZFdpV0lIM2o3dFk4c2o?oc=5",
+     "kaynak": "Anadolu (EN)",
+     "baslik": "1 killed, another wounded in shooting at Milwaukee Islamic center",
+     "link": "https://www.aa.com.tr/en/americas/1-killed-another-wounded-in-shooting-at-milwaukee-islamic-center/4156372",
      "zaman": "2026-12-11T21:30+00:00"
     },
     {
-     "kaynak": "Bloomberg",
-     "baslik": "Supreme Court to Weigh Trump’s Power to Tap Acting US Attorneys",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbWJKTVA4N0Zrc0FLZGY0bjFPTkE2UHhkNlZtSWkyRW9lM1hiel8yaEMwQ0hBVmlnak1YanVYWW1pZDNmM2trQUdYblBOZjczWEc3ZVZENV9zdUdJb0hWdW9GQmFZaVRLY2VUQnVnLU1uZUhaWGVROE5WU240S2hlN2Z1Rm01ZDJvMzBqQWVDRWVpYm0wb2hrWDF2bE9fa252QWg2NFdJeGdDaDJxeXo3b2puMXM?oc=5",
-     "zaman": "2026-12-11T21:45+00:00"
+     "kaynak": "Guardian World",
+     "baslik": "One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center",
+     "link": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+     "zaman": "2026-12-11T22:01+00:00"
     },
     {
-     "kaynak": "AP News",
-     "baslik": "Supreme Court to weigh Trump administration moves to keep US attorneys in charge without Senate OK",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdElpVFFTWk5OUVF0N1VxUlpCNGxSb20zRnNGU3pTc2Njd0p4bGlvcTg5dENNVFpfNnl4QWpDNjZaYXEyb3pTTXVzbjFfRVo4Zno0ajBrM2pLa2JNLUEyVzNfM2lwZXFCMTR0R2ZNMXVtTGpULWpmRTN5VGV1MUhkN1FKWVNwdUFPREgzbG1TUi1fU2RyWC00UmQ5ZFdpV0lIM2o3dFk4c2o?oc=5",
+     "kaynak": "Guardian World",
+     "baslik": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
+     "link": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+     "zaman": "2026-12-11T23:37+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+     "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-12T00:45+00:00"
     }
    ]
@@ -3995,34 +3970,6 @@
    ]
   },
   {
-   "baslik": "Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-11T21:15+00:00",
-   "son": "2026-12-11T21:45+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVUdOWGN5UFlyUjJSSVlUQnpRcGlrN05ERzZwRUUzQmxSd1k2YTNvem83alFSdTM5dlpJUDEtWGdvcGU4S2tRVm56Um5uOHpfRlc1TWZ6aThvVkdfXzBoNjZCZ3M4enJMdXU0Tjk2WmdiRnk2dWZGNENNazNYREpvMHBFSGwxa2YtcUtodHRNaldPWDh4SVdnbS1saXFiUQ?oc=5",
-     "zaman": "2026-12-11T21:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVUdOWGN5UFlyUjJSSVlUQnpRcGlrN05ERzZwRUUzQmxSd1k2YTNvem83alFSdTM5dlpJUDEtWGdvcGU4S2tRVm56Um5uOHpfRlc1TWZ6aThvVkdfXzBoNjZCZ3M4enJMdXU0Tjk2WmdiRnk2dWZGNENNazNYREpvMHBFSGwxa2YtcUtodHRNaldPWDh4SVdnbS1saXFiUQ?oc=5",
-     "zaman": "2026-12-11T21:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4316,19 +4263,19 @@
    "baslik": "Trump condemns Milwaukee mosque shooting",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)"
+    "AP News",
+    "Al Jazeera"
    ],
-   "ilk": "2026-12-12T18:15+00:00",
+   "ilk": "2026-12-12T00:45+00:00",
    "son": "2026-12-13T00:01+00:00",
    "hikaye": [],
    "puan": 5,
    "linkler": [
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Trump condemns Milwaukee Islamic center shooting, praises bystander’s intervention",
-     "link": "https://www.aa.com.tr/en/americas/trump-condemns-milwaukee-islamic-center-shooting-praises-bystander-s-intervention/4157039",
-     "zaman": "2026-12-12T18:15+00:00"
+     "kaynak": "AP News",
+     "baslik": "Aftermath of a deadly shooting at a Milwaukee mosque, in photos",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZkdOYlRGZXlfMnBWaXNiRmdmakpITkZSSlgzOFRrN3lyQUZ2M1ExdWhaVXFNTUZ5bmNFbEVvdXBrQ0s5X2ZvNGh6S1JpTUJnNVhZSUpHLWZMc2hjNjFDYkNnRzJxdk9vaFNTeUYycnNoOFNTb1FUaUFvV2FZUFlaY3FXYkw4d3RYR180cUJtS1VVNkFyN3F0UUlVb2d3dzd0Z21La1hsMWpCaXVKOHhxUUY3TTlpUQ?oc=5",
+     "zaman": "2026-12-12T00:45+00:00"
     },
     {
      "kaynak": "Al Jazeera",
@@ -4815,32 +4762,6 @@
      "baslik": "Hezbollah supporters block roads in Beirut as protests enter 12th day",
      "link": "https://www.aa.com.tr/en/middle-east/hezbollah-supporters-block-roads-in-beirut-as-protests-enter-12th-day/4157115",
      "zaman": "2026-12-12T21:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Almanya'da aşırı sağcı AfD siyasi dengeleri nasıl sarstı?",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC",
-    "BBC Türkçe"
-   ],
-   "ilk": "2026-12-12T08:15+00:00",
-   "son": "2026-12-12T20:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "BBC Türkçe",
-     "baslik": "Almanya'da aşırı sağcı AfD siyasi dengeleri nasıl sarstı?",
-     "link": "https://www.bbc.com/turkce/articles/cr5y1zkpzqxwo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-12T08:15+00:00"
-    },
-    {
-     "kaynak": "BBC",
-     "baslik": "Almanya'da aşırı sağcı AfD siyasi dengeleri nasıl sarstı?",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jTUMxV2ZGUDhQRXBCQTBiR0VyeWEzeEI5OC1jYjhKYm5KZFdsNnAwM2VReXJsUXMtNllxdEhvVVFlbmc0VGxaangzTld6TUNCZWUxT0V5YWZJejVERlHSAWNBVV95cUxOTlNrVlFoaTVWVmdlNGx5OG5KajJPREhqU3k3a3cwdXR6cHMyWDlHQUV2eGRjbER4dVN3RC1mc0p0cExtZFNnaVM1SWxOLTJqWjRQUGF4cldKbWRqZS1iWkpYbHM?oc=5",
-     "zaman": "2026-12-12T20:45+00:00"
     }
    ]
   },
@@ -6109,6 +6030,70 @@
      "baslik": "Medical student recounts fight for survival during attempted Flydubai hijacking",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSlUwdDdJcWZRME5nUEhpOS1mQVNyb1VGQ3lQdUg3OG5GcXI2OHRYZUpXdnJuRjdvSC1Yclp1T1dCazhBMUJiVW5uM04tX1ZLZWpxV19fRTI5SElMSURDTmtpaVUyLUFIR1d1cHJMREs2QW5PSFB1UE5YOUdWcTBLN0tjcDBDczZKZF91SkI4cjkyNEFBYk54bThhMGk5NF9keWZvTk11N2puRVhqNWNzQmZXMA?oc=5",
      "zaman": "2026-12-12T22:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Elizabeth Warren is sharpening her knives for the AI industry",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "The Verge"
+   ],
+   "ilk": "2026-12-12T22:01+00:00",
+   "son": "2026-12-12T22:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi",
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "The Verge",
+     "baslik": "Elizabeth Warren is sharpening her knives for the AI industry",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8xZWxPSjFHRmh5a1VMT2VIUmFZVDdPaXVfaWZkcFdGVGtqSllBWkRsTFdCNjZaWnI5dmxGU0lyNVJpUW1zYmZndEVGak5OeTNCVER1cXZwamFwRnFhWDdiN2pSU1BKdEZNcjN2SmdDRWJWSTY2MmJlUjNzQUM?oc=5",
+     "zaman": "2026-12-12T22:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "AI boom lifts Japan's unicorn pipeline to record 19 companies",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Nikkei Asia"
+   ],
+   "ilk": "2026-12-12T21:45+00:00",
+   "son": "2026-12-12T21:45+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Nikkei Asia",
+     "baslik": "AI boom lifts Japan's unicorn pipeline to record 19 companies",
+     "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-boom-lifts-japan-s-unicorn-pipeline-to-record-19-companies",
+     "zaman": "2026-12-12T21:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "North Korea warns Japan's missile deployments will become targets for its strategic weapons",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-12T21:45+00:00",
+   "son": "2026-12-12T21:45+00:00",
+   "hikaye": [
+    "kore-yarimadasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "North Korea warns Japan's missile deployments will become targets for its strategic weapons",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeG1KZWNZd3hVMUV4Rkd0cTQ2bFdVV0xMNmFwbFNucC1NZldGaERYbmFfRDNnVHZCYjh3ZlJFWVV5dm80RndldEs3Um5neGpuQlJVMkFfVmxvWllFZWlFMGp6anV3M1E3SVBwMjB6MWhxWkhqUmhwWlBNc3dIZjRHSGloNVhXWFVsYVYyTDVKb0lsSGpkMzhtNHhxaDJybm1kdVVMYUthcGY3R3Nfc0ZYTkNTQjZUTHFUZDRBd1NUWmRybnUxVXdaeVN2SHpKaW0tSVEyWTlfcHY?oc=5",
+     "zaman": "2026-12-12T21:45+00:00"
     }
    ]
   }
