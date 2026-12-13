@@ -1,9 +1,12 @@
 {
- "guncelleme": "2026-12-13T02:15+00:00",
+ "guncelleme": "2026-12-13T02:30+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2295,
- "hatali_akislar": {},
- "iki_kaynakli": 226,
+ "kume_sayisi": 2299,
+ "hatali_akislar": {
+  "Google News TR": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 220,
  "kumeler": [
   {
    "baslik": "Catalan separatist leader Puigdemont returns from nine-year exile",
@@ -2722,7 +2725,7 @@
    "kaynaklar": [
     "AP News",
     "Bloomberg",
-    "Bloomberg.com"
+    "Reuters"
    ],
    "ilk": "2026-12-11T21:15+00:00",
    "son": "2026-12-12T00:45+00:00",
@@ -2730,9 +2733,9 @@
    "puan": 6,
    "linkler": [
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Supreme Court to Weigh Trump’s Power to Tap Acting US Attorneys",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbWJKTVA4N0Zrc0FLZGY0bjFPTkE2UHhkNlZtSWkyRW9lM1hiel8yaEMwQ0hBVmlnak1YanVYWW1pZDNmM2trQUdYblBOZjczWEc3ZVZENV9zdUdJb0hWdW9GQmFZaVRLY2VUQnVnLU1uZUhaWGVROE5WU240S2hlN2Z1Rm01ZDJvMzBqQWVDRWVpYm0wb2hrWDF2bE9fa252QWg2NFdJeGdDaDJxeXo3b2puMXM?oc=5",
+     "kaynak": "Reuters",
+     "baslik": "Supreme Court to weigh Trump bid to keep allies as top federal prosecutors",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcEE5Q2hiT2wxaUN6amhqTVlWTXpQM0VHSzRpQXc0OTJQdWQ0RWpGYjJDUlJaNC1tYjJWeWFldXdmaXNRZkNvaXN3WUY1b2JFT3FKMW1SSnd1TWJ6dGYxNjJyd0x0WlAtNWNSRlpsbGZvNTIwbzhwVXF0WFV4WG0tckxMVnV0UTRRNkNSUEFvcFpQR3laX2QweXRZejNvQVo4Sk5yc1NGVmlCd1k?oc=5",
      "zaman": "2026-12-11T21:15+00:00"
     },
     {
@@ -3957,34 +3960,6 @@
    ]
   },
   {
-   "baslik": "Watch AI Boom to Fuel $1.9 Trillion in Debt Through 2029, KBRA Says",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-11T21:15+00:00",
-   "son": "2026-12-11T22:30+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch AI Boom to Fuel $1.9 Trillion in Debt Through 2029, KBRA Says",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc196TXhjaXpzbkVKYVFaMHg2QmQzNmlNZkRGVTA0VlFNVU1FMFhmSUJUUVZtcHVMR3Atc2JrOEIwRFZ6TldXUDE5SjJXcjlPOWpScXh6T0FYTWs4SUlHcGlfb1A1aU8tODdFeDBzUjVsUWtmdEtsSW4xVjhMS0hia2JCbS15djNyWGdZRUl3LWE4cE84SnkxWTVIODdIWk1jblIyWDhjQUZTajZ6Unc?oc=5",
-     "zaman": "2026-12-11T21:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Watch AI Boom to Fuel $1.9 Trillion in Debt Through 2029, KBRA Says",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc196TXhjaXpzbkVKYVFaMHg2QmQzNmlNZkRGVTA0VlFNVU1FMFhmSUJUUVZtcHVMR3Atc2JrOEIwRFZ6TldXUDE5SjJXcjlPOWpScXh6T0FYTWs4SUlHcGlfb1A1aU8tODdFeDBzUjVsUWtmdEtsSW4xVjhMS0hia2JCbS15djNyWGdZRUl3LWE4cE84SnkxWTVIODdIWk1jblIyWDhjQUZTajZ6Unc?oc=5",
-     "zaman": "2026-12-11T22:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4036,34 +4011,6 @@
      "kaynak": "Bloomberg",
      "baslik": "Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVUdOWGN5UFlyUjJSSVlUQnpRcGlrN05ERzZwRUUzQmxSd1k2YTNvem83alFSdTM5dlpJUDEtWGdvcGU4S2tRVm56Um5uOHpfRlc1TWZ6aThvVkdfXzBoNjZCZ3M4enJMdXU0Tjk2WmdiRnk2dWZGNENNazNYREpvMHBFSGwxa2YtcUtodHRNaldPWDh4SVdnbS1saXFiUQ?oc=5",
-     "zaman": "2026-12-11T21:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Fintech With Venezuelan Oil Stakes Is in IPO Talks With Banks",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-11T21:15+00:00",
-   "son": "2026-12-11T21:45+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Fintech With Venezuelan Oil Stakes Is in IPO Talks With Banks",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQUlhMGI5ODVFTmpyNmVRVmRaX1pEdENUUE1oQzdsZUx1MVF0TW9laTUwa2d1Z09nM0pyN012UDQ5NzdRNUlYdm05QzhQQ1c2TVNrandMZlNsN25SRU1vbzI1X3V3OThEMEI0QnVVTjBpbVlXeVI0dHJJYkhKcHJHS2xURV9oQzFHTkNJOU53NTRNVXZoY3BkWmxmLXpZLVZKemlQWTExb0VQYVp5dmxQRjJ3?oc=5",
-     "zaman": "2026-12-11T21:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Fintech With Venezuelan Oil Stakes Is in IPO Talks With Banks",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQUlhMGI5ODVFTmpyNmVRVmRaX1pEdENUUE1oQzdsZUx1MVF0TW9laTUwa2d1Z09nM0pyN012UDQ5NzdRNUlYdm05QzhQQ1c2TVNrandMZlNsN25SRU1vbzI1X3V3OThEMEI0QnVVTjBpbVlXeVI0dHJJYkhKcHJHS2xURV9oQzFHTkNJOU53NTRNVXZoY3BkWmxmLXpZLVZKemlQWTExb0VQYVp5dmxQRjJ3?oc=5",
      "zaman": "2026-12-11T21:45+00:00"
     }
    ]
@@ -4917,54 +4864,66 @@
    ]
   },
   {
-   "baslik": "Defense Minister Lieberman Restores Detention Without Trial for Violent West Bank Settlers",
-   "kaynak_sayisi": 2,
+   "baslik": "Iran slams IAEA chief for describing US-Israel attacks on nuclear sites 'military success'",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Haaretz",
     "Middle East Eye"
    ],
-   "ilk": "2026-12-11T23:30+00:00",
-   "son": "2026-12-12T20:15+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-13T02:30+00:00",
+   "son": "2026-12-13T02:30+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
      "kaynak": "Middle East Eye",
-     "baslik": "Israeli defence minister restores detention without trial for West Bank settlers",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd2hQSXFNMjY0V3BMVl9LWUhUbE5yMmhnYk9hNUxsNTczZHY3OE43Z1BXajFzQ0pIN3VCQjNpbURsbEY0VDRLa3FYUTVQTGt2NklHZEkxbmZSOEd3a2hTcUd6cGdvNUpJWnFRUWlfRWdkTzM2OFlteXJEZVdIWmZJdm5Hc3BSVW55czM4WU1ER3NRZTgzampLaUlxY1NDSkplVlRrRlMtSkpjSFhreWVOa0hKaVdmZG1JVm5xWEh3NTZoZw?oc=5",
-     "zaman": "2026-12-11T23:30+00:00"
-    },
-    {
-     "kaynak": "Haaretz",
-     "baslik": "Defense Minister Lieberman Restores Detention Without Trial for Violent West Bank Settlers",
-     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNRlBfR1pkWjg4TzVYaGZ2aWFZX2JsRmJ5VFZ0TGhQN3FvbWpuX2stdnR5VFdTOTN5T3RCR09HZHZrWExySkt4Qmw4VWZ3elowVGFuMG9vTmFyZkJ0Vzk3VlR3am0yY3VKQktMV3M0Qk41a2xKUzdqYm00U056WXFmR0docTRWSmJSNnUtYlhhUjFDVUt1OVZVdWtEYUk5bE9jS05mZFFhcUxHNFZjUWo5ZjRmVWNYdFU1SGdyRnFGOUZaR0hEdW16a2kwV2JiVTdnZ2Y0TjV3cXdOa1otNWRIZjN4VnFKd2prQ2ZuLWpIeXo3SGNaR29vWm12cG8tZV9MaTRlUzlJXy1PLVdrd3YwTm4tR1h4WGFvWVA4LW0wUQ?oc=5",
-     "zaman": "2026-12-12T20:15+00:00"
+     "baslik": "Iran slams IAEA chief for describing US-Israel attacks on nuclear sites 'military success'",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWXNqamtTZFVCaU1zQkNaR1JMWHdOVXR2VktBN3E0OVRjSjQyZldZeWp2bWx3RDBzRk1BUEhSdENpTTJtandFMldiNmF2NlRfX3JzOHQwdTBKa2V3c1VNTXZoQUFyNURTb2laUU94blk1R0wtZTVKYU83a1BrekpxM3VFaVczZjRjOUxtU1ZVdDUtWE43WVFBdUswNW1kcjBpV05NMlI0ZjgxanJoTm02RG9ZT2Q1Q0poS3F3TEt3?oc=5",
+     "zaman": "2026-12-13T02:30+00:00"
     }
    ]
   },
   {
-   "baslik": "Backcourt, including 18 points from Urban Klavzar, leads No. 9 Florida over Georgia Tech 92-77",
-   "kaynak_sayisi": 2,
+   "baslik": "India’s $814 Billion Comeback Faces a Test Beyond AI in 2027",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "AP News",
-    "Reuters"
+    "Bloomberg"
    ],
-   "ilk": "2026-12-12T20:15+00:00",
-   "son": "2026-12-12T20:15+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-13T02:30+00:00",
+   "son": "2026-12-13T02:30+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Reuters",
-     "baslik": "Urban Klavzar fuels No. 9 Florida past Georgia Tech",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWjBNcmZZZjdxMWZIV0ZnMmtwVkF4V1F3YmR6aFlENGFZUTEyWTNGdldFNFJWSThLY0piMm01TE9ReU5WVFNlVHBnV21xT0NodmlJbDNzV0ZYY3hPckhOaEZrWUkzNnpfdlFHRkpKbmctNUJZTmRHTV9YMGd0dTdqYlJteDlndUdiZUI0SjViOF93dW1DRmFvQlE5WXYtY09idTgtbTNSNXpoRm9KVWc?oc=5",
-     "zaman": "2026-12-12T20:15+00:00"
-    },
+     "kaynak": "Bloomberg",
+     "baslik": "India’s $814 Billion Comeback Faces a Test Beyond AI in 2027",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcUIzcUZxWXNvOFN0YWJlamljUjhOTXQ3SlV5SUZXZUp0WWFMVllLQmFOaXZaRWRsTDA3MVQxZ0E2dmJEeWlVaFZIRzd5VTNXa3VsYlZUTDdTbXpkOVl5SlY5U2FiX3dJMWQwWEhXNVR6d3ZCcm5EcTNwSWJoSzc5RF83VkF0MkI2TDdGbUhRWmRqNTQ1TXhra2dUbEFQT2pKRmRJT3NZNGkzQ3V2ZHJJ?oc=5",
+     "zaman": "2026-12-13T02:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "8999: Taiwan Lamination Industries Inc Stock Price Quote - Taipei",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg"
+   ],
+   "ilk": "2026-12-13T02:30+00:00",
+   "son": "2026-12-13T02:30+00:00",
+   "hikaye": [
+    "tayvan-siyaset",
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
     {
-     "kaynak": "AP News",
-     "baslik": "Backcourt, including 18 points from Urban Klavzar, leads No. 9 Florida over Georgia Tech 92-77",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOEtSaW1JN203SmdLbVpqTm9PckRuLWFMVUNULWh2Ykd1YXZQa2pIUFhLel9uY3FJd3g2cFRSdVd5eFI5MWRQZ3pfM3lkT1RzQ1BuMWMteHFhVkFYRGRqNW5FOU1lTjdGZWtUQW5SZlhncnF3c3FDYnllWGstTldPWVVUTVdKelpWVEpyNlIyeGJFUnkzclNCUVBHMzJVUQ?oc=5",
-     "zaman": "2026-12-12T20:15+00:00"
+     "kaynak": "Bloomberg",
+     "baslik": "8999: Taiwan Lamination Industries Inc Stock Price Quote - Taipei",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LRFQ5VEp1dExmS3BlQ29SQ213ZEVSVHY1NjRKeVRtXzNWVVI0dGIzcl9Ic2pGS0RaZmczVlNfaHR5LXBmZVBYOVRjSm1vQWdM?oc=5",
+     "zaman": "2026-12-13T02:30+00:00"
     }
    ]
   },
@@ -6126,6 +6085,27 @@
      "kaynak": "Diken",
      "baslik": "Julian Assange: Yapay zeka şirketleri ABD'ye 'katil modeller' sağlıyor",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVDBPYUdSVU84bWhhNUhfQjFYcTFzZHptVEZ1dmdVUnZrcTdUa0hOWllGdlBSNjVhcVhyZF9FT0txaF9lYlNHb2lhMnk4MXNxN2ZDUms0VUtmOVhsczc3RHhYUDNveGFldHdLb0NBZEtvNktiNEFJN2Z5T3Q3MkVxOUdESmVqSFZDQ1VhTExWekJZU1VFNmRB?oc=5",
+     "zaman": "2026-12-12T22:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Medical student recounts fight for survival during attempted Flydubai hijacking",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "PBS"
+   ],
+   "ilk": "2026-12-12T22:01+00:00",
+   "son": "2026-12-12T22:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "PBS",
+     "baslik": "Medical student recounts fight for survival during attempted Flydubai hijacking",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSlUwdDdJcWZRME5nUEhpOS1mQVNyb1VGQ3lQdUg3OG5GcXI2OHRYZUpXdnJuRjdvSC1Yclp1T1dCazhBMUJiVW5uM04tX1ZLZWpxV19fRTI5SElMSURDTmtpaVUyLUFIR1d1cHJMREs2QW5PSFB1UE5YOUdWcTBLN0tjcDBDczZKZF91SkI4cjkyNEFBYk54bThhMGk5NF9keWZvTk11N2puRVhqNWNzQmZXMA?oc=5",
      "zaman": "2026-12-12T22:01+00:00"
     }
    ]
