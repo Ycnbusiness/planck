@@ -39,3 +39,25 @@ Hazırlayan: Claude · 07.12.2026 akşam turu · Son hafta (8–14 Ara) verisiyl
 ## 7. Açık kararlar (Yusuf)
 - Günlük ana içerik 1 mi 2 mi (19.12 ölçümünden sonra).
 - Anayasa v3 maddeleri (6. bölüm).
+
+---
+
+# v1 · Son hafta (8–14 Aralık) · 14.12 akşam turu
+
+## A. Üretim (yayin-log, planck.news)
+- Olay ve Cevap carousel 6 planlandı + 1 belirsiz (14.12 G20) · Reel 6 + 1 belirsiz · Günün Dosyası 5 planlandı (14.12 dahil, 21:10), 1 atlandı (10.12, tur 3s47dk takıldı) · Story anket 4 hazırlandı (Yusuf'a gönderildi).
+- "Önce planla" kuralı işledi: 10–13.12 sabah planlamaları ~08:10'da bitti; 07.12 öncesi 3 kaçan 11:00 yayınına karşı bu hafta 0 kaçan (14.12 hariç, sebep Instagram).
+- 14.12: Instagram web planlayıcısı 4 denemede takıldı ("paylaşılamadı" / "Planlanıyor"); akşam Dosyası aynı akışla sorunsuz planlandı → arıza geçici, Meta tarafında.
+
+## B. Doğrulama
+- Tarama maddelerinin belirgin kısmı doğrulamada düştü ya da düzeltildi: eski yıl verisi, yanlış can kaybı (Zaporijya "20 ölü"), doğrulanamayan Putin/Ukrayna cümlesi, Riyad haberinde kaynak Reuters→AFP. Hiçbiri yayına girmeden yakalandı.
+- Ders: tarama haberleri "aday"dır; her madde için tarihli 2 ajans araması zorunlu kalmalı (yıl kontrolü dahil: arama sonuçları 2023 Gansu, Haziran Kuveyt gibi eski olayları getiriyor).
+- Toplayıcı: 12.12 03:45 UTC çakışan push hatası → yeniden deneme döngüsü eklendi, o tarihten beri hata yok.
+
+## C. Eksik veri (Yusuf'tan bekleniyor)
+- Son hafta Reel/carousel/Dosya görüntüleme ekran görüntüleri → 19.12 deney ölçümü (taban: carousel 66, Reel ~190, Dosya ~60).
+- Anlama anketi 2. tur yanıt sayısı (≥30 ise PILOT maddesi kapanır).
+- 14.12 G20 gönderilerinin Planlanmış içerik durumu (çift kopya kontrolü).
+
+## D. Öneri
+- Instagram web takılırsa aynı turda en fazla 1 yeniden deneme; ikincisinde dosyaları Yusuf'a gönder (çift kopya riskini sıfırlar).
