@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-14",
+ "scan_window": "13.12 07:00 → 14.12 06:40 TSİ",
+ "yontem": "Yöntem v2.2; eski formül onem_eski alanında",
+ "hakem": {
+  "vadesi_gelen": [],
+  "kapanan": [],
+  "not": "sicil.py vadesi boş döndü."
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 1,
+  "yesil": 3,
+  "not": "2031 endeksi değişmedi. 3 soru güncellendi (S-400 devir 25→29, CAATSA 15→18, ABD–İran ateşkes 10→8). Ana akış eşiği (S×K ≥1,4) geçilmedi; günlük taban: haber puanı 5'te eşitlik (G20/Erdoğan–Trump ve Hürmüz), BUYUME eşitlik kuralıyla Türkiye'de aranan konu (G20) Olay ve Cevap oldu; Hürmüz Story. Pazartesi: 08:30 haftalık Reel'e ayrıldı. Erdoğan–Trump görüşmesinin günü kaynaklarda 14 ya da 15 Aralık; metinlerde gün verilmedi. Zayıf sinyal: Ryanair/Jet2 veri ihlali (dün Dosya), Amodei açıklaması, Paul Martin vefatı (haber kapısı <4)."
+ },
+ "events": [
+  {
+   "id": "g20-erdogan-trump",
+   "class": "SARI",
+   "risk": "abd-cin-teknoloji/catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-02-s400-resmi-devir": [
+     25,
+     29
+    ],
+    "pk-2026-12-02-caatsa-ssb-kalkar": [
+     15,
+     18
+    ]
+   },
+   "lr": "1,25 · 1,25",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.45,
+   "K": 3,
+   "onem": 1.34,
+   "turkiye_bagi": 2,
+   "onem_eski": "|Δ 4| × TR 2 × etki 2 = 16",
+   "event": "G20 liderler zirvesi 14–15 Aralık'ta Miami Doral'da. Erdoğan Miami'ye ulaştı; ABD Başkanı 10 Aralık'ta Erdoğan'la G20'de görüşeceğini ve Irak'ın Türk S-400'lerine baktığını söyledi. Putin video ile katılıyor, Ukrayna davetsiz, Güney Afrika dışarıda.",
+   "rationale": "Bedelsiz sözlü sinyal, üçüncü ülke yolu yeni: LR 1,25. K=3 (savunma, Türkiye). S×K 1,34 <1,4; günlük taban + eşitlik kuralı.",
+   "sources": [
+    "https://aa.com.tr/en/economy/trump-says-he-will-meet-erdogan-on-sidelines-of-g20-summit-in-miami/4154769",
+    "https://www.nationpress.com/international/trump-to-meet-erdogan-in-miami-eyes-s-400-issue",
+    "https://www.saraymedya.com/haber/erdogan-g20-zirvesi-icin-miami-ye-indi_334213/",
+    "https://en.wikipedia.org/wiki/2026_G20_Miami_summit",
+    "Guardian, Al Jazeera, Bloomberg, Kyiv Independent, Anadolu (akış kümesi: Putin video)"
+   ],
+   "hikaye": "turkiye-abd-savunma",
+   "yonlendirme": "Reel 11:00 + carousel 12:00 + Dosya 1. madde",
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması): Slovakya S-300 emsali, iddia dili, Kongre ifadesi, reel 'görüşecek'. ABD ve 'iki başkent' cümleleri hikâye rüzgâr kaydındaki 30.11–01.12 kaynaklarına (Al Jazeera, The National, Air & Space Forces) dayanır; 'üç günlük yas' DW/AFP/France 24 başlıklarında var. Not: S-400/Irak sözünün kaynakları AA + IANS (B katmanı değil)."
+  },
+  {
+   "id": "hurmuz-mayin-yalanlama",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-11-18-abd-iran-ateskes": [
+     10,
+     8
+    ]
+   },
+   "lr": "0,8",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.22,
+   "K": 3,
+   "onem": 0.67,
+   "turkiye_bagi": 2,
+   "onem_eski": "|Δ 2| × TR 2 × etki 2 = 8",
+   "event": "İran 13 Aralık'ta beş tankerin mayına çarptığını iddia etti; ABD hiçbir geminin vurulmadığını söyledi. ABD Başkanı 'saldırıya geçebiliriz' dedi. Petrol Ağustos dibine yakın.",
+   "rationale": "İddia–yalanlama; ateşkes yönünde zayıf olumsuz (LR 0,8). Motorin sorusu değişmedi (petrol düşük).",
+   "sources": [
+    "Reuters: Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
+    "The Times of Israel",
+    "CNBC: U.S. disputes Iran's claim...; 'Finish it all up'",
+    "Anadolu: Trump says US 'may go offensive'",
+    "Al Jazeera Iran war live",
+    "Bloomberg: Oil near August low"
+   ],
+   "hikaye": "abd-iran-savasi",
+   "yonlendirme": "Story (reel) + Dosya 2. madde",
+   "editor": "YAYINLA (reel-caption eklendi)"
+  },
+  {
+   "id": "cin-gansu-deprem",
+   "class": "YEŞİL",
+   "risk": "",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 0,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Gansu'da deprem, devlet medyasına göre en az 39 ölü.",
+   "sources": [
+    "AP",
+    "Al Jazeera",
+    "BBC World",
+    "Reuters (akış kümesi)"
+   ],
+   "yonlendirme": "Dosya"
+  },
+  {
+   "id": "sirbistan-fabrika",
+   "class": "YEŞİL",
+   "risk": "",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Sırbistan patlayıcı fabrikası: en az 13 ölü, 1.700'den fazla yaralı; ulusal yas.",
+   "sources": [
+    "Anadolu",
+    "Al Jazeera",
+    "France 24",
+    "DW",
+    "AP"
+   ],
+   "yonlendirme": "Dosya"
+  }
+ ]
+}

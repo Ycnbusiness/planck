@@ -1,0 +1,48 @@
+{
+ "date": "14 ARALIK 2026",
+ "tag": "G20 · ABD · Türkiye",
+ "haber": {
+  "title": "G20 Miami'de başlıyor, gündemde S-400 var",
+  "text": "G20 liderler zirvesi 14–15 Aralık'ta Miami'deki Doral'da toplanıyor. Erdoğan heyetiyle Miami'ye ulaştı; ABD Başkanı zirve sırasında onunla ayrıca görüşeceğini açıkladı. Putin zirveye video bağlantısıyla katılacak, Ukrayna davet edilmedi.",
+  "kaynak": "ANADOLU · GUARDIAN · AL JAZEERA · BLOOMBERG"
+ },
+ "neden": {
+  "text": "Türkiye 2019'da Rus S-400'lerini aldığı için F-35 programından çıkarıldı, 2020'de savunma sanayii kurumuna yaptırım kondu. Aralık başında iki başkent de çözüm istediğini söyledi. ABD Başkanı 10 Aralık'ta Irak'ın Türkiye'deki S-400'lere ilgi gösterdiğini dile getirdi; üçüncü bir ülkeye devir fikri ilk kez bu düzeyde dile getirildi.",
+  "taraflar": [
+   ["Türkiye", "S-400 mülkiyetinden çıkmaya hazır olduğunu, karşılığında F-35'e dönüş ve yaptırımların kalkmasını beklediğini söylüyor."],
+   ["ABD yönetimi", "Başkan uzlaşmanın yakın olduğunu söylüyor; Savunma Bakanı önce sistemlerin taşındığının doğrulanmasını şart koşuyor."],
+   ["Rusya", "Satış koşulları gereği devir için Moskova'nın onayının gerektiği belirtiliyor; Rusya bu konuda resmî bir açıklama yapmadı."]
+  ]
+ },
+ "senaryolar": {
+  "baslik": "S-400'ler 28 Şubat'a kadar ne olur?",
+  "dallar": [
+   {"ad": "Resmî devir kararı", "p": 29, "kosul": "Ankara üçüncü bir ülkeye devir ya da ülke dışına çıkarma için resmî bir karar ya da imzalı anlaşma açıklar.", "olursa": "F-35 satışı ve yaptırımların kaldırılması için ABD tarafında resmî süreç başlar.", "emsal": "Yakın emsal: Slovakya 2023'te Sovyet yapımı S-300'ünü Ukrayna'ya devretti. Rusya'dan yakın zamanda alınmış bir sistemin devri ise görülmedi.", "iz": "Cumhurbaşkanlığı ya da MSB açıklaması, Irak tarafının teyidi."},
+   {"ad": "Depoda bekleme formülü", "p": 43, "kosul": "Sistemler kullanılmaz ama ülkede kalır; taraflar denetim formülü üzerinde konuşur.", "olursa": "Olumlu açıklamalar sürer, bağlayıcı adım bahara kalır.", "emsal": "2019'dan beri sistemler büyük ölçüde depoda; benzer formüller daha önce sonuç vermedi.", "iz": "Görüşme sonrası ortak açıklamanın dili."},
+   {"ad": "Süreç takılır", "p": 28, "kosul": "Rusya itiraz eder ya da Ocak'ta göreve başlayacak yeni Kongre'den direnç gelir.", "olursa": "Konu yeniden askıya alınır, yaptırımlar yerinde kalır.", "emsal": "2019–2025 arasındaki görüşme turları sonuçsuz kaldı.", "iz": "Moskova'nın tepkisi ve Kongre'deki F-35 bildirim tartışması."}
+  ]
+ },
+ "uzman": {
+  "baslik": "Bu görüşmeyi iki uzman nasıl okur?",
+  "mercekler": [
+   {"kim": "Uluslararası ilişkiler uzmanı", "bakar": "Washington'ın İran savaşı sürerken NATO'nun güney kanadına verdiği öneme.", "bekler": "Zirvede olumlu bir çerçeve çıkmasını, ama bağlayıcı adımın Rusya'nın tepkisine bağlı kalmasını bekler.", "izler": "Görüşme sonrası iki tarafın ayrı ayrı yaptığı açıklamalar ve Moskova'nın yanıtı."},
+   {"kim": "Siyaset bilimci (kurumlar)", "bakar": "Yaptırım kaldırmanın yürütme kararı olsa da Kongre bildirimine ve yasal şartlara takılmasına.", "bekler": "Başkanın iradesi güçlü olsa da Ocak'ta göreve başlayacak yeni Kongre'nin süreci yavaşlatacağını düşünür.", "izler": "Dışişleri Bakanlığı'nın resmî bildirimi ve Kongre'ye gidecek F-35 satış bildirimi."}
+  ],
+  "ayrisma": "Biri iki liderin iradesine, öbürü kurumların veto noktalarına bakar. Cevabı belirleyecek olan, görüşmeden yazılı bir taahhüt çıkıp çıkmayacağı."
+ },
+ "olasilik": {
+  "q": "Türkiye 28 Şubat 2027'ye kadar S-400'lerin devri ya da ülke dışına çıkarılması için resmî bir karar veya anlaşma açıklar mı?",
+  "motor": 20,
+  "ayar": 9,
+  "ayar_neden": "İki lider yüz yüze görüşecek ve üçüncü ülke yolu ilk kez dile getirildi. Ama ortada yalnız sözlü açıklamalar var; Ankara'dan yazılı adım gelmedi.",
+  "p": 29,
+  "frekans": "Bu konuda 2019'dan bu yana yapılan görüşme turlarının hiçbiri resmî devirle sonuçlanmadı."
+ },
+ "karne": {
+  "konu": "Bu soruyu 2 Aralık'ta %25 ile açtık. Henüz kapanmadı.",
+  "genel": "17 soru kapandı. Az örnek: 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "Peki Biz? ABD 28 Şubat'a kadar Türkiye'nin savunma sanayii kurumuna uygulanan yaptırımları kaldırır ya da askıya alır mı? %18 · 100'de 18 (önce %15).",
+  "eylem": "Görüşme sonrası metinde 'karar', 'anlaşma' ya da tarih geçip geçmediğine bakın: niyet beyanı ile bağlayıcı adım arasındaki fark bu kelimelerde."
+ },
+ "question": "Sizce bu görüşmeden yazılı bir adım çıkar mı?"
+}
