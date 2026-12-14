@@ -1,9 +1,14 @@
 {
- "guncelleme": "2026-12-13T23:48+00:00",
+ "guncelleme": "2026-12-14T00:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2323,
- "hatali_akislar": {},
- "iki_kaynakli": 284,
+ "kume_sayisi": 2324,
+ "hatali_akislar": {
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 285,
  "kumeler": [
   {
    "baslik": "Canada and India reach trade deal to eliminate almost all tariffs",
@@ -70,9 +75,8 @@
   },
   {
    "baslik": "Serbia begins 3 days of national mourning for victims of explosives factory blasts",
-   "kaynak_sayisi": 8,
+   "kaynak_sayisi": 7,
    "kaynaklar": [
-    "Anadolu (EN)",
     "DW.com",
     "Euronews",
     "Euronews.com",
@@ -81,17 +85,11 @@
     "© Djordje Kostic, AFP",
     "© Djordje Kostic, AP"
    ],
-   "ilk": "2026-12-12T16:01+00:00",
+   "ilk": "2026-12-12T22:45+00:00",
    "son": "2026-12-13T10:15+00:00",
    "hikaye": [],
-   "puan": 16,
+   "puan": 14,
    "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Serbia declares 3 days of national mourning after deadly explosives plant blast",
-     "link": "https://www.aa.com.tr/en/europe/serbia-declares-3-days-of-national-mourning-after-deadly-explosives-plant-blast/4156952",
-     "zaman": "2026-12-12T16:01+00:00"
-    },
     {
      "kaynak": "DW.com",
      "baslik": "Serbia declares three days of mourning after explosives factory blast kills 11 and injures over 1,770",
@@ -497,46 +495,6 @@
      "baslik": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
      "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
      "zaman": "2026-12-12T20:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "BBC World",
-    "Guardian World",
-    "© Bashar Taleb, AFP"
-   ],
-   "ilk": "2026-12-12T16:01+00:00",
-   "son": "2026-12-13T20:15+00:00",
-   "hikaye": [],
-   "puan": 9,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Gaza doctors rescue baby from mother’s womb after Israeli strike kills both parents",
-     "link": "https://www.aa.com.tr/en/features/gaza-doctors-rescue-baby-from-mother-s-womb-after-israeli-strike-kills-both-parents/4156946",
-     "zaman": "2026-12-12T16:01+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Gaza baby saved by C-section after Israeli airstrike kills mother",
-     "link": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
-     "zaman": "2026-12-12T16:35+00:00"
-    },
-    {
-     "kaynak": "© Bashar Taleb, AFP",
-     "baslik": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
-     "link": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike",
-     "zaman": "2026-12-12T16:45+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-     "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-13T20:15+00:00"
     }
    ]
   },
@@ -1484,6 +1442,39 @@
      "baslik": "Lapid: ‘Human tragedy’ in Gaza doesn’t give Israel security; suffering is not a weapon",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT01OUjhGY0NoQmh5Ym9iVVEwemVUTzFEbTBHbXgxMlZ6RzloMkxMQ01YOVFtejYxdFY0OF9xR0YtMUt6ekR4ejRHTkcyVHRqZ2paU3hqanRnSWhuUWlzaHZTRnNmSXpCTF9keGh6ZmZEc0tzcjJwRFl4MS10UGhlS0pXQ0VtWWcyRGtYNGtGTWFWQzBicmhaUk94V3NUWmN4TlFCWlJtVE80eUo2bXZLQUhn0gG3AUFVX3lxTE9rV1Ntd0dTdjgwOHVtRVRNaktfb1pGS0Zjd2RSVjZCSVl6SUpwN1RxdldUdU9FTko0UkVJdWNnMnFRTmNUdnpUa2VhcmxuOUFSWkJnOUdzd1R5YWNJVEREZ1JISko3OEx3OTZ5aUxDX2p5WmZzeGdiTjZMWlR4d19hU1hHdjFQR1I3QjF1WHZCNkVWTS1oYUFmZFN1eHYwa0VJSEZSTDZMVE1mNUh2U3hNNDFpcUQxUQ?oc=5",
      "zaman": "2026-12-13T21:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "BBC World",
+    "Guardian World",
+    "© Bashar Taleb, AFP"
+   ],
+   "ilk": "2026-12-12T16:35+00:00",
+   "son": "2026-12-13T20:15+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+     "link": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
+     "zaman": "2026-12-12T16:35+00:00"
+    },
+    {
+     "kaynak": "© Bashar Taleb, AFP",
+     "baslik": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+     "link": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike",
+     "zaman": "2026-12-12T16:45+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+     "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-13T20:15+00:00"
     }
    ]
   },
@@ -2548,39 +2539,6 @@
      "baslik": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbUJGQVlRSTRkdjcxSnJCeFpMRlRzVER5alE3SWxxV2dNMHhhV0hTcG1tUWFmMVFTVWxELXpxak1RVG1QUXhBR0JpQWQxSm12dmpVTC1ld0hpVWxud0VSRnhCYTRPLVpaM3poblliQzFJZHpxR2xTM1R6X2l2blBSUU9Cb3Q3SHE4Z3pia1BxMGctcEpmUUdpRHZUZ2tMTUMwQ0dvbtIBqgFBVV95cUxNTUF5SEt1YXdLWTZNeHhaNmNyOTN3NFYxajZnMFdXYnZnOWpQVDE3Wlc2eFdZRmJIOUlOalpoaUQ1ZTlGb0FyZGk2dXhXWUVHQTBETFJBSUxfb2tMRjZmcWlhLU95dEEzam4xUkJibFZKUEdXcVlMUzl2TEZCemNOQkd2b1dhbEkwblRlU01ZTjlXWlZwSzkxclVXNnFoLTBSTHZsYlR4bEwwZw?oc=5",
      "zaman": "2026-12-13T09:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trump condemns Milwaukee mosque shooting",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-12T16:01+00:00",
-   "son": "2026-12-13T00:01+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Shooting reported at Islamic center in Milwaukee",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWGt5LThDMXYwRkRVSTlJNy1vbDh5YlJWZlRtUUF4VUpobEtqNTg4NGYwQVVBcmxfVlFDcUcyeWg5cXNXX0hqazBJczVvWk9XdTJNUlJudFJLYkJtT0tDUlhheFdxWkg5MGhKNUNlZUx0d0RzLUVDN01YQkpULURGY3luZ3NNMmp3SWJZZUoxb1kxYWlhS1RZby1n?oc=5",
-     "zaman": "2026-12-12T16:01+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Trump condemns Milwaukee Islamic center shooting, praises bystander’s intervention",
-     "link": "https://www.aa.com.tr/en/americas/trump-condemns-milwaukee-islamic-center-shooting-praises-bystander-s-intervention/4157039",
-     "zaman": "2026-12-12T18:15+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Trump condemns Milwaukee mosque shooting",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss",
-     "zaman": "2026-12-13T00:01+00:00"
     }
    ]
   },
@@ -3898,34 +3856,6 @@
    ]
   },
   {
-   "baslik": "Yemeni government says four people killed in Houthi strike on coast guard headquarters in Aden",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-12T16:01+00:00",
-   "son": "2026-12-12T22:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "4 killed, 2 missing in Houthi attack on Coast Guard headquarters in Yemen’s Aden",
-     "link": "https://www.aa.com.tr/en/middle-east/4-killed-2-missing-in-houthi-attack-on-coast-guard-headquarters-in-yemen-s-aden/4156943",
-     "zaman": "2026-12-12T16:01+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Yemeni government says four people killed in Houthi strike on coast guard headquarters in Aden",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSFhlaTVvSkV5b0RIYVg5ZHNtODBKYW83N0VldWF6d25yX19vQ3U0cG5GOFI4YTRkenh3SVFrY09kVXRTSHNLNHZ4V0FLbWFHcUpfM1hXdzNJOWN5dGZzRmVzUWp0Q2ZaUE1oQkFTREtUSWQ3NVJHWE5Pb2NxSkNfc253YXdzVTFyeXh2VDlzbExsT3hleDRVQ2dzZnJmSlo4Wm5ZNGVQVDZIN0lOQ1l3ZEFkTjFhd0NVZXIxdnd1eXJiWnVZV0MyaHdVOGhqTElsQmJ2X2NtOA?oc=5",
-     "zaman": "2026-12-12T22:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Trump urges Zelenskyy to make deal to end Ukraine war",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4152,6 +4082,32 @@
      "baslik": "UK Atomic Energy Authority hit by ‘cyber incident’; says operational sites still secure",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeUtOTWtBckF5eWs5R1N5OC1oOVNsdFdGNGNHV3FheEdhYkdLVmczQUlvWTFjcGo1OWpVZlRiemRYQlh5UEVyd3VhUVVGZzJmbEJWdndxV3NuaVdEb291UXZfU1VJTnd5Tmp5RzNGUDBBTGJoZ2wwWnF5NFl5UEhKb2FyRzBXT205eXRoWG9zRXp2bUJ4MXlUZXhhMmJQaUJFcVYyVmo5YzFOZmltZnZsNEhnbVJRZ9IBuwFBVV95cUxNMEhKX2VMN1hCYXpVRi1rM0k2dWRLaEtLRkttekRvWnl5N0YxVFJYNG4xd2FVM1Fvb0dSUXZKQXd5S1hCQmJWemxpWnVUSTd0OXQtRDN4Ujl5VnhPX2RfZEdxaUFZMkNtRktfM3pGeE00dk4zNWo2ZmR6NDBCYXpvbUlqd2U5OTlnblZPOV94YXZRVXh2blVHOGZ6LU94cEJ6OGNiQUF0MzJ5LW10YXBvcUxrdTBlQXU3b3Zn?oc=5",
      "zaman": "2026-12-12T18:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Paul Martin, Who Ended Canada’s String of Deficits, Dies at 88",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-13T22:30+00:00",
+   "son": "2026-12-14T00:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Paul Martin, Who Ended Canada’s String of Deficits, Dies at 88",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTENWeDl0dFd3cUVCM1VWcjJPVG5QOGlkUjdRTVdibThwc2s4MWMxblpBODQ3RkhxN3dLVF9POEx6Tm82ZWY0Z2I0VDc5WGNaVEQ5dG12M25uVUlQbVVfanlvY1E3dHdIZ0pNcUoxWnN3UzhEMFAzZ0FMbjNncl9ycTFnSE5oNUdPSEJkN09jUmhzdmtqa2RIRWRyeWVzQ2V4eXhkOU1qa1RRaEl2WUNKTA?oc=5",
+     "zaman": "2026-12-13T22:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Paul Martin, Who Ended Canada’s String of Deficits, Dies at 88",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTENWeDl0dFd3cUVCM1VWcjJPVG5QOGlkUjdRTVdibThwc2s4MWMxblpBODQ3RkhxN3dLVF9POEx6Tm82ZWY0Z2I0VDc5WGNaVEQ5dG12M25uVUlQbVVfanlvY1E3dHdIZ0pNcUoxWnN3UzhEMFAzZ0FMbjNncl9ycTFnSE5oNUdPSEJkN09jUmhzdmtqa2RIRWRyeWVzQ2V4eXhkOU1qa1RRaEl2WUNKTA?oc=5",
+     "zaman": "2026-12-14T00:01+00:00"
     }
    ]
   },
@@ -4787,6 +4743,32 @@
      "kaynak": "The New York Times",
      "baslik": "31.5 Million Nutribullet Blenders Are Recalled After Reports of Cuts and Burns",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOTNrN0R6dkwwa1k3X0hMYkJrMktLeXlxRHA4MFpvTklhSWdKSEJsYUJHSHdXaXpLVnRJaWcxSXNqVjNpRlNuUVRUWjlZaGp2TDRqQUo2NElKTzg4LUJZUTBpbzVIMEw0Z3dnNUJLWDJrZ19zMGZ0cmZSR2d4bzRxQQ?oc=5",
+     "zaman": "2026-12-13T22:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "2 reported dead in Israeli strike in Jabalia area of northern Gaza",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Middle East Eye",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-13T21:45+00:00",
+   "son": "2026-12-13T22:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Two Palestinians killed, others injured in Israeli strike on Jabalia in northern Gaza",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbWI5ZEdsOGpoZlBZWm9Ld1hKekZrcmtVdjZ0bE5ScFh5eTM2TnBQTkhuQVhWQml3ZVY4aXBxSWU3c0RZVmlPT1l6dy00LUxwd0o3WElCRXAtV3U3eTZYamoxa0NQTVk1aURqUHZXanhkQ0cxYm5PeXpKUllQMzVCVTRJVTR4S2pTWkNWaE5KWlhENVNzR0hNLXFlbXpqR1EyN0htNVh6QkFHZ1FIb3JhWDFMQmxjZDNibXh2VXU2QVhHZ1VEaGc?oc=5",
+     "zaman": "2026-12-13T21:45+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "2 reported dead in Israeli strike in Jabalia area of northern Gaza",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTmhJdjdDWEVNdC11UlhwdkhyQ19pejRfU0VPT29aRGF2eDJ0S3lnZTlWNjRxSDktLWxLVlZlY2IzVWxUN25GbXZWQUZYZlFlTkp3YV81d2p6Q3hMaXpjU09LTk5LU2JybEtBTDRRZk1TWkJBTXJpckVpOGtFT0xTS29qU0YzS0JyZFNWQVFQT0NCRlIwbGl5bXlSVUFWcXRkYjlGYmh0eDRvc1l3ajdnaFRn?oc=5",
      "zaman": "2026-12-13T22:15+00:00"
     }
    ]
@@ -5830,6 +5812,97 @@
    ]
   },
   {
+   "baslik": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "BBC World"
+   ],
+   "ilk": "2026-12-12T23:31+00:00",
+   "son": "2026-12-14T00:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+     "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-12T23:31+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
+     "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-14T00:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Four Houthi ballistic missiles target Yemen's Marib city",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Middle East Eye"
+   ],
+   "ilk": "2026-12-14T00:01+00:00",
+   "son": "2026-12-14T00:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Four Houthi ballistic missiles target Yemen's Marib city",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObXoxRFN2aWRXUkpQbkR4aEtmOWtuM0tvdkFEVGxEOUlYV040OGNyVEp0aVM4UlcwYzVJT2gxWnNPTFZIWUoxVTlERzVGY0tMUUlLNTdvck5zX2lVdFNzU0c1cE5aWjlhMjJXQ2VkSHN1ZWtWblUwMUVjamJET3cxdlExcXRpTjVuZ0Etd0lOZG5icThpRllkVjJyNDE1cWY2WVJzVWhsN1ZfVFl2Mmlyc1JR?oc=5",
+     "zaman": "2026-12-14T00:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Monash IVF Patient Data Leaked as Australia Battles Cyberattacks",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-14T00:01+00:00",
+   "son": "2026-12-14T00:01+00:00",
+   "hikaye": [
+    "siber-saldirilar",
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Monash IVF Patient Data Leaked as Australia Battles Cyberattacks",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcVQyLWlhbXE3ZW5qQUdrUjBOQTRLb3Z1VEY3bTJrc2NLTUFpZm5JSFhvSlBaQ3R6MElrRURUd1JYX0MxSW5Qd1VUeFNxNi1vZk1RQzhDaHZXV0NkQnpONUJuazQ5cEpmNnFkbk12dzM0aHBreDY3Mlo1QXFWbEUtcDVIQnMzUlR3OEtrT2VfQnBUdXlkV0FmSnhJa3A0WFZma0pJaV92OWF3T1BMV21ER2tpSGJLUQ?oc=5",
+     "zaman": "2026-12-14T00:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Data centers are eyesores. Better design could help more than just their looks",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "NPR"
+   ],
+   "ilk": "2026-12-14T00:01+00:00",
+   "son": "2026-12-14T00:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "NPR",
+     "baslik": "Data centers are eyesores. Better design could help more than just their looks",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVTU3aC12Ri1YN2tsQWpkcXVVTXAxYmtCT3NiLVBtam1DM0xPZXVwNXN3bEhvbEF1bjV3LXNEV21IUDBIQS16UEEzM3podloxS0hNUkxMUmphQy1RdExUWG5PYzZFTXZRSFc1eGFWS3I0Rk1ITXJYb3lEc1JscE5iQUJuSTZDZw?oc=5",
+     "zaman": "2026-12-14T00:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "EU backs Christmas and New Year ceasefire initiative in Ukraine war",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -6123,90 +6196,6 @@
      "baslik": "Woolworths suffers $180m hit after cyber-attack as supermarket warns of further losses",
      "link": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
      "zaman": "2026-12-13T23:29+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Spain: Standing ovation for Puigdemont on his return to Catalan parliament",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Euronews"
-   ],
-   "ilk": "2026-12-13T23:15+00:00",
-   "son": "2026-12-13T23:15+00:00",
-   "hikaye": [
-    "ispanya-siyaset"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Spain: Standing ovation for Puigdemont on his return to Catalan parliament",
-     "link": "https://www.euronews.com/video/2026/12/12/spain-standing-ovation-for-puigdemont-on-his-return-to-catalan-parliament",
-     "zaman": "2026-12-13T23:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "COMMENTARY: Don't rule out Asian chipmakers just yet",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-13T23:15+00:00",
-   "son": "2026-12-13T23:15+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "COMMENTARY: Don't rule out Asian chipmakers just yet",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa3RGYTZDdHBlUll5UHdtdjJCU0o2bDVzRTFMTTBqLW9zbER5ZzFOYWhTSDFMRjVMdUFGeEFIY2hEX3JsTW5zcDFCdVhETncwMGJWMURFWEFtTVVWeWNQMzdZNDFPem1fN3lxQldCVFNELU1YZVoxMjhzbHJkNkQ3dnFDV1pyeFRtTlBCazRzWEhYLXNwWHRXWkFvOFBzTUFoSFlzQVBFQ1lRRzdTTXliRTF0dEVhX0tFeUlrcVJnMklmLVQwNnI3dQ?oc=5",
-     "zaman": "2026-12-13T23:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "David Lisnard’s surge is upending France’s presidential race",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "The Economist"
-   ],
-   "ilk": "2026-12-13T23:15+00:00",
-   "son": "2026-12-13T23:15+00:00",
-   "hikaye": [
-    "fransa-siyaset"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "The Economist",
-     "baslik": "David Lisnard’s surge is upending France’s presidential race",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc1JwNmNNRFI0UFdFTlFWXzFGOHFEOVJVQi1nZ0Q1N1pZeFZGdTI2TGMyRGpXUnBjbF9YMml2ZWlNY2Y1VDNXZXBTRDl3bUMyLV9ORXU4ZDlPSjVTNnFnYy1uSkJ6bzJyWTVLYzJXeVdycHNWOURqSlBBaHFTbGI5UlJaT1piaUl3ME1Pb0NNTHg4VDAtLTllaEZPZ09VN1lPblVvbw?oc=5",
-     "zaman": "2026-12-13T23:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Nations build new spy agencies for era of gray-zone attacks and AI upheaval",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "The Washington Post"
-   ],
-   "ilk": "2026-12-13T23:15+00:00",
-   "son": "2026-12-13T23:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "The Washington Post",
-     "baslik": "Nations build new spy agencies for era of gray-zone attacks and AI upheaval",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVGdJcE5RT3pieDZ4andEdm5YYVhEVEFZNy1MaFZOalhaZWxWWF9aNFVtd1lCVXg3M3l5dW92YkdfSjJyZGlwUUdMTHdZNnlmT2ZwODZ5bnM5NXZIMElyeUkyRkJGM0Zqc0NicUVfQWlpWC1ydUlMNGZSamg4UXh0YmxZbDI1Zm9PS1BsYVpBaU10V2J6MlVzMTB0eFEwaThXU003SzMxdXRGRjZBM2Nuei1yYWhFWXF0Snc?oc=5",
-     "zaman": "2026-12-13T23:15+00:00"
     }
    ]
   }
