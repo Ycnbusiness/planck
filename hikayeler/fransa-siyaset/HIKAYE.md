@@ -21,6 +21,7 @@ Fransa'da azınlık hükümeti 2027 bütçesini parlamentodan geçirmeye çalı�
 | 2026-12-08 | Hükümet | 2027 sosyal güvenlik bütçesinin ilk bölümünde 49.3 kullanıldı; sol partiler güvensizlik önergesi hazırlıyor | bütçe geçişi ↑ | bedelli (güvensizlik riski) | zayıf | Reuters, Rio Times |
 | 2026-12-11 | Fransa hükümeti | Sosyal güvenlik bütçesinde 49.3 sonrası güvensizlik önergelerini atlattı | istikrar | orta | zayıf | DW, France 24, Guardian |
 | 2026-12 | Lecornu hükümeti | 2027 sosyal güvenlik bütçesine 49.3; güvensizlik önergeleri reddedildi | hükümet ayakta | asıl bütçe hâlâ bekliyor | orta | LCP, Toute l'Europe |
+| 14.12.2026 | Lecornu hükümeti / RN | 49.3'le geçen bütçe bölümlerine karşı dört gensoru daha düştü; RN karşı oy vermedi | bütçe lehine | RN için emeklilere vergi muafiyeti tavizi | orta | Euronews, Bloomberg, Reuters |
 
 ## Denge
 Olumsuz ağır basıyor: azınlık hükümeti her oylamada muhalefete muhtaç, taviz bütçe açığını büyütüyor; ama fesih Cumhurbaşkanı için de yüksek bedelli olduğu için kısa vadede düşük ihtimal.

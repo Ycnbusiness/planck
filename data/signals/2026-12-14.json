@@ -264,10 +264,142 @@
    "event": "Oğuz Kaan Salıcı'nın CHP genel başkanlığına adaylığını açıklayacağı bildirildi (BBC Türkçe, Diken).",
    "rationale": "Kırmızı çizgi — olasılık yok (§9: siyasetçinin görevi/seçim). Yalnız kayıt.",
    "yonlendirme": "kirmizi-cizgi"
+  },
+  {
+   "id": "fransa-butce-gensoru",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "avrupa",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-11-10-fransa-butce": [
+     40,
+     57
+    ]
+   },
+   "lr": "2 (orta)",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.69,
+   "K": 1,
+   "onem": 0.69,
+   "turkiye_bagi": 0,
+   "kuresel_onem": "|Δ 17| × etki 2 = 34",
+   "event": "Lecornu hükümeti 49.3 ile geçen bütçe bölümlerine karşı dört gensoruyu daha atlattı; RN karşı oy vermedi.",
+   "sources": [
+    "Euronews",
+    "Bloomberg",
+    "Reuters/AP (akış)"
+   ],
+   "yonlendirme": "Dosya (pq/pp yok)",
+   "hikaye": "fransa-siyaset"
+  },
+  {
+   "id": "riyad-husi-iha",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-06-suudi-havalimani": [
+     36,
+     36
+    ],
+    "pb-2026-12-06-thy-suudi": [
+     24,
+     24
+    ]
+   },
+   "lr": "1 (havalimanı durdurma yok; yeni saldırı ile kalan sürenin kısalması dengelendi)",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 3,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "event": "Koalisyon, Riyad'da sivil simgeye yönelen Husi İHA saldırısını önlediğini açıkladı; AFP Faisaliah Kulesi yakınında patlama ve duman bildirdi; kayıp ve uçuş durdurma yok.",
+   "sources": [
+    "Al Arabiya",
+    "AFP/FMT",
+    "Reuters",
+    "Anadolu",
+    "MEE"
+   ],
+   "yonlendirme": "Dosya",
+   "hikaye": "yemen-husi-suudi"
+  },
+  {
+   "id": "rusya-tatil-ateskesleri",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "on-catisma-rusya-ateskes": [
+     13,
+     13
+    ],
+    "pb-2026-11-15-ukrayna-gorusme-turkiye": [
+     24,
+     24
+    ]
+   },
+   "lr": "1 (12.12'de fiyatlandı; üçüncü ateşkes eklendi, genel ateşkes kriteri dışı)",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 0,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "Rusya Savunma Bakanlığı 24–26 Ara, 31 Ara–2 Oca, 6–8 Oca için 48 saatlik ateşkesler ilan etti; karşılık verilmezse yanıt uyarısı. Kiev'den ilk saatlerde resmî yanıt yok.",
+   "sources": [
+    "AP",
+    "Meduza",
+    "BBC",
+    "DW",
+    "Kyiv Independent"
+   ],
+   "yonlendirme": "Dosya",
+   "hikaye": "rusya-ukrayna"
+  },
+  {
+   "id": "g20-xi-trump-petrol",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "sorular": {},
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "event": "Xi G20 açılışında ticaret kısıtlamalarına karşı uyardı; Trump ABD petrolünü Çin'de rafine ettirme anlaşması umduğunu söyledi. Erdoğan–Trump görüşmesi TSİ 22:15'e planlı (Daily Sabah).",
+   "sources": [
+    "Tribune/ANI",
+    "Anadolu",
+    "Bloomberg"
+   ],
+   "yonlendirme": "Dosya 1. madde metnine eklendi; ayrı madde yok",
+   "rationale": "Somut adım yok, haber kapısı <4"
   }
  ],
  "ogle_taramasi": {
   "pencere": "14.12 04:00 → 12:25 TSİ",
   "not": "5 olay. Ana akış adayı (İngiltere siber atfı, S×K 4,6) §10.5 günlük tavanı nedeniyle Dosya'ya yönlendirildi; ÖNEMLİ. on-siber-yeni-devlet-atfi EVET kapandı; ABD–İran ateşkes %8→%7. Ses ve İz §10 v3 ile kapandığı için PILOT aday listesine satır eklenmedi. WebFetch izinleri cevapsız kaldı; olgular arama özetleri + akış kümesi başlıklarıyla doğrulandı."
+ },
+ "aksam_taramasi": {
+  "pencere": "14.12 12:25 → 20:10 TSİ",
+  "not": "3 yeni Dosya maddesi (Fransa bütçe 40→57, Riyad İHA, Rusya tatil ateşkesleri); Çin depremi 62 ölüye güncellendi; G20 maddesine Xi eklendi. Önemi ≥12 olay yok; yeni Olay ve Cevap üretilmedi. Yeni Peki Biz? sorusu açılmadı. 2031 endeksi değişmedi. Zayıf sinyal: İsrail'in yeni hükümetinin 7 Ekim devlet soruşturması, Stellantis'in 9 fabrikayı durdurması, BP'nin Kuzey Denizi'nden çıkışı (sabah penceresi), Belçika hükümetinin düşmesi (12.12, eski)."
  }
 }
