@@ -141,6 +141,133 @@
     "AP"
    ],
    "yonlendirme": "Dosya"
+  },
+  {
+   "id": "ingiltere-rusya-siber-atif",
+   "ogle": true,
+   "class": "SARI",
+   "risk": "siber",
+   "delta": 0,
+   "sorular": {
+    "on-siber-yeni-devlet-atfi": [
+     55,
+     "kapandı: evet"
+    ]
+   },
+   "lr": "kapanış (belirleyici)",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 2.3,
+   "K": 2,
+   "onem": 4.6,
+   "turkiye_bagi": 0,
+   "event": "Birleşik Krallık hükümeti, Haziran 2026'daki enerji sektörü siber saldırısını 'neredeyse kesin' değerlendirmesiyle Rusya FSB'sine bağlı birime (Centre 16) atfetti ve birime yaptırım açıkladı (14.12).",
+   "rationale": "on-siber-yeni-devlet-atfi (%55) tarihinden önce EVET kapandı (öğle hakem). S×K ana akış eşiğinin üstünde, ancak Anayasa §10.5 günlük tavan (1 ana içerik; G20 dolu) → 11.12 emsaliyle Dosya 2. madde + Cuma Dedik/Oldu taslağı. Kart gövde metinleri bu çalıştırmada okunamadı (WebFetch izni); 5+ bağımsız yayıncı başlığı + Reuters/US News arama özeti. Rusya'nın tepkisi kontrol edilemedi.",
+   "sources": [
+    "https://www.usnews.com/news/world/articles/2026-12-14/uk-almost-certain-russia-behind-energy-cyberattack-burnham-says",
+    "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510",
+    "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+    "AP, Bloomberg, AA, CNBC (akış kümesi)"
+   ],
+   "hikaye": "siber-saldirilar",
+   "yonlendirme": "ÖNEMLİ · Dosya 21:00 (2. madde) — §10.5 tavanı; kapanış kartı posts/2026-12-14-kapandi-on-siber-yeni-devlet-atfi (Cuma 18:00)",
+   "editor": "DÜZELT → uygulandı → YAYINLA (ayrı editör alt çalıştırması, 2 tur)"
+  },
+  {
+   "id": "kuveyt-iha-saldirisi",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-11-18-abd-iran-ateskes": [
+     8,
+     7
+    ]
+   },
+   "lr": "0,8",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.22,
+   "K": 3,
+   "onem": 0.67,
+   "turkiye_bagi": 1,
+   "event": "İran Devrim Muhafızları, ABD'nin 13.12 gecesi Hengam adasındaki iletişim kulesini vurmasına karşılık 14.12 sabahı Kuveyt'teki Ali Al Salem üssüne (ABD kullanıyor) İHA saldırısı düzenlediğini açıkladı; Kuveyt Dışişleri 'tehlikeli tırmanma' ve egemenlik ihlali dedi. Hasar/kayıp bildirilmedi.",
+   "rationale": "Karşılıklı askerî eylem; ateşkes yönünde zayıf olumsuz (LR 0,8; %8→%7). Aynı hikâye bugün Story'de (Hürmüz) → Dosya'daki Hürmüz maddesine eklendi. K=3: Körfez'deki Türk okurunun güvenliği/seyahati.",
+   "sources": [
+    "https://abcnews.com/International/wireStory/iran-claims-drone-attack-kuwaits-ali-al-salem-138898360",
+    "Reuters: Iran's IRGC says it targeted US drone communication centre in Kuwait",
+    "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
+    "Euronews: Kuwait slams 'dangerous escalation'"
+   ],
+   "hikaye": "abd-iran-savasi",
+   "yonlendirme": "Dosya 21:00 (3. madde, Hürmüz ile birleşik)",
+   "editor": "DÜZELT → uygulandı → YAYINLA"
+  },
+  {
+   "id": "meta-azure-kesintileri",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "14.12 sabahı Meta (WhatsApp, Instagram, Facebook) küresel erişim sorunu, birkaç saat içinde düzeldi; neden açıklanmadı. Ayrı olarak 13.12 akşamından itibaren Microsoft Azure Storage kesintisi (Microsoft: siber olay kanıtı yok) IndiGo'da 230+ iptal, 870 gecikmeye ve Hint bankalarında aksamaya yol açtı. İki olay arasında bağlantı doğrulanmadı.",
+   "sources": [
+    "Reuters (Meta recover; IndiGo 231 iptal)",
+    "CNBC, Euronews, Guardian, AA, Hürriyet (akış kümesi)",
+    "https://www.thenationalnews.com/future/technology/2026/12/14/meta-platforms-whatsapp-and-instagram-hit-by-service-disruption/"
+   ],
+   "yonlendirme": "Zayıf sinyal (haber kapısı 3)"
+  },
+  {
+   "id": "cin-gansu-deprem-guncelleme",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "",
+   "delta": 0,
+   "sorular": {},
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "event": "Gansu depreminde ölü sayısı en az 61'e çıktı (Reuters, Al Jazeera, AP). Sırbistan fabrika patlamasında ölü 14.",
+   "rationale": "Kırmızı çizgi (deprem) — olasılık yok; Dosya metinleri güncellendi.",
+   "yonlendirme": "Dosya metni güncellendi"
+  },
+  {
+   "id": "chp-genel-baskan-adayligi",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "",
+   "delta": 0,
+   "sorular": {},
+   "S": 0,
+   "K": 0,
+   "onem": 0,
+   "event": "Oğuz Kaan Salıcı'nın CHP genel başkanlığına adaylığını açıklayacağı bildirildi (BBC Türkçe, Diken).",
+   "rationale": "Kırmızı çizgi — olasılık yok (§9: siyasetçinin görevi/seçim). Yalnız kayıt.",
+   "yonlendirme": "kirmizi-cizgi"
   }
- ]
+ ],
+ "ogle_taramasi": {
+  "pencere": "14.12 04:00 → 12:25 TSİ",
+  "not": "5 olay. Ana akış adayı (İngiltere siber atfı, S×K 4,6) §10.5 günlük tavanı nedeniyle Dosya'ya yönlendirildi; ÖNEMLİ. on-siber-yeni-devlet-atfi EVET kapandı; ABD–İran ateşkes %8→%7. Ses ve İz §10 v3 ile kapandığı için PILOT aday listesine satır eklenmedi. WebFetch izinleri cevapsız kaldı; olgular arama özetleri + akış kümesi başlıklarıyla doğrulandı."
+ }
 }

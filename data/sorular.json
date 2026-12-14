@@ -1712,9 +1712,13 @@
    "motor": 50,
    "p": 55,
    "ilk_p": 55,
-   "durum": "acik",
-   "sonuc": null,
-   "kapanis": null,
+   "durum": "kapandi",
+   "sonuc": 1,
+   "kapanis": {
+    "t": "2026-12-14",
+    "kaynak": "https://www.usnews.com/news/world/articles/2026-12-14/uk-almost-certain-russia-behind-energy-cyberattack-burnham-says",
+    "not": "14.12.2026: Birleşik Krallık Başbakanı ve hükümeti, Haziran 2026'daki enerji sektörü siber saldırısını Rusya'nın FSB'sine (Centre 16) 'neredeyse kesin' değerlendirmesiyle resmen atfetti ve birime yaptırım açıkladı (Reuters/US News, DW, AP, Guardian, Bloomberg, AA, CNBC). Öğle taraması kapattı; tahmini yazan görev değil."
+   },
    "gecmis": [
     {
      "t": "2026-11-11",
@@ -2523,7 +2527,7 @@
    ],
    "on_otopsi": "Yanılırsak: Şenzen zirvesi sonrası Çin aracılığı hızlandırdıysa.",
    "motor": 20.0,
-   "p": 8,
+   "p": 7,
    "ilk_p": 18,
    "durum": "acik",
    "sonuc": null,
@@ -2558,6 +2562,12 @@
      "p": 8,
      "motor": 20.0,
      "neden": "14.12: ABD Başkanı İran'a karşı 'saldırıya geçebiliriz' dedi (AA, CNBC, Al Jazeera); İran 13 Aralık'ta beş tankerin mayına çarptığını iddia etti, ABD yalanladı (Reuters, Times of Israel). Arabuluculukta yeni adım yok. LR 0,8."
+    },
+    {
+     "t": "2026-12-14",
+     "p": 7,
+     "motor": 20.0,
+     "neden": "14.12 öğle: ABD'nin 13.12 gecesi Hengam adasındaki iletişim kulesini vurmasının ardından İran Devrim Muhafızları 14.12 sabahı Kuveyt'teki Ali Al Salem üssüne İHA saldırısı düzenlediğini açıkladı; Kuveyt Dışişleri 'tehlikeli tırmanma' ve egemenlik ihlali dedi (AP, Reuters, Al Jazeera, Euronews). Karşılıklı saldırı, ateşkes yönünde zayıf olumsuz: LR 0,8."
     }
    ],
    "bagli": "on-catisma-abd-iran-anlasma"

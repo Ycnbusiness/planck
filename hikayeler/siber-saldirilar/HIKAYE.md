@@ -38,6 +38,7 @@ Kasım'da Batı'da kamu ve ticari altyapıya peş peşe siber olaylar yaşandı:
 | 10.12.2026 | Changi Airport Group | bulut ortamına yetkisiz erişim (6.12 tespit); ~1,7 milyon yolcunun pasaport dahil rezervasyon verisi sızdı, kart verisi yok | siber risk yukarı | bedelli (açıklama) | orta | AsiaOne, AP, AA, BBC |
 | 2026-12-11 | Maryland | Yapay zekâ destekli siber saldırılar nedeniyle olağanüstü hal | tırmanma | orta | zayıf | Guardian, AA |
 | 2026-12-12 | APEXX (Londra merkezli ödeme işlemcisi) | Ryanair, Wizz Air ve Jet2 müşterilerinin verileri tedarikçi üzerinden çalındı (575 binden fazla yolcu) | tedarikçi zinciri riski yukarı | bedelli (veri koruma bildirimleri, APEXX Ryanair ödemelerinden çekildi) | orta | Reuters/CP24, BBC/Gulf News |
+| 14.12.2026 | Birleşik Krallık hükümeti | Haziran 2026 enerji sektörü siber saldırısını 'neredeyse kesin' değerlendirmesiyle Rusya FSB'sine (Centre 16) resmen atfetti, birime yaptırım açıkladı; Başbakan G20'de Putin'e sorunu açacağını söyledi | devlet atfı / caydırma | bedelli (yaptırım) | güçlü | Reuters, AP, DW, Guardian, Bloomberg, AA |
 
 ## Denge
 Atıf yönüne hafif eğilim: olay sıklığı artıyor ve gemi hack soruşturması İran'ı adıyla gündeme getirdi; ama resmî atıf süreçleri haftalar-aylar sürüyor ve son üç olayın hiçbirinde atıf yok.
