@@ -1,12 +1,17 @@
 {
- "guncelleme": "2026-12-14T19:45+00:00",
+ "guncelleme": "2026-12-14T20:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2246,
+ "kume_sayisi": 2245,
  "hatali_akislar": {
-  "France 24": "HTTP Error 403: Forbidden",
+  "Middle East Eye": "HTTP Error 429: Too Many Requests",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "Google News TR": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 275,
+ "iki_kaynakli": 278,
  "kumeler": [
   {
    "baslik": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
@@ -777,59 +782,6 @@
    ]
   },
   {
-   "baslik": "Carney pays tribute to former Canadian Prime Minister Paul Martin",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "AP News",
-    "Anadolu (EN)",
-    "BBC World",
-    "DW",
-    "The New York Times"
-   ],
-   "ilk": "2026-12-14T02:30+00:00",
-   "son": "2026-12-14T13:31+00:00",
-   "hikaye": [],
-   "puan": 10,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "Canada's former Prime Minister Paul Martin dies aged 88",
-     "link": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-14T02:30+00:00"
-    },
-    {
-     "kaynak": "The New York Times",
-     "baslik": "Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pbGlOdjllS0dramgydGg5b0xOandhVlJnUzVhYlRHeF8zbVUzcC0teUw0TzlEVXdNRzhJTUtaTWtUOHUyWjZNQ3JUOXFVTmNTT2JXVGFQVU9HNk1kRVNNR3lMWWl4aUdYRVd0ellXdjdtRVJoOWc?oc=5",
-     "zaman": "2026-12-14T02:45+00:00"
-    },
-    {
-     "kaynak": "DW",
-     "baslik": "Former Canadian Prime Minister Paul Martin dies at 88",
-     "link": "https://www.dw.com/en/former-canadian-prime-minister-paul-martin-dies-at-88/a-80214602?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-14T02:54+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Former Canadian Prime Minister Paul Martin dies at 88",
-     "link": "https://www.aa.com.tr/en/americas/former-canadian-prime-minister-paul-martin-dies-at-88/4157929",
-     "zaman": "2026-12-14T08:01+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Former Canadian prime minister Paul Martin dies at 88",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZUQwZFZaaUpsSjZQTXVjMFJBV3FxOUNVVGZsRjd4V3dJOUFoM3prZlB4eF82WU1LdGFOVmNHYWdUaDhucXkzVnVFbV9jYzBud3lVc0dQWVc4MWxBZmZfN1NHOS1NMkVIcHBBMzJqOHNGbmVVNXlNZnY5aWtPRDNXOXhqWXJVdjRqN2h4UExpcmpvamNueVFqTTh4Y0xjUXNLT3M0WVAyWWVnOG1OQkp3Vg?oc=5",
-     "zaman": "2026-12-14T09:01+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Carney pays tribute to former Canadian Prime Minister Paul Martin",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOczJMYWl6YTgyelFLYmpRbUFnV1lpQUVDTmtlcFhqaHpnYk1LUXVQdE9LQTVsNnJHTm1reWFuODdvTzUxY2VDMDdkbXk0NGx0YjV1bzNMZW1FTmdpMlczeGRiTTE4LVNmbXE5bHN6b1hGMXAtQk5haWRvOXJXeUYxU1BBVFRZT3FVeXR4ZVVYQ2d5TC1QTHFsOUFuZ29BMzQwbk9sbzI2S2w0N2xqYXNRaWk1bEZlQzZBUnpXeHFXSTQ?oc=5",
-     "zaman": "2026-12-14T13:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "UK accuses Russia of cyberattack on energy sector this summer",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -1037,6 +989,41 @@
      "baslik": "Breaking with Netanyahu, Israel’s new government launches Oct. 7 inquiry",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNUxPVzBoSEYzY3N2Sl9zdkotMjdYRkF3U3NLMlNENVRxYkRKeF92QVlFX3gtbk1Ncmg1R2tnTEFRYWRvQTlrZVA5Z3FDa1lXN0FiYmJNaDQxTmloV2JPcXlwRVJRcWZZNHRINHhCdDdXdVdBTi0tc24teEhZRWdrdA?oc=5",
      "zaman": "2026-12-14T15:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Apple delays AI listening features for Apple Watch to 'address feedback'",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Bloomberg",
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-14T19:15+00:00",
+   "son": "2026-12-14T20:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQzg1U1dHbm0xVDk1Vko5eTFvR0xNVlU3OVIzSmJqRjF0YXRvZ2NxUGNNTFVTaXpYY0M3Q2VjOHFyRWpuX1pnRFFFVzU5NmhWcUhqcXdEYTczdFFST3VLbHZhdV9KTktGQ3lRdEZTMUJtUmZ2U2I2OVdGdUpONEhyTEszVTNHZnpwdDZ1V09PendERWdXMWMwVzFHekQwbmZ5b0tpM0plNThSZlpwVnpqTkV2dG5ZeUxfT1E?oc=5",
+     "zaman": "2026-12-14T19:15+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Apple delays AI listening features for Apple Watch to 'address feedback'",
+     "link": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+     "zaman": "2026-12-14T20:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Apple delays AI listening features for Apple Watch to 'address feedback'",
+     "link": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+     "zaman": "2026-12-14T20:01+00:00"
     }
    ]
   },
@@ -2318,6 +2305,35 @@
      "baslik": "Jerusalem Daily: Israel’s new government to investigate October 7 attacks",
      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/jerusalem-daily-israels-new-government-to-investigate-october-7-attacks?traffic_source=rss",
      "zaman": "2026-12-14T14:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-14T20:01+00:00",
+   "son": "2026-12-14T20:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi",
+    "abd-tarifeler"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
+     "link": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
+     "zaman": "2026-12-14T20:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
+     "link": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
+     "zaman": "2026-12-14T20:01+00:00"
     }
    ]
   },
@@ -3670,30 +3686,41 @@
    ]
   },
   {
-   "baslik": "Wheat Extends Drop on Argentina Outlook, Ukraine ‘Holiday’ Truce",
-   "kaynak_sayisi": 2,
+   "baslik": "Carney pays tribute to former Canadian Prime Minister Paul Martin",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
+    "AP News",
+    "Anadolu (EN)",
+    "DW"
    ],
-   "ilk": "2026-12-14T06:15+00:00",
-   "son": "2026-12-14T13:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
+   "ilk": "2026-12-14T02:54+00:00",
+   "son": "2026-12-14T13:31+00:00",
+   "hikaye": [],
+   "puan": 6,
    "linkler": [
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Wheat Extends Drop on Argentina Outlook, Ukraine ‘Holiday’ Truce",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVllqVFZFSUFuWFd6a0JGYkxERkJxNTJXTHdKX0lTN2lRcDVPM1VXUGZ5ZUtNYkN3SENrc0c3RFN2MWk5TWpfemtmSlhZNGRJUXVqTThxbmQ0MDRiRkZZWVBKSzVQT1JwR3BoZG5hZmhrMjFLZmRBNlhVRXpsd3VqdnFhTU9IUW52VE5kTUc5OFpFS2JROWZGclZPS0h2bm0zek4tamRrNU1rWGh4Q0lCV2h3?oc=5",
-     "zaman": "2026-12-14T06:15+00:00"
+     "kaynak": "DW",
+     "baslik": "Former Canadian Prime Minister Paul Martin dies at 88",
+     "link": "https://www.dw.com/en/former-canadian-prime-minister-paul-martin-dies-at-88/a-80214602?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-14T02:54+00:00"
     },
     {
-     "kaynak": "Bloomberg",
-     "baslik": "Wheat Extends Drop on Argentina Outlook, Ukraine ‘Holiday’ Truce",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVllqVFZFSUFuWFd6a0JGYkxERkJxNTJXTHdKX0lTN2lRcDVPM1VXUGZ5ZUtNYkN3SENrc0c3RFN2MWk5TWpfemtmSlhZNGRJUXVqTThxbmQ0MDRiRkZZWVBKSzVQT1JwR3BoZG5hZmhrMjFLZmRBNlhVRXpsd3VqdnFhTU9IUW52VE5kTUc5OFpFS2JROWZGclZPS0h2bm0zek4tamRrNU1rWGh4Q0lCV2h3?oc=5",
-     "zaman": "2026-12-14T13:45+00:00"
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Former Canadian Prime Minister Paul Martin dies at 88",
+     "link": "https://www.aa.com.tr/en/americas/former-canadian-prime-minister-paul-martin-dies-at-88/4157929",
+     "zaman": "2026-12-14T08:01+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Former Canadian prime minister Paul Martin dies at 88",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZUQwZFZaaUpsSjZQTXVjMFJBV3FxOUNVVGZsRjd4V3dJOUFoM3prZlB4eF82WU1LdGFOVmNHYWdUaDhucXkzVnVFbV9jYzBud3lVc0dQWVc4MWxBZmZfN1NHOS1NMkVIcHBBMzJqOHNGbmVVNXlNZnY5aWtPRDNXOXhqWXJVdjRqN2h4UExpcmpvamNueVFqTTh4Y0xjUXNLT3M0WVAyWWVnOG1OQkp3Vg?oc=5",
+     "zaman": "2026-12-14T09:01+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Carney pays tribute to former Canadian Prime Minister Paul Martin",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOczJMYWl6YTgyelFLYmpRbUFnV1lpQUVDTmtlcFhqaHpnYk1LUXVQdE9LQTVsNnJHTm1reWFuODdvTzUxY2VDMDdkbXk0NGx0YjV1bzNMZW1FTmdpMlczeGRiTTE4LVNmbXE5bHN6b1hGMXAtQk5haWRvOXJXeUYxU1BBVFRZT3FVeXR4ZVVYQ2d5TC1QTHFsOUFuZ29BMzQwbk9sbzI2S2w0N2xqYXNRaWk1bEZlQzZBUnpXeHFXSTQ?oc=5",
+     "zaman": "2026-12-14T13:31+00:00"
     }
    ]
   },
@@ -3950,38 +3977,32 @@
    "baslik": "Rescue teams race to reach 50 miners feared trapped after coal mine explosion in eastern India",
    "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)",
+    "BBC World",
+    "DW",
     "Reuters"
    ],
-   "ilk": "2026-12-14T02:30+00:00",
+   "ilk": "2026-12-14T09:31+00:00",
    "son": "2026-12-14T11:15+00:00",
    "hikaye": [],
    "puan": 6,
    "linkler": [
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "Forty Indian coal miners feared trapped after mine explosion",
-     "link": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
-     "zaman": "2026-12-14T02:30+00:00"
+     "kaynak": "BBC World",
+     "baslik": "Race to find survivors as dozens feared trapped in India coal mine",
+     "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-14T09:31+00:00"
     },
     {
-     "kaynak": "Reuters",
-     "baslik": "One dead, 50 feared trapped after coal mine explosion in eastern India",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2ZCQWd6TzFrWDUtZlhpbE1ndTFoZkh3VTBwcVJzS0JXMnU4RVJscDJETENiUHN3b0NuT0FpMXV5bFJVaDh3S05FNVp4aHNkZnZqMmh1TkdNdUNFN1k4MndMVUlXWVlkRk9Sd2ZFNmJRXzh4WFhkdnlFank3NnBxa3hseVk3dmYwNnZINXpjZ2hVVE10LTAxREd0TUFFVVlUV3JRY2pTcE0zeElra2JXSHZJY0xjc2RZVEZTRQ?oc=5",
-     "zaman": "2026-12-14T05:45+00:00"
+     "kaynak": "DW",
+     "baslik": "India: Dozens feared trapped after deadly coal mine explosion",
+     "link": "https://www.dw.com/en/india-dozens-feared-trapped-after-deadly-coal-mine-explosion/a-80217375?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-14T10:06+00:00"
     },
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Around 40 miners feared trapped after explosion at Indian coal mine",
-     "link": "https://www.aa.com.tr/en/asia-pacific/around-40-miners-feared-trapped-after-explosion-at-indian-coal-mine/4157828",
-     "zaman": "2026-12-14T06:30+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "2 killed, around 50 miners feared trapped after explosion at Indian coal mine",
-     "link": "https://www.aa.com.tr/en/asia-pacific/2-killed-around-50-miners-feared-trapped-after-explosion-at-indian-coal-mine/4157828",
-     "zaman": "2026-12-14T09:01+00:00"
+     "kaynak": "DW",
+     "baslik": "Dozens feared trapped after deadly coal mine explosion in India",
+     "link": "https://www.dw.com/en/dozens-feared-trapped-after-deadly-coal-mine-explosion-in-india/a-80217375?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-14T10:06+00:00"
     },
     {
      "kaynak": "Reuters",
@@ -4126,6 +4147,34 @@
      "baslik": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8yRTNrSDJiYjlmMi1HcUh1S1liSGdYSTFKS3k1aGhHaVNFZ3FBYlVwMEJrdGNGMjl4bWQtaGJac0FXYjJSZzFXWEpKRlRIVHo1VkFkUFB3eVpJXzZOZXhHVXg1cW1HMS1jY0N5V1BMZ25ub042blI3edIBfkFVX3lxTE1TTVRrSW56QWFsSlJTLUhyRGUxRVRnVXNiUmZGZFNwa2VDWk5zaEJ5b1dZbzZmWTUyY1ZTekRPeUU0YnRPUGVwTUJ5NXRaZXpMUnZ0ZVI0bXA1V25kNVZ5dnZKZEZjLWdTWDdia1ZnUXFwRHBmVXVKb1duRnM3Zw?oc=5",
      "zaman": "2026-12-14T06:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Wheat Extends Drop on Argentina Outlook, Ukraine ‘Holiday’ Truce",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-14T06:15+00:00",
+   "son": "2026-12-14T13:45+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Wheat Extends Drop on Argentina Outlook, Ukraine ‘Holiday’ Truce",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVllqVFZFSUFuWFd6a0JGYkxERkJxNTJXTHdKX0lTN2lRcDVPM1VXUGZ5ZUtNYkN3SENrc0c3RFN2MWk5TWpfemtmSlhZNGRJUXVqTThxbmQ0MDRiRkZZWVBKSzVQT1JwR3BoZG5hZmhrMjFLZmRBNlhVRXpsd3VqdnFhTU9IUW52VE5kTUc5OFpFS2JROWZGclZPS0h2bm0zek4tamRrNU1rWGh4Q0lCV2h3?oc=5",
+     "zaman": "2026-12-14T06:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Wheat Extends Drop on Argentina Outlook, Ukraine ‘Holiday’ Truce",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVllqVFZFSUFuWFd6a0JGYkxERkJxNTJXTHdKX0lTN2lRcDVPM1VXUGZ5ZUtNYkN3SENrc0c3RFN2MWk5TWpfemtmSlhZNGRJUXVqTThxbmQ0MDRiRkZZWVBKSzVQT1JwR3BoZG5hZmhrMjFLZmRBNlhVRXpsd3VqdnFhTU9IUW52VE5kTUc5OFpFS2JROWZGclZPS0h2bm0zek4tamRrNU1rWGh4Q0lCV2h3?oc=5",
+     "zaman": "2026-12-14T13:45+00:00"
     }
    ]
   },
@@ -4965,6 +5014,32 @@
      "baslik": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
      "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
      "zaman": "2026-12-14T03:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "David who? 'French Milei' Lisnard surges in presidential race",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "France 24"
+   ],
+   "ilk": "2026-12-14T05:15+00:00",
+   "son": "2026-12-14T20:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "David who? Little-known French conservative Lisnard gains momentum in presidential race",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ1YtUkljcE9JTERZYTJBeEtZcGluUGZmWWdPc0pUU2lma2lwNzdHNGpJMUdlR0tNcFh6Y1ZmLTZwOUlTZDF0dldoSFNPb1MzdTBUdjl0NVFYaXV5QmFFVTlFNXFBdUJfUnNoZVhzUEh2TnMxbWt1UGdjWjhndkU2WWNNSmgyRnlvekFZdnphVXVVeWhmY3kwVnBBTUNoWUZBLWNqTk1ZTzU?oc=5",
+     "zaman": "2026-12-14T05:15+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "David who? 'French Milei' Lisnard surges in presidential race",
+     "link": "https://www.france24.com/en/tv-shows/the-debate/20261214-david-who-french-milei-lisnard-surges-in-presidential-race",
+     "zaman": "2026-12-14T20:01+00:00"
     }
    ]
   },
@@ -6627,84 +6702,6 @@
      "baslik": "Liberty Global Backed £2 Billion Broadband Deal Blocked by UK",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObzNUOE5XaTE1MzFFazZlVXd0ZUlueGlzR0xWSzlhTjVTSmRLd09Vems5SjVmcmJlMC1CWXlETUNFU196RTVMVThmMDN4RnUtemRUOEN5VTdfc1pNS19qVGlhNXpsWFo5cGl4OERhVV9zeGxJamFvbGZrNTlGV0xiNGFPRGt6Z1ZrWGhpRzdodERWY1lvVVk4djltZXFkejYxdjR4R19kYzFHdzd6ZTNteQ?oc=5",
      "zaman": "2026-12-14T15:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "NYC tea brand leaving for California after Jacky Liang’s death",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Fox Business",
-    "PIX11"
-   ],
-   "ilk": "2026-12-14T04:15+00:00",
-   "son": "2026-12-14T14:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Fox Business",
-     "baslik": "Luxury tea brand to leave NYC over deadly Jacky Liang subway attack",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcENtcWh1azYyV1FFWnBBNkhXZnJtYWpjTHFmMmxiWUhmaml5bWlLZWIweVBsc0tVR0pnc0VfbmIzM0VvdklaWEJlR01sMV80WmdrOWZPQWlDbkhZWVJLODk1SzBNbWNVSEo2Q0tuRjlQYkp4ZHJyVl94Smx4RjljRTlWNHpnMlBuLUpLclczMVlCYlRKNXZpY1F3STZ3bTlE0gGmAUFVX3lxTE5YeUg3TUJqYXozU3hseVFBMF9fcUY4aExSV1Z2N2ZhbkdvMnl6VWtwdFpuM3doZ2dkYU9pMnl6TUVIR05FTW9GQ293dk1ucy1DREdubVNrMjhaQUczY3Y0TnA3bTkwZDk4QzNpbXd0ZV9NUGZFLUl1dENONTBlT0RsWktubzl5WWd0RzVEeVhCaTB2dDJIWGozcDB3MXNnYzBUaV9FdHc?oc=5",
-     "zaman": "2026-12-14T04:15+00:00"
-    },
-    {
-     "kaynak": "PIX11",
-     "baslik": "NYC tea brand leaving for California after Jacky Liang’s death",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVkhNRXVEWTFPVS1JZ2U5VEhjeWJXWE9xWVNDVHJVMDhMSFR2U3cyb3hrVDBDN1haNmNIekMwbUdPaUVGMlBwd2Z6a1g2VWYzVVUtSERhcFI1WHVQWGlJbk1CbEpyQjc2ZDNOZXZhNUx3YWhYRUhncU5zcFh5clQ5RVVDOE5LZ0ZLNVBIZ1pB0gGTAUFVX3lxTE94QXR1dTN4VVo5TVNEZUJMdk1wRWRDQl9wMEVLbW5FSmtOZWYwUFo5R3B6MzRSMFM1a1M2NWs3ZmFoQ3FJTVI0RG84RWJjRWpkZnZUOWNYaVd2SXR5NzVnaGpxVjdxektJTHhvT2hRMmZfWnVCczJxdGVKLU9oWkxCQWlDbTB2RkJCcllUUmQ2eTdIRQ?oc=5",
-     "zaman": "2026-12-14T14:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "YENİ Parti yararlanamayacak: Siyasi partilerin 2027 yılı Hazine yardımı belli oldu",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BirGün Gazetesi",
-    "Cumhuriyet"
-   ],
-   "ilk": "2026-12-14T13:45+00:00",
-   "son": "2026-12-14T14:31+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "BirGün Gazetesi",
-     "baslik": "Partilerin 2027 yılı Hazine yardımı belli oldu: YENİ Parti alamayacak",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRWFzemE5T0V3N0Zybzl0VzlaMUt0dU9TVURaLXM2enBDNDNyUWRkWFNKbGlZWXRZLUw1NU5QalY2VW1adUc4STJXMnllRGdjb1dibmpERTAxek44bDNZanZfR1FjOGJzYkhVQWRTQ0tsRjlQY2pZR0RPMHlXZ3owTlcxMm9Tb0lpRncwa3ItVFdjZ0NCYWZCZjZ5cnNDRG1pODVhQXo5cw?oc=5",
-     "zaman": "2026-12-14T13:45+00:00"
-    },
-    {
-     "kaynak": "Cumhuriyet",
-     "baslik": "YENİ Parti yararlanamayacak: Siyasi partilerin 2027 yılı Hazine yardımı belli oldu",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSVZBMmFURlBLYnB6NWIzdmNrTkItRl9UcDF6alBfQ1pSQTZ3akdONThxYVRUUy1XaEt4UTE0VnNEQWthaXdGZnR1MGZSM2FNTXN3MmRSTkFRdUlWUnFTYkIzaHlqZkdIMjAxdk9vSFEyek5xSlpYcXdoRWRmT1pOMmk5OE5YUHpTbGFpM09heklCMm9Oc0QtRjhNalNFYTVFRGNSTFVoSktJajdMZmVKeHRESm0zR3RVZmktblFXYlBrWV96eUE?oc=5",
-     "zaman": "2026-12-14T14:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Hinduja Family Feud Threatens to Resurface Over $5 Million Suit",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-14T09:45+00:00",
-   "son": "2026-12-14T14:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Hinduja Family Feud Threatens to Resurface Over $5 Million Suit",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd2R6MFZKWVZvN1VSNy1LSDdXQjlpaW5BTGtLOXNtSkVYUnIyTWk3ZmkwcTV5Q3I5ZmxGV19lRmMtX1FWRldsVU5DU2p0UmFnTTlILUE1QllTSWxuYXBDUFdPY2JLY3RnMjIwM2pJX1NOLU5zLW5GMk1ramtRNGJxUE9vM0tnRVZfb1lHQTU2b0RBclBLV0ZmdWpMVlRyUDNxWTM5c1JIYWo2Q0dUbGpCUW9vMA?oc=5",
-     "zaman": "2026-12-14T09:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Hinduja Family Feud Threatens to Resurface Over $5 Million Suit",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd2R6MFZKWVZvN1VSNy1LSDdXQjlpaW5BTGtLOXNtSkVYUnIyTWk3ZmkwcTV5Q3I5ZmxGV19lRmMtX1FWRldsVU5DU2p0UmFnTTlILUE1QllTSWxuYXBDUFdPY2JLY3RnMjIwM2pJX1NOLU5zLW5GMk1ramtRNGJxUE9vM0tnRVZfb1lHQTU2b0RBclBLV0ZmdWpMVlRyUDNxWTM5c1JIYWo2Q0dUbGpCUW9vMA?oc=5",
-     "zaman": "2026-12-14T14:15+00:00"
     }
    ]
   }
