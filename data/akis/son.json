@@ -1,11 +1,14 @@
 {
- "guncelleme": "2026-12-14T16:15+00:00",
+ "guncelleme": "2026-12-14T16:31+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2246,
+ "kume_sayisi": 2245,
  "hatali_akislar": {
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 283,
+ "iki_kaynakli": 284,
  "kumeler": [
   {
    "baslik": "Former Canadian prime minister Paul Martin dies at 88",
@@ -89,16 +92,10 @@
     "Reuters"
    ],
    "ilk": "2026-12-14T01:15+00:00",
-   "son": "2026-12-14T14:15+00:00",
+   "son": "2026-12-14T16:31+00:00",
    "hikaye": [],
    "puan": 15,
    "linkler": [
-    {
-     "kaynak": "BBC",
-     "baslik": "39 dead in earthquake in north-west China - state media",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00YjhhZzNsMVg4eTdZMGVhandvVzItOXJkeGRlYTJsX3Bpc1JlU3JVZW5ZZy1VeDFOempZLUt5cEZnVXB0RnkxM2RRemhZV1J6SlQ3NXJKUlh4ajA?oc=5",
-     "zaman": "2026-12-14T04:45+00:00"
-    },
     {
      "kaynak": "AP News",
      "baslik": "Strong earthquake in northwest China kills at least 39 as rescuers search in freezing temperatures",
@@ -140,6 +137,12 @@
      "baslik": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9TYWhnLU5JSF9KVXZFY3c4VTJNUm1qY3M4b19tRnNrcThDQlI2ZHZ5NmFEM3Vid3hEaTNJdkFMcXB5a1NpdmRLbjR0Y3NheGIzLVV4TnBwdDIxM25lNldFdWw0Y3NjVG1mLTZtZ2djSXJDd085OTN4MHFzS3FOeXZOd1o3WGRxQlE?oc=5",
      "zaman": "2026-12-14T14:15+00:00"
+    },
+    {
+     "kaynak": "NPR World",
+     "baslik": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+     "link": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+     "zaman": "2026-12-14T16:31+00:00"
     }
    ]
   },
@@ -1040,6 +1043,41 @@
    ]
   },
   {
+   "baslik": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "BBC World",
+    "DW",
+    "Kyiv Independent"
+   ],
+   "ilk": "2026-12-14T14:15+00:00",
+   "son": "2026-12-14T16:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "Russia confirms ceasefire for Christmas, New Year holidays",
+     "link": "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/",
+     "zaman": "2026-12-14T14:15+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "Russia confirms three Christmas and New Year ceasefires in Ukraine",
+     "link": "https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-14T16:26+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+     "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-14T16:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1429,60 +1467,6 @@
    ]
   },
   {
-   "baslik": "UK says Russia ‘almost certainly’ behind energy cyberattack",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-14T08:31+00:00",
-   "son": "2026-12-14T10:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna",
-    "siber-saldirilar"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "UK says it's ‘almost certain’ Russia was behind energy cyberattack",
-     "link": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
-     "zaman": "2026-12-14T08:31+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "UK says it's ‘almost certain’ Russia was behind energy cyberattack",
-     "link": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
-     "zaman": "2026-12-14T08:31+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "UK says Russia ‘almost certainly’ behind energy cyberattack",
-     "link": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
-     "zaman": "2026-12-14T09:31+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "UK says Russia ‘almost certainly’ behind energy cyberattack",
-     "link": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
-     "zaman": "2026-12-14T09:31+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "UK says it's ‘almost certain’ Russia was behind energy cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KTGE1MkNZMzczeFBKdGJ5dEhpRUFSWDBQOW1VWXZQSnJIdERqVDVJRTIyRWxVOEJVcGU1dmQ0SDVQUk1UUnJkdWNWMU5rNjF5TmJlQmhTTFI1Z3FsdUIxU2UtUmRvdlNPQ1dOOVVSclNuVHPSAXhBVV95cUxOZERkZ0ZsNVFFeFRpSWhvT0tUZ0RaVmQ0U0lQSjF1TVpEWGJ3WFRoVFJjZ0oya01BZndlNUlpb2VXRHRDZXdLOUM4VVVOZ1Y4ckR4S1J2WEdscXBXTDN3enJGTmlVa0VKNDlHYkFhbFRGajUwcjFtdE8?oc=5",
-     "zaman": "2026-12-14T09:31+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "UK says Russia ‘almost certainly’ behind energy cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KTGE1MkNZMzczeFBKdGJ5dEhpRUFSWDBQOW1VWXZQSnJIdERqVDVJRTIyRWxVOEJVcGU1dmQ0SDVQUk1UUnJkdWNWMU5rNjF5TmJlQmhTTFI1Z3FsdUIxU2UtUmRvdlNPQ1dOOVVSclNuVHPSAXhBVV95cUxOZERkZ0ZsNVFFeFRpSWhvT0tUZ0RaVmQ0U0lQSjF1TVpEWGJ3WFRoVFJjZ0oya01BZndlNUlpb2VXRHRDZXdLOUM4VVVOZ1Y4ckR4S1J2WEdscXBXTDN3enJGTmlVa0VKNDlHYkFhbFRGajUwcjFtdE8?oc=5",
-     "zaman": "2026-12-14T10:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "US: Oxfam activists mock world leaders ahead of Miami G20 summit",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -1703,6 +1687,60 @@
      "baslik": "WhatsApp, Instagram ve Facebook çöktü mü? Whatsapp ve Instagram'da sıkıntı mı var? Meta platformlarında erişim sorunu!",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQl9tdTFBMUVwclE2QjdWbkhCYWd4Zko4ZnJPaUJDMXB0S05HdHpxU2Ezd3k2N3ZsclVfMkw4anBhLTk3M09fZ2pSekQ2QXlGU25CV2lUckhMR0FTVTg2V00xOGJCNFJNLW9xeUFJMTFMRFJJRmhCdnkycFZzTmQ4aEEta3FmS3p6S2JiYVpUdzBXTXh3eDExUkpHMjlsMjRSS2pnbElBalhSQkkzZ3pkZ0VINlZVLVVjTVE?oc=5",
      "zaman": "2026-12-14T06:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-14T08:31+00:00",
+   "son": "2026-12-14T10:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna",
+    "siber-saldirilar"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "UK says it's ‘almost certain’ Russia was behind energy cyberattack",
+     "link": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+     "zaman": "2026-12-14T08:31+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "UK says it's ‘almost certain’ Russia was behind energy cyberattack",
+     "link": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+     "zaman": "2026-12-14T08:31+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+     "link": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+     "zaman": "2026-12-14T09:31+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+     "link": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+     "zaman": "2026-12-14T09:31+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "UK says it's ‘almost certain’ Russia was behind energy cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KTGE1MkNZMzczeFBKdGJ5dEhpRUFSWDBQOW1VWXZQSnJIdERqVDVJRTIyRWxVOEJVcGU1dmQ0SDVQUk1UUnJkdWNWMU5rNjF5TmJlQmhTTFI1Z3FsdUIxU2UtUmRvdlNPQ1dOOVVSclNuVHPSAXhBVV95cUxOZERkZ0ZsNVFFeFRpSWhvT0tUZ0RaVmQ0U0lQSjF1TVpEWGJ3WFRoVFJjZ0oya01BZndlNUlpb2VXRHRDZXdLOUM4VVVOZ1Y4ckR4S1J2WEdscXBXTDN3enJGTmlVa0VKNDlHYkFhbFRGajUwcjFtdE8?oc=5",
+     "zaman": "2026-12-14T09:31+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KTGE1MkNZMzczeFBKdGJ5dEhpRUFSWDBQOW1VWXZQSnJIdERqVDVJRTIyRWxVOEJVcGU1dmQ0SDVQUk1UUnJkdWNWMU5rNjF5TmJlQmhTTFI1Z3FsdUIxU2UtUmRvdlNPQ1dOOVVSclNuVHPSAXhBVV95cUxOZERkZ0ZsNVFFeFRpSWhvT0tUZ0RaVmQ0U0lQSjF1TVpEWGJ3WFRoVFJjZ0oya01BZndlNUlpb2VXRHRDZXdLOUM4VVVOZ1Y4ckR4S1J2WEdscXBXTDN3enJGTmlVa0VKNDlHYkFhbFRGajUwcjFtdE8?oc=5",
+     "zaman": "2026-12-14T10:15+00:00"
     }
    ]
   },
@@ -2358,6 +2396,34 @@
      "baslik": "AstraZeneca Nears $10.5 Billion Deal for Obesity Drugmaker Rhythm, Report Says",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdFFFMUNoRlJ3YkoxRUQ3dlBCalNUcDZQdVhTbk4zU0E1RmZfWmdZb2ZYYTVLNndaZ1NNTlJoX0xWSXJpbm16OE1TQTJ3MkR3YjlEWm5aLWZmX25XbjA2RGJJbVdqQ084eHFjZ3BxbmVxckNlMVlQblJFVmFKSjNiTjVWNTkzd0E1aHR0dXA3VDBoa3hpRzhpUTI3bU9KaU1FcmxleEcyOXdfTjJUYnc?oc=5",
      "zaman": "2026-12-14T10:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Anthropic Shares Drop on Lockup Jitters, New OpenAI Model",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-14T06:15+00:00",
+   "son": "2026-12-14T16:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Anthropic Shares Drop on Lockup Jitters, New OpenAI Model",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLVRvV01UcFJpcFFhamthSUVtYWtsbUNzbVFfWHlZWVE1eHM0VmlLZndsNDlCRFFyU1g4cjBkMEVlT1BpUUJmakJjRklVU0t1V2pyUU1Rejl0cEh3RVJtbTBpZk1ia3JRNF85c2Zpdm95TzItZHRTamc3Q0E1ODYySXdjbG9EY0N5TXdxZ2FhWWFhMjBocV9MdjVQQ09DcmVBNVZUR3c3dTM2ekk?oc=5",
+     "zaman": "2026-12-14T06:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Anthropic Shares Drop on Lockup Jitters, New OpenAI Model",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLVRvV01UcFJpcFFhamthSUVtYWtsbUNzbVFfWHlZWVE1eHM0VmlLZndsNDlCRFFyU1g4cjBkMEVlT1BpUUJmakJjRklVU0t1V2pyUU1Rejl0cEh3RVJtbTBpZk1ia3JRNF85c2Zpdm95TzItZHRTamc3Q0E1ODYySXdjbG9EY0N5TXdxZ2FhWWFhMjBocV9MdjVQQ09DcmVBNVZUR3c3dTM2ekk?oc=5",
+     "zaman": "2026-12-14T16:31+00:00"
     }
    ]
   },
@@ -3762,62 +3828,6 @@
    ]
   },
   {
-   "baslik": "OpenAI Reportedly Misses Revenue Target by 42%",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Gizmodo",
-    "TechCrunch"
-   ],
-   "ilk": "2026-12-14T02:30+00:00",
-   "son": "2026-12-14T10:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "TechCrunch",
-     "baslik": "OpenAI reportedly sees major revenue slowdown",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPajJYOVRoQk5oazhOZUx2NkVTZUxRWVZ2MUV6TnVkdTBLS3dzUUlMNkNPSjE1c3dHb3VvZ3JCLW8xWVZjeGFxYjJvMnlidERSTGFlLVRiRFFVRkc2RGF1MXFOTlFIWFZYMTI1X2VmN0htb1BINkhybEhCWGhBR1ZId1NNNGxiM0k?oc=5",
-     "zaman": "2026-12-14T02:30+00:00"
-    },
-    {
-     "kaynak": "Gizmodo",
-     "baslik": "OpenAI Reportedly Misses Revenue Target by 42%",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVRGQ0tWR2ZSOUZXLW9sM3hIWW5HUnFKaXhYSzBKUGtMUTJxTDZxLXJ6cEl1UmhZMDFsTzd3YldtdlZDYlh4YkFaNE9yS1QyTENiRHVBYVY1Y1RZRVpwRUtDbEVVeEYyMUNBY2NEMFlKTHIzS3Q2SjUzOFhnVHlZQURGV2xGUXZxejQ4WUJEYzFKY0pO?oc=5",
-     "zaman": "2026-12-14T10:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-14T10:15+00:00",
-   "son": "2026-12-14T10:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
-     "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
-     "zaman": "2026-12-14T10:15+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
-     "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
-     "zaman": "2026-12-14T10:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3989,41 +3999,58 @@
    ]
   },
   {
-   "baslik": "Eisenkot to Meet Trump Soon, G20 Summit in Focus, More",
-   "kaynak_sayisi": 3,
+   "baslik": "OpenAI Reportedly Misses Revenue Target by 42%",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com",
-    "The Times of Israel"
+    "Gizmodo",
+    "TechCrunch"
    ],
-   "ilk": "2026-12-13T19:15+00:00",
-   "son": "2026-12-13T21:15+00:00",
-   "hikaye": [],
-   "puan": 6,
+   "ilk": "2026-12-14T02:30+00:00",
+   "son": "2026-12-14T10:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
    "linkler": [
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Eisenkot to Meet Trump at Mar-a-Lago Next Week, G20 Summit, More",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSi03Q21tQUZmZGFQRVFmV0tfd0lOTXBMdnFkeWhUazZac0ZFQjByZGdOU1FQWlZyc1VDaUFRX09wV3RnakFWYkVnV09FQ196dnhTTU1meU5oNUF0V1NfN2otVFpwaExMRmREQ2xHMTlGNVFSSnh1QVU5ZExpMy00bDF3aEFQamdsWVh1T3F0QVlvWDJVdGtWVE9QTFF2NUN0S09nUU5yS3ZuQnA1TE1v?oc=5",
-     "zaman": "2026-12-13T19:15+00:00"
+     "kaynak": "TechCrunch",
+     "baslik": "OpenAI reportedly sees major revenue slowdown",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPajJYOVRoQk5oazhOZUx2NkVTZUxRWVZ2MUV6TnVkdTBLS3dzUUlMNkNPSjE1c3dHb3VvZ3JCLW8xWVZjeGFxYjJvMnlidERSTGFlLVRiRFFVRkc2RGF1MXFOTlFIWFZYMTI1X2VmN0htb1BINkhybEhCWGhBR1ZId1NNNGxiM0k?oc=5",
+     "zaman": "2026-12-14T02:30+00:00"
     },
     {
-     "kaynak": "Bloomberg",
-     "baslik": "Eisenkot to Meet Trump at Mar-a-Lago Next Week, G20 Summit, More",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSi03Q21tQUZmZGFQRVFmV0tfd0lOTXBMdnFkeWhUazZac0ZFQjByZGdOU1FQWlZyc1VDaUFRX09wV3RnakFWYkVnV09FQ196dnhTTU1meU5oNUF0V1NfN2otVFpwaExMRmREQ2xHMTlGNVFSSnh1QVU5ZExpMy00bDF3aEFQamdsWVh1T3F0QVlvWDJVdGtWVE9QTFF2NUN0S09nUU5yS3ZuQnA1TE1v?oc=5",
-     "zaman": "2026-12-13T20:45+00:00"
+     "kaynak": "Gizmodo",
+     "baslik": "OpenAI Reportedly Misses Revenue Target by 42%",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVRGQ0tWR2ZSOUZXLW9sM3hIWW5HUnFKaXhYSzBKUGtMUTJxTDZxLXJ6cEl1UmhZMDFsTzd3YldtdlZDYlh4YkFaNE9yS1QyTENiRHVBYVY1Y1RZRVpwRUtDbEVVeEYyMUNBY2NEMFlKTHIzS3Q2SjUzOFhnVHlZQURGV2xGUXZxejQ4WUJEYzFKY0pO?oc=5",
+     "zaman": "2026-12-14T10:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-14T10:15+00:00",
+   "son": "2026-12-14T10:15+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+     "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+     "zaman": "2026-12-14T10:15+00:00"
     },
     {
-     "kaynak": "The Times of Israel",
-     "baslik": "Eisenkot, Trump working on meeting at Florida’s Mar-a-Lago next week",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbGN3Nk5EMUVyWVBRUVZ2amN1ZnYzZXo0T1VXR0lqaUI0eGdpVVJzMDJuNUVTejYwMV9xUi1Cc2xLRFU3d3VxTk1FOEFzTmlYcmtURDMyOS1RajFJYzN5OU5nWkZZb29aQ0RhMWdmNDNoSVBLU2dmejlLSDdnZDRJWnZBOU9FM2Ftb3lzRmhPQU01NmRQZ3VwdUJaOVhMSF84LXZPaWlkZWptR1JVWFd2Q3NB?oc=5",
-     "zaman": "2026-12-13T21:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Eisenkot to Meet Trump Soon, G20 Summit in Focus, More",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSTl1U05fZ0ZHajE3YUloSU1BWGFfczdETEJmQndvNVBWWjF2NTd1aFM3QUxSVGdaNzdNRFdfbDdxWURWd3RxMTU1NkN0VE9wY29jUDdCVVp2WnBHSmRZa2tkTzZxODh6NUkyOWxKZHp2QnBsMUdFTjlxblY4R3ZrN3JSWHh5bGhidHlteVhCeWJOaG8zWi1qUEpYT1FlQ29aX1E?oc=5",
-     "zaman": "2026-12-13T21:15+00:00"
+     "kaynak": "CNBC World",
+     "baslik": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+     "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+     "zaman": "2026-12-14T10:15+00:00"
     }
    ]
   },
@@ -4351,34 +4378,6 @@
      "baslik": "Lawmakers Push a Novel High-Tech Fix to Keep Nvidia’s AI Chips Out of China",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcEVHdU5xNTJhcldqOXBkN3VtMWRENDFCLWNGNGhnb3JDRUtqeGtXREpTSTdmU0FqS3YzSVIwaEhlNGQ4WXVDd01jaHJacXN4SGtjUXdlS3VJaWxwXzRYemVVZXBDNC1ReC1CSTBOR2cwVm1KTnV5dXFOYlJlNGxhbmQ3eHJ3MXNDaFBXelZBb1ZsN1BJd1Fyc1JNZS05UEtHenBod0tyWUFQbWZSRzdWNmNKM1hWXzA?oc=5",
      "zaman": "2026-12-14T06:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Türkiye dahil 8 ülkeden katil İsrail'e tepki",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Hürriyet",
-    "TRT Haber"
-   ],
-   "ilk": "2026-12-13T19:15+00:00",
-   "son": "2026-12-14T05:45+00:00",
-   "hikaye": [
-    "turkiye-ekonomi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Hürriyet",
-     "baslik": "Türkiye ve 7 ülkeden İsrail'e kınama",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV1haam83T25rY2w4aVNSel9GZXpYVXBRT01oN3cwejlsZFMtVDMwdXlEUGt5TFhhQks1bVdMaFM2Ulpja3F6cjFURWN4akxyMEZhalMyOHBaeFQwNGVxdmE1XzdQOUNsMnR4Nmc1cVhMNkZCTUpNa0FDbllzWGhLWGtBVjByQQ?oc=5",
-     "zaman": "2026-12-13T19:15+00:00"
-    },
-    {
-     "kaynak": "TRT Haber",
-     "baslik": "Türkiye dahil 8 ülkeden katil İsrail'e tepki",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUmRBSVJjVVBrcGhtWGpXeF9ubF9Ka2JCLU1jejN0VF9PeDktdDQ1YW5GUFhxYUFmRE83Sm0xdnloTzBWLUhCTXFua2RZQU40OHEwdDU2XzA2eUlHWXJ6WHpjTExGa2M0Wld1NlhQUjg2ZEhQenBScjJIREstWjZQZ01KZnRZaE11TzJVUkRhV09fYmx6R0VybA?oc=5",
-     "zaman": "2026-12-14T05:45+00:00"
     }
    ]
   },
@@ -4746,6 +4745,32 @@
      "baslik": "Iraq Says It Will Remain OPEC Member Despite Oil Quotas Deadlock",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONWZQaW1xWUc0MFN0RUZ3RklLMVltWUl1RHo4QnRLMTVZS0lJQlJoSVRDRkZfaEdCTzFXZDFOLVpfYjU0ejJZNmlXN0FLRFdoNlQ2T2tmREhVZTBFSDF0azh0QmdpeWVHdEVocEphY0lyeERrY25mVmwxVGI4dm0tMGJmeXBOVjc0UkhwZFJjSXpMZHE2ZHprcF93dV9NSUdndFBXQ1Y1SHJySU5WZVk0WHZBc3FqUQ?oc=5",
      "zaman": "2026-12-13T20:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Watch G20 Leaders Gather for Family Photo in Florida",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-14T08:45+00:00",
+   "son": "2026-12-14T16:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "G20 Leaders Gather in Florida, China-EU Trade Talks, More",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa0h5VGRieEx4WnA4VkVTblNuMU94UnBEX0YzWWs1ZkdLLUt1ZVZOUUFmMWdHSy1DMW1xMzVpX1B1VmItYWdhVkUtS0hGak1VNHhRT3FnQm14TEVwWlVXRlBtSUIzektsRDRCSTJlZmRKU1VVTGd2b0J1YlNuLVZoWUJCVDVxa3NkeWp3bXFaeGcwbXVvczlKdVg2VDF4NWl4bmxLTWJB?oc=5",
+     "zaman": "2026-12-14T08:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch G20 Leaders Gather for Family Photo in Florida",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRzRJbXp5NTY4SjI4WERsckVPeElVb1g4eVhTdzN0dVR0SnBlMkJQbFlqMndUZUZ3WHdiQW1aOU5yNWNIcnNzTDhBS3FEQjE0RTdqeGpvZUZaTTc4UjRxcWxQbTZPeWQwUWZHZUpDRVQ5cGxSMW9tQVdLYXA5VkEyRk1uNk5peTIxS0w2by1nYW5kdjVVb1g5S3NEeUVfTG5ta2FR?oc=5",
+     "zaman": "2026-12-14T16:31+00:00"
     }
    ]
   },
@@ -6571,32 +6596,6 @@
      "kaynak": "France 24",
      "baslik": "French PM faces new confidence votes in budget battle",
      "link": "https://www.france24.com/en/video/20261214-french-pm-faces-new-confidence-votes-in-budget-battle",
-     "zaman": "2026-12-14T12:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Hong Kong Bourse to Launch Local Dollar-Yuan Futures in March",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-14T10:31+00:00",
-   "son": "2026-12-14T12:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Hong Kong Bourse to Launch Local Dollar-Yuan Futures in March",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN0x1R3VzWS1VWFlxTDdwR3B0cXZGLUtGbEFGMkNjck02d1poR3V3SDBQUlpIbVoyR0JEMFdyaHdxQUlCX1VSNWtKZF9IMG5UMmZXdHQ3MERUc1JqY1lkUzlIWF81SWMyRWN4VnNiamFnWWFiLVNCQXZ6Ulo1bG1SYzlLN1psS0F5N1N6NEJxaHlOVk12ZjJpWjB5UUlGbmMzcjdMQWttMUhrSTZ1VmZUdE1B?oc=5",
-     "zaman": "2026-12-14T10:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Hong Kong Bourse to Launch Local Dollar-Yuan Futures in March",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN0x1R3VzWS1VWFlxTDdwR3B0cXZGLUtGbEFGMkNjck02d1poR3V3SDBQUlpIbVoyR0JEMFdyaHdxQUlCX1VSNWtKZF9IMG5UMmZXdHQ3MERUc1JqY1lkUzlIWF81SWMyRWN4VnNiamFnWWFiLVNCQXZ6Ulo1bG1SYzlLN1psS0F5N1N6NEJxaHlOVk12ZjJpWjB5UUlGbmMzcjdMQWttMUhrSTZ1VmZUdE1B?oc=5",
      "zaman": "2026-12-14T12:15+00:00"
     }
    ]
