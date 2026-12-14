@@ -1,9 +1,14 @@
 {
- "guncelleme": "2026-12-14T21:15+00:00",
+ "guncelleme": "2026-12-14T21:30+00:00",
  "haber_sayisi": 3000,
  "kume_sayisi": 2250,
- "hatali_akislar": {},
- "iki_kaynakli": 274,
+ "hatali_akislar": {
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Middle East Eye": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 273,
  "kumeler": [
   {
    "baslik": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
@@ -328,64 +333,70 @@
    ]
   },
   {
-   "baslik": "BP Sells North Sea Oil Business for $3.6 Billion to Serica",
+   "baslik": "Meta outage takes down WhatsApp, Instagram, and Facebook worldwide",
    "kaynak_sayisi": 6,
    "kaynaklar": [
-    "AP News",
-    "Anadolu (EN)",
-    "Bloomberg",
-    "Bloomberg.com",
-    "Euronews",
-    "WSJ"
+    "Android Authority",
+    "Android Police",
+    "BBC Business",
+    "BBC World",
+    "Guardian World",
+    "Reuters"
    ],
-   "ilk": "2026-12-14T05:31+00:00",
-   "son": "2026-12-14T13:15+00:00",
+   "ilk": "2026-12-14T06:15+00:00",
+   "son": "2026-12-14T12:31+00:00",
    "hikaye": [
-    "petrol-akaryakit"
+    "abd-tarifeler"
    ],
    "puan": 13.5,
    "linkler": [
     {
-     "kaynak": "WSJ",
-     "baslik": "BP Agrees to Sell U.K. North Sea Business for Up to $3.6 Billion",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcHIwWG9OMldBLVU3bEgzTVkxZWtLTEJiTlBQUDRzTFB5RTN0eVFmT25DYWNvVjhEUDJ6MGdGVWtxSU5nbEdqR0dxS0JNSmlEWWZUanJsZWdHTEJqdnI4X25XRENiRWhrOUVQWTlJT1EzR1ZFVmFpUXJpN1o2X3FFN29JNkk1R3ltTmtWQTJkWmZFOUhnLVVxY0VWMjJOWW0tTWd0dVhQVXZxSEM5WWE4Sw?oc=5",
-     "zaman": "2026-12-14T05:31+00:00"
+     "kaynak": "Reuters",
+     "baslik": "Instagram, Whatsapp, other Meta products down for thousands of US users, Downdetector shows",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5",
+     "zaman": "2026-12-14T06:15+00:00"
     },
     {
-     "kaynak": "Euronews",
-     "baslik": "BP agrees to sell North Sea business to Serica Energy for up to €3.34bn",
-     "link": "https://www.euronews.com/2026/12/14/bp-agrees-to-sell-north-sea-business-to-serica-energy-for-up-to-334bn",
+     "kaynak": "Guardian World",
+     "baslik": "Is Meta down? Instagram, Facebook, WhatsApp outage reported by users in US and Australia",
+     "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+     "zaman": "2026-12-14T06:19+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Is Meta down? Instagram, Facebook and WhatsApp outage reported by users in US and Australia",
+     "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+     "zaman": "2026-12-14T06:19+00:00"
+    },
+    {
+     "kaynak": "Android Authority",
+     "baslik": "Instagram, WhatsApp, and Facebook are down for thousands of users worldwide",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdi1DQ0VLaE4xWjNmTFg2N1RMdGxPd2RfMXlMZkZjaW1IMjlsVjE5ZTB1ejJoanEweVhVUzdOaktwVEU3THFTNWVDbUpISmRVakphdHZfTWlxUlh6clo4RXppcmVWWHl6X0NMTU5oUEIyVHpqSmp1azA5VjhPRklzMkk4eTBEalhH?oc=5",
      "zaman": "2026-12-14T07:15+00:00"
     },
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch BP Sells North Sea Business to Serica for $3.6 Billion",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcXZidjJvbWpkYlFSQWhUVGxueDVVUDVrSWpIMjVmdkhRVVBoSXdzemduNnZGZEt1VHYtQkhRbkJrTXpPdVFaemxRQmM0VXhfQVlDbXd4RWkwaDM4N1VSdnU4YTZzSWZ5T3R3bEhGTWY3bmNLUnhRTWdyN3ZNelpGenR0ZkZEVnRfZ3VSMkZCaEtwYjhMTnBKOGpUdmpJZXYyREFGOG51TlBqUGhy?oc=5",
-     "zaman": "2026-12-14T08:45+00:00"
+     "kaynak": "Android Authority",
+     "baslik": "WhatsApp, Instagram, and Facebook are down for thousands of users worldwide",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdi1DQ0VLaE4xWjNmTFg2N1RMdGxPd2RfMXlMZkZjaW1IMjlsVjE5ZTB1ejJoanEweVhVUzdOaktwVEU3THFTNWVDbUpISmRVakphdHZfTWlxUlh6clo4RXppcmVWWHl6X0NMTU5oUEIyVHpqSmp1azA5VjhPRklzMkk4eTBEalhH?oc=5",
+     "zaman": "2026-12-14T07:45+00:00"
     },
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "BP Sells North Sea Oil Business for $3.6 Billion to Serica",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNm9qOFJmSjg3cDI3RDBxRTdmbGVXUUE0YmxCdU5NUmltRC1GNTFYWlVldEhfNDA0b0JZSjhVWUxBcDhMWGRxYUYyYVllV3RnSzdKOXM4cWFhdlJMMUtXTm9oMjZSWjFfcGxMeEZBcE9Mc2FKTDZxXzlwWUtpdjh6d2lwNzE3TDR4VlYxcHZiQk5ZVjR5SVFZbkZRUlo2V0oyYnVBaHhMcS1EbnJiWkVj?oc=5",
-     "zaman": "2026-12-14T09:15+00:00"
+     "kaynak": "BBC Business",
+     "baslik": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+     "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-14T10:15+00:00"
     },
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "bp sells North Sea assets to Serica Energy for $3.6B",
-     "link": "https://www.aa.com.tr/en/economy/bp-sells-north-sea-assets-to-serica-energy-for-36b/4158142",
-     "zaman": "2026-12-14T10:01+00:00"
+     "kaynak": "BBC World",
+     "baslik": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+     "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-14T11:01+00:00"
     },
     {
-     "kaynak": "AP News",
-     "baslik": "BP agrees to sell its North Sea operations for $3.6 billion",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMk5KYWZqYUJoM2lNRkJGeWJnR0NRSWJZX3F0ZFpCdTMwU3dBZWltZ29OcE4zcHRvWEJId0xyMDFKRXA4ekNWUk55aGVTdVlxb0ZQb2VBNEJVRTh3U014LUgyQmI2UDd6M1UxekVyZklwTnc3bWFVZEJ2VXhLVVJ3dzltZ1g1dW52SWJnSWk4RGdlam9PZkVj?oc=5",
-     "zaman": "2026-12-14T11:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "BP Sells North Sea Oil Business for $3.6 Billion to Serica",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNm9qOFJmSjg3cDI3RDBxRTdmbGVXUUE0YmxCdU5NUmltRC1GNTFYWlVldEhfNDA0b0JZSjhVWUxBcDhMWGRxYUYyYVllV3RnSzdKOXM4cWFhdlJMMUtXTm9oMjZSWjFfcGxMeEZBcE9Mc2FKTDZxXzlwWUtpdjh6d2lwNzE3TDR4VlYxcHZiQk5ZVjR5SVFZbkZRUlo2V0oyYnVBaHhMcS1EbnJiWkVj?oc=5",
-     "zaman": "2026-12-14T13:15+00:00"
+     "kaynak": "Android Police",
+     "baslik": "Meta outage takes down WhatsApp, Instagram, and Facebook worldwide",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcmoxYnRRdWh5bjd3VTFSeWE5Y1VjUlFwQ09wVjNER2NNa241MFF2T3lvYVU1RE4zeFVFMnFNX2dYMUZpX2RDNXRyME55STVXVC1aZjJNRzdrWnpBZDBCOGxKU2RLMUgzeUdESnprTkZNMkpxT0pXbXhLWE5ITkRuWEpNQ0JWTEFzTjduSThLSVJzalNIaWc?oc=5",
+     "zaman": "2026-12-14T12:31+00:00"
     }
    ]
   },
@@ -506,6 +517,61 @@
      "baslik": "Trump Florida G20 summit begins Monday with some notable absences",
      "link": "https://www.wclk.com/2026-12-14/trumps-florida-g20-summit-begins-monday-with-some-notable-absences",
      "zaman": "2026-12-14T17:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "BP Sells North Sea Oil Business for $3.6 Billion to Serica",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "AP News",
+    "Anadolu (EN)",
+    "Bloomberg",
+    "Bloomberg.com",
+    "Euronews"
+   ],
+   "ilk": "2026-12-14T07:15+00:00",
+   "son": "2026-12-14T13:15+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 11.5,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "BP agrees to sell North Sea business to Serica Energy for up to €3.34bn",
+     "link": "https://www.euronews.com/2026/12/14/bp-agrees-to-sell-north-sea-business-to-serica-energy-for-up-to-334bn",
+     "zaman": "2026-12-14T07:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch BP Sells North Sea Business to Serica for $3.6 Billion",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcXZidjJvbWpkYlFSQWhUVGxueDVVUDVrSWpIMjVmdkhRVVBoSXdzemduNnZGZEt1VHYtQkhRbkJrTXpPdVFaemxRQmM0VXhfQVlDbXd4RWkwaDM4N1VSdnU4YTZzSWZ5T3R3bEhGTWY3bmNLUnhRTWdyN3ZNelpGenR0ZkZEVnRfZ3VSMkZCaEtwYjhMTnBKOGpUdmpJZXYyREFGOG51TlBqUGhy?oc=5",
+     "zaman": "2026-12-14T08:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "BP Sells North Sea Oil Business for $3.6 Billion to Serica",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNm9qOFJmSjg3cDI3RDBxRTdmbGVXUUE0YmxCdU5NUmltRC1GNTFYWlVldEhfNDA0b0JZSjhVWUxBcDhMWGRxYUYyYVllV3RnSzdKOXM4cWFhdlJMMUtXTm9oMjZSWjFfcGxMeEZBcE9Mc2FKTDZxXzlwWUtpdjh6d2lwNzE3TDR4VlYxcHZiQk5ZVjR5SVFZbkZRUlo2V0oyYnVBaHhMcS1EbnJiWkVj?oc=5",
+     "zaman": "2026-12-14T09:15+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "bp sells North Sea assets to Serica Energy for $3.6B",
+     "link": "https://www.aa.com.tr/en/economy/bp-sells-north-sea-assets-to-serica-energy-for-36b/4158142",
+     "zaman": "2026-12-14T10:01+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "BP agrees to sell its North Sea operations for $3.6 billion",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMk5KYWZqYUJoM2lNRkJGeWJnR0NRSWJZX3F0ZFpCdTMwU3dBZWltZ29OcE4zcHRvWEJId0xyMDFKRXA4ekNWUk55aGVTdVlxb0ZQb2VBNEJVRTh3U014LUgyQmI2UDd6M1UxekVyZklwTnc3bWFVZEJ2VXhLVVJ3dzltZ1g1dW52SWJnSWk4RGdlam9PZkVj?oc=5",
+     "zaman": "2026-12-14T11:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "BP Sells North Sea Oil Business for $3.6 Billion to Serica",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNm9qOFJmSjg3cDI3RDBxRTdmbGVXUUE0YmxCdU5NUmltRC1GNTFYWlVldEhfNDA0b0JZSjhVWUxBcDhMWGRxYUYyYVllV3RnSzdKOXM4cWFhdlJMMUtXTm9oMjZSWjFfcGxMeEZBcE9Mc2FKTDZxXzlwWUtpdjh6d2lwNzE3TDR4VlYxcHZiQk5ZVjR5SVFZbkZRUlo2V0oyYnVBaHhMcS1EbnJiWkVj?oc=5",
+     "zaman": "2026-12-14T13:15+00:00"
     }
    ]
   },
@@ -715,7 +781,7 @@
    "hikaye": [
     "fransa-siyaset"
    ],
-   "puan": 10.5,
+   "puan": 9.5,
    "linkler": [
     {
      "kaynak": "Reuters",
@@ -740,95 +806,6 @@
      "baslik": "French Premier Survives Ouster Votes in Boost for Budget",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONDJoWVBUM0RuSkdNamV6Tzd5Y1dFRUczVHRvakFBdHNEV05pZGtxc2FMVUROMGwwLVVCdDd6U2FsWWRLd0J4bTlFN1c2NmRvSUo0ZWFJdkIxeHR0MVNNcGJDWmJSeTdlU0cyZkhRZVREcGJmUmhSaVc2TzZneGpSLTRMUVhIRVYtT2RJUHpRZnBOSnZrQTgyT09BeWZVTDBQY3JUSlVQVlBHTGJ5MDVKOG9KZw?oc=5",
      "zaman": "2026-12-14T15:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Meta outage takes down WhatsApp, Instagram, and Facebook worldwide",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "Android Police",
-    "BBC Business",
-    "BBC World",
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-14T06:30+00:00",
-   "son": "2026-12-14T12:31+00:00",
-   "hikaye": [],
-   "puan": 10,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Instagram, Facebook, WhatsApp User Reports Signal Broad Outage",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQktzM1hzbl9uNTYyMTBpeTY4blk5SUZyVjRwSXhrQjRzalU5b2JaWjU5ZXNwV0EtaW9wZ2ZaanV6X1Q3QjVGUWlpdTZhTEdILS0xcXVxUlRxbXpLaWZLYWJudU1acnd0S09mc3duM1JPV0dzVzRLdVJOd2NWcHZsbktSSlkybG9TQVhQX0otZ09BSmwtQ1dBZ1RNRGo5OERZd0ZacXJZZVZsYVlNRVA4eQ?oc=5",
-     "zaman": "2026-12-14T06:30+00:00"
-    },
-    {
-     "kaynak": "BBC Business",
-     "baslik": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-     "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-14T10:15+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-     "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-14T11:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Instagram, Facebook, WhatsApp User Reports Signal Broad Outage",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQktzM1hzbl9uNTYyMTBpeTY4blk5SUZyVjRwSXhrQjRzalU5b2JaWjU5ZXNwV0EtaW9wZ2ZaanV6X1Q3QjVGUWlpdTZhTEdILS0xcXVxUlRxbXpLaWZLYWJudU1acnd0S09mc3duM1JPV0dzVzRLdVJOd2NWcHZsbktSSlkybG9TQVhQX0otZ09BSmwtQ1dBZ1RNRGo5OERZd0ZacXJZZVZsYVlNRVA4eQ?oc=5",
-     "zaman": "2026-12-14T12:31+00:00"
-    },
-    {
-     "kaynak": "Android Police",
-     "baslik": "Meta outage takes down WhatsApp, Instagram, and Facebook worldwide",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcmoxYnRRdWh5bjd3VTFSeWE5Y1VjUlFwQ09wVjNER2NNa241MFF2T3lvYVU1RE4zeFVFMnFNX2dYMUZpX2RDNXRyME55STVXVC1aZjJNRzdrWnpBZDBCOGxKU2RLMUgzeUdESnprTkZNMkpxT0pXbXhLWE5ITkRuWEpNQ0JWTEFzTjduSThLSVJzalNIaWc?oc=5",
-     "zaman": "2026-12-14T12:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "‘Agency’ named as Merriam-Webster’s word of the year amid unease over AI",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "AP News",
-    "Anadolu (EN)",
-    "Guardian World",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-14T05:31+00:00",
-   "son": "2026-12-14T14:41+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 9.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Merriam-Webster declares ‘agency’ its word of the year",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQenJFc0NDcGRXanBoTnEtTVRsX202SktlOU5vbngxUG9xeUx6c2RkNzE3RUtoMk9UNW5JTWpMTDJwVVhvemdUNHRZT0pnV2R1anFPWnVDSTFObWFNcVpvMzNZRWctdmw1OVl4ZXNRR3FVVjliTTJHY0xua2E3cmFRTVFxT0dIZVI5eURDeExQU29jU2JvaFlJd3BoQl9PeERsREE?oc=5",
-     "zaman": "2026-12-14T05:31+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "‘Agency’ named Merriam-Webster’s 2026 word of the year",
-     "link": "https://www.aa.com.tr/en/world/-agency-named-merriam-webster-s-2026-word-of-the-year-/4158065",
-     "zaman": "2026-12-14T09:15+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Amid AI fears, Merriam-Webster declares ‘agency’ its word of the year",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQTYyVG5rNVVoemtJODdGRGV3amw5eHBuYnEzb0hhc2k3WFE3Y0luYTlpU1A2ZTQyZHc0bXo3NzVSY2tsbEZNVF9KUGMzay1mNDZad24wcjRZbGxDUjZZSVYxUlR5TVJrby1MRThfT0tvS3pRS05mMkw5ZEhUWklIeXY0eV9OUjFEaUdkcG1sT05aVlp6dEtzdnZxendDcE0xRU82SUpiSEpPN3NrNEk4OUxB?oc=5",
-     "zaman": "2026-12-14T12:15+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "‘Agency’ named as Merriam-Webster’s word of the year amid unease over AI",
-     "link": "https://www.theguardian.com/us-news/2026/dec/14/merriam-webster-dictionary-word-of-the-year",
-     "zaman": "2026-12-14T14:41+00:00"
     }
    ]
   },
@@ -884,72 +861,6 @@
      "baslik": "UK accuses Russia of cyberattack on energy sector this summer",
      "link": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
      "zaman": "2026-12-14T10:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Android Authority",
-    "Guardian World",
-    "Reuters",
-    "Yahoo"
-   ],
-   "ilk": "2026-12-14T05:31+00:00",
-   "son": "2026-12-14T09:01+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 9.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Meta's Instagram, Facebook, WhatsApp down for thousands of US users, Downdetector shows",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5",
-     "zaman": "2026-12-14T05:31+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Instagram, Whatsapp, other Meta products down for thousands of US users, Downdetector shows",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5",
-     "zaman": "2026-12-14T06:15+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Is Meta down? Instagram, Facebook, WhatsApp outage reported by users in US and Australia",
-     "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
-     "zaman": "2026-12-14T06:19+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Is Meta down? Instagram, Facebook and WhatsApp outage reported by users in US and Australia",
-     "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
-     "zaman": "2026-12-14T06:19+00:00"
-    },
-    {
-     "kaynak": "Android Authority",
-     "baslik": "Instagram, WhatsApp, and Facebook are down for thousands of users worldwide",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdi1DQ0VLaE4xWjNmTFg2N1RMdGxPd2RfMXlMZkZjaW1IMjlsVjE5ZTB1ejJoanEweVhVUzdOaktwVEU3THFTNWVDbUpISmRVakphdHZfTWlxUlh6clo4RXppcmVWWHl6X0NMTU5oUEIyVHpqSmp1azA5VjhPRklzMkk4eTBEalhH?oc=5",
-     "zaman": "2026-12-14T07:15+00:00"
-    },
-    {
-     "kaynak": "Android Authority",
-     "baslik": "WhatsApp, Instagram, and Facebook are down for thousands of users worldwide",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdi1DQ0VLaE4xWjNmTFg2N1RMdGxPd2RfMXlMZkZjaW1IMjlsVjE5ZTB1ejJoanEweVhVUzdOaktwVEU3THFTNWVDbUpISmRVakphdHZfTWlxUlh6clo4RXppcmVWWHl6X0NMTU5oUEIyVHpqSmp1azA5VjhPRklzMkk4eTBEalhH?oc=5",
-     "zaman": "2026-12-14T07:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5",
-     "zaman": "2026-12-14T08:45+00:00"
-    },
-    {
-     "kaynak": "Yahoo",
-     "baslik": "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR2ozQWpLS0RtRWNUaUZBN2NZb3RvU2pnUVhGb2dMM1pwSGs5YXkteXRhVXlfU01wNzl3bFB3a2ZEdGRNejE1b3gtcWpZZ1VmMWJXRzdTWVhfMW5Ya3JjYS1PajEzZ0xSNDRqVjNuRjZfZHlLbzBmWE5aUjRneVROYWMxZUMzZ1dvcVVzcWpSMzJ1d2pYSnRv?oc=5",
-     "zaman": "2026-12-14T09:01+00:00"
     }
    ]
   },
@@ -1100,6 +1011,41 @@
      "baslik": "Breaking with Netanyahu, Israel’s new government launches Oct. 7 inquiry",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNUxPVzBoSEYzY3N2Sl9zdkotMjdYRkF3U3NLMlNENVRxYkRKeF92QVlFX3gtbk1Ncmg1R2tnTEFRYWRvQTlrZVA5Z3FDa1lXN0FiYmJNaDQxTmloV2JPcXlwRVJRcWZZNHRINHhCdDdXdVdBTi0tc24teEhZRWdrdA?oc=5",
      "zaman": "2026-12-14T15:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "AI, Oil, Debt and War: Eight Risks for the Global Economy in 2027",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com",
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-14T07:15+00:00",
+   "son": "2026-12-14T21:30+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch Key Risks to the Global Economy for 2027",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSWJqNUs0UnVydDNjRVpQdENpSzZYb2tNVWlTdnFTQW15bmtPVFhxZTRHaVFTTHBUZTM4bThLM1h0dHBrM1g1ckJ4U0VvYk4xR2dEak10dy1ZcFJqNEhkX2Zob0RJV24tRHNBdExtVXI3dTBQSnpCdHQtY2ctMVpLTFhpR1RQY0lPd3l3aTFXamRtazFnQUlhc3BTOA?oc=5",
+     "zaman": "2026-12-14T07:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Eight Risks for the Global Economy in 2027",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQXy1sTGNyT21EamZpcGd2U2FUYkhqV0k1TEE4bjR1cE9ZdXF0b0IxT2czWUZrTS1WUFNjLUVQSTFmUDZuU3pKNDZvY2tibFN1Z0l4SEtfSExGZE91NVI4U0JaeDFKNzM2Mm5Cc2JCeE5SVC1wSTZHRTB4Wjd1aFV1ejk1eWFlZ0hBaEJFYjRaRFpHRUI5aUg1SHFodWE?oc=5",
+     "zaman": "2026-12-14T12:15+00:00"
+    },
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "AI, Oil, Debt and War: Eight Risks for the Global Economy in 2027",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQXU0d1pITHFaUDFLTVRIVUU0eGNiUVpwTkt6bExQZmtuMGRlbU1IVkp1RF9VbUlWSmg1SFJGVEw0eVJNcXhCU0taeXZ2ZGM0VWo3d2V3SUFNSzRFbHBINHJpU2RFMndDT0NjQ0M5ZlhoN055Z2JxdnFreVNCcDBlZlRwR2FJUQ?oc=5",
+     "zaman": "2026-12-14T21:30+00:00"
     }
    ]
   },
@@ -1564,41 +1510,6 @@
    ]
   },
   {
-   "baslik": "AI is changing how shoppers find gifts this holiday season",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-14T13:45+00:00",
-   "son": "2026-12-14T15:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "AI is changing how shoppers find gifts this holiday season",
-     "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
-     "zaman": "2026-12-14T13:45+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "AI is changing how shoppers find gifts this holiday season",
-     "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
-     "zaman": "2026-12-14T14:01+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "AI is changing how shoppers find gifts this holiday season",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa1prWlNCRG9jWFB0Z3N1OVM5SHl5WXZsbUI5aGNBUm8ydlBrbXN4WGtJZ29kMUIzLXdVMWZuakx5YXd5dGUxd3VXVkFIOF9JNHBJWTZfck1ESTdVanJqbk9rNzYyS3BDZTFkYVBBdlBfc25rNExibVI5VGt3QUZHR0dnZVVjazB20gGOAUFVX3lxTE1Udi1ZOEM1QzFhdWpHNjdxTWxwVXJqVVdkZmd4clI3UFZwaW90TFc3cnJsLU9Db3hCVVRVQi1jOW9kZ0JqNXMwNFdlcFIwYUVlVnA5UXNlWGtQYU5VVUF4OVZTM3FMdnplOVRxYkZQbmRNd1RIalZYNkQ5TzBpcmY1VXBvaFpCMjVYamlNc3c?oc=5",
-     "zaman": "2026-12-14T15:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "WhatsApp, Instagram ve Facebook çöktü mü? Whatsapp ve Instagram'da sıkıntı mı var? Meta platformlarında erişim sorunu!",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -1641,6 +1552,76 @@
      "baslik": "WhatsApp, Instagram ve Facebook çöktü mü? Whatsapp ve Instagram'da sıkıntı mı var? Meta platformlarında erişim sorunu!",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQl9tdTFBMUVwclE2QjdWbkhCYWd4Zko4ZnJPaUJDMXB0S05HdHpxU2Ezd3k2N3ZsclVfMkw4anBhLTk3M09fZ2pSekQ2QXlGU25CV2lUckhMR0FTVTg2V00xOGJCNFJNLW9xeUFJMTFMRFJJRmhCdnkycFZzTmQ4aEEta3FmS3p6S2JiYVpUdzBXTXh3eDExUkpHMjlsMjRSS2pnbElBalhSQkkzZ3pkZ0VINlZVLVVjTVE?oc=5",
      "zaman": "2026-12-14T06:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "AI is changing how shoppers find gifts this holiday season",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-14T13:45+00:00",
+   "son": "2026-12-14T15:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "AI is changing how shoppers find gifts this holiday season",
+     "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+     "zaman": "2026-12-14T13:45+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "AI is changing how shoppers find gifts this holiday season",
+     "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+     "zaman": "2026-12-14T14:01+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "AI is changing how shoppers find gifts this holiday season",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa1prWlNCRG9jWFB0Z3N1OVM5SHl5WXZsbUI5aGNBUm8ydlBrbXN4WGtJZ29kMUIzLXdVMWZuakx5YXd5dGUxd3VXVkFIOF9JNHBJWTZfck1ESTdVanJqbk9rNzYyS3BDZTFkYVBBdlBfc25rNExibVI5VGt3QUZHR0dnZVVjazB20gGOAUFVX3lxTE1Udi1ZOEM1QzFhdWpHNjdxTWxwVXJqVVdkZmd4clI3UFZwaW90TFc3cnJsLU9Db3hCVVRVQi1jOW9kZ0JqNXMwNFdlcFIwYUVlVnA5UXNlWGtQYU5VVUF4OVZTM3FMdnplOVRxYkZQbmRNd1RIalZYNkQ5TzBpcmY1VXBvaFpCMjVYamlNc3c?oc=5",
+     "zaman": "2026-12-14T15:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "‘Agency’ named as Merriam-Webster’s word of the year amid unease over AI",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Guardian World",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-14T09:15+00:00",
+   "son": "2026-12-14T14:41+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "‘Agency’ named Merriam-Webster’s 2026 word of the year",
+     "link": "https://www.aa.com.tr/en/world/-agency-named-merriam-webster-s-2026-word-of-the-year-/4158065",
+     "zaman": "2026-12-14T09:15+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Amid AI fears, Merriam-Webster declares ‘agency’ its word of the year",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQTYyVG5rNVVoemtJODdGRGV3amw5eHBuYnEzb0hhc2k3WFE3Y0luYTlpU1A2ZTQyZHc0bXo3NzVSY2tsbEZNVF9KUGMzay1mNDZad24wcjRZbGxDUjZZSVYxUlR5TVJrby1MRThfT0tvS3pRS05mMkw5ZEhUWklIeXY0eV9OUjFEaUdkcG1sT05aVlp6dEtzdnZxendDcE0xRU82SUpiSEpPN3NrNEk4OUxB?oc=5",
+     "zaman": "2026-12-14T12:15+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "‘Agency’ named as Merriam-Webster’s word of the year amid unease over AI",
+     "link": "https://www.theguardian.com/us-news/2026/dec/14/merriam-webster-dictionary-word-of-the-year",
+     "zaman": "2026-12-14T14:41+00:00"
     }
    ]
   },
@@ -1913,6 +1894,39 @@
      "baslik": "At least 13 killed in armed attack in Colombia, president says",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hNEd1c1ZyNDNPaTBYcDJUOWtLd1IyMy1EOXZTTU1xenA3d0VxUjhBSmtTa0RieFdwT1NKenM2d3NYakhxeGVfR1JxT2ZuUjBqSlZHOHBhUkoyRUU?oc=5",
      "zaman": "2026-12-14T19:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Instagram, Facebook, WhatsApp restored after a widespread outage hit users",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Reuters",
+    "Yahoo"
+   ],
+   "ilk": "2026-12-14T08:45+00:00",
+   "son": "2026-12-14T19:31+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5",
+     "zaman": "2026-12-14T08:45+00:00"
+    },
+    {
+     "kaynak": "Yahoo",
+     "baslik": "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR2ozQWpLS0RtRWNUaUZBN2NZb3RvU2pnUVhGb2dMM1pwSGs5YXkteXRhVXlfU01wNzl3bFB3a2ZEdGRNejE1b3gtcWpZZ1VmMWJXRzdTWVhfMW5Ya3JjYS1PajEzZ0xSNDRqVjNuRjZfZHlLbzBmWE5aUjRneVROYWMxZUMzZ1dvcVVzcWpSMzJ1d2pYSnRv?oc=5",
+     "zaman": "2026-12-14T09:01+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Instagram, Facebook, WhatsApp restored after a widespread outage hit users",
+     "link": "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss",
+     "zaman": "2026-12-14T19:31+00:00"
     }
    ]
   },
@@ -2292,35 +2306,93 @@
    ]
   },
   {
-   "baslik": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
-   "kaynak_sayisi": 3,
+   "baslik": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20 | US news",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "CNBC World"
+    "Guardian World",
+    "The Guardian"
    ],
-   "ilk": "2026-12-14T11:01+00:00",
-   "son": "2026-12-14T15:15+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "ilk": "2026-12-14T12:00+00:00",
+   "son": "2026-12-14T21:30+00:00",
+   "hikaye": [
+    "yz-ekonomisi",
+    "siber-saldirilar"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "CNBC Top",
-     "baslik": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
-     "link": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
-     "zaman": "2026-12-14T11:01+00:00"
+     "kaynak": "Guardian World",
+     "baslik": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
+     "link": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+     "zaman": "2026-12-14T12:00+00:00"
     },
     {
-     "kaynak": "CNBC World",
-     "baslik": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
-     "link": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
-     "zaman": "2026-12-14T11:01+00:00"
+     "kaynak": "The Guardian",
+     "baslik": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20 | US news",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2hhUVJYSWh5NTB1bXFqV3dHY0hSWElZSW9OdUJWSERtOXRzUm9VMmxsV3l1NUxNMW9OMU1HaHZ6NnBWbWNfaG1vdU1WVEZCZm1qS2lmNzVHckFPVHZ6LS15bERpLVYxMEtiZDI0eG9GUjFsd2NvWC1TR0xjVWZ6aEI3T3FUWmFjV0lEdkdWQTdZX0E?oc=5",
+     "zaman": "2026-12-14T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "G-20 zirvesi: Putin 'Ukrayna Savaşı bir işgal değil' dedi",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC",
+    "BBC Türkçe"
+   ],
+   "ilk": "2026-12-14T19:31+00:00",
+   "son": "2026-12-14T21:30+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "BBC Türkçe",
+     "baslik": "G-20 zirvesi: Putin 'Ukrayna Savaşı bir işgal değil' dedi",
+     "link": "https://www.bbc.com/turkce/articles/cvj6l4gnx87yo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-14T19:31+00:00"
     },
     {
-     "kaynak": "CNBC",
-     "baslik": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcWhXTEdPRFlzTVFiT1BvUEJUZ09mM0pORnRBeXlWRU5FNm5Fdmc1QlMyYWxWUVFtMDlGY1pFeGpwUDF2QktBM1oyTEFvOEVnYlg2QmZkVG96R3Q4MnkySXN5Q1ZvbkxlSW80dEZYTF9sWU5xZzFPUmdpRUZ3dXpZX3ozVdIBiAFBVV95cUxPMlRGc3dQdDAyWGs1ZVBmbTNEOGV6RkxrbEJXbU9SUkJuQ0tBTEhUREVuaUNNdEU2QkRaX1FLckZlQ3RFN3BNcG5TOE1DRVFVYi16RklVV1prNTlEenB3X0tHN2pGNnBJQUxWaGljOXpaSXRWdDktbEw3Y1YybEE3cVhMQnhtbnln?oc=5",
-     "zaman": "2026-12-14T15:15+00:00"
+     "kaynak": "BBC",
+     "baslik": "G-20 zirvesi: Putin 'Ukrayna Savaşı bir işgal değil' dedi",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1T1FfSzFhY2NtV1hXam5oazhaYnhvdERwaUV2UE9NUE1JNTlpNzVCMmVCM3dQYjI2dGNPNTltVUN6YU1hWWViUFZkSTRfM2ZROGhBWGlVZUxmZjBNWmfSAWNBVV95cUxQQnBGR0JNTkUwOFUzTTlLLWVRUFB0blp4SmlLZzJ4S0ZzZXJRVHc2aC1CWXhQSzNqMmZuVFI1Z1IxSXdtNWEwWUVpMld1eWRuNFZFWXhDdzdmOEtOWmZmbjYzZUE?oc=5",
+     "zaman": "2026-12-14T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Oracle Reports Revenue That Tops Estimates on Cloud Demand",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Reuters"
+   ],
+   "ilk": "2026-12-14T21:15+00:00",
+   "son": "2026-12-14T21:30+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Oracle forecasts third-quarter revenue above estimates on AI cloud demand",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMzJCNlR6ZHQyckxfOVZLMWEzUjBBR0pVaVpjSERMTGg1WjJVU2I2b3J6ZGtIS3hrV0NRcmd2NklLREQwWXJKUWozZUx4YmUta3o1MV9ZREZGME1KalB5aU1CMDIzckVaeDJyOUdVdEtRcmRMb1c0clgzT3ZfTTU1Z29XUHhlNWphRzREVlJvUi1mWWx2RmJVODdoeUpwVE1FRVZ6TE0zN180cDFqa1hsQ2J4cG1kZw?oc=5",
+     "zaman": "2026-12-14T21:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Oracle Earnings: (ORCL) Reports Revenue That Tops Estimates on Cloud Demand",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ2JZYnNFbWFrQXRaY3R1RUozUjJmVHlER09GOHQxLWdNWmpXbTJVdjJ2S1JXTG5pZnpzWTIwQks3cHg1bDFuTEZlT3Q3c01wLU01UHQySkc3d01MdEZQQmljdWQ5RWNHSUduSUkxMERPS3NsZlhBZXAxNmJyYzFzMzlhdEUxaHhvZlA1bk0xeUNxQWxJMWJZdFoxVjlfekxzb3lWQlE0ekI3MDQtaFE?oc=5",
+     "zaman": "2026-12-14T21:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Oracle Reports Revenue That Tops Estimates on Cloud Demand",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ2JZYnNFbWFrQXRaY3R1RUozUjJmVHlER09GOHQxLWdNWmpXbTJVdjJ2S1JXTG5pZnpzWTIwQks3cHg1bDFuTEZlT3Q3c01wLU01UHQySkc3d01MdEZQQmljdWQ5RWNHSUduSUkxMERPS3NsZlhBZXAxNmJyYzFzMzlhdEUxaHhvZlA1bk0xeUNxQWxJMWJZdFoxVjlfekxzb3lWQlE0ekI3MDQtaFE?oc=5",
+     "zaman": "2026-12-14T21:30+00:00"
     }
    ]
   },
@@ -2444,34 +2516,6 @@
      "kaynak": "The Economist",
      "baslik": "David Lisnard’s surge is upending France’s presidential race",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc1JwNmNNRFI0UFdFTlFWXzFGOHFEOVJVQi1nZ0Q1N1pZeFZGdTI2TGMyRGpXUnBjbF9YMml2ZWlNY2Y1VDNXZXBTRDl3bUMyLV9ORXU4ZDlPSjVTNnFnYy1uSkJ6bzJyWTVLYzJXeVdycHNWOURqSlBBaHFTbGI5UlJaT1piaUl3ME1Pb0NNTHg4VDAtLTllaEZPZ09VN1lPblVvbw?oc=5",
-     "zaman": "2026-12-14T21:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Oracle Earnings: (ORCL) Reports Revenue That Tops Estimates on Cloud Demand",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Reuters"
-   ],
-   "ilk": "2026-12-14T21:15+00:00",
-   "son": "2026-12-14T21:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Oracle forecasts third-quarter revenue above estimates on AI cloud demand",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMzJCNlR6ZHQyckxfOVZLMWEzUjBBR0pVaVpjSERMTGg1WjJVU2I2b3J6ZGtIS3hrV0NRcmd2NklLREQwWXJKUWozZUx4YmUta3o1MV9ZREZGME1KalB5aU1CMDIzckVaeDJyOUdVdEtRcmRMb1c0clgzT3ZfTTU1Z29XUHhlNWphRzREVlJvUi1mWWx2RmJVODdoeUpwVE1FRVZ6TE0zN180cDFqa1hsQ2J4cG1kZw?oc=5",
-     "zaman": "2026-12-14T21:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Oracle Earnings: (ORCL) Reports Revenue That Tops Estimates on Cloud Demand",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ2JZYnNFbWFrQXRaY3R1RUozUjJmVHlER09GOHQxLWdNWmpXbTJVdjJ2S1JXTG5pZnpzWTIwQks3cHg1bDFuTEZlT3Q3c01wLU01UHQySkc3d01MdEZQQmljdWQ5RWNHSUduSUkxMERPS3NsZlhBZXAxNmJyYzFzMzlhdEUxaHhvZlA1bk0xeUNxQWxJMWJZdFoxVjlfekxzb3lWQlE0ekI3MDQtaFE?oc=5",
      "zaman": "2026-12-14T21:15+00:00"
     }
    ]
@@ -3604,127 +3648,34 @@
    ]
   },
   {
-   "baslik": "OpenAI Astra 6.3 Off to Strong Start After Prior Model’s Stumble",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-14T06:15+00:00",
-   "son": "2026-12-14T15:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "OpenAI Astra 6.3 Off to Strong Start After Prior Model’s Stumble",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORm1wbmtGRV9CUTE1WnhlR3pIc0htTi1NMnE2VmxWaGdieEFrSFJuSlhEeVdWVGszeVdlSXlQbE0zMlIwQ1drU3NNZGd6Nk4yNXJZaExiQThUZkxWT3hnZ1IwUVhMSmMzd2h6TTkzUGlVZWpac09WdEt0UnJ1VC0zUjBXVHgwNEt5aW1EMnNabDBBU29GMF9JNi1oYnFwSzBrLVQ0WjFsRmVFNGowMGJxNlBTSzN1Zw?oc=5",
-     "zaman": "2026-12-14T06:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch OpenAI's Latest Astra Model Gets Off to Strong Start",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVkdqNE9qZ0g0LURYMHJiaFA0R0ZNNnBlN3ptdVZhYWUxLTFidHNteG1OVnNycFlhY082eTdiX0QzZW93WG1reWZXcW9sS1FiR21QaEN2T0xreHZoZDlmdmpIU1p3V21fTFdvaEFZa1J3R3ZKTm56S1VBZ24wRzROZ29SdEpPLVlYQlJGVURLR2Q1c3FXUjkzTEZITXRlT2ZQYzZtc09FR3FUTjA?oc=5",
-     "zaman": "2026-12-14T09:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Watch New OpenAI Model Off to Strong Start, Busy Week for Central Banks",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ctUHRicGtJSHNjclBxaTNGVmpxRWY4bkxfbGVrOE0zZHhLUFNTNzZOZ3ByWHVkbE10djBORW9McDVLRC1ZLVhZX1lzX0RfS2tib2hPdzZZdHJHc2JyUVdDSWFPZW00dzBUWG9DUzJBQmhONnFyM05pZWFiQWlNWWVCOEw3S2lPMl9v?oc=5",
-     "zaman": "2026-12-14T12:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "OpenAI Astra 6.3 Off to Strong Start After Prior Model’s Stumble",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORm1wbmtGRV9CUTE1WnhlR3pIc0htTi1NMnE2VmxWaGdieEFrSFJuSlhEeVdWVGszeVdlSXlQbE0zMlIwQ1drU3NNZGd6Nk4yNXJZaExiQThUZkxWT3hnZ1IwUVhMSmMzd2h6TTkzUGlVZWpac09WdEt0UnJ1VC0zUjBXVHgwNEt5aW1EMnNabDBBU29GMF9JNi1oYnFwSzBrLVQ0WjFsRmVFNGowMGJxNlBTSzN1Zw?oc=5",
-     "zaman": "2026-12-14T15:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-   "kaynak_sayisi": 2,
+   "baslik": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
     "CNBC",
-    "CNBC Top"
+    "CNBC Top",
+    "CNBC World"
    ],
-   "ilk": "2026-12-14T14:31+00:00",
+   "ilk": "2026-12-14T11:01+00:00",
    "son": "2026-12-14T15:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
+   "hikaye": [],
+   "puan": 6,
    "linkler": [
     {
      "kaynak": "CNBC Top",
-     "baslik": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-     "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
-     "zaman": "2026-12-14T14:31+00:00"
+     "baslik": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
+     "link": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
+     "zaman": "2026-12-14T11:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
+     "link": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
+     "zaman": "2026-12-14T11:01+00:00"
     },
     {
      "kaynak": "CNBC",
-     "baslik": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUThDamlweWNHNG5TNFkzb2RLNHBPT0dzU1BoMXhEbzEyWGEybkNDYW1CZU5MNVQ5cXNYMFI5MC0zeFpXNG9RRjRxU1VWcWs5SkcxRDVCeHk2dklrSmFTRnJxV1U5MXM4aE9uUVlINTNUcFVkcWptOHc0NHhrbFVIVXMyZzUwV03SAYwBQVVfeXFMUEI2TmpDTnk2RjRVbjhXTl93MWoxQ080Zy00bVBDaTJqUHF4YUdWOE5CUzluTEwxekFSTm82aEZCWWNxdTJaMlU4VEVPdkRTU2dIcUkzQTJLU05jQWNsWnR2cUQta2tEVXc2MUdjc21xMldhM0RHRVBILTlmbV84aHdMb3FCN1hMTlBvRHE?oc=5",
-     "zaman": "2026-12-14T15:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-14T15:01+00:00",
-   "son": "2026-12-14T15:15+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
-     "link": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
-     "zaman": "2026-12-14T15:01+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
-     "link": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
-     "zaman": "2026-12-14T15:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-14T15:15+00:00",
-   "son": "2026-12-14T15:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi",
-    "abd-tarifeler"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-     "link": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
-     "zaman": "2026-12-14T15:15+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-     "link": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+     "baslik": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcWhXTEdPRFlzTVFiT1BvUEJUZ09mM0pORnRBeXlWRU5FNm5Fdmc1QlMyYWxWUVFtMDlGY1pFeGpwUDF2QktBM1oyTEFvOEVnYlg2QmZkVG96R3Q4MnkySXN5Q1ZvbkxlSW80dEZYTF9sWU5xZzFPUmdpRUZ3dXpZX3ozVdIBiAFBVV95cUxPMlRGc3dQdDAyWGs1ZVBmbTNEOGV6RkxrbEJXbU9SUkJuQ0tBTEhUREVuaUNNdEU2QkRaX1FLckZlQ3RFN3BNcG5TOE1DRVFVYi16RklVV1prNTlEenB3X0tHN2pGNnBJQUxWaGljOXpaSXRWdDktbEw3Y1YybEE3cVhMQnhtbnln?oc=5",
      "zaman": "2026-12-14T15:15+00:00"
     }
    ]
@@ -3796,6 +3747,39 @@
    ]
   },
   {
+   "baslik": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC",
+    "Guardian Business",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-14T11:20+00:00",
+   "son": "2026-12-14T13:15+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
+     "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+     "zaman": "2026-12-14T11:20+00:00"
+    },
+    {
+     "kaynak": "Guardian Business",
+     "baslik": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
+     "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+     "zaman": "2026-12-14T11:20+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14di1pQUZoSHQ2TllVWC1zZzBaWmJ0Q3JGXzFhZnFxSkNibHh6ekFHaWVxUlRRYm9HdGp2SE9iQnd0WUdzbllfVW1KMDRyS08zLUtVbEVmbWxjTHdOamtHdElJVkxXWWhXc1FQWXlOMHB5bTZlLXp6N21KTVnSAYIBQVVfeXFMUGFVdmVxQk1tbFZuU1Fpc1hXdUJ6YjZJTjNlUlJLbnRvaUJDZHdDQ0FFNVNCNkQwa2dpSHNwaWV5c3pPSThXSGoxU2JES09XMWJPd2xkTjlnekt0Z3RrU096VUhPa1c3VUJHcU0tYjc1MnZ6SGtGTTdHUmV2NlRKNVRtZw?oc=5",
+     "zaman": "2026-12-14T13:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3837,6 +3821,39 @@
      "baslik": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRkRvNXpoUWFxRmpvcDJSRmpsQnBXNll1UlI4Q3pYcjdab0lBMEN5b2dZNWxsNUowcnRaMV9CTUE2MUhuSWFCQ3dPRzBKc0JGRThVenBLU1gzTjV4WUt6cDNTVG5hU0JWQUU3MmVMaDBSd2p2NEZaOW9tZWdwd0pKUWJXREp0c2c0TGfSAY8BQVVfeXFMT3g4Q2VrZGFJRDdybHhfWnFrTGRCbG9DWnFOZVo4ZnBWcjIxdzFRUVBOQVdETHZjblVFaGF6NHpXaURVcjRialprOG01MmM5ekFuSGZTLWd3SkhMRXBoWTRBYlJROThSQ1hNZ0RTOFk0cU1UeUpwQk56MTZwMlJ3UUdBaEZ6enBCQms1OE9iWnM?oc=5",
      "zaman": "2026-12-14T12:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Instagram, Facebook, WhatsApp User Reports Signal Broad Outage",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com",
+    "Euronews"
+   ],
+   "ilk": "2026-12-14T06:30+00:00",
+   "son": "2026-12-14T12:31+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Instagram, Facebook, WhatsApp User Reports Signal Broad Outage",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQktzM1hzbl9uNTYyMTBpeTY4blk5SUZyVjRwSXhrQjRzalU5b2JaWjU5ZXNwV0EtaW9wZ2ZaanV6X1Q3QjVGUWlpdTZhTEdILS0xcXVxUlRxbXpLaWZLYWJudU1acnd0S09mc3duM1JPV0dzVzRLdVJOd2NWcHZsbktSSlkybG9TQVhQX0otZ09BSmwtQ1dBZ1RNRGo5OERZd0ZacXJZZVZsYVlNRVA4eQ?oc=5",
+     "zaman": "2026-12-14T06:30+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Instagram, WhatsApp, Facebook back online after major outage",
+     "link": "https://www.euronews.com/2026/12/14/instagram-whatsapp-facebook-down-in-major-global-meta-outage",
+     "zaman": "2026-12-14T10:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Instagram, Facebook, WhatsApp User Reports Signal Broad Outage",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQktzM1hzbl9uNTYyMTBpeTY4blk5SUZyVjRwSXhrQjRzalU5b2JaWjU5ZXNwV0EtaW9wZ2ZaanV6X1Q3QjVGUWlpdTZhTEdILS0xcXVxUlRxbXpLaWZLYWJudU1acnd0S09mc3duM1JPV0dzVzRLdVJOd2NWcHZsbktSSlkybG9TQVhQX0otZ09BSmwtQ1dBZ1RNRGo5OERZd0ZacXJZZVZsYVlNRVA4eQ?oc=5",
+     "zaman": "2026-12-14T12:31+00:00"
     }
    ]
   },
@@ -4047,6 +4064,132 @@
      "baslik": "Oğuz Kaan Salıcı: CHP Genel Başkanlığı’na adaylığımı ilan ediyorum",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcmFFR0lkZDVVOGtEbi1iSTBuQnpRY1diMEZ2XzZZRFo2aXFMT2RiNmNBcGNGam9zeWNnZTFPd2tJdzVLTHB3OWNvcEgyZnNCTDlkVG1fR2FwejNhU1piSFFzTGZ4Slk3ZnM4cERsdmQ3dmF0U1FaVUVKTEFjOG5EbVUwWVVrckhYUkNkM0VSSUJ5RWUwTHpNdVFoU05Lc3R0VFBtTUlhNlQtWktp?oc=5",
      "zaman": "2026-12-14T09:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "OpenAI Astra 6.3 Off to Strong Start After Prior Model’s Stumble",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-14T06:15+00:00",
+   "son": "2026-12-14T15:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "OpenAI Astra 6.3 Off to Strong Start After Prior Model’s Stumble",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORm1wbmtGRV9CUTE1WnhlR3pIc0htTi1NMnE2VmxWaGdieEFrSFJuSlhEeVdWVGszeVdlSXlQbE0zMlIwQ1drU3NNZGd6Nk4yNXJZaExiQThUZkxWT3hnZ1IwUVhMSmMzd2h6TTkzUGlVZWpac09WdEt0UnJ1VC0zUjBXVHgwNEt5aW1EMnNabDBBU29GMF9JNi1oYnFwSzBrLVQ0WjFsRmVFNGowMGJxNlBTSzN1Zw?oc=5",
+     "zaman": "2026-12-14T06:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch OpenAI's Latest Astra Model Gets Off to Strong Start",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVkdqNE9qZ0g0LURYMHJiaFA0R0ZNNnBlN3ptdVZhYWUxLTFidHNteG1OVnNycFlhY082eTdiX0QzZW93WG1reWZXcW9sS1FiR21QaEN2T0xreHZoZDlmdmpIU1p3V21fTFdvaEFZa1J3R3ZKTm56S1VBZ24wRzROZ29SdEpPLVlYQlJGVURLR2Q1c3FXUjkzTEZITXRlT2ZQYzZtc09FR3FUTjA?oc=5",
+     "zaman": "2026-12-14T09:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch New OpenAI Model Off to Strong Start, Busy Week for Central Banks",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ctUHRicGtJSHNjclBxaTNGVmpxRWY4bkxfbGVrOE0zZHhLUFNTNzZOZ3ByWHVkbE10djBORW9McDVLRC1ZLVhZX1lzX0RfS2tib2hPdzZZdHJHc2JyUVdDSWFPZW00dzBUWG9DUzJBQmhONnFyM05pZWFiQWlNWWVCOEw3S2lPMl9v?oc=5",
+     "zaman": "2026-12-14T12:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "OpenAI Astra 6.3 Off to Strong Start After Prior Model’s Stumble",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORm1wbmtGRV9CUTE1WnhlR3pIc0htTi1NMnE2VmxWaGdieEFrSFJuSlhEeVdWVGszeVdlSXlQbE0zMlIwQ1drU3NNZGd6Nk4yNXJZaExiQThUZkxWT3hnZ1IwUVhMSmMzd2h6TTkzUGlVZWpac09WdEt0UnJ1VC0zUjBXVHgwNEt5aW1EMnNabDBBU29GMF9JNi1oYnFwSzBrLVQ0WjFsRmVFNGowMGJxNlBTSzN1Zw?oc=5",
+     "zaman": "2026-12-14T15:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top"
+   ],
+   "ilk": "2026-12-14T14:31+00:00",
+   "son": "2026-12-14T15:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+     "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+     "zaman": "2026-12-14T14:31+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUThDamlweWNHNG5TNFkzb2RLNHBPT0dzU1BoMXhEbzEyWGEybkNDYW1CZU5MNVQ5cXNYMFI5MC0zeFpXNG9RRjRxU1VWcWs5SkcxRDVCeHk2dklrSmFTRnJxV1U5MXM4aE9uUVlINTNUcFVkcWptOHc0NHhrbFVIVXMyZzUwV03SAYwBQVVfeXFMUEI2TmpDTnk2RjRVbjhXTl93MWoxQ080Zy00bVBDaTJqUHF4YUdWOE5CUzluTEwxekFSTm82aEZCWWNxdTJaMlU4VEVPdkRTU2dIcUkzQTJLU05jQWNsWnR2cUQta2tEVXc2MUdjc21xMldhM0RHRVBILTlmbV84aHdMb3FCN1hMTlBvRHE?oc=5",
+     "zaman": "2026-12-14T15:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-14T15:01+00:00",
+   "son": "2026-12-14T15:15+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+     "link": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+     "zaman": "2026-12-14T15:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+     "link": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+     "zaman": "2026-12-14T15:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-14T15:15+00:00",
+   "son": "2026-12-14T15:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi",
+    "abd-tarifeler"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+     "link": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+     "zaman": "2026-12-14T15:15+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+     "link": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+     "zaman": "2026-12-14T15:15+00:00"
     }
    ]
   },
@@ -4837,34 +4980,6 @@
      "baslik": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
      "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
      "zaman": "2026-12-14T10:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "'We don’t know how they work,' Anthropic CEO says of advanced AI models",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "BBC Business"
-   ],
-   "ilk": "2026-12-14T05:15+00:00",
-   "son": "2026-12-14T08:31+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "BBC Business",
-     "baslik": "Anthropic boss says 'we don't know how' AI models work",
-     "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-14T05:15+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "'We don’t know how they work,' Anthropic CEO says of advanced AI models",
-     "link": "https://www.aa.com.tr/en/world/we-don-t-know-how-they-work-anthropic-ceo-says-of-advanced-ai-models/4157991",
-     "zaman": "2026-12-14T08:31+00:00"
     }
    ]
   },
@@ -6151,32 +6266,6 @@
    ]
   },
   {
-   "baslik": "Boeing 777X Faces Another Setback as GE9X Engine Fix Fails Testing",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "The Air Current",
-    "WSJ"
-   ],
-   "ilk": "2026-12-14T05:31+00:00",
-   "son": "2026-12-14T17:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "The Air Current",
-     "baslik": "Boeing 777X hits new setback with GE forced to implement Plan B engine fix",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObkE4ZjBrX1JLVk9uUnZqSmxqUGllM0s4M3dHNlQ5d0RTNjl3X2VYXzhtaGp6NGU1QTlOUVlQWHFldHVmN3Vxd011ckFJQ1lxbGtWOUxLVElWWUFlanR6aUFuTTVDZUh4dmp3R0RRRWF2SkVWbEJuMkQ1NkJvU1ZqVzVPVkdkUXZYMTJiVENiMkpUemVjTGtj?oc=5",
-     "zaman": "2026-12-14T05:31+00:00"
-    },
-    {
-     "kaynak": "WSJ",
-     "baslik": "Boeing 777X Faces Another Setback as GE9X Engine Fix Fails Testing",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSFVhazJ1WnlOTXhXblZVdmFrVWJVN3NkV1Qtd3VvTEFwTFdpSE1udjBMZ1BfMjdLdTJrbDd0MTlwX19LV2YwdlZaYm1YRlBPQTR0dm5ZZWRMU2VWekJJdmxFZC0wVG9NNzBacGJTdGdMTFBHcmowdGtYVGVRUUZBWDdweEMtdEJzMU01el9mTkg2dWs0TTdMVVIxbmhBVjRKQ29ac2FqTVpvUUFmSFpod20zWQ?oc=5",
-     "zaman": "2026-12-14T17:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Rennes hires former Morocco coach Walid Regragui and brings back its former president",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -6613,84 +6702,6 @@
      "baslik": "Trump sees trade, war and peace on agenda at G20 summit in Florida",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
      "zaman": "2026-12-14T15:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Meta Confirms Outages On Instagram, WhatsApp & More",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC",
-    "Deadline"
-   ],
-   "ilk": "2026-12-14T12:45+00:00",
-   "son": "2026-12-14T15:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "BBC",
-     "baslik": "Instagram ve WhatsApp çöktü mü, Meta ne açıkladı?",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0eWsxOUdYb0h2Y0NTMHFnSHhuYXMzelg5NkQyTldvUVpWN3AwQkdpS2VlS250VXpvNG1TZFRTSlR4NnFXcVlnS0xWLWVGd19mM0RmczRlRjZXNC1leFHSAWNBVV95cUxQV213LWNUN003alAxRzl1SlhsUFNlTFhrUEdpUnU3SXRkWUtzWXpNYUJiMzdTYjRYa3FOcDM4bno5VllEY3lOSzV1S0pNcktqSENwc1hHWWFrdmxtc1owMTREcnc?oc=5",
-     "zaman": "2026-12-14T12:45+00:00"
-    },
-    {
-     "kaynak": "Deadline",
-     "baslik": "Meta Confirms Outages On Instagram, WhatsApp & More",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcU91RlYzMThJVXhMblliaEJ4bEVBYThsSlFqdjFwYllOUWczc3ZRTDQ0OGt4V1RQYXJ2eEx2a0RNYTI2azZxRk1DeVRZYXpMVFhPZHoybUpGUFRnT2F4WWJXamN3RzhtYjVKN2tzWFgzbmx5LVBIdVh2TUY2SkVBeU5VM2szOF83dEVReVc4Z3FFLTlIRFBQbA?oc=5",
-     "zaman": "2026-12-14T15:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Colombia seeks to extradite suspects to US over alleged plot to kill president",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Bloomberg"
-   ],
-   "ilk": "2026-12-14T14:45+00:00",
-   "son": "2026-12-14T15:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Colombia Seeks US Extradition for Suspects in Attack on President",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN0ZiQlA4bVVfQS1ZM290V1VKM3JxVjBLNFZILVB3UEU1N0UwZXlMOHNJaFI0TEdjSTVTYU1yVFRxUmFKMjZUQ1lBd3p4cE0xYTNUTmd1STg2anZsVnZ0YjJSZ25ZOXZQUGk4dUdwWEpQZ2tTNnR0U19UNnpRajQ2T1l0N2gzZXotN0tSeDQtblEtS2w5dE1wWXhjdzJwSlVoZmxNLVRDM1FXVk9VVVlMT24zTG1sdkE?oc=5",
-     "zaman": "2026-12-14T14:45+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Colombia seeks to extradite suspects to US over alleged plot to kill president",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU19TTVlfSlAwOTRzd2E1ajQ5RjYtMXA0SldxS2dmSVR2UTNramR0UFhXbDFmb1ZhQkxUU09BZGZEa3lWMnVwWFlOZ3NJcW9tZkFCUmh0LVZ2OHZOVFcyZHlVcElOMnY3QjlEbzkwLWp3QXpqRF9UVmFHSnluUHEwajhzek9rUWZ0Q2h1dHhvckZIZmFXSGk1WDRfOVdtbHN0NlloWHNLVDhHMERFbGlFMUY0am9HZGpBajdqa3ZR?oc=5",
-     "zaman": "2026-12-14T15:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Morning Briefing Americas",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Bloomberg"
-   ],
-   "ilk": "2026-12-14T06:45+00:00",
-   "son": "2026-12-14T15:31+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Morning Briefing: Dec. 14, 2026",
-     "link": "https://www.aa.com.tr/en/world/morning-briefing-dec-14-2026/4157836",
-     "zaman": "2026-12-14T06:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Morning Briefing Americas",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fVVoxbTlEUGt4RGFyNk9WREJqbFAzbFdOQm13eWtZNjE0cU12S1ZVR29fS19wOWoxVVh5SXg4RWZ2RGNjd3lTcXN4TF9Ub1k3R0ZMUnZ6OE9sTjRKcTM4S0pxdFJSRFc5V3lOQmJmSQ?oc=5",
-     "zaman": "2026-12-14T15:31+00:00"
     }
    ]
   }
