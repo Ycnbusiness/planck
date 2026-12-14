@@ -1,0 +1,89 @@
+{
+ "range": "7–14 ARALIK 2026",
+ "title": "Brent Sorusu %54'ten %32'ye İndi",
+ "lede": "Brent 110 dolar sorusu 22 puan geriledi; Dolar/TL ve Nasdaq soruları 7 ve 8 puan yükseldi. Fed sorusu EVET, TCMB sorusu HAYIR kapandı.",
+ "baseLabel": "7 Aralık 2026 kaydına göre",
+ "order": [
+  [
+   "tcmb-aralik",
+   "tr-tufe-30",
+   "usdtry-60",
+   "fed-artirim"
+  ],
+  [
+   "abd-resesyon",
+   "brent-110",
+   "altin-4500",
+   "nasdaq-25"
+  ]
+ ],
+ "groups": [
+  "Türkiye ve Fed",
+  "Küresel Riskler ve Piyasalar"
+ ],
+ "tableNote": "Δ: 7 Aralık kaydına göre, puan",
+ "changedTitle": "Brent Geriledi, Kur Beklentisi Yükseldi.",
+ "changed": [
+  {
+   "id": "brent-110",
+   "text": "Motor %69 → %40 (−29), Claude −15 → −8 (+7). Brent 10 Aralık'ta 90,09'dan 11 Aralık'ta 84,24 dolara indi; motorun oynaklık girdisi son 10 günün gerçekleşen oynaklığı (%44,6), kısa örneklem."
+  },
+  {
+   "id": "nasdaq-25",
+   "text": "Motor %42 → %50 (+8), Claude −5 sabit. Nasdaq 9 Aralık'ta 24.063'te kapandı, VIX 20,57; 11 Aralık düşüşünün seviyesi okunamadı, girdi güncel değil."
+  },
+  {
+   "id": "usdtry-60",
+   "text": "Motor %65 → %72 (+7), Claude −10 sabit. TCMB Aralık anketi 12 ay sonrası kuru 60,77'den 61,89'a çıkardı; kur 51,21, oynaklık girdisi (%10) varsayım."
+  }
+ ],
+ "note": "Brent farkının bir kısmı oynaklık kaynağının değişmesinden gelir; yöntem farkı gerekçede belirtildi.",
+ "quiet": [
+  "Fed 9 Aralık'ta faizi 25 bp artırıp %4,00–4,25'e çıkardı (oybirliği). Fed 12 ay sorusu EVET kapandı.",
+  "TCMB 10 Aralık'ta politika faizini %36'da sabit tuttu. Aralık indirim sorusu HAYIR kapandı.",
+  "TCMB Aralık anketi: yıl sonu enflasyon %30,04 → %29,93, Aralık aylık beklenti %0,79. Yıl sonu sorusu %40 → %46 (motor 48 → 54).",
+  "Ons altın 3.719 dolar; altın sorusu %34 → %38. Resesyon sorusu %33'te, yeni girdi yok.",
+  "BIST 100 11 Aralık'ta 10.775,95; piyasa kuru Dolar/TL 51,21."
+ ],
+ "cal": [
+  [
+   "15 Aralık",
+   "ABD ÜFE (Kasım)",
+   "16:30"
+  ],
+  [
+   "17 Aralık",
+   "TCMB PPK toplantı özeti",
+   "Tek kaynaklı"
+  ],
+  [
+   "4 Ocak",
+   "TÜİK Aralık TÜFE",
+   "Tarih doğrulanamadı"
+  ],
+  [
+   "21 Ocak",
+   "TCMB PPK kararı",
+   "14:00"
+  ],
+  [
+   "26–27 Ocak",
+   "Fed FOMC",
+   ""
+  ]
+ ],
+ "calNote": "OPEC+ için kaynaklı tarih bulunamadı",
+ "closingTitle": "İki Soru Kapandı, Altısı Açık.",
+ "closingText": "Fed sorusu EVET, TCMB sorusu HAYIR sonuçlandı; Brier puanları 4 Ocak Quant Karnesi'nde yayımlanır. Açık altı tahminden beşi bu hafta oynadı, resesyon sorusu yerinde kaldı.",
+ "method": [
+  [
+   "Motor",
+   "Veriden kurallı hesap: piyasa fiyatlaması, anketler, oynaklık ve eşikler. Aynı veriyle aynı sonuç."
+  ],
+  [
+   "Claude ayarı",
+   "Motorun göremediği bağlam; puan olarak yazılır ve gerekçesi verilir. Sınır ±15 puan."
+  ]
+ ],
+ "closing": "Sizce Fed Ocak'ta faizi yeniden artırır mı?"
+}

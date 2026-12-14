@@ -59,6 +59,15 @@ def motor_tcmb_aralik(s):
 def motor_tr_tufe_30(s):
     """Yıl sonu yıllık TÜFE < %30. Kasım+Aralık kümülatif aylık artış gereksinimi,
     anket medyanının ima ettiği kümülatif ile karşılaştırılır; 2 aylık tahmin hatası sd."""
+    if s.get("tr_tufe_aralik_aylik_beklenti") is not None:
+        # Kasım verisi açıklandı: yalnız Aralık aylık artışı kaldı.
+        cur = s["tr_tufe_yillik_kasim"] / 100
+        base = 1 + s["tr_tufe_aylik_aralik_2025"] / 100
+        need = (1.30 / (1 + cur)) * base - 1
+        exp = s["tr_tufe_aralik_aylik_beklenti"] / 100
+        sd = s["tr_tufe_1ay_tahmin_hatasi_sd"] / 100
+        p = Phi((need - exp) / sd)
+        return pct(p), f"gereken Aralık aylık < %{need*100:.2f}, anket beklentisi %{exp*100:.2f}, sd %{sd*100:.2f}"
     cur = s["tr_tufe_yillik_ekim"] / 100
     base = (1 + s["tr_tufe_aylik_kasim_2025"] / 100) * (1 + s["tr_tufe_aylik_aralik_2025"] / 100)
     need = (1.30 / (1 + cur)) * base - 1                          # bunun altında kalmalı

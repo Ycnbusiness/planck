@@ -45,15 +45,17 @@ const frame = (inner, i, n) => `<div class="s"><div class="scan"></div><div clas
 <div class="hb mono"><span>@PLANCK.QUANT · ${String(i).padStart(2,'0')}/${String(n).padStart(2,'0')}</span><span>CLAUDE İLE HAZIRLANMIŞTIR</span></div></div>`;
 const qlock = h => `<div class="ql"><img src="${lock}" style="height:${h}px"><span style="height:${h*.93}px"></span><em style="font-size:${h*.62}px">QUANT</em></div>`;
 
-const row = (f, n) => { const [lv, lab] = band(f.p); const b = base(f.id); const d = b ? f.p - b.p : null;
+const row = (f, n) => { const [lv, lab0] = band(f.p); const b = base(f.id); const d = b ? f.p - b.p : null;
+  const closed = f.durum && /kapandı/.test(f.durum); const res = closed ? String(f.sonuc || '').toUpperCase().replace('HAYIR', 'HAYIR').replace('EVET', 'EVET') : ''; const lab = closed ? `Kapandı · ${dfmt(f.kapanis)}` : lab0;
   return `<div style="display:grid;grid-template-columns:1fr 230px;gap:0 24px;padding:24px 0;border-top:2px solid ${DIM}">
   <div style="display:flex;flex-direction:column;gap:10px"><div class="mono" style="font-size:18px;color:${MUT}">${String(n).padStart(2,'0')} · Son tarih ${dfmt(f.deadline)}${f.impact==='Çok yüksek'?` · <span style="color:${AMB}">■ Etki: Çok yüksek</span>`:''}</div>
   <div style="font-size:33px;line-height:39px;font-weight:700;letter-spacing:-.01em">${esc(f.q)}</div>
   <div style="display:flex;align-items:center;gap:16px">${meter(lv)}<span class="mono" style="font-size:18px;color:${BLUE}">${lab}</span></div>
   <div class="mono" style="font-size:18px;color:${MUT}">Motor %${f.motor} · Claude ${sg(f.adj)} · Planck %${f.p}</div></div>
   <div style="display:flex;flex-direction:column;align-items:flex-end;justify-content:center;gap:10px">
-  <div style="font-family:ML,MX,monospace;font-weight:500;font-size:84px;line-height:1;color:${BLUE};letter-spacing:-.04em"><small style="font-size:.42em;vertical-align:.95em;opacity:.7;margin-right:4px">%</small>${f.p}</div>
-  <div class="mono" style="font-size:19px;color:#eef1f6">Δ ${d == null ? 'YENİ' : sg(d)}${b ? ` <span style="color:${MUT}">(%${b.p})</span>` : ''}</div></div></div>`; };
+  ${closed ? `<div style="font-family:ML,MX,monospace;font-weight:500;font-size:62px;line-height:1;color:#eef1f6;letter-spacing:-.04em">${res}</div>
+  <div class="mono" style="font-size:19px;color:#eef1f6">Son tahmin %${f.p}</div>` : `<div style="font-family:ML,MX,monospace;font-weight:500;font-size:84px;line-height:1;color:${BLUE};letter-spacing:-.04em"><small style="font-size:.42em;vertical-align:.95em;opacity:.7;margin-right:4px">%</small>${f.p}</div>
+  <div class="mono" style="font-size:19px;color:#eef1f6">Δ ${d == null ? 'YENİ' : sg(d)}${b ? ` <span style="color:${MUT}">(%${b.p})</span>` : ''}</div>`}</div></div>`; };
 
 const N = 4 + spec.order.length;
 // 1 Kapak
