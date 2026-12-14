@@ -319,7 +319,15 @@
     1.24
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    1,
+    1
+   ],
+   "brier_motor": 0.875,
+   "brier_planck": 0.875,
+   "gerceklesen": "beraberlik",
+   "p_gerceklesen_planck": 25,
+   "p_gerceklesen_motor": 25
   },
   {
    "lig": "Premier League",
@@ -571,18 +579,16 @@
   ]
  },
  "results": {
-  "puanlandi": "2026-12-07",
-  "mac_sayisi": 14,
+  "puanlandi": "2026-12-14",
+  "mac_sayisi": 15,
   "toplam_mac": 15,
-  "bekleyen": [
-   "Kasımpaşa–Göztepe"
-  ],
-  "ort_brier_motor": 0.6845,
-  "ort_brier_planck": 0.689,
+  "bekleyen": [],
+  "ort_brier_motor": 0.6972,
+  "ort_brier_planck": 0.7014,
   "superlig": {
-   "mac": 8,
-   "motor": 0.5988,
-   "planck": 0.6067
+   "mac": 9,
+   "motor": 0.6295,
+   "planck": 0.6365
   },
   "avrupa": {
    "mac": 6,
@@ -590,9 +596,9 @@
    "planck": 0.7987
   },
   "beraberlik": {
-   "mac": 8,
-   "motor": 0.9568,
-   "planck": 0.9568
+   "mac": 9,
+   "motor": 0.9477,
+   "planck": 0.9477
   },
   "claude_ayarli": {
    "mac": 1,
@@ -619,6 +625,6 @@
   },
   "referans": "Her sonuca %33 vermek 0.667; lig ortalaması oranları 0.639–0.660 (sports/EGITIM.md).",
   "kaynak": "data/sports/sonuclar/2026-12-07-*.json",
-  "kismi": true
+  "kismi": false
  }
 }
