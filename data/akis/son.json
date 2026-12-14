@@ -1,12 +1,15 @@
 {
- "guncelleme": "2026-12-14T15:15+00:00",
+ "guncelleme": "2026-12-14T15:31+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2233,
+ "kume_sayisi": 2239,
  "hatali_akislar": {
-  "France 24": "not well-formed (invalid token): line 10, column 92",
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 290,
+ "iki_kaynakli": 288,
  "kumeler": [
   {
    "baslik": "Former Canadian prime minister Paul Martin dies at 88",
@@ -1415,47 +1418,6 @@
    ]
   },
   {
-   "baslik": "Russian foreign minister Lavrov arrives in Miami for the G20 summit",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "Anadolu (EN)",
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-13T17:15+00:00",
-   "son": "2026-12-14T09:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Chinese President Xi Jinping arrives in Miami for G20 summit",
-     "link": "https://www.aa.com.tr/en/asia-pacific/chinese-president-xi-jinping-arrives-in-miami-for-g20-summit/4157603",
-     "zaman": "2026-12-13T17:15+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Russia's Lavrov arrives in Miami ahead of G20 summit",
-     "link": "https://kyivindependent.com/russias-lavrov-arrives-in-miami-ahead-of-g20-summit/",
-     "zaman": "2026-12-13T22:01+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Trump arrives in Miami ahead of G20 summit",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbFgzeXE5SFU0dFZiaDhfYUh2M0FueUcxMHA1OU82aWNXOEdCcUloOUtVTVo3bnEwN0VoTm1kc2swLTZUc19tWDl4Q213cW4wMjVpakNSSWZpREtnMW5vZHItX2JZUjY1SjZjYl9PdE92MVdpUGxqdUhIb0E3VVVNQmdsNml2a0NoTjh0M093WDhXNHRzd1BXbnhZNElLNHBXRXc?oc=5",
-     "zaman": "2026-12-14T04:30+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Russian foreign minister Lavrov arrives in Miami for the G20 summit",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRGlhb0t5cEQzbjRIUWd5QTcxUnpIOXExcjgzWFRxcHM1dzBQeEJsY3NZc0FKbkNSLVpnd3lWQzFBdkdORDdBVS1jYXVSVklHWkFxZG12ZkJQYkJCU1ZKWE1EdEYtMlJpamZsWGcxamtYNEh2cFJNMWZWelNKY2tJWE5zRkRnZnMzYmdCR3pCVmQ3a2oyNnRqMlJkWjVaazRDcHJTaUFYd3pEZzdFMloxSlNvekpiOXRGcWRfUnRBaDVFc1U?oc=5",
-     "zaman": "2026-12-14T09:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "2 killed, around 50 miners feared trapped after explosion at Indian coal mine",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -1630,6 +1592,47 @@
      "baslik": "Pope Leo XIV names his first 7 cardinals, including the archbishop of New York",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTnFZOVYwbzFVYnNwZlJ0QjdxV2RDTjRNTkZTaTNaNGc2TzJoeWdVMDFLQWlDR2ZoYU90Z2NiUnlvdFlaT3lFUGxwLXNqQ3gwR09KQno4aDJnb21CdXlBNU1ZV21oNWpqWDJBX253dzNGOGo3X1lHcEtURElFWUVOTVY5cjJOeTNXa0R0MlQ1T1AyRzZGTXo2YVYxTGtjR083UnRwNWNLNllGSmhMbGY2VXNB?oc=5",
      "zaman": "2026-12-14T01:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russian foreign minister Lavrov arrives in Miami for the G20 summit",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "AP News",
+    "Anadolu (EN)",
+    "Kyiv Independent"
+   ],
+   "ilk": "2026-12-13T17:15+00:00",
+   "son": "2026-12-14T09:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Chinese President Xi Jinping arrives in Miami for G20 summit",
+     "link": "https://www.aa.com.tr/en/asia-pacific/chinese-president-xi-jinping-arrives-in-miami-for-g20-summit/4157603",
+     "zaman": "2026-12-13T17:15+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "Russia's Lavrov arrives in Miami ahead of G20 summit",
+     "link": "https://kyivindependent.com/russias-lavrov-arrives-in-miami-ahead-of-g20-summit/",
+     "zaman": "2026-12-13T22:01+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Trump arrives in Miami ahead of G20 summit",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbFgzeXE5SFU0dFZiaDhfYUh2M0FueUcxMHA1OU82aWNXOEdCcUloOUtVTVo3bnEwN0VoTm1kc2swLTZUc19tWDl4Q213cW4wMjVpakNSSWZpREtnMW5vZHItX2JZUjY1SjZjYl9PdE92MVdpUGxqdUhIb0E3VVVNQmdsNml2a0NoTjh0M093WDhXNHRzd1BXbnhZNElLNHBXRXc?oc=5",
+     "zaman": "2026-12-14T04:30+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Russian foreign minister Lavrov arrives in Miami for the G20 summit",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRGlhb0t5cEQzbjRIUWd5QTcxUnpIOXExcjgzWFRxcHM1dzBQeEJsY3NZc0FKbkNSLVpnd3lWQzFBdkdORDdBVS1jYXVSVklHWkFxZG12ZkJQYkJCU1ZKWE1EdEYtMlJpamZsWGcxamtYNEh2cFJNMWZWelNKY2tJWE5zRkRnZnMzYmdCR3pCVmQ3a2oyNnRqMlJkWjVaazRDcHJTaUFYd3pEZzdFMloxSlNvekpiOXRGcWRfUnRBaDVFc1U?oc=5",
+     "zaman": "2026-12-14T09:15+00:00"
     }
    ]
   },
@@ -3666,40 +3669,6 @@
    ]
   },
   {
-   "baslik": "Trump says US may go on offensive to 'finish' Iran war",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Reuters"
-   ],
-   "ilk": "2026-12-14T02:30+00:00",
-   "son": "2026-12-14T09:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Iran war live: Trump says US ‘may go offensive’ and ‘finish it all off’",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
-     "zaman": "2026-12-14T02:30+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
-     "zaman": "2026-12-14T03:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Trump says US may go on offensive to 'finish' Iran war",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wMWR1VzU2VmZxZ1JpUjhxMXZONXRsLWRBdzZpZmp6cjFKUGJpZUxBSHJxdnBlMTVob2N5bFg3OUFPUm8wMUtad0ZkY19tZHpLOWkxWVlFZ2wwanFaYTc5RmNYYzJFTUk?oc=5",
-     "zaman": "2026-12-14T09:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Legendary TV star Lee Majors, known for The Six Million Dollar Man and The Fall Guy, dies aged 87",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3707,17 +3676,11 @@
     "Euronews",
     "Reuters"
    ],
-   "ilk": "2026-12-13T17:01+00:00",
+   "ilk": "2026-12-13T18:01+00:00",
    "son": "2026-12-14T07:15+00:00",
    "hikaye": [],
    "puan": 6,
    "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "'Six Million Dollar Man' star Lee Majors dies at 87, reports say",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2loMTd2RDJhdy12TXZlWml2SUlnVnZ0WXBmVE1HcHNwMUhoWDVrak5pZmNHb3dhaFhGX2ZRQ191V2prZ19aWG1BbWxpaXRwSFFvYnJyTFI5VFB0c0FaYUROSzZEajlLbkVSbjA5WnhSRi1nQklUM05mMmF2R3k5WlR1SEhycTFXZlZZTmZyM2hJREk4Q0JidVpiaHEzNWo4bl9CY2ZR?oc=5",
-     "zaman": "2026-12-13T17:01+00:00"
-    },
     {
      "kaynak": "Anadolu (EN)",
      "baslik": "The Six Million Dollar Man star Lee Majors dies at 87",
@@ -3906,6 +3869,40 @@
      "baslik": "Trump will host new Israeli PM Eisenkot for talks in Florida, officials say",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR01xaUJkai1Vc3Z6dF9tMy1yZG5BUEhrRkZLUjdWbnZ4ZG55d25taE5lN1hBcWZzbFpJUW9VQzZVTmVQRmUzNmFxZXBZY2J4VFVGUF85dTlFczBLVVloRTNlY29PLU9wbnVwZW5iMVJIcjJNaDByX1NLM0VHdV9VWktUMGVLMVdOTEtrOEVsQjdzcmlxUjVxcHRjb2tZdw?oc=5",
      "zaman": "2026-12-13T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump says US may go on offensive to 'finish' Iran war",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Reuters"
+   ],
+   "ilk": "2026-12-14T02:30+00:00",
+   "son": "2026-12-14T09:15+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Iran war live: Trump says US ‘may go offensive’ and ‘finish it all off’",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+     "zaman": "2026-12-14T02:30+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+     "zaman": "2026-12-14T03:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Trump says US may go on offensive to 'finish' Iran war",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wMWR1VzU2VmZxZ1JpUjhxMXZONXRsLWRBdzZpZmp6cjFKUGJpZUxBSHJxdnBlMTVob2N5bFg3OUFPUm8wMUtad0ZkY19tZHpLOWkxWVlFZ2wwanFaYTc5RmNYYzJFTUk?oc=5",
+     "zaman": "2026-12-14T09:15+00:00"
     }
    ]
   },
@@ -4763,34 +4760,6 @@
    ]
   },
   {
-   "baslik": "Fed’s Kashkari Says Officials Will Work to Bring Down Inflation",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-13T16:45+00:00",
-   "son": "2026-12-13T18:01+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Fed’s Kashkari Says Officials Will Work to Bring Down Inflation",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVjBLaFcyZ1FFeEVrY3dTTDY1cVJXWjBLdkNpVnJld0huOThUcHZBQWhLMFFxQjlBM1VhZjNIWm1SbTdDVUtKVE0xRjZHYUJ0YXhrT1VTZ055d2oxcVliN3VtS0J1MVduM1g2TkdtV1VKWThFNjFUM296SGE3a3JhNDUxT3lsczJUcTFEWVp3dVJRbW53THRSS2hIczNlRDBoeXpQREV2dF9OYmx4RlJTdEY4SVY?oc=5",
-     "zaman": "2026-12-13T16:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Fed’s Kashkari Says Officials Will Work to Bring Down Inflation",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVjBLaFcyZ1FFeEVrY3dTTDY1cVJXWjBLdkNpVnJld0huOThUcHZBQWhLMFFxQjlBM1VhZjNIWm1SbTdDVUtKVE0xRjZHYUJ0YXhrT1VTZ055d2oxcVliN3VtS0J1MVduM1g2TkdtV1VKWThFNjFUM296SGE3a3JhNDUxT3lsczJUcTFEWVp3dVJRbW53THRSS2hIczNlRDBoeXpQREV2dF9OYmx4RlJTdEY4SVY?oc=5",
-     "zaman": "2026-12-13T18:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "US Won’t Bow to China Threats Over Chip Curbs, Trade Chief Says",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4815,6 +4784,64 @@
      "baslik": "US Won’t Bow to China Threats Over Chip Curbs, Trade Chief Says",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcE5nNkFJcnVxRmtIbkJJOXR4RlpkNmFZZXBPbXlQUFFKaHQ3eE1LcGhkSXdyOFZ2RjJHbFlXTDhZWEtZYnV6elc0VGNTN056TW1yMXA2eHBPTG9zNklNTGlUc0duX21Rd29PdGJQQXBlRl8yWFBaRkEtN19BWFNQYkstSFJsQTBicVd2LTY1eHV1dk9rU1hUS3lKbTRTMUZHLVdpaUt4c3VNMkxyN05zWUtESQ?oc=5",
      "zaman": "2026-12-13T17:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Morning Briefing Americas",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Bloomberg"
+   ],
+   "ilk": "2026-12-14T06:45+00:00",
+   "son": "2026-12-14T15:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Morning Briefing: Dec. 14, 2026",
+     "link": "https://www.aa.com.tr/en/world/morning-briefing-dec-14-2026/4157836",
+     "zaman": "2026-12-14T06:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Morning Briefing Americas",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fVVoxbTlEUGt4RGFyNk9WREJqbFAzbFdOQm13eWtZNjE0cU12S1ZVR29fS19wOWoxVVh5SXg4RWZ2RGNjd3lTcXN4TF9Ub1k3R0ZMUnZ6OE9sTjRKcTM4S0pxdFJSRFc5V3lOQmJmSQ?oc=5",
+     "zaman": "2026-12-14T15:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Israel’s Eisenkot Orders Oct. 7 Probe in Step to Reverse Netanyahu Agenda",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-14T11:01+00:00",
+   "son": "2026-12-14T15:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Eisenkot Orders Oct. 7 Probe in Step to Reverse Netanyahu Agenda",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYlJMcWVHZjRKamJLXzdYVkxCekJkeXVHUGw3YmpIWFFjc2hyWmZRczBZMzJGWG5iR25OVnR0V2Q5c3RZZDJaaE9SY056RlB0SkV3dHAxNjY4VDN5ZEx6U29QRnp3MFlKdFJ5OVlGQnFaZTh1MjgzZ0s1Q0Q0U3JwQlJ3NFluLXFmN3hmQkpaNFVzbEZ6WUZCM2ROeVlsdnpKRFBiN0o5VFdFY1ZjNVlhc3ZJRG9TTlBqMTZRanpFcDdEelJPMHpTY0JidDZhSkpWNVdj?oc=5",
+     "zaman": "2026-12-14T11:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Israel’s Eisenkot Orders Oct. 7 Probe in Step to Reverse Netanyahu Agenda",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ3NlRjlEaldLRk5JYkF1enIxTUt4VkVYWDloUFRWajNEaHdxV0J4bmg3Znh1SWlfOUtrRnhncGNrMmZacm5RLUI5ejEyRTlFS3RiZjdVcU5jcWtOQVZuX1JWQ1h6RlVCemQtN1V2WE42Z3ZkQXFoM3d0Y1JqeEJOdVpvUFZ6UnFCeEZHMmY0TEJNMllvR0h6eklvQWZiR3kzbENoYTNBZGk5d0lnRXJqV0hpVmU?oc=5",
+     "zaman": "2026-12-14T11:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Israel’s Eisenkot Orders Oct. 7 Probe in Step to Reverse Netanyahu Agenda",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ3NlRjlEaldLRk5JYkF1enIxTUt4VkVYWDloUFRWajNEaHdxV0J4bmg3Znh1SWlfOUtrRnhncGNrMmZacm5RLUI5ejEyRTlFS3RiZjdVcU5jcWtOQVZuX1JWQ1h6RlVCemQtN1V2WE42Z3ZkQXFoM3d0Y1JqeEJOdVpvUFZ6UnFCeEZHMmY0TEJNMllvR0h6eklvQWZiR3kzbENoYTNBZGk5d0lnRXJqV0hpVmU?oc=5",
+     "zaman": "2026-12-14T15:31+00:00"
     }
    ]
   },
@@ -6257,17 +6284,11 @@
     "AP News",
     "France 24"
    ],
-   "ilk": "2026-12-13T16:45+00:00",
+   "ilk": "2026-12-13T20:30+00:00",
    "son": "2026-12-14T12:15+00:00",
    "hikaye": [],
    "puan": 5,
    "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Eisenkot announces an Israeli inquiry into Oct. 7 security failures, and other Mideast news",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45Q21TbHNjVTMxUzBXdEZ2cngwTzVsemRaNFVZWFN6LVBhX2lfM1JBSUR0ZzRnWW9qcGFMMHJNWFVkdUJFOTFNcjdzWm5PQlR1Q2VfUEx1T19tMnBxUkdOVTJKZVFBWUtrdTY1aGI4ZmNrRExNOTFrS0xvZlU?oc=5",
-     "zaman": "2026-12-13T16:45+00:00"
-    },
     {
      "kaynak": "AP News",
      "baslik": "Eisenkot announces an Israeli inquiry into Oct 7 security failures, and other Mideast news",
@@ -6564,32 +6585,6 @@
      "kaynak": "Bloomberg",
      "baslik": "US Investor Cox Makes 1,000% Gain on Bending Spoons Bet",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWkhHdUt5WnBPZ3ZkWVU0a3BvNm1tQ1NuQjB3YUZXODd6Q3FaNkIzY3phLTVReUZhOUFzRzcxQWF2d19RYjdvUGZ5Z3E0RjBfVXJ4SWFZTFdLNC1IZ09kS1VqRXZvYmphaWRlSWU5V1FPZTZrTEhkNUw2MHJOOHYyNFIzQnJuNmxKb2R2QzFUOWN1b09ydmVCMUVTNnpqZTBGZXlJa1N3bng?oc=5",
-     "zaman": "2026-12-14T12:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "A Shark in the Panama Canal Shows the Threat of Salty Waters to the Trade Hub",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-14T11:45+00:00",
-   "son": "2026-12-14T12:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "A Shark in the Panama Canal Shows the Threat of Salty Waters to the Trade Hub",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNjVzUlJJelgxLV9WNlhudnBnVXBWWnNianZZUVEyb1JZeHk1YnZnbmY1dmM5U3ZPUkpGYkVLSFdNTVF3REdfVll0VTNwNVFkRl9iT2Z0SjVUTEsxbVIwSTgyWGNyVnR5Mk1FWndQNDlZSkdnM0VPdmtyZG9xU3d6ZE9IZWJ0RS15R1h4VUZCSlVjalVhR3YwNDdCUFdiMmxiOUhPQjVodXRoTTZ3dzlJdUxxLV9vWEQ4U2hRN0ZqT0h2bTVHTHk0?oc=5",
-     "zaman": "2026-12-14T11:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "A Shark in the Panama Canal Shows the Threat of Salty Waters to the Trade Hub",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNjVzUlJJelgxLV9WNlhudnBnVXBWWnNianZZUVEyb1JZeHk1YnZnbmY1dmM5U3ZPUkpGYkVLSFdNTVF3REdfVll0VTNwNVFkRl9iT2Z0SjVUTEsxbVIwSTgyWGNyVnR5Mk1FWndQNDlZSkdnM0VPdmtyZG9xU3d6ZE9IZWJ0RS15R1h4VUZCSlVjalVhR3YwNDdCUFdiMmxiOUhPQjVodXRoTTZ3dzlJdUxxLV9vWEQ4U2hRN0ZqT0h2bTVHTHk0?oc=5",
      "zaman": "2026-12-14T12:15+00:00"
     }
    ]
