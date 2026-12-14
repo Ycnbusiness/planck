@@ -1,14 +1,12 @@
 {
- "guncelleme": "2026-12-14T15:01+00:00",
+ "guncelleme": "2026-12-14T15:15+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2240,
+ "kume_sayisi": 2233,
  "hatali_akislar": {
-  "Middle East Eye": "HTTP Error 429: Too Many Requests",
-  "Google News World": "HTTP Error 429: Too Many Requests",
-  "Google News Business": "HTTP Error 429: Too Many Requests",
+  "France 24": "not well-formed (invalid token): line 10, column 92",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 285,
+ "iki_kaynakli": 290,
  "kumeler": [
   {
    "baslik": "Former Canadian prime minister Paul Martin dies at 88",
@@ -27,7 +25,7 @@
    "ilk": "2026-12-13T22:15+00:00",
    "son": "2026-12-14T09:01+00:00",
    "hikaye": [],
-   "puan": 19,
+   "puan": 18,
    "linkler": [
     {
      "kaynak": "BBC",
@@ -204,6 +202,72 @@
    ]
   },
   {
+   "baslik": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
+   "kaynak_sayisi": 6,
+   "kaynaklar": [
+    "BBC Business",
+    "CNBC",
+    "CNBC Top",
+    "CNBC World",
+    "Guardian Business",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-14T03:45+00:00",
+   "son": "2026-12-14T12:45+00:00",
+   "hikaye": [],
+   "puan": 13,
+   "linkler": [
+    {
+     "kaynak": "BBC Business",
+     "baslik": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+     "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-14T03:45+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
+     "link": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+     "zaman": "2026-12-14T09:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
+     "link": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+     "zaman": "2026-12-14T09:01+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+     "link": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+     "zaman": "2026-12-14T09:03+00:00"
+    },
+    {
+     "kaynak": "Guardian Business",
+     "baslik": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+     "link": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+     "zaman": "2026-12-14T09:03+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
+     "link": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+     "zaman": "2026-12-14T12:15+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
+     "link": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+     "zaman": "2026-12-14T12:15+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWbVJQWGhhWHVRVHQxTkhqVVN0em1QOGV5SGhNTkVqRlVoeGZSWFQyNm5EM3pxaHI5TUJJbWc5WXVsZk1sZDdIVVdyZnViS19icHFkdGJRc25ya2wtUktERW5lMG9sLXB3NGFmcFNrM0lyREQyVVhWcnJMRWZPZ9IBgwFBVV95cUxQN1I5MEU0TmdvQy11SVVQZkdwZTBvZlFHVzNzQnMtdUxvRTJkZm1TTnl1eGNZYklKa2RtQUFES1VmbEhSMmFZbm5wYzRPWGJRWllpNnVCUjZBdXR3TjBEZXVzQm9UZmJoUFZwTlhUQUwzMGRpRXg1TG8tLWIxNzg2NkNiMA?oc=5",
+     "zaman": "2026-12-14T12:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "British leader says Russia behind cyberattack on the UK energy sector in June",
    "kaynak_sayisi": 5,
    "kaynaklar": [
@@ -376,61 +440,44 @@
    ]
   },
   {
-   "baslik": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
-   "kaynak_sayisi": 5,
+   "baslik": "French Premier Survives Ouster Votes in Boost for Budget",
+   "kaynak_sayisi": 4,
    "kaynaklar": [
-    "BBC Business",
-    "CNBC",
-    "CNBC Top",
-    "CNBC World",
-    "Guardian World"
+    "Anadolu (EN)",
+    "Bloomberg",
+    "Bloomberg.com",
+    "Reuters"
    ],
-   "ilk": "2026-12-14T03:45+00:00",
-   "son": "2026-12-14T12:45+00:00",
-   "hikaye": [],
-   "puan": 11,
+   "ilk": "2026-12-14T10:45+00:00",
+   "son": "2026-12-14T15:15+00:00",
+   "hikaye": [
+    "fransa-siyaset"
+   ],
+   "puan": 10.5,
    "linkler": [
     {
-     "kaynak": "BBC Business",
-     "baslik": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-     "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-14T03:45+00:00"
+     "kaynak": "Reuters",
+     "baslik": "French government survives latest no-confidence vote",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORkVDeDJuaVlnUVdVRHRiWHJFWXVlX0pnNmlKQUVtSGRab3dvOGpfX3V0ODNMdWtFZ3FzUWFyV0FrMzVCa0NqTlpKU3VMM0RCcmJFSzNwb0psRG9ZNGpPekpWMEFsSnI1YWFhalpZVEhVS0JaUnlKaHJ3amo5MXFKWlBPb2ZDZURQeEJiMXVVcmpnMHJ3c1RxNGxB?oc=5",
+     "zaman": "2026-12-14T10:45+00:00"
     },
     {
-     "kaynak": "CNBC Top",
-     "baslik": "BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
-     "link": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
-     "zaman": "2026-12-14T09:01+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "French Premier Survives No-Confidence Vote in Boost for Budget",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONDJoWVBUM0RuSkdNamV6Tzd5Y1dFRUczVHRvakFBdHNEV05pZGtxc2FMVUROMGwwLVVCdDd6U2FsWWRLd0J4bTlFN1c2NmRvSUo0ZWFJdkIxeHR0MVNNcGJDWmJSeTdlU0cyZkhRZVREcGJmUmhSaVc2TzZneGpSLTRMUVhIRVYtT2RJUHpRZnBOSnZrQTgyT09BeWZVTDBQY3JUSlVQVlBHTGJ5MDVKOG9KZw?oc=5",
+     "zaman": "2026-12-14T10:45+00:00"
     },
     {
-     "kaynak": "CNBC World",
-     "baslik": "BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
-     "link": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
-     "zaman": "2026-12-14T09:01+00:00"
+     "kaynak": "Anadolu (EN)",
+     "baslik": "French government survives another budget no-confidence vote, 2nd of 4 today",
+     "link": "https://www.aa.com.tr/en/europe/french-government-survives-another-budget-no-confidence-vote-2nd-of-4-today/4158261",
+     "zaman": "2026-12-14T11:30+00:00"
     },
     {
-     "kaynak": "Guardian World",
-     "baslik": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
-     "link": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
-     "zaman": "2026-12-14T09:03+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
-     "link": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
-     "zaman": "2026-12-14T12:15+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
-     "link": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
-     "zaman": "2026-12-14T12:15+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWbVJQWGhhWHVRVHQxTkhqVVN0em1QOGV5SGhNTkVqRlVoeGZSWFQyNm5EM3pxaHI5TUJJbWc5WXVsZk1sZDdIVVdyZnViS19icHFkdGJRc25ya2wtUktERW5lMG9sLXB3NGFmcFNrM0lyREQyVVhWcnJMRWZPZ9IBgwFBVV95cUxQN1I5MEU0TmdvQy11SVVQZkdwZTBvZlFHVzNzQnMtdUxvRTJkZm1TTnl1eGNZYklKa2RtQUFES1VmbEhSMmFZbm5wYzRPWGJRWllpNnVCUjZBdXR3TjBEZXVzQm9UZmJoUFZwTlhUQUwzMGRpRXg1TG8tLWIxNzg2NkNiMA?oc=5",
-     "zaman": "2026-12-14T12:45+00:00"
+     "kaynak": "Bloomberg",
+     "baslik": "French Premier Survives Ouster Votes in Boost for Budget",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONDJoWVBUM0RuSkdNamV6Tzd5Y1dFRUczVHRvakFBdHNEV05pZGtxc2FMVUROMGwwLVVCdDd6U2FsWWRLd0J4bTlFN1c2NmRvSUo0ZWFJdkIxeHR0MVNNcGJDWmJSeTdlU0cyZkhRZVREcGJmUmhSaVc2TzZneGpSLTRMUVhIRVYtT2RJUHpRZnBOSnZrQTgyT09BeWZVTDBQY3JUSlVQVlBHTGJ5MDVKOG9KZw?oc=5",
+     "zaman": "2026-12-14T15:15+00:00"
     }
    ]
   },
@@ -575,6 +622,61 @@
      "baslik": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
      "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-14T11:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "UK accuses Russia of cyberattack on energy sector this summer",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Bloomberg.com",
+    "Guardian Business",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-14T07:00+00:00",
+   "son": "2026-12-14T10:45+00:00",
+   "hikaye": [
+    "rusya-ukrayna",
+    "siber-saldirilar"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "UK accuses Russia of launching major cyber-attack on energy sector",
+     "link": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+     "zaman": "2026-12-14T07:00+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "UK Accuses Russia’s FSB of Cyberattack on Energy Sector, Plans Response",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdWpfZHQzOHdLdXNCcG13al9vWXc4QUk5bGg5d1hDck5YRU81ZXFJV1NBUkRWVVJiaTNLRThpYTNvRWNOVFY4VTV4OTg0ZnZiandDSWJhYldYZkVTZHFyMm9QSVU3SEhqS25ReUkyOFpha3pmNHNqTU1OYWZCb3JWelg0QkNrRVlGVEdvLXlXYUxETWR2RXdpTTUydy1ucVRFeFFwTVd2UHEtUQ?oc=5",
+     "zaman": "2026-12-14T07:15+00:00"
+    },
+    {
+     "kaynak": "Guardian Business",
+     "baslik": "UK accuses Russia of launching major cyber-attack on energy sector",
+     "link": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+     "zaman": "2026-12-14T08:05+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "UK Accuses Russia’s FSB of Cyberattack on Energy Sector",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS2hjaUdzeFBxZTNUOHJYdGh2MXcybXBrUU1EZFg0T1dwc0hzMVZmdE1WSldESnpDSVlYbW5IeVJnX0dseC1rRDlBTGlrcEtQV0g3RnpZeXlaRUdZXzVYZEg5N1RYSXYxTHJxeVFUSklhVHBFQ0tDWC1Fc1B5TWtKZEVBdXdObUVGSVYwYTc4ZnlDLVd6Q2w4NG95a3Zkd1hzdmgxTnpCSF9oWlpDZzRFa1MyclAxYXNqeFlMQ1VHWGlpVk9ycDNPSXBlY3g?oc=5",
+     "zaman": "2026-12-14T08:45+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "UK accuses Russia of cyberattack on energy sector",
+     "link": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
+     "zaman": "2026-12-14T10:15+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "UK accuses Russia of cyberattack on energy sector this summer",
+     "link": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
+     "zaman": "2026-12-14T10:45+00:00"
     }
    ]
   },
@@ -1023,48 +1125,73 @@
    ]
   },
   {
-   "baslik": "2 killed, around 50 miners feared trapped after explosion at Indian coal mine",
-   "kaynak_sayisi": 4,
+   "baslik": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)",
-    "Bloomberg.com",
-    "©  Debajyoti Chakraborty, AFP"
+    "CNBC",
+    "CNBC Top",
+    "CNBC World"
    ],
-   "ilk": "2026-12-13T21:15+00:00",
-   "son": "2026-12-14T09:01+00:00",
-   "hikaye": [],
-   "puan": 9,
+   "ilk": "2026-12-13T23:30+00:00",
+   "son": "2026-12-14T15:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi",
+    "abd-tarifeler"
+   ],
+   "puan": 8.5,
    "linkler": [
     {
-     "kaynak": "©  Debajyoti Chakraborty, AFP",
-     "baslik": "About 40 Indian miners trapped after explosion in coal mine",
-     "link": "https://www.france24.com/en/asia-pacific/20261213-about-40-indian-miners-trapped-after-explosion-in-coal-mine",
-     "zaman": "2026-12-13T21:15+00:00"
+     "kaynak": "CNBC",
+     "baslik": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5",
+     "zaman": "2026-12-13T23:30+00:00"
     },
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Indian Coal Mine Explosion Traps About 40 Workers Underground",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ2U5a1JybF9CMVFyczhja0xBNEN2Z1o3Wl8wazhMZXpqT05MOXFueWRxSEQ5WWZZUWZWZmFiMTFyUTk5NTJUT3lUcnJhR2ZKbnlRVkV4S1lyTDFmN2hzMGZnd2dWbGxIUkUwZ0x2dDNEaHk0M2dfVk1LOWtJd08wemNUOThBUlBqa2VTNlFUU0dMbjBRYkgxSzQtQlpmX29vTVotQUFBTHhsaVNrSFQ0REp3?oc=5",
-     "zaman": "2026-12-14T01:30+00:00"
+     "kaynak": "CNBC Top",
+     "baslik": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+     "link": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+     "zaman": "2026-12-14T15:15+00:00"
     },
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "Forty Indian coal miners feared trapped after mine explosion",
-     "link": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
-     "zaman": "2026-12-14T02:30+00:00"
+     "kaynak": "CNBC World",
+     "baslik": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+     "link": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+     "zaman": "2026-12-14T15:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "AI is changing how shoppers find gifts this holiday season",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-14T13:45+00:00",
+   "son": "2026-12-14T15:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "AI is changing how shoppers find gifts this holiday season",
+     "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+     "zaman": "2026-12-14T13:45+00:00"
     },
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Around 40 miners feared trapped after explosion at Indian coal mine",
-     "link": "https://www.aa.com.tr/en/asia-pacific/around-40-miners-feared-trapped-after-explosion-at-indian-coal-mine/4157828",
-     "zaman": "2026-12-14T06:30+00:00"
+     "kaynak": "CNBC World",
+     "baslik": "AI is changing how shoppers find gifts this holiday season",
+     "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+     "zaman": "2026-12-14T14:01+00:00"
     },
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "2 killed, around 50 miners feared trapped after explosion at Indian coal mine",
-     "link": "https://www.aa.com.tr/en/asia-pacific/2-killed-around-50-miners-feared-trapped-after-explosion-at-indian-coal-mine/4157828",
-     "zaman": "2026-12-14T09:01+00:00"
+     "kaynak": "CNBC",
+     "baslik": "AI is changing how shoppers find gifts this holiday season",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa1prWlNCRG9jWFB0Z3N1OVM5SHl5WXZsbUI5aGNBUm8ydlBrbXN4WGtJZ29kMUIzLXdVMWZuakx5YXd5dGUxd3VXVkFIOF9JNHBJWTZfck1ESTdVanJqbk9rNzYyS3BDZTFkYVBBdlBfc25rNExibVI5VGt3QUZHR0dnZVVjazB20gGOAUFVX3lxTE1Udi1ZOEM1QzFhdWpHNjdxTWxwVXJqVVdkZmd4clI3UFZwaW90TFc3cnJsLU9Db3hCVVRVQi1jOW9kZ0JqNXMwNFdlcFIwYUVlVnA5UXNlWGtQYU5VVUF4OVZTM3FMdnplOVRxYkZQbmRNd1RIalZYNkQ5TzBpcmY1VXBvaFpCMjVYamlNc3c?oc=5",
+     "zaman": "2026-12-14T15:15+00:00"
     }
    ]
   },
@@ -1198,120 +1325,38 @@
    ]
   },
   {
-   "baslik": "French government survives another budget no-confidence vote, 2nd of 4 today",
+   "baslik": "Iran says oil tankers hit naval mines in Strait of Hormuz",
    "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Anadolu (EN)",
-    "Bloomberg.com",
-    "Reuters"
+    "France 24",
+    "Reuters",
+    "The Times of Israel"
    ],
-   "ilk": "2026-12-14T10:45+00:00",
-   "son": "2026-12-14T11:30+00:00",
+   "ilk": "2026-12-13T22:15+00:00",
+   "son": "2026-12-14T11:45+00:00",
    "hikaye": [
-    "fransa-siyaset"
+    "abd-iran-savasi",
+    "petrol-akaryakit"
    ],
    "puan": 8.5,
    "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Iran says 3 tankers hit naval mines in Strait of Hormuz, US military drone ‘lost’",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZDcyb2J0TXpqSlctc3JYM0tld1A1SDZUdTFFa0VjcUc4M1NtekdQaHlpcEVtMDhzNm1HTzVwQTZrazB0dkxhZk1wdWVERWhLM3RWdnduRzRFajdyQmVpV2R6VUJlX1U0SEZ6cEFqQmlWYm55c0lsS0JTV2dkTjQ5cVN4TloxVlB4M3RFS0dVU0RUQ2hxRnVJSHQzMTdRcDRkVlA1R2pMYzFBblJrUGU4N0dsbm10d1lYSlZ5enUyTkgxdw?oc=5",
+     "zaman": "2026-12-13T22:15+00:00"
+    },
     {
      "kaynak": "Reuters",
-     "baslik": "French government survives latest no-confidence vote",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORkVDeDJuaVlnUVdVRHRiWHJFWXVlX0pnNmlKQUVtSGRab3dvOGpfX3V0ODNMdWtFZ3FzUWFyV0FrMzVCa0NqTlpKU3VMM0RCcmJFSzNwb0psRG9ZNGpPekpWMEFsSnI1YWFhalpZVEhVS0JaUnlKaHJ3amo5MXFKWlBPb2ZDZURQeEJiMXVVcmpnMHJ3c1RxNGxB?oc=5",
-     "zaman": "2026-12-14T10:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "French Premier Survives No-Confidence Vote in Boost for Budget",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONDJoWVBUM0RuSkdNamV6Tzd5Y1dFRUczVHRvakFBdHNEV05pZGtxc2FMVUROMGwwLVVCdDd6U2FsWWRLd0J4bTlFN1c2NmRvSUo0ZWFJdkIxeHR0MVNNcGJDWmJSeTdlU0cyZkhRZVREcGJmUmhSaVc2TzZneGpSLTRMUVhIRVYtT2RJUHpRZnBOSnZrQTgyT09BeWZVTDBQY3JUSlVQVlBHTGJ5MDVKOG9KZw?oc=5",
-     "zaman": "2026-12-14T10:45+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "French government survives another budget no-confidence vote, 2nd of 4 today",
-     "link": "https://www.aa.com.tr/en/europe/french-government-survives-another-budget-no-confidence-vote-2nd-of-4-today/4158261",
-     "zaman": "2026-12-14T11:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Palace warning over Andrew bankers' North Korea links",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "BBC Business",
-    "Guardian Business",
-    "Guardian World"
-   ],
-   "ilk": "2026-12-13T16:45+00:00",
-   "son": "2026-12-14T11:15+00:00",
-   "hikaye": [
-    "kore-yarimadasi"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Buckingham Palace issued warning after Andrew’s ‘money man’ visited North Korea",
-     "link": "https://www.theguardian.com/uk-news/2026/dec/13/buckingham-palace-issued-warning-former-prince-andrew-money-man-north-korea",
-     "zaman": "2026-12-13T16:45+00:00"
-    },
-    {
-     "kaynak": "Guardian Business",
-     "baslik": "Buckingham Palace issued warning after Andrew’s ‘money man’ visited North Korea",
-     "link": "https://www.theguardian.com/uk-news/2026/dec/13/buckingham-palace-issued-warning-former-prince-andrew-money-man-north-korea",
-     "zaman": "2026-12-13T16:45+00:00"
-    },
-    {
-     "kaynak": "BBC Business",
-     "baslik": "Palace warning over Andrew bankers' North Korea links",
-     "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+     "baslik": "Four tankers ablaze in Strait of Hormuz, Iran says, blaming mines",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjhLSDZOenMxQllQbDR0NEQ5ejlrMExBakYybEpkOTJieF9TMFNoQklkcXFEcS10SmphaVI5UkJzd29VMmhMcWxsMTJINFFvY3dobVFtazdRMzhjamR5b0tuUGV4d21vS2NJWkdabWUtdGItcEN1eHNqOTJqeHYwRUtiQk5KclM3MjBsR0p3clBmSmVXZk5QV3U1dklqcG9CSmJfQ09Md21RcDZxUzkxRg?oc=5",
      "zaman": "2026-12-14T11:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "UK accuses Russia of cyberattack on energy sector this summer",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Bloomberg.com",
-    "Guardian World"
-   ],
-   "ilk": "2026-12-14T07:00+00:00",
-   "son": "2026-12-14T10:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna",
-    "siber-saldirilar"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "UK accuses Russia of launching major cyber-attack on energy sector",
-     "link": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
-     "zaman": "2026-12-14T07:00+00:00"
     },
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "UK Accuses Russia’s FSB of Cyberattack on Energy Sector, Plans Response",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdWpfZHQzOHdLdXNCcG13al9vWXc4QUk5bGg5d1hDck5YRU81ZXFJV1NBUkRWVVJiaTNLRThpYTNvRWNOVFY4VTV4OTg0ZnZiandDSWJhYldYZkVTZHFyMm9QSVU3SEhqS25ReUkyOFpha3pmNHNqTU1OYWZCb3JWelg0QkNrRVlGVEdvLXlXYUxETWR2RXdpTTUydy1ucVRFeFFwTVd2UHEtUQ?oc=5",
-     "zaman": "2026-12-14T07:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "UK Accuses Russia’s FSB of Cyberattack on Energy Sector",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS2hjaUdzeFBxZTNUOHJYdGh2MXcybXBrUU1EZFg0T1dwc0hzMVZmdE1WSldESnpDSVlYbW5IeVJnX0dseC1rRDlBTGlrcEtQV0g3RnpZeXlaRUdZXzVYZEg5N1RYSXYxTHJxeVFUSklhVHBFQ0tDWC1Fc1B5TWtKZEVBdXdObUVGSVYwYTc4ZnlDLVd6Q2w4NG95a3Zkd1hzdmgxTnpCSF9oWlpDZzRFa1MyclAxYXNqeFlMQ1VHWGlpVk9ycDNPSXBlY3g?oc=5",
-     "zaman": "2026-12-14T08:45+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "UK accuses Russia of cyberattack on energy sector",
-     "link": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
-     "zaman": "2026-12-14T10:15+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "UK accuses Russia of cyberattack on energy sector this summer",
-     "link": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
-     "zaman": "2026-12-14T10:45+00:00"
+     "kaynak": "France 24",
+     "baslik": "Iran says oil tankers hit naval mines in Strait of Hormuz",
+     "link": "https://www.france24.com/en/video/20261214-iran-says-oil-tankers-hit-naval-mines-in-strait-of-hormuz",
+     "zaman": "2026-12-14T11:45+00:00"
     }
    ]
   },
@@ -1407,6 +1452,52 @@
      "baslik": "Russian foreign minister Lavrov arrives in Miami for the G20 summit",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRGlhb0t5cEQzbjRIUWd5QTcxUnpIOXExcjgzWFRxcHM1dzBQeEJsY3NZc0FKbkNSLVpnd3lWQzFBdkdORDdBVS1jYXVSVklHWkFxZG12ZkJQYkJCU1ZKWE1EdEYtMlJpamZsWGcxamtYNEh2cFJNMWZWelNKY2tJWE5zRkRnZnMzYmdCR3pCVmQ3a2oyNnRqMlJkWjVaazRDcHJTaUFYd3pEZzdFMloxSlNvekpiOXRGcWRfUnRBaDVFc1U?oc=5",
      "zaman": "2026-12-14T09:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "2 killed, around 50 miners feared trapped after explosion at Indian coal mine",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Anadolu (EN)",
+    "Bloomberg.com",
+    "©  Debajyoti Chakraborty, AFP"
+   ],
+   "ilk": "2026-12-13T21:15+00:00",
+   "son": "2026-12-14T09:01+00:00",
+   "hikaye": [],
+   "puan": 8,
+   "linkler": [
+    {
+     "kaynak": "©  Debajyoti Chakraborty, AFP",
+     "baslik": "About 40 Indian miners trapped after explosion in coal mine",
+     "link": "https://www.france24.com/en/asia-pacific/20261213-about-40-indian-miners-trapped-after-explosion-in-coal-mine",
+     "zaman": "2026-12-13T21:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Indian Coal Mine Explosion Traps About 40 Workers Underground",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ2U5a1JybF9CMVFyczhja0xBNEN2Z1o3Wl8wazhMZXpqT05MOXFueWRxSEQ5WWZZUWZWZmFiMTFyUTk5NTJUT3lUcnJhR2ZKbnlRVkV4S1lyTDFmN2hzMGZnd2dWbGxIUkUwZ0x2dDNEaHk0M2dfVk1LOWtJd08wemNUOThBUlBqa2VTNlFUU0dMbjBRYkgxSzQtQlpmX29vTVotQUFBTHhsaVNrSFQ0REp3?oc=5",
+     "zaman": "2026-12-14T01:30+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Forty Indian coal miners feared trapped after mine explosion",
+     "link": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
+     "zaman": "2026-12-14T02:30+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Around 40 miners feared trapped after explosion at Indian coal mine",
+     "link": "https://www.aa.com.tr/en/asia-pacific/around-40-miners-feared-trapped-after-explosion-at-indian-coal-mine/4157828",
+     "zaman": "2026-12-14T06:30+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "2 killed, around 50 miners feared trapped after explosion at Indian coal mine",
+     "link": "https://www.aa.com.tr/en/asia-pacific/2-killed-around-50-miners-feared-trapped-after-explosion-at-indian-coal-mine/4157828",
+     "zaman": "2026-12-14T09:01+00:00"
     }
    ]
   },
@@ -1613,44 +1704,35 @@
    ]
   },
   {
-   "baslik": "Iran says 3 tankers hit naval mines in Strait of Hormuz, US military drone ‘lost’",
+   "baslik": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
    "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Anadolu (EN)",
-    "Reuters",
-    "The Times of Israel"
+    "CNBC",
+    "CNBC Top",
+    "CNBC World"
    ],
-   "ilk": "2026-12-13T16:15+00:00",
-   "son": "2026-12-13T22:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi",
-    "petrol-akaryakit"
-   ],
-   "puan": 7.5,
+   "ilk": "2026-12-14T11:01+00:00",
+   "son": "2026-12-14T15:15+00:00",
+   "hikaye": [],
+   "puan": 7,
    "linkler": [
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Iran’s Revolutionary Guard says 2 more oil tankers struck mines in Strait of Hormuz",
-     "link": "https://www.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-says-2-more-oil-tankers-struck-mines-in-strait-of-hormuz/4157551",
-     "zaman": "2026-12-13T16:15+00:00"
+     "kaynak": "CNBC Top",
+     "baslik": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
+     "link": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
+     "zaman": "2026-12-14T11:01+00:00"
     },
     {
-     "kaynak": "Reuters",
-     "baslik": "Iran says five tankers hit naval mines in Strait of Hormuz",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5",
-     "zaman": "2026-12-13T16:15+00:00"
+     "kaynak": "CNBC World",
+     "baslik": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
+     "link": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
+     "zaman": "2026-12-14T11:01+00:00"
     },
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Iran says 2 more tankers hit Hormuz mines, day's total now 5",
-     "link": "https://www.aa.com.tr/en/middle-east/iran-s-revolutionary-guard-says-2-more-oil-tankers-struck-mines-in-strait-of-hormuz/4157551",
-     "zaman": "2026-12-13T16:30+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Iran says 3 tankers hit naval mines in Strait of Hormuz, US military drone ‘lost’",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZDcyb2J0TXpqSlctc3JYM0tld1A1SDZUdTFFa0VjcUc4M1NtekdQaHlpcEVtMDhzNm1HTzVwQTZrazB0dkxhZk1wdWVERWhLM3RWdnduRzRFajdyQmVpV2R6VUJlX1U0SEZ6cEFqQmlWYm55c0lsS0JTV2dkTjQ5cVN4TloxVlB4M3RFS0dVU0RUQ2hxRnVJSHQzMTdRcDRkVlA1R2pMYzFBblJrUGU4N0dsbm10d1lYSlZ5enUyTkgxdw?oc=5",
-     "zaman": "2026-12-13T22:15+00:00"
+     "kaynak": "CNBC",
+     "baslik": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcWhXTEdPRFlzTVFiT1BvUEJUZ09mM0pORnRBeXlWRU5FNm5Fdmc1QlMyYWxWUVFtMDlGY1pFeGpwUDF2QktBM1oyTEFvOEVnYlg2QmZkVG96R3Q4MnkySXN5Q1ZvbkxlSW80dEZYTF9sWU5xZzFPUmdpRUZ3dXpZX3ozVdIBiAFBVV95cUxPMlRGc3dQdDAyWGs1ZVBmbTNEOGV6RkxrbEJXbU9SUkJuQ0tBTEhUREVuaUNNdEU2QkRaX1FLckZlQ3RFN3BNcG5TOE1DRVFVYi16RklVV1prNTlEenB3X0tHN2pGNnBJQUxWaGljOXpaSXRWdDktbEw3Y1YybEE3cVhMQnhtbnln?oc=5",
+     "zaman": "2026-12-14T15:15+00:00"
     }
    ]
   },
@@ -1789,6 +1871,39 @@
      "baslik": "Trump floats daughter Ivanka as UN ambassador, she declines",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXhNM3QyM1I5NFhzdVNRaGItSThPUzVPMlgxMUJnQmU0cUR1RFJKQ2tsZ1pvUktiSzN2akpMbklBOHFiMERiM1NhT1QxOXdsN2wxNVZZUG5fMFR6X3F6M01QMzk5SVBjZDZMTVJucFNwZFdmc3Q1TWFyTG1oM25vRExwZ0ZRYmxYeTNRZzE3M09aTHY4dXlZUmMtWEJmM1FUa21KcVFpTQ?oc=5",
      "zaman": "2026-12-14T13:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC",
+    "Guardian Business",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-14T11:20+00:00",
+   "son": "2026-12-14T13:15+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
+     "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+     "zaman": "2026-12-14T11:20+00:00"
+    },
+    {
+     "kaynak": "Guardian Business",
+     "baslik": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
+     "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+     "zaman": "2026-12-14T11:20+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14di1pQUZoSHQ2TllVWC1zZzBaWmJ0Q3JGXzFhZnFxSkNibHh6ekFHaWVxUlRRYm9HdGp2SE9iQnd0WUdzbllfVW1KMDRyS08zLUtVbEVmbWxjTHdOamtHdElJVkxXWWhXc1FQWXlOMHB5bTZlLXp6N21KTVnSAYIBQVVfeXFMUGFVdmVxQk1tbFZuU1Fpc1hXdUJ6YjZJTjNlUlJLbnRvaUJDZHdDQ0FFNVNCNkQwa2dpSHNwaWV5c3pPSThXSGoxU2JES09XMWJPd2xkTjlnekt0Z3RrU096VUhPa1c3VUJHcU0tYjc1MnZ6SGtGTTdHUmV2NlRKNVRtZw?oc=5",
+     "zaman": "2026-12-14T13:15+00:00"
     }
    ]
   },
@@ -2114,6 +2229,39 @@
    ]
   },
   {
+   "baslik": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "BBC World",
+    "Guardian Business",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-14T08:45+00:00",
+   "son": "2026-12-14T09:57+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "Somalia's national airline takes off again after 35 years on the ground",
+     "link": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-14T08:45+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+     "link": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+     "zaman": "2026-12-14T09:57+00:00"
+    },
+    {
+     "kaynak": "Guardian Business",
+     "baslik": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+     "link": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+     "zaman": "2026-12-14T09:57+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Oğuz Kaan Salıcı: CHP Genel Başkanlığı’na adaylığımı ilan ediyorum",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2149,6 +2297,131 @@
      "baslik": "Oğuz Kaan Salıcı: CHP Genel Başkanlığı’na adaylığımı ilan ediyorum",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcmFFR0lkZDVVOGtEbi1iSTBuQnpRY1diMEZ2XzZZRFo2aXFMT2RiNmNBcGNGam9zeWNnZTFPd2tJdzVLTHB3OWNvcEgyZnNCTDlkVG1fR2FwejNhU1piSFFzTGZ4Slk3ZnM4cERsdmQ3dmF0U1FaVUVKTEFjOG5EbVUwWVVrckhYUkNkM0VSSUJ5RWUwTHpNdVFoU05Lc3R0VFBtTUlhNlQtWktp?oc=5",
      "zaman": "2026-12-14T09:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "OpenAI Astra 6.3 Off to Strong Start After Prior Model’s Stumble",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-14T06:15+00:00",
+   "son": "2026-12-14T15:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "OpenAI Astra 6.3 Off to Strong Start After Prior Model’s Stumble",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORm1wbmtGRV9CUTE1WnhlR3pIc0htTi1NMnE2VmxWaGdieEFrSFJuSlhEeVdWVGszeVdlSXlQbE0zMlIwQ1drU3NNZGd6Nk4yNXJZaExiQThUZkxWT3hnZ1IwUVhMSmMzd2h6TTkzUGlVZWpac09WdEt0UnJ1VC0zUjBXVHgwNEt5aW1EMnNabDBBU29GMF9JNi1oYnFwSzBrLVQ0WjFsRmVFNGowMGJxNlBTSzN1Zw?oc=5",
+     "zaman": "2026-12-14T06:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch OpenAI's Latest Astra Model Gets Off to Strong Start",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVkdqNE9qZ0g0LURYMHJiaFA0R0ZNNnBlN3ptdVZhYWUxLTFidHNteG1OVnNycFlhY082eTdiX0QzZW93WG1reWZXcW9sS1FiR21QaEN2T0xreHZoZDlmdmpIU1p3V21fTFdvaEFZa1J3R3ZKTm56S1VBZ24wRzROZ29SdEpPLVlYQlJGVURLR2Q1c3FXUjkzTEZITXRlT2ZQYzZtc09FR3FUTjA?oc=5",
+     "zaman": "2026-12-14T09:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch New OpenAI Model Off to Strong Start, Busy Week for Central Banks",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ctUHRicGtJSHNjclBxaTNGVmpxRWY4bkxfbGVrOE0zZHhLUFNTNzZOZ3ByWHVkbE10djBORW9McDVLRC1ZLVhZX1lzX0RfS2tib2hPdzZZdHJHc2JyUVdDSWFPZW00dzBUWG9DUzJBQmhONnFyM05pZWFiQWlNWWVCOEw3S2lPMl9v?oc=5",
+     "zaman": "2026-12-14T12:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "OpenAI Astra 6.3 Off to Strong Start After Prior Model’s Stumble",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORm1wbmtGRV9CUTE1WnhlR3pIc0htTi1NMnE2VmxWaGdieEFrSFJuSlhEeVdWVGszeVdlSXlQbE0zMlIwQ1drU3NNZGd6Nk4yNXJZaExiQThUZkxWT3hnZ1IwUVhMSmMzd2h6TTkzUGlVZWpac09WdEt0UnJ1VC0zUjBXVHgwNEt5aW1EMnNabDBBU29GMF9JNi1oYnFwSzBrLVQ0WjFsRmVFNGowMGJxNlBTSzN1Zw?oc=5",
+     "zaman": "2026-12-14T15:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Stock market today: Dow, S&P 500, Nasdaq futures waver with AI trade in focus",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "WSJ",
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-14T13:15+00:00",
+   "son": "2026-12-14T15:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "WSJ",
+     "baslik": "Stock Market Today: Dow, S&P Futures Move Higher; Trump Media in Focus — Live Updates",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT0xtaWtZRkNwQ2MweXlIOGtNa2xtcTFqZVpZalgxQnR1Vnd5TTMzWFNIaVctUTRhWDBmRUNPbUdVVzJKOEM2cUY3X3hnWjZmUU5OLXItQ1MzT24xb1FXNElON3NhejFyd1JvUU9FcEpuXy1Na3BCS25CLXBONUd2TXpsSnJsZU0?oc=5",
+     "zaman": "2026-12-14T13:15+00:00"
+    },
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Stock market today: Dow, S&P 500, Nasdaq futures waver with AI trade in focus",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNzZOd2Zad25mazBGeUJyUUVHYkR0WEFyRy02b2JpT3pCb0piZmh3bWFaNjRZTmFQX0dQQ0RSSzJfS0F3MFM0VVJSamdENmVQZGlGQ0doRmgydEh6d05wUm9kWl80S1NrVGFQMzBuOEZVV3lsRFRIcUM2RjJULVpVelIxeWNUaE5nbFU0ZF9BNjc5MFYxMmN6ZUJnN1pBc0p0eHJfM3dUaC1uZEtIOXJhalE4Wk43djNJcVNGeUhhN0d3MmtTNTVJVEZpdw?oc=5",
+     "zaman": "2026-12-14T15:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top"
+   ],
+   "ilk": "2026-12-14T14:31+00:00",
+   "son": "2026-12-14T15:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+     "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+     "zaman": "2026-12-14T14:31+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUThDamlweWNHNG5TNFkzb2RLNHBPT0dzU1BoMXhEbzEyWGEybkNDYW1CZU5MNVQ5cXNYMFI5MC0zeFpXNG9RRjRxU1VWcWs5SkcxRDVCeHk2dklrSmFTRnJxV1U5MXM4aE9uUVlINTNUcFVkcWptOHc0NHhrbFVIVXMyZzUwV03SAYwBQVVfeXFMUEI2TmpDTnk2RjRVbjhXTl93MWoxQ080Zy00bVBDaTJqUHF4YUdWOE5CUzluTEwxekFSTm82aEZCWWNxdTJaMlU4VEVPdkRTU2dIcUkzQTJLU05jQWNsWnR2cUQta2tEVXc2MUdjc21xMldhM0RHRVBILTlmbV84aHdMb3FCN1hMTlBvRHE?oc=5",
+     "zaman": "2026-12-14T15:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-14T15:01+00:00",
+   "son": "2026-12-14T15:15+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+     "link": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+     "zaman": "2026-12-14T15:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+     "link": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+     "zaman": "2026-12-14T15:15+00:00"
     }
    ]
   },
@@ -2358,34 +2631,6 @@
      "kaynak": "Hürriyet",
      "baslik": "Cumhurbaşkanı Erdoğan, Endonezya Cumhurbaşkanı Subianto ile görüştü",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNblB1cXZBNnBQclUtd19jcGFKNHVsYXJ2VWRpMTN0eXIxVnpUdDdoaWZMU3c2UE02QmNIS3VYcDRKZUozWURZaGE5Z1E0NzR3WDVKSFlYNndRLWFocDhhUzA1TEJFRmlMT3BxTDZiSElVTkVGbDhuZDA5Qll4UWMzaVhqYXdmd3dPMGpibTZsTlkzNmE0akFJNVNLN2ZuX3duX2U3TGpjX3k4NF96bmNB?oc=5",
-     "zaman": "2026-12-14T14:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "AI is changing how shoppers find gifts this holiday season",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-14T13:45+00:00",
-   "son": "2026-12-14T14:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "AI is changing how shoppers find gifts this holiday season",
-     "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
-     "zaman": "2026-12-14T13:45+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "AI is changing how shoppers find gifts this holiday season",
-     "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
      "zaman": "2026-12-14T14:01+00:00"
     }
    ]
@@ -2823,40 +3068,6 @@
    ]
   },
   {
-   "baslik": "Watch New OpenAI Model Off to Strong Start, Busy Week for Central Banks",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-14T06:15+00:00",
-   "son": "2026-12-14T12:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "OpenAI Astra 6.3 Off to Strong Start After Prior Model’s Stumble",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORm1wbmtGRV9CUTE1WnhlR3pIc0htTi1NMnE2VmxWaGdieEFrSFJuSlhEeVdWVGszeVdlSXlQbE0zMlIwQ1drU3NNZGd6Nk4yNXJZaExiQThUZkxWT3hnZ1IwUVhMSmMzd2h6TTkzUGlVZWpac09WdEt0UnJ1VC0zUjBXVHgwNEt5aW1EMnNabDBBU29GMF9JNi1oYnFwSzBrLVQ0WjFsRmVFNGowMGJxNlBTSzN1Zw?oc=5",
-     "zaman": "2026-12-14T06:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch OpenAI's Latest Astra Model Gets Off to Strong Start",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVkdqNE9qZ0g0LURYMHJiaFA0R0ZNNnBlN3ptdVZhYWUxLTFidHNteG1OVnNycFlhY082eTdiX0QzZW93WG1reWZXcW9sS1FiR21QaEN2T0xreHZoZDlmdmpIU1p3V21fTFdvaEFZa1J3R3ZKTm56S1VBZ24wRzROZ29SdEpPLVlYQlJGVURLR2Q1c3FXUjkzTEZITXRlT2ZQYzZtc09FR3FUTjA?oc=5",
-     "zaman": "2026-12-14T09:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Watch New OpenAI Model Off to Strong Start, Busy Week for Central Banks",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ctUHRicGtJSHNjclBxaTNGVmpxRWY4bkxfbGVrOE0zZHhLUFNTNzZOZ3ByWHVkbE10djBORW9McDVLRC1ZLVhZX1lzX0RfS2tib2hPdzZZdHJHc2JyUVdDSWFPZW00dzBUWG9DUzJBQmhONnFyM05pZWFiQWlNWWVCOEw3S2lPMl9v?oc=5",
-     "zaman": "2026-12-14T12:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Bitcoin Fails to Gain Traction as Weak US Demand Persists",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3225,35 +3436,6 @@
    ]
   },
   {
-   "baslik": "Iran says oil tankers hit naval mines in Strait of Hormuz",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "France 24",
-    "Reuters"
-   ],
-   "ilk": "2026-12-14T11:15+00:00",
-   "son": "2026-12-14T11:45+00:00",
-   "hikaye": [
-    "abd-iran-savasi",
-    "petrol-akaryakit"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Four tankers ablaze in Strait of Hormuz, Iran says, blaming mines",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjhLSDZOenMxQllQbDR0NEQ5ejlrMExBakYybEpkOTJieF9TMFNoQklkcXFEcS10SmphaVI5UkJzd29VMmhMcWxsMTJINFFvY3dobVFtazdRMzhjamR5b0tuUGV4d21vS2NJWkdabWUtdGItcEN1eHNqOTJqeHYwRUtiQk5KclM3MjBsR0p3clBmSmVXZk5QV3U1dklqcG9CSmJfQ09Md21RcDZxUzkxRg?oc=5",
-     "zaman": "2026-12-14T11:15+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "Iran says oil tankers hit naval mines in Strait of Hormuz",
-     "link": "https://www.france24.com/en/video/20261214-iran-says-oil-tankers-hit-naval-mines-in-strait-of-hormuz",
-     "zaman": "2026-12-14T11:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Asian shares mostly gain after Wall Street halts a global sell-off",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3586,39 +3768,6 @@
      "baslik": "Europe Today: Serbia tightens security after deadly factory blast",
      "link": "https://www.euronews.com/2026/12/14/europe-today-serbia-tightens-security-after-deadly-factory-blast",
      "zaman": "2026-12-14T07:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Lee Majors, known for \"The Fall Guy\", dies aged 87, American actor",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "BBC World",
-    "Euronews"
-   ],
-   "ilk": "2026-12-13T16:30+00:00",
-   "son": "2026-12-14T07:01+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Lee Majors dies at 87",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLWtRTngwVzlycWVoeHF3ZGdDbld0VTdQekJMN2ViQ2pNdXc0OERVXzMxX0VRWWw4UUx4ZWxaSVlLdm1lMU01NnRNUEMxNXhYanhXOFRIeWNlMEtqUVdRaE9IaHlRY3BsaG1NRlItaEZWT2ZaY1M5S045X2toaHQ0S1ZhRmsyUQ?oc=5",
-     "zaman": "2026-12-13T16:30+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "TV actor Lee Majors dies aged 87",
-     "link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-13T16:45+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Lee Majors, known for \"The Fall Guy\", dies aged 87, American actor",
-     "link": "https://www.euronews.com/2026/12/14/lee-majors-known-for-the-fall-guy-dies-aged-87-american-actor",
-     "zaman": "2026-12-14T07:01+00:00"
     }
    ]
   },
@@ -4157,34 +4306,6 @@
    ]
   },
   {
-   "baslik": "World Leaders Gather for G20, Xi Speaks With EU Leaders, More",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-13T16:15+00:00",
-   "son": "2026-12-14T03:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Leaders Gather in Miami for G20, Putin to Join Remotely, More",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdW1JcS02cHM5dlk0aVRVSVNLSVBOby0zb2pLYW9RSHN2TmQ3a0RGbkRubWpMcmt2ZVNRWklGaEpORmlCQ0xYNFZ3dnhVSnB1Q1MzMU1tMUVqX1FzNmxleWV6d0cyNGZRdVhMZ2NFVDJ1RE5zMzRSUkVhRHAyV0ZwcHM1VlhhSDgzc19yRVotbnppUmtRNXdFTS1xTFV5Y0dPajFudlFtdVMwRThJ?oc=5",
-     "zaman": "2026-12-13T16:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "World Leaders Gather for G20, Xi Speaks With EU Leaders, More",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLXdWQjdEdVpEa1VlY3dwN0VTazgzWHV6STZfSHFUZS1YdmR0cEZycWd0a2dIeU1wMjFkQmlyUzNiUFYwZDRVM2daTWxQR01fZXhtWlBMcTMxR0ZqaGdlbVQ2YUEyejQxUXlreXN3WnYzT2tpNm5kbEtEa3FUV0trdFhwb3pNVHNRbmV0ZnYtVVJkMmJDcDJLZ05JczBOSi1uZ2M3UlBtTFgzZXc?oc=5",
-     "zaman": "2026-12-14T03:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Australia’s ‘Widow-Maker’ Trade Stings Bank Short Sellers Again",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4698,30 +4819,92 @@
    ]
   },
   {
-   "baslik": "Vladimir Putin says Sarmat nuclear missile is operational, ready to deploy by end of year",
+   "baslik": "UK-made munition apparently used in Saudi air strike that killed 57 in Yemen",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "The Jerusalem Post",
-    "The Moscow Times"
+    "Guardian World",
+    "Middle East Eye"
    ],
-   "ilk": "2026-12-13T16:30+00:00",
-   "son": "2026-12-13T17:30+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
+   "ilk": "2026-12-14T05:00+00:00",
+   "son": "2026-12-14T15:15+00:00",
+   "hikaye": [],
+   "puan": 5,
    "linkler": [
     {
-     "kaynak": "The Moscow Times",
-     "baslik": "Putin Says Russia Has Put Sarmat Nuclear Missile Into Operational Service - TASS",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObUY2T1ZhZUN5ZmlhVzdXbkJGazd0eTJnODVWMXUxeExPbGVNckZCTUtfb0E3NHo2cllyemFxS1E2elo5MEM1NTZ2aFBmRmQ0RVd2N203THN4Wkg1eVJST1BUYnQyZzhyX2U5UUFWNV9TNlk1ZE54bHhHN18wT2d4N1o2YnJhTDVobG5uQW5LbFEzSUpNeXlIcEpqWUl5bHFfbUVYb3hVZk9nZnMycGFHSzhnQUlodUktYjZxd1M3OS03blBJeXlj?oc=5",
-     "zaman": "2026-12-13T16:30+00:00"
+     "kaynak": "Guardian World",
+     "baslik": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
+     "link": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
+     "zaman": "2026-12-14T05:00+00:00"
     },
     {
-     "kaynak": "The Jerusalem Post",
-     "baslik": "Vladimir Putin says Sarmat nuclear missile is operational, ready to deploy by end of year",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IX3ZTZ0lHNENCSTRLOURTWmloYTBBMkphYXpCci1OUGVZeXhHSXlsSUtiTDVDRmwySldKa2FPVElIMWZSeTFUMkNHRF8wMWd0UmNQckFoQVlWdXJJRTdN?oc=5",
-     "zaman": "2026-12-13T17:30+00:00"
+     "kaynak": "Middle East Eye",
+     "baslik": "UK-made munition apparently used in Saudi air strike that killed 57 in Yemen",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNENVckFjZk1Uc2swMDFmeEtTbHVNRThxOW1obFotWHNuVXlYYVp0TU5fVEo0dlBFNlNWa1FkV0dvNlFDd01QLW5wWXQ3QlpMemhNQWxhbDlNT1JtTjFScEl2RGx6eFRMUll5R0k1Ri1rWENoTE1ZWEUzZll2bXlYbFFTRlExLW8tcjZvd1N6NFZvZXV6WDRfbDlyMDV5R0o3?oc=5",
+     "zaman": "2026-12-14T15:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Cabaletta Pauses Autoimmune Cell Therapy Trials After a Death",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Reuters"
+   ],
+   "ilk": "2026-12-14T12:45+00:00",
+   "son": "2026-12-14T15:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Cabaletta Bio pauses autoimmune disorder clinical program after patient death",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVl9GRnM4RjkzMXFsOTdLTTBncGkxUjFBWjh0dS1HRGdkSWxnT051Mkg2VjZtUFV5eS1QQ2lsY2NSZmd6dmNBU1dPRnVzcld3NjhObG56T3MzQ0RNUnF0QnByVE1CczRxa3BiTlV6RUxfUXV1NEk1aW5VZGViLXB6QUhNdDJPSnNZUUpSdXc4NlozY1FJcVA4MFpXLV9lalJ6QlF4RmNncjItUFlzek1KOGFwb0lDSnF6eDMzTGI0NXluenpMTkUwZ1dMVkFPaTFFSmQxSGFnTml4R3RLeEdXX0dGMA?oc=5",
+     "zaman": "2026-12-14T12:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Cabaletta Bio pauses clinical program for autoimmune disorder after patient death, shares plunge",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVl9GRnM4RjkzMXFsOTdLTTBncGkxUjFBWjh0dS1HRGdkSWxnT051Mkg2VjZtUFV5eS1QQ2lsY2NSZmd6dmNBU1dPRnVzcld3NjhObG56T3MzQ0RNUnF0QnByVE1CczRxa3BiTlV6RUxfUXV1NEk1aW5VZGViLXB6QUhNdDJPSnNZUUpSdXc4NlozY1FJcVA4MFpXLV9lalJ6QlF4RmNncjItUFlzek1KOGFwb0lDSnF6eDMzTGI0NXluenpMTkUwZ1dMVkFPaTFFSmQxSGFnTml4R3RLeEdXX0dGMA?oc=5",
+     "zaman": "2026-12-14T13:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Cabaletta Bio pauses clinical program for autoimmune therapy after patient death, shares plunge",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVl9GRnM4RjkzMXFsOTdLTTBncGkxUjFBWjh0dS1HRGdkSWxnT051Mkg2VjZtUFV5eS1QQ2lsY2NSZmd6dmNBU1dPRnVzcld3NjhObG56T3MzQ0RNUnF0QnByVE1CczRxa3BiTlV6RUxfUXV1NEk1aW5VZGViLXB6QUhNdDJPSnNZUUpSdXc4NlozY1FJcVA4MFpXLV9lalJ6QlF4RmNncjItUFlzek1KOGFwb0lDSnF6eDMzTGI0NXluenpMTkUwZ1dMVkFPaTFFSmQxSGFnTml4R3RLeEdXX0dGMA?oc=5",
+     "zaman": "2026-12-14T14:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Cabaletta Pauses Autoimmune Cell Therapy Trials After a Death",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdmhVUDl3aHlGaTRzdnd2SFp3R1pST0pVajNheWltUE9GRGFJYVotSW04azFpRGlVcVFOVlJ5YnBZVk9SUUZZb0lmem1xWHhicS1ZMFhjb3ZHMWRzQlBGbnJ1emduc1FHNHpPYWhlR2U2LUhheUlpRktoNnQ4eU5sWVd4VkdNcENFYmFxMk0zY25XWk43UGlPZVBDWV9EQnhRVzZ6YVg0YzRuaWJfZC1xYTBn?oc=5",
+     "zaman": "2026-12-14T15:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Stellantis plans to idle nine North American plants to cut inventories, costs",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "Reuters"
+   ],
+   "ilk": "2026-12-14T15:01+00:00",
+   "son": "2026-12-14T15:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Stellantis to cut production at nine North American plants in early 2027",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNEVCVEhDMUliU1ZFc2JsZ3JSclNuN3Vib0xDOWg1MjB0a0FJMUtVZHE3UkpxcV84SFVwemRrRHJ4aHlZbDh0empBMW5LMjlCVHY0bjFzSGpOVmdSWTgwc2p1RTRVVEdTQ0lYRjR3c0t5NnljUEt1N3pydmpyS2lTLUp2eUdvV1dYLTBROHpSRkt6YTBGNXhCY2tpczdWT09uMFo4WXhDN0M?oc=5",
+     "zaman": "2026-12-14T15:01+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Stellantis plans to idle nine North American plants to cut inventories, costs",
+     "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+     "zaman": "2026-12-14T15:15+00:00"
     }
    ]
   },
@@ -5342,28 +5525,28 @@
    ]
   },
   {
-   "baslik": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+   "baslik": "Half of UK’s restaurants and pubs cut or freeze Christmas menu prices to tempt customers",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "CNBC",
+    "Guardian Business",
     "Guardian World"
    ],
-   "ilk": "2026-12-14T11:20+00:00",
-   "son": "2026-12-14T13:15+00:00",
+   "ilk": "2026-12-14T13:31+00:00",
+   "son": "2026-12-14T13:31+00:00",
    "hikaye": [],
    "puan": 5,
    "linkler": [
     {
      "kaynak": "Guardian World",
-     "baslik": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
-     "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
-     "zaman": "2026-12-14T11:20+00:00"
+     "baslik": "Half of UK’s restaurants and pubs cut or freeze Christmas menu prices to tempt customers",
+     "link": "https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers",
+     "zaman": "2026-12-14T13:31+00:00"
     },
     {
-     "kaynak": "CNBC",
-     "baslik": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14di1pQUZoSHQ2TllVWC1zZzBaWmJ0Q3JGXzFhZnFxSkNibHh6ekFHaWVxUlRRYm9HdGp2SE9iQnd0WUdzbllfVW1KMDRyS08zLUtVbEVmbWxjTHdOamtHdElJVkxXWWhXc1FQWXlOMHB5bTZlLXp6N21KTVnSAYIBQVVfeXFMUGFVdmVxQk1tbFZuU1Fpc1hXdUJ6YjZJTjNlUlJLbnRvaUJDZHdDQ0FFNVNCNkQwa2dpSHNwaWV5c3pPSThXSGoxU2JES09XMWJPd2xkTjlnekt0Z3RrU096VUhPa1c3VUJHcU0tYjc1MnZ6SGtGTTdHUmV2NlRKNVRtZw?oc=5",
-     "zaman": "2026-12-14T13:15+00:00"
+     "kaynak": "Guardian Business",
+     "baslik": "Half of UK’s restaurants and pubs cut or freeze Christmas menu prices to tempt customers",
+     "link": "https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers",
+     "zaman": "2026-12-14T13:31+00:00"
     }
    ]
   },
@@ -6408,136 +6591,6 @@
      "baslik": "A Shark in the Panama Canal Shows the Threat of Salty Waters to the Trade Hub",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNjVzUlJJelgxLV9WNlhudnBnVXBWWnNianZZUVEyb1JZeHk1YnZnbmY1dmM5U3ZPUkpGYkVLSFdNTVF3REdfVll0VTNwNVFkRl9iT2Z0SjVUTEsxbVIwSTgyWGNyVnR5Mk1FWndQNDlZSkdnM0VPdmtyZG9xU3d6ZE9IZWJ0RS15R1h4VUZCSlVjalVhR3YwNDdCUFdiMmxiOUhPQjVodXRoTTZ3dzlJdUxxLV9vWEQ4U2hRN0ZqT0h2bTVHTHk0?oc=5",
      "zaman": "2026-12-14T12:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Abu Dhabi: Borouge Taps Barclays, Citi, Morgan Stanley for UAE Share Sale",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-14T11:45+00:00",
-   "son": "2026-12-14T12:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Abu Dhabi: Borouge Taps Barclays, Citi, Morgan Stanley for UAE Share Sale",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTTNSd3FmYTdlck5NbHJ0aFJQcFhOVHMzSUdpdWZnWG1pSlFEaFBDUEllTnBERzViMzhVSzRyckhRRFhCendKQ05QNE5JUEJZSnY5THBoY0s2YUgxaTlRN1dDVUFITTJOai15MGFlV0llRjRNSXVLZkFacmVHUkxSY0pPYk5hSlQ1eldzLWc1X1dQLUZCdUg2ZFRSWDd4eEVNNEVmTWM4d1VLaTRuSEZoY3Q2UzQxZEJ6cFJuTTNR?oc=5",
-     "zaman": "2026-12-14T11:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Abu Dhabi: Borouge Taps Barclays, Citi, Morgan Stanley for UAE Share Sale",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTTNSd3FmYTdlck5NbHJ0aFJQcFhOVHMzSUdpdWZnWG1pSlFEaFBDUEllTnBERzViMzhVSzRyckhRRFhCendKQ05QNE5JUEJZSnY5THBoY0s2YUgxaTlRN1dDVUFITTJOai15MGFlV0llRjRNSXVLZkFacmVHUkxSY0pPYk5hSlQ1eldzLWc1X1dQLUZCdUg2ZFRSWDd4eEVNNEVmTWM4d1VLaTRuSEZoY3Q2UzQxZEJ6cFJuTTNR?oc=5",
-     "zaman": "2026-12-14T12:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Canadians Want Carney to Wait Out Trump on Trade, Poll Shows",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-14T12:01+00:00",
-   "son": "2026-12-14T12:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Canadians Want Carney to Wait Out Trump on Trade, Poll Shows",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcmhjdW51bGJyRHcxOFRERFA3TnNZY0h6UGFyVnFlNnUzMlBReEh6VW14WmZQenl3WVl6UWFwTkdUYjZINUlLLTVpMUo5Ti1YWlJ0T3JVYnN4SVpRejM5UnRlUzlwbE9salo0Y05TUW5LQ0J3azdJYlV2YjVOMmQ1czViWHFkTThTazhEUldjeTBHZWxvXzB3SE1UYnh4SHRTT25YdVRVa1VzNmRmandxcEFSUVBMQjR0b1c2S24xNG04UmFzd1Z3?oc=5",
-     "zaman": "2026-12-14T12:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Canadians Want Carney to Wait Out Trump on Trade, Poll Shows",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa3psdzBuZ2d4R3h2T3NDa1BrQk5RV0IxX3h4TUp1M2xqckhLR0o5V240RGxEd1Z5d1dBTmJRS2lSOHVGU1o5SDkxVHN2R0cwcXhERzlzQnA4VWdwbG9mX3pZdlZTeGp4Z1Q1RGtSVWI3Zkd6dHF3LUNvVS15WUlfcmRVTUlqcm9KelJ0aG9Ybl9CWFhPWEpwMFoyWVNuSS04TjY3ZklTLUZzMnpvY0xB?oc=5",
-     "zaman": "2026-12-14T12:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Nasıl daha fazla lif tüketebiliriz?",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC",
-    "BBC Türkçe"
-   ],
-   "ilk": "2026-12-13T21:45+00:00",
-   "son": "2026-12-14T11:30+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "BBC",
-     "baslik": "Nasıl daha fazla lif tüketebiliriz?",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Lb2xpeTlmNEE4SlNDRUIxRlQ3SjZVNlE5cUVuUTVCNV9VMzVGUGdfSC1LMUtWWExzcjR6SXVYQklVc3FSdzNHaThpaElaUDVHLUl6dFBCb05KN2hJSHfSAWNBVV95cUxPUENqeV9ZWEp5azJySFJMaklCbXYzcndtMXBCWkFfbDk4VVIyajJ1TVA5NU1WVUpzV20zUU1iWmRFNzFJaXFfeFctak04NTRPSVJ1cHB0aVpoUGNBQ1ZLVE11QTA?oc=5",
-     "zaman": "2026-12-13T21:45+00:00"
-    },
-    {
-     "kaynak": "BBC Türkçe",
-     "baslik": "Nasıl daha fazla lif tüketebiliriz?",
-     "link": "https://www.bbc.com/turkce/articles/c9vg2zv3nzg5o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-14T11:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Before and after explosion: Satellite images reveal devastation after Serbia factory blast",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Euronews"
-   ],
-   "ilk": "2026-12-14T01:01+00:00",
-   "son": "2026-12-14T11:30+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Satellite images show devastation of Serbia blast",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/satellite-images-show-devastation-of-serbia-blast?traffic_source=rss",
-     "zaman": "2026-12-14T01:01+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Before and after explosion: Satellite images reveal devastation after Serbia factory blast",
-     "link": "https://www.euronews.com/video/2026/12/14/before-and-after-explosion-satellite-images-reveal-devastation-after-serbia-factory-blast",
-     "zaman": "2026-12-14T11:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "New law bans Japanese princess from becoming empress, prompting protests",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "NPR World",
-    "PBS"
-   ],
-   "ilk": "2026-12-14T08:31+00:00",
-   "son": "2026-12-14T11:30+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "PBS",
-     "baslik": "New law bans Japanese princess from becoming empress. Her fans are protesting",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUTdKb3BGeXVjSnN1cEhhWGZJcm1Fb3ozXy1ZcG0wektqTU1TYWkxNGN1dXBENTRvZUlKN3B4TFNwQzl5OE9WTlJobzBqUHIwbjJ5TEliNVRGN2tTRjY0Wi1jS0JqUE9oMnctZ3JBaS1mRjFRUUtKRGZETTBUUmpjbHZROUtfampqb244VG1xYXNQT3B1aC1KOEhOWFlkOXpkMmFYZkRsZjFORWlrQU5sNA?oc=5",
-     "zaman": "2026-12-14T08:31+00:00"
-    },
-    {
-     "kaynak": "NPR World",
-     "baslik": "New law bans Japanese princess from becoming empress, prompting protests",
-     "link": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
-     "zaman": "2026-12-14T11:30+00:00"
     }
    ]
   }
