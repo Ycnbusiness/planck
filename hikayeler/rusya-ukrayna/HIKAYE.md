@@ -46,6 +46,7 @@ Kasım'da iki hat birlikte ilerledi: masada ABD arabuluculuğunda Abu Dabi gör�
 | 14.12.2026 | Rusya Savunma Bakanlığı | Batı Noeli (24–26 Ara), Yılbaşı (31 Ara–2 Oca) ve Ortodoks Noeli (6–8 Oca) için üçer 48 saatlik ateşkes ilan etti; Kiev karşılık vermezse yanıt uyarısı | yumuşama, sınırlı | bedelsiz (geçici, geri alınabilir) | zayıf | AP, Meduza, BBC, DW |
 | 2026-12-14 | Rusya Savunma Bakanlığı | Batı Noeli, Yılbaşı ve Ortodoks Noeli için üç 48 saatlik ateşkes ilan etti; Kiev'den resmî yanıt yok | kısmi yumuşama | genel ateşkes olasılığı %13 değişmedi | zayıf | AP, Meduza |
 | 15.12.2026 | Rusya, Ukrayna | savaşın en büyük esir takası Belarus'ta başladı, ilk gün 500'e 500 | ateşkese zayıf + | bedelli (esir bırakma) | zayıf | BBC, Reuters, AA, Euronews |
+| 2026-12-15 | Rusya ve Ukrayna | Belarus'ta savaşın en büyük esir takası başladı, ilk gün 500'e 500 | yumuşama | genel ateşkes (30 Nisan) 13→14 | zayıf | AP, Reuters |
 
 ## Denge
 Olumsuz ağır basıyor. Bedelli sinyallerin tamamı (büyük saldırılar, altyapı hedefleri, savaşın Baltık ve Akdeniz'e taşması) tırmanma yönünde; olumlu sinyaller (Abu Dabi, Şenzhen) düşük bedelli ve sonuçsuz. Esir takası tek somut adım.

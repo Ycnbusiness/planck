@@ -32,6 +32,7 @@ Fed, enflasyon yeniden hızlanırken faiz artırımına yöneliyor. Ekim tutanak
 | 11.12 | ABD Senatosu | Meclis'in geçici bütçesini süre dolmadan oylamaya aldı; geçmesi bekleniyor | kapanma riski düşüyor | bedelsiz (oy henüz yok) | orta (LR 0,6) | CNBC, AA, NPR, Reuters |
 | 2026-12-11 | ABD Senatosu | Geçici bütçe kapanmadan saatler önce kabul edildi | kapanma riski kalktı | federal hizmetler sürüyor | yüksek | NPR, France 24 |
 | 2026-12-12 | Trump | Geçici bütçe imzalandı, sonraki son tarih Mart | kapanma riski kapandı | Mart'ta yeni pazarlık | yüksek | Washington Post, The Hill |
+| 2026-12-15 | Beyaz Saray | Fed yöneticisi Cook için görevden alma oturumu; Cook hakkında cezai soruşturma olmadığı açıklandı | Fed bağımsızlığı baskısı | sicilde ilgili açık soru yok | orta | AP, Bloomberg |
 
 ## Denge
 05.12: 9 Aralık artırımı için denge değişmedi (artış yönü ağır). Ocak sorusu (%28) için denge aşağı: istihdam −6 bin ve −78 bin revizyon bedelli veri; karşı ağırlık PCE %3,8.

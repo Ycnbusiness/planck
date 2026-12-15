@@ -30,7 +30,7 @@ Yayın turları (sabah 08:00, akşam 20:40) her çalışmada bu dosyayı okur, o
 - [x] 06.12 · Aralık karnesi yeni kalıpla: `ekip/karne/2026-12.md` (10 kapanış, ham döküm; Brier Planck 0,294 / %50 0,250 / Motor'a göre beceri +0,09; yön: olan olaylara ort. %46). Eski madde: Aralık karnesi yeni kalıpla — 7 Aralık pazartesi
 
 ## Hafta 4 · 8–14 Ara — karar
-- [ ] Anlama ve etkinlik anketlerinin tekrarı — 11.12: anlama anketi 2. tur hazır (`posts/2026-12-12-anlama-anketi`, 12.12'nin tek anketi, Instagram test çıkartması). Sonuç 13.12'de ekran görüntüsüyle; ≥30 yanıt yoksa ölçüt 'veri yetersiz' yazılır.
+- [x] 15.12 · Anlama/etkinlik anketi tekrarı kapatıldı: **veri yetersiz** (maddenin kendi ölçütü). 2. tur 12.12'de hazırlandı, 13.12 son tarihine kadar ≥30 yanıtı gösteren ekran görüntüsü gelmedi; 05.12 ilk turda da 0 etkileşim. Kare dizisi geri alınmaz (ölçüm yapılamadı, 'artmadı' değil). Yusuf sonuç görüntüsü gönderirse yeniden açılır. Eski madde: Anlama ve etkinlik anketlerinin tekrarı — 11.12: anlama anketi 2. tur hazır (`posts/2026-12-12-anlama-anketi`, 12.12'nin tek anketi, Instagram test çıkartması). Sonuç 13.12'de ekran görüntüsüyle; ≥30 yanıt yoksa ölçüt 'veri yetersiz' yazılır.
 - [x] 07.12 · Ses ve İz: **bırakıldı** (KARAR §2.6 ölçütüyle). Pilotun 2–3. haftasında (24 Kas–6 Ara) hiç sayı çıkmadı (posts/ ve yayin-log'da Ses ve İz kaydı yok); "dört haftanın ikisinde soru yazılamazsa format biter" koşulu kalan iki haftada tutturulamaz. Perşembe slotu Reels'e (BUYUME §1) döner. Yusuf isterse yeniden açılır. Eski madde: Ses ve İz devam/bırak kararı
 - [x] 14.12 · Pilot raporu v1 yazıldı (ekip/PILOT-RAPORU.md, son bölüm). - [x] 07.12 · Pilot raporu taslak v0 + Anayasa v3 öneri listesi: `ekip/PILOT-RAPORU.md` (Yusuf'a gönderildi; 14.12'de son hafta verisiyle v1). Eski madde: Pilot raporu + Anayasa v3 taslağı → Yusuf
 - [x] 15.12 · Süreç soruları kapısı açıldı: `ekip/SUREC-KAPISI.md` (4 maddelik kapı testi, geçer/geçmez örnekleri, işleyiş). Eski madde: 15 Aralık: süreç soruları kapısı açılır (Anayasa §9)
@@ -40,8 +40,8 @@ Yayın turları (sabah 08:00, akşam 20:40) her çalışmada bu dosyayı okur, o
 |---|---|---|
 | News kapanışı | ≥ 20 | <10 ise günlük açılış tavanı 6, takvimli veri payı artar |
 | İptal oranı | ≤ %10 | aşılırsa açılış tavanı 2 |
-| Anlama anketi (≥30 yanıt) | doğru okuma artar | artmazsa kare dizisi geri alınır |
-| Etkinlik anketi | "biliyorum" artar | eylem satırı ölçütü yeniden yazılır |
+| Anlama anketi (≥30 yanıt) | doğru okuma artar | artmazsa kare dizisi geri alınır · **15.12: veri yetersiz** |
+| Etkinlik anketi | "biliyorum" artar | eylem satırı ölçütü yeniden yazılır · **15.12: veri yetersiz** |
 | Gönderim/erişim medyanı | pilot öncesinin altına inmez | 6 içerikten sonra medyan altı format bırakılır |
 | Planck vs Motor (≥20 kapanış) | Planck kötü değil | kötüyse Claude ayar sınırı ±10 |
 
