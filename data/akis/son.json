@@ -1,12 +1,13 @@
 {
- "guncelleme": "2026-12-15T12:15+00:00",
+ "guncelleme": "2026-12-15T12:31+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2247,
+ "kume_sayisi": 2251,
  "hatali_akislar": {
-  "France 24": "HTTP Error 403: Forbidden",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 272,
+ "iki_kaynakli": 273,
  "kumeler": [
   {
    "baslik": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
@@ -141,73 +142,6 @@
      "baslik": "Colombia cuts diplomatic ties with Cuba and Nicaragua",
      "link": "https://www.dw.com/en/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/a-80226434?maca=en-rss-en-all-1573-rdf",
      "zaman": "2026-12-15T10:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Brazilian Indigenous leader Raoni, Amazon rainforest defender, dies at 94",
-   "kaynak_sayisi": 7,
-   "kaynaklar": [
-    "AP News",
-    "Bloomberg",
-    "France 24",
-    "Guardian World",
-    "Reuters",
-    "Yahoo",
-    "© AP - Eraldo Peres"
-   ],
-   "ilk": "2026-12-14T18:30+00:00",
-   "son": "2026-12-15T07:15+00:00",
-   "hikaye": [],
-   "puan": 15,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Amazon leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc1A0MVlTTW1GMWZjV080YkJaUmY3UGtHc25OTEdQMUZYTVAxUmVsdEZSRUZpZmU5UElqWExGdnVDbnItclpYaVV0eVFWa1FMQkc0RlZDcXB0M3dNcjBPanFHTmpkS0VDSE8tRVl6Z2dNUXJzN2tQaEZKdnVqQTZQRk9tclBjQW5FZVpFRjBWbmw4MXU2ajFrREZVN0VqOHdoXzNV?oc=5",
-     "zaman": "2026-12-14T18:30+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "🔴Brazilian Indigenous leader Raoni, Amazon rainforest defender, dies at 94",
-     "link": "https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94",
-     "zaman": "2026-12-14T18:45+00:00"
-    },
-    {
-     "kaynak": "© AP - Eraldo Peres",
-     "baslik": "Brazilian Indigenous leader Raoni, Amazon rainforest defender, dies at 94",
-     "link": "https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94",
-     "zaman": "2026-12-14T18:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Raoni, Brazilian Indigenous Leader and Champion of Amazon, Dies",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQmpCbVBnVUdsNzNSVzNIbXRKX1J1RmJpaV9Ma2hpUjYzVDNrRGwydXhBV0VoaHNRaWVxMzlkdHdfWUVvdzdxOVlrUmVQOVVlcW5PcDB4dHZBRk9ZMlZINW5xWFBNLWpZeUdLOEZJM3BZU21oWXRua2RsYWlERkctRHJJUDRuT2them1MNnZuNW1SZWNMcVlXemZWNm4xYllGc1dXUGJyRGFVSWl2QVpuREJB?oc=5",
-     "zaman": "2026-12-14T18:45+00:00"
-    },
-    {
-     "kaynak": "Yahoo",
-     "baslik": "Amazon leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZEpfbHdHZWU1eHdYSlMzUDBublZ3M0xDQ2gwVGJsOWU4VW5QUmtlakZfQ2lOZ2RJLXdUZTVFZ3R0RDBrY2QyTjRIdmdBZVRTZFIzWHBvYnZwZUd1aDNGcy02NFptcmV4RXI0OUNSMFp4QzhNT1FRVUh4bmVrSjdadWN2MUtXWWlvS1kzcWVTWjJUcDhUVlhfalBMcEE?oc=5",
-     "zaman": "2026-12-14T19:31+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
-     "link": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
-     "zaman": "2026-12-14T20:12+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Raoni, Amazon rainforest defender and Indigenous chief, dies after cancer battle",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb0hIUkptRDJrOENXaEdHT05MOUlWX204ZTg1NGFjTXV1MlJMeTJER1AxeUE0VmlLbUhNdXVVbEJhM3Z5MG1INHhyTERMUkRLNkpYUkJiQjZzWFFZaDE4dlJoVEpRYjJlajZuNEpoMFhFYWdVbFpnZFRvdnozblRVS2xXT0xGU09jUEd1UkpMYXVMcDNwRG1YcldEdEJJY0dMQXJHV2sxV3FlUkxOTXljSGU4Unp5SjJVUGI4Yl9aMXhnOTA?oc=5",
-     "zaman": "2026-12-14T20:45+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "Brazilian Indigenous leader Raoni, Amazon rainforest defender, dies at 94",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbEZEblBjemJGR011SExfRVdrTGhkTXJIY1VSZ0lPbFJEcTFNNHRwQ1BDUWNmRFlKYTV4S2xVak9TU3VRVGJYek1mLXhUaVlnZGlyNko4U0VaeG13ZGdXcS1DZmxjdHJDbjhxa0I1Y29VNTIwa0FQSVQ2ampITmdoSkhlcU5jQUROQWtSTVBYZkM4bHBPQi1SeU9TUGwyNkRfckU3T3loS3lQOXFpM3c5VFJ3R3FudkNR?oc=5",
-     "zaman": "2026-12-15T07:15+00:00"
     }
    ]
   },
@@ -390,6 +324,66 @@
      "baslik": "US and India sign trade deal worth 'at least $500 billion' on sidelines of G20 summit",
      "link": "https://www.euronews.com/2026/12/15/us-and-india-sign-trade-deal-worth-at-least-500-billion-on-sidelines-of-g20-summit",
      "zaman": "2026-12-15T08:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Brazilian Indigenous leader Raoni, Amazon rainforest defender, dies at 94",
+   "kaynak_sayisi": 6,
+   "kaynaklar": [
+    "Bloomberg",
+    "France 24",
+    "Guardian World",
+    "Reuters",
+    "Yahoo",
+    "© AP - Eraldo Peres"
+   ],
+   "ilk": "2026-12-14T18:45+00:00",
+   "son": "2026-12-15T07:15+00:00",
+   "hikaye": [],
+   "puan": 13,
+   "linkler": [
+    {
+     "kaynak": "France 24",
+     "baslik": "🔴Brazilian Indigenous leader Raoni, Amazon rainforest defender, dies at 94",
+     "link": "https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94",
+     "zaman": "2026-12-14T18:45+00:00"
+    },
+    {
+     "kaynak": "© AP - Eraldo Peres",
+     "baslik": "Brazilian Indigenous leader Raoni, Amazon rainforest defender, dies at 94",
+     "link": "https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94",
+     "zaman": "2026-12-14T18:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Raoni, Brazilian Indigenous Leader and Champion of Amazon, Dies",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQmpCbVBnVUdsNzNSVzNIbXRKX1J1RmJpaV9Ma2hpUjYzVDNrRGwydXhBV0VoaHNRaWVxMzlkdHdfWUVvdzdxOVlrUmVQOVVlcW5PcDB4dHZBRk9ZMlZINW5xWFBNLWpZeUdLOEZJM3BZU21oWXRua2RsYWlERkctRHJJUDRuT2them1MNnZuNW1SZWNMcVlXemZWNm4xYllGc1dXUGJyRGFVSWl2QVpuREJB?oc=5",
+     "zaman": "2026-12-14T18:45+00:00"
+    },
+    {
+     "kaynak": "Yahoo",
+     "baslik": "Amazon leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZEpfbHdHZWU1eHdYSlMzUDBublZ3M0xDQ2gwVGJsOWU4VW5QUmtlakZfQ2lOZ2RJLXdUZTVFZ3R0RDBrY2QyTjRIdmdBZVRTZFIzWHBvYnZwZUd1aDNGcy02NFptcmV4RXI0OUNSMFp4QzhNT1FRVUh4bmVrSjdadWN2MUtXWWlvS1kzcWVTWjJUcDhUVlhfalBMcEE?oc=5",
+     "zaman": "2026-12-14T19:31+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+     "link": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+     "zaman": "2026-12-14T20:12+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Raoni, Amazon rainforest defender and Indigenous chief, dies after cancer battle",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb0hIUkptRDJrOENXaEdHT05MOUlWX204ZTg1NGFjTXV1MlJMeTJER1AxeUE0VmlLbUhNdXVVbEJhM3Z5MG1INHhyTERMUkRLNkpYUkJiQjZzWFFZaDE4dlJoVEpRYjJlajZuNEpoMFhFYWdVbFpnZFRvdnozblRVS2xXT0xGU09jUEd1UkpMYXVMcDNwRG1YcldEdEJJY0dMQXJHV2sxV3FlUkxOTXljSGU4Unp5SjJVUGI4Yl9aMXhnOTA?oc=5",
+     "zaman": "2026-12-14T20:45+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "Brazilian Indigenous leader Raoni, Amazon rainforest defender, dies at 94",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbEZEblBjemJGR011SExfRVdrTGhkTXJIY1VSZ0lPbFJEcTFNNHRwQ1BDUWNmRFlKYTV4S2xVak9TU3VRVGJYek1mLXhUaVlnZGlyNko4U0VaeG13ZGdXcS1DZmxjdHJDbjhxa0I1Y29VNTIwa0FQSVQ2ampITmdoSkhlcU5jQUROQWtSTVBYZkM4bHBPQi1SeU9TUGwyNkRfckU3T3loS3lQOXFpM3c5VFJ3R3FudkNR?oc=5",
+     "zaman": "2026-12-15T07:15+00:00"
     }
    ]
   },
@@ -830,6 +824,46 @@
    ]
   },
   {
+   "baslik": "Brazilian Indigenous leader Raoni Metuktire dies at 94",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "DW",
+    "Reuters",
+    "The Washington Post"
+   ],
+   "ilk": "2026-12-14T21:01+00:00",
+   "son": "2026-12-15T11:45+00:00",
+   "hikaye": [],
+   "puan": 9,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Reaction to the death of Brazilian Indigenous leader Raoni Metuktire",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNXhnYTdKMTctcU5zOG01b2xiSHNoWUZQMXJGbWl2YXJ4SHZfVGZ4Q1Zaa3B4RFJTUU53VWFCZFBkd0QxMnVOa2pmeEVBaWJ2ckxJVHl0dVZoU1ZxQUxfdFZzeGJ3VzNkLTBxNjBDLV9MYnpjUFFkNE8teHVOMHlGTzlOWW00dkVFMjlmSDhlNjN1bEx5WmVzREMwdnh2V3Atd3U2MUdydk5ZXzZWMEE?oc=5",
+     "zaman": "2026-12-14T21:01+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
+     "link": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-14T21:34+00:00"
+    },
+    {
+     "kaynak": "The Washington Post",
+     "baslik": "Raoni Metuktire, Indigenous leader who campaigned to save the Amazon, dies",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYVZ1aUxNQzJsSXJ5Z2ZIVmxPYTlOaU1Fa0pDaWl0Q0JZVWpXeFVvYzNfOWdEYjdDZ0pGbXFuNHhFeGZEdGRZUlVRU3VIOTdoMjcyNkNxUjc3NXRSa1E5d002WEVYSEQ0eExmb0N2emN1ZjdCVTVrNmU2c2tycWd1ajJHV1ZhNUZSNVd5Q1RrZURVOEtNVVNvNEJ1LW83MnVraVo2aGJzeHAwdExaYncyX255ZWI?oc=5",
+     "zaman": "2026-12-15T02:01+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Brazilian Indigenous leader Raoni Metuktire dies at 94",
+     "link": "https://www.aa.com.tr/en/americas/brazilian-indigenous-leader-raoni-metuktire-dies-at-94/4159773",
+     "zaman": "2026-12-15T11:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -866,86 +900,6 @@
      "baslik": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
      "link": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
      "zaman": "2026-12-15T10:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "BBC Business",
-    "CNBC",
-    "CNBC World",
-    "Guardian World"
-   ],
-   "ilk": "2026-12-14T20:45+00:00",
-   "son": "2026-12-15T06:15+00:00",
-   "hikaye": [],
-   "puan": 9,
-   "linkler": [
-    {
-     "kaynak": "BBC Business",
-     "baslik": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-     "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-14T20:45+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
-     "link": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
-     "zaman": "2026-12-14T20:52+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
-     "link": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
-     "zaman": "2026-12-15T05:30+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWbVJQWGhhWHVRVHQxTkhqVVN0em1QOGV5SGhNTkVqRlVoeGZSWFQyNm5EM3pxaHI5TUJJbWc5WXVsZk1sZDdIVVdyZnViS19icHFkdGJRc25ya2wtUktERW5lMG9sLXB3NGFmcFNrM0lyREQyVVhWcnJMRWZPZ9IBgwFBVV95cUxQN1I5MEU0TmdvQy11SVVQZkdwZTBvZlFHVzNzQnMtdUxvRTJkZm1TTnl1eGNZYklKa2RtQUFES1VmbEhSMmFZbm5wYzRPWGJRWllpNnVCUjZBdXR3TjBEZXVzQm9UZmJoUFZwTlhUQUwzMGRpRXg1TG8tLWIxNzg2NkNiMA?oc=5",
-     "zaman": "2026-12-15T06:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Nearly 269,400 toy-related injuries were treated in emergency departments last year",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "WBAL-TV",
-    "WCVB",
-    "WLWT",
-    "WMUR"
-   ],
-   "ilk": "2026-12-14T21:15+00:00",
-   "son": "2026-12-15T06:15+00:00",
-   "hikaye": [],
-   "puan": 9,
-   "linkler": [
-    {
-     "kaynak": "WBAL-TV",
-     "baslik": "Nearly 269,400 toy-related injuries were treated in emergency departments last year",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBicVE5ZEhEWlNjSmI3MV9KMWdBTGxuRDd0dGE1VVI0Yk9GQ2lTWGVsMDlSSkVHOG84QjF0RFN3NmdnRy1mVG5MTU15QzNsNGtpeW9oN1ZiN0xPZkM1aVJJNXdoeWxXYnd1MUZjYTRTZkNPNVl0amc?oc=5",
-     "zaman": "2026-12-14T21:15+00:00"
-    },
-    {
-     "kaynak": "WMUR",
-     "baslik": "Nearly 269,400 toy-related injuries were treated in emergency departments last year",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iWWRxc2tVOFhUcDFsMkY0NlpTRVZmZVlPVC1wRS00S3E5NXhGQkxhTkMwV05ZdW1DU1pMWUlYT29DQ2NQaEwzNG12Mm44aVJMNlV0enoxZU1kaGZjWndrMVhsM1hSVHNMM3dVdkJyTHhPLUU?oc=5",
-     "zaman": "2026-12-14T22:45+00:00"
-    },
-    {
-     "kaynak": "WCVB",
-     "baslik": "Nearly 269,400 toy-related injuries were treated in emergency departments last year",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81amFycjN0NXVVSnNzb2lXVTZKWi1ieFpZX0Nzck9UVUdtRHdhMl94LURMTzZybEM4SUZVVlVsSkNtSUpDblA4RzY0Nkxzd0ZXNDlNLTRyY3hrY3hEV2pZYWlvRnJhWWk3NnpHUjdBakVweGs?oc=5",
-     "zaman": "2026-12-14T23:01+00:00"
-    },
-    {
-     "kaynak": "WLWT",
-     "baslik": "Nearly 269,400 toy-related injuries were treated in emergency departments last year",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42Vl9hd3NKR0VCaVI3SW9oOUdzbC1OSlhCSWE0YXBpTmlQeTFRTGFRNXYwM3NLX190SE5ra2tqb19XRGk5SVNCNWxIdGtJQUNDZVpwUVBfc3ZoVDVzSmZlRXNZUVB3SExuVkdpMUxXUEVHZUk?oc=5",
-     "zaman": "2026-12-15T06:15+00:00"
     }
    ]
   },
@@ -1180,54 +1134,82 @@
    ]
   },
   {
-   "baslik": "Trump hosts G20 leaders and their spouses at banquet in Florida",
+   "baslik": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
    "kaynak_sayisi": 4,
    "kaynaklar": [
-    "Anadolu (EN)",
-    "Bloomberg",
-    "Bloomberg.com",
-    "Reuters"
+    "BBC Business",
+    "CNBC",
+    "CNBC World",
+    "Guardian World"
    ],
-   "ilk": "2026-12-14T18:30+00:00",
-   "son": "2026-12-15T04:01+00:00",
+   "ilk": "2026-12-14T20:45+00:00",
+   "son": "2026-12-15T06:15+00:00",
    "hikaye": [],
    "puan": 8,
    "linkler": [
     {
-     "kaynak": "Reuters",
-     "baslik": "World leaders arrive for G20 summit in Florida",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YVHlNRHdXLXNtaE9DVWVtT283UVlKd21GSWxJcTlyZU5SUG5VNlZJdGF0dG93WFBHT200MVU1QXdkS2J3aEhEcC1jSmZGbEx0Rm5XbVQxaFlSN05kTm5FRGJWR1o5Yjg?oc=5",
-     "zaman": "2026-12-14T18:30+00:00"
+     "kaynak": "BBC Business",
+     "baslik": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+     "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-14T20:45+00:00"
     },
     {
-     "kaynak": "Bloomberg",
-     "baslik": "Watch G20 Summit Brings World Leaders to Trump's Florida Resort",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONUw1andNWDRPdE9vM0tDY0x3ZUhmTzVYTUxXYUsteFYzRlYxUWVLbm82a3l2TjJ0bVEwcjZxU1hJd0I5RzQ4alRyMVktWnJtanFKX1hJeXRYMTVlZmlzQ0FaamlvTlRCNG1IM1RsVlBJM296SUVRNXJtb1lSSlFaSHh6by1UUGIyeHFqVGVmV3hZcWxyWWZOOTNYeVpxazZwNEZkZ0UtRQ?oc=5",
-     "zaman": "2026-12-14T18:30+00:00"
+     "kaynak": "Guardian World",
+     "baslik": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+     "link": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+     "zaman": "2026-12-14T20:52+00:00"
     },
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Trump Hosts G20 Summit at Florida Resort",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdTNMWkdPTVQ1d1FSYUlXSVBqS2NaMzNnTWM4M1BXcHlid2ZHTVJsZF9tN2p2Ym80UEVfU3BSRTlva0JXUVIwOUhGalY0VmZkUE5rZnBDbnExRW90LXV2Tnhpd1MzZ044dkVzaFBwMlVMMEhSeTc5dGVweTNkQ0k1UjlHRHYxVHl5ek0tX2dkVndzNlVMcWJvNVZWYw?oc=5",
-     "zaman": "2026-12-15T00:01+00:00"
+     "kaynak": "CNBC World",
+     "baslik": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
+     "link": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+     "zaman": "2026-12-15T05:30+00:00"
     },
     {
-     "kaynak": "Bloomberg",
-     "baslik": "Watch Trump Hosts G20 Summit at Florida Resort",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdTNMWkdPTVQ1d1FSYUlXSVBqS2NaMzNnTWM4M1BXcHlid2ZHTVJsZF9tN2p2Ym80UEVfU3BSRTlva0JXUVIwOUhGalY0VmZkUE5rZnBDbnExRW90LXV2Tnhpd1MzZ044dkVzaFBwMlVMMEhSeTc5dGVweTNkQ0k1UjlHRHYxVHl5ek0tX2dkVndzNlVMcWJvNVZWYw?oc=5",
-     "zaman": "2026-12-15T01:30+00:00"
+     "kaynak": "CNBC",
+     "baslik": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWbVJQWGhhWHVRVHQxTkhqVVN0em1QOGV5SGhNTkVqRlVoeGZSWFQyNm5EM3pxaHI5TUJJbWc5WXVsZk1sZDdIVVdyZnViS19icHFkdGJRc25ya2wtUktERW5lMG9sLXB3NGFmcFNrM0lyREQyVVhWcnJMRWZPZ9IBgwFBVV95cUxQN1I5MEU0TmdvQy11SVVQZkdwZTBvZlFHVzNzQnMtdUxvRTJkZm1TTnl1eGNZYklKa2RtQUFES1VmbEhSMmFZbm5wYzRPWGJRWllpNnVCUjZBdXR3TjBEZXVzQm9UZmJoUFZwTlhUQUwzMGRpRXg1TG8tLWIxNzg2NkNiMA?oc=5",
+     "zaman": "2026-12-15T06:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Nearly 269,400 toy-related injuries were treated in emergency departments last year",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "WBAL-TV",
+    "WCVB",
+    "WLWT",
+    "WMUR"
+   ],
+   "ilk": "2026-12-14T21:15+00:00",
+   "son": "2026-12-15T06:15+00:00",
+   "hikaye": [],
+   "puan": 8,
+   "linkler": [
+    {
+     "kaynak": "WBAL-TV",
+     "baslik": "Nearly 269,400 toy-related injuries were treated in emergency departments last year",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBicVE5ZEhEWlNjSmI3MV9KMWdBTGxuRDd0dGE1VVI0Yk9GQ2lTWGVsMDlSSkVHOG84QjF0RFN3NmdnRy1mVG5MTU15QzNsNGtpeW9oN1ZiN0xPZkM1aVJJNXdoeWxXYnd1MUZjYTRTZkNPNVl0amc?oc=5",
+     "zaman": "2026-12-14T21:15+00:00"
     },
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Trump hosts G20 leaders and spouses at banquet in Florida",
-     "link": "https://www.aa.com.tr/en/world/trump-hosts-g20-leaders-and-spouses-at-banquet-in-florida/4159235",
-     "zaman": "2026-12-15T03:01+00:00"
+     "kaynak": "WMUR",
+     "baslik": "Nearly 269,400 toy-related injuries were treated in emergency departments last year",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iWWRxc2tVOFhUcDFsMkY0NlpTRVZmZVlPVC1wRS00S3E5NXhGQkxhTkMwV05ZdW1DU1pMWUlYT29DQ2NQaEwzNG12Mm44aVJMNlV0enoxZU1kaGZjWndrMVhsM1hSVHNMM3dVdkJyTHhPLUU?oc=5",
+     "zaman": "2026-12-14T22:45+00:00"
     },
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Trump hosts G20 leaders and their spouses at banquet in Florida",
-     "link": "https://www.aa.com.tr/en/world/trump-hosts-g20-leaders-and-their-spouses-at-banquet-in-florida/4159235",
-     "zaman": "2026-12-15T04:01+00:00"
+     "kaynak": "WCVB",
+     "baslik": "Nearly 269,400 toy-related injuries were treated in emergency departments last year",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81amFycjN0NXVVSnNzb2lXVTZKWi1ieFpZX0Nzck9UVUdtRHdhMl94LURMTzZybEM4SUZVVlVsSkNtSUpDblA4RzY0Nkxzd0ZXNDlNLTRyY3hrY3hEV2pZYWlvRnJhWWk3NnpHUjdBakVweGs?oc=5",
+     "zaman": "2026-12-14T23:01+00:00"
+    },
+    {
+     "kaynak": "WLWT",
+     "baslik": "Nearly 269,400 toy-related injuries were treated in emergency departments last year",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42Vl9hd3NKR0VCaVI3SW9oOUdzbC1OSlhCSWE0YXBpTmlQeTFRTGFRNXYwM3NLX190SE5ra2tqb19XRGk5SVNCNWxIdGtJQUNDZVpwUVBfc3ZoVDVzSmZlRXNZUVB3SExuVkdpMUxXUEVHZUk?oc=5",
+     "zaman": "2026-12-15T06:15+00:00"
     }
    ]
   },
@@ -1699,39 +1681,6 @@
    ]
   },
   {
-   "baslik": "Brazilian Indigenous leader Raoni Metuktire dies at 94",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "DW",
-    "The Washington Post"
-   ],
-   "ilk": "2026-12-14T21:34+00:00",
-   "son": "2026-12-15T11:45+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "DW",
-     "baslik": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
-     "link": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-14T21:34+00:00"
-    },
-    {
-     "kaynak": "The Washington Post",
-     "baslik": "Raoni Metuktire, Indigenous leader who campaigned to save the Amazon, dies",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYVZ1aUxNQzJsSXJ5Z2ZIVmxPYTlOaU1Fa0pDaWl0Q0JZVWpXeFVvYzNfOWdEYjdDZ0pGbXFuNHhFeGZEdGRZUlVRU3VIOTdoMjcyNkNxUjc3NXRSa1E5d002WEVYSEQ0eExmb0N2emN1ZjdCVTVrNmU2c2tycWd1ajJHV1ZhNUZSNVd5Q1RrZURVOEtNVVNvNEJ1LW83MnVraVo2aGJzeHAwdExaYncyX255ZWI?oc=5",
-     "zaman": "2026-12-15T02:01+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Brazilian Indigenous leader Raoni Metuktire dies at 94",
-     "link": "https://www.aa.com.tr/en/americas/brazilian-indigenous-leader-raoni-metuktire-dies-at-94/4159773",
-     "zaman": "2026-12-15T11:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "First major redesign of euro banknotes revealed",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1865,6 +1814,39 @@
      "kaynak": "Anadolu (EN)",
      "baslik": "French competition authority fines Meta $295M for abusing dominant position in online advertising",
      "link": "https://www.aa.com.tr/en/europe/french-competition-authority-fines-meta-295m-for-abusing-dominant-position-in-online-advertising/4159764",
+     "zaman": "2026-12-15T11:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump hosts G20 summit with a few leaders ‘he doesn’t like’",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "AP News",
+    "Al Jazeera",
+    "Reuters"
+   ],
+   "ilk": "2026-12-15T10:15+00:00",
+   "son": "2026-12-15T11:45+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Trump hosts Xi, world leaders at Mar-a-Lago dinner during G20 summit",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZMFdHa29kVUpIc2x2aFd2VHdfd1NKSmMxaDBxRlVxaGpRV0xGRk4zUTBzNURVTU5mZ2NKcjU5S3VRaEZfbnptMjRQUGNDMnRDRE14ZC10Njg2QjJJa3VXVndTOVJVNDQ?oc=5",
+     "zaman": "2026-12-15T10:15+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Speaking of world leaders, Trump says there are ‘a few’ he doesn’t like at G20 dinner",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUFJFMElycjVhUnN4WktjZzNNSGtmdjlHWERnMGEwdWdSaVUtZ3lxdk1PZlNqZVdqTW5CYS1FSFlKQnJrZ09YalRoUFpnMEN6V0pLeWVxU1U3QzFLd2xINUFfZlpsaXBnc0xvWUo5dm9GM0tqMms4dzM5MGtiOGlHQ3ZtczhCWERPRzFEb01zNDVtazFtRU9mRklhOVloWW5ycUY5UVROang0aTJMNXZLZVhkcXVlV093bUhKOTNBRkszVGZpd2dZTGIwYTNCSUJQTVpCOU1n?oc=5",
+     "zaman": "2026-12-15T10:15+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Trump hosts G20 summit with a few leaders ‘he doesn’t like’",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-hosts-g20-summit-with-a-few-leaders-he-doesnt?traffic_source=rss",
      "zaman": "2026-12-15T11:45+00:00"
     }
    ]
@@ -2119,6 +2101,51 @@
    ]
   },
   {
+   "baslik": "Watch Trump Hosts Xi, Tech Leaders at G20 Banquet",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-15T00:01+00:00",
+   "son": "2026-12-15T07:15+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch Trump Hosts G20 Summit at Florida Resort",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdTNMWkdPTVQ1d1FSYUlXSVBqS2NaMzNnTWM4M1BXcHlid2ZHTVJsZF9tN2p2Ym80UEVfU3BSRTlva0JXUVIwOUhGalY0VmZkUE5rZnBDbnExRW90LXV2Tnhpd1MzZ044dkVzaFBwMlVMMEhSeTc5dGVweTNkQ0k1UjlHRHYxVHl5ek0tX2dkVndzNlVMcWJvNVZWYw?oc=5",
+     "zaman": "2026-12-15T00:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch Trump Hosts G20 Summit at Florida Resort",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdTNMWkdPTVQ1d1FSYUlXSVBqS2NaMzNnTWM4M1BXcHlid2ZHTVJsZF9tN2p2Ym80UEVfU3BSRTlva0JXUVIwOUhGalY0VmZkUE5rZnBDbnExRW90LXV2Tnhpd1MzZ044dkVzaFBwMlVMMEhSeTc5dGVweTNkQ0k1UjlHRHYxVHl5ek0tX2dkVndzNlVMcWJvNVZWYw?oc=5",
+     "zaman": "2026-12-15T01:30+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Trump hosts G20 leaders and spouses at banquet in Florida",
+     "link": "https://www.aa.com.tr/en/world/trump-hosts-g20-leaders-and-spouses-at-banquet-in-florida/4159235",
+     "zaman": "2026-12-15T03:01+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Trump hosts G20 leaders and their spouses at banquet in Florida",
+     "link": "https://www.aa.com.tr/en/world/trump-hosts-g20-leaders-and-their-spouses-at-banquet-in-florida/4159235",
+     "zaman": "2026-12-15T04:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch Trump Hosts Xi, Tech Leaders at G20 Banquet",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNm9OR3RvSnFtZGJEYUhEb01VWXBxQnhNU2dzRl81Tmk2S2w4WFJSWG1VUlg2U2dhV25KbVpCcWU5N3ZyejQ1T242Q3FVa3pvaE1SRThvSkV5UXRUR1BONGtqTUtGaThMWjFERnJGaFkxSy0xS0dBQlV2MDRzdDBBcGFDbmNKMW8?oc=5",
+     "zaman": "2026-12-15T07:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "ECB presents new euro banknotes",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2152,68 +2179,30 @@
    ]
   },
   {
-   "baslik": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
-   "kaynak_sayisi": 3,
+   "baslik": "Türkiye ve 7 ülkeden İsrail'e sert kınama",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "NPR World",
-    "PBS",
-    "wsbradio.com"
+    "Sözcü Gazetesi",
+    "TRT Haber"
    ],
-   "ilk": "2026-12-15T04:01+00:00",
-   "son": "2026-12-15T06:30+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "ilk": "2026-12-15T00:15+00:00",
+   "son": "2026-12-15T12:31+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "PBS",
-     "baslik": "Israel launches Oct. 7 inquiry after years of Netanyahu resistance",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdUNuWXo1clVIb2NWMUMtOFZjTElST0xnSFBISmpURjRMYVJGXzFKakxJd2d1VDlzM1MyOEJTUXZlMVZyTm5wVUplRElmR2tpTC1hMUtwMkFxaE5qMXhkYUZjRG9SczBPRlZndTNVLWhOb3h0ejdnYmg5a1FQUnBBUTd6Nkc3TnY2TGJmalZJTVVGNUd2WnA1WGlBZjNLaVpT?oc=5",
-     "zaman": "2026-12-15T04:01+00:00"
+     "kaynak": "TRT Haber",
+     "baslik": "Türkiye dahil 8 ülkeden katil İsrail'e tepki",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUmRBSVJjVVBrcGhtWGpXeF9ubF9Ka2JCLU1jejN0VF9PeDktdDQ1YW5GUFhxYUFmRE83Sm0xdnloTzBWLUhCTXFua2RZQU40OHEwdDU2XzA2eUlHWXJ6WHpjTExGa2M0Wld1NlhQUjg2ZEhQenBScjJIREstWjZQZ01KZnRZaE11TzJVUkRhV09fYmx6R0VybA?oc=5",
+     "zaman": "2026-12-15T00:15+00:00"
     },
     {
-     "kaynak": "wsbradio.com",
-     "baslik": "Israel new government launches inquiry into Oct . 7 security failures",
-     "link": "https://www.wsbradio.com/news/world/israels-new/VLETWOWOJM2ODMEDY3VPT6VTXY/",
-     "zaman": "2026-12-15T04:30+00:00"
-    },
-    {
-     "kaynak": "NPR World",
-     "baslik": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
-     "link": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
-     "zaman": "2026-12-15T06:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Israel's new government approves inquiry into October 7 Hamas attacks",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "BBC World",
-    "DW",
-    "Middle East Eye"
-   ],
-   "ilk": "2026-12-15T02:31+00:00",
-   "son": "2026-12-15T06:26+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-     "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-15T02:31+00:00"
-    },
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Israel approves 7 October inquiry",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT1hacnFEcExFUURpNlZ2b1lnRkV0VHdGWWtLaFFRZndwMEQya0kzNWxtN2o1QmlSTFoxaU00d3VTc1N2bzhuNFQwSzNaT19QNV94WWoxY0JscDJVNHkxX1BQOG02WllHa1EzMGlaME5BNnRFODg0WmdsdVJlNk45MkN2RGFRak1kVkVvMXpNeWxOU1Bu?oc=5",
-     "zaman": "2026-12-15T06:01+00:00"
-    },
-    {
-     "kaynak": "DW",
-     "baslik": "Israel's new government approves inquiry into October 7 Hamas attacks",
-     "link": "https://www.dw.com/en/israel-s-new-government-approves-inquiry-into-october-7-hamas-attacks/a-80225193?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-15T06:26+00:00"
+     "kaynak": "Sözcü Gazetesi",
+     "baslik": "Türkiye ve 7 ülkeden İsrail'e sert kınama",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FUXc0RElNWDRkLWtfcTNDQ0s1czAwLVlSUVFZNUNmUGZLR19zbWVBdGJQQlJwX2tfOERiY3VDRkdOMzNmaUtxejV2UmVYcjgwWTcydHBybU5mUTV2TXNCRFVBNTlac1pHMXd4QjgtMFBrcHYxQjU4ODVoZzBFT3M?oc=5",
+     "zaman": "2026-12-15T12:31+00:00"
     }
    ]
   },
@@ -3264,31 +3253,68 @@
    ]
   },
   {
-   "baslik": "G20 summit opens with leaders divided on Ukraine war, international trade",
-   "kaynak_sayisi": 2,
+   "baslik": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
-    "AP News",
-    "Al Jazeera"
+    "NPR World",
+    "PBS",
+    "wsbradio.com"
    ],
-   "ilk": "2026-12-14T21:15+00:00",
-   "son": "2026-12-15T06:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna",
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
+   "ilk": "2026-12-15T04:01+00:00",
+   "son": "2026-12-15T06:30+00:00",
+   "hikaye": [],
+   "puan": 6,
    "linkler": [
     {
-     "kaynak": "AP News",
-     "baslik": "G20 summit opens with leaders split on AI governance, trade and Ukraine",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE?oc=5",
-     "zaman": "2026-12-14T21:15+00:00"
+     "kaynak": "PBS",
+     "baslik": "Israel launches Oct. 7 inquiry after years of Netanyahu resistance",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdUNuWXo1clVIb2NWMUMtOFZjTElST0xnSFBISmpURjRMYVJGXzFKakxJd2d1VDlzM1MyOEJTUXZlMVZyTm5wVUplRElmR2tpTC1hMUtwMkFxaE5qMXhkYUZjRG9SczBPRlZndTNVLWhOb3h0ejdnYmg5a1FQUnBBUTd6Nkc3TnY2TGJmalZJTVVGNUd2WnA1WGlBZjNLaVpT?oc=5",
+     "zaman": "2026-12-15T04:01+00:00"
     },
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "G20 summit opens with leaders divided on Ukraine war, international trade",
-     "link": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
-     "zaman": "2026-12-15T06:15+00:00"
+     "kaynak": "wsbradio.com",
+     "baslik": "Israel new government launches inquiry into Oct . 7 security failures",
+     "link": "https://www.wsbradio.com/news/world/israels-new/VLETWOWOJM2ODMEDY3VPT6VTXY/",
+     "zaman": "2026-12-15T04:30+00:00"
+    },
+    {
+     "kaynak": "NPR World",
+     "baslik": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+     "link": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+     "zaman": "2026-12-15T06:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Israel's new government approves inquiry into October 7 Hamas attacks",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "BBC World",
+    "DW",
+    "Middle East Eye"
+   ],
+   "ilk": "2026-12-15T02:31+00:00",
+   "son": "2026-12-15T06:26+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+     "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-15T02:31+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Israel approves 7 October inquiry",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT1hacnFEcExFUURpNlZ2b1lnRkV0VHdGWWtLaFFRZndwMEQya0kzNWxtN2o1QmlSTFoxaU00d3VTc1N2bzhuNFQwSzNaT19QNV94WWoxY0JscDJVNHkxX1BQOG02WllHa1EzMGlaME5BNnRFODg0WmdsdVJlNk45MkN2RGFRak1kVkVvMXpNeWxOU1Bu?oc=5",
+     "zaman": "2026-12-15T06:01+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "Israel's new government approves inquiry into October 7 Hamas attacks",
+     "link": "https://www.dw.com/en/israel-s-new-government-approves-inquiry-into-october-7-hamas-attacks/a-80225193?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-15T06:26+00:00"
     }
    ]
   },
@@ -3682,6 +3708,35 @@
      "baslik": "Senegal’s Faye Enacts 2027 Budget by Decree, Clearing IMF Hurdle",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa3VUMDRWeThFTXMzT0xoZGxoZ2pkYk1ieXdwbEYwRnhaMW1STVgwRmc4ZE82a2V1YXE0bUxOSXUyQ2ZoQjFxY2pEOVFaVC1iaGtuVDBSSVgzUG1ldlFNQzRVb3h3XzR2ZV8yUjVfdUJSWDQ4VHFBQTR0ZnZnQlJ4TkJSU2p3X3RNMDVPQ2xrNG9wdTYwR0R2UkNaelhTc3p1b1hPcjNiRGRJX0hGSld3VnNKRDc?oc=5",
      "zaman": "2026-12-14T22:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "G20 summit opens with leaders divided on Ukraine war, international trade",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Al Jazeera"
+   ],
+   "ilk": "2026-12-14T21:15+00:00",
+   "son": "2026-12-15T06:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna",
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "G20 summit opens with leaders split on AI governance, trade and Ukraine",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE?oc=5",
+     "zaman": "2026-12-14T21:15+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "G20 summit opens with leaders divided on Ukraine war, international trade",
+     "link": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
+     "zaman": "2026-12-15T06:15+00:00"
     }
    ]
   },
@@ -5141,30 +5196,164 @@
    ]
   },
   {
-   "baslik": "Xi, Trump split on tariffs ahead of trade talks at G20 summit",
+   "baslik": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "NPR World",
-    "Reuters"
+    "CNBC",
+    "CNBC Top"
    ],
-   "ilk": "2026-12-14T18:15+00:00",
-   "son": "2026-12-14T19:15+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 5.5,
+   "ilk": "2026-12-14T18:45+00:00",
+   "son": "2026-12-15T12:31+00:00",
+   "hikaye": [],
+   "puan": 5,
    "linkler": [
     {
-     "kaynak": "NPR World",
-     "baslik": "The era of globalism is over, says the Trump administration ahead of G20 summit",
-     "link": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit",
-     "zaman": "2026-12-14T18:15+00:00"
+     "kaynak": "CNBC",
+     "baslik": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xVmh3YnR6MDA2SkR5Qy1aTXh3R3hpVHFZeEJnNkNwY0ZPNGh2aG5QZnpROG43blRIR19BWEs3Nk9PSFgxTHZheDBYMnJ0cndpSWttU3hiWEhpaGM1SE5Db1dEaHJ5elBkZVBkUkxoLXBJYWI2WDZ5dFA2X0QwWU3SAYQBQVVfeXFMT25LQlNLNzZ5SzBnR2ZVa3dRUmpEZFNYbXdMVk5WSUZraFN5eWhMTHB1YVBmdkFjZVlxc3Noall4alNSXzhVUUd4VFlxY21UaUxMYjZCb3FtUlRKcDJZNlIydnRWSlozTHQwcWVmTktNS0VMR1o2UWVZZ2phejV3U2U1aWl4?oc=5",
+     "zaman": "2026-12-14T18:45+00:00"
     },
     {
-     "kaynak": "Reuters",
-     "baslik": "Xi, Trump split on tariffs ahead of trade talks at G20 summit",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd3RibGlMTGc1UEpsbVJobDRrcWFjRWF5ZlBZdlV0aGdLcW5qc3RQUFJSMnVlWmdEaTZKelN6YUpqbFVDWmQ1VlY0ajNGbXpnbDF1TV85M0E1OVFGODRzc1dRS2c5YzI4VHI1a1NSVTJYeTlxVnJ1X1VqNThYdldKc0lGaURlUWFCV0xBT0k0V1ZfMXdvZFpFSw?oc=5",
-     "zaman": "2026-12-14T19:15+00:00"
+     "kaynak": "CNBC Top",
+     "baslik": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+     "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+     "zaman": "2026-12-15T12:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "İstanbul merkezli 13 ilde yasa dışı cinsiyet değiştirme operasyonu: 4'ü doktor 39 şüpheli yakalandı",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Hürriyet",
+    "TRT Haber"
+   ],
+   "ilk": "2026-12-15T06:45+00:00",
+   "son": "2026-12-15T12:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Hürriyet",
+     "baslik": "İstanbul merkezli 13 ilde yasa dışı ameliyat operasyonu: 39 gözaltı",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSERtYTcxeEdWX3NBdXEtODV2VmlXcUllTWxXM2pQUUllTHZSejhhTUtYOGRyQmpxTU5YempCd05zN29hOGFzNzZoUHlTbUQyVXl6aEtOOTRncUlldFRRLTZVR3ZtakZkbGVEVWQ4MnVGeHpjYVItbmhJMlk2Z01HblBGWU0tLWJIY21ZMUpNekNvZG9fRmlPOF9JTFhBYXZnejQ1b0EzT2tpbDNoQUkw?oc=5",
+     "zaman": "2026-12-15T06:45+00:00"
+    },
+    {
+     "kaynak": "TRT Haber",
+     "baslik": "13 ilde yasa dışı cerrahi müdahale operasyonu: 39 gözaltı",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOFRwNE8yQnBYaWlEOTFGdV94T01MRFR6YVhJUHdwSC1PNzFLSHNNZ3FWTmRhN1pOLWxWYTdOcEQ1b2JoN05abWFtSTBhdGlnaVFndmhEV3BfVGx2dXktRVJjMUZocDIwRzVNaVlQZ19WcjQyenZvZmV1ZkNwUld1M1g1Y3R1TXk2YVplRTRsbTNydmhualYxNE5MOHlEalV0dzNfcy1EblNadw?oc=5",
+     "zaman": "2026-12-15T09:45+00:00"
+    },
+    {
+     "kaynak": "Hürriyet",
+     "baslik": "İstanbul merkezli 13 ilde yasa dışı cinsiyet değiştirme operasyonu: 4'ü doktor 39 şüpheli yakalandı",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTTlLRVJqSlQ1Zk9aaFNTMEl4eVh2c1dkdURiT0NZaWJZV2Z0SlNWTVEtNzRxT3BLR0FVSUxyZTR4LXlFM21VUmtyQWd2b3drdkVFdk1ySFdOLXR3Q0RwZ01BZ1J4MDAycHk2ckNGLVNid1Z3NW84dmNqRWFaOENROTc2ZlptMkhZMkVmMC1SY012S3hEc0sybzFFbGp6OG05dFpqc3pVQzhuZTVNUWRLMl8tSVVaSjJDeXNsY0ZGVy1YTGE4X1lXT0NvTmxGeHlkSW9LNUtLWkw?oc=5",
+     "zaman": "2026-12-15T12:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Warren Buffett, yanında çalışanlara milyonlarca dolar bıraktı",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC",
+    "BBC Türkçe"
+   ],
+   "ilk": "2026-12-15T08:15+00:00",
+   "son": "2026-12-15T12:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "BBC Türkçe",
+     "baslik": "Milyarder Warren Buffett, uzun süre yanında çalışanlara milyonlarca dolar bıraktı",
+     "link": "https://www.bbc.com/turkce/articles/cqdr18dgj5dko?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-15T08:15+00:00"
+    },
+    {
+     "kaynak": "BBC",
+     "baslik": "Warren Buffett, yanında çalışanlara milyonlarca dolar bıraktı",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14MGlKZ2JDLUVoVG1PRy1OeWRxeHNsTEdkSmNzWFRZN1F2WHI1NFZESjFlMWJwNXlvX3Y0LVpOelBKZVFGRUoyQkZReGNDaDBQc0RmN1ZtSHRPTGlpb2fSAWNBVV95cUxPdWJZdDJZX1VkT3R1UjJjWG1PNDNlVFplTmN4ZFJvbkhxVktha2pNdmlSMlZWYllMUHozX1dKZjlzcFltMFE5Y3pWRGFXZUh4cW50UW5ILXYxaTBzRHlzczJQb2M?oc=5",
+     "zaman": "2026-12-15T12:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Meta fined €275 million by French watchdog over online advertising practices",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg.com",
+    "© Paul Faith, AFP"
+   ],
+   "ilk": "2026-12-15T11:45+00:00",
+   "son": "2026-12-15T12:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Meta Fined €275 Million by French Watchdog Over Ad Practices",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMG9GS0d4UzV4a3AyTG1FLUJWWWZrU2x6TVQzcVhReVVIQUo4Yk5kbW5rWExOT1FvaV9xWGd2TC1PT1FvS1UzMmNvU0llQWlZZkVKbnN5ZjcwdUI0eXpTRThqOFB3dE5aVHM1STBqOWVaZm84Sl9vWVZrb0dLclFiSWtEbGtpRXJjaDNfMFhwNnZrRkR5eXpzWl9yMnN5T0dWNVNiYXhpOUZYX3JkTnN4enlOMA?oc=5",
+     "zaman": "2026-12-15T11:45+00:00"
+    },
+    {
+     "kaynak": "© Paul Faith, AFP",
+     "baslik": "Meta fined €275 million by French watchdog over online advertising practices",
+     "link": "https://www.france24.com/en/business/20261215-meta-fined-275-million-euros-french-watchdog-social-media-advertising-practices",
+     "zaman": "2026-12-15T12:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Apple starts shipping first U.S.-made Mac minis from Houston",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-15T12:01+00:00",
+   "son": "2026-12-15T12:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Apple starts shipping first U.S.-made Mac minis from Houston",
+     "link": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+     "zaman": "2026-12-15T12:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Apple starts shipping first U.S.-made Mac minis from Houston",
+     "link": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+     "zaman": "2026-12-15T12:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-15T12:31+00:00",
+   "son": "2026-12-15T12:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds",
+     "link": "https://www.cnbc.com/2026/12/15/holiday-shopping-gift-prices-survey-2026.html",
+     "zaman": "2026-12-15T12:31+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds",
+     "link": "https://www.cnbc.com/2026/12/15/holiday-shopping-gift-prices-survey-2026.html",
+     "zaman": "2026-12-15T12:31+00:00"
     }
    ]
   },
@@ -5486,32 +5675,6 @@
      "kaynak": "BBC",
      "baslik": "Cinsiyet geçiş ameliyatlarına yönelik soruşturmada 4'ü doktor 39 kişi gözaltına alındı",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDRUswaHRSSDJpamh2UDRMU2JtTkFUdGd1bVZNUGtYcFlyeEktVS0tUE1oUW1Bbm9mWmxsNEJ2N2c5Yk9zQXUtVUgwaElGUGVSOHVGamVDUFNZVEh5RHc?oc=5",
-     "zaman": "2026-12-15T11:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trump hosts G20 summit with a few leaders ‘he doesn’t like’",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Al Jazeera"
-   ],
-   "ilk": "2026-12-15T10:15+00:00",
-   "son": "2026-12-15T11:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Speaking of world leaders, Trump says there are ‘a few’ he doesn’t like at G20 dinner",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUFJFMElycjVhUnN4WktjZzNNSGtmdjlHWERnMGEwdWdSaVUtZ3lxdk1PZlNqZVdqTW5CYS1FSFlKQnJrZ09YalRoUFpnMEN6V0pLeWVxU1U3QzFLd2xINUFfZlpsaXBnc0xvWUo5dm9GM0tqMms4dzM5MGtiOGlHQ3ZtczhCWERPRzFEb01zNDVtazFtRU9mRklhOVloWW5ycUY5UVROang0aTJMNXZLZVhkcXVlV093bUhKOTNBRkszVGZpd2dZTGIwYTNCSUJQTVpCOU1n?oc=5",
-     "zaman": "2026-12-15T10:15+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Trump hosts G20 summit with a few leaders ‘he doesn’t like’",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-hosts-g20-summit-with-a-few-leaders-he-doesnt?traffic_source=rss",
      "zaman": "2026-12-15T11:45+00:00"
     }
    ]
@@ -6015,44 +6178,6 @@
    ]
   },
   {
-   "baslik": "Trump hosts Xi, world leaders at Mar-a-Lago dinner during G20 summit",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Reuters"
-   ],
-   "ilk": "2026-12-15T03:15+00:00",
-   "son": "2026-12-15T10:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Watch Xi Arrives for G20 Banquet Dinner at Mar-a-Lago",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ0ZrVjFuQUJySkVzY2dLT2VlZkZyZHp2WHZhUGNTZ0hRTjdncVZKVWpQeU5LdjhHVjVhTXkzRUctYVN2YWJRMFlOcGdodi1KQnNUS1RBSXNpaXBtd3Y1SUtBWXl4SlNpR1NuZG8taFBkSUdHZHF6empUWlhIYVdGRTFONFFsQUN2LVk3dE1DR0JMU1pJYVEyVTBrdmJ4dHR5TFhNZA?oc=5",
-     "zaman": "2026-12-15T03:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Watch World Leaders, Tech CEOs Attend G20 Dinner at Mar-a-Lago",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbnE3UUl5SmN3SU54YzB4V1pBcC0zMlZKbGlGMkY3NkhhUElxdU5SMnZSemMzd3ZjWllEYy1mZ0ExUEJLUVNSaGF6VVhFX20tQzhsdXVpNE43dzZ6SExnUVM3VFV4YURPYll5MVZuMFpnS205Nnc5dkNzdG5lcXpBWFRtbGpFck9zRkFPczZvMnJvc1cxNVJwZmlvWjdTU2t0SnIzdG1KRHZBTllkbnZr?oc=5",
-     "zaman": "2026-12-15T06:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Watch Trump Hosts Xi, Tech Leaders at G20 Banquet",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNm9OR3RvSnFtZGJEYUhEb01VWXBxQnhNU2dzRl81Tmk2S2w4WFJSWG1VUlg2U2dhV25KbVpCcWU5N3ZyejQ1T242Q3FVa3pvaE1SRThvSkV5UXRUR1BONGtqTUtGaThMWjFERnJGaFkxSy0xS0dBQlV2MDRzdDBBcGFDbmNKMW8?oc=5",
-     "zaman": "2026-12-15T07:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Trump hosts Xi, world leaders at Mar-a-Lago dinner during G20 summit",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZMFdHa29kVUpIc2x2aFd2VHdfd1NKSmMxaDBxRlVxaGpRV0xGRk4zUTBzNURVTU5mZ2NKcjU5S3VRaEZfbnptMjRQUGNDMnRDRE14ZC10Njg2QjJJa3VXVndTOVJVNDQ?oc=5",
-     "zaman": "2026-12-15T10:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Town's police force resigns after 70-year-old woman tasered in traffic stop",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -6383,32 +6508,6 @@
    ]
   },
   {
-   "baslik": "13 ilde yasa dışı cerrahi müdahale operasyonu: 39 gözaltı",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Hürriyet",
-    "TRT Haber"
-   ],
-   "ilk": "2026-12-15T06:45+00:00",
-   "son": "2026-12-15T09:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Hürriyet",
-     "baslik": "İstanbul merkezli 13 ilde yasa dışı ameliyat operasyonu: 39 gözaltı",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSERtYTcxeEdWX3NBdXEtODV2VmlXcUllTWxXM2pQUUllTHZSejhhTUtYOGRyQmpxTU5YempCd05zN29hOGFzNzZoUHlTbUQyVXl6aEtOOTRncUlldFRRLTZVR3ZtakZkbGVEVWQ4MnVGeHpjYVItbmhJMlk2Z01HblBGWU0tLWJIY21ZMUpNekNvZG9fRmlPOF9JTFhBYXZnejQ1b0EzT2tpbDNoQUkw?oc=5",
-     "zaman": "2026-12-15T06:45+00:00"
-    },
-    {
-     "kaynak": "TRT Haber",
-     "baslik": "13 ilde yasa dışı cerrahi müdahale operasyonu: 39 gözaltı",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOFRwNE8yQnBYaWlEOTFGdV94T01MRFR6YVhJUHdwSC1PNzFLSHNNZ3FWTmRhN1pOLWxWYTdOcEQ1b2JoN05abWFtSTBhdGlnaVFndmhEV3BfVGx2dXktRVJjMUZocDIwRzVNaVlQZ19WcjQyenZvZmV1ZkNwUld1M1g1Y3R1TXk2YVplRTRsbTNydmhualYxNE5MOHlEalV0dzNfcy1EblNadw?oc=5",
-     "zaman": "2026-12-15T09:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Uzbekistan makes debut appearance at G20 summit after Trump invitation",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -6535,110 +6634,6 @@
      "baslik": "CJP: How India became the world's 'protest capital'",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBabkdMUEVpQjh5NFVqNUFFZldOby1yVVRqaXpsNzc4THY2dHUzVVl3cmZ1UzZhUWtZQ2N6WU9NRlZzU3M4dVNualBHZ1hYNm1IVHozek1TREQ0ZWM?oc=5",
      "zaman": "2026-12-15T08:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "China’s Xi urges ‘unfettered trade’ as G20 summit opens under Trump in Florida",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-14T18:30+00:00",
-   "son": "2026-12-15T08:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Trump opens G20 summit at his Florida golf club as leaders focus on trade and wars, in photos",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS3gtOHROaUFuZ0pnb2xQbzRTUGpzWUt3ZlJSekxady0xSWFVeHJ0YXRUUDNUVjNVTVNoNWxFeWlVWWl0WGNqVlRkVXBDb1ZYb2lNUVB2ckh2a2pmTndJN0lyS3BnV2FKZW5maUJfdE5Ta2c2bjd2SGZCTFlkV2dfbDFlbUxpX1BFRm1SYl9hQ0xkZXVUSUlURkJtUXJjelNFZDA2Z19jZ0d1MXFtMUlkNlExeVNCd2ZUbEtKajdHZ3NodzFVcEQwTDhsRFNXX3RIVEVSMA?oc=5",
-     "zaman": "2026-12-14T18:30+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "China’s Xi urges ‘unfettered trade’ as G20 summit opens under Trump in Florida",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMFhwM2xBVUU2OWpQNHYweExrb1Z6cjY2ajNQOTRxdTJ1elllVmZIZG5peGFQb2c1dnBvVUJfcExMemN6RVhDNi1uNUE3TDhzR0VhaTdoYWt4QVNyQnpZMmRTNXREb3RzQm9aeTRseHZBOUozaGIwT0g5WEhzYTlmMzlaejk4S2M0c0dsSjFaOWxPQ3V3dU5uYm53OVpTazJsR05EeHZNS0hzQdIBrwFBVV95cUxOUzN1cGpjb2NKZDdQSjM5cklRSm43OUtwOEhhZDBnUEl3cmN5MTZmQnRxZ3BJWjV4ZjA4S1FQRTE1U0lfTUd6Um1Uazh1N1ZyZHdXTXJyaFBOc3lralRmQUdnek4taUIwR1FCc3ZRbHlPWG9FM01VTUFnZHNmNXVBZ25ucE1RVXAtNTJCeDVMbVRwaWJjRmFrN1F1SGVUZFU2MGJrMGxDb0MxOUpkVk1V?oc=5",
-     "zaman": "2026-12-15T08:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trade Deals With US Dominate G20 Summit in Florida",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-14T22:01+00:00",
-   "son": "2026-12-15T08:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trade Deals With US Dominate G20 Summit in Florida",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX294ci1RblhFSF9EbUk5cVpIZ2piZk5oY3pQOFVZX3VhZnhHbUVIdEVad09DYmxwZGhyZTctR2pfanByVGdwTkpFQW01VUlORUJkZGpwcllScGJoelBkemJ0ZHhMS3BvY0dhTlUtNFhLVUFsVENwU2EydnZWaDc0a3VOYTEwRGJ3WFBWeHNWeWZvb3JPak1XQW9DRk9NY1oyUUd6RnBpVQ?oc=5",
-     "zaman": "2026-12-14T22:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Trade Deals With US Dominate G20 Summit in Florida",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX294ci1RblhFSF9EbUk5cVpIZ2piZk5oY3pQOFVZX3VhZnhHbUVIdEVad09DYmxwZGhyZTctR2pfanByVGdwTkpFQW01VUlORUJkZGpwcllScGJoelBkemJ0ZHhMS3BvY0dhTlUtNFhLVUFsVENwU2EydnZWaDc0a3VOYTEwRGJ3WFBWeHNWeWZvb3JPak1XQW9DRk9NY1oyUUd6RnBpVQ?oc=5",
-     "zaman": "2026-12-15T08:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Video shows Oklahoma police repeatedly tasering 70-year-old woman",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Reuters"
-   ],
-   "ilk": "2026-12-14T22:45+00:00",
-   "son": "2026-12-15T08:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Oklahoma police resign after video shows officer use Taser on woman",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNGpSMVc5NGJONlI1eENEaWpMM2hTUXlSdVhBUTNreGtqeFNfeTZvZUdSeXIzN0pDMl9CZVpRbmk2aHgxTWtXajhzRmdRZU1oU3J4aDFZeXdpRzNCVVRUMk5YMmsyXzBOZGt0UUZDalhmZng3ZER6X1hwc3NiYWxZc0NsVFlNb01SWDhXY2NlQ2lBZ1U0S1lhZTEtc0FPcExJUXpadnZDN3F5V25SVkZuN2dQVkRSVFNqRzJzYWRPOFM3WW8?oc=5",
-     "zaman": "2026-12-14T22:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Video shows Oklahoma police repeatedly tasering 70-year-old woman",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GMFdxdWVfOHZYajNlT2JvWmhHMUNoV3RVTEJJdnRucktjQVBLdVBzSS13QXlNTFZ4c19Vd2hrWU9VNFg3TnpKVVVtTU5WUzVwU0IxMlQzdlFCejVjdFNyTVdQeEw3RVk?oc=5",
-     "zaman": "2026-12-15T08:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "CHP'de Salıcı'nın adaylığı: Hangi mesajları verdi, genel merkezin kurultay takvimi ne?",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC",
-    "BBC Türkçe"
-   ],
-   "ilk": "2026-12-15T07:15+00:00",
-   "son": "2026-12-15T07:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "BBC",
-     "baslik": "CHP'de Salıcı'nın adaylığı: Hangi mesajları verdi, genel merkezin kurultay takvimi ne?",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lTjI3WXZ4TnhtbjJ5blhLbXNmWUpLV3hYTlhTWUQtRVNzMUU3c1RHa2dadkx1dFlLeTdRVUJjNTdLLVo3anMwMENOM0EzRDRwVUp6ak9HWGppNGxpRnc?oc=5",
-     "zaman": "2026-12-15T07:15+00:00"
-    },
-    {
-     "kaynak": "BBC Türkçe",
-     "baslik": "CHP'de Salıcı'nın adaylığı: Hangi mesajları verdi, genel merkezin kurultay takvimi ne?",
-     "link": "https://www.bbc.com/turkce/articles/cq5y1mx81gxko?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-15T07:45+00:00"
     }
    ]
   }
