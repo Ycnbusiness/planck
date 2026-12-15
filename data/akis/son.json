@@ -1,9 +1,13 @@
 {
- "guncelleme": "2026-12-15T14:45+00:00",
+ "guncelleme": "2026-12-15T15:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2253,
- "hatali_akislar": {},
- "iki_kaynakli": 290,
+ "kume_sayisi": 2259,
+ "hatali_akislar": {
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 285,
  "kumeler": [
   {
    "baslik": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
@@ -1172,49 +1176,6 @@
    ]
   },
   {
-   "baslik": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "Reuters",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-14T22:01+00:00",
-   "son": "2026-12-15T04:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna",
-    "turkiye-ekonomi",
-    "turkiye-abd-savunma"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump Says Turkey Agreed to Offload S-400s to Get US F-35s",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY19DdWU1ZXRjWG01bzgxZFYwZEVOcHV3dUtzcGEybkpzU2MzYTg1UkptS2pFNDNORUlHakZvTGxSbENvTHRmUVdTcFZwNGVBRmlIS210TFljV2VidUlLZF9McnVfWHRhTjFHMFRqZlJUM2RobjBvMHlQT2g3NzhZVF9QS1kxdlV2S0x3Z2lMZVQ3eFkyWE1HU0FnMnVMeUstZnZ2azM5RlF2VTAxcVE?oc=5",
-     "zaman": "2026-12-14T22:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Trump says Turkey made a deal to get rid of Russian S-400s",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQk90b1hkNFowQkdCTHZrMmx0aEc0SWNMNGFoekhnYk1ZSTBWMjlDWlNEMDZXYngxREhIZTl4QURtRnEtYVBWTDQ0aE1RMzF5TkxiMkVLWUxNZHJ1a3RKdDNqcFVSVmsyZGFSSS1GUWxpbGhiUmR4X2dRMnZZYmk0UlcwNTk2RU90SjRhbVkwTWxMWS1uR2plbkh1MWUxd1hOaU1Db01ELWFpUmQ0b3l0MDctcHM?oc=5",
-     "zaman": "2026-12-14T22:45+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Trump claims Turkey made deal to get rid of S-400, paving way to sale of F-35s",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSnRNZU1VUEpJUUEwVlR3Uk03M3J3cUFnTC0tMzFSYTZseDFtZV9ZcFdha1NSRWkwblhXb1hmQWYxbTFVUEhIZ3VuNjhaWThUdG5zUHJ1RktZUE9SNEoxRDNTWGp6aFBoNEZhTENHTTEtM0p1RWxVbF82UF9PSGxwTzNPRkFGY1kzbzdXS0RDUkVWNEJfZFdURnE0aVgyaEtfakl2clF0bXdST2Ey0gGyAUFVX3lxTFBfSzBlNUpoLUo4LXJXWTk5REZtYTJEdFFuRmxNSWxGVmRvVmR1LXdYZXlnSThpR0NhS052VVJWMGMzR1hPUEU5Um1PcWcxNEdxVGNfUHhZMTVLRnJsR0xnd1V0SklWc3M5OVdrRVllSnpzVzZIZExzZm9ycjZfSVlwbnlLbGx6R041aU1Ua3JRNlo2T1VXY3pTNWNhNHhaNXd4aWw2V0V2YmU0MDQ4dU1QOGc?oc=5",
-     "zaman": "2026-12-15T02:31+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQk90b1hkNFowQkdCTHZrMmx0aEc0SWNMNGFoekhnYk1ZSTBWMjlDWlNEMDZXYngxREhIZTl4QURtRnEtYVBWTDQ0aE1RMzF5TkxiMkVLWUxNZHJ1a3RKdDNqcFVSVmsyZGFSSS1GUWxpbGhiUmR4X2dRMnZZYmk0UlcwNTk2RU90SjRhbVkwTWxMWS1uR2plbkh1MWUxd1hOaU1Db01ELWFpUmQ0b3l0MDctcHM?oc=5",
-     "zaman": "2026-12-15T04:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "US tech CEOs attend Trump G20 dinner but Jensen Huang not attending",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1297,41 +1258,6 @@
    ]
   },
   {
-   "baslik": "Trump says ‘it takes two to tango’ as he defends Putin at G20 over Ukraine war",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Guardian World",
-    "The Guardian",
-    "© Jonathan Ernst, Reuters"
-   ],
-   "ilk": "2026-12-14T21:54+00:00",
-   "son": "2026-12-15T02:31+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "G20 live updates: Trump says ‘it takes two to tango’ on ending Russia-Ukraine war as Zelenskyy thanks Kyiv’s allies",
-     "link": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-     "zaman": "2026-12-14T21:54+00:00"
-    },
-    {
-     "kaynak": "The Guardian",
-     "baslik": "G20 live updates: Trump says ‘it takes two to tango’ on ending Russia-Ukraine war as Zelenskyy thanks Kyiv’s allies",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ3lmb1VZbVdqQVhuZUc1VlRXS01lVmZxOHA3U3N5ZFBHb3F5WnhZNTgwZGN1YXNzRHkxZHVQOUU0aFJQR1BPYVJLT1lLZkZWdEVDUWlJNm1KUkJDd2pOdjN3cS1SakRtOXpDbFFDRGJMQWJyMS1rQnp0SGRhQWJtQkZldWdFNkF5Q0NwMGRPRmVCTTBQaW91c2VUbzNXbVNqbVJrZEc3T05ZVXFpTjRqdHlJY04wWGJUVmV2cDJtLW5PN3lrcTVnclVn?oc=5",
-     "zaman": "2026-12-15T01:15+00:00"
-    },
-    {
-     "kaynak": "© Jonathan Ernst, Reuters",
-     "baslik": "Trump says ‘it takes two to tango’ as he defends Putin at G20 over Ukraine war",
-     "link": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely",
-     "zaman": "2026-12-15T02:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Cloudflare Signs $8.6 Billion Computing Deal With Top AI Lab",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1339,7 +1265,7 @@
     "Bloomberg.com",
     "Reuters"
    ],
-   "ilk": "2026-12-14T22:01+00:00",
+   "ilk": "2026-12-14T22:31+00:00",
    "son": "2026-12-15T01:45+00:00",
    "hikaye": [
     "rusya-ukrayna",
@@ -1347,12 +1273,6 @@
    ],
    "puan": 7.5,
    "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Cloudflare Signs $8.6 Billion Computing Deal With Major AI Lab",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX0VaX19hZGVIVXBaX0tTV192d1hCS1BUM0lsSVVMWXNwM0V1LWs5RldLaG1jNlpXQ3lKNVVKNHI4ZVZLeHkwcVlzYm1iaDYwamVlRTFVeXh6RjRYSlpvOFUyQ2dMTVdXVEVaSE1rUElqV1NOQjhpakRWcUJaRk9tYllHSk9MbzdnVUJTdWhxcXJyUkcxVlp3Z1dDdFJGRFE5dk1RUWpHdi1QWkFVLVNiSmZB?oc=5",
-     "zaman": "2026-12-14T22:01+00:00"
-    },
     {
      "kaynak": "Reuters",
      "baslik": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
@@ -1448,39 +1368,6 @@
      "baslik": "Former Canadian Prime Minister Paul Martin dies at 88",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SVjNBczE5TTFtQm9WTWtWYmVTdXdyUlhZWWZlYTBOTWNyNFlTWWhoQUM4TllfcV92SzZ2cEtMNm02WDUzVEpTR0ZfenppdG5nZG5PNTJ5Z0RUcFJZVTF1VTJfMVFDUGU0RjlLbkc3Rll1Slc5ZjZRLS1mRDY?oc=5",
      "zaman": "2026-12-15T14:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "BBC World",
-    "CNBC",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-14T22:01+00:00",
-   "son": "2026-12-15T14:30+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "CNBC",
-     "baslik": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWWpYSkVlNDVNT2EwamhHUlJQLVllcWR0dEREdlZIMU43VjdTRzVWUURPMURNTnY5V1BSU09NUUVWU3NvbXBjT3JpdDFXVTh0VWJXODhUSGNtMlMxWS1zeDBqbkVKUmdwaGw3c1ktckNfN2FYdEM0dlV1MVRSR2FUTGRScGNiXzdGdHNFcNIBkgFBVV95cUxOakRvZDRzeGtaM1BfOVJsNnZObl9vS2NLVjhFTGM0SFlyWHZnS1pYaEdZYmdqYkRHV1g0QjUzWGpQYUJZd1F6dWZNMlppX1ZBNEYxY0JPOVpPcVdXZG1BSUFsLVBpQmxsOXNoOHFvWnVncC10UEhVTXJTT0hnZ2JIMFA0YU9Kc0RmZXo1X1VNVnpXQQ?oc=5",
-     "zaman": "2026-12-14T22:01+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "India's biggest airline cancels more than 200 flights after Microsoft outage",
-     "link": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-15T01:30+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-     "link": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
-     "zaman": "2026-12-15T14:30+00:00"
     }
    ]
   },
@@ -2084,6 +1971,34 @@
      "baslik": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
      "link": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
      "zaman": "2026-12-15T10:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russia, Ukraine exchange 500 prisoners of war each in Belarus: Moscow",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Reuters"
+   ],
+   "ilk": "2026-12-15T14:45+00:00",
+   "son": "2026-12-15T15:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Russia and Ukraine exchange 500 POWs each on Tuesday, Russian Defence Ministry says",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYjJ6SHJTbnhDRmY4MTRMVW1DNVd3Nk1IWUs4Qk1tYlRldHpfNlJpazdlbGFMc2lvMkNVdEZYRXFGUC1MZzBZNEt2LTJnWWYyaUlVWEUteXdHaUxMaEVqdDh3RHVNeHMtWjc0bXYyZThwWFoySVMtdUh2LWtWNm5ZMFJFMUFCMFVGdWszWDhOVjNhMmQtSkJrR01RUWNjLTBFZi04YXFucTByUDR5TnNIVXhXX0ZzcG9FaEJ5endndXpqZw?oc=5",
+     "zaman": "2026-12-15T14:45+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Russia, Ukraine exchange 500 prisoners of war each in Belarus: Moscow",
+     "link": "https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-exchange-500-prisoners-of-war-each-in-belarus-moscow/4160044",
+     "zaman": "2026-12-15T15:01+00:00"
     }
    ]
   },
@@ -3679,35 +3594,6 @@
    ]
   },
   {
-   "baslik": "Endonezya: 'Türkiye'den S-400 alma planımız yok'",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC",
-    "BBC Türkçe"
-   ],
-   "ilk": "2026-12-15T06:45+00:00",
-   "son": "2026-12-15T08:45+00:00",
-   "hikaye": [
-    "turkiye-ekonomi",
-    "turkiye-abd-savunma"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "BBC",
-     "baslik": "Endonezya: 'Türkiye'den S-400 alma planımız yok'",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpX3hDVEtia0ZrRlhkYThnMHExY3FxNndNTjVuS09Ha3ZkUjA5NFI4Q29zc2dHTHU4eWVmcW42UE9BQllWemI2dU9FOFhhSVF5UU5KbklrS0dVX01OSHfSAWNBVV95cUxNYk5pODhMTktvUngxejRWODFNT1hyLXZrb2hrMWRFQ0RMVkU5Q29lazQ5a3psRTkxS3pLVVhocnhrR3BNenZjSUl1TUV6aGVmTEZpOTJuS0cxa21EaHFfVjZIMzA?oc=5",
-     "zaman": "2026-12-15T06:45+00:00"
-    },
-    {
-     "kaynak": "BBC Türkçe",
-     "baslik": "Endonezya: 'Türkiye'den S-400 alma planımız yok'",
-     "link": "https://www.bbc.com/turkce/articles/c60qjx9kvnj1o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-15T08:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "State Street explores deals for UBS businesses",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -4107,6 +3993,35 @@
    ]
   },
   {
+   "baslik": "Endonezya: 'Türkiye'den S-400 alma planımız yok'",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC",
+    "BBC Türkçe"
+   ],
+   "ilk": "2026-12-15T06:45+00:00",
+   "son": "2026-12-15T08:45+00:00",
+   "hikaye": [
+    "turkiye-ekonomi",
+    "turkiye-abd-savunma"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "BBC",
+     "baslik": "Endonezya: 'Türkiye'den S-400 alma planımız yok'",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpX3hDVEtia0ZrRlhkYThnMHExY3FxNndNTjVuS09Ha3ZkUjA5NFI4Q29zc2dHTHU4eWVmcW42UE9BQllWemI2dU9FOFhhSVF5UU5KbklrS0dVX01OSHfSAWNBVV95cUxNYk5pODhMTktvUngxejRWODFNT1hyLXZrb2hrMWRFQ0RMVkU5Q29lazQ5a3psRTkxS3pLVVhocnhrR3BNenZjSUl1TUV6aGVmTEZpOTJuS0cxa21EaHFfVjZIMzA?oc=5",
+     "zaman": "2026-12-15T06:45+00:00"
+    },
+    {
+     "kaynak": "BBC Türkçe",
+     "baslik": "Endonezya: 'Türkiye'den S-400 alma planımız yok'",
+     "link": "https://www.bbc.com/turkce/articles/c60qjx9kvnj1o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-15T08:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4440,6 +4355,42 @@
    ]
   },
   {
+   "baslik": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Reuters",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-14T22:45+00:00",
+   "son": "2026-12-15T04:45+00:00",
+   "hikaye": [
+    "rusya-ukrayna",
+    "turkiye-ekonomi",
+    "turkiye-abd-savunma"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Trump says Turkey made a deal to get rid of Russian S-400s",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQk90b1hkNFowQkdCTHZrMmx0aEc0SWNMNGFoekhnYk1ZSTBWMjlDWlNEMDZXYngxREhIZTl4QURtRnEtYVBWTDQ0aE1RMzF5TkxiMkVLWUxNZHJ1a3RKdDNqcFVSVmsyZGFSSS1GUWxpbGhiUmR4X2dRMnZZYmk0UlcwNTk2RU90SjRhbVkwTWxMWS1uR2plbkh1MWUxd1hOaU1Db01ELWFpUmQ0b3l0MDctcHM?oc=5",
+     "zaman": "2026-12-14T22:45+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Trump claims Turkey made deal to get rid of S-400, paving way to sale of F-35s",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSnRNZU1VUEpJUUEwVlR3Uk03M3J3cUFnTC0tMzFSYTZseDFtZV9ZcFdha1NSRWkwblhXb1hmQWYxbTFVUEhIZ3VuNjhaWThUdG5zUHJ1RktZUE9SNEoxRDNTWGp6aFBoNEZhTENHTTEtM0p1RWxVbF82UF9PSGxwTzNPRkFGY1kzbzdXS0RDUkVWNEJfZFdURnE0aVgyaEtfakl2clF0bXdST2Ey0gGyAUFVX3lxTFBfSzBlNUpoLUo4LXJXWTk5REZtYTJEdFFuRmxNSWxGVmRvVmR1LXdYZXlnSThpR0NhS052VVJWMGMzR1hPUEU5Um1PcWcxNEdxVGNfUHhZMTVLRnJsR0xnd1V0SklWc3M5OVdrRVllSnpzVzZIZExzZm9ycjZfSVlwbnlLbGx6R041aU1Ua3JRNlo2T1VXY3pTNWNhNHhaNXd4aWw2V0V2YmU0MDQ4dU1QOGc?oc=5",
+     "zaman": "2026-12-15T02:31+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQk90b1hkNFowQkdCTHZrMmx0aEc0SWNMNGFoekhnYk1ZSTBWMjlDWlNEMDZXYngxREhIZTl4QURtRnEtYVBWTDQ0aE1RMzF5TkxiMkVLWUxNZHJ1a3RKdDNqcFVSVmsyZGFSSS1GUWxpbGhiUmR4X2dRMnZZYmk0UlcwNTk2RU90SjRhbVkwTWxMWS1uR2plbkh1MWUxd1hOaU1Db01ELWFpUmQ0b3l0MDctcHM?oc=5",
+     "zaman": "2026-12-15T04:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Woolworths Online Shopping Outage Roils Food Supply Chains",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4464,34 +4415,6 @@
      "baslik": "Woolworths Online Shopping Outage Roils Food Supply Chains",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTGVSTDdWWEdNZHkxTElkQ1o3QmVObTBVM1ZvOFhlSFBEa1I3MGxVbWVKYWo3ZzdEelktQzNqRHpjNXotWk53NkR3V2lFTVduSkRlQVdwcDNFclVUQXBjOGk5TjFyaTg0ZGRCbUR2UlpuYTVjUUNGRy1GSVVpeGpBZmlSeU5wX0owbmRwVlJYbHlPVWpxdzhfdGpwbUd2dw?oc=5",
      "zaman": "2026-12-15T04:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Putin road to victory runs through the Mar - a - Lago G20",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "businesstimes.com.sg"
-   ],
-   "ilk": "2026-12-14T22:01+00:00",
-   "son": "2026-12-15T04:30+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Putin’s Road to Victory Runs Through the Mar-a-Lago G20",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaUdTOTRKenlpYU00SnNKdkl1MVBfOW9XNlpzUVhlWExxYlhYZFBNckVqaFlaZDBkSWpzeFFjb2N5Z1ZYNFVxeU5nVVZCMzhzWlNkbU5fdGREaHNuVW1CNHFVTDNQNzZTdEM2QUFtWXBqRFduTUg4NjJ3ZXBGVDlGS25FczExaWtpbnZaQ2ZzakJ4MDlPOG5Nd2RTZERwY3p1ektPaldlb0I?oc=5",
-     "zaman": "2026-12-14T22:01+00:00"
-    },
-    {
-     "kaynak": "businesstimes.com.sg",
-     "baslik": "Putin road to victory runs through the Mar - a - Lago G20",
-     "link": "https://www.businesstimes.com.sg/opinion-features/putins-road-victory-runs-through-mar-lago-g20",
-     "zaman": "2026-12-15T04:30+00:00"
     }
    ]
   },
@@ -4664,6 +4587,34 @@
    ]
   },
   {
+   "baslik": "Trump says ‘it takes two to tango’ as he defends Putin at G20 over Ukraine war",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "The Guardian",
+    "© Jonathan Ernst, Reuters"
+   ],
+   "ilk": "2026-12-15T01:15+00:00",
+   "son": "2026-12-15T02:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "The Guardian",
+     "baslik": "G20 live updates: Trump says ‘it takes two to tango’ on ending Russia-Ukraine war as Zelenskyy thanks Kyiv’s allies",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ3lmb1VZbVdqQVhuZUc1VlRXS01lVmZxOHA3U3N5ZFBHb3F5WnhZNTgwZGN1YXNzRHkxZHVQOUU0aFJQR1BPYVJLT1lLZkZWdEVDUWlJNm1KUkJDd2pOdjN3cS1SakRtOXpDbFFDRGJMQWJyMS1rQnp0SGRhQWJtQkZldWdFNkF5Q0NwMGRPRmVCTTBQaW91c2VUbzNXbVNqbVJrZEc3T05ZVXFpTjRqdHlJY04wWGJUVmV2cDJtLW5PN3lrcTVnclVn?oc=5",
+     "zaman": "2026-12-15T01:15+00:00"
+    },
+    {
+     "kaynak": "© Jonathan Ernst, Reuters",
+     "baslik": "Trump says ‘it takes two to tango’ as he defends Putin at G20 over Ukraine war",
+     "link": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely",
+     "zaman": "2026-12-15T02:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Burnham Urges Trump, Xi to Embrace ‘AI for Good’ Approach",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4772,34 +4723,6 @@
      "baslik": "Megafire Risks Growing in Australia as Extreme Heat Accelerates",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUUxPVC1FM1BkNFBwQ0lKTVg4a015ZkNfcVR0YVRONkJIalVWSGNlX1FZTE5Cemo2TUpIZU5ld2lGam43SUxETVB5U01UVWtsdkJ2SllLZkV2UlBsUkFoTFVmVkJoRk5rcHhWcDZPSEpzQjBsVGpTQTh6eXl0Y3VrSDhuNEJobGJBQVVDVkd4N21Wamd2dWIyRDdTMW5OYW9ySFRBOTJNVU05Mlg1TEVybzBZdS0?oc=5",
      "zaman": "2026-12-15T01:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Woolworths Hacks Hand Coles a Chance to Wrest Market Share",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-14T22:01+00:00",
-   "son": "2026-12-15T01:15+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Woolworths Hacks Hand Coles a Chance to Wrest Market Share",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU0tKWHk3Q0phREhQZG1TdlJBd1BIUDl4R3BKMXVEYkpNbnJzLVJZb2JyVWZycUItLU03NjA2ZUVyNXl6SEFzSVBqQWVaYlhLck1oYnZaNjFiZzNTZ2EzaTFtT2FSSV92d3BXbDZGVm9YZzJYMm1fYXdqNFBWTVBMV0M1SVhFNVhmOWdYYmRUN001QjdJS2lwVnQtWHZqYllLOEVZR2hZSGJlVDdjZ3c?oc=5",
-     "zaman": "2026-12-14T22:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Woolworths Hacks Hand Coles a Chance to Wrest Market Share",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU0tKWHk3Q0phREhQZG1TdlJBd1BIUDl4R3BKMXVEYkpNbnJzLVJZb2JyVWZycUItLU03NjA2ZUVyNXl6SEFzSVBqQWVaYlhLck1oYnZaNjFiZzNTZ2EzaTFtT2FSSV92d3BXbDZGVm9YZzJYMm1fYXdqNFBWTVBMV0M1SVhFNVhmOWdYYmRUN001QjdJS2lwVnQtWHZqYllLOEVZR2hZSGJlVDdjZ3c?oc=5",
-     "zaman": "2026-12-15T01:15+00:00"
     }
    ]
   },
@@ -4917,41 +4840,6 @@
    ]
   },
   {
-   "baslik": "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-14T22:01+00:00",
-   "son": "2026-12-15T00:45+00:00",
-   "hikaye": [
-    "abd-iran-savasi",
-    "petrol-akaryakit"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Oil Trades Near August Low as Glut Concerns Outweigh Hormuz",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnh6N3F4TjlqVzFaWHJvc3drM2V2cGtKeHM2VHBXZzZKYlZoeDJQdHJaNXlMU3daUE0zOTd2VFI0TUZnV0NmYzkwRnh4Z3NaR0NqZ3Q3LWNBbGthRExxRHpDVHU2OGJVdWlKeFpYWUxGUDlGLWNGeFF2ZHo3RXNfZUZ6V1R3Yy1CWGV5SnlZNDN4QndnYWQ4R25mbmlnUQ?oc=5",
-     "zaman": "2026-12-14T22:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWdFX0JoNW8wbk1FcC05NW42UmlHM1BzYUZNSHJBX1RGQ3ZQS3RaNF8zOEJxRDJlZXVtZmF2dGthU1lhdF9rcEJhSzV1TVJEd1ZOUnMwVjU2WkdZOTgtWXVwbG03MHJfSk5QRm5HVVdlM1ZuTjAyMVBFVEpKaTZQMVFmeFFnUnRxRGViZHpJemdNVjYzN0h0SXctOVNJZw?oc=5",
-     "zaman": "2026-12-14T23:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWdFX0JoNW8wbk1FcC05NW42UmlHM1BzYUZNSHJBX1RGQ3ZQS3RaNF8zOEJxRDJlZXVtZmF2dGthU1lhdF9rcEJhSzV1TVJEd1ZOUnMwVjU2WkdZOTgtWXVwbG03MHJfSk5QRm5HVVdlM1ZuTjAyMVBFVEpKaTZQMVFmeFFnUnRxRGViZHpJemdNVjYzN0h0SXctOVNJZw?oc=5",
-     "zaman": "2026-12-15T00:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Rusya, Ukrayna ve İsrail'in kirli Türk savaşçı oyunu... 300 bin lira maaşla Türkleri ölüme çağırıyorlar",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4976,6 +4864,35 @@
      "kaynak": "Hürriyet",
      "baslik": "Rusya, Ukrayna ve İsrail'in kirli Türk savaşçı oyunu... 300 bin lira maaşla Türkleri ölüme çağırıyorlar",
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS0NHblhuSnY5Q2plVWxpX0Z1WVJ4QmNZOUo3Y3NTQjl4bVIyd0pkRjQ1dmRHaUtsb0NYcFJBemtybHpiWjRoMXFpWl91ejBaYWswbklBRDNWMmkyTUxBUjBDUk4zb0JQOUNscnBtZDNnU3Vsdm15QUdkbi1NbmNqWW9wZl9KUWczNFU3WmtnMVl0WTgwcnFURXl3bGpIdTZBTXVlYXBCOEhfbTVKQ05SbUswUy1Kekc3aGhyMEo0NVRBNE4tbURZWUVqc3FSU2RCdmozcEVDYzZaQQ?oc=5",
+     "zaman": "2026-12-15T00:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-14T23:15+00:00",
+   "son": "2026-12-15T00:45+00:00",
+   "hikaye": [
+    "abd-iran-savasi",
+    "petrol-akaryakit"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWdFX0JoNW8wbk1FcC05NW42UmlHM1BzYUZNSHJBX1RGQ3ZQS3RaNF8zOEJxRDJlZXVtZmF2dGthU1lhdF9rcEJhSzV1TVJEd1ZOUnMwVjU2WkdZOTgtWXVwbG03MHJfSk5QRm5HVVdlM1ZuTjAyMVBFVEpKaTZQMVFmeFFnUnRxRGViZHpJemdNVjYzN0h0SXctOVNJZw?oc=5",
+     "zaman": "2026-12-14T23:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWdFX0JoNW8wbk1FcC05NW42UmlHM1BzYUZNSHJBX1RGQ3ZQS3RaNF8zOEJxRDJlZXVtZmF2dGthU1lhdF9rcEJhSzV1TVJEd1ZOUnMwVjU2WkdZOTgtWXVwbG03MHJfSk5QRm5HVVdlM1ZuTjAyMVBFVEpKaTZQMVFmeFFnUnRxRGViZHpJemdNVjYzN0h0SXctOVNJZw?oc=5",
      "zaman": "2026-12-15T00:45+00:00"
     }
    ]
@@ -5065,30 +4982,34 @@
    ]
   },
   {
-   "baslik": "G20: Germany's Merz confronts Russia's Lavrov over 'pointless' war",
+   "baslik": "Oracle Reports Revenue That Tops Estimates on Cloud Demand",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Anadolu (EN)",
-    "DW.com"
+    "Bloomberg",
+    "Bloomberg.com"
    ],
    "ilk": "2026-12-14T22:01+00:00",
-   "son": "2026-12-14T22:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
+   "son": "2026-12-15T15:01+00:00",
+   "hikaye": [],
+   "puan": 5,
    "linkler": [
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "German chancellor confronts Russia's Lavrov at G20 summit, urges Moscow to end war",
-     "link": "https://www.aa.com.tr/en/russia-ukraine-war/german-chancellor-confronts-russias-lavrov-at-g20-summit-urges-moscow-to-end-war/4159139",
+     "kaynak": "Bloomberg.com",
+     "baslik": "Oracle Reports Revenue That Tops Estimates on Cloud Demand",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ2JZYnNFbWFrQXRaY3R1RUozUjJmVHlER09GOHQxLWdNWmpXbTJVdjJ2S1JXTG5pZnpzWTIwQks3cHg1bDFuTEZlT3Q3c01wLU01UHQySkc3d01MdEZQQmljdWQ5RWNHSUduSUkxMERPS3NsZlhBZXAxNmJyYzFzMzlhdEUxaHhvZlA1bk0xeUNxQWxJMWJZdFoxVjlfekxzb3lWQlE0ekI3MDQtaFE?oc=5",
      "zaman": "2026-12-14T22:01+00:00"
     },
     {
-     "kaynak": "DW.com",
-     "baslik": "G20: Germany's Merz confronts Russia's Lavrov over 'pointless' war",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObWdjX2lEdGFVNVNDbDJYbmN3ZlEwQkZuZ2xOTHNsQlFuT0xXeTVUbWY5Mng0RkRGYTFBb0RORHZhZkRydFF3Q3BkbkMwU3NTSnliaUpCNDNJWFVScTFTTjZaQXQ1c0VxdXNGVnFrYThWNXpjOW1wSUdKM0tZTUZsSThwZEJtaEI2QVhEQkFTOVplR3FsR1otSEJVU2VJUQ?oc=5",
-     "zaman": "2026-12-14T22:01+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Oracle Credit Risk Gauge Eases After Revenue Tops Estimates",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMnNLRUxqN1NUQ3dORFZ3TmZoWFlRaFMwWF9uc28tcUg1T1ZqTDR1Mnh1T3N1ODdOOTFuaG1HNm5BUVp1aFN3OWNmS2o2a0hvdnIxMFY5YkxNbmt5bVFuZUp0S3p4eXMxRVhYNXk5c2FydWxJTVhtM1N0V19Ub3Y4UHc5Ty1oalQ0cENpdkVIQmhaY25QREpzTGdOaDV5ZjZLOGYxc3VEc3U3YkZQNHA4?oc=5",
+     "zaman": "2026-12-14T22:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Oracle Reports Revenue That Tops Estimates on Cloud Demand",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ2JZYnNFbWFrQXRaY3R1RUozUjJmVHlER09GOHQxLWdNWmpXbTJVdjJ2S1JXTG5pZnpzWTIwQks3cHg1bDFuTEZlT3Q3c01wLU01UHQySkc3d01MdEZQQmljdWQ5RWNHSUduSUkxMERPS3NsZlhBZXAxNmJyYzFzMzlhdEUxaHhvZlA1bk0xeUNxQWxJMWJZdFoxVjlfekxzb3lWQlE0ekI3MDQtaFE?oc=5",
+     "zaman": "2026-12-15T15:01+00:00"
     }
    ]
   },
@@ -5243,6 +5164,32 @@
      "baslik": "New York Archbishop named among Pope Leo’s first new cardinals",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcW9xWWMtTFlGbkl1RTVVZmVDdmQ3V0sxQS12dFhOVU9PX2RrTlVKRjN3ZHNBSEJwQmcwSk9QeXREakJ6SEl5NENGaWw5T3RhOERNZ2NZS0NLOUF0dzNyTHdYMDNoUUVwakttVXJuUFNVMXBQWlZpc2UycWp5N2JWc01ISzdvTGtVNjNHOTVGc1JibzdRN1VEZlJld1NLenZkSHJ5dFBoV216QQ?oc=5",
      "zaman": "2026-12-15T14:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC World",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-15T01:30+00:00",
+   "son": "2026-12-15T14:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+     "link": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-15T01:30+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+     "link": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+     "zaman": "2026-12-15T14:30+00:00"
     }
    ]
   },
@@ -5585,27 +5532,33 @@
    ]
   },
   {
-   "baslik": "David who? 'French Milei' Lisnard surges in presidential race",
+   "baslik": "Stock Movers: Oracle, Cloudflare, Kodak",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "AP News",
-    "France 24"
+    "Bloomberg",
+    "Bloomberg.com"
    ],
-   "ilk": "2026-12-14T22:01+00:00",
+   "ilk": "2026-12-14T22:31+00:00",
    "son": "2026-12-15T13:45+00:00",
    "hikaye": [],
    "puan": 5,
    "linkler": [
     {
-     "kaynak": "AP News",
-     "baslik": "David who? Little-known French conservative Lisnard gains momentum in presidential race",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ1YtUkljcE9JTERZYTJBeEtZcGluUGZmWWdPc0pUU2lma2lwNzdHNGpJMUdlR0tNcFh6Y1ZmLTZwOUlTZDF0dldoSFNPb1MzdTBUdjl0NVFYaXV5QmFFVTlFNXFBdUJfUnNoZVhzUEh2TnMxbWt1UGdjWjhndkU2WWNNSmgyRnlvekFZdnphVXVVeWhmY3kwVnBBTUNoWUZBLWNqTk1ZTzU?oc=5",
-     "zaman": "2026-12-14T22:01+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Stock Movers: Oracle, Bristol Myers, Stellantis",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQms0RVIwb1FkdlpsMGZURDZjX1hpVGVYU2ltXzR2czJHRnpqdFU4bFFqTjNOR2tQOEtJV1plNHBmc0diOGpqV0ZhQ2MyRWtJSlQ2eERqbFRGdm5udmhKRTlpMFpQZUZaMW5PNkZ1UGdyOGFIQTVCT1k4Tm5uR3VHRHByd19idFpmTy1ZNnV5Y2NCOV9xbEJibmZvZDlKYXd6SGc?oc=5",
+     "zaman": "2026-12-14T22:31+00:00"
     },
     {
-     "kaynak": "France 24",
-     "baslik": "David who? 'French Milei' Lisnard surges in presidential race",
-     "link": "https://www.france24.com/en/tv-shows/the-debate/20261214-david-who-french-milei-lisnard-surges-in-presidential-race",
+     "kaynak": "Bloomberg.com",
+     "baslik": "Stock Movers: Oracle, Cloudflare, Kodak",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTkRaSDBINU9Hak5QYjd3c05wLUtCUlpYWDlXbUJiWlc3LUJEQ0hPOFhCMVNTVWtNcGIzTGNQelpFSG5vc0hsQ2hOZ25KUlBIUWdxUVdjUDZlOFVURncxaEhWRVUydW5XajBUYXlXZWdpUmxlM1cxYmVFVHVVRC1IOHM2S1AtemEwcGVSYjJpT0xpM1cwQ0o4?oc=5",
+     "zaman": "2026-12-15T12:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Stock Movers: Oracle, Cloudflare, Kodak",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTkRaSDBINU9Hak5QYjd3c05wLUtCUlpYWDlXbUJiWlc3LUJEQ0hPOFhCMVNTVWtNcGIzTGNQelpFSG5vc0hsQ2hOZ25KUlBIUWdxUVdjUDZlOFVURncxaEhWRVUydW5XajBUYXlXZWdpUmxlM1cxYmVFVHVVRC1IOHM2S1AtemEwcGVSYjJpT0xpM1cwQ0o4?oc=5",
      "zaman": "2026-12-15T13:45+00:00"
     }
    ]
@@ -5820,32 +5773,6 @@
      "kaynak": "Bloomberg",
      "baslik": "BP to Reinstate Buybacks When Gearing Falls to Targeted Range",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMDVQSkpsdXBtSWFVY1djamJQYVU5ZG1nanFjVXhiTVRFalBpM1VDM1VPOFpTSEx2RkRCRVUzd3h3MURKS2VxUFRTZVRmd0Y3dFdYeGp2dnpSX0RHRnMweE5WeDRRaFBrLV85TlBUUEVsNEx4bGNLR3N6NWxVcnA4YkkyMWR2RVA0OTltMUpveTdTSms5dDFoQWlhWnRUaVFkdUZVMFlnTjVScjJVaExnMGhB?oc=5",
-     "zaman": "2026-12-15T13:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Stock Movers: Oracle, Cloudflare, Kodak",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-15T12:45+00:00",
-   "son": "2026-12-15T13:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Stock Movers: Oracle, Cloudflare, Kodak",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTkRaSDBINU9Hak5QYjd3c05wLUtCUlpYWDlXbUJiWlc3LUJEQ0hPOFhCMVNTVWtNcGIzTGNQelpFSG5vc0hsQ2hOZ25KUlBIUWdxUVdjUDZlOFVURncxaEhWRVUydW5XajBUYXlXZWdpUmxlM1cxYmVFVHVVRC1IOHM2S1AtemEwcGVSYjJpT0xpM1cwQ0o4?oc=5",
-     "zaman": "2026-12-15T12:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Stock Movers: Oracle, Cloudflare, Kodak",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTkRaSDBINU9Hak5QYjd3c05wLUtCUlpYWDlXbUJiWlc3LUJEQ0hPOFhCMVNTVWtNcGIzTGNQelpFSG5vc0hsQ2hOZ25KUlBIUWdxUVdjUDZlOFVURncxaEhWRVUydW5XajBUYXlXZWdpUmxlM1cxYmVFVHVVRC1IOHM2S1AtemEwcGVSYjJpT0xpM1cwQ0o4?oc=5",
      "zaman": "2026-12-15T13:45+00:00"
     }
    ]
@@ -6457,6 +6384,58 @@
      "baslik": "Ceyhan Belediye Başkanı Kadir Aydar istifa etti",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSFVCNVJWaXNneThNYW5McWx3UXhURDRESTBxam1LMmU0TnAxakwydjQxb0RpU3ZUaDFsQ0xqMmlucFpfTHJpNERGZDRzeHo2YzJKRnU4OHlJd0NyaHZNUUlTZnBCZUhjejRiNXBvZEhrU2xKSVV3RENybWhhLS1iMVRDT0xneE8tTUk1UA?oc=5",
      "zaman": "2026-12-15T13:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Christa Pike’s attorneys want execution drugs used on her tested independently",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-15T05:15+00:00",
+   "son": "2026-12-15T12:58+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Christa Pike’s attorneys want an independent test of the execution drugs used on her",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTXYwdlBzUW9jaG5Va3JIYk10LXY0d3NMOVFzNkFyS2kwQzdONlJlMDRUQzB0MGRHaGVQVDFQVC1uMFVrTnhMcENjTll5eG5FSndQUm1CZ1lFRzduRFRRMkZpZUVBOGlSSkt6RkhBOGJIQVhmeXd0aUp3TUdBX3BxYlZkejFtaUEteXpwQ1NqUW1mX1l1Z2gtdWtEa0JWVUth?oc=5",
+     "zaman": "2026-12-15T05:15+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Christa Pike’s attorneys want execution drugs used on her tested independently",
+     "link": "https://www.theguardian.com/us-news/2026/dec/15/christa-pike-execution-drugs-independent-testing",
+     "zaman": "2026-12-15T12:58+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "ProShares S&P 500 Dynamic Buffer ETF",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-15T04:45+00:00",
+   "son": "2026-12-15T12:45+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "FB Quote - ProShares S&P 500 Dynamic Buffer ETF Fund",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ZY1JlUHM0M1Bwd1hKSGxSYzNKZVVZelRKbVFjWnQwMEVvQ2ItU01OTGpsejV1S2hza2pvbjFnekpkZktnQzJtanFhNGJSQQ?oc=5",
+     "zaman": "2026-12-15T04:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "ProShares S&P 500 Dynamic Buffer ETF",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ZY1JlUHM0M1Bwd1hKSGxSYzNKZVVZelRKbVFjWnQwMEVvQ2ItU01OTGpsejV1S2hza2pvbjFnekpkZktnQzJtanFhNGJSQQ?oc=5",
+     "zaman": "2026-12-15T12:45+00:00"
     }
    ]
   }
