@@ -1,0 +1,88 @@
+{
+ "date": "15 ARALIK 2026",
+ "tag": "ABD · Türkiye · Savunma",
+ "haber": {
+  "title": "Trump: Türkiye S‑400'lerden kurtulmayı kabul etti",
+  "text": "Miami'deki G20 zirvesinde Erdoğan'la görüşen ABD Başkanı, Türkiye'nin S‑400'lerden kurtulmayı kabul ettiğini ve bunun F‑35 satışının önünü açtığını söyledi. Ankara'nın açıklaması F‑35'e dönüşte olumlu ilerlemeden söz etti, S‑400'e değinmedi.",
+  "kaynak": "BLOOMBERG · REUTERS · ANADOLU"
+ },
+ "neden": {
+  "text": "Türkiye 2019'da Rus S-400'lerini aldığı için F-35 programından çıkarıldı; 2020'de savunma sanayii kurumuna ABD yaptırımı kondu. Yaptırımın kalkması için ABD yasası, sistemin Türkiye'de olmadığının Kongre'ye belgelenmesini şart koşuyor. Sistemlerin gideceği ülke açıklanmadı; adı geçen Irak ilgiyi reddetti.",
+  "taraflar": [
+   [
+    "ABD yönetimi",
+    "Başkan, Türkiye'nin S-400 konusunda gerekeni yapmayı kabul ettiğini, F-35 ve F-16 satışının artık mümkün olduğunu söylüyor; sistemlerin nereye gittiğini açıklamıyor."
+   ],
+   [
+    "Türkiye",
+    "Resmî açıklama F-35 programına dönüşte olumlu ilerlemeden ve engellerin kaldırılması isteğinden söz ediyor; S-400, imzalı belge ya da takvim içermiyor."
+   ],
+   [
+    "Rusya",
+    "Moskova görüşme sonrasında henüz yanıt vermedi."
+   ]
+  ]
+ },
+ "senaryolar": {
+  "baslik": "S-400'ler 28 Şubat'a kadar ne olur?",
+  "dallar": [
+   {
+    "ad": "Ankara resmen açıklar",
+    "p": 35,
+    "kosul": "Cumhurbaşkanlığı ya da bakanlık, S-400'lerin devri ya da ülke dışına çıkarılması için bir karar ya da anlaşma duyurur.",
+    "olursa": "ABD'de yaptırımın kaldırılması ve F-35 bildirimi için resmî süreç başlar.",
+    "emsal": "Slovakya 2022'de Sovyet yapımı S-300'ünü Ukrayna'ya devretti. Rusya'dan yakın zamanda alınmış bir sistemin devri ise görülmedi.",
+    "iz": "Cumhurbaşkanlığı ya da MSB açıklaması; alıcı ülkenin teyidi."
+   },
+   {
+    "ad": "Sözlü uzlaşı, yazılı adım yok",
+    "p": 41,
+    "kosul": "İki taraf olumlu konuşmayı sürdürür ama Ankara S-400 için yazılı bir karar açıklamaz.",
+    "olursa": "F-35 konuşulur, yaptırım yerinde kalır; bağlayıcı adım bahara kayar.",
+    "emsal": "1 Aralık'taki benzer 'kabul etti' açıklamasının ardından da Ankara'dan yazılı adım gelmedi.",
+    "iz": "Ankara'nın S-400 kelimesini resmî metne alıp almadığı."
+   },
+   {
+    "ad": "Süreç takılır",
+    "p": 24,
+    "kosul": "Alıcı bulunamaz, Rusya itiraz eder ya da Ocak'ta göreve başlayan Kongre'den direnç gelir.",
+    "olursa": "Konu yeniden askıya alınır, yaptırımlar sürer.",
+    "emsal": "2019–2025 arasındaki görüşme turları sonuçsuz kaldı.",
+    "iz": "Moskova'nın tepkisi ve Kongre'deki F-35 tartışması."
+   }
+  ]
+ },
+ "uzman": {
+  "baslik": "Bu açıklamayı iki uzman nasıl okur?",
+  "mercekler": [
+   {
+    "kim": "Uluslararası ilişkiler uzmanı",
+    "bakar": "İki başkentin aynı görüşmeyi farklı kelimelerle anlatmasına.",
+    "bekler": "İki tarafın açıklamaları arasındaki farkın, alıcı ülke ve Moskova'nın onayı netleşene kadar süreceğini bekler.",
+    "izler": "Alıcı ülkenin adı ve Moskova'nın ilk resmî yanıtı."
+   },
+   {
+    "kim": "Siyaset bilimci (kurumlar)",
+    "bakar": "Yaptırımın kalkmasının liderlerin sözüne değil, yasal belgelemeye bağlı olmasına.",
+    "bekler": "Kongre'ye sertifika gitmeden halkın göreceği somut adımın F-35 değil, önce yaptırım kararı olacağını bekler.",
+    "izler": "Dışişleri Bakanlığı'nın Kongre'ye bildirimi ve Federal Register kaydı."
+   }
+  ],
+  "ayrisma": "Biri liderlerin siyasi iradesine, öbürü yasanın istediği belgeye bakar. Cevabı belirleyecek olan, Ankara'nın S-400'ü resmî bir metinde adıyla anıp anmayacağı."
+ },
+ "olasilik": {
+  "q": "Türkiye 28 Şubat 2027'ye kadar S-400'lerin devri ya da ülke dışına çıkarılması için resmî bir karar veya anlaşma açıklar mı?",
+  "motor": 20,
+  "ayar": 15,
+  "ayar_neden": "İki lider yüz yüze görüştü, ABD Başkanı işin yapıldığını söyledi ve Ankara'nın resmî metni F-35'e dönüşte ilerlemeden söz etti. Ama S-400 adı Ankara'nın metninde yok, alıcı ülke belirsiz.",
+  "p": 35,
+  "frekans": "2019'dan bu yana yapılan görüşme turlarının hiçbiri resmî devirle sonuçlanmadı."
+ },
+ "karne": {
+  "konu": "Bu soruyu 2 Aralık'ta %25 ile açtık; dün %29'du. Henüz kapanmadı.",
+  "genel": "18 soru kapandı. Az örnek: 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "Peki Biz? ABD 28 Şubat'a kadar Türkiye'nin savunma sanayii kurumuna uygulanan yaptırımları kaldırır ya da askıya alır mı? Sayımız %22, dün %18'di.",
+  "eylem": "Önümüzdeki günlerde Ankara'dan gelecek metinde S-400'ün adıyla geçip geçmediğine ve bir alıcı ülke adı verilip verilmediğine bakın; asıl adım o metinde."
+ },
+ "question": "Sizce Ankara S-400'ü resmî bir metinde anar mı?"
+}

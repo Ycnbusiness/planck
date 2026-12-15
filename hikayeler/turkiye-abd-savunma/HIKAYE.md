@@ -22,6 +22,8 @@ Türkiye 2019'da Rus S-400'lerini aldığı için F-35 programından çıkarıld
 | 2026-12-01 | ABD Savunma Bakanı Hegseth | S-400'lerin taşındığını Dışişleriyle birlikte doğrulamaları gerektiğini, F-35 kararının bundan sonra geleceğini söyledi | koşul (hız ↓) | bedelsiz | orta | The National, Air & Space Forces |
 | 2026-12-02 | Erdoğan | ABD Başkanı'nın F-35 sözlerini olumlu karşıladı, S-400 ayrıntısı vermedi | uzlaşma → | bedelsiz | zayıf | Karar, CNBC-e |
 | 2026-12-14 | Erdoğan / Beyaz Saray | Erdoğan G20 için Miami'ye ulaştı; Trump'la görüşme bekleniyor (14 ya da 15 Aralık, kaynaklar farklı); Trump 10 Aralık'ta Irak'ın Türk S-400'lerine baktığını söylemişti | S-400 devri ↑ | bedelsiz | zayıf | AA, Saray Medya, IANS/Nation Press |
+| 2026-12-14 | ABD Başkanı | Miami'de Erdoğan'la görüşmesinin ardından Türkiye'nin S-400'lerden kurtulmayı kabul ettiğini, hatta bunu yaptığını söyledi; sistemlerin nereye gittiğini açıklamadı, F-35 ve F-16 satışının önünün açıldığını belirtti | S-400 devri ↑ | bedelsiz (sözlü) | orta | Bloomberg, Reuters, ANI/Tribune |
+| 2026-12-15 | İletişim Başkanlığı | Görüşme açıklamasında F-35 programına dönüş konusunda olumlu ilerlemeden memnuniyet duyulduğunu, engellerin kaldırılmasının istendiğini bildirdi; S-400'ten, imzalı belgeden ya da takvimden söz etmedi | F-35 dönüşü ↑, S-400 belirsiz | yarı bedelli (resmî metin) | orta | AA, NTV |
 
 ## Denge
 Sözlü sinyaller iki başkentte de olumlu ama bedelli adım (resmî devir kararı, üçüncü ülke anlaşması, ABD feragat bildirimi) henüz yok; doğrulama şartı ve Ocak'taki Kongre değişimi hızı düşürüyor. Bu yüzden resmî devir kararı %25, CAATSA'nın kalkması %15 ile açıldı (02.12 öğle).

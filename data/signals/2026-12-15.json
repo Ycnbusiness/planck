@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-15",
+ "scan_window": "14.12 07:00 → 15.12 06:40 TSİ",
+ "yontem": "Yöntem v2.2; eski formül onem_eski alanında",
+ "hakem": {
+  "vadesi_gelen": [],
+  "kapanan": [],
+  "not": "sicil.py vadesi boş döndü."
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 1,
+  "yesil": 4,
+  "not": "2031 endeksi değişmedi. 2 soru güncellendi (S-400 devir 29→35, CAATSA 18→22). Ana akış: Miami S-400/F-35 açıklaması (S×K 1,68). Hürmüz mayın iddiası ve Çin depremi dün Dosya'da işlendi, tekrar edilmedi. Zayıf sinyal: Putin/Lavrov–Avrupa liderleri G20 tartışması, Trump'ın Çin'e petrol rafinaj önerisi (tek yayıncı ağırlıklı), petrolün 4 ayın dibine yakın seyri (yalnız Bloomberg)."
+ },
+ "events": [
+  {
+   "id": "s400-f35-miami",
+   "class": "SARI",
+   "risk": "abd-cin-teknoloji/catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-02-s400-resmi-devir": [
+     29,
+     35
+    ],
+    "pk-2026-12-02-caatsa-ssb-kalkar": [
+     18,
+     22
+    ]
+   },
+   "lr": "1,4 · 1,25",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.56,
+   "K": 3,
+   "onem": 1.68,
+   "turkiye_bagi": 2,
+   "onem_eski": "|Δ 6| × TR 2 × etki 2 = 24",
+   "event": "14 Aralık Miami G20 marjında Erdoğan–Trump görüşmesi. ABD Başkanı Türkiye'nin S-400'lerden kurtulmayı kabul ettiğini (ve 'yaptığını') söyledi, yeri açıklamadı; F-35/F-16 satışı mümkün dedi. İletişim Başkanlığı F-35 dönüşünde olumlu ilerlemeden söz etti, S-400'e değinmedi.",
+   "rationale": "Lider düzeyinde ikinci sözlü sinyal + Ankara'nın resmî metninde F-35 ilerlemesi: LR 1,4 (hesap %36; Claude ayarı +15 sınırı → %35). CAATSA: yasal sertifika şartı duruyor, LR 1,25. K=3 (savunma, Türkiye).",
+   "sources": [
+    "https://www.tribuneindia.com/news/usa-news/trump-claims-turkiye-agreed-to-remove-russian-s-400s-to-secure-f-35-fighter-jets",
+    "https://www.aa.com.tr/tr/gundem/iletisim-baskanligindan-cumhurbaskani-erdogan-ile-abd-baskani-trumpin-gorusmesine-iliskin-aciklama/4159191",
+    "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-trump-ile-gorustu-f-35-konusunda-anlastik-1755298",
+    "https://bugunkibris.com/trump-erdoganla-f-35-anlasmasini-duyurdu-s-400lerin-gidecegi-ulkeyi-aciklamadi/",
+    "Bloomberg: Trump Says Turkey Agreed to Offload S-400s to Get US F-35s · Reuters, Times of Israel (akış kümesi)"
+   ],
+   "hikaye": "turkiye-abd-savunma",
+   "yonlendirme": "Reel 11:00 + carousel 12:00 + Dosya 1. madde",
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması): başlık 'kurtulmayı kabul etti', Rusya satırı, Slovakya 2022, 'ilk kez' çıkarıldı, uzman satırı niyet okuması kaldırıldı, gösterge sayı tekrarı, bölünmeyen tire."
+  },
+  {
+   "id": "abd-hindistan-ticaret",
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "onem_eski": "|Δ 0| = 0 → Dosya",
+   "event": "ABD ve Hindistan G20 marjında ara ticaret anlaşması imzaladı.",
+   "rationale": "Haber kapısı 4; sicilde soru yok, Dosya maddesi. Tarife ayrıntıları iki güvenilir kaynakla doğrulanmadı, metinde verilmedi.",
+   "sources": [
+    "https://www.aa.com.tr/en/americas/us-india-sign-trade-deal-on-sidelines-of-g20-summit-in-miami/4159142",
+    "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit",
+    "Bloomberg: India and US Say They Have a Trade Deal at G20"
+   ],
+   "yonlendirme": "Dosya"
+  },
+  {
+   "id": "microsoft-meta-kesinti",
+   "class": "YEŞİL",
+   "risk": "siber",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "onem_eski": "Δ 0 → Dosya",
+   "event": "Microsoft bulut arızası IndiGo'da yüzlerce uçuşu etkiledi; Meta platformlarında geniş kesinti; ikisi de giderildi.",
+   "rationale": "Saldırı olduğuna dair doğrulanmış bilgi yok; siber riski oynatmaz. Dosya.",
+   "sources": [
+    "Reuters: India's IndiGo cancels 230 flights, delays 870 due to Microsoft outage",
+    "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+    "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+    "https://www.thenationalnews.com/future/technology/2026/12/14/meta-platforms-whatsapp-and-instagram-hit-by-service-disruption/",
+    "Bloomberg: Instagram, Facebook, WhatsApp User Reports Signal Broad Outage"
+   ],
+   "yonlendirme": "Dosya"
+  },
+  {
+   "id": "fed-cook-oturum",
+   "class": "YEŞİL",
+   "risk": "kurumlar",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "onem_eski": "Δ 0 → Dosya",
+   "event": "Beyaz Saray, Fed yöneticisi Cook'u görevden alma girişiminde oturum düzenledi; cezai soruşturma olmadığını açıkladı.",
+   "rationale": "Mevcut eğilimi doğruluyor; kurumlar riski değişmedi.",
+   "sources": [
+    "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+    "AP: White House says there is no active criminal investigation of the Fed's Lisa Cook on day of hearing",
+    "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+    "ABC News (akış kümesi)"
+   ],
+   "hikaye": "abd-ekonomi-fed",
+   "yonlendirme": "Dosya"
+  },
+  {
+   "id": "bp-kuzey-denizi",
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "onem_eski": "Δ 0 → Dosya",
+   "event": "BP, Kuzey Denizi üretim işini 3,6 milyar dolara satmayı kabul etti.",
+   "rationale": "Yapısal enerji eğilimi; Dosya.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+    "AP: BP agrees to sell its North Sea operations for $3.6 billion",
+    "BBC Business, Guardian, France 24, NYT (akış kümesi)",
+    "https://euronews.com/business/2026/07/31/british-oil-giant-bp-launches-sale-of-north-sea-business"
+   ],
+   "yonlendirme": "Dosya"
+  }
+ ]
+}

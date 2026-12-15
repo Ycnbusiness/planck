@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "sorular": [
   {
    "id": "risk-catisma",
@@ -3568,7 +3568,7 @@
    ],
    "on_otopsi": "Yanılırsak en olası sebep: Ankara ile Washington'ın resmî açıklama yapmadan sessiz bir depolama/taşıma düzeninde anlaşması ya da kararın ABD Kongre takvimine göre Mart'tan sonraya bırakılması.",
    "motor": 20.0,
-   "p": 29,
+   "p": 35,
    "ilk_p": 25,
    "durum": "acik",
    "sonuc": null,
@@ -3585,6 +3585,18 @@
      "p": 29,
      "motor": 20.0,
      "neden": "14.12: Erdoğan G20 için Miami'de; ABD Başkanı 10 Aralık'ta Erdoğan'la G20'de görüşeceğini ve Irak'ın Türkiye'deki S-400'lere baktığını söyledi (AA, IANS/Nation Press). Üçüncü ülke yolu ilk kez dile geldi; bedelsiz sözlü sinyal. LR 1,25."
+    },
+    {
+     "t": "2026-12-15",
+     "p": 36,
+     "motor": 20.0,
+     "neden": "14.12 Miami görüşmesi: ABD Başkanı Türkiye'nin S-400'lerden kurtulmayı kabul ettiğini söyledi; Ankara'nın resmî metni F-35 dönüşünde olumlu ilerlemeden söz etti ama S-400'e değinmedi. LR 1,4."
+    },
+    {
+     "t": "2026-12-15",
+     "p": 35,
+     "motor": 20.0,
+     "neden": "14.12 Miami görüşmesi: ABD Başkanı Türkiye'nin S-400'lerden kurtulmayı kabul ettiğini söyledi; Ankara'nın resmî metni F-35 dönüşünde olumlu ilerlemeden söz etti ama S-400'e değinmedi. LR 1,4 (%36), Claude ayarı +15 sınırında %35."
     }
    ],
    "bagli": [
@@ -3607,7 +3619,7 @@
    ],
    "on_otopsi": "Yanılırsak en olası sebep: Beyaz Saray'ın S-400'ün fiilen depolanmasını yeterli sayıp Ocak'tan önce feragat bildirimini yayımlaması.",
    "motor": 12.0,
-   "p": 18,
+   "p": 22,
    "ilk_p": 15,
    "durum": "acik",
    "sonuc": null,
@@ -3624,6 +3636,12 @@
      "p": 18,
      "motor": 12.0,
      "neden": "14.12: G20'de Erdoğan–Trump görüşmesi bekleniyor, gündemde S-400/F-35/CAATSA; Irak'a devir yolu dile getirildi (AA, IANS). Bedelsiz sinyal, Ocak'ta Kongre değişimi aşağı. LR 1,25."
+    },
+    {
+     "t": "2026-12-15",
+     "p": 22,
+     "motor": 12.0,
+     "neden": "14.12 Miami görüşmesi: Washington'ın iradesi güçlendi; yasal sertifika şartı ve Kongre veto noktası duruyor. LR 1,25; devir sorusunun altında kalır."
     }
    ],
    "bagli": [
