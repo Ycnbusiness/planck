@@ -1,11 +1,19 @@
 {
- "guncelleme": "2026-12-15T16:15+00:00",
+ "guncelleme": "2026-12-15T16:31+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2250,
+ "kume_sayisi": 2252,
  "hatali_akislar": {
+  "Times of Israel": "HTTP Error 503: Service Unavailable",
+  "Middle East Eye": "HTTP Error 429: Too Many Requests",
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 503: Service Unavailable",
+  "Google News TR": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 503: Service Unavailable",
+  "Google News Business": "HTTP Error 503: Service Unavailable",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 289,
+ "iki_kaynakli": 287,
  "kumeler": [
   {
    "baslik": "Colombia cuts diplomatic ties with Cuba and Nicaragua",
@@ -285,53 +293,6 @@
      "baslik": "Australian central bank sells almost half its gold reserves",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakxmUzJzQlgyUUNnekZZTGg5bEtXdXFncEpxLTJZR3dJUmpPcGRQX2VXUzhKWFZYN19fVkxSU3BhS2lvaU5yZmpkU2tocGUtLS1tUkc2S2k4UE5qQzlZQkwwaFRsRTFjVHRidlhzRGlzdTQ1N19hRnk4c2poYlZUUGg3cE0?oc=5",
      "zaman": "2026-12-15T16:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Morocco appoints Zineb Bentahila as first ever ambassador to Israel",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Euronews",
-    "France 24",
-    "Ynetnews",
-    "©  Alberto Biscaro / Connect Images via AFP"
-   ],
-   "ilk": "2026-12-14T23:31+00:00",
-   "son": "2026-12-15T14:30+00:00",
-   "hikaye": [],
-   "puan": 11,
-   "linkler": [
-    {
-     "kaynak": "Ynetnews",
-     "baslik": "Morocco appoints first ambassador to Israel since 2020 normalization",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yOW51cThTX3VrTFZnZUwtZ2U1WDdFbm4walFwTlJDcEM4TnFDdnF5WHU3eUpCYU1XWlBkUGJYN0tjalVwQzduc1lCVzlaSHFsMXJZMERn?oc=5",
-     "zaman": "2026-12-14T23:31+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Morocco appoints Zineb Bentahila as first ever ambassador to Israel years after Abraham Accords",
-     "link": "https://www.euronews.com/2026/12/15/morocco-appoints-zineb-bentahila-as-first-ever-ambassador-to-israel-years-after-abraham-ac",
-     "zaman": "2026-12-15T04:31+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
-     "link": "https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss",
-     "zaman": "2026-12-15T12:45+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "🔴 Morocco appoints Zineb Bentahila as first ever ambassador to Israel",
-     "link": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel",
-     "zaman": "2026-12-15T14:01+00:00"
-    },
-    {
-     "kaynak": "©  Alberto Biscaro / Connect Images via AFP",
-     "baslik": "Morocco appoints Zineb Bentahila as first ever ambassador to Israel",
-     "link": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel",
-     "zaman": "2026-12-15T14:30+00:00"
     }
    ]
   },
@@ -662,6 +623,46 @@
    ]
   },
   {
+   "baslik": "Morocco appoints Zineb Bentahila as first ever ambassador to Israel",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Euronews",
+    "France 24",
+    "©  Alberto Biscaro / Connect Images via AFP"
+   ],
+   "ilk": "2026-12-15T04:31+00:00",
+   "son": "2026-12-15T14:30+00:00",
+   "hikaye": [],
+   "puan": 9,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "Morocco appoints Zineb Bentahila as first ever ambassador to Israel years after Abraham Accords",
+     "link": "https://www.euronews.com/2026/12/15/morocco-appoints-zineb-bentahila-as-first-ever-ambassador-to-israel-years-after-abraham-ac",
+     "zaman": "2026-12-15T04:31+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
+     "link": "https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss",
+     "zaman": "2026-12-15T12:45+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "🔴 Morocco appoints Zineb Bentahila as first ever ambassador to Israel",
+     "link": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel",
+     "zaman": "2026-12-15T14:01+00:00"
+    },
+    {
+     "kaynak": "©  Alberto Biscaro / Connect Images via AFP",
+     "baslik": "Morocco appoints Zineb Bentahila as first ever ambassador to Israel",
+     "link": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel",
+     "zaman": "2026-12-15T14:30+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Teams race to rescue at least 50 trapped miners after India coalmine blast",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -836,52 +837,6 @@
      "baslik": "India top court orders report on Air India crash be sealed after request from pilot's father",
      "link": "https://www.euronews.com/2026/12/15/india-top-court-orders-report-on-air-india-crash-be-sealed-after-request-from-pilots-fathe",
      "zaman": "2026-12-15T12:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "AP News",
-    "Euronews",
-    "NBC News",
-    "NPR World"
-   ],
-   "ilk": "2026-12-15T03:15+00:00",
-   "son": "2026-12-15T10:30+00:00",
-   "hikaye": [],
-   "puan": 9,
-   "linkler": [
-    {
-     "kaynak": "NBC News",
-     "baslik": "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNk5Ca3BXbk16aktIZGtmZU5Qb0dNazFGamc0N1U3UkJNY0RZMy0xNnlHZUI2dmJadHUtVTYtTE1DUWhEVmdKSTM4MllTS1pMWHpWZG0zTWFCYU51amR4bTFFZjc1MVptbjYzSF82dWVmTE5QXzRlTk41enYzdHhSRVRheWFfTmd2WHV4Xw?oc=5",
-     "zaman": "2026-12-15T03:15+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "People displaced by deadly earthquake in northwest China face freezing temperatures",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEhsQ1dSbkdYOE1GV0ZnVTZVcDUyd2RjcUsza3ZmMWJ5dG9Kd3N5c0FmdFdRNFBLV2NKbldXT3FBQ2lKWEgwaXVyazhtVDB1RDJJUTcxTTlPUE1yTzMwc25QR1Rra3drOGpLd2U2Nm56UUM0YW5EUkp4eEhzRkIyMm42MkNKVFZtcDNrT0RwT2tBZUZJ?oc=5",
-     "zaman": "2026-12-15T04:31+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "People displaced by earthquake in northwestern China face freezing temperatures as relief efforts continue",
-     "link": "https://www.euronews.com/2026/12/15/people-displaced-by-earthquake-in-northwestern-china-face-freezing-temperatures-as-relief-",
-     "zaman": "2026-12-15T05:01+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Thousands displaced by earthquake in northwestern China face freezing temperatures",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUTh3am0yWFpDZG1MVjlZemx1QnFvRVkzQkw5VHM5QnVtY3V1OEJZWmNUdXVqRnR2SFNTM19abFE5T05HeDRfZjZuX0FYRHZReU96dzlmQ2NfTVQ0NUdWWVA5enNrWGNVRGpFNHBNRjE5SzNDUHlYRlNiVVNOLWxtejkwOVBZbXVpYlpOSjd3amFKWEFIS2xKb2JJRlF1aGRzZDczLWgtMDZqWTZwUHpMYjdaM0stSTdMdWJJWEhtREhnZTNWSEJYRDdMUFI1a3NsaWFyTUJrMA?oc=5",
-     "zaman": "2026-12-15T08:45+00:00"
-    },
-    {
-     "kaynak": "NPR World",
-     "baslik": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
-     "link": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
-     "zaman": "2026-12-15T10:30+00:00"
     }
    ]
   },
@@ -1181,6 +1136,52 @@
    ]
   },
   {
+   "baslik": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "AP News",
+    "Euronews",
+    "NBC News",
+    "NPR World"
+   ],
+   "ilk": "2026-12-15T03:15+00:00",
+   "son": "2026-12-15T10:30+00:00",
+   "hikaye": [],
+   "puan": 8,
+   "linkler": [
+    {
+     "kaynak": "NBC News",
+     "baslik": "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNk5Ca3BXbk16aktIZGtmZU5Qb0dNazFGamc0N1U3UkJNY0RZMy0xNnlHZUI2dmJadHUtVTYtTE1DUWhEVmdKSTM4MllTS1pMWHpWZG0zTWFCYU51amR4bTFFZjc1MVptbjYzSF82dWVmTE5QXzRlTk41enYzdHhSRVRheWFfTmd2WHV4Xw?oc=5",
+     "zaman": "2026-12-15T03:15+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "People displaced by deadly earthquake in northwest China face freezing temperatures",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEhsQ1dSbkdYOE1GV0ZnVTZVcDUyd2RjcUsza3ZmMWJ5dG9Kd3N5c0FmdFdRNFBLV2NKbldXT3FBQ2lKWEgwaXVyazhtVDB1RDJJUTcxTTlPUE1yTzMwc25QR1Rra3drOGpLd2U2Nm56UUM0YW5EUkp4eEhzRkIyMm42MkNKVFZtcDNrT0RwT2tBZUZJ?oc=5",
+     "zaman": "2026-12-15T04:31+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "People displaced by earthquake in northwestern China face freezing temperatures as relief efforts continue",
+     "link": "https://www.euronews.com/2026/12/15/people-displaced-by-earthquake-in-northwestern-china-face-freezing-temperatures-as-relief-",
+     "zaman": "2026-12-15T05:01+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Thousands displaced by earthquake in northwestern China face freezing temperatures",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUTh3am0yWFpDZG1MVjlZemx1QnFvRVkzQkw5VHM5QnVtY3V1OEJZWmNUdXVqRnR2SFNTM19abFE5T05HeDRfZjZuX0FYRHZReU96dzlmQ2NfTVQ0NUdWWVA5enNrWGNVRGpFNHBNRjE5SzNDUHlYRlNiVVNOLWxtejkwOVBZbXVpYlpOSjd3amFKWEFIS2xKb2JJRlF1aGRzZDczLWgtMDZqWTZwUHpMYjdaM0stSTdMdWJJWEhtREhnZTNWSEJYRDdMUFI1a3NsaWFyTUJrMA?oc=5",
+     "zaman": "2026-12-15T08:45+00:00"
+    },
+    {
+     "kaynak": "NPR World",
+     "baslik": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+     "link": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+     "zaman": "2026-12-15T10:30+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Asia stocks hit 3-week low, Oracle fails to soothe AI worries",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1193,7 +1194,7 @@
    "hikaye": [
     "yz-ekonomisi"
    ],
-   "puan": 8.5,
+   "puan": 7.5,
    "linkler": [
     {
      "kaynak": "Reuters",
@@ -1412,6 +1413,105 @@
      "baslik": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
      "link": "https://wgxa.tv/news/nation-world/white-house-doj-not-actively-investigating-fed-gov-lisa-cook-reserve-kevin-hassett",
      "zaman": "2026-12-15T04:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Planes collide at JFK Airport, injuring three",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "AP News",
+    "Al Jazeera",
+    "BBC World"
+   ],
+   "ilk": "2026-12-15T11:45+00:00",
+   "son": "2026-12-15T16:31+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "2 planes clip tails on the ground at New York’s JFK Airport, injuring 3",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZGtmSExEZHIxVTZnMWhHR2t2R1NFdDlLdkdyUmtMWUlFdllmdThtV1JTMHdabnF5VFhsU29JOTNlbm5QS2ZQdU5CZEVwSXZlbERjckxTT09tMnNUd2lFNWJ6eDUxR1NCV01ZbzBSRGxBS2xidVVEUUplTWViU3lHUVJWZXpWODROelZsVDVSalNORnN4LXg0cFVTWQ?oc=5",
+     "zaman": "2026-12-15T11:45+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Three people injured after planes clip tails at JFK airport in New York",
+     "link": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-15T14:30+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Planes collide at JFK Airport, injuring three",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
+     "zaman": "2026-12-15T16:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-15T13:45+00:00",
+   "son": "2026-12-15T16:31+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+     "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+     "zaman": "2026-12-15T13:45+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdlpOcnhLRXp3clpUR3JOdFZBY0NVNEdjYS1vaHJJbGVONWh2NmZMV2tRZ2o3LUx1bktTSWUwRnhhUmNBaVJjbjNJQ2xzS0I1RnFHZmUwZDVvZlVRSUFoS1FPQVkzS1k4MF85bDR6QlRtOUVZZ3NncWJSYUZiWV81WF9rS21TUWlzci1qQjVmVFhZUFXSAZgBQVVfeXFMTkk2VGJRNkk4TG40OHlQbk5yaXU5aTd2STdHYnRwQ0lGMmZRQWh4Tk84eWloc2lhVGJlbVEwamFfOXlHUmFPRnJhUlBpSnVQNGVPR1p1UV83ajhZdlItdVE4VjNFRmttN0JnRFFFV0J4MmtxWkJ3UkU3MEdDbUtSRWNsNGotR1Y2SmhkUy1TSEdZRGZKN1pIRlg?oc=5",
+     "zaman": "2026-12-15T14:15+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+     "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+     "zaman": "2026-12-15T16:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-15T14:15+00:00",
+   "son": "2026-12-15T16:31+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+     "link": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
+     "zaman": "2026-12-15T14:15+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaW5rUGt0WkcyWmVFTDExX0gyR0xLbGhGR1VPSnA4ZFE0QlI1eGxIaVhxY2JZa291SXV3NUpLVUlqMHA1cFlLVDEwSWVRTnRGR2RhRzRKOG55RDRFN2U4R1YwMXpEQ25URlhtQ2NJN0JUdkl1OHZ1LWdSU0dkZDhDZkNHc2hjN2UtMVp3QjJ1MNIBlAFBVV95cUxPMUtFNFpVNlc5dUYxMTBxTXp1aWdGZlNjd3REWm9Zb2ZrOHk5bjhHcFplcGZROEVzR1pXS3FuV01TQmU4dUdyTWczZ2FJN0xRMk1fVlFudFVMd0lxMlBvS0VGWlFGR21EcWJsOUlNajJ6ODNXV0RaZXZqRmZ1YjNTN1NLbXZlQ1dmeUVESnIzU09fTm1o?oc=5",
+     "zaman": "2026-12-15T15:15+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+     "link": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
+     "zaman": "2026-12-15T16:31+00:00"
     }
    ]
   },
@@ -2085,36 +2185,58 @@
    ]
   },
   {
-   "baslik": "Watch The AI Financing Frenzy Upends a 20-Year Stock-Market Squeeze",
+   "baslik": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
+    "CNBC Top",
+    "CNBC World"
    ],
-   "ilk": "2026-12-14T23:31+00:00",
-   "son": "2026-12-15T16:15+00:00",
+   "ilk": "2026-12-15T14:45+00:00",
+   "son": "2026-12-15T16:31+00:00",
    "hikaye": [
     "yz-ekonomisi"
    ],
    "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "The AI Financing Frenzy Is Upending a 20-Year Stock-Market Squeeze",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd2RSdTgzeldkZTJaNi1Gbk9DaUFORU8xOW5CQWZha2g0VGxoVWdLaVNzTzc2c2FhUXJUNE9xVFFfYkxFSzJpeGhEd1ZoaWFDZ0ZZOFR1dzFxeU1NRFhYdjY1aVRPbmg1RkstVW90ZHlwMG1jdG1SSW9xQ2loT19rMlJ6azNiVmZTV2huSy1tTlZYbllPeEFEMzFDOW5qYjJXNVJxWkZvWW94eTk1SGVyUmVTanItc1k?oc=5",
-     "zaman": "2026-12-14T23:31+00:00"
+     "kaynak": "CNBC Top",
+     "baslik": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+     "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+     "zaman": "2026-12-15T14:45+00:00"
     },
     {
-     "kaynak": "Bloomberg",
-     "baslik": "The AI Financing Frenzy Is Upending a 20-Year Stock-Market Squeeze",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd2RSdTgzeldkZTJaNi1Gbk9DaUFORU8xOW5CQWZha2g0VGxoVWdLaVNzTzc2c2FhUXJUNE9xVFFfYkxFSzJpeGhEd1ZoaWFDZ0ZZOFR1dzFxeU1NRFhYdjY1aVRPbmg1RkstVW90ZHlwMG1jdG1SSW9xQ2loT19rMlJ6azNiVmZTV2huSy1tTlZYbllPeEFEMzFDOW5qYjJXNVJxWkZvWW94eTk1SGVyUmVTanItc1k?oc=5",
-     "zaman": "2026-12-15T13:31+00:00"
+     "kaynak": "CNBC World",
+     "baslik": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+     "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+     "zaman": "2026-12-15T16:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "OpenAI calls for new US federal agency to regulate advanced artificial intelligence",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-15T15:30+00:00",
+   "son": "2026-12-15T16:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "OpenAI’s leaders are pushing for a new federal agency to regulate AI tech",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODlrZF9hTHl0ZGJPSGVaR2lmaWZMU3U3OHpfZmcxdVRSbXFJLTMtQjNHLVM0dDlBTWRxUVFiQ0hGLThHX1pBS3k4UVBQcUNUX0x5cVZPUU9vcFg1VTlCczQ0c1VSR2FyMmxvOE9sZGNBSWs3TmJXM01BVWJDbHJ5Q2ozdHpQNkZ2MWlLYU5rS2dBZUdMSE8tSEZmaw?oc=5",
+     "zaman": "2026-12-15T15:30+00:00"
     },
     {
-     "kaynak": "Bloomberg",
-     "baslik": "Watch The AI Financing Frenzy Upends a 20-Year Stock-Market Squeeze",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMGtrdEx3Ym9CdFM3enJDeEt5OTBSV2ZjTzVISlRHeldvV0lfYkxyMm9iV0FPQ3JsclZWRGFIVWN0OERSdFEzc0I0dGZLRFlMcEFjUjBXM0R0S0JXOUpkS25qMmNJdGhnTUhCQWJKMUNSaGs4S2VtUGlhRXhfcjBsTjBFenBXYTNzN1g4V2laRl9pOGp4aFUtYnFneEVRNUFBNUh0c0JpRUc4VHhSMWhB?oc=5",
-     "zaman": "2026-12-15T16:15+00:00"
+     "kaynak": "Anadolu (EN)",
+     "baslik": "OpenAI calls for new US federal agency to regulate advanced artificial intelligence",
+     "link": "https://www.aa.com.tr/en/world/openai-calls-for-new-us-federal-agency-to-regulate-advanced-artificial-intelligence/4160217",
+     "zaman": "2026-12-15T16:31+00:00"
     }
    ]
   },
@@ -3470,159 +3592,6 @@
    ]
   },
   {
-   "baslik": "Bitcoin Weakens as Macro Headwinds Compound Security Concerns",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-15T01:30+00:00",
-   "son": "2026-12-15T10:30+00:00",
-   "hikaye": [
-    "kripto"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Bitcoin Weakens as Macro Headwinds Compound Security Concerns",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQU8yVFNJUVpkeWRlZmhsWDNMZ2toUm5ITi1takt4SDMtZjQ2X0U5c29FUzNiQ2RPU29lOVJibWhicklGaEp2WHJLT0pUbzY4S1dXR1pjY1NUU1lvR0VqZExQZHk3OTBUbFJMZTF0Z0xTcXlRUTB3UUd4bEpGTUpzcjE5ak1iVnVwSENMNnhTcGtiNFlpVHZCTDNmYW1LeERGeVdSOVBuc3lxSHZaTmo1V053?oc=5",
-     "zaman": "2026-12-15T01:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Bitcoin Weakens as Macro Headwinds Compound Security Concerns",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQU8yVFNJUVpkeWRlZmhsWDNMZ2toUm5ITi1takt4SDMtZjQ2X0U5c29FUzNiQ2RPU29lOVJibWhicklGaEp2WHJLT0pUbzY4S1dXR1pjY1NUU1lvR0VqZExQZHk3OTBUbFJMZTF0Z0xTcXlRUTB3UUd4bEpGTUpzcjE5ak1iVnVwSENMNnhTcGtiNFlpVHZCTDNmYW1LeERGeVdSOVBuc3lxSHZaTmo1V053?oc=5",
-     "zaman": "2026-12-15T10:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Asgari ücrette ikinci toplantı sona erdi",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC Türkçe",
-    "Bloomberght"
-   ],
-   "ilk": "2026-12-15T06:30+00:00",
-   "son": "2026-12-15T10:30+00:00",
-   "hikaye": [
-    "turkiye-ekonomi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "BBC Türkçe",
-     "baslik": "Asgari ücret için ikinci toplantı başladı",
-     "link": "https://www.bbc.com/turkce/articles/cqlykj3lmlv2o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-15T06:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberght",
-     "baslik": "Asgari ücrette ikinci toplantı",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CeEEwbm1sdlNyMWdZaUs1WlJETmZ2YmE0dVZFNlc3LWdpOTE5MFg5WGEtZG9UV1dEVXo5ZWFlaHJSalgwaEtzck9TRWtKR2pkYlpKUTlJaWctSW5UdkV5RzZjX0Y2SkFfbElnVlMwYWFMelU1?oc=5",
-     "zaman": "2026-12-15T09:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberght",
-     "baslik": "Asgari ücrette ikinci toplantı sona erdi",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CeEEwbm1sdlNyMWdZaUs1WlJETmZ2YmE0dVZFNlc3LWdpOTE5MFg5WGEtZG9UV1dEVXo5ZWFlaHJSalgwaEtzck9TRWtKR2pkYlpKUTlJaWctSW5UdkV5RzZjX0Y2SkFfbElnVlMwYWFMelU1?oc=5",
-     "zaman": "2026-12-15T10:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Push for Data Center Moratorium at Home Conflicts With Crackdown on AI Chips Abroad",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-15T06:45+00:00",
-   "son": "2026-12-15T10:30+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Push for Data Center Moratorium at Home Conflicts With Crackdown on AI Chips Abroad",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSVJIZTlIN21LTm5vaFA2ckQ0Q0piSlQtbEZHam5RdHc5aVpENGlUUjlQQzdOUFNGc3B5R3JOYmxzRU5ldElHWDl2QVkwWUEzLTFTNm9RcFljTWhlbjZ5Ti12YXY5NlIyeFNveDJ3X3pDX1B2dUQ3d3FkRzVLTEtyRjRjLWcxZHVYNUdCajQ3YjhjOGVVa2FMejN5LTdjTGdYalFHVWR0cHk?oc=5",
-     "zaman": "2026-12-15T06:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Push for Data Center Moratorium at Home Conflicts With Crackdown on AI Chips Abroad",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSVJIZTlIN21LTm5vaFA2ckQ0Q0piSlQtbEZHam5RdHc5aVpENGlUUjlQQzdOUFNGc3B5R3JOYmxzRU5ldElHWDl2QVkwWUEzLTFTNm9RcFljTWhlbjZ5Ti12YXY5NlIyeFNveDJ3X3pDX1B2dUQ3d3FkRzVLTEtyRjRjLWcxZHVYNUdCajQ3YjhjOGVVa2FMejN5LTdjTGdYalFHVWR0cHk?oc=5",
-     "zaman": "2026-12-15T10:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Alibaba Executive’s Firm Was a Client of Alleged Nvidia Smuggler",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-15T07:01+00:00",
-   "son": "2026-12-15T10:30+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Alibaba Executive’s Firm Was a Client of Alleged Nvidia Smuggler",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbVAxb3RyU3lGNWdHSkhTUGppUHk1TllvQkNxbXg0cmY5YUpiUjZVT1JmZXc4NHByaEwyRjNtNlhsdHljcFZqRkNUQ1Z5OFJ6NDF6VS1iMXdGUkxHdHZyeldELXIxcmt5UnpVdkZZZFc4c0VHZWIzVU1FbElBdUtaUUZtNnRPRm5tM283TXhYT3JxanNSTmZrbjVTa0lVY3BQMFdoQlVqUkJuY2JGa21UdHBGakhOaFZsSXBEdXN1VGE5OEdXQVFPUmNoS1BaWDV5NGVuSmlfN2JtQQ?oc=5",
-     "zaman": "2026-12-15T07:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Watch Alibaba Exec’s Firm Was Alleged Nvidia Smuggler's Client",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd2Z2T1ZLQzRxRHJZeU9za01CVE1JQThscmZtU2xHMkkxczdOclNrSGt4SUw1dWRJczVkbDU5c0JNYjNVQTdGZHZYWGlsSDVSMEV5WVlXS2FVLXhpdTMyYlBBWDRhbVFJeUpxT1Y3ejV4WFB2bVNGWmVmODZ1SlRoTFZxYUFKc0k5ZWxOVm9lRTFqMWNSTHdkUjdBTUNJekhiNnNYWnJtT1ZSbUNOVE4zQg?oc=5",
-     "zaman": "2026-12-15T07:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Alibaba Executive’s Firm Was a Client of Alleged Nvidia Smuggler",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbVAxb3RyU3lGNWdHSkhTUGppUHk1TllvQkNxbXg0cmY5YUpiUjZVT1JmZXc4NHByaEwyRjNtNlhsdHljcFZqRkNUQ1Z5OFJ6NDF6VS1iMXdGUkxHdHZyeldELXIxcmt5UnpVdkZZZFc4c0VHZWIzVU1FbElBdUtaUUZtNnRPRm5tM283TXhYT3JxanNSTmZrbjVTa0lVY3BQMFdoQlVqUkJuY2JGa21UdHBGakhOaFZsSXBEdXN1VGE5OEdXQVFPUmNoS1BaWDV5NGVuSmlfN2JtQQ?oc=5",
-     "zaman": "2026-12-15T10:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-15T10:15+00:00",
-   "son": "2026-12-15T10:15+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
-     "link": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
-     "zaman": "2026-12-15T10:15+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
-     "link": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
-     "zaman": "2026-12-15T10:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "State Street explores deals for UBS businesses",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3813,17 +3782,11 @@
     "Bloomberg",
     "Bloomberg.com"
    ],
-   "ilk": "2026-12-14T23:31+00:00",
+   "ilk": "2026-12-15T00:30+00:00",
    "son": "2026-12-15T05:15+00:00",
    "hikaye": [],
    "puan": 6,
    "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "US and India Sign Trade Deal But Offer Scant Details on Terms",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMUpOTFF1dERXMjBKTDdwcXN6YjBPa2oxWVpkNEdhczJJRlNkX2puZmlza2xNQW9WZzQ2MEY0U0s5ek5DZ3I0Y3NCNXR6cXJxbjBZR0tQTzBCbDZJY3lYSk1pbXIyWmFaWXB0aUoxb1VMZExNTlFfQUFEWF9wTzVHcGFHLWVOVnZBZFNIMmM0Y3BfR0dRTFhfb2NvWG1Yd3NBQ2o3cTdEUnV3UUxqbEFQT0xB?oc=5",
-     "zaman": "2026-12-14T23:31+00:00"
-    },
     {
      "kaynak": "Bloomberg.com",
      "baslik": "US, India Sign Trade Deal But Offer Scant Details on Terms",
@@ -3890,35 +3853,155 @@
    ]
   },
   {
-   "baslik": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
-   "kaynak_sayisi": 3,
+   "baslik": "Bitcoin Weakens as Macro Headwinds Compound Security Concerns",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "BBC",
-    "Bloomberg.com",
-    "Reuters"
+    "Bloomberg",
+    "Bloomberg.com"
    ],
-   "ilk": "2026-12-14T23:31+00:00",
-   "son": "2026-12-14T23:31+00:00",
-   "hikaye": [],
-   "puan": 6,
+   "ilk": "2026-12-15T01:30+00:00",
+   "son": "2026-12-15T10:30+00:00",
+   "hikaye": [
+    "kripto"
+   ],
+   "puan": 5.5,
    "linkler": [
     {
-     "kaynak": "Reuters",
-     "baslik": "Morocco names first ambassador to Israel, Eisenkot hails move",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ2p5UzQzQ21mdk8ydHNzc1VlLTd2eGdJS2JvdTM1dTVaWmNBOHNmaGctYld6eGNCWHQ4SDlSUkRyT0xqMWRhb284V05WakxEOGZsdWdKb3RJMjBvSWk2QTdqWUtnREtUbEZqR2RXQ1RyMXljaHllbm43Yk1zcEVIbi1CdF85bkRTLUdHVlRRV01XSUU?oc=5",
-     "zaman": "2026-12-14T23:31+00:00"
+     "kaynak": "Bloomberg",
+     "baslik": "Bitcoin Weakens as Macro Headwinds Compound Security Concerns",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQU8yVFNJUVpkeWRlZmhsWDNMZ2toUm5ITi1takt4SDMtZjQ2X0U5c29FUzNiQ2RPU29lOVJibWhicklGaEp2WHJLT0pUbzY4S1dXR1pjY1NUU1lvR0VqZExQZHk3OTBUbFJMZTF0Z0xTcXlRUTB3UUd4bEpGTUpzcjE5ak1iVnVwSENMNnhTcGtiNFlpVHZCTDNmYW1LeERGeVdSOVBuc3lxSHZaTmo1V053?oc=5",
+     "zaman": "2026-12-15T01:30+00:00"
     },
     {
      "kaynak": "Bloomberg.com",
-     "baslik": "Morocco Names First Ambassador to Israel in Latest Boost to Ties",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOEJJeTU1d09EbHhfVFZMX2NOSVdJZTlSeERxMWRQTUZpOWl2WWt6Tjl4YmVzQ0pzSlM0VEhabmtZTWQ4RE1RV1ZkT1QxWE52b0ZKTVdzdDEtMVJ5MmdYeDduZEpwTFdrbWhmWWtvWGRrX0ozUE42cDd5MndpdHdBU1c5QmtBX0p2WjByT2ZUWGNUc1A1RDdXV0o0NThMbUV2cUpkM2NtUUlodlZUNkk5Zmc0MWdaQQ?oc=5",
-     "zaman": "2026-12-14T23:31+00:00"
+     "baslik": "Bitcoin Weakens as Macro Headwinds Compound Security Concerns",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQU8yVFNJUVpkeWRlZmhsWDNMZ2toUm5ITi1takt4SDMtZjQ2X0U5c29FUzNiQ2RPU29lOVJibWhicklGaEp2WHJLT0pUbzY4S1dXR1pjY1NUU1lvR0VqZExQZHk3OTBUbFJMZTF0Z0xTcXlRUTB3UUd4bEpGTUpzcjE5ak1iVnVwSENMNnhTcGtiNFlpVHZCTDNmYW1LeERGeVdSOVBuc3lxSHZaTmo1V053?oc=5",
+     "zaman": "2026-12-15T10:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Asgari ücrette ikinci toplantı sona erdi",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC Türkçe",
+    "Bloomberght"
+   ],
+   "ilk": "2026-12-15T06:30+00:00",
+   "son": "2026-12-15T10:30+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "BBC Türkçe",
+     "baslik": "Asgari ücret için ikinci toplantı başladı",
+     "link": "https://www.bbc.com/turkce/articles/cqlykj3lmlv2o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-15T06:30+00:00"
     },
     {
-     "kaynak": "BBC",
-     "baslik": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpSVgyWEdDZk9zOGV5bWRyZ2QxWG8zT0YzcXZVLUFjN3FYWmJVWWFYeWsxSFUzN1FNejhCNEl0X25zTkZ2ZWF2UHpBVnF2T2dfbkNjUmV4WUphblE?oc=5",
-     "zaman": "2026-12-14T23:31+00:00"
+     "kaynak": "Bloomberght",
+     "baslik": "Asgari ücrette ikinci toplantı",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CeEEwbm1sdlNyMWdZaUs1WlJETmZ2YmE0dVZFNlc3LWdpOTE5MFg5WGEtZG9UV1dEVXo5ZWFlaHJSalgwaEtzck9TRWtKR2pkYlpKUTlJaWctSW5UdkV5RzZjX0Y2SkFfbElnVlMwYWFMelU1?oc=5",
+     "zaman": "2026-12-15T09:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberght",
+     "baslik": "Asgari ücrette ikinci toplantı sona erdi",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CeEEwbm1sdlNyMWdZaUs1WlJETmZ2YmE0dVZFNlc3LWdpOTE5MFg5WGEtZG9UV1dEVXo5ZWFlaHJSalgwaEtzck9TRWtKR2pkYlpKUTlJaWctSW5UdkV5RzZjX0Y2SkFfbElnVlMwYWFMelU1?oc=5",
+     "zaman": "2026-12-15T10:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Push for Data Center Moratorium at Home Conflicts With Crackdown on AI Chips Abroad",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-15T06:45+00:00",
+   "son": "2026-12-15T10:30+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Push for Data Center Moratorium at Home Conflicts With Crackdown on AI Chips Abroad",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSVJIZTlIN21LTm5vaFA2ckQ0Q0piSlQtbEZHam5RdHc5aVpENGlUUjlQQzdOUFNGc3B5R3JOYmxzRU5ldElHWDl2QVkwWUEzLTFTNm9RcFljTWhlbjZ5Ti12YXY5NlIyeFNveDJ3X3pDX1B2dUQ3d3FkRzVLTEtyRjRjLWcxZHVYNUdCajQ3YjhjOGVVa2FMejN5LTdjTGdYalFHVWR0cHk?oc=5",
+     "zaman": "2026-12-15T06:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Push for Data Center Moratorium at Home Conflicts With Crackdown on AI Chips Abroad",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSVJIZTlIN21LTm5vaFA2ckQ0Q0piSlQtbEZHam5RdHc5aVpENGlUUjlQQzdOUFNGc3B5R3JOYmxzRU5ldElHWDl2QVkwWUEzLTFTNm9RcFljTWhlbjZ5Ti12YXY5NlIyeFNveDJ3X3pDX1B2dUQ3d3FkRzVLTEtyRjRjLWcxZHVYNUdCajQ3YjhjOGVVa2FMejN5LTdjTGdYalFHVWR0cHk?oc=5",
+     "zaman": "2026-12-15T10:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Alibaba Executive’s Firm Was a Client of Alleged Nvidia Smuggler",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-15T07:01+00:00",
+   "son": "2026-12-15T10:30+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Alibaba Executive’s Firm Was a Client of Alleged Nvidia Smuggler",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbVAxb3RyU3lGNWdHSkhTUGppUHk1TllvQkNxbXg0cmY5YUpiUjZVT1JmZXc4NHByaEwyRjNtNlhsdHljcFZqRkNUQ1Z5OFJ6NDF6VS1iMXdGUkxHdHZyeldELXIxcmt5UnpVdkZZZFc4c0VHZWIzVU1FbElBdUtaUUZtNnRPRm5tM283TXhYT3JxanNSTmZrbjVTa0lVY3BQMFdoQlVqUkJuY2JGa21UdHBGakhOaFZsSXBEdXN1VGE5OEdXQVFPUmNoS1BaWDV5NGVuSmlfN2JtQQ?oc=5",
+     "zaman": "2026-12-15T07:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch Alibaba Exec’s Firm Was Alleged Nvidia Smuggler's Client",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd2Z2T1ZLQzRxRHJZeU9za01CVE1JQThscmZtU2xHMkkxczdOclNrSGt4SUw1dWRJczVkbDU5c0JNYjNVQTdGZHZYWGlsSDVSMEV5WVlXS2FVLXhpdTMyYlBBWDRhbVFJeUpxT1Y3ejV4WFB2bVNGWmVmODZ1SlRoTFZxYUFKc0k5ZWxOVm9lRTFqMWNSTHdkUjdBTUNJekhiNnNYWnJtT1ZSbUNOVE4zQg?oc=5",
+     "zaman": "2026-12-15T07:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Alibaba Executive’s Firm Was a Client of Alleged Nvidia Smuggler",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbVAxb3RyU3lGNWdHSkhTUGppUHk1TllvQkNxbXg0cmY5YUpiUjZVT1JmZXc4NHByaEwyRjNtNlhsdHljcFZqRkNUQ1Z5OFJ6NDF6VS1iMXdGUkxHdHZyeldELXIxcmt5UnpVdkZZZFc4c0VHZWIzVU1FbElBdUtaUUZtNnRPRm5tM283TXhYT3JxanNSTmZrbjVTa0lVY3BQMFdoQlVqUkJuY2JGa21UdHBGakhOaFZsSXBEdXN1VGE5OEdXQVFPUmNoS1BaWDV5NGVuSmlfN2JtQQ?oc=5",
+     "zaman": "2026-12-15T10:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-15T10:15+00:00",
+   "son": "2026-12-15T10:15+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
+     "link": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
+     "zaman": "2026-12-15T10:15+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
+     "link": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
+     "zaman": "2026-12-15T10:15+00:00"
     }
    ]
   },
@@ -4443,7 +4526,7 @@
     "Bloomberg",
     "Bloomberg.com"
    ],
-   "ilk": "2026-12-14T23:31+00:00",
+   "ilk": "2026-12-15T00:30+00:00",
    "son": "2026-12-15T04:01+00:00",
    "hikaye": [
     "turkiye-ekonomi",
@@ -4453,26 +4536,20 @@
    "linkler": [
     {
      "kaynak": "Bloomberg.com",
-     "baslik": "US Makes F-35 Pledge to Turkey, Oracle Strong Earnings, More",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVTdZS1dvbTRKbll1WnBlbXBxV05tSElyOWxIbExsQ2tNX1pvLVMzVnlJU19pOVpTVmpzaWloUTZxNUhqTU5mb0V1ZW5nS01UQXMycjJSTUs0a1BSMnBtOTNLemZaV3RSVU40QU5Ob1VyNzktdlVhbU5rOG9mWER4VTFVNGwyQWY2d2pXbWFnNmZpdXkta2ltQmx5TWZfUFJrbVlUT2hGUmg3UQ?oc=5",
-     "zaman": "2026-12-14T23:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
      "baslik": "Turkey Wins F-35 Pledge From Trump, Oracle Beats, More",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMmhYdzB0QTdOaURvaHRVWks3dGhySWN3VUFyVFp2UVR3VE01QjJDcFBFNEItZ2dMNURIVHQtVmljaExycnFqdUFYcE9UVjA5ajJXdUNhajRSd1ZVd3ZpSndORkVENllHdGhOVGdSLUtNc1FGSHFQWjZ3V2N4bnpMZTR2NTlEUkxtS3YxaEludUprUmg2Uml2Y0lkdm9uOUozV3c?oc=5",
      "zaman": "2026-12-15T00:30+00:00"
     },
     {
      "kaynak": "Bloomberg",
-     "baslik": "Turkey Wins F-35 Pledge From Trump, Oracle Beats, More",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMmhYdzB0QTdOaURvaHRVWks3dGhySWN3VUFyVFp2UVR3VE01QjJDcFBFNEItZ2dMNURIVHQtVmljaExycnFqdUFYcE9UVjA5ajJXdUNhajRSd1ZVd3ZpSndORkVENllHdGhOVGdSLUtNc1FGSHFQWjZ3V2N4bnpMZTR2NTlEUkxtS3YxaEludUprUmg2Uml2Y0lkdm9uOUozV3c?oc=5",
+     "baslik": "Trump Signals F-35 Sale to Turkey, Oracle Cloud Growth Surges, More",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVAtU20tdVZZQ05SWTFHTXoybmItcUk4eEgzSl9vVDlCUEpCZFBMOTlvcmJFSW9rTmExcTRuTXc4V25aSnBpMmdNOFhpbV90QWxUbnlkRlUxQkN6S2YxbDEyWDBKX2hrQkc1WUluUVBCem8ydnF6azNLNDlEQllEUmtLUGlqVTZYdjZKMWRCOFBpLVdGTGFaby1Lb2N1ZHp3SzZjSjVUX190dmg3?oc=5",
      "zaman": "2026-12-15T01:15+00:00"
     },
     {
      "kaynak": "Bloomberg",
-     "baslik": "US Makes F-35 Pledge to Turkey, Oracle Strong Earnings, More",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVTdZS1dvbTRKbll1WnBlbXBxV05tSElyOWxIbExsQ2tNX1pvLVMzVnlJU19pOVpTVmpzaWloUTZxNUhqTU5mb0V1ZW5nS01UQXMycjJSTUs0a1BSMnBtOTNLemZaV3RSVU40QU5Ob1VyNzktdlVhbU5rOG9mWER4VTFVNGwyQWY2d2pXbWFnNmZpdXkta2ltQmx5TWZfUFJrbVlUT2hGUmg3UQ?oc=5",
+     "baslik": "Turkey Wins F-35 Pledge From Trump, Oracle Beats, More",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMmhYdzB0QTdOaURvaHRVWks3dGhySWN3VUFyVFp2UVR3VE01QjJDcFBFNEItZ2dMNURIVHQtVmljaExycnFqdUFYcE9UVjA5ajJXdUNhajRSd1ZVd3ZpSndORkVENllHdGhOVGdSLUtNc1FGSHFQWjZ3V2N4bnpMZTR2NTlEUkxtS3YxaEludUprUmg2Uml2Y0lkdm9uOUozV3c?oc=5",
      "zaman": "2026-12-15T01:15+00:00"
     },
     {
@@ -4772,30 +4849,28 @@
    ]
   },
   {
-   "baslik": "Hackers targeted over 80 federal, state, local government agencies through Microsoft flaw",
+   "baslik": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "AP News",
-    "Politico"
+    "CNBC Top",
+    "CNBC World"
    ],
-   "ilk": "2026-12-14T23:31+00:00",
-   "son": "2026-12-15T00:01+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 5.5,
+   "ilk": "2026-12-15T16:31+00:00",
+   "son": "2026-12-15T16:31+00:00",
+   "hikaye": [],
+   "puan": 5,
    "linkler": [
     {
-     "kaynak": "AP News",
-     "baslik": "Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPckN2WGhhY29qZWkzSDMyWktFbTBabjhCV0hYeXlKc1N1VVhqTVg3NmJzRlJ1b3VPYnJ0bDVWYjVMWHdRT003VUkya2JPMTJ3MGJ1Mk5YTElQNFpZNi1rNFdjOHAyeDh6ZGlvRDlERWJ4aXFOdVpQdUtyNE9wdFI4SWVhd1AyanByNmNDSTFpV1FUc21nXzNmNUpZX3NOa2xBUXA4Wk1JXzBlaFlXNS0tazByRElrU2M?oc=5",
-     "zaman": "2026-12-14T23:31+00:00"
+     "kaynak": "CNBC Top",
+     "baslik": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
+     "link": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
+     "zaman": "2026-12-15T16:31+00:00"
     },
     {
-     "kaynak": "Politico",
-     "baslik": "Hackers targeted over 80 federal, state, local government agencies through Microsoft flaw",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMk45YkZOYjFLWU5tcWpvTC1ZXzdnS3hmM3JGd1REZlMyZ01vV3VrZ3gwUDVvYUphTG5zOGJVb05nTW45VlI2TjByTmpNQmdvRnhxVUk4VzRKQjBDc3RmQzZWTWtZbUxVLXk2bmdMOUh4V2Q3bUU5OEE3MjR2QlV2dW81Ym1pM2o1bk1WcXNjTlNhMzk0?oc=5",
-     "zaman": "2026-12-15T00:01+00:00"
+     "kaynak": "CNBC World",
+     "baslik": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
+     "link": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
+     "zaman": "2026-12-15T16:31+00:00"
     }
    ]
   },
@@ -4944,6 +5019,44 @@
      "baslik": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
      "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
      "zaman": "2026-12-15T16:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – as it happened",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-15T08:52+00:00",
+   "son": "2026-12-15T16:13+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Far-right leader to present his plans for Saxony-Anhalt – Europe live",
+     "link": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
+     "zaman": "2026-12-15T08:52+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – Europe live",
+     "link": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
+     "zaman": "2026-12-15T10:33+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Germany’s far-right AfD to set up ‘remigration’ office in Saxony-Anhalt",
+     "link": "https://www.aa.com.tr/en/europe/germany-s-far-right-afd-to-set-up-remigration-office-in-saxony-anhalt/4159846",
+     "zaman": "2026-12-15T12:45+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – as it happened",
+     "link": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
+     "zaman": "2026-12-15T16:13+00:00"
     }
    ]
   },
@@ -5434,32 +5547,6 @@
    ]
   },
   {
-   "baslik": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC",
-    "CNBC Top"
-   ],
-   "ilk": "2026-12-15T14:15+00:00",
-   "son": "2026-12-15T15:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
-     "link": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
-     "zaman": "2026-12-15T14:15+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaW5rUGt0WkcyWmVFTDExX0gyR0xLbGhGR1VPSnA4ZFE0QlI1eGxIaVhxY2JZa291SXV3NUpLVUlqMHA1cFlLVDEwSWVRTnRGR2RhRzRKOG55RDRFN2U4R1YwMXpEQ25URlhtQ2NJN0JUdkl1OHZ1LWdSU0dkZDhDZkNHc2hjN2UtMVp3QjJ1MNIBlAFBVV95cUxPMUtFNFpVNlc5dUYxMTBxTXp1aWdGZlNjd3REWm9Zb2ZrOHk5bjhHcFplcGZROEVzR1pXS3FuV01TQmU4dUdyTWczZ2FJN0xRMk1fVlFudFVMd0lxMlBvS0VGWlFGR21EcWJsOUlNajJ6ODNXV0RaZXZqRmZ1YjNTN1NLbXZlQ1dmeUVESnIzU09fTm1o?oc=5",
-     "zaman": "2026-12-15T15:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "28 injured in blaze at Jerusalem high-rise that hadn’t passed fire inspection in a decade; 82 rescued",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5634,32 +5721,6 @@
    ]
   },
   {
-   "baslik": "Three people injured after planes clip tails at JFK airport in New York",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "BBC World"
-   ],
-   "ilk": "2026-12-15T11:45+00:00",
-   "son": "2026-12-15T14:30+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "2 planes clip tails on the ground at New York’s JFK Airport, injuring 3",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZGtmSExEZHIxVTZnMWhHR2t2R1NFdDlLdkdyUmtMWUlFdllmdThtV1JTMHdabnF5VFhsU29JOTNlbm5QS2ZQdU5CZEVwSXZlbERjckxTT09tMnNUd2lFNWJ6eDUxR1NCV01ZbzBSRGxBS2xidVVEUUplTWViU3lHUVJWZXpWODROelZsVDVSalNORnN4LXg0cFVTWQ?oc=5",
-     "zaman": "2026-12-15T11:45+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Three people injured after planes clip tails at JFK airport in New York",
-     "link": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-15T14:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "European Parliament backs lower CO2 emissions reduction targets for cars, vans",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5759,32 +5820,6 @@
      "kaynak": "CNBC",
      "baslik": "Boeing to cut more than 800 workers in Washington state",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWWdSMldKZXVxak5HczRUdm1tYUx2c19Xd3lrTDY4c1JHZlByTkxnLW9FWEtmMlAzR2ZEcnZCcm5vUG1ia0VSSUNwTWhzQkp5NE5oNkdGbWMyM0Zuc2FORUNvOFFOSnhnZEoyS3hzdTRlLVVxVGdRU2RUbTZTNGM3d2FvajlDVTRqUUZRczM5MUFDdjZGWFNB0gGcAUFVX3lxTE1XaU8yMWttb19OS0JiMHY3dU5OUWNIUkp1SldVekdsODFqY1Fxei1rdUpvZ1BlZ19JSlN1SXpmelN4VnB2MV9Mb05LSWxxOEJNRDktR1VqOTdtbXpOa2tibjhxOUY2U0FfUmZlcG8wWFE0eDlEMk5nSFI1eGpqSjdIQ09iZ0tZMGYxbDRrdVZwbjRGOUVmT0pfbUZfQQ?oc=5",
-     "zaman": "2026-12-15T14:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC",
-    "CNBC Top"
-   ],
-   "ilk": "2026-12-15T13:45+00:00",
-   "son": "2026-12-15T14:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-     "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
-     "zaman": "2026-12-15T13:45+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdlpOcnhLRXp3clpUR3JOdFZBY0NVNEdjYS1vaHJJbGVONWh2NmZMV2tRZ2o3LUx1bktTSWUwRnhhUmNBaVJjbjNJQ2xzS0I1RnFHZmUwZDVvZlVRSUFoS1FPQVkzS1k4MF85bDR6QlRtOUVZZ3NncWJSYUZiWV81WF9rS21TUWlzci1qQjVmVFhZUFXSAZgBQVVfeXFMTkk2VGJRNkk4TG40OHlQbk5yaXU5aTd2STdHYnRwQ0lGMmZRQWh4Tk84eWloc2lhVGJlbVEwamFfOXlHUmFPRnJhUlBpSnVQNGVPR1p1UV83ajhZdlItdVE4VjNFRmttN0JnRFFFV0J4MmtxWkJ3UkU3MEdDbUtSRWNsNGotR1Y2SmhkUy1TSEdZRGZKN1pIRlg?oc=5",
      "zaman": "2026-12-15T14:15+00:00"
     }
    ]
@@ -6078,32 +6113,6 @@
      "baslik": "BP to Reinstate Buybacks When Gearing Falls to Targeted Range",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMDVQSkpsdXBtSWFVY1djamJQYVU5ZG1nanFjVXhiTVRFalBpM1VDM1VPOFpTSEx2RkRCRVUzd3h3MURKS2VxUFRTZVRmd0Y3dFdYeGp2dnpSX0RHRnMweE5WeDRRaFBrLV85TlBUUEVsNEx4bGNLR3N6NWxVcnA4YkkyMWR2RVA0OTltMUpveTdTSms5dDFoQWlhWnRUaVFkdUZVMFlnTjVScjJVaExnMGhB?oc=5",
      "zaman": "2026-12-15T13:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ege ve Doğu Akdeniz için fırtına uyarısı",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "MGM",
-    "TRT Haber"
-   ],
-   "ilk": "2026-12-14T23:31+00:00",
-   "son": "2026-12-15T13:31+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "MGM",
-     "baslik": "Denizlerimizde (Ege ve Doğu Akdeniz) Fırtına Bekleniyor!",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tSVQ0YUhhVlRMN1o0aVFvNFU3anBnVDVBWXFXdHRQOV9HeFNVdHg4UTlqdVJxdk4tVkFFOWwtYWloM2poZFV4UkFfZEtJSW9CQ2lnSGE0NDhVa2RMYXlYclVjRGt1ZmpRRGpveg?oc=5",
-     "zaman": "2026-12-14T23:31+00:00"
-    },
-    {
-     "kaynak": "TRT Haber",
-     "baslik": "Ege ve Doğu Akdeniz için fırtına uyarısı",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNEp4aGFLTlhDTWhyYXR6YmM3TUdjRV9LRzdNdnJDQXVtWkFVbEMxV0VZd0FMRkJSTTAzNjF5cmhjTWtSSXRRMC1CdlVDTE45ckJ4VFhObnRDcWZFNjRTMHYxMFNyNGVhSms5Qk4zc1V1UGZMWk1jU0pfUnBqS1ZPU2Y0bXR6ZkJOeV94dHlTN01SQmRjMUE?oc=5",
-     "zaman": "2026-12-15T13:31+00:00"
     }
    ]
   },
