@@ -26,7 +26,7 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 | [Otonom silahlar için uluslararası kural süreci](otonom-silahlar/HIKAYE.md) | teknoloji | 0 açık / 0 | 1 | 2026-11-23 |
 | [Petrol fiyatı ve Türkiye'de akaryakıt](petrol-akaryakit/HIKAYE.md) | enerji | 7 açık / 9 | 10 | 2026-12-11 |
 | [Rusya–NATO deniz ve hava sınırı gerilimi (Baltık, Polonya, Akdeniz)](rusya-nato-deniz/HIKAYE.md) | jeopolitik | 1 açık / 1 | 3 | 2026-12-05 |
-| [Rusya–Ukrayna savaşı ve ateşkes arayışı](rusya-ukrayna/HIKAYE.md) | jeopolitik | 4 açık / 4 | 7 | 2026-12-14 |
+| [Rusya–Ukrayna savaşı ve ateşkes arayışı](rusya-ukrayna/HIKAYE.md) | jeopolitik | 4 açık / 4 | 7 | 2026-12-15 |
 | [Salgınlar ve küresel sağlık (kızamık, kuş gribi, DSÖ)](salgin-saglik/HIKAYE.md) | sağlık | 1 açık / 1 | 0 | 2026-11-23 |
 | [Kritik altyapıya siber saldırılar ve devlet atıfları](siber-saldirilar/HIKAYE.md) | teknoloji | 8 açık / 9 | 8 | 2026-12-14 |
 | [Tayvan iç siyaseti ve Çin baskısı](tayvan-siyaset/HIKAYE.md) | siyaset | 0 açık / 0 | 0 | 2026-11-28 |

@@ -30,9 +30,10 @@ const frame = (inner, i) => `<div class="s"><div class="scan"></div><div class="
 <div class="hl mono"><span>PLANCK · GÜNÜN DOSYASI</span><span>${SP.date}</span></div><div class="in">${inner}</div>
 <div class="hb mono"><span>@PLANCK.NEWS · ${pg(i)}</span><span>TARAMA VE HESAP: CLAUDE</span></div></div>`;
 const dl = (a,b) => b>a?`<span style="color:${BLUE}">▲ ${b-a}</span>`:b<a?`<span>▼ ${a-b}</span>`:`<span style="color:${MUT}">= 0</span>`;
-S.push(frame(`<div class="eb mono">Günün Dosyası<b></b></div><h1 style="margin-top:40px;font-size:110px">Bugün ${SP.items.length} Gelişme</h1>
-<p class="b" style="margin-top:36px;font-size:34px;line-height:48px">${SP.lede||'Günün öne çıkan gelişmeleri, olasılığa etkisi ve bize ne anlama geldiği. Her sayfada bir olay, bir cevap.'}</p>
-<div style="margin-top:auto">${SP.items.map((it,k)=>`<div style="display:flex;justify-content:space-between;gap:20px;border-top:2px solid ${k?DIM:BLUE};padding:16px 0"><span style="font-size:27px;line-height:34px;color:#eef1f6">${it.title}</span><span class="mono" style="font-size:20px;white-space:nowrap;color:${MUT}">${it.tag}</span></div>`).join('')}</div>`,1));
+const CP = SP.items.length > 8; // kalabalık gün: kapak sıkışık düzen (15.12.2026)
+S.push(frame(`<div class="eb mono">Günün Dosyası<b></b></div><h1 style="margin-top:${CP?24:40}px;font-size:${CP?84:110}px">Bugün ${SP.items.length} Gelişme</h1>
+<p class="b" style="margin-top:${CP?18:36}px;font-size:${CP?28:34}px;line-height:${CP?38:48}px">${SP.lede||'Günün öne çıkan gelişmeleri, olasılığa etkisi ve bize ne anlama geldiği. Her sayfada bir olay, bir cevap.'}</p>
+<div style="margin-top:auto">${SP.items.map((it,k)=>`<div style="display:flex;justify-content:space-between;gap:20px;border-top:2px solid ${k?DIM:BLUE};padding:${CP?9:16}px 0"><span style="font-size:${CP?24:27}px;line-height:${CP?30:34}px;color:#eef1f6">${it.title}</span><span class="mono" style="font-size:${CP?17:20}px;white-space:nowrap;color:${MUT}">${CP&&it.ktag?it.ktag:it.tag}</span></div>`).join('')}</div>`,1));
 SP.items.forEach((it,k)=>{ const [lv,b]=band(it.to); S.push(frame(`<div class="eb mono">${it.tag} · ${k+1}/${SP.items.length}<b></b></div>
 <h2 style="margin-top:28px;font-size:64px;line-height:70px">${it.title}</h2>
 <p class="b" style="margin-top:26px;font-size:30px;line-height:43px">${it.text}</p>

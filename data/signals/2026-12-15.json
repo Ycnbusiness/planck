@@ -299,10 +299,125 @@
    ],
    "hikaye": "turkiye-abd-savunma",
    "yonlendirme": "Zayıf Sinyal"
+  },
+  {
+   "class": "YEŞİL",
+   "delta": 0,
+   "id": "zengezur-g20-imza",
+   "risk": "kurumlar",
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "event": "G20'de Erdoğan, Trump, Aliyev, Paşinyan, Tokayev, Mirziyoyev Zengezur/TRIPP belgesini imzaladı; Trump Kazakistan ve Özbekistan'ın fon taahhüdünü duyurdu.",
+   "rationale": "Sicilde soru yok; takvim ve finansman ayrıntısı doğrulanmadığı için soru açılmadı. Dosya.",
+   "sources": [
+    "https://www.ntv.com.tr/dunya/g20de-zengezur-imzasi-erdogan-trump-ve-4-lider-imza-toreninde-1755688",
+    "https://www.dunya.com/gundem/zengezur-koridoru-projesi-icin-imzalar-atildi-haberi-851089",
+    "https://www.sozcu.com.tr/g20-de-zengezur-imzasi-p389889",
+    "Bloomberg: Kazakhstan, Uzbekistan Pledge Funds to Trade Route, Trump Says"
+   ],
+   "hikaye": "turkiye-abd-savunma",
+   "yonlendirme": "Dosya (21:00)"
+  },
+  {
+   "class": "YEŞİL",
+   "delta": 0,
+   "id": "rusya-ukrayna-esir-takasi",
+   "risk": "catisma",
+   "sorular": {
+    "on-catisma-rusya-ateskes": [
+     13,
+     14
+    ]
+   },
+   "lr": "1,1",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0.1,
+   "K": 1,
+   "onem": 0.1,
+   "turkiye_bagi": 1,
+   "event": "Savaşın en büyük esir takası Belarus'ta başladı; ilk gün 500'e 500.",
+   "rationale": "İnsani adım; genel ateşkes kriterine dokunmaz, görüşme kanalına zayıf işaret: LR 1,1.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+    "https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-exchange-500-prisoners-of-war-each-in-belarus-moscow/4160044",
+    "https://www.euronews.com/2026/12/15/ukraine-and-russia-swap-500-pows-each-in-large-scale-exchange-zelenskyy-says",
+    "Reuters"
+   ],
+   "hikaye": "rusya-ukrayna",
+   "yonlendirme": "Dosya (21:00)"
+  },
+  {
+   "class": "YEŞİL",
+   "delta": 0,
+   "id": "avustralya-altin-satisi",
+   "risk": "kurumlar",
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "Avustralya Merkez Bankası altın rezervlerinin neredeyse yarısını sattı.",
+   "rationale": "q-altin-4500'ü oynatmaz (tek bankanın, piyasaya göre küçük hacim). Dosya, Neden Önemli.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
+    "https://www.aa.com.tr/en/economy/australias-central-bank-sells-nearly-half-its-gold-reserves-to-maintain-liquidity/4159994",
+    "Financial Times"
+   ],
+   "yonlendirme": "Dosya (21:00)"
+  },
+  {
+   "class": "YEŞİL",
+   "delta": 0,
+   "id": "tesla-ab-onay",
+   "risk": "yz-issizlik",
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 5
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "AB üye ülkeleri Tesla'nın destekli sürüş sistemini (eski adıyla FSD) 27 ülkede onayladı.",
+   "rationale": "Türkiye bağı 0; sicilde soru yok. Dosya, pq/pp yok.",
+   "sources": [
+    "https://www.euronews.com/2026/12/15/tesla-gets-green-light-for-assisted-driving-in-all-27-eu-countries",
+    "https://www.aa.com.tr/en/europe/eu-member-states-approve-teslas-assisted-driving-software/4160175",
+    "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo",
+    "Reuters"
+   ],
+   "yonlendirme": "Dosya (21:00)"
   }
  ],
  "ogle": {
   "tarama": "15.12 04:00 → 12:30 TSİ",
   "not": "Ana akış adayı yok. Katar LNG tankeri Dosya'ya (6. madde); 4 zayıf sinyal. Ses ve İz 07.12'de kapandığı için aday listesine ekleme yapılmadı. Türkiye'de pencere içinde eşik geçen olay bulunmadı."
+ },
+ "aksam": {
+  "tarama": "15.12 08:00 → 20:30 TSİ",
+  "not": "Ana akış adayı (S×K ≥ 1,4) ya da önemi ≥12 olay yok. 4 Dosya maddesi eklendi. 1 soru güncellendi (Rusya–Ukrayna genel ateşkes 13→14). 2031 endeksi değişmedi. Sayfa okumaları bu çalıştırmada izin gerektirdiği için olgular yalnız çok yayıncılı başlıklardan alındı; rakam olarak yalnız ilk gün 500'e 500 (Reuters, AA, Euronews) kullanıldı. Zayıf sinyal: Basra'da yabancı tankere İHA saldırısı (Reuters, AA; ayrıntı yok), Kolombiya'da festivalde patlama (50+ yaralı), Rusya'nın tatil ateşkesini teyidi (12.12'de işlendi)."
  }
 }
