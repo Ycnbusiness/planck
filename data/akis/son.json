@@ -1,11 +1,16 @@
 {
- "guncelleme": "2026-12-15T06:45+00:00",
+ "guncelleme": "2026-12-15T07:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2235,
+ "kume_sayisi": 2237,
  "hatali_akislar": {
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News TR": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 291,
+ "iki_kaynakli": 287,
  "kumeler": [
   {
    "baslik": "Burnham to  unreservedly  condemn invasion of Ukraine in meeting with Putin",
@@ -2461,6 +2466,39 @@
    ]
   },
   {
+   "baslik": "College football | Latest News & Updates",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "AP News",
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-15T00:30+00:00",
+   "son": "2026-12-15T03:45+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Gold: Trending News, Latest Updates, Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1TbjdGc3RNbllGZXR0T2NlV0g5ZDNxS3ROdnpHenZ4bFgtd2hpMmt4UFVUaVFOTG1uT2tNcHAwVG4wa3M5WTZOZg?oc=5",
+     "zaman": "2026-12-15T00:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Gold: Trending News, Latest Updates, Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1TbjdGc3RNbllGZXR0T2NlV0g5ZDNxS3ROdnpHenZ4bFgtd2hpMmt4UFVUaVFOTG1uT2tNcHAwVG4wa3M5WTZOZg?oc=5",
+     "zaman": "2026-12-15T02:15+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "College football | Latest News & Updates",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5",
+     "zaman": "2026-12-15T03:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Stellantis to Idle Nine Plants to Realign North American Inventory",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2533,35 +2571,82 @@
    ]
   },
   {
-   "baslik": "Stanley Black & Decker, Papa John's flag retirement plan blackout after Principal outage",
-   "kaynak_sayisi": 3,
+   "baslik": "Anthropic CEO Dario Amodei Says Risk Of AI Causing Human Extinction Is ‘Much Lower’ Than 10%",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "Reuters"
+    "Forbes",
+    "Newsweek"
    ],
-   "ilk": "2026-12-14T16:15+00:00",
-   "son": "2026-12-15T00:45+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "ilk": "2026-12-14T17:15+00:00",
+   "son": "2026-12-15T07:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "CNBC Top",
-     "baslik": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
-     "link": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html",
-     "zaman": "2026-12-14T16:15+00:00"
+     "kaynak": "Forbes",
+     "baslik": "Anthropic CEO Says Risk Of AI Wiping Out Humanity Is ‘Much Lower’ Than 10%",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNczA0THNOcmloYXFQRFV2eUUzN1hEOEdNWkZNbG4zWnZuWE5ic0tyYzB5X0E0RTBfY1dWVDFWQTBXaEVGRm9OcGNhQ0pxUFVJekJhNFhBR3pjSXFLRUNMcDVlWGh5QWRkQkFJMnpWMkhDNDlWTUExNEZpVjIyem5YNmQ4TmUyWGZ2ZGpfekk5bmVLNnUxeVQyckEyczVBUThIRWJNN1ducDA0R0lCMUlBQXgxYVFod2VrbDZZNlVvZDlUTUk?oc=5",
+     "zaman": "2026-12-14T17:15+00:00"
     },
     {
-     "kaynak": "CNBC",
-     "baslik": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12U0hBYmRIcUlyakc5ZEtiU3VwRFlVd05KTUtvSk9fLUNEYmgwLTF6VEtXdXhVSk5NTkVra09vaU9sbkN0ZW8xRTRqMUEzQlNzaTg5c1FLaW5QelZ4UURqY0doRjN4OVFGRWfSAW9BVV95cUxPUkRHUW9WV2IyVWsybU5iRFJ6V3pfNEtCa0xENTQ4NUsxLTJoY2RfTXFZNWdyLTFHSC1kQVE4a0JWcUpCU0Z5eDYyMzNmMGgtRzRzRmdGdHVUb25uRVl6bVViV2xta0pQUU1naWt6anc?oc=5",
-     "zaman": "2026-12-14T20:15+00:00"
+     "kaynak": "Newsweek",
+     "baslik": "Anthropic CEO Dario Amodei Corrects Chances of AI Wiping Out Humanity",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdnRuTTZvZXZHVFB2VW9KY1BiRnRmV3k1VXl4emtoeVJISmIxblJMVlpzMHIzaVY2VTN6eE5jM29zZzEzMEw5Q0IxRzJYc1FiZmQ0czA0Ri1WTFBsM0RfdlloQTRIeURIcEc0aTk4c1Bqa0gwRV8tMUlNQ3cyR01aVDNNLVdEbXc?oc=5",
+     "zaman": "2026-12-14T23:01+00:00"
+    },
+    {
+     "kaynak": "Forbes",
+     "baslik": "Anthropic CEO Dario Amodei Says Risk Of AI Causing Human Extinction Is ‘Much Lower’ Than 10%",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNczA0THNOcmloYXFQRFV2eUUzN1hEOEdNWkZNbG4zWnZuWE5ic0tyYzB5X0E0RTBfY1dWVDFWQTBXaEVGRm9OcGNhQ0pxUFVJekJhNFhBR3pjSXFLRUNMcDVlWGh5QWRkQkFJMnpWMkhDNDlWTUExNEZpVjIyem5YNmQ4TmUyWGZ2ZGpfekk5bmVLNnUxeVQyckEyczVBUThIRWJNN1ducDA0R0lCMUlBQXgxYVFod2VrbDZZNlVvZDlUTUk?oc=5",
+     "zaman": "2026-12-15T07:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "India and US sign interim trade deal, eye $500 billion target by 2030",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "DW",
+    "Reuters"
+   ],
+   "ilk": "2026-12-15T00:01+00:00",
+   "son": "2026-12-15T06:46+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Trump signs trade deal with India, says it is worth $500 billion",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
+     "zaman": "2026-12-15T00:01+00:00"
     },
     {
      "kaynak": "Reuters",
-     "baslik": "Stanley Black & Decker, Papa John's flag retirement plan blackout after Principal outage",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZlNyVUhaXzh2TkUxbC1yeXFEekdTNWRjSFFnd1p3WWk3SktWbWNYNkpmS2RIUTJzSWlzel8xNnVSem9rN3FSUlpldnR6YVFYc0FoMWRyWUoyS0d6NXJic2tnZWlaM2R2OWZYcjZBVVJYZlZYb0V1SlBsa0RSanFxczNWV19iWFpfUVRPbV9uazdabWMyWGhRb1UzdTVXVkRkQXBUNVhwb2FYV0xwaHd5dS12Y3JxOFpScDlNUHhIdVFOYTFISHI0Z1c0RWVIMWJs?oc=5",
-     "zaman": "2026-12-15T00:45+00:00"
+     "baslik": "Trump signs trade deal with India, tariff details pending",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
+     "zaman": "2026-12-15T03:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Trump signs trade deal with India, targets $500 bln trade by 2030",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
+     "zaman": "2026-12-15T04:31+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "US, India sign trade deal Trump says is worth $500 billion",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqbWN1RldKSHJtMmp4UUhacHNDbndSbENmRlI5VHQzZVdsX3pLMW9VdDNoSjZrSU80V2FfMXF5NFh6cUk3RlJBWW92dl8yVmRMbnE5RjZTQm0xazA2SU9GWUNlOHlDWHM?oc=5",
+     "zaman": "2026-12-15T04:31+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "India and US sign interim trade deal, eye $500 billion target by 2030",
+     "link": "https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-15T06:46+00:00"
     }
    ]
   },
@@ -2806,40 +2891,6 @@
      "baslik": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
      "link": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
      "zaman": "2026-12-15T05:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Kuwait condemns Iranian attack targeting US base",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Middle East Eye",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-14T13:31+00:00",
-   "son": "2026-12-15T05:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Qatar condemns Iranian drone attack on Kuwait as ‘dangerous escalation’",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMVI3Z0N2N28zQ29HVVN5aVRpMkFaenN2blQxMXRYMm96RWoxMFJnOG80RmVidW1RQXVYa3VDVUY0ZWhWejhHNnZobkdOeWVwOFN6ZkNER3NrU3pENkxDMEdaUk9OVDRBQjFUamRTdG56bXNKdG80c1FYLV9UWmZOZE1XZmU3bDNVQ2s2U0FGdmhfc3hlenZFSVdXRWNIemlQajVXWDRULUNiMXg3TEg0cExmdGQwUQ?oc=5",
-     "zaman": "2026-12-14T13:31+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "‘Dangerous escalation’: Kuwait slams Iranian drone attack",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdUxMczFDdmJ2NW10dVR2cXgtSXVxVUVEQ0w1Y2xHYS1ORWxKc1ZrOTJpR3ptNVRIb29PSEFLUnFwbERROFljSHRzNlNXNE5ZRE83U1pRVTl2c1d6TURXQjREdGM3VmZNOUZnTk9Md2YyeEVjYmhKQlV2Z01VaVVWMWFoZ3NXT1A5Qi1aUGhFSjFUWWw0U29zdXVHeUZUb0JDSEE?oc=5",
-     "zaman": "2026-12-15T00:45+00:00"
-    },
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Kuwait condemns Iranian attack targeting US base",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWHlrU2thMHpzcFZmTHhTZFY2YUZFX0F5cmpBM1lVYzBiaDJsRy10SnplSmpyd2pnSTdmdVBKMGE2NWVfYUhKVTdYdS1keEZfSUxOUjZDbFZzQ3JxaXBFNEZkNzdIM1FJTGhST21uQ0FyZDMxREV0a1pGR1N5UjFEbU1NMlNHeldTRndRUHJQN2lIQ2NiM003NS1UZ25xTjEweWhZbzE3aGg?oc=5",
-     "zaman": "2026-12-15T05:15+00:00"
     }
    ]
   },
@@ -3361,47 +3412,6 @@
    ]
   },
   {
-   "baslik": "Gold: Trending News, Latest Updates, Analysis",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-14T16:15+00:00",
-   "son": "2026-12-15T02:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna",
-    "kripto"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "War in Ukraine: Trending News, Latest Updates, Analysis",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wMmdmWUgtRFZ4SjNRLXNHQ2tWTkxKcV93M1AwU1JGc0c1TzZyYl9xeXdFRTAyM2lRTlU2ZHVWeU9Rb3M3UDVnTWZBX1VHT1IyRHJZMkhuWDJpeGs?oc=5",
-     "zaman": "2026-12-14T16:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Crypto: Trending News, Latest Updates, Analysis",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jbkdhekkxVTZaak5pRjJaUzZSWkg3eEtxXy1zRDBJdHVnOGtrSUpzWFd2ZmgwWWN6NzAyNXdOU2FRX2Fkb3BwWl9sYw?oc=5",
-     "zaman": "2026-12-14T16:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Gold: Trending News, Latest Updates, Analysis",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1TbjdGc3RNbllGZXR0T2NlV0g5ZDNxS3ROdnpHenZ4bFgtd2hpMmt4UFVUaVFOTG1uT2tNcHAwVG4wa3M5WTZOZg?oc=5",
-     "zaman": "2026-12-15T00:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Gold: Trending News, Latest Updates, Analysis",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1TbjdGc3RNbllGZXR0T2NlV0g5ZDNxS3ROdnpHenZ4bFgtd2hpMmt4UFVUaVFOTG1uT2tNcHAwVG4wa3M5WTZOZg?oc=5",
-     "zaman": "2026-12-15T02:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Burnham Urges Trump, Xi to Embrace ‘AI for Good’ Approach",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3668,184 +3678,34 @@
    ]
   },
   {
-   "baslik": "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-14T14:45+00:00",
-   "son": "2026-12-15T00:45+00:00",
-   "hikaye": [
-    "abd-iran-savasi",
-    "petrol-akaryakit"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Oil Trades Near August Low as Glut Concerns Outweigh Hormuz",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnh6N3F4TjlqVzFaWHJvc3drM2V2cGtKeHM2VHBXZzZKYlZoeDJQdHJaNXlMU3daUE0zOTd2VFI0TUZnV0NmYzkwRnh4Z3NaR0NqZ3Q3LWNBbGthRExxRHpDVHU2OGJVdWlKeFpYWUxGUDlGLWNGeFF2ZHo3RXNfZUZ6V1R3Yy1CWGV5SnlZNDN4QndnYWQ4R25mbmlnUQ?oc=5",
-     "zaman": "2026-12-14T14:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Oil Trades Near August Low as Glut Concerns Outweigh Hormuz",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnh6N3F4TjlqVzFaWHJvc3drM2V2cGtKeHM2VHBXZzZKYlZoeDJQdHJaNXlMU3daUE0zOTd2VFI0TUZnV0NmYzkwRnh4Z3NaR0NqZ3Q3LWNBbGthRExxRHpDVHU2OGJVdWlKeFpYWUxGUDlGLWNGeFF2ZHo3RXNfZUZ6V1R3Yy1CWGV5SnlZNDN4QndnYWQ4R25mbmlnUQ?oc=5",
-     "zaman": "2026-12-14T22:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWdFX0JoNW8wbk1FcC05NW42UmlHM1BzYUZNSHJBX1RGQ3ZQS3RaNF8zOEJxRDJlZXVtZmF2dGthU1lhdF9rcEJhSzV1TVJEd1ZOUnMwVjU2WkdZOTgtWXVwbG03MHJfSk5QRm5HVVdlM1ZuTjAyMVBFVEpKaTZQMVFmeFFnUnRxRGViZHpJemdNVjYzN0h0SXctOVNJZw?oc=5",
-     "zaman": "2026-12-14T23:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWdFX0JoNW8wbk1FcC05NW42UmlHM1BzYUZNSHJBX1RGQ3ZQS3RaNF8zOEJxRDJlZXVtZmF2dGthU1lhdF9rcEJhSzV1TVJEd1ZOUnMwVjU2WkdZOTgtWXVwbG03MHJfSk5QRm5HVVdlM1ZuTjAyMVBFVEpKaTZQMVFmeFFnUnRxRGViZHpJemdNVjYzN0h0SXctOVNJZw?oc=5",
-     "zaman": "2026-12-15T00:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
-   "kaynak_sayisi": 2,
+   "baslik": "Stanley Black & Decker, Papa John's flag retirement plan blackout after Principal outage",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
     "CNBC",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-14T17:45+00:00",
-   "son": "2026-12-15T00:45+00:00",
-   "hikaye": [
-    "abd-iran-savasi",
-    "petrol-akaryakit"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC World",
-     "baslik": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
-     "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-     "zaman": "2026-12-14T17:45+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTZzeWwzMVZYZk1YUFVrOHFnek02Vnh4cFc5SkxBaWVNZGJKMFhIRndlUDlXSkJQZ1pPSl9FV2hCb3c5OUkxOVh2SlBMcVZLUlBiSDdGOUwyRW9VLVhQRG1CUjhESkgtYTlodEZtN2c3Q1RYeThsWDZZal9yV3h0QjUwUkdXUdIBiwFBVV95cUxPbElqR2hzMlpKMTFtekNPb3FvMmN1NkJyQ1dES1BfclRub0pOZjMtUjhGUnUxWXU3YnVub2ppcmotOG9rUFRfcVB0RUpsSHpWLVB4UE52bm1xSXJaeXZfV1gzVTljVGc0QUJXRlVVRk9Db24wcENpMnh6MnhYdy1xVTZZOWhXNjRQNTN3?oc=5",
-     "zaman": "2026-12-15T00:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "North Korea to revise nuclear posture over threats from South Korea and Japan",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Reuters",
-    "© KCNA via Reuters"
-   ],
-   "ilk": "2026-12-14T22:31+00:00",
-   "son": "2026-12-15T00:45+00:00",
-   "hikaye": [
-    "kore-yarimadasi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "North Korea to revise nuclear buildup plans, names Japan as target",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2U4aGhUSVlhMGt0YV9uVmhCRGp0TTRqaEhsZThqUEJYUXloSnhMZGREU0ZOTlkybmVkOG1WV2VTVnBfWkI4VUt5d0d3bFJkd1dwWVF2NTJlejNROUM0YnI3QTdNWTBUQzZzcndjcllVOUtpOWNiNnF0NDVfQWFtbjRuUDAwU3BpbFdMTS0wRkN0cFZqRTV1T1VFcC1ScnBJV01RYnlBWHZYNTVhTi1RaFZoNEJtUExKbTk5WjZNUQ?oc=5",
-     "zaman": "2026-12-14T22:31+00:00"
-    },
-    {
-     "kaynak": "© KCNA via Reuters",
-     "baslik": "North Korea to revise nuclear posture over threats from South Korea and Japan",
-     "link": "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan",
-     "zaman": "2026-12-15T00:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Rusya, Ukrayna ve İsrail'in kirli Türk savaşçı oyunu... 300 bin lira maaşla Türkleri ölüme çağırıyorlar",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Hürriyet",
-    "Sözcü Gazetesi"
-   ],
-   "ilk": "2026-12-14T23:01+00:00",
-   "son": "2026-12-15T00:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna",
-    "turkiye-ekonomi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Sözcü Gazetesi",
-     "baslik": "300 bin lira maaşla Türkleri ölüme çağırıyorlar! Rusya, Ukrayna ve İsrail'in gizli hattı deşifre oldu",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdlIxWWh2M0xqU0FjdTYzRzFJcERXVUlHYmxOMlBZaWd6elRuQndKWFZnbDM1YVZHZ2VJa0tPWWJDNktUSkg1cURtMTVsMzRBb3VFUS1qeE00YXFRdl9DeEF4cGYxSzFPMmFvSkp2OVFTYm9qRTJMLWtLaXdpUlY1TG9YM20wSmFpU2tqWg?oc=5",
-     "zaman": "2026-12-14T23:01+00:00"
-    },
-    {
-     "kaynak": "Hürriyet",
-     "baslik": "Rusya, Ukrayna ve İsrail'in kirli Türk savaşçı oyunu... 300 bin lira maaşla Türkleri ölüme çağırıyorlar",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS0NHblhuSnY5Q2plVWxpX0Z1WVJ4QmNZOUo3Y3NTQjl4bVIyd0pkRjQ1dmRHaUtsb0NYcFJBemtybHpiWjRoMXFpWl91ejBaYWswbklBRDNWMmkyTUxBUjBDUk4zb0JQOUNscnBtZDNnU3Vsdm15QUdkbi1NbmNqWW9wZl9KUWczNFU3WmtnMVl0WTgwcnFURXl3bGpIdTZBTXVlYXBCOEhfbTVKQ05SbUswUy1Kekc3aGhyMEo0NVRBNE4tbURZWUVqc3FSU2RCdmozcEVDYzZaQQ?oc=5",
-     "zaman": "2026-12-15T00:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Will the Nvidia scandal help rival chip makers?",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC Business",
-    "BBC World"
-   ],
-   "ilk": "2026-12-15T00:15+00:00",
-   "son": "2026-12-15T00:45+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "BBC Business",
-     "baslik": "Will the Nvidia scandal help rival chip makers?",
-     "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-15T00:15+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Will the Nvidia scandal help rival chip makers?",
-     "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-15T00:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
     "CNBC Top",
-    "CNBC World"
+    "Reuters"
    ],
-   "ilk": "2026-12-15T00:45+00:00",
+   "ilk": "2026-12-14T16:15+00:00",
    "son": "2026-12-15T00:45+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
+   "hikaye": [],
+   "puan": 6,
    "linkler": [
     {
      "kaynak": "CNBC Top",
-     "baslik": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
-     "link": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
-     "zaman": "2026-12-15T00:45+00:00"
+     "baslik": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
+     "link": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html",
+     "zaman": "2026-12-14T16:15+00:00"
     },
     {
-     "kaynak": "CNBC World",
-     "baslik": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
-     "link": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
+     "kaynak": "CNBC",
+     "baslik": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12U0hBYmRIcUlyakc5ZEtiU3VwRFlVd05KTUtvSk9fLUNEYmgwLTF6VEtXdXhVSk5NTkVra09vaU9sbkN0ZW8xRTRqMUEzQlNzaTg5c1FLaW5QelZ4UURqY0doRjN4OVFGRWfSAW9BVV95cUxPUkRHUW9WV2IyVWsybU5iRFJ6V3pfNEtCa0xENTQ4NUsxLTJoY2RfTXFZNWdyLTFHSC1kQVE4a0JWcUpCU0Z5eDYyMzNmMGgtRzRzRmdGdHVUb25uRVl6bVViV2xta0pQUU1naWt6anc?oc=5",
+     "zaman": "2026-12-14T20:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Stanley Black & Decker, Papa John's flag retirement plan blackout after Principal outage",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZlNyVUhaXzh2TkUxbC1yeXFEekdTNWRjSFFnd1p3WWk3SktWbWNYNkpmS2RIUTJzSWlzel8xNnVSem9rN3FSUlpldnR6YVFYc0FoMWRyWUoyS0d6NXJic2tnZWlaM2R2OWZYcjZBVVJYZlZYb0V1SlBsa0RSanFxczNWV19iWFpfUVRPbV9uazdabWMyWGhRb1UzdTVXVkRkQXBUNVhwb2FYV0xwaHd5dS12Y3JxOFpScDlNUHhIdVFOYTFISHI0Z1c0RWVIMWJs?oc=5",
      "zaman": "2026-12-15T00:45+00:00"
     }
    ]
@@ -4292,6 +4152,189 @@
    ]
   },
   {
+   "baslik": "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-14T14:45+00:00",
+   "son": "2026-12-15T00:45+00:00",
+   "hikaye": [
+    "abd-iran-savasi",
+    "petrol-akaryakit"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Oil Trades Near August Low as Glut Concerns Outweigh Hormuz",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnh6N3F4TjlqVzFaWHJvc3drM2V2cGtKeHM2VHBXZzZKYlZoeDJQdHJaNXlMU3daUE0zOTd2VFI0TUZnV0NmYzkwRnh4Z3NaR0NqZ3Q3LWNBbGthRExxRHpDVHU2OGJVdWlKeFpYWUxGUDlGLWNGeFF2ZHo3RXNfZUZ6V1R3Yy1CWGV5SnlZNDN4QndnYWQ4R25mbmlnUQ?oc=5",
+     "zaman": "2026-12-14T14:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Oil Trades Near August Low as Glut Concerns Outweigh Hormuz",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnh6N3F4TjlqVzFaWHJvc3drM2V2cGtKeHM2VHBXZzZKYlZoeDJQdHJaNXlMU3daUE0zOTd2VFI0TUZnV0NmYzkwRnh4Z3NaR0NqZ3Q3LWNBbGthRExxRHpDVHU2OGJVdWlKeFpYWUxGUDlGLWNGeFF2ZHo3RXNfZUZ6V1R3Yy1CWGV5SnlZNDN4QndnYWQ4R25mbmlnUQ?oc=5",
+     "zaman": "2026-12-14T22:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWdFX0JoNW8wbk1FcC05NW42UmlHM1BzYUZNSHJBX1RGQ3ZQS3RaNF8zOEJxRDJlZXVtZmF2dGthU1lhdF9rcEJhSzV1TVJEd1ZOUnMwVjU2WkdZOTgtWXVwbG03MHJfSk5QRm5HVVdlM1ZuTjAyMVBFVEpKaTZQMVFmeFFnUnRxRGViZHpJemdNVjYzN0h0SXctOVNJZw?oc=5",
+     "zaman": "2026-12-14T23:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWdFX0JoNW8wbk1FcC05NW42UmlHM1BzYUZNSHJBX1RGQ3ZQS3RaNF8zOEJxRDJlZXVtZmF2dGthU1lhdF9rcEJhSzV1TVJEd1ZOUnMwVjU2WkdZOTgtWXVwbG03MHJfSk5QRm5HVVdlM1ZuTjAyMVBFVEpKaTZQMVFmeFFnUnRxRGViZHpJemdNVjYzN0h0SXctOVNJZw?oc=5",
+     "zaman": "2026-12-15T00:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-14T17:45+00:00",
+   "son": "2026-12-15T00:45+00:00",
+   "hikaye": [
+    "abd-iran-savasi",
+    "petrol-akaryakit"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC World",
+     "baslik": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+     "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+     "zaman": "2026-12-14T17:45+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTZzeWwzMVZYZk1YUFVrOHFnek02Vnh4cFc5SkxBaWVNZGJKMFhIRndlUDlXSkJQZ1pPSl9FV2hCb3c5OUkxOVh2SlBMcVZLUlBiSDdGOUwyRW9VLVhQRG1CUjhESkgtYTlodEZtN2c3Q1RYeThsWDZZal9yV3h0QjUwUkdXUdIBiwFBVV95cUxPbElqR2hzMlpKMTFtekNPb3FvMmN1NkJyQ1dES1BfclRub0pOZjMtUjhGUnUxWXU3YnVub2ppcmotOG9rUFRfcVB0RUpsSHpWLVB4UE52bm1xSXJaeXZfV1gzVTljVGc0QUJXRlVVRk9Db24wcENpMnh6MnhYdy1xVTZZOWhXNjRQNTN3?oc=5",
+     "zaman": "2026-12-15T00:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "North Korea to revise nuclear posture over threats from South Korea and Japan",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Reuters",
+    "© KCNA via Reuters"
+   ],
+   "ilk": "2026-12-14T22:31+00:00",
+   "son": "2026-12-15T00:45+00:00",
+   "hikaye": [
+    "kore-yarimadasi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "North Korea to revise nuclear buildup plans, names Japan as target",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2U4aGhUSVlhMGt0YV9uVmhCRGp0TTRqaEhsZThqUEJYUXloSnhMZGREU0ZOTlkybmVkOG1WV2VTVnBfWkI4VUt5d0d3bFJkd1dwWVF2NTJlejNROUM0YnI3QTdNWTBUQzZzcndjcllVOUtpOWNiNnF0NDVfQWFtbjRuUDAwU3BpbFdMTS0wRkN0cFZqRTV1T1VFcC1ScnBJV01RYnlBWHZYNTVhTi1RaFZoNEJtUExKbTk5WjZNUQ?oc=5",
+     "zaman": "2026-12-14T22:31+00:00"
+    },
+    {
+     "kaynak": "© KCNA via Reuters",
+     "baslik": "North Korea to revise nuclear posture over threats from South Korea and Japan",
+     "link": "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan",
+     "zaman": "2026-12-15T00:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Rusya, Ukrayna ve İsrail'in kirli Türk savaşçı oyunu... 300 bin lira maaşla Türkleri ölüme çağırıyorlar",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Hürriyet",
+    "Sözcü Gazetesi"
+   ],
+   "ilk": "2026-12-14T23:01+00:00",
+   "son": "2026-12-15T00:45+00:00",
+   "hikaye": [
+    "rusya-ukrayna",
+    "turkiye-ekonomi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Sözcü Gazetesi",
+     "baslik": "300 bin lira maaşla Türkleri ölüme çağırıyorlar! Rusya, Ukrayna ve İsrail'in gizli hattı deşifre oldu",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdlIxWWh2M0xqU0FjdTYzRzFJcERXVUlHYmxOMlBZaWd6elRuQndKWFZnbDM1YVZHZ2VJa0tPWWJDNktUSkg1cURtMTVsMzRBb3VFUS1qeE00YXFRdl9DeEF4cGYxSzFPMmFvSkp2OVFTYm9qRTJMLWtLaXdpUlY1TG9YM20wSmFpU2tqWg?oc=5",
+     "zaman": "2026-12-14T23:01+00:00"
+    },
+    {
+     "kaynak": "Hürriyet",
+     "baslik": "Rusya, Ukrayna ve İsrail'in kirli Türk savaşçı oyunu... 300 bin lira maaşla Türkleri ölüme çağırıyorlar",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS0NHblhuSnY5Q2plVWxpX0Z1WVJ4QmNZOUo3Y3NTQjl4bVIyd0pkRjQ1dmRHaUtsb0NYcFJBemtybHpiWjRoMXFpWl91ejBaYWswbklBRDNWMmkyTUxBUjBDUk4zb0JQOUNscnBtZDNnU3Vsdm15QUdkbi1NbmNqWW9wZl9KUWczNFU3WmtnMVl0WTgwcnFURXl3bGpIdTZBTXVlYXBCOEhfbTVKQ05SbUswUy1Kekc3aGhyMEo0NVRBNE4tbURZWUVqc3FSU2RCdmozcEVDYzZaQQ?oc=5",
+     "zaman": "2026-12-15T00:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Will the Nvidia scandal help rival chip makers?",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC Business",
+    "BBC World"
+   ],
+   "ilk": "2026-12-15T00:15+00:00",
+   "son": "2026-12-15T00:45+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "BBC Business",
+     "baslik": "Will the Nvidia scandal help rival chip makers?",
+     "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-15T00:15+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Will the Nvidia scandal help rival chip makers?",
+     "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-15T00:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-15T00:45+00:00",
+   "son": "2026-12-15T00:45+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+     "link": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
+     "zaman": "2026-12-15T00:45+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+     "link": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
+     "zaman": "2026-12-15T00:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Hackers targeted over 80 federal, state, local government agencies through Microsoft flaw",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4384,34 +4427,6 @@
      "baslik": "Burnham Courts Xi, AI Bosses in Delicate Bid for Safety Accord",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV2FVRVU0QktrMmxDazFfdkF0cUktT0llWkVDTHZfOTlIb1JyaGVvaloyNnlFaHJQNER4blpVU2N1M2pNeU9JaHVvdGVjQ3h5bGZ4RG9UTmZjZ0R6R2RObTJ0NTFDZnBLS2NFVmFTQ0NJZ3ZjUkNwRW5KakRVWnlLS3MtQUFYLWRSN2VXTjNkOVk3M1c3bjdTWVE5Y1JveG1QTGpJemt0ZnFuc290QS1hYkpB?oc=5",
      "zaman": "2026-12-14T23:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Anthropic CEO Dario Amodei Corrects Chances of AI Wiping Out Humanity",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Forbes",
-    "Newsweek"
-   ],
-   "ilk": "2026-12-14T17:15+00:00",
-   "son": "2026-12-14T23:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Forbes",
-     "baslik": "Anthropic CEO Says Risk Of AI Wiping Out Humanity Is ‘Much Lower’ Than 10%",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNczA0THNOcmloYXFQRFV2eUUzN1hEOEdNWkZNbG4zWnZuWE5ic0tyYzB5X0E0RTBfY1dWVDFWQTBXaEVGRm9OcGNhQ0pxUFVJekJhNFhBR3pjSXFLRUNMcDVlWGh5QWRkQkFJMnpWMkhDNDlWTUExNEZpVjIyem5YNmQ4TmUyWGZ2ZGpfekk5bmVLNnUxeVQyckEyczVBUThIRWJNN1ducDA0R0lCMUlBQXgxYVFod2VrbDZZNlVvZDlUTUk?oc=5",
-     "zaman": "2026-12-14T17:15+00:00"
-    },
-    {
-     "kaynak": "Newsweek",
-     "baslik": "Anthropic CEO Dario Amodei Corrects Chances of AI Wiping Out Humanity",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdnRuTTZvZXZHVFB2VW9KY1BiRnRmV3k1VXl4emtoeVJISmIxblJMVlpzMHIzaVY2VTN6eE5jM29zZzEzMEw5Q0IxRzJYc1FiZmQ0czA0Ri1WTFBsM0RfdlloQTRIeURIcEc0aTk4c1Bqa0gwRV8tMUlNQ3cyR01aVDNNLVdEbXc?oc=5",
-     "zaman": "2026-12-14T23:01+00:00"
     }
    ]
   },
@@ -5686,34 +5701,6 @@
    ]
   },
   {
-   "baslik": "Canada’s inflation slows to 2.4% in November as gasoline prices tumble",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Bloomberg"
-   ],
-   "ilk": "2026-12-14T13:45+00:00",
-   "son": "2026-12-14T14:31+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Canada Inflation Decelerates to 2.4% as Gasoline Prices Fall",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObVdFYldOREptTy1iRkdDaHlleHZoNW9hbWd5YkFDX0VTNmlPSE1NY1VKXzZfQ282MjBURXhOZkRkWGdKdGVWQlR6cEIyeHlTWUFBSUtGZzI4QjQ1SlVtLVRkeDV6UnZjZVRkRE10RlNvUWdOTHk0Ym8tRW5uamM4ZW9iR2JWd3dsOWtQVWpTNk9idWFUbWcxMlJ5WVFBb2lRYXNxdHNvaHBHLWFiNGlr?oc=5",
-     "zaman": "2026-12-14T13:45+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Canada’s inflation slows to 2.4% in November as gasoline prices tumble",
-     "link": "https://www.aa.com.tr/en/economy/canada-s-inflation-slows-to-24-in-november-as-gasoline-prices-tumble/4158503",
-     "zaman": "2026-12-14T14:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Macron's government survives 4 more no-confidence votes over budget",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5738,6 +5725,32 @@
      "baslik": "Macron's government survives 4 more no-confidence votes over budget",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORkVDeDJuaVlnUVdVRHRiWHJFWXVlX0pnNmlKQUVtSGRab3dvOGpfX3V0ODNMdWtFZ3FzUWFyV0FrMzVCa0NqTlpKU3VMM0RCcmJFSzNwb0psRG9ZNGpPekpWMEFsSnI1YWFhalpZVEhVS0JaUnlKaHJ3amo5MXFKWlBPb2ZDZURQeEJiMXVVcmpnMHJ3c1RxNGxB?oc=5",
      "zaman": "2026-12-14T14:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Watch Trump Elevates Xi at G20 Summit",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC World",
+    "Bloomberg"
+   ],
+   "ilk": "2026-12-15T00:45+00:00",
+   "son": "2026-12-15T07:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "Diplomacy and Trump branding collide at G20 summit",
+     "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-15T00:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch Trump Elevates Xi at G20 Summit",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQm1aMHk0NUl3NlYwTkxjMWdHMG9PbFVnSzNPWTc4UG9pMjlwZ1FoYXl2S000ei1XSzZHSXhUZ2xfVm1SM2lOaFhicTMwWURUVE0xbFFNaGF1NmxPTFRnMUlMZmJ5QzQ5TzdiMlprZWw1MlhqbW5ORUVGVlVKTGh4YTdWWHd5T3FITm1Lbml2bw?oc=5",
+     "zaman": "2026-12-15T07:01+00:00"
     }
    ]
   },
