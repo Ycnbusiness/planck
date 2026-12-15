@@ -162,6 +162,147 @@
     "https://euronews.com/business/2026/07/31/british-oil-giant-bp-launches-sale-of-north-sea-business"
    ],
    "yonlendirme": "Dosya"
+  },
+  {
+   "id": "katar-lng-al-kharsaah",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {
+    "on-enerji-hurmuz-gecis": [
+     18,
+     15
+    ]
+   },
+   "lr": "0,8",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0.22,
+   "K": 2,
+   "onem": 0.45,
+   "turkiye_bagi": 1,
+   "event": "Nakilat, ortak sahibi olduğu LNG tankeri Al Kharsaah'ın 14 Aralık'ta Hürmüz'den geçerken kimliği belirsiz bir cisimle vurulduğunu 15 Aralık sabahı açıkladı; hasar var, yaralı yok, sorumlu gösterilmedi. Nakilat gemisine altı haftada üçüncü saldırı.",
+   "rationale": "Saldırı temposunun sürdüğünü doğrulayan zayıf kanıt (LR 0,8; önceki tanker saldırılarıyla aynı ölçü). Kpler'e göre Ras Laffan yüklemeleri artıyor; ters yön Neden Önemli'de. Önem 0,45 → Günün Dosyası 6. madde. Üç kapı evet. Editör: DÜZELT → YAYINLA.",
+   "sources": [
+    "https://www.aa.com.tr/en/middle-east/qatar-linked-lng-carrier-hit-by-unidentified-object-in-strait-of-hormuz/4159290",
+    "https://english.alarabiya.net/News/middle-east/2026/12/15/qatari-lng-tanker-damaged-after-being-struck-by-unidentified-object-in-hormuz",
+    "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz",
+    "https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/"
+   ],
+   "hikaye": "abd-iran-savasi",
+   "yonlendirme": "Dosya (21:00)",
+   "editor": "YAYINLA (2. tur)"
+  },
+  {
+   "id": "husi-riyad-fuze",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "Suudi liderliğindeki koalisyon, Riyad'a yönelen bir Husi balistik füzesini düşürdüğünü açıkladı; şehirde patlama sesi duyuldu.",
+   "rationale": "Süren saldırı dizisinin devamı, havalimanı aksaması yok; pk-2026-12-06-suudi-havalimani ve pb-2026-12-06-thy-suudi için LR < 1,2. Zayıf Sinyal.",
+   "sources": [
+    "Reuters: Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile",
+    "https://www.hindustantimes.com/world-news/saudiled-coalition-down-houthi-ballistic-missile-aimed-at-riyadh-as-attacks-on-capital-mount-101797303109688.html"
+   ],
+   "yonlendirme": "Zayıf Sinyal"
+  },
+  {
+   "id": "ingiltere-rusya-siber-atif",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "siber",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "İngiltere, Haziran'daki enerji sektörü siber saldırısının arkasında 'neredeyse kesin' Rusya olduğunu açıkladı.",
+   "rationale": "Geriye dönük atıf; İngiltere'nin devlet atıfları rutinleşti (9.12 İran atfı). Haber kapısı 3. Zayıf Sinyal.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+    "Reuters: UK 'almost certain' Russia behind energy cyberattack in June, Burnham says"
+   ],
+   "hikaye": "siber-saldirilar",
+   "yonlendirme": "Zayıf Sinyal"
+  },
+  {
+   "id": "kolombiya-kuba-nikaragua",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "-",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Kolombiya Küba ve Nikaragua ile diplomatik ilişkilerini kesti, diplomatlara ülkeyi terk etmelerini söyledi.",
+   "rationale": "Bölgesel diplomatik kırılma; haber kapısı 3. Zayıf Sinyal.",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave",
+    "https://www.aa.com.tr/en/americas/colombia-formally-cuts-diplomatic-ties-with-cuba-nicaragua/4159250"
+   ],
+   "yonlendirme": "Zayıf Sinyal"
+  },
+  {
+   "id": "endonezya-s400-yalanlama",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji/catisma",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "event": "Endonezya, şu an Türkiye'den S-400 alma kararı ya da planı olmadığını açıkladı (13.12 basın iddialarına yanıt; açıklama 14.12).",
+   "rationale": "Olası alıcılardan birini eliyor ama Türkiye'nin resmî devir kararı sorusunu (pk-2026-12-02-s400-resmi-devir, %35) anlamlı oynatmaz: LR < 1,2. Akşam turu Dosya S-400 maddesine bağlam cümlesi olarak ekleyebilir. Zayıf Sinyal.",
+   "sources": [
+    "https://tr.euronews.com/2026/12/14/endonezya-turkiyeden-s-400-alma-kararimiz-veya-planimiz-yok",
+    "https://www.bbc.com/turkce/articles/c60qjx9kvnj1o"
+   ],
+   "hikaye": "turkiye-abd-savunma",
+   "yonlendirme": "Zayıf Sinyal"
   }
- ]
+ ],
+ "ogle": {
+  "tarama": "15.12 04:00 → 12:30 TSİ",
+  "not": "Ana akış adayı yok. Katar LNG tankeri Dosya'ya (6. madde); 4 zayıf sinyal. Ses ve İz 07.12'de kapandığı için aday listesine ekleme yapılmadı. Türkiye'de pencere içinde eşik geçen olay bulunmadı."
+ }
 }
