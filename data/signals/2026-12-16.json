@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-16",
+ "scan_window": "15.12 06:40 → 16.12 07:00 TSİ",
+ "yontem": "Yöntem v2.2",
+ "hakem": {
+  "vadesi_gelen": [],
+  "kapanan": [],
+  "not": "sicil.py vadesi boş döndü."
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 1,
+  "yesil": 7,
+  "not": "2031 endeksi değişmedi. 2 soru güncellendi (motorin-90 58→41, Fed Ocak artırımı 28→33). Ana akış: akaryakıt ÖTV kararı (S×K 2,08). Esir takası, Avustralya altın, Tesla AB dün Dosya'da işlendi, tekrar edilmedi. Zayıf sinyal (tek yayıncı): Putin'in Donbas'ı Haziran'a kadar alma hedefi (Bloomberg), ABD–Çin tarife ateşkesinin uzatılması beklentisi (Bloomberg). KISIT: bu çalıştırmada sayfa okuma (WebFetch) izin beklediği için engellendi; olgular yalnız akış kümesi başlıkları ve arama sonuç başlıklarıyla, iki ayrı yayıncı şartıyla doğrulandı. Rakam içeren yeni iddia kullanılmadı."
+ },
+ "events": [
+  {
+   "id": "akaryakit-otv-esel",
+   "class": "SARI",
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-11-11-motorin-90": [
+     58,
+     41
+    ]
+   },
+   "lr": "0,5",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.69,
+   "K": 3,
+   "onem": 2.07,
+   "turkiye_bagi": 2,
+   "event": "16 Aralık Resmî Gazete: benzin ve motorinde ÖTV tutarları yeniden belirlendi; vergi, petroldeki düşüşün getirmesi beklenen indirim kadar artırıldı, pompa fiyatı değişmedi. Brent dört ayın dibine yakın.",
+   "rationale": "Pompayı aşağı çekebilecek ana yol vergiye aktarıldı; Ocak ÖTV güncellemesi ve kur yukarı yönlü. LR 0,5 (orta-güçlü, bedelli: yürürlükte vergi) → 58→41; Motor 56, Claude −15. K=3 (Türkiye'deki her sürücü, 90 gün). Not: bugünkü kararın 1 Ocak ÖTV takvimini değiştirip değiştirmediği doğrulanamadı (sayfa okuma bu çalıştırmada engelliydi).",
+   "sources": [
+    "https://www.ekoturk.com/ekonomi-verileri/akaryakitta-beklenen-indirim-kadar-otv-artisi-yapildi",
+    "https://www.takvim.com.tr/ekonomi/2026/12/15/benzin-ve-motorinde-16-aralik-2026-otv-duzenlemesi",
+    "https://www.cumhuriyet.com.tr/ekonomi/resmi-gazete-de-yayimlandi-akaryakitta-otv-artirildi-2565309",
+    "https://www.enerjiekonomisi.com/16-aralik-2026-resmi-gazete-motorin-ve-benzinin-yeni-otv/45583",
+    "Bloomberg HT, Uzmanpara: Resmi Gazete'de yayımlandı: Akaryakıtta ÖTV tutarları yeniden belirlendi (akış kümesi)",
+    "Bloomberg: Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient"
+   ],
+   "yonlendirme": "Reel 11:00 + carousel 12:00 + Dosya 1. madde",
+   "hikaye": "petrol-akaryakit",
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması): Ocak ÖTV adımı kesin dilden çıkarıldı, enflasyon satırı düzeltildi, bağlı soru q-tr-tufe-30 ile eşlendi, 2. sayfa altbilgisi 'bizim okumamız', 3. dal dışlayıcı yapıldı, 'eşel mobile benzeyen', Bloomberg kaynağı eklendi."
+  },
+  {
+   "id": "fed-williams-artirim",
+   "class": "YEŞİL",
+   "risk": "yz-issizlik",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-05-fed-ocak-artirim": [
+     28,
+     33
+    ]
+   },
+   "lr": "1,25",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.22,
+   "K": 3,
+   "onem": 0.66,
+   "turkiye_bagi": 1,
+   "event": "NY Fed Başkanı Williams yapay zekâ kaynaklı fiyat baskısını gerekçe göstererek yeni faiz artırımlarına işaret etti; piyasada artırım beklentisi güçlendi.",
+   "rationale": "Bedelsiz söz ama FOMC'nin kalıcı oy sahibi; LR 1,25 → 28→33. S×K 0,67 → Dosya.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+    "https://qz.com/ny-fed-williams-rate-hikes-ai-inflation-121526",
+    "Bloomberg: Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap"
+   ],
+   "yonlendirme": "Dosya",
+   "hikaye": "abd-ekonomi-fed"
+  },
+  {
+   "id": "nvidia-19-ay-dip",
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "sorular": {},
+   "lr": "",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 0,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "Nvidia hissesi 15 Aralık'ta 19 ayın en düşük kapanışını yaptı, Huang'ın dönüşüyle gelen kazancı sildi. ABD Başkanı Xi ile Huang hakkındaki iddiaları konuştuğunu söyledi.",
+   "rationale": "Çin'e çip sevkiyatının durduğuna dair haberler 18 Kasım'daki doğrulanmış duruşu tekrar ediyor; pk-2026-11-21-nvidia-cin-cip değişmedi. Kişisel yaşam iddiaları içerikte kullanılmaz.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+    "https://aa.com.tr/en/americas/nvidia-shares-extend-losses-after-erasing-gains-from-huang-s-return-as-ceo/4160086",
+    "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+    "Reuters: Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang (akış kümesi)"
+   ],
+   "yonlendirme": "Dosya",
+   "hikaye": "nvidia-huang"
+  },
+  {
+   "id": "woolworths-siber",
+   "class": "YEŞİL",
+   "risk": "siber",
+   "delta": 0,
+   "sorular": {},
+   "lr": "",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Avustralya'nın en büyük market zincirlerinden Woolworths'te siber saldırı rafları boşalttı ve çevrimiçi satışı durdurdu.",
+   "rationale": "Faili açıklanmadı; siber risk eğilimini doğruluyor, sayı oynamadı.",
+   "sources": [
+    "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+    "AP, NBC News (akış kümesi)"
+   ],
+   "yonlendirme": "Dosya"
+  },
+  {
+   "id": "ingiltere-rusya-enerji-siber",
+   "class": "YEŞİL",
+   "risk": "siber",
+   "delta": 0,
+   "sorular": {},
+   "lr": "",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "İngiltere bir enerji altyapısına yönelik siber saldırının arkasında 'neredeyse kesin' Rusya olduğunu açıkladı.",
+   "rationale": "Devlet atfı; eğilimi doğruluyor.",
+   "sources": [
+    "AP: UK says Russia ‘almost certainly’ behind energy cyberattack",
+    "CNBC (akış kümesi)"
+   ],
+   "yonlendirme": "Dosya"
+  },
+  {
+   "id": "kuzey-kore-nukleer-dokrin",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-01-trump-kim-gorusme": [
+     18,
+     18
+    ]
+   },
+   "lr": "1",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Kuzey Kore, Güney Kore ve Japonya'dan gelen tehditleri gerekçe göstererek nükleer duruşunu gözden geçireceğini açıkladı.",
+   "rationale": "Söylem düzeyinde; sicil oynamadı.",
+   "sources": [
+    "https://www.euronews.com/2026/12/15/north-korea-says-us-south-korea-japan-threats-prompt-nuclear-policy-shift",
+    "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan"
+   ],
+   "yonlendirme": "Dosya",
+   "hikaye": "kore-yarimadasi"
+  },
+  {
+   "id": "stellantis-uretim-durdurma",
+   "class": "YEŞİL",
+   "risk": "yz-issizlik",
+   "delta": 0,
+   "sorular": {},
+   "lr": "",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Stellantis, araç stoku birikmesi nedeniyle 2027 başında Kuzey Amerika fabrikalarında üretime ara verecek.",
+   "rationale": "Haber kapısı 3; Zayıf Sinyal Defteri.",
+   "sources": [
+    "https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog",
+    "AP, WSJ (akış kümesi)"
+   ],
+   "yonlendirme": "Zayıf sinyal"
+  },
+  {
+   "id": "iran-kuveyt-iddia",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {},
+   "lr": "",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "İran, ABD ordusunun kullandığı Kuveyt'teki bir hava üssüne İHA saldırısı düzenlediğini iddia etti.",
+   "rationale": "İddia; bağımsız hasar teyidi yok, haber kapısı 2. Zayıf sinyal.",
+   "sources": [
+    "AP: Iran claims a drone attack on a Kuwaiti air base used by the US military",
+    "Al Jazeera (akış kümesi)"
+   ],
+   "yonlendirme": "Zayıf sinyal",
+   "hikaye": "abd-iran-savasi"
+  }
+ ]
+}

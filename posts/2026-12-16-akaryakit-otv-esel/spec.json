@@ -1,0 +1,89 @@
+{
+ "date": "16 ARALIK 2026",
+ "tag": "Türkiye · Akaryakıt · Vergi",
+ "haber": {
+  "title": "Petrol ucuzladı, indirim pompaya gelmedi",
+  "text": "Benzin ve motorindeki ÖTV tutarları 16 Aralık'ta Resmî Gazete ile yeniden belirlendi. Vergi, petroldeki düşüşün getirmesi beklenen indirim kadar artırıldı; pompa fiyatı değişmedi. Brent dört ayın en düşük seviyelerine yakın seyrediyor.",
+  "kaynak": "BLOOMBERG HT · EKOTÜRK · TAKVİM · CUMHURİYET · BLOOMBERG"
+ },
+ "neden": {
+  "text": "Eşel mobile benzeyen bu yöntemde ürün fiyatındaki düşüş pompaya yansıtılmak yerine vergiye aktarılır. Bütçe ek gelir elde eder, pompa fiyatı sabit kalır. Petrol yeniden yükselirse vergi indirilerek artışın bir kısmının emilip emilmeyeceği ayrı bir karardır.",
+  "taraflar": [
+   [
+    "Bütçe",
+    "Fiyat düşerken vergiyi artırmak, pompaya dokunmadan gelir sağlar. Ocak başında ayrıca bir ÖTV güncellemesi bekleniyor; bugünkü kararın bunu değiştirip değiştirmediği henüz netleşmedi."
+   ],
+   [
+    "Sürücü ve taşımacı",
+    "Petrol fiyatındaki son gerilemeden pompada pay alamadı; yakıt bütçesi aynı kaldı."
+   ],
+   [
+    "Fiyatlar",
+    "Karar, petroldeki son düşüşün Aralık enflasyonunu akaryakıt üzerinden aşağı çekmesini engelledi."
+   ]
+  ],
+  "alt": "KİMİ NASIL ETKİLER · BİZİM OKUMAMIZ · TARAF BEYANI DEĞİLDİR"
+ },
+ "senaryolar": {
+  "baslik": "Motorin 31 Ocak'ta nerede olur?",
+  "dallar": [
+   {
+    "ad": "90 TL'nin altında kalır",
+    "p": 41,
+    "kosul": "Petrol düşük seyreder, Ocak vergi güncellemesi ve kur fiyatı 90 TL'nin üstüne taşıyacak kadar büyümez.",
+    "olursa": "Pompa bugünkü düzeyine yakın kalır; yakıt kalemi Ocak enflasyonunu fazla zorlamaz.",
+    "emsal": "Bu soruyu açtığımızdan beri motorin birkaç kez 90 TL'nin altına indi.",
+    "iz": "Dağıtıcıların fiyat duyuruları ve Brent'in yönü."
+   },
+   {
+    "ad": "Vergi ve kur yukarı iter",
+    "p": 40,
+    "kosul": "Ocak başında beklenen ÖTV güncellemesi ve kurun kayması petroldeki düşüşü aşar.",
+    "olursa": "Motorin 90 TL'nin üstüne çıkar; petrol ucuz olsa bile pompa pahalanır.",
+    "emsal": "2018'deki eşel mobil uygulamasında da petrol düşüşü önce vergiye gitti, pompaya vergi eski düzeyine dönünce yansıdı.",
+    "iz": "Ocak'ın ilk günlerinde Resmî Gazete'deki ÖTV kararı."
+   },
+   {
+    "ad": "Petrol yeniden yükselir",
+    "p": 19,
+    "kosul": "Hürmüz'de ya da Körfez'de yeni bir arz kesintisi Brent'i hızla yukarı taşır.",
+    "olursa": "Motorin 90 TL'nin üstüne çıkar; vergi indirimiyle emilip emilmeyeceği hükümetin kararına kalır.",
+    "emsal": "1 Aralık'ta Brent tek günde yaklaşık %5 yükselmişti.",
+    "iz": "Hürmüz'deki tanker trafiği ve sigorta primleri."
+   }
+  ]
+ },
+ "uzman": {
+  "baslik": "Bu kararı iki uzman nasıl okur?",
+  "mercekler": [
+   {
+    "kim": "Enerji ekonomisti",
+    "bakar": "Petrol fiyatı ile pompa fiyatı arasındaki bağın vergiyle kesilmesine.",
+    "bekler": "Petroldeki düşüşlerin bir süre halka yansımayacağını, fiyatın vergi takvimine ve kura bağlı hareket edeceğini bekler.",
+    "izler": "Ocak başındaki ÖTV kararı ve dağıtıcıların ilk fiyat duyurusu."
+   },
+   {
+    "kim": "Kamu maliyesi uzmanı",
+    "bakar": "Akaryakıt vergisinin bütçe açığındaki payına.",
+    "bekler": "Gelir ihtiyacı sürdükçe vergi indiriminin istisna, vergi artışının kural olacağını bekler.",
+    "izler": "Aralık bütçe gerçekleşmeleri ve 2027 vergi takvimi."
+   }
+  ],
+  "ayrisma": "Biri petrol piyasasına, öbürü bütçeye bakar. Ocak'taki pompa fiyatını belirleyecek olan, petrolden çok vergi kararı."
+ },
+ "olasilik": {
+  "q": "İstanbul'da motorin litre fiyatı 31 Ocak 2027'de 90 TL'nin altında olur mu?",
+  "motor": 56,
+  "ayar": -15,
+  "ayar_neden": "Petroldeki düşüş pompaya değil vergiye gitti; fiyatı aşağı çekebilecek ana yol kapandı. Ocak başında beklenen vergi güncellemesi ve kur ise yukarı yönlü risk taşıyor.",
+  "p": 41,
+  "frekans": "Bu soruyu açtığımız 11 Kasım'dan beri İstanbul'da motorin 84 ile 95 TL arasında dalgalandı."
+ },
+ "karne": {
+  "konu": "Bu soruyu 11 Kasım'da %25 ile açtık; dün %58'di. Henüz kapanmadı.",
+  "genel": "18 soru kapandı. Az örnek: 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "2026 yıl sonu enflasyonu %30'un altında kalır mı? Sayımız %52; bu karar sayıyı değiştirmedi.",
+  "eylem": "Petrol haberlerine bakıp pompada indirim beklemek bu dönemde yanıltıcı olabilir. Ocak bütçenizi yapıyorsanız yakıt kalemini bugünkü fiyattan düşük yazmayın."
+ },
+ "question": "Sizce petroldeki düşüş Ocak sonuna kadar pompaya yansır mı?"
+}

@@ -43,7 +43,7 @@ S.push(frame(`<div class="eb mono">${SP.tag} · Haber<b></b></div>
 S.push(frame(`<div class="eb mono">Neden?<b></b></div>
 <p class="b" style="margin-top:34px;font-size:34px;line-height:48px;color:#eef1f6">${SP.neden.text}</p>
 <div style="margin-top:34px">${(SP.neden.taraflar||[]).map(t=>`<div style="border-top:2px solid ${DIM};padding:20px 0;display:grid;grid-template-columns:220px 1fr;gap:24px"><span class="mono" style="font-size:22px;color:${BLUE}">${t[0]}</span><span style="font-size:28px;line-height:39px;color:#c9d0db">${t[1]}</span></div>`).join('')}</div>
-<p class="mono" style="margin-top:auto;font-size:18px;color:${MUT}">TARAFLARIN SÖYLEDİKLERİ · KENDİ CÜMLELERİMİZLE · İDDİA OLGU DEĞİLDİR</p>`, nx()));
+<p class="mono" style="margin-top:auto;font-size:18px;color:${MUT}">${SP.neden.alt||"TARAFLARIN SÖYLEDİKLERİ · KENDİ CÜMLELERİMİZLE · İDDİA OLGU DEĞİLDİR"}</p>`, nx()));
 // 3 · Ne olur? — senaryo modu (v2.2, Yusuf 21.11: ürün analiz, yüzde ağırlıktır)
 // spec.senaryolar: {baslik, dallar:[{ad, p, kosul, olursa, emsal, iz}]}
 if (SP.senaryolar) { const sc = SP.senaryolar;
