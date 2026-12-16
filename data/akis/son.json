@@ -1,9 +1,12 @@
 {
- "guncelleme": "2026-12-16T11:15+00:00",
+ "guncelleme": "2026-12-16T11:30+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2290,
- "hatali_akislar": {},
- "iki_kaynakli": 282,
+ "kume_sayisi": 2293,
+ "hatali_akislar": {
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 278,
  "kumeler": [
   {
    "baslik": "Nvidia CEO Huang acknowledged more affairs with foreigners , sources say",
@@ -435,6 +438,52 @@
    ]
   },
   {
+   "baslik": "India coal mine blast toll rises to 18, hopes of survivors fade",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Anadolu (EN)",
+    "Euronews",
+    "Reuters"
+   ],
+   "ilk": "2026-12-16T06:45+00:00",
+   "son": "2026-12-16T11:30+00:00",
+   "hikaye": [],
+   "puan": 9,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "East India mine blast death toll rises to 18, as hopes fade for finding those missing",
+     "link": "https://www.euronews.com/2026/12/16/east-india-mine-blast-death-toll-rises-to-18-as-hopes-fade-for-finding-those-missing",
+     "zaman": "2026-12-16T06:45+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Death toll in India coal mine blast rises to 18",
+     "link": "https://www.aa.com.tr/en/asia-pacific/death-toll-in-india-coal-mine-blast-rises-to-18/4160787",
+     "zaman": "2026-12-16T06:45+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "India coal mine blast death toll rises to 18",
+     "link": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
+     "zaman": "2026-12-16T07:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "India coal mine blast death toll rises to 18, survivors unlikely",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
+     "zaman": "2026-12-16T08:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "India coal mine blast toll rises to 18, hopes of survivors fade",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
+     "zaman": "2026-12-16T11:30+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "India coal mine blast death toll climbs to 18 as dozens remain trapped underground",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -493,46 +542,6 @@
    ]
   },
   {
-   "baslik": "Three people injured after planes clip tails at JFK airport in New York",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Al Jazeera",
-    "BBC World",
-    "Euronews",
-    "The Washington Post"
-   ],
-   "ilk": "2026-12-15T16:31+00:00",
-   "son": "2026-12-16T09:45+00:00",
-   "hikaye": [],
-   "puan": 9,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Planes collide at JFK Airport, injuring three",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
-     "zaman": "2026-12-15T16:31+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Three injured after two planes collide at JFK International Airport",
-     "link": "https://www.euronews.com/2026/12/15/three-injured-after-two-planes-collide-at-jfk-international-airport",
-     "zaman": "2026-12-15T18:01+00:00"
-    },
-    {
-     "kaynak": "The Washington Post",
-     "baslik": "Two passenger planes collide on ground at New York’s JFK airport",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUk5kb09vVkxzUW1xRS1oZzdhb1BXUlRaaEhUckdaXzBHdl9ybmVqenhfRmFaMHRYSkRxbVBYMjk4ME9xYjJSaXBGQVQzam5TN0ZyTllvNkxIc0w4emRwZWhnd3VkR2JuMm1sQVdPdWhJU1JKQjZKWllRakRJSlNPeDk3NFNSdkhYNjRtMk1yU2RXdm9OY0pVU2VZcDRMQWlpMWQxUzk5LXpXYktnM2JheTE1YnVHenl6?oc=5",
-     "zaman": "2026-12-15T18:16+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Three people injured after planes clip tails at JFK airport in New York",
-     "link": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-16T09:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Trump Media shareholders approve merger with nuclear fusion developer TAE Technologies",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -569,46 +578,6 @@
      "baslik": "Trump Media shareholders approve merger with nuclear fusion developer TAE Technologies",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUzlUNlBEX3lVV2xMekpUZXhsd3BUb2V4b21ubVlpemR6VzlyUV9rMlZsYzVCbmdWZ1Y0ZWVlOHhPQkhfSHQzVlgzWDIwMHU4VVJxZE8xaUR1VzZGdDl6b0RYaVJwck1OTnV2U2V1WndDT3NmNl9yM0tibGxaRVZtUmJDelJXQURjeUpVekExZTRZRmJ0TFc00gGcAUFVX3lxTFBRaXE4dXYySE5kUnVSNmg0YnVWLXFKTFRsMnNOdldyMXdfb0lwcVg1cU9iZ3ZyRUJRc2Rma2RxcEZxUDlmZFRZTkJyUGhvNGVLWG5QUzBHM2tKNE02S1hGY3FaVVdCdEh0SVV4WHUxOXFNcjg3elN4NGVUUFA0b1Aybm12YnVfYkRuOHoxYkl4V3R4UGh2bnE2Q2t1OA?oc=5",
      "zaman": "2026-12-16T09:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "India coal mine blast death toll rises to 18, survivors unlikely",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)",
-    "Euronews",
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T06:45+00:00",
-   "son": "2026-12-16T08:15+00:00",
-   "hikaye": [],
-   "puan": 9,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "East India mine blast death toll rises to 18, as hopes fade for finding those missing",
-     "link": "https://www.euronews.com/2026/12/16/east-india-mine-blast-death-toll-rises-to-18-as-hopes-fade-for-finding-those-missing",
-     "zaman": "2026-12-16T06:45+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Death toll in India coal mine blast rises to 18",
-     "link": "https://www.aa.com.tr/en/asia-pacific/death-toll-in-india-coal-mine-blast-rises-to-18/4160787",
-     "zaman": "2026-12-16T06:45+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "India coal mine blast death toll rises to 18",
-     "link": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
-     "zaman": "2026-12-16T07:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "India coal mine blast death toll rises to 18, survivors unlikely",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
-     "zaman": "2026-12-16T08:15+00:00"
     }
    ]
   },
@@ -1162,6 +1131,105 @@
    ]
   },
   {
+   "baslik": "Tesla surges forward in EV battle as its assisted driving system wins EU approval",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC World",
+    "Electrek",
+    "© Jenny Kane, AP"
+   ],
+   "ilk": "2026-12-15T21:15+00:00",
+   "son": "2026-12-16T11:30+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Tesla gets EU approval for assisted driving system",
+     "link": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+     "zaman": "2026-12-15T21:15+00:00"
+    },
+    {
+     "kaynak": "Electrek",
+     "baslik": "Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVk9GSmJOaWJBQS1EeFlXM1FXUVJQMFBDTWpPT0F5LUhhUkZiVS1HTWJwTEVONWQ2OERMNXI0QUdNMUFqeXpFb1lkYkE4cVJFdXZtMmt2YnlYeXJPZjNkZFVDZmR0REhqajJKV3FnbWVydXlqVVdFUVd2bTMwYnJLeg?oc=5",
+     "zaman": "2026-12-16T11:01+00:00"
+    },
+    {
+     "kaynak": "© Jenny Kane, AP",
+     "baslik": "Tesla surges forward in EV battle as its assisted driving system wins EU approval",
+     "link": "https://www.france24.com/en/europe/20261215-tesla-surges-forward-in-ev-battle-as-its-assisted-driving-system-wins-eu-approval",
+     "zaman": "2026-12-16T11:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Colombia cuts diplomatic ties with Cuba and Nicaragua, president says",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Euronews",
+    "Euronews.com"
+   ],
+   "ilk": "2026-12-15T21:45+00:00",
+   "son": "2026-12-16T11:30+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRGVnVVNIbUFVX1N6dGoxUXNxU1NWNDFtd09XQlY3cjhHX1R3ZkJKV0hwbFZ4bm1uNEFhTVlHbnZwb0o0M2V4SWhfb2s4ZzFjX2djYlV2bUVuMWJKbmxFaEpnSW13V2otdWxiMzNlTFR3QThUU0c5NHBvNVF5WWJOckpKZU1yOHlZbWM0UTVwR2RBSzhJQ183UXdZdzJZX3ktbnBUdHQxbXZtZ3U4RGJ30gG0AUFVX3lxTFA1MjR5XzJUTmdRUmtPc3dTSzItY3BDVHBZTzVOTU1MSFNkTzhjTmJzaXB1eEM5aUE3ZE8tYVo5VkIwUFhjUml1ellZSHcySmhicTQwRjhXQ1U0eEc2TGttOWx1Z0diZm5WWjNiczlKU2VUcndaVTVESnR0RHRHWV9lNlhocTBpMU4weEJJNDZiV3lXaUM4bUxkYVFyVUYwLUI1Y3M4R3hpM2dmRHF2VjJ1cUtZQg?oc=5",
+     "zaman": "2026-12-15T21:45+00:00"
+    },
+    {
+     "kaynak": "Euronews.com",
+     "baslik": "Colombia cuts diplomatic ties with Cuba and Nicaragua, president says",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSHU5S3NRMzdZOUJCMUNWLVRUSTJ3VEtHM0xYaTRnRkgwVHZCVWRoclZfRjcyRzUydk5HMTVfYnFuRmdST1dDbm1oQWl3SUR5N3NJa1FZVzhLYkVENDQ3eF9tajlnRHBDY3pMckFyWFkzNGZuOXJ6YmZhNXE1X2VlTGFmbGtkZGZGVFNiLUxjTk91WHpVdlVlellvR2xfT1NxRFRldjgzRVcxYTRnUTBsUHBZb2szZTVFckhtMA?oc=5",
+     "zaman": "2026-12-15T22:15+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Colombia cuts diplomatic ties with Cuba and Nicaragua, president says",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSHU5S3NRMzdZOUJCMUNWLVRUSTJ3VEtHM0xYaTRnRkgwVHZCVWRoclZfRjcyRzUydk5HMTVfYnFuRmdST1dDbm1oQWl3SUR5N3NJa1FZVzhLYkVENDQ3eF9tajlnRHBDY3pMckFyWFkzNGZuOXJ6YmZhNXE1X2VlTGFmbGtkZGZGVFNiLUxjTk91WHpVdlVlellvR2xfT1NxRFRldjgzRVcxYTRnUTBsUHBZb2szZTVFckhtMA?oc=5",
+     "zaman": "2026-12-16T11:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Serbian explosives factory blast threatens Europe's tight TNT supply",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "France 24",
+    "Reuters",
+    "© Fedja Grulovic, Reuters"
+   ],
+   "ilk": "2026-12-16T02:15+00:00",
+   "son": "2026-12-16T11:30+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "© Fedja Grulovic, Reuters",
+     "baslik": "Serbian explosives factory blast threatens Europe's tight TNT supply",
+     "link": "https://www.france24.com/en/europe/20261215-serbian-explosives-plant-blast-threatens-already-tight-european-tnt-supply",
+     "zaman": "2026-12-16T02:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Serbian explosives plant blast threatens already tight European TNT supply",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUk5PVFJfZTd6OWlQcFZrUWg2Z1VvU1Y4WFotLUJHVThaNVBRY3hveTBDR0NkMUFhQTdJajV5bUw5azlvZlpEVlBMeVpUcldDQTVRdDAzTEV2dG9LektJcEprcFZYcEVQNkNuUTdmaTNNYU9PZ3pHT1VpazdlWm1HYjdCN3JOemY0UjFLekVyQnE4alZxZGdiRTlKTEJ3MVhfRzNCVWV1ckVyb1VqN21BUXZOVGowcll1b1lNMGRYMmZJZGxnTGJPcjFYN3ZvczN4U0ln?oc=5",
+     "zaman": "2026-12-16T03:01+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "Serbian explosives factory blast threatens Europe's tight TNT supply",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVEZlRm5YNlNoUGotbjRpSGxFeDVkTkJZWGg3am9meXJhQk9pZEg4QTdoSFhVX3hVVlEtVVZidFF5dWpSblZkOVdUODM3SFVVSG1mdlBGY05DWVZhX2ZkUVZSSHgzd0ZYTGpQcGZTdGYwVHBfMEZ5OVV6Q2pNYWE1LVdSX3p1TUtuOUg4VjlJdzVOcHdGV05aTVVJSFNaTmp4V20ydEQ2V29obHEyYUdHMGR3SmI1NVFGbVE?oc=5",
+     "zaman": "2026-12-16T11:30+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1195,7 +1263,7 @@
    ]
   },
   {
-   "baslik": "Kenya: Anthrax-infected hippo meat kills five, infects dozens",
+   "baslik": "Kenya: Anthrax-infected hippo meat kills 5, infects dozens",
    "kaynak_sayisi": 3,
    "kaynaklar": [
     "AP News",
@@ -1223,6 +1291,12 @@
      "kaynak": "DW",
      "baslik": "Kenya: Anthrax-infected hippo meat kills five, infects dozens",
      "link": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-five-infects-dozens/a-80238714?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-16T11:11+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "Kenya: Anthrax-infected hippo meat kills 5, infects dozens",
+     "link": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-all-1573-rdf",
      "zaman": "2026-12-16T11:11+00:00"
     }
    ]
@@ -1302,6 +1376,39 @@
      "baslik": "Japan Tobacco Shares Fall After Imperial Rejects Initial Bid",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaC1iMmFMUi1KcGZ6amVoeEJlVjhfd21wMlB4cVNkNFJvdmdnUFN1T2VIUWxTSEg1NWZuX3l2ZlVhWjNfenFBbGNzUWt5ekFBSDBmMmFjVEk2ck45N2tJNmUzWDhBUWdtWnJJRmc1MlNhbXVNWTdxbDZUZGYtVVhMS19sN1Z6SXB2eFpUZlJROHdpcWtsbExDcENaMDFpUHV3SlFncmNtbEY2TmlFSXFIbA?oc=5",
      "zaman": "2026-12-16T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Three people injured after planes clip tails at JFK airport in New York",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "BBC World",
+    "Euronews",
+    "The Washington Post"
+   ],
+   "ilk": "2026-12-15T18:01+00:00",
+   "son": "2026-12-16T09:45+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "Three injured after two planes collide at JFK International Airport",
+     "link": "https://www.euronews.com/2026/12/15/three-injured-after-two-planes-collide-at-jfk-international-airport",
+     "zaman": "2026-12-15T18:01+00:00"
+    },
+    {
+     "kaynak": "The Washington Post",
+     "baslik": "Two passenger planes collide on ground at New York’s JFK airport",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUk5kb09vVkxzUW1xRS1oZzdhb1BXUlRaaEhUckdaXzBHdl9ybmVqenhfRmFaMHRYSkRxbVBYMjk4ME9xYjJSaXBGQVQzam5TN0ZyTllvNkxIc0w4emRwZWhnd3VkR2JuMm1sQVdPdWhJU1JKQjZKWllRakRJSlNPeDk3NFNSdkhYNjRtMk1yU2RXdm9OY0pVU2VZcDRMQWlpMWQxUzk5LXpXYktnM2JheTE1YnVHenl6?oc=5",
+     "zaman": "2026-12-15T18:16+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Three people injured after planes clip tails at JFK airport in New York",
+     "link": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-16T09:45+00:00"
     }
    ]
   },
@@ -1804,68 +1911,30 @@
    ]
   },
   {
-   "baslik": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
-   "kaynak_sayisi": 3,
+   "baslik": "Which jobs are most at risk from AI and which are safer?",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Al Jazeera",
-    "Reuters",
-    "© Patrice Noel, AP"
+    "Euronews",
+    "Euronews.com"
    ],
-   "ilk": "2026-12-15T23:01+00:00",
-   "son": "2026-12-16T05:15+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "ilk": "2026-12-15T22:15+00:00",
+   "son": "2026-12-16T11:30+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "Reuters",
-     "baslik": "Three Salvadoran soldiers killed in Haiti gang raid",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSTNiRFRqUDBtR2VmRFI0REhmSVJfX2FBRTVtbGFSLUpULWcxVGc1N0xYSDREYTlmajFkNURxYXpFS0otSUl6TzA5RXY5VUZ5TUI2MFMydzEydDBQcEozMXVDc0MydXRFa3A0QjIwMVotQzRKWmZWdzhWRGRuMldRYW1KRmJQWWtRMWpsSnpsbVRKVXF6YjQ4b0Qyb1lwSzc3?oc=5",
-     "zaman": "2026-12-15T23:01+00:00"
+     "kaynak": "Euronews.com",
+     "baslik": "Which jobs are most at risk from AI and which are safer?",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS2xWbHJ4STBKWlNjMnJTVF9RZHJRNHFGZW9Yc3ZiOTBtSGdiX3J5U0R1WVNCTVJYQjVXRFJCMVhqeUFVUk91a2IzeG1LX1BZanhVQ0V4REFMWk5zaFpOckhVaGVvME0yNmhSak4zWlBsWDFZX0dQVWV5ZkZCX3FzRHBvVEtSNnRWOS1LZ25oZXpaNUttSVE?oc=5",
+     "zaman": "2026-12-15T22:15+00:00"
     },
     {
-     "kaynak": "© Patrice Noel, AP",
-     "baslik": "Three Salvadoran soldiers killed in clashes with gangs in Haiti",
-     "link": "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti",
-     "zaman": "2026-12-16T03:31+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
-     "link": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
-     "zaman": "2026-12-16T05:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Menderes Samancılar'ın acı günü",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Cumhuriyet",
-    "Hürriyet",
-    "Sözcü Gazetesi"
-   ],
-   "ilk": "2026-12-16T02:01+00:00",
-   "son": "2026-12-16T05:15+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "Hürriyet",
-     "baslik": "Menderes Samancılar'ın acı günü",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU2kwR2FuSllJeWxoajR0V01STHJtWnRiT0I3MXNaT2xqM0dJWUxPVkM3YTc0V1FjLUZhbTJmYWxfZDJFcFpPTUtVUFVudnI4MkVod242S0FEYlhhQmFjLW1VV3BSMWxhRUJUYm9rTGE0QlVlN0lLQkVYZ3h1UUNhbHpOQUdGYzE0VHJOZ21KUQ?oc=5",
-     "zaman": "2026-12-16T02:01+00:00"
-    },
-    {
-     "kaynak": "Sözcü Gazetesi",
-     "baslik": "Menderes Samancılar'ın acı günü",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5R1VpUHFFMUFFdGZEdEhwQmhEY2JiNzZYSjQ4QnZRUlFPVmNQT19IaGk1cWFHNTg2VEZwdGVTLVdjMHpnLWNLV3lmZTM1YXJqWWprcXR6MGtyZFBPTVh4VGM5SG9namgzbnRURm04NlNzUQ?oc=5",
-     "zaman": "2026-12-16T04:52+00:00"
-    },
-    {
-     "kaynak": "Cumhuriyet",
-     "baslik": "Menderes Samancılar'ın acı günü",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd2U5czFqRUE4eFVfcXcyalNKcU9LTVZqcTlzQVY0dFREaWlaZ2RvMEp4elRUTWV1LVhHX3ZhWUMwcy1FTDJjalNlczBXV1V5UVlpVjlVRDQ2QU9waVl6U1U2QjU5Zkl2eVpZejRvSTkzb08xdU9BSFBNbjlUN2Vteg?oc=5",
-     "zaman": "2026-12-16T05:15+00:00"
+     "kaynak": "Euronews",
+     "baslik": "Which jobs are most at risk from AI and which are safer?",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS2xWbHJ4STBKWlNjMnJTVF9RZHJRNHFGZW9Yc3ZiOTBtSGdiX3J5U0R1WVNCTVJYQjVXRFJCMVhqeUFVUk91a2IzeG1LX1BZanhVQ0V4REFMWk5zaFpOckhVaGVvME0yNmhSak4zWlBsWDFZX0dQVWV5ZkZCX3FzRHBvVEtSNnRWOS1LZ25oZXpaNUttSVE?oc=5",
+     "zaman": "2026-12-16T11:30+00:00"
     }
    ]
   },
@@ -3400,6 +3469,72 @@
    ]
   },
   {
+   "baslik": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Reuters",
+    "© Patrice Noel, AP"
+   ],
+   "ilk": "2026-12-15T23:01+00:00",
+   "son": "2026-12-16T05:15+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Three Salvadoran soldiers killed in Haiti gang raid",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSTNiRFRqUDBtR2VmRFI0REhmSVJfX2FBRTVtbGFSLUpULWcxVGc1N0xYSDREYTlmajFkNURxYXpFS0otSUl6TzA5RXY5VUZ5TUI2MFMydzEydDBQcEozMXVDc0MydXRFa3A0QjIwMVotQzRKWmZWdzhWRGRuMldRYW1KRmJQWWtRMWpsSnpsbVRKVXF6YjQ4b0Qyb1lwSzc3?oc=5",
+     "zaman": "2026-12-15T23:01+00:00"
+    },
+    {
+     "kaynak": "© Patrice Noel, AP",
+     "baslik": "Three Salvadoran soldiers killed in clashes with gangs in Haiti",
+     "link": "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti",
+     "zaman": "2026-12-16T03:31+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
+     "link": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
+     "zaman": "2026-12-16T05:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Menderes Samancılar'ın acı günü",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Cumhuriyet",
+    "Hürriyet",
+    "Sözcü Gazetesi"
+   ],
+   "ilk": "2026-12-16T02:01+00:00",
+   "son": "2026-12-16T05:15+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "Hürriyet",
+     "baslik": "Menderes Samancılar'ın acı günü",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU2kwR2FuSllJeWxoajR0V01STHJtWnRiT0I3MXNaT2xqM0dJWUxPVkM3YTc0V1FjLUZhbTJmYWxfZDJFcFpPTUtVUFVudnI4MkVod242S0FEYlhhQmFjLW1VV3BSMWxhRUJUYm9rTGE0QlVlN0lLQkVYZ3h1UUNhbHpOQUdGYzE0VHJOZ21KUQ?oc=5",
+     "zaman": "2026-12-16T02:01+00:00"
+    },
+    {
+     "kaynak": "Sözcü Gazetesi",
+     "baslik": "Menderes Samancılar'ın acı günü",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5R1VpUHFFMUFFdGZEdEhwQmhEY2JiNzZYSjQ4QnZRUlFPVmNQT19IaGk1cWFHNTg2VEZwdGVTLVdjMHpnLWNLV3lmZTM1YXJqWWprcXR6MGtyZFBPTVh4VGM5SG9namgzbnRURm04NlNzUQ?oc=5",
+     "zaman": "2026-12-16T04:52+00:00"
+    },
+    {
+     "kaynak": "Cumhuriyet",
+     "baslik": "Menderes Samancılar'ın acı günü",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd2U5czFqRUE4eFVfcXcyalNKcU9LTVZqcTlzQVY0dFREaWlaZ2RvMEp4elRUTWV1LVhHX3ZhWUMwcy1FTDJjalNlczBXV1V5UVlpVjlVRDQ2QU9waVl6U1U2QjU5Zkl2eVpZejRvSTkzb08xdU9BSFBNbjlUN2Vteg?oc=5",
+     "zaman": "2026-12-16T05:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "India Mine Death Toll Rises as Rescuers Battle Toxic Gases",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3828,72 +3963,6 @@
      "baslik": "FDA approves 1st blood test to help detect multiple types of cancer",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVGs2aDFVSUdLSHc1UlFVVTE5TTk1MVR0ZWxEZWI1UXQ3aVlUSU5tUGxrR3RXRllJVTU5Zkg2enFIS0YzM18wQlNfX043R3VTZVgzZU1sQjVrbUsxeVJjZ2ctcXdtOGtxT2ZSQTJmdDg2LVJaT0NNNExFM3NkNU8wUVFHUWVBaW9RdWRDMTE0a1ZGYUdxa0paX2JZYXRWd1hDSDZ4WmYzM21zUGvSAbABQVVfeXFMTkJGMUhyaUliekYxVDJBa1dvZmhmSGRtZnJWa1VDWi0xM3Q5VWxwa2ZBLU15WVo2YjVzRmJIWmdfbE5sT1VETW9WdmloM3J2YnZ0aVBMVmxsaFFxcVoybHFrUHZjb3BGNkpVWlpoNzg4WkxPRVZ1Sk9SbENUblBGVy02a0x4enBtbXVqNnpIdjB0WmRRMzEwSkdJMnJDcnpzMG8xWnBYWHFVVnhBbmR1cVk?oc=5",
      "zaman": "2026-12-15T21:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Oracle stock jumps after beat on earnings and revenue",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World",
-    "Yahoo Finance"
-   ],
-   "ilk": "2026-12-15T16:15+00:00",
-   "son": "2026-12-15T19:15+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-     "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-     "zaman": "2026-12-15T16:15+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-     "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-     "zaman": "2026-12-15T16:15+00:00"
-    },
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "Oracle stock jumps after beat on earnings and revenue",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaTUyQjFFTS02a1A5YWJEWHlkaERPbUpaMEpIeDB5SHladnc3cXNJbDgyb3JPZThoS1N5YldSbkR1azI5YlU2XzFjQ2Zab3ROMFRCRTkzVWN1d085OU50c25KcktGMUZlYzZoN242MnhLa3I2VE5Zd0FrRWY0Q3hCQktSMzZFV211VEhPWVNVTE5uOFpxcVFmOTF1bm5XMnFWb09aeEU2d2ZObXF4OW0tNUl4Rk1sQTZl?oc=5",
-     "zaman": "2026-12-15T19:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-15T16:31+00:00",
-   "son": "2026-12-15T16:45+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
-     "link": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
-     "zaman": "2026-12-15T16:31+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
-     "link": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
-     "zaman": "2026-12-15T16:31+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUUxTQWtzU2llbGFsMGJEMldpenp0cC00VjBac29LR2NvSmhjOEUzMEZvQ1ZZOTB3eEt3YkdfSGNkOXFWd200N01fS1I3aUVJb3l6NmJNT2h2WG5WODNDckt0ZC1Da2J2djJoa0RKVm1xcThtMDNGT2xvZ1ZfeTk1Uzgybld4OGVvbEdacGVQNVd4LW5Q0gGaAUFVX3lxTE9KOUhkbEM0ZkJhZUlfZWdIaDFqbzNwVXlZRzRrVlRoaWNVbl9PWVNYenVUUlRiVjZuOUxoVmpvSWh5OFhWYzJDS2ZxQzRDdTd2dFA5cXpuVE00LUlRSGVlcjlTRVZPcW93UldURENURFpoZjNqZlkyYlhOczVmTC13RHlBdnBON3hIMnZiWjZpX0hRSXZjQVJXT0E?oc=5",
-     "zaman": "2026-12-15T16:45+00:00"
     }
    ]
   },
@@ -5029,34 +5098,6 @@
    ]
   },
   {
-   "baslik": "Trump says Zelenskyy and Putin should meet for talks on ending Ukraine war",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Euronews",
-    "© Julia Demaree Nikhinson, AP"
-   ],
-   "ilk": "2026-12-15T16:15+00:00",
-   "son": "2026-12-15T19:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "© Julia Demaree Nikhinson, AP",
-     "baslik": "Live: Trump says at G20 that Putin and Zelensky should meet for talks",
-     "link": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus",
-     "zaman": "2026-12-15T16:15+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Trump says Zelenskyy and Putin should meet for talks on ending Ukraine war",
-     "link": "https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war",
-     "zaman": "2026-12-15T19:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "10-year Treasury yield slides as traders once again seek safety from equity sell-off",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5232,6 +5273,32 @@
    ]
   },
   {
+   "baslik": "UK News | Top Stories from the UK",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Reuters"
+   ],
+   "ilk": "2026-12-16T10:45+00:00",
+   "son": "2026-12-16T11:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "AP Top Stories December 16",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRnBwVWdpWW56NnBIekwxb3hjTFg4YzYxazNNUGZJV2tFWVpKcm5kVlgydy1pc19YQXNpQkdPTVRIVXRSMFBPTzVIN2VJN3BQNngyVUJCWGgzWjk0TUxiTUFMYXJmZkJmc2gyYTdTQk16VEp1LXkwNTJLZFVxSEx5QzllLU5faEZuQnk0Yg?oc=5",
+     "zaman": "2026-12-16T10:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "UK News | Top Stories from the UK",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5qc3MxT3FmV0Q4djhTcGNwSkhCQ01CSVJfeTAtaXh4NUY3SF9RYkFIZkVKNmllaEY0OEk4d0Voc1pXZXpKcDQ4ag?oc=5",
+     "zaman": "2026-12-16T11:30+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Palestine - Latest news, videos and opinion",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5343,32 +5410,6 @@
      "kaynak": "Anadolu (EN)",
      "baslik": "US President Trump to answer questions next month under oath in $10B BBC defamation lawsuit",
      "link": "https://www.aa.com.tr/en/americas/us-president-trump-to-answer-questions-next-month-under-oath-in-10b-bbc-defamation-lawsuit/4161141",
-     "zaman": "2026-12-16T11:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC World",
-    "Electrek"
-   ],
-   "ilk": "2026-12-15T21:15+00:00",
-   "son": "2026-12-16T11:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Tesla gets EU approval for assisted driving system",
-     "link": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-     "zaman": "2026-12-15T21:15+00:00"
-    },
-    {
-     "kaynak": "Electrek",
-     "baslik": "Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVk9GSmJOaWJBQS1EeFlXM1FXUVJQMFBDTWpPT0F5LUhhUkZiVS1HTWJwTEVONWQ2OERMNXI0QUdNMUFqeXpFb1lkYkE4cVJFdXZtMmt2YnlYeXJPZjNkZFVDZmR0REhqajJKV3FnbWVydXlqVVdFUVd2bTMwYnJLeg?oc=5",
      "zaman": "2026-12-16T11:01+00:00"
     }
    ]
@@ -5710,32 +5751,6 @@
    ]
   },
   {
-   "baslik": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-15T16:31+00:00",
-   "son": "2026-12-16T09:31+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
-     "link": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
-     "zaman": "2026-12-15T16:31+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
-     "link": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
-     "zaman": "2026-12-16T09:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "The economy isn't doing Main Street many favors",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -6022,70 +6037,6 @@
    ]
   },
   {
-   "baslik": "Algeria’s Olympic boxing champion Imane Khelif wins professional debut",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-15T16:31+00:00",
-   "son": "2026-12-16T08:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Same city, new fight for Algeria’s Olympic champion Imane Khelif",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/same-city-new-fight-for-algerias-olympic-champion-imane-khelif?traffic_source=rss",
-     "zaman": "2026-12-15T16:31+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Algeria’s Olympic champion Imane Khelif wins first professional boxing bout",
-     "link": "https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout?traffic_source=rss",
-     "zaman": "2026-12-16T04:01+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Algeria’s Olympic boxing champ Khelif wins first fight as a pro",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/algerias-olympic-boxing-champ-khelif-wins-first-fight-as-a-pro?traffic_source=rss",
-     "zaman": "2026-12-16T06:45+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Algeria’s Olympic boxing champion Imane Khelif wins professional debut",
-     "link": "https://www.aa.com.tr/en/sports/algeria-s-olympic-boxing-champion-imane-khelif-wins-professional-debut/4160938",
-     "zaman": "2026-12-16T08:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-15T16:31+00:00",
-   "son": "2026-12-16T08:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "CNBC World",
-     "baslik": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-     "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
-     "zaman": "2026-12-15T16:31+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-     "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
-     "zaman": "2026-12-16T08:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -6107,6 +6058,38 @@
      "kaynak": "Bloomberg.com",
      "baslik": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTFVIeVQxU2kzbDdZOWhWcVdiRmJmVWdSYTJhR25CSWIxeFduRjFuUzBuSE9aWFVVcXk5OTNHV3ViTFN0djVXYWpDdFJxOFc4MzBfMUpMZkJWbnROczE2d0dUNUkwaGU2QXdJT252NFdQMnFTRHhHaktGbUhmb3FURWcyd1Y1cFFNVHVlTFdtLUlSc0Z5amI2VnRkaHBRSG40eVVrTlFKRFp4Qzg0aTRjenZ3?oc=5",
+     "zaman": "2026-12-16T08:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Algeria’s Olympic boxing champion Imane Khelif wins professional debut",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-16T04:01+00:00",
+   "son": "2026-12-16T08:45+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Algeria’s Olympic champion Imane Khelif wins first professional boxing bout",
+     "link": "https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout?traffic_source=rss",
+     "zaman": "2026-12-16T04:01+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Algeria’s Olympic boxing champ Khelif wins first fight as a pro",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/algerias-olympic-boxing-champ-khelif-wins-first-fight-as-a-pro?traffic_source=rss",
+     "zaman": "2026-12-16T06:45+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Algeria’s Olympic boxing champion Imane Khelif wins professional debut",
+     "link": "https://www.aa.com.tr/en/sports/algeria-s-olympic-boxing-champion-imane-khelif-wins-professional-debut/4160938",
      "zaman": "2026-12-16T08:45+00:00"
     }
    ]
@@ -6400,6 +6383,32 @@
      "baslik": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTWYtYkR5LXlYUW9kS1hZWktfcU9NUUJsa25KSWlrY3dGSlJMQTFfaFJVT0FYcWpKSzZER2NhWE4tTEh3dGNycjVyX0pqRG02eVduSk1xN2pFRmRrcURxQmkyamExRUJTRmNxV0RseEhUOVA3SWlha2hVOUZMQzk5dE9ILXB0YkdtZmlXSmRmLVozcWZFM3dNemxTNEpOdGJVZEHSAacBQVVfeXFMTnBqa1RUaEk2UWJyendWRV9fMHVDOWVCSEtlY2hPbWtUemZ3SXJTY1BsVnNST2w4RWV6N1JKNUFMV05PRTFTQXV2dV95a2ZIVjJqUDB1WFlYRVVmSkprRzhCSHJEbWtuQzVGeHRqWUNlZmhMWUhxbk42TUdfUTI3SUJ2bXU0OXNrc1dLUW5DTXlkWi1pZG9jS2p1YzN1aldLdWVESHB6TUk?oc=5",
      "zaman": "2026-12-16T08:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Militants kill 10 civilians in southwestern Pakistan",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-15T20:46+00:00",
+   "son": "2026-12-16T07:45+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Militants fire on vehicles on coastal highway in southwestern Pakistan, killing 10 civilians",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOGhfRldYS25tZlpwVGUzUWVIX3NDREVoR0VLaWJwd1BjaUEzWTBWYjJDdUk5bGRRZG5oTHpiX3ljUnZTNkFKSGRkVkp0YmsyY3poZm45ZllUU3RqLUQwMXZRR1ctNS1FallGUkZfalkwdXZycGZaMDJTYlhfVjNkdDV0RzBLSGNZbUtRZmFmNmV6LWwzUGxWV2E1VnJBb3ZfSWFQSFA4SXk4aW5LaE1qZQ?oc=5",
+     "zaman": "2026-12-15T20:46+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Militants kill 10 civilians in southwestern Pakistan",
+     "link": "https://www.aa.com.tr/en/asia-pacific/militants-kill-10-civilians-in-southwestern-pakistan-/4160843",
+     "zaman": "2026-12-16T07:45+00:00"
     }
    ]
   }
