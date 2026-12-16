@@ -1,12 +1,13 @@
 {
- "guncelleme": "2026-12-16T06:01+00:00",
+ "guncelleme": "2026-12-16T06:15+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2274,
+ "kume_sayisi": 2286,
  "hatali_akislar": {
-  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
-  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests"
+  "France 24": "not well-formed (invalid token): line 10, column 92",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 311,
+ "iki_kaynakli": 298,
  "kumeler": [
   {
    "baslik": "Nvidia CEO Huang acknowledged more affairs with foreigners , sources say",
@@ -1005,41 +1006,6 @@
    ]
   },
   {
-   "baslik": "Trump says he will discuss AI 'guardrails' with China’s Xi on G20 sidelines",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-15T12:45+00:00",
-   "son": "2026-12-15T23:30+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump Sidelines US Allies at G20, Elevates Xi",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0MyNlYyMm9PMGk3ZmJxT1BEdHVmUi1sb2s4NTFZUkhnM09KLWh3OWN4Y0tFUUJnaEZJWXMwOHU4MFByTjAwcnFRRmNpSG9sRHcwcjFvVFFaMnNwTkRQNkFCcElTamI4czRCd0FnT1lIRzB3MFowQU9nWE1ZaU9mMERHeVJwLWhqRkI4NVBvMkFoRUFockpkem1JaDNYTVU?oc=5",
-     "zaman": "2026-12-15T12:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Trump Sidelines US Allies at G20, Elevates Xi",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0MyNlYyMm9PMGk3ZmJxT1BEdHVmUi1sb2s4NTFZUkhnM09KLWh3OWN4Y0tFUUJnaEZJWXMwOHU4MFByTjAwcnFRRmNpSG9sRHcwcjFvVFFaMnNwTkRQNkFCcElTamI4czRCd0FnT1lIRzB3MFowQU9nWE1ZaU9mMERHeVJwLWhqRkI4NVBvMkFoRUFockpkem1JaDNYTVU?oc=5",
-     "zaman": "2026-12-15T14:01+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Trump says he will discuss AI 'guardrails' with China’s Xi on G20 sidelines",
-     "link": "https://www.aa.com.tr/en/americas/trump-says-he-will-discuss-ai-guardrails-with-china-s-xi-on-g20-sidelines/4160704",
-     "zaman": "2026-12-15T23:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1370,6 +1336,39 @@
      "baslik": "Russia and Ukraine begin largest prisoner exchange of the war",
      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-15T15:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Death toll from India’s mine blast rises to at least 18",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Al Jazeera",
+    "DW",
+    "Reuters"
+   ],
+   "ilk": "2026-12-16T05:15+00:00",
+   "son": "2026-12-16T06:15+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "India coal mine blast death toll rises to 18, worst possible in two decades",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
+     "zaman": "2026-12-16T05:15+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+     "link": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-16T05:22+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Death toll from India’s mine blast rises to at least 18",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
+     "zaman": "2026-12-16T06:15+00:00"
     }
    ]
   },
@@ -2045,6 +2044,35 @@
      "baslik": "MacKenzie Scott donates record $1.075 billion to Feeding America",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS2tiMmxtNjIyQnNKZnlBVnkyQUxRMVVlVXc5TmVSX1A4cjZ5TWRZay1Gc2k0LUpLZGthTGtkNDBQcVpIdjRtcVJEejBkSmswQjJ2MG9iV09TX2VTSGFqQlpDekxOODV5NFh6Z19MeGl5SWxQQllrMkhtRUIxUDdpQ0RVQVRPTERGMUFIcnQtT0t1c3ZYaFRMV294NDZoUmE1UGFlX1gwTkNmdEVmOEE?oc=5",
      "zaman": "2026-12-16T00:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-16T06:02+00:00",
+   "son": "2026-12-16T06:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi",
+    "siber-saldirilar"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+     "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+     "zaman": "2026-12-16T06:02+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbmNCVmYzUEg4cUNGU2k0XzdsQzBBSzZSNDhEUVVGMEVHQVlGMnl5cURFbFVITTdoQ1pja05Cc2sxZDdLak9UUDltZ3JCUVhHOUtGWmtreThMajViVGhJT3Zwcm1LZkFtSkptZ1UwWHR4eFFZTFJ3NnpfOXQzYzN5N2Z3OG1GUU55MFFSeDV1NTZISXZVMDg4eEtORUhtTDMzVVB4OUZIc2RBMU5mSkdvLTRB?oc=5",
+     "zaman": "2026-12-16T06:15+00:00"
     }
    ]
   },
@@ -2892,34 +2920,6 @@
    ]
   },
   {
-   "baslik": "Spies Across Europe See Russia Wanting Chaos Without Wider War",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-15T18:45+00:00",
-   "son": "2026-12-16T00:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Spies Across Europe See Russia Wanting Chaos Without Wider War",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWUxnV1lCeGFFbnZSV3JYd1h0OFlZY003X1RDelJkR0ROZ1FlbC03SnZNSmxsUnZGQncyRllQQUtNMWR5cnJCdVBhMklKT3haYTRiOGRLcjdDcjF4dnpHX2NWNHZ3RC1KVkx5YUh5ZDh1YkdlMzNtZ0YzeG1zN3l2Z0xaMkpxcE01d0dNZVFxcERZTTNnOUxKTU5ZYldjQ2R1b2c4eG1JbF9xT3gxOUlqdFVORQ?oc=5",
-     "zaman": "2026-12-15T18:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Spies Across Europe See Russia Wanting Chaos Without Wider War",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWUxnV1lCeGFFbnZSV3JYd1h0OFlZY003X1RDelJkR0ROZ1FlbC03SnZNSmxsUnZGQncyRllQQUtNMWR5cnJCdVBhMklKT3haYTRiOGRLcjdDcjF4dnpHX2NWNHZ3RC1KVkx5YUh5ZDh1YkdlMzNtZ0YzeG1zN3l2Z0xaMkpxcE01d0dNZVFxcERZTTNnOUxKTU5ZYldjQ2R1b2c4eG1JbF9xT3gxOUlqdFVORQ?oc=5",
-     "zaman": "2026-12-16T00:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Apollo’s Brightspeed Files Chapter 11 Amid Costly Fiber Rollout",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3162,6 +3162,39 @@
      "baslik": "Brazil, Canada, Mexico to Form Group to Counter Trump Influence",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWXdSYkQyb19EZHFkSV9TU3VMNUkyN3FGX2JKMDRfZXRqMmVEMVpMcE9QVXZDR2RtTW1qczVpXzZFdmc1V2JOOGZpV0ZzaTNfeV9LWTNxeXhDM21tSWxXWXBaNEUzNDdQc3gwR200ZzhBTlkzcjcxMGE2SDRtRVhYYnlNeDdFaklFSjMwWEpyNkVCeTRGNllVeE9IMVc?oc=5",
      "zaman": "2026-12-15T18:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Three injured after two planes collide at JFK International Airport",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Euronews",
+    "NBC News"
+   ],
+   "ilk": "2026-12-15T13:15+00:00",
+   "son": "2026-12-15T18:01+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "NBC News",
+     "baslik": "Two planes collide on JFK airport tarmac, minor injuries reported",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd0tva3I1Y0RwcFRJSlRUTzNBNHF3YmZSeExReGdjTTVJNFF2OXAzekZ5TkxWMmVFX3lXZkU1b2JHdmNiekpSVzVBSVVkYzMzUmVhWlNUZ3pMTjl5ZThIX1RoQXhDZS1DMzlybDVGS2ptNmYzNlU1YXJIMzYwaWVIOFA0cEJwWFpiZWVOUURwd014Qi1ybmV2NlNDeXhOR3A1TlpORzE5cmpCdElsbW5BdlJDdEJCTVU?oc=5",
+     "zaman": "2026-12-15T13:15+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Planes collide at JFK Airport, injuring three",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
+     "zaman": "2026-12-15T16:31+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Three injured after two planes collide at JFK International Airport",
+     "link": "https://www.euronews.com/2026/12/15/three-injured-after-two-planes-collide-at-jfk-international-airport",
+     "zaman": "2026-12-15T18:01+00:00"
     }
    ]
   },
@@ -3437,17 +3470,11 @@
     "CNBC Top",
     "CNBC World"
    ],
-   "ilk": "2026-12-15T12:45+00:00",
+   "ilk": "2026-12-15T14:01+00:00",
    "son": "2026-12-15T15:45+00:00",
    "hikaye": [],
    "puan": 6,
    "linkler": [
-    {
-     "kaynak": "CNBC",
-     "baslik": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VX3g5UDNyS1QyeDB6REtEeG1BRGs5R1FWVlQzU1REWHFJdDkxeXRidmZfZ2J0c2xfQ1dXblQtZmlHZy1FVmZOLUtoeGVRRUhOUHBLX1VoOUdJX2ZQWVR2SjhmUmotNTIwaUFHMU0wYzFCZEtI0gF6QVVfeXFMT2x1TUE0N3RMclJqWmEzckJpNGt0Vjc4YUx6bnM3NmJwb0h3VHYwVERKd2pyYTFPckdOYW5oQW1HVGdRYnlRM3pjTVZSYjFhclVqdjJWV2NVd0ppUEpsaGtmTEdLRU9mWUduREt5SnVXaFdPeVpBNU5nRGc?oc=5",
-     "zaman": "2026-12-15T12:45+00:00"
-    },
     {
      "kaynak": "CNBC Top",
      "baslik": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
@@ -3502,6 +3529,34 @@
    ]
   },
   {
+   "baslik": "Spies Across Europe See Russia Wanting Chaos Without Wider War",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-15T18:45+00:00",
+   "son": "2026-12-16T00:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Spies Across Europe See Russia Wanting Chaos Without Wider War",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWUxnV1lCeGFFbnZSV3JYd1h0OFlZY003X1RDelJkR0ROZ1FlbC03SnZNSmxsUnZGQncyRllQQUtNMWR5cnJCdVBhMklKT3haYTRiOGRLcjdDcjF4dnpHX2NWNHZ3RC1KVkx5YUh5ZDh1YkdlMzNtZ0YzeG1zN3l2Z0xaMkpxcE01d0dNZVFxcERZTTNnOUxKTU5ZYldjQ2R1b2c4eG1JbF9xT3gxOUlqdFVORQ?oc=5",
+     "zaman": "2026-12-15T18:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Spies Across Europe See Russia Wanting Chaos Without Wider War",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWUxnV1lCeGFFbnZSV3JYd1h0OFlZY003X1RDelJkR0ROZ1FlbC03SnZNSmxsUnZGQncyRllQQUtNMWR5cnJCdVBhMklKT3haYTRiOGRLcjdDcjF4dnpHX2NWNHZ3RC1KVkx5YUh5ZDh1YkdlMzNtZ0YzeG1zN3l2Z0xaMkpxcE01d0dNZVFxcERZTTNnOUxKTU5ZYldjQ2R1b2c4eG1JbF9xT3gxOUlqdFVORQ?oc=5",
+     "zaman": "2026-12-16T00:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Tech's top CEOs lived it up with Trump at Mar-a-Lago, but Jensen Huang was conspicuously absent",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3526,6 +3581,34 @@
      "baslik": "Tech's top CEOs lived it up with Trump at Mar-a-Lago, but Jensen Huang was conspicuously absent",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wbFhTZjVBUVRrMDJXbHZ5MHhBakJ6R1JYV0p6T0ZxOGFWS1hubTB2eDAtVUo0YXFxT2JoNXRBODBTU2N4RmpxWjk1ZzVwMlBzN0FlZ0gtVHhvbmw0XzYwczAyYTBCZ21zaDQ0ckFaUk9XMjQtNEE?oc=5",
      "zaman": "2026-12-15T23:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump says he will discuss AI 'guardrails' with China’s Xi on G20 sidelines",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Bloomberg"
+   ],
+   "ilk": "2026-12-15T14:01+00:00",
+   "son": "2026-12-15T23:30+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Trump Sidelines US Allies at G20, Elevates Xi",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0MyNlYyMm9PMGk3ZmJxT1BEdHVmUi1sb2s4NTFZUkhnM09KLWh3OWN4Y0tFUUJnaEZJWXMwOHU4MFByTjAwcnFRRmNpSG9sRHcwcjFvVFFaMnNwTkRQNkFCcElTamI4czRCd0FnT1lIRzB3MFowQU9nWE1ZaU9mMERHeVJwLWhqRkI4NVBvMkFoRUFockpkem1JaDNYTVU?oc=5",
+     "zaman": "2026-12-15T14:01+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Trump says he will discuss AI 'guardrails' with China’s Xi on G20 sidelines",
+     "link": "https://www.aa.com.tr/en/americas/trump-says-he-will-discuss-ai-guardrails-with-china-s-xi-on-g20-sidelines/4160704",
+     "zaman": "2026-12-15T23:30+00:00"
     }
    ]
   },
@@ -4204,19 +4287,13 @@
     "Bloomberg",
     "Bloomberg.com"
    ],
-   "ilk": "2026-12-15T12:45+00:00",
+   "ilk": "2026-12-15T13:45+00:00",
    "son": "2026-12-15T20:15+00:00",
    "hikaye": [
     "abd-cin-teknoloji"
    ],
    "puan": 5.5,
    "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Stock Movers: Oracle, Cloudflare, Kodak",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTkRaSDBINU9Hak5QYjd3c05wLUtCUlpYWDlXbUJiWlc3LUJEQ0hPOFhCMVNTVWtNcGIzTGNQelpFSG5vc0hsQ2hOZ25KUlBIUWdxUVdjUDZlOFVURncxaEhWRVUydW5XajBUYXlXZWdpUmxlM1cxYmVFVHVVRC1IOHM2S1AtemEwcGVSYjJpT0xpM1cwQ0o4?oc=5",
-     "zaman": "2026-12-15T12:45+00:00"
-    },
     {
      "kaynak": "Bloomberg",
      "baslik": "Stock Movers: Oracle, Cloudflare, Kodak",
@@ -4857,6 +4934,34 @@
    ]
   },
   {
+   "baslik": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Guardian Business",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-15T13:21+00:00",
+   "son": "2026-12-15T16:08+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
+     "link": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
+     "zaman": "2026-12-15T13:21+00:00"
+    },
+    {
+     "kaynak": "Guardian Business",
+     "baslik": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
+     "link": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
+     "zaman": "2026-12-15T16:08+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Ukraine and Russia swap 500 POWs each in large-scale exchange, Zelenskyy says",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4982,34 +5087,6 @@
    ]
   },
   {
-   "baslik": "Trump Elevates Xi to G20 Spotlight, Oracle Eases AI Jitters, More",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-15T12:45+00:00",
-   "son": "2026-12-15T14:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump Elevates Xi to G20 Spotlight, Oracle Eases AI Jitters, More",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOXY3NmZmeV9vR25JTDFqd2h6d3NtMWNzOVpjMGkwbXhmTy1rVjN6SWxhV2xRaURLRV93UjN3cFQxTVM3emJ0elIycm1VVm45eWxOM292T2pZdzd0bTRJd20tektWSTA5MFh1NzJOdWlDMkFnQzQwdnQ3XzlyV3p2b2dwU0xDNWliY0p2dXZpSWtnYUxZVndZR1BCU1JMdWhCeEFvVGc1S1Zodw?oc=5",
-     "zaman": "2026-12-15T12:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Trump Elevates Xi to G20 Spotlight, Oracle Eases AI Jitters, More",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOXY3NmZmeV9vR25JTDFqd2h6d3NtMWNzOVpjMGkwbXhmTy1rVjN6SWxhV2xRaURLRV93UjN3cFQxTVM3emJ0elIycm1VVm45eWxOM292T2pZdzd0bTRJd20tektWSTA5MFh1NzJOdWlDMkFnQzQwdnQ3XzlyV3p2b2dwU0xDNWliY0p2dXZpSWtnYUxZVndZR1BCU1JMdWhCeEFvVGc1S1Zodw?oc=5",
-     "zaman": "2026-12-15T14:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5090,63 +5167,6 @@
      "baslik": "UK supermarket Sainsbury's hit by cyberattack, customer data potentially exposed",
      "link": "https://www.aa.com.tr/en/europe/uk-supermarket-sainsburys-hit-by-cyberattack-customer-data-potentially-exposed/4159925",
      "zaman": "2026-12-15T13:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Iran War Sets Up Trump-Congress Clashes for New Year",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-15T12:45+00:00",
-   "son": "2026-12-15T13:31+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Iran War Sets Up Trump-Congress Clashes for New Year",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaGlNWnlidXlMLU0tTkI3Nm5FUjh4dmtVVWR6QUJaWXVyUHFjU09DWjZBVVhLMkZYTF9yWURjeXlnbmRDd0QzR1AySVdWR1d1QTRKc0pFRDdlVU5vQjB2cldwTUFxdF9BOXVsdlNHeUtSQW13Y1c1MUVHSE9wR2JHOW1rSG03OGJIbDVOc3JfZ0U4aWtEc3dzU3BqMG16Q3lsTS0wYk9kZHJEZw?oc=5",
-     "zaman": "2026-12-15T12:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Iran War Sets Up Trump-Congress Clashes for New Year",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaGlNWnlidXlMLU0tTkI3Nm5FUjh4dmtVVWR6QUJaWXVyUHFjU09DWjZBVVhLMkZYTF9yWURjeXlnbmRDd0QzR1AySVdWR1d1QTRKc0pFRDdlVU5vQjB2cldwTUFxdF9BOXVsdlNHeUtSQW13Y1c1MUVHSE9wR2JHOW1rSG03OGJIbDVOc3JfZ0U4aWtEc3dzU3BqMG16Q3lsTS0wYk9kZHJEZw?oc=5",
-     "zaman": "2026-12-15T13:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Global Crime Syndicates Are Hunting Down Millions in AI and Crypto Gear",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-15T12:45+00:00",
-   "son": "2026-12-15T13:31+00:00",
-   "hikaye": [
-    "yz-ekonomisi",
-    "kripto"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Global Crime Syndicates Are Hunting Down Millions in AI and Crypto Gear",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZmdqTUZNWTI5VVRoRmNLYk1WMmZnTFNObUE2ZXBvZkdva1pwZEVUSDQwUXVHZkhQc0xFbkMxb1JLcUZRVjJnaGhONm9CVUZDWGZlVkdPcFZXNkFVbDdEdUFwNHVtaEZ1N3I1RURPeDBLc2VMVnJKMEVlU3doN1h4WGM4Tnk3em10OFV4LTRsYlNMbXh5QTdZUzBNWnNURDhhZHB1TFBKc3IyMzNFSzRhNkxTU3dtVUMwZVM0?oc=5",
-     "zaman": "2026-12-15T12:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Global Crime Syndicates Are Hunting Down Millions in AI and Crypto Gear",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZmdqTUZNWTI5VVRoRmNLYk1WMmZnTFNObUE2ZXBvZkdva1pwZEVUSDQwUXVHZkhQc0xFbkMxb1JLcUZRVjJnaGhONm9CVUZDWGZlVkdPcFZXNkFVbDdEdUFwNHVtaEZ1N3I1RURPeDBLc2VMVnJKMEVlU3doN1h4WGM4Tnk3em10OFV4LTRsYlNMbXh5QTdZUzBNWnNURDhhZHB1TFBKc3IyMzNFSzRhNkxTU3dtVUMwZVM0?oc=5",
-     "zaman": "2026-12-15T13:31+00:00"
     }
    ]
   },
@@ -5555,32 +5575,6 @@
    ]
   },
   {
-   "baslik": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "DW",
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T05:15+00:00",
-   "son": "2026-12-16T05:22+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "India coal mine blast death toll rises to 18, worst possible in two decades",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
-     "zaman": "2026-12-16T05:15+00:00"
-    },
-    {
-     "kaynak": "DW",
-     "baslik": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
-     "link": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-16T05:22+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5933,32 +5927,6 @@
      "baslik": "JJ Peterka’s late OT goal rallies Bruins past Panthers",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMnZ2MF84UFF0TXZnd0wzb3RITmIzc3ZlUVQ3TzRZY1M3V29MMGEtZ2drWGJBVTdZekoxa0xSTjJPY1hmVWRNVFRBa0VwTEtRMFBZWGRWMnBkNDZ2SHlmb0tkUnlYcGt6THRsTURpZkdQVVNBUTVKT3lNWmFSdkt5NktreF9BUmxiZU5pbTYzelB0dGxaTnZGTGN5NllnelByLXUtRnhOTWE?oc=5",
      "zaman": "2026-12-16T03:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "FB Quote - ProShares S&P 500 Dynamic Buffer ETF Fund",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-15T12:45+00:00",
-   "son": "2026-12-16T03:31+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "ProShares S&P 500 Dynamic Buffer ETF",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ZY1JlUHM0M1Bwd1hKSGxSYzNKZVVZelRKbVFjWnQwMEVvQ2ItU01OTGpsejV1S2hza2pvbjFnekpkZktnQzJtanFhNGJSQQ?oc=5",
-     "zaman": "2026-12-15T12:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "FB Quote - ProShares S&P 500 Dynamic Buffer ETF Fund",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ZY1JlUHM0M1Bwd1hKSGxSYzNKZVVZelRKbVFjWnQwMEVvQ2ItU01OTGpsejV1S2hza2pvbjFnekpkZktnQzJtanFhNGJSQQ?oc=5",
-     "zaman": "2026-12-16T03:31+00:00"
     }
    ]
   },
@@ -6339,108 +6307,128 @@
    ]
   },
   {
-   "baslik": "The key questions Lutnick could face over Nvidia scandal",
+   "baslik": "Treasury curve flattens, but economic message remains unclear",
    "kaynak_sayisi": 1,
    "kaynaklar": [
-    "BBC Business"
+    "Reuters"
    ],
-   "ilk": "2026-12-16T06:01+00:00",
-   "son": "2026-12-16T06:01+00:00",
+   "ilk": "2026-12-16T06:15+00:00",
+   "son": "2026-12-16T06:15+00:00",
    "hikaye": [
-    "abd-cin-teknoloji"
+    "abd-ekonomi-fed"
    ],
    "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "BBC Business",
-     "baslik": "The key questions Lutnick could face over Nvidia scandal",
-     "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-16T06:01+00:00"
+     "kaynak": "Reuters",
+     "baslik": "Treasury curve flattens, but economic message remains unclear",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQlV2MzF5eXdnV1ZsSkxWR0liN0loUEFGN1VsUUJBM01nWHZkRlFTcVJ6cXhRMUpRcUJXSHAzdzBuTWlqQ1VRUEdLSnUyakhwSGhKcU5ZZmRjbnB3QjJVNll0VXlYNlYyLTVKNnVQUDU0bmdZUURIRFU5VGRxTVZuMFNOcjVsVmdIajZuRHJMbFhJUUZPZm1KalV6QXFPaGpxamNv?oc=5",
+     "zaman": "2026-12-16T06:15+00:00"
     }
    ]
   },
   {
-   "baslik": "Kredi ve ek hesapta kritik karar! Merkez Bankası süreyi 2028'e kadar uzattı",
+   "baslik": "UK's Burnham highlights risks to financial system to underline cyber threat",
    "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Uzmanpara"
+    "Reuters"
    ],
-   "ilk": "2026-12-16T06:01+00:00",
-   "son": "2026-12-16T06:01+00:00",
+   "ilk": "2026-12-16T06:15+00:00",
+   "son": "2026-12-16T06:15+00:00",
    "hikaye": [
-    "turkiye-ekonomi"
+    "siber-saldirilar"
    ],
    "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Uzmanpara",
-     "baslik": "Kredi ve ek hesapta kritik karar! Merkez Bankası süreyi 2028'e kadar uzattı",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUC1MWHp5Y3lnVHlzeXdVWm14dTFzUlA0bnhxdDgycFU2ME9UNGtaZzZmdW02RlRoajQzRkRNMGNnVV9ONF9VbE9kTVpScHA1N2V0THhQT3Z3Q2dGTVotZ3ZQOWhmWXJWQUF3bG5GN1VRdjNVaThvdkhsTHNibWVKdHZVZGNnZ09VREtRdHJ6UUI5MzJYM2pNVkdLUFE0ZHpzYWVrYXFaM3pyZWtOS1JZRkxZU3JETU9yWnoxWWx2NWh6MFE?oc=5",
-     "zaman": "2026-12-16T06:01+00:00"
+     "kaynak": "Reuters",
+     "baslik": "UK's Burnham highlights risks to financial system to underline cyber threat",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY1RtbjBXZzd5V3ZzRnVVbDNWLTNadUh1REROckNZYjdiZkdNSXk4V3ZYdk8yUzVTbHM5a2F5VDFab0FhQTB0MjRYTUdhWFNFTE4zWUQxd2YxSjltQW9sWW9SSUwwLU4yV2s2dWFLajRvS3R3MG5lVmptYUdmVzJNbWJCQ2poOGtFVFNodDZYLVczcm5uY1VTdWwyMXNVYlhGa3NxZVk3cHpFdzVNcFhDSEszdFRqY3NGQUNOYlB3?oc=5",
+     "zaman": "2026-12-16T06:15+00:00"
     }
    ]
   },
   {
-   "baslik": "Oracle, Nvidia, Anthropic, Cloudflare, Pfizer, Grail, and More Stocks That Explain Today’s Market",
+   "baslik": "Long present in Silicon Valley, AI doomsday fears went mainstream in 2026",
    "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Barron's"
+    "AP News"
    ],
-   "ilk": "2026-12-16T06:01+00:00",
-   "son": "2026-12-16T06:01+00:00",
+   "ilk": "2026-12-16T06:15+00:00",
+   "son": "2026-12-16T06:15+00:00",
    "hikaye": [
-    "abd-cin-teknoloji",
     "yz-ekonomisi"
    ],
    "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Barron's",
-     "baslik": "Oracle, Nvidia, Anthropic, Cloudflare, Pfizer, Grail, and More Stocks That Explain Today’s Market",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fOGE3bmVHSDRROF9BSFRCczBnZFFHTGxjbVMyLXR1VTZzQjJEanVUSDFSNWpVb1REYU5NSzMtRkhIV1pnRnJuRTV1d092NTI1VndhNjA5Q3RPUDJSN0tjVVVEa1M?oc=5",
-     "zaman": "2026-12-16T06:01+00:00"
+     "kaynak": "AP News",
+     "baslik": "Long present in Silicon Valley, AI doomsday fears went mainstream in 2026",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRm92NTNOR0JxSGV2NGdkT0UyLVZyQVBUVVluWC11WWdNd0dvR0hwT0JEOERVR3hUX01Td2xkTGlraFljWVdjZm5YNWRXUTVLMGxzelFva240U2pWWmpEdWwwT21fT0V0NktRUVRwLXVnTjY2X0ZhSHJWeTZFc1dSWWFlcUs2aURkS1duTjZiZWFaRFRDbzF4U1J2SDZsVjdLUW80UFFZUFRrMXJ2b3FUN3h6aHg3bnVORUdkNmVuOEo0bXItbFZsdFZB?oc=5",
+     "zaman": "2026-12-16T06:15+00:00"
     }
    ]
   },
   {
-   "baslik": "Putin tuned out from G20 plenary after 'about half an hour,' Kremlin says",
+   "baslik": "Taiwan Stocks Bounce Back on Suspected Buying by Government Fund",
    "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Euronews"
+    "Bloomberg"
    ],
-   "ilk": "2026-12-16T05:45+00:00",
-   "son": "2026-12-16T05:45+00:00",
+   "ilk": "2026-12-16T06:15+00:00",
+   "son": "2026-12-16T06:15+00:00",
    "hikaye": [
-    "rusya-ukrayna"
+    "tayvan-siyaset"
    ],
    "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Euronews",
-     "baslik": "Putin tuned out from G20 plenary after 'about half an hour,' Kremlin says",
-     "link": "https://www.euronews.com/2026/12/15/putin-tuned-out-from-g20-plenary-after-about-half-an-hour-kremlin-says",
-     "zaman": "2026-12-16T05:45+00:00"
+     "kaynak": "Bloomberg",
+     "baslik": "Taiwan Stocks Bounce Back on Suspected Buying by Government Fund",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN3BmUzNRZ2JSbEVJQnBQUkR1bkV6bDhkdGV3bXRwRmVxdDZKQ1p0VFlpNjRLVi13MGc4bmV1ODRoZGRtMjBvNWZIbzNsZWhsV2N3WE9pQnZfNl9LdUVDWldUU182ZEtncndNWThnaWMxLVphdXY1S1AxWlNYRy1wV09jQWJ1NlBBaHdGUVVibDIzamUyQlJXTTZHMEp6eDRMMHRDQUY1aVVMMllReUZsMUc5MzZ4dw?oc=5",
+     "zaman": "2026-12-16T06:15+00:00"
     }
    ]
   },
   {
-   "baslik": "Saudi-led coalition says forces intercept six drones fired by Houthis",
+   "baslik": "Bank Hacks Force Europe’s Lenders to Throw Money at Defenses",
    "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Middle East Eye"
+    "Bloomberg"
    ],
-   "ilk": "2026-12-16T05:45+00:00",
-   "son": "2026-12-16T05:45+00:00",
+   "ilk": "2026-12-16T06:15+00:00",
+   "son": "2026-12-16T06:15+00:00",
    "hikaye": [
-    "abd-iran-savasi"
+    "siber-saldirilar"
    ],
    "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Middle East Eye",
-     "baslik": "Saudi-led coalition says forces intercept six drones fired by Houthis",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOENqaVlZWHhZWEZ3dEwteVZENk1kLTR3S1F6UGpqcF9yaEE2T2w3VnNiUXIzSkZadUpTejhGblhXR0pfR0pUREFabzhCS29jOUQzM2tzNjk1M2VUcUdiZW1rcDRUZGRkR2pZZko1OHdjaEotWTFXc1ZWZEVObkwtOEphb0ZFUWZpUjI0dXBGeXNrVWJsempxRTVHUUFFRzZHODBIMG5TVUtNMm5LYUhkeE1VWUp4SWc4cENNQ3pCU0I?oc=5",
-     "zaman": "2026-12-16T05:45+00:00"
+     "kaynak": "Bloomberg",
+     "baslik": "Bank Hacks Force Europe’s Lenders to Throw Money at Defenses",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNXFkbEh5REZiY244WVNlS19hLUZSTW5JeGFhWmpvQmdRYWRiVVdVVzIwdllIMlhYckdWUFBQVjZTTGVuTTN6Y1VFY3NscXEzMG9WNTZRZnlIYi1iNkpOVGRoeGVGcDk2WDJwdzlkdERtUV95WjFSVmtCNnJUNGJla24zaTJYSmNqRDRxbEtQRkZNSEN2N2FFOVJpRFlDZDRVend6MGFieDE3aFp1cnhFNA?oc=5",
+     "zaman": "2026-12-16T06:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "iOS 27.3 yayınlandı: Türkçe Siri AI sonunda geldi",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "DonanımHaber"
+   ],
+   "ilk": "2026-12-16T06:15+00:00",
+   "son": "2026-12-16T06:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "DonanımHaber",
+     "baslik": "iOS 27.3 yayınlandı: Türkçe Siri AI sonunda geldi",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU2hHTGxXZnNSZDlEaVBYcjd3ZllPUDF6NzZjMzd3eTVodmdIYnE1ajF0ZWhoQUMwTFlmd0NMTVBEMXFSWFZfQkxOcmMxQVZuNE80RHl6dmxYdXFfQ0JNR2tHY0F4N2dWeXVMY3U5SzlqOEwyVFVOaGFNcEE4bVBuUVZQdF9wM25lNlBZTHhSYlZWY1py?oc=5",
+     "zaman": "2026-12-16T06:15+00:00"
     }
    ]
   }
