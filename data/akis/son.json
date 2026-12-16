@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-16T12:01+00:00",
+ "guncelleme": "2026-12-16T12:15+00:00",
  "haber_sayisi": 3000,
  "kume_sayisi": 2287,
  "hatali_akislar": {
+  "Anadolu (EN)": "The read operation timed out",
   "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
-  "Google News TR": "HTTP Error 429: Too Many Requests",
-  "Google News Business": "HTTP Error 429: Too Many Requests"
+  "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 280,
+ "iki_kaynakli": 278,
  "kumeler": [
   {
    "baslik": "Nvidia CEO Huang acknowledged more affairs with foreigners , sources say",
@@ -235,6 +235,48 @@
      "baslik": "Trump says relationship with Putin  a positive  after united kingdom diplomatic cable leak",
      "link": "https://www.enfieldindependent.co.uk/news/national/26821785.trump-says-relationship-putin-a-positive-uk-diplomatic-cable-leak/",
      "zaman": "2026-12-16T05:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "BBC World",
+    "Bloomberg.com",
+    "Reuters",
+    "© AP via Russian Defence Ministry Press Service"
+   ],
+   "ilk": "2026-12-16T09:15+00:00",
+   "son": "2026-12-16T12:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "© AP via Russian Defence Ministry Press Service",
+     "baslik": "Live: US envoys Witkoff, Kushner arrive in Belarus for second day of prisoner swap",
+     "link": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
+     "zaman": "2026-12-16T09:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "US envoys arrive in Belarus for second day of major prisoner swap",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
+     "zaman": "2026-12-16T09:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "US Envoys Arrive in Belarus for Ukraine-Russia Prisoner Swap",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSjJ3aHpDQzVlUUEwbE9sS2UyNl85bHZyWGVaNHEzTDlwOGowMG1MMDExSUEzSUxJRjQtOWlUUDJRVllud09qTFA2aUJqeE92MzVyZ0t4QUNueGdUZTdicVdKdVdjQUU2aVRXNld3c281SmROVkdfQnJYUExsWHNuYkFQVExISFpQZENzVXRwU281Y3haRG0xVFhGMUNZc3ZxRXJkd1NCOTMxbGd2cXVGeQ?oc=5",
+     "zaman": "2026-12-16T09:15+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+     "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-16T12:15+00:00"
     }
    ]
   },
@@ -622,46 +664,6 @@
    ]
   },
   {
-   "baslik": "Trump Media shareholders approve merger with nuclear fusion developer TAE Technologies",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World",
-    "Forbes",
-    "Fox Business"
-   ],
-   "ilk": "2026-12-15T17:01+00:00",
-   "son": "2026-12-16T09:31+00:00",
-   "hikaye": [],
-   "puan": 9,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
-     "link": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
-     "zaman": "2026-12-15T17:01+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
-     "link": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
-     "zaman": "2026-12-15T17:01+00:00"
-    },
-    {
-     "kaynak": "Forbes",
-     "baslik": "Trump Media Shares Hit Another All-Time Low After Shareholders Approve Merger",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWXVydml2ZDNQczVnTkFWaG9MclpidzV0T0hvaVFkcjE5MnhSOG5vSmpFUThkS3pWQUVXc3o5anNycUZwWlNWRkp4UU05ZFpYV3hvME5odjRFYlI5TURINlpJY1dTOU8xbEdmUnRXTUVOR2RoZWhxRENBbzRiN1J0SnpadEd5bEtVdUdGN0E5RVZFVDJGcG05LWpXdUVzQWl2Vm9KLUtNX0I0SlFhVHpQR1R3MThJdEMtVkJvZDE0WkktS1JiU3VfVGtB?oc=5",
-     "zaman": "2026-12-15T20:15+00:00"
-    },
-    {
-     "kaynak": "Fox Business",
-     "baslik": "Trump Media shareholders approve merger with nuclear fusion developer TAE Technologies",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUzlUNlBEX3lVV2xMekpUZXhsd3BUb2V4b21ubVlpemR6VzlyUV9rMlZsYzVCbmdWZ1Y0ZWVlOHhPQkhfSHQzVlgzWDIwMHU4VVJxZE8xaUR1VzZGdDl6b0RYaVJwck1OTnV2U2V1WndDT3NmNl9yM0tibGxaRVZtUmJDelJXQURjeUpVekExZTRZRmJ0TFc00gGcAUFVX3lxTFBRaXE4dXYySE5kUnVSNmg0YnVWLXFKTFRsMnNOdldyMXdfb0lwcVg1cU9iZ3ZyRUJRc2Rma2RxcEZxUDlmZFRZTkJyUGhvNGVLWG5QUzBHM2tKNE02S1hGY3FaVVdCdEh0SVV4WHUxOXFNcjg3elN4NGVUUFA0b1Aybm12YnVfYkRuOHoxYkl4V3R4UGh2bnE2Q2t1OA?oc=5",
-     "zaman": "2026-12-16T09:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "MacKenzie Scott Gives Record $1 Billion to Feeding America",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -890,41 +892,6 @@
      "kaynak": "Bloomberg.com",
      "baslik": "Nvidia Faces Even More Scrutiny Over Jensen Huang",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb3kxMENGWDM1OU9YN0dndzdzNWJleDhXeHdpOVNtUDJFMlRqS3ZyNk44T1JZZ1VEZVEwMnhDU2I1NmxjTy04YjNsRjVNV3VzWG90aTVmaTBqUUxkRFhXdy01X29vdjNrRkJxM3JMd0NjVVZ2a2JRUnRNOUFzRzE3SGVkR1FnS0pJNUF4N01kY2wwakktNGtxa3V0YTA4X21rejRybGdB?oc=5",
-     "zaman": "2026-12-16T09:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "US Envoys Arrive in Belarus for Ukraine-Russia Prisoner Swap",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "Reuters",
-    "© AP via Russian Defence Ministry Press Service"
-   ],
-   "ilk": "2026-12-16T09:15+00:00",
-   "son": "2026-12-16T09:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "© AP via Russian Defence Ministry Press Service",
-     "baslik": "Live: US envoys Witkoff, Kushner arrive in Belarus for second day of prisoner swap",
-     "link": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
-     "zaman": "2026-12-16T09:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "US envoys arrive in Belarus for second day of major prisoner swap",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
-     "zaman": "2026-12-16T09:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "US Envoys Arrive in Belarus for Ukraine-Russia Prisoner Swap",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSjJ3aHpDQzVlUUEwbE9sS2UyNl85bHZyWGVaNHEzTDlwOGowMG1MMDExSUEzSUxJRjQtOWlUUDJRVllud09qTFA2aUJqeE92MzVyZ0t4QUNueGdUZTdicVdKdVdjQUU2aVRXNld3c281SmROVkdfQnJYUExsWHNuYkFQVExISFpQZENzVXRwU281Y3haRG0xVFhGMUNZc3ZxRXJkd1NCOTMxbGd2cXVGeQ?oc=5",
      "zaman": "2026-12-16T09:15+00:00"
     }
    ]
@@ -1159,37 +1126,35 @@
    ]
   },
   {
-   "baslik": "US gasoline prices fall to lowest since early March as crude oil slides 25% from late October",
+   "baslik": "Anger after French far-right party says it will attend tribute to Holocaust survivor",
    "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Anadolu (EN)",
-    "CNBC Top",
-    "CNBC World"
+    "Guardian World",
+    "The Times of Israel",
+    "© Joel Saget, AFP (File)"
    ],
-   "ilk": "2026-12-15T17:01+00:00",
-   "son": "2026-12-15T17:45+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 7.5,
+   "ilk": "2026-12-15T21:30+00:00",
+   "son": "2026-12-16T12:14+00:00",
+   "hikaye": [],
+   "puan": 7,
    "linkler": [
     {
-     "kaynak": "CNBC Top",
-     "baslik": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
-     "link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
-     "zaman": "2026-12-15T17:01+00:00"
+     "kaynak": "The Times of Israel",
+     "baslik": "French far-right party to attend Holocaust survivor tribute, defying family’s wishes",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONEV6R0tlUE9qWjlPZVJCNURKUVF3N1QtY0dYcnUtQktuWDFnSTdYN21sc25HaXpHeHdKVEt6MzJQYjBYOXdHOF9ubVdEc0pEZmdlcTNhX0phUHNsWnhlSkJZdHVRNGlJUjBMS3Z3WnVBNUduNmpVZ19IQW9RYmh4UUUtbFkwbWJ3N1dhMWxzWEs3cjFzODVwcm5LNnJCNThLNTN2NDdScE5PY0Vwb0o5SUdHVdIBuAFBVV95cUxNMFlka1oxQkNuYkdxZU5OQldOWm1kT1lDR01JUFhoT3dqS0lhNEdhM21iSnZuWXVKMGVZSGhKUVp2Q25GN1UzdGRaazJRQ2J2LVJzdnowbU9POEplbk5pcXlELUl1eVYyMFNjT3Z1YUh3VDhReFBTSHhMRTI5RFMzbGtZeHhiWm1TcjJBMkp1LWVyTlpPNm5ZdGpqUTE3dkdTclFvdFpSWGs2aDQtcEtxeG83SHMtUWFt?oc=5",
+     "zaman": "2026-12-15T21:30+00:00"
     },
     {
-     "kaynak": "CNBC World",
-     "baslik": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
-     "link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
-     "zaman": "2026-12-15T17:01+00:00"
+     "kaynak": "© Joel Saget, AFP (File)",
+     "baslik": "French far-right party to attend Holocaust survivor’s tribute, defying family's wishes",
+     "link": "https://www.france24.com/en/france/20261216-french-far-right-party-to-attend-holocaust-survivor-s-tribute-defying-family-s-wishes",
+     "zaman": "2026-12-16T07:01+00:00"
     },
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "US gasoline prices fall to lowest since early March as crude oil slides 25% from late October",
-     "link": "https://www.aa.com.tr/en/economy/us-gasoline-prices-fall-to-lowest-since-early-march-as-crude-oil-slides-25-from-late-october/4160337",
-     "zaman": "2026-12-15T17:45+00:00"
+     "kaynak": "Guardian World",
+     "baslik": "Anger after French far-right party says it will attend tribute to Holocaust survivor",
+     "link": "https://www.theguardian.com/world/2026/dec/16/french-far-right-tribute-holocaust-survivor-ginette-kolinka",
+     "zaman": "2026-12-16T12:14+00:00"
     }
    ]
   },
@@ -1749,6 +1714,34 @@
    ]
   },
   {
+   "baslik": "Ukraine and Russia begin second day of biggest prisoner swap",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Reuters"
+   ],
+   "ilk": "2026-12-16T09:31+00:00",
+   "son": "2026-12-16T12:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+     "link": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
+     "zaman": "2026-12-16T09:31+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Ukraine and Russia begin second day of biggest prisoner swap",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
+     "zaman": "2026-12-16T12:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Olympic champion Khelif beats France's Hemat to win first fight as a pro",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -1895,20 +1888,13 @@
     "Bloomberg",
     "Bloomberg.com"
    ],
-   "ilk": "2026-12-16T00:30+00:00",
+   "ilk": "2026-12-16T01:45+00:00",
    "son": "2026-12-16T11:01+00:00",
    "hikaye": [
-    "abd-cin-teknoloji",
     "abd-tarifeler"
    ],
    "puan": 6.5,
    "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Chip Wars: Trending News, Latest Updates, Analysis",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FVzZ3dnZGVk5FZWRLbWk2eTV2NmMyVVh1WXBwWllUT1lHWXU0a3ZLTnRVblA1b29iWnBRaGxrUVdvNUxNUHZPVGhIaUV4cE0?oc=5",
-     "zaman": "2026-12-16T00:30+00:00"
-    },
     {
      "kaynak": "Bloomberg",
      "baslik": "Indonesia Markets: Trending News, Latest Updates, Analysis",
@@ -1926,12 +1912,6 @@
      "baslik": "Trump’s Tariffs: Trending News, Latest Updates, Analysis",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KMUQ2UUpsWnlWUmFSUHdXYjZVcWhuLWNKNFZ1aldMaU1JRkhKeHBHbVdmdk5EZVRTeGhzUTJNMFdob0l1VHlQcHZvTEtwbHFTc0Vleg?oc=5",
      "zaman": "2026-12-16T03:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Chip Wars: Trending News, Latest Updates, Analysis",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FVzZ3dnZGVk5FZWRLbWk2eTV2NmMyVVh1WXBwWllUT1lHWXU0a3ZLTnRVblA1b29iWnBRaGxrUVdvNUxNUHZPVGhIaUV4cE0?oc=5",
-     "zaman": "2026-12-16T09:31+00:00"
     },
     {
      "kaynak": "Bloomberg.com",
@@ -2358,6 +2338,60 @@
      "baslik": "Watch Pimco Says Bonds Signal Confidence in Fed’s Inflation Fight",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMm1udFRwVjl0eXNMS21oWUMzN2oydmYzMXVId2JzUlNYajB0S2J5X2w2YTlEQ1JDQ3JyTGt0S3Z2TmpoYmVRUzhzS1cxd1RFY0pLdTZHejhZcW9GNFRLTVgyOXlsZHpUWHpqR1pnRk9URnI3S1pOYkxyZmM3TndOLWYzOGVHN2VrXzhYWi0zUXc0Yy1fdjIzeGkyQ0EtSGlieEhxd2dDR0MxRWJCV0E?oc=5",
      "zaman": "2026-12-16T09:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Chip Wars: Trending News, Latest Updates, Analysis",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-15T18:45+00:00",
+   "son": "2026-12-16T09:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna",
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Gold: Trending News, Latest Updates, Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1TbjdGc3RNbllGZXR0T2NlV0g5ZDNxS3ROdnpHenZ4bFgtd2hpMmt4UFVUaVFOTG1uT2tNcHAwVG4wa3M5WTZOZg?oc=5",
+     "zaman": "2026-12-15T18:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "War in Ukraine: Trending News, Latest Updates, Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wMmdmWUgtRFZ4SjNRLXNHQ2tWTkxKcV93M1AwU1JGc0c1TzZyYl9xeXdFRTAyM2lRTlU2ZHVWeU9Rb3M3UDVnTWZBX1VHT1IyRHJZMkhuWDJpeGs?oc=5",
+     "zaman": "2026-12-15T19:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Data Center Backlash: Trending News, Latest Updates, Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxX1llUFZiNFRDOWZybDAtb0xucmNDakxtX2M5akFDVHpmWkpFZG1nUm82bmZrNzA2ZDNDZkE1bGVPN2NzZ01lT3VDNTEwZlFPTW5xOGZsODM1SzZyelE?oc=5",
+     "zaman": "2026-12-15T20:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "The Crisis in AI: Trending News, Latest Updates, Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05elNZWi0zaXlObHRpZ2M1UGhManFaSE1WdU94MHZNenZPZ2QxUkZBNGRYYzhZSTJBdWVUa0w1bTk1amhIXzlhelV1enF4c1VRYkN1ZmN4MA?oc=5",
+     "zaman": "2026-12-15T21:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Chip Wars: Trending News, Latest Updates, Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FVzZ3dnZGVk5FZWRLbWk2eTV2NmMyVVh1WXBwWllUT1lHWXU0a3ZLTnRVblA1b29iWnBRaGxrUVdvNUxNUHZPVGhIaUV4cE0?oc=5",
+     "zaman": "2026-12-16T00:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Chip Wars: Trending News, Latest Updates, Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FVzZ3dnZGVk5FZWRLbWk2eTV2NmMyVVh1WXBwWllUT1lHWXU0a3ZLTnRVblA1b29iWnBRaGxrUVdvNUxNUHZPVGhIaUV4cE0?oc=5",
+     "zaman": "2026-12-16T09:31+00:00"
     }
    ]
   },
@@ -3170,39 +3204,6 @@
    ]
   },
   {
-   "baslik": "US trade deals with India and Vietnam signed at G20 – Ghanamma . com",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "BBC Business",
-    "Nikkei Asia",
-    "ghanamma.com"
-   ],
-   "ilk": "2026-12-15T17:01+00:00",
-   "son": "2026-12-16T05:30+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "Nikkei Asia",
-     "baslik": "US signs trade deals with Vietnam and India at G20 in Miami",
-     "link": "https://asia.nikkei.com/spotlight/g-20-summit-2/us-signs-trade-deals-with-vietnam-and-india-at-g20-in-miami",
-     "zaman": "2026-12-15T17:01+00:00"
-    },
-    {
-     "kaynak": "BBC Business",
-     "baslik": "US signs trade deals with Vietnam and India at G20",
-     "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-15T19:30+00:00"
-    },
-    {
-     "kaynak": "ghanamma.com",
-     "baslik": "US trade deals with India and Vietnam signed at G20 – Ghanamma . com",
-     "link": "https://www.ghanamma.com/2026/12/16/us-trade-deals-with-india-and-vietnam-signed-at-g20-6/",
-     "zaman": "2026-12-16T05:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "South Africa's top court strikes down rape law in landmark ruling on consent",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3751,39 +3752,6 @@
      "baslik": "Apollo’s Brightspeed Files Chapter 11 Amid Costly Fiber Rollout",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQzdnenR6QTVGZ1pZOVBDek1fVG9lQ05aeF85dU5POUQxTWVlUFZyV2oxaW1pdzFVTTktVndDMkxQLVVsWDN2c1lfczZmaDZ5MkwyWl9DSmJmZ0xNT01fR3pLSTJDRnY2alI0TTFJdUpXcGlKc0VNVU9XRWZZRXNlbTdFMDlDcmtWVmhSTXNjQ3J1VmsyM01BWTVVOG5IemdlLWY0YzhjQ1JpMVllRDVrdEI1dWU?oc=5",
      "zaman": "2026-12-15T23:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Canada Looks to Mexico, Brazil as It Forms Alliance to Counter Trump",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com",
-    "Yahoo Finance"
-   ],
-   "ilk": "2026-12-15T18:45+00:00",
-   "son": "2026-12-15T23:15+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "Brazil, Canada, Mexico to Form Group to Counter Trump Influence",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWXdSYkQyb19EZHFkSV9TU3VMNUkyN3FGX2JKMDRfZXRqMmVEMVpMcE9QVXZDR2RtTW1qczVpXzZFdmc1V2JOOGZpV0ZzaTNfeV9LWTNxeXhDM21tSWxXWXBaNEUzNDdQc3gwR200ZzhBTlkzcjcxMGE2SDRtRVhYYnlNeDdFaklFSjMwWEpyNkVCeTRGNllVeE9IMVc?oc=5",
-     "zaman": "2026-12-15T18:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Canada Looks to Mexico, Brazil as It Forms Alliance to Counter Trump",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWEQ3Y1ZvcWxaM0NEbU1lZ1k3LVp4VGFiS1IycHpBaDg2VlRVVDYtMmlITWJ3N0dPVlNBenBQX0o0dWpEQnFkX21LR0NmTlFyTkY1VGZ5d05VSGoyOE9sNG13ZUx5U3kzcURYb0VuTlY0N3BWQUlDTThPSEZ6anRianplMWxsTnhwaXJYMjY2a2NxaW02UDUzbUJicl9zLTZSaEtxdU5lZFd0RjdyMW9jZllkSQ?oc=5",
-     "zaman": "2026-12-15T22:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Canada Looks to Mexico, Brazil as It Forms Alliance to Counter Trump",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWEQ3Y1ZvcWxaM0NEbU1lZ1k3LVp4VGFiS1IycHpBaDg2VlRVVDYtMmlITWJ3N0dPVlNBenBQX0o0dWpEQnFkX21LR0NmTlFyTkY1VGZ5d05VSGoyOE9sNG13ZUx5U3kzcURYb0VuTlY0N3BWQUlDTThPSEZ6anRianplMWxsTnhwaXJYMjY2a2NxaW02UDUzbUJicl9zLTZSaEtxdU5lZFd0RjdyMW9jZllkSQ?oc=5",
-     "zaman": "2026-12-15T23:15+00:00"
     }
    ]
   },
@@ -4623,87 +4591,6 @@
    ]
   },
   {
-   "baslik": "Stock Movers: Nvidia, Oracle, Pfizer",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-15T17:01+00:00",
-   "son": "2026-12-15T23:15+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Stock Movers: Oracle, Tesla, Absci",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbW1MTnJtYWFqelR0U3haTTFFYWo2RDY0TFFpRkJhT3AwSTl1dzJHVFZBVnZVWUlTaWxkSjhTVGJnVmZmRkpmSG9YRTVraGNIZXlkZy16ZjVXRnhvQkUwUGxoRGF1OHpCNUdJS000enRiRHdtZ2xrMS1hcjFqT3hmd3dneFlaRV9jck9lT2NUTzI?oc=5",
-     "zaman": "2026-12-15T17:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Stock Movers: Oracle, Absci, Chipotle",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUENwanh1VmxWS3kwUlNXQ0pLNFhFSG1aS19waDNMS1FaSlZ4TTE5UkVnTThnd0xOQmJFUExfcmRYUHU3ZzNxbThwVDMyeGFLNUw2ODhvTWJnVUVwa0xSLWwyWGZDRkZhVVg1dktsT2c3cjMxV1ZUTHAwXzhudUxxamdCek83MVF3c2xQWDVuSm5IbDBl?oc=5",
-     "zaman": "2026-12-15T20:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Stock Movers: Oracle, Anthropic, Nvidia",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWXhSNTJPR3JockZFajA5bW1tUkN1TEJxdTN2eWp5RjZITWd1MGJxbENfdkhicTd2WTZJX1FXQkF0ZkdaWDJ2Ty15eXZ4VklLMzM0akdZSmJKV29wWEdRV3ppYWFVRUJvbEFOVG5mZkoxRWxray1DUEVmcGFNM09kN3JlOHhUdmdYY2lBckJiV1c2dGNpMThj?oc=5",
-     "zaman": "2026-12-15T22:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Stock Movers: Nvidia, Oracle, Pfizer",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTUN5RG8yMDhoMnpZSzZxTlZ0TmxzRU5KXzZRWkdrcUo2Qmx6NDJSLTQxbkRReF9jU2tXUjdqMGNudEc0WDlmalRlUzhkNUN4ZUg4dElPUHp1Z3VZOTg2d3Zhc0otUmt3UngyX3hWOHNrcWdkNWxQRUhpR29zZHRYU0FRVjdRaHFVQUhLZU5yVnpMLW8?oc=5",
-     "zaman": "2026-12-15T23:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Stock Movers: Oracle, Anthropic, Nvidia",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWXhSNTJPR3JockZFajA5bW1tUkN1TEJxdTN2eWp5RjZITWd1MGJxbENfdkhicTd2WTZJX1FXQkF0ZkdaWDJ2Ty15eXZ4VklLMzM0akdZSmJKV29wWEdRV3ppYWFVRUJvbEFOVG5mZkoxRWxray1DUEVmcGFNM09kN3JlOHhUdmdYY2lBckJiV1c2dGNpMThj?oc=5",
-     "zaman": "2026-12-15T23:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Stock Movers: Nvidia, Oracle, Pfizer",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTUN5RG8yMDhoMnpZSzZxTlZ0TmxzRU5KXzZRWkdrcUo2Qmx6NDJSLTQxbkRReF9jU2tXUjdqMGNudEc0WDlmalRlUzhkNUN4ZUg4dElPUHp1Z3VZOTg2d3Zhc0otUmt3UngyX3hWOHNrcWdkNWxQRUhpR29zZHRYU0FRVjdRaHFVQUhLZU5yVnpMLW8?oc=5",
-     "zaman": "2026-12-15T23:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Merz Basks in Trump’s Praise for His Dressing Down of Putin",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-15T17:01+00:00",
-   "son": "2026-12-15T23:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Merz Basks in Trump’s Praise for His Dressing Down of Putin",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMjRBTW1tNUJMZk54NVhuaXdrSks3VEFkV2lwM2t3cklEc0xHTm5FLUxseFZTOE9yRF9lUldBdG1YSlJheDh3V0t0SkhCdWszV1FNSmZGLTlWZVotVWF5cVJxaEVsem1UVHN0QmE2TE1YbXdzLUJWcFY2V29tLU5VZlVld2tud3lYMklVeEI4dUVIX0xFZTZibUxHeXNFWERXTWpqcUNkQll5dnlGYTRHcHpMckZYeWtWOFJySDZLU1hBYzdIOGl5MzhtYw?oc=5",
-     "zaman": "2026-12-15T17:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Merz Basks in Trump’s Praise for His Dressing Down of Putin",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzFHV3Nva182NG1KZ2QtNmJUOVFncjZnMlZDYzdmNjhOS3F2M2M4bllpcU5RMHFQLTlqVGZrcnp6UzMwWThDX1dTbWFmOXllMnd0MnNIYk1LdEQ0OVpwNGZpNmJTZlRXWDkxY3ViWnFadHlGYjhCbzg3TWJodnMxRzJXRzdDX1VKa2VWRHlLVVlDM28xUmtaNDVic1l3TXpPVkRPckNLcXotbWR4clY0?oc=5",
-     "zaman": "2026-12-15T23:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4756,6 +4643,53 @@
      "kaynak": "CNBC World",
      "baslik": "Nvidia shares fall below $120 mark to lowest close since May 2025",
      "link": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+     "zaman": "2026-12-15T23:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Stock Movers: Nvidia, Oracle, Pfizer",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-15T20:15+00:00",
+   "son": "2026-12-15T23:15+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Stock Movers: Oracle, Absci, Chipotle",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUENwanh1VmxWS3kwUlNXQ0pLNFhFSG1aS19waDNMS1FaSlZ4TTE5UkVnTThnd0xOQmJFUExfcmRYUHU3ZzNxbThwVDMyeGFLNUw2ODhvTWJnVUVwa0xSLWwyWGZDRkZhVVg1dktsT2c3cjMxV1ZUTHAwXzhudUxxamdCek83MVF3c2xQWDVuSm5IbDBl?oc=5",
+     "zaman": "2026-12-15T20:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Stock Movers: Oracle, Anthropic, Nvidia",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWXhSNTJPR3JockZFajA5bW1tUkN1TEJxdTN2eWp5RjZITWd1MGJxbENfdkhicTd2WTZJX1FXQkF0ZkdaWDJ2Ty15eXZ4VklLMzM0akdZSmJKV29wWEdRV3ppYWFVRUJvbEFOVG5mZkoxRWxray1DUEVmcGFNM09kN3JlOHhUdmdYY2lBckJiV1c2dGNpMThj?oc=5",
+     "zaman": "2026-12-15T22:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Stock Movers: Nvidia, Oracle, Pfizer",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTUN5RG8yMDhoMnpZSzZxTlZ0TmxzRU5KXzZRWkdrcUo2Qmx6NDJSLTQxbkRReF9jU2tXUjdqMGNudEc0WDlmalRlUzhkNUN4ZUg4dElPUHp1Z3VZOTg2d3Zhc0otUmt3UngyX3hWOHNrcWdkNWxQRUhpR29zZHRYU0FRVjdRaHFVQUhLZU5yVnpMLW8?oc=5",
+     "zaman": "2026-12-15T23:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Stock Movers: Oracle, Anthropic, Nvidia",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWXhSNTJPR3JockZFajA5bW1tUkN1TEJxdTN2eWp5RjZITWd1MGJxbENfdkhicTd2WTZJX1FXQkF0ZkdaWDJ2Ty15eXZ4VklLMzM0akdZSmJKV29wWEdRV3ppYWFVRUJvbEFOVG5mZkoxRWxray1DUEVmcGFNM09kN3JlOHhUdmdYY2lBckJiV1c2dGNpMThj?oc=5",
+     "zaman": "2026-12-15T23:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Stock Movers: Nvidia, Oracle, Pfizer",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTUN5RG8yMDhoMnpZSzZxTlZ0TmxzRU5KXzZRWkdrcUo2Qmx6NDJSLTQxbkRReF9jU2tXUjdqMGNudEc0WDlmalRlUzhkNUN4ZUg4dElPUHp1Z3VZOTg2d3Zhc0otUmt3UngyX3hWOHNrcWdkNWxQRUhpR29zZHRYU0FRVjdRaHFVQUhLZU5yVnpMLW8?oc=5",
      "zaman": "2026-12-15T23:15+00:00"
     }
    ]
@@ -5069,6 +5003,40 @@
    ]
   },
   {
+   "baslik": "Putin: Will Take Donbas, Brazil, Canada, Mexico Counter Trump",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg.com",
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-15T18:45+00:00",
+   "son": "2026-12-15T20:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Putin: Aim to Take Donbas; Brazil, Canada, Mexico Counter Trump",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM2ZDWEw4WFdYal84b0M3WmVUMW5sZFJfckV5S2VPQTN6QnZaTGJVbi1MWXZoNlpQd3NzUnRoZUp4M3IyUEd6Rlo5MVQtdDRvaDhHWmNMbG9OYzgzTUU3UC1iUzdtWG5kZFRVQU9xVVhDLVZDOGlaYkVEdWZ4QUpPTW1PVXJUZkFYc0JxZkVDR1ZBblZQNS1vMHZVMlZWbklrR29Gb2tiSzlqYzA?oc=5",
+     "zaman": "2026-12-15T18:45+00:00"
+    },
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Brazil, Canada, Mexico to Form Group to Counter Trump Influence",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWXdSYkQyb19EZHFkSV9TU3VMNUkyN3FGX2JKMDRfZXRqMmVEMVpMcE9QVXZDR2RtTW1qczVpXzZFdmc1V2JOOGZpV0ZzaTNfeV9LWTNxeXhDM21tSWxXWXBaNEUzNDdQc3gwR200ZzhBTlkzcjcxMGE2SDRtRVhYYnlNeDdFaklFSjMwWEpyNkVCeTRGNllVeE9IMVc?oc=5",
+     "zaman": "2026-12-15T18:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Putin: Will Take Donbas, Brazil, Canada, Mexico Counter Trump",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaDJwdjV0ajVNOVJxdXBNQUhSMWtsX0NvN2VhVGxvVHJyZ01SMGVEWnUzQlhOMF9ESFpDT2ZIaEJxSW9RTGhENG03LXZnZXo5eUJudDVfdnliY3F6QXQ5blVuVXlqdE5OQ3JkTUpzcGFqLTJiM2pDZzM2UnYtX0FjbW84eDZfdi1mTXlXSFdoamxFNnhiTHctUS1NdjVkdGVNX21kS2dsVnY?oc=5",
+     "zaman": "2026-12-15T20:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Kushner and Witkoff repeatedly decline to say whether Russia illegally invaded Ukraine",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5319,6 +5287,122 @@
      "baslik": "European leaders confront Putin over Ukraine war at G20 summit",
      "link": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
      "zaman": "2026-12-15T17:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Hrant Dink cinayeti: 'Silah atışlarının tamamından Samast sorumlu olmayabilir'",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC",
+    "BBC Türkçe"
+   ],
+   "ilk": "2026-12-16T09:01+00:00",
+   "son": "2026-12-16T12:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "BBC Türkçe",
+     "baslik": "Hrant Dink cinayeti: 'Silah atışlarının tamamından Samast sorumlu olmayabilir'",
+     "link": "https://www.bbc.com/turkce/articles/c6lykepxyxkvo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-16T09:01+00:00"
+    },
+    {
+     "kaynak": "BBC",
+     "baslik": "Hrant Dink cinayeti: 'Silah atışlarının tamamından Samast sorumlu olmayabilir'",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4zd3FFOE9LbFFQT3hsa2xSY3N3Ulp2MTQyZy1aY2FRYUYwV0NLaUl1Q3JIbTNHOUwyUHVDcmh4MlpVUTRzX2NQdWlNd2k2YUxaSjRYRmV0d2VKdXZtLUE?oc=5",
+     "zaman": "2026-12-16T12:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Far-right British activist known as Tommy Robinson avoids jail term for harassing journalists",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-16T09:39+00:00",
+   "son": "2026-12-16T12:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Tommy Robinson due to be sentenced for harassing journalists – live updates",
+     "link": "https://www.theguardian.com/uk-news/live/2026/dec/16/tommy-robinson-sentenced-court-harassing-journalists-mailonline-latest-news-updates",
+     "zaman": "2026-12-16T09:39+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Tommy Robinson being sentenced for harassing journalists – live updates",
+     "link": "https://www.theguardian.com/uk-news/live/2026/dec/16/tommy-robinson-sentenced-court-harassing-journalists-mailonline-latest-news-updates",
+     "zaman": "2026-12-16T11:58+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Tommy Robinson avoids jail after harassing journalists – live updates",
+     "link": "https://www.theguardian.com/uk-news/live/2026/dec/16/tommy-robinson-sentenced-court-harassing-journalists-mailonline-latest-news-updates",
+     "zaman": "2026-12-16T12:11+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Far-right British activist known as Tommy Robinson avoids jail term for harassing journalists",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdUtQV3FKbWdEdzZ3Mm4zbFZnMVRucnRjc2xTOUx3RVZzQmhIS1hjM1VqOUlPSVlKOWZ0dF9mV1pSWlVmTlF6QkR5R1V1QTZ1MmxXVnVDVU1BazBuV25YTmtNMUJEWmlrUzNaUjFNWHBRaHc3cnpVZkF0S1d6Y3YzMktfVUNJbWppOFY4VzViU3ItOEljdkZtckZBUWk?oc=5",
+     "zaman": "2026-12-16T12:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Conjoined twins die in Gaza as Israeli siege blocks medical evacuation",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Middle East Eye"
+   ],
+   "ilk": "2026-12-16T10:15+00:00",
+   "son": "2026-12-16T12:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Conjoined Palestinian twins die in Gaza after Israeli restrictions prevent medical evacuation",
+     "link": "https://www.aa.com.tr/en/middle-east/conjoined-palestinian-twins-die-in-gaza-after-israeli-restrictions-prevent-medical-evacuation/4161084",
+     "zaman": "2026-12-16T10:15+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Conjoined twins die in Gaza as Israeli siege blocks medical evacuation",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYzJtcEt0YlV0WnFKTm1FZzAtTVYzTXIweUd6Uzg5RVRKbEd2ZjZ3cEhEMzBqajB5XzR5U2dTT1lHX3ZGY1prSnYxRUJpWWR5Snc4TEpBR1JYUHIzaFBuVXM1SmJtR0tQT28tMU9FanAxTzRjcUMyZ3BLMWlRZGRuNEN5OGhtZkN0TFRFMmthYURyX2IwaVQtbncyenRTVE5F?oc=5",
+     "zaman": "2026-12-16T12:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Malatya'da 4,7 büyüklüğünde deprem",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Hürriyet",
+    "NTV Haber"
+   ],
+   "ilk": "2026-12-16T11:30+00:00",
+   "son": "2026-12-16T12:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Hürriyet",
+     "baslik": "Malatya’da 4,7 büyüklüğünde deprem",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSkpoV05SLW91NW9SUUVaWnhFVGV2OTg1dXFzX2tXSW11enRPMzh1dkxPOGxCSzQ4bnRKZVV6eVFwZjVrY2tLQl9ycWFnQ1FxajJTb0FsV0ViVE9nanVzb3BEX2ZDQkI2emR0MlhGU09WMUVzMmRibUVPd1lOTkRnZV9zRQ?oc=5",
+     "zaman": "2026-12-16T11:30+00:00"
+    },
+    {
+     "kaynak": "NTV Haber",
+     "baslik": "Malatya'da 4,7 büyüklüğünde deprem",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DRnpac3pSQjZiaGZ5a05ROUxzdlVjbnFLUWJvTEk1NS1uQWhhbDRTc1IyTWo5NDUtNFlWT0c5aFJ1djNHLVNQOWRNRFFnNDFxN0V3Z0tQcmtvYXh3cllGUXZDaDRKamdMMmxCTFhEWU1vckZ0TXAxRG43Y9IBgAFBVV95cUxOQVhuMWlDNWIxcnFtU2FXY1I5VHg0ZjV3QVU3NnpzOHV1UmVjQThsSEljWlkxbXBqTDVDakNwYy1XRDN5VU9CQ24xYUdXR2dWaXhQOWhRR3V3NWhKZTE0T2VOUWNCb09xTzhvdW5OZ2tLVGtXUGhaOUl3NHB1am11NQ?oc=5",
+     "zaman": "2026-12-16T12:15+00:00"
     }
    ]
   },
@@ -6348,84 +6432,6 @@
      "kaynak": "Bloomberg.com",
      "baslik": "Inwit’s Top Investors to Pool Stakes, Plan Take-Private Offer",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU0t4eUd1cDZOcFVTMjhwNVZqQTVxYTJadDdnUEp1d2JUa3laTjJnbzF2b01KeTd0QUNrVElBaHRvWXh1ZnVsUkN3SzBPUVZ3bHpUNnhISnFld3pUdWdHSFJrYXRVTEJ0anhybEk4U1hRMWs3QTBXRnVFdTExbWJmTHpZU1RZUFhhaEpMaXlzdW96NkVjbTdsZVJjSENpRW9xVl9WclZINW5icEQ1c3d5Mw?oc=5",
-     "zaman": "2026-12-16T08:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "UK’s Gas Supply Surge Masks Deeper Winter Energy Risks",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-16T08:31+00:00",
-   "son": "2026-12-16T08:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "UK’s Gas Supply Surge Masks Deeper Winter Energy Risks",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMldwRENBLXBSZURrQlZXajRBRXhNZl9JQXdveXNwOVdmd3hOZWVObDRnMW1RdjV0akFrZ0hjT2x1M3pBUWVHX21mdDBCY2NncGtKbUFiSG1jaTg2dGJlUzFTWjZLSVlNd2wzVFZtcUVwMEJSc0pmd1k2M3c3QnlWazdZelo2RFBzZTh3a1RLbVI2NWpNSU9meGM0dWZFMzRpZW5nRGVpT2g?oc=5",
-     "zaman": "2026-12-16T08:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "UK’s Gas Supply Surge Masks Deeper Winter Energy Risks",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMldwRENBLXBSZURrQlZXajRBRXhNZl9JQXdveXNwOVdmd3hOZWVObDRnMW1RdjV0akFrZ0hjT2x1M3pBUWVHX21mdDBCY2NncGtKbUFiSG1jaTg2dGJlUzFTWjZLSVlNd2wzVFZtcUVwMEJSc0pmd1k2M3c3QnlWazdZelo2RFBzZTh3a1RLbVI2NWpNSU9meGM0dWZFMzRpZW5nRGVpT2g?oc=5",
-     "zaman": "2026-12-16T08:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Watch Strong Stocks Rebound Is No Green Light: Market Analysis",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-16T08:31+00:00",
-   "son": "2026-12-16T08:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Watch Strong Stocks Rebound Is No Green Light: Market Analysis",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR2Ixc2ZVWnVwb25rWTBpRTQ1V3RCWDdIZUZ1Y1JjVGRWT0NkcDBHZENYMWd3OHV4WFUzVWs0SndYY19iZnVJNWdKUEpOWS1qZ1Zyd0VycllQcUFOaXpZb19XMkhPdG1rczRwX3ZINjFUTlhVXy00UFU3dlMxZ0J2MWZFNmg0NV9OMjltRlJTaDBoN0dfTXJqTU52WUVqaG9VcFl1eFBQOGVjdFdmOFE?oc=5",
-     "zaman": "2026-12-16T08:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Strong Stocks Rebound Is No Green Light: Market Analysis",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR2Ixc2ZVWnVwb25rWTBpRTQ1V3RCWDdIZUZ1Y1JjVGRWT0NkcDBHZENYMWd3OHV4WFUzVWs0SndYY19iZnVJNWdKUEpOWS1qZ1Zyd0VycllQcUFOaXpZb19XMkhPdG1rczRwX3ZINjFUTlhVXy00UFU3dlMxZ0J2MWZFNmg0NV9OMjltRlJTaDBoN0dfTXJqTU52WUVqaG9VcFl1eFBQOGVjdFdmOFE?oc=5",
-     "zaman": "2026-12-16T08:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Zara Owner Tops LVMH in Market Value for First Time Since 2017",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-16T08:31+00:00",
-   "son": "2026-12-16T08:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Zara Owner Tops LVMH in Market Value for First Time Since 2017",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV2NYLUJ2aDQ1MlJ5U0RQSlN6QndBc21mYU83dmRkV08xLURDM2dmT0tMSDdiOFQ4TzFjalFTaFJQUGdrZ1dfWHNIcTJETlBDQmVOLXRDeGhQOVd0eWllNmJXMXk0MEZLQnNIek15THJ0S0N1YVdlbUNMSnpzenI2WmoxdDQ1MW94czdoU1hqOHpGbnM3cVQtVHBUS1ljd3lYVnIta3M1YUFORGVBZXRhQTE4OA?oc=5",
-     "zaman": "2026-12-16T08:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Zara Owner Tops LVMH in Market Value for First Time Since 2017",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV2NYLUJ2aDQ1MlJ5U0RQSlN6QndBc21mYU83dmRkV08xLURDM2dmT0tMSDdiOFQ4TzFjalFTaFJQUGdrZ1dfWHNIcTJETlBDQmVOLXRDeGhQOVd0eWllNmJXMXk0MEZLQnNIek15THJ0S0N1YVdlbUNMSnpzenI2WmoxdDQ1MW94czdoU1hqOHpGbnM3cVQtVHBUS1ljd3lYVnIta3M1YUFORGVBZXRhQTE4OA?oc=5",
      "zaman": "2026-12-16T08:45+00:00"
     }
    ]
