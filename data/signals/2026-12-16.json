@@ -241,6 +241,288 @@
    ],
    "yonlendirme": "Zayıf sinyal",
    "hikaye": "abd-iran-savasi"
+  },
+  {
+   "id": "xinhua-trump-xi-cip",
+   "ogle": true,
+   "class": "YEŞİL",
+   "delta": 0,
+   "sorular": {},
+   "lr": "",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "Xinhua: Trump, G20 sonrası Xi'ye ABD'nin Çin'e daha fazla çip ihraç etmeye istekli olduğunu söyledi. Beyaz Saray ya da Ticaret Bakanlığı teyidi yok.",
+   "rationale": "Tek asıl kaynak Xinhua (taraf açıklaması); CNBC, Yahoo, Digitimes, Seoul Economic Daily aynı haberi aktarıyor, bağımsız ikinci kaynak sayılmaz. Haber kapısı 5 (haberdir) ama olgu doğrulanmadığı için sayı oynamadı: on-abdcin-h200-iptal (31), pk-2026-11-21-nvidia-cin-cip (15), nv-3 (47) değişmedi. İzleme listesine alındı (bitiş 23.12).",
+   "sources": [
+    "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+    "https://www.yahoo.com/news/politics/articles/trump-says-u-willing-export-053456679.html",
+    "https://digitimes.com/news/a20261216PD241/chips-xi-jinping-taiwan-donald-trump-tv.html"
+   ],
+   "yonlendirme": "İzleme",
+   "hikaye": "abd-cin-teknoloji"
+  },
+  {
+   "id": "nvidia-ny-bassavci-sorusturma",
+   "ogle": true,
+   "class": "KIRMIZI ÇİZGİ",
+   "delta": 0,
+   "sorular": {},
+   "lr": "",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "Reuters ve WSJ: New York Başsavcılığı, Huang'ın ilişkileri ve Megaspeed bağlantılı işlemler nedeniyle Nvidia hakkında inceleme başlattı. Huang'ın yabancı uyruklularla başka ilişkileri de olduğuna dair kaynaklı haberler (CNBC, Reuters, Sky, AFP).",
+   "rationale": "Kırmızı çizgi — olasılık yok (§9: süren soruşturma; adı geçen kişinin hukuki durumu ve özel hayatı). Kurumsal yönetim tarafı akşam Dosya'daki Nvidia maddesine yalnız olgu olarak (soruşturma açıldı) eklenebilir; kişisel iddialar içerikte kullanılmaz.",
+   "sources": [
+    "Reuters: Exclusive — New York Attorney General Probes Nvidia (akış kümesi, 04:45 UTC)",
+    "WSJ (akış kümesi)",
+    "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
+   ],
+   "yonlendirme": "Signals (kırmızı çizgi — olasılık yok)",
+   "hikaye": "nvidia-huang"
+  },
+  {
+   "id": "tr-sorusturmalar-ogle",
+   "ogle": true,
+   "class": "KIRMIZI ÇİZGİ",
+   "delta": 0,
+   "sorular": {},
+   "lr": "",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "event": "Türkiye'de iki soruşturma gelişmesi: Kaşif Kozinoğlu soruşturmasında iki oyuncu gözaltına alındı; Adalet Bakanı fon soruşturmasında 679 şüpheli olduğunu söyledi.",
+   "rationale": "Kırmızı çizgi — olasılık yok (§9-1 süren soruşturma, §9-3 adı geçen kişilerin hukuki durumu).",
+   "sources": [
+    "Diken, Haber 7, NTV Haber (akış kümesi)",
+    "BBC Türkçe, Bloomberg HT (akış kümesi)"
+   ],
+   "yonlendirme": "Signals (kırmızı çizgi — olasılık yok)"
+  },
+  {
+   "id": "hatay-kirikhan-3-9",
+   "ogle": true,
+   "class": "KIRMIZI ÇİZGİ",
+   "delta": 0,
+   "sorular": {},
+   "lr": "",
+   "haber_kapisi": {
+    "olcek": 0,
+    "yenilik": 0,
+    "acik_uc": 0,
+    "puan": 0
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "event": "AFAD: Hatay Kırıkhan'da 07:09 TSİ'de 3,9 büyüklüğünde, 5,4 km derinlikte deprem. Hasar ya da yaralı bildirilmedi.",
+   "rationale": "Kırmızı çizgi — olasılık yok (§9-5 deprem). Haber değeri düşük; içerik yok.",
+   "sources": [
+    "https://www.cnnturk.com/turkiye/son-dakika-deprem-16-aralik-az-once-deprem-mi-oldu-nerede-kac-buyuklugunde-afad-kandilli-rasathanesi-son-depremler-listesi-3507662",
+    "https://www.cumhuriyet.com.tr/turkiye/son-dakika-depremler-hatay-da-deprem-mi-oldu-16-aralik-2026-nerede-ne-zaman-deprem-oldu-2565317"
+   ],
+   "yonlendirme": "Signals (kırmızı çizgi — olasılık yok)"
+  },
+  {
+   "id": "erdogan-made-in-eu",
+   "ogle": true,
+   "class": "YEŞİL",
+   "delta": 0,
+   "sorular": {},
+   "lr": "",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 2,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "event": "Erdoğan, G20'de Merz ve Macron'la görüşmelerinde AB'nin 'Made in EU' taslağının Türkiye'yi dışlamasının Gümrük Birliği'ne aykırı olduğunu söyledi.",
+   "rationale": "Ekim'den beri süren itirazın lider düzeyinde tekrarı; bedelsiz söz, sicilde bağlı soru yok. Haber kapısı 3 → Zayıf Sinyal. AB taslağı kesinleşince ihracatçıya değen soru açılabilir (K=2).",
+   "sources": [
+    "https://www.sozcu.com.tr/erdogan-dan-merz-e-made-in-eu-itirazi-gumruk-birligi-ne-aykiri-p389983",
+    "https://www.cumhuriyet.com.tr/turkiye/erdogan-dan-merz-e-made-in-eu-tepkisi-gumruk-birligi-ne-aykiri-2565306",
+    "https://gazeteoksijen.com/turkiye/erdogan-macron-ve-merz-ile-gorustu-made-in-eu-gumruk-birligine-aykiri-299552"
+   ],
+   "yonlendirme": "Zayıf sinyal"
+  },
+  {
+   "id": "woolworths-2027",
+   "ogle": true,
+   "class": "YEŞİL",
+   "delta": 0,
+   "sorular": {},
+   "lr": "",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Woolworths, siber saldırıyla duran çevrimiçi satışın 2027'den önce düzelmeyeceğini açıkladı.",
+   "rationale": "Sabah Dosya'ya giren olayın güncellemesi (Reuters, Bloomberg, AFP, Guardian). Yeni olay değil; akşam turu Dosya siber maddesine bir cümle olarak ekleyebilir.",
+   "sources": [
+    "Reuters, Bloomberg, AFP, Guardian World (akış kümesi, 06:41 UTC)"
+   ],
+   "yonlendirme": "Dosya maddesi güncellemesi (akşam turuna not)"
+  },
+  {
+   "id": "ingiltere-tufe-3-6",
+   "ogle": true,
+   "class": "YEŞİL",
+   "delta": 0,
+   "sorular": {},
+   "lr": "",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "İngiltere'de yıllık enflasyon Kasım'da %3,6'da sabit kaldı; altı ayda ilk kez değişmedi, sterlin beklentinin altındaki veriyle geriledi.",
+   "rationale": "Sicilde bağlı soru yok; haber kapısı 3. Zayıf Sinyal.",
+   "sources": [
+    "Reuters, Anadolu (EN): UK annual inflation holds steady at 3.6% (akış kümesi)",
+    "Bloomberg (akış kümesi)"
+   ],
+   "yonlendirme": "Zayıf sinyal"
+  },
+  {
+   "id": "kuzey-kore-firlatma",
+   "ogle": true,
+   "class": "YEŞİL",
+   "delta": 0,
+   "sorular": {},
+   "lr": "",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Güney Kore ordusu: Kuzey Kore denize en az bir kimliği belirsiz cisim fırlattı (dünkü nükleer duruş açıklamasından bir gün sonra).",
+   "rationale": "Beklenen tırmanma adımı; pk-2026-12-01-trump-kim-gorusme (18) değişmedi. Haber kapısı 2.",
+   "sources": [
+    "AP News, Euronews (akış kümesi, 08:15 UTC)"
+   ],
+   "yonlendirme": "Zayıf sinyal",
+   "hikaye": "kore-yarimadasi"
+  },
+  {
+   "id": "hindistan-maden-patlama",
+   "ogle": true,
+   "class": "YEŞİL",
+   "delta": 0,
+   "sorular": {},
+   "lr": "",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 0,
+    "puan": 1
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Hindistan'da kömür madeni patlamasında ölü sayısı 18'e yükseldi; kurtulan bulunması beklenmiyor.",
+   "rationale": "Kaza; sicilde soru yok, haber kapısı 1.",
+   "sources": [
+    "Reuters, Al Jazeera, DW, Anadolu (akış kümesi)"
+   ],
+   "yonlendirme": "Zayıf sinyal"
+  },
+  {
+   "id": "tsmc-teksas",
+   "ogle": true,
+   "class": "YEŞİL",
+   "delta": 0,
+   "sorular": {},
+   "lr": "",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Teksas valisi: TSMC 22,6 milyar dolarlık yeni çip kampüsü için Teksas'ı seçti.",
+   "rationale": "Asıl kaynak Reuters (aol aktarımı); ikinci bağımsız kaynak yok. Haber kapısı 2.",
+   "sources": [
+    "Reuters (akış kümesi, 03:45 UTC)",
+    "https://www.aol.com/articles/tsmc-picks-texas-22-6-032253000.html"
+   ],
+   "yonlendirme": "Zayıf sinyal"
+  },
+  {
+   "id": "arjantin-swap",
+   "ogle": true,
+   "class": "YEŞİL",
+   "delta": 0,
+   "sorular": {},
+   "lr": "",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "ABD Hazinesi Arjantin'le 20 milyar dolarlık swap hattını yenilediğini doğruladı; IMF program incelemesinde 900 milyon dolar serbest bıraktı.",
+   "rationale": "Sabah penceresinin sonunda düştü, işlenmemişti. Haber kapısı 3; soru yok.",
+   "sources": [
+    "AP News, Euronews (akış kümesi)",
+    "Reuters, Bloomberg: IMF releases $900M (akış kümesi)"
+   ],
+   "yonlendirme": "Zayıf sinyal"
   }
- ]
+ ],
+ "ogle": {
+  "tarama": "16.12 04:00 → 12:20 TSİ",
+  "not": "Ana akış adayı yok; Dosya'ya yeni madde yok. Xinhua'nın Trump–Xi çip açıklaması izlemeye alındı (tek asıl kaynak, Beyaz Saray teyidi yok). 3 kırmızı çizgi kaydı (Nvidia NY soruşturması ve Huang iddiaları, Türkiye'deki soruşturmalar, Hatay 3,9 deprem). 6 zayıf sinyal. Woolworths güncellemesi akşam Dosya siber maddesine not. Ses ve İz 07.12'de kapandığı için aday eklenmedi. KISIT: sayfa okuma (WebFetch) çoğu kaynakta izin beklediği için engellendi; olgular akış kümesi başlıklarıyla ve iki ayrı yayıncı şartıyla değerlendirildi, rakam içeren yeni iddia sayı oynatmadı."
+ }
 }
