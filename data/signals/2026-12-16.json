@@ -519,10 +519,130 @@
     "Reuters, Bloomberg: IMF releases $900M (akış kümesi)"
    ],
    "yonlendirme": "Zayıf sinyal"
+  },
+  {
+   "id": "s400-endonezya-erdogan",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-02-s400-resmi-devir": [
+     35,
+     40
+    ]
+   },
+   "lr": "1,25",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.22,
+   "K": 3,
+   "onem": 0.66,
+   "turkiye_bagi": 2,
+   "event": "Erdoğan G20 dönüş uçağında Endonezya ile S-400 teması olduğunu, Rusya ile yakın istişarede olduklarını söyledi; F-35 sözünü olumlu karşıladı.",
+   "rationale": "Alıcı ilk kez Türk tarafınca anıldı; ama niyet beyanı, Endonezya 14.12'de alım planı olmadığını söyledi, Rusya onayı şart. LR 1,25 → 35→40. CAATSA (22) değişmedi.",
+   "sources": [
+    "https://www.defensenews.com/pentagon/2026/12/16/erdogan-says-turkey-in-talks-with-indonesia-russia-over-offloading-s-400/",
+    "https://www.al-monitor.com/originals/2026/12/turkeys-erdogan-says-talks-indonesia-russia-over-s-400-missile-systems",
+    "AP, Al Jazeera (akış kümesi)"
+   ],
+   "yonlendirme": "Dosya",
+   "hikaye": "turkiye-abd-savunma"
+  },
+  {
+   "id": "eyaletler-yz-davasi",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "yz-issizlik",
+   "delta": 0,
+   "sorular": {},
+   "lr": "",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 6
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Kentucky, New Hampshire, New Mexico ve Rhode Island başsavcıları Rhode Island federal mahkemesinde Anthropic, Google/Alphabet, Meta, OpenAI, SpaceX ile Alibaba, DeepSeek, Moonshot AI ve Z.ai'ye dava açtı; bağımsız denetim kurulana dek yüksek riskli modellerin durdurulmasını istiyor.",
+   "rationale": "Dava sonucu sorusu kırmızı çizgi; olasılıksız Dosya maddesi. Çıkar beyanı: Anthropic davalı.",
+   "sources": [
+    "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
+    "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+    "https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/"
+   ],
+   "yonlendirme": "Dosya",
+   "hikaye": "yz-ekonomisi"
+  },
+  {
+   "id": "samsung-teksas-133",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "sorular": {},
+   "lr": "",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Samsung Teksas yatırımını 133 milyar dolara çıkardı, üç yeni fab; Apple–Micron 8,5 milyar dolarlık bellek anlaşması.",
+   "rationale": "Eğilimi doğruluyor; sayı oynamadı.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+    "Reuters (akış kümesi)",
+    "Bloomberg, CNBC (Apple–Micron, akış kümesi)"
+   ],
+   "yonlendirme": "Dosya",
+   "hikaye": "abd-cin-teknoloji"
+  },
+  {
+   "id": "undof-israil-topcu",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {},
+   "lr": "",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "İsrail topçusu Hermon eteklerindeki UNDOF tesisini vurdu; 2 Nepalli barış gücü askeri öldü, 15 yaralı. İsrail hata dedi, soruşturma başlattı.",
+   "rationale": "Haber kapısı 3 → Zayıf sinyal.",
+   "sources": [
+    "https://www.al-monitor.com/originals/2026/12/israeli-shelling-kills-2-un-peacekeepers-syria-wounds-15",
+    "AP, Reuters, BBC (akış kümesi)"
+   ],
+   "yonlendirme": "Zayıf sinyal",
+   "hikaye": "israil-siyaset"
   }
  ],
  "ogle": {
   "tarama": "16.12 04:00 → 12:20 TSİ",
   "not": "Ana akış adayı yok; Dosya'ya yeni madde yok. Xinhua'nın Trump–Xi çip açıklaması izlemeye alındı (tek asıl kaynak, Beyaz Saray teyidi yok). 3 kırmızı çizgi kaydı (Nvidia NY soruşturması ve Huang iddiaları, Türkiye'deki soruşturmalar, Hatay 3,9 deprem). 6 zayıf sinyal. Woolworths güncellemesi akşam Dosya siber maddesine not. Ses ve İz 07.12'de kapandığı için aday eklenmedi. KISIT: sayfa okuma (WebFetch) çoğu kaynakta izin beklediği için engellendi; olgular akış kümesi başlıklarıyla ve iki ayrı yayıncı şartıyla değerlendirildi, rakam içeren yeni iddia sayı oynatmadı."
+ },
+ "aksam": {
+  "tarama": "16.12 12:20 → 20:10 TSİ",
+  "not": "Dosya'ya 3 yeni madde: S-400/Endonezya (S×K 0,66, sicil 35→40), eyaletlerin yapay zekâ davası (haber kapısı 6, dava sonucu kırmızı çizgi: soru açılmadı; Anthropic çıkar beyanı eklendi), Samsung Teksas + Apple–Micron (haber kapısı 4). 2031 endeksi değişmedi (Δ 0). Zayıf sinyal: İsrail topçusunun Suriye'de UNDOF tesisini vurup 2 barış gücü askerini öldürmesi (haber kapısı 3), ABD Yüksek Mahkemesi Carroll temyizi (dava, kırmızı çizgi), Malatya depremi (kırmızı çizgi). ≥12 önemli olay yok."
  }
 }

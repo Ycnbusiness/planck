@@ -25,6 +25,7 @@ Türkiye 2019'da Rus S-400'lerini aldığı için F-35 programından çıkarıld
 | 2026-12-14 | ABD Başkanı | Miami'de Erdoğan'la görüşmesinin ardından Türkiye'nin S-400'lerden kurtulmayı kabul ettiğini, hatta bunu yaptığını söyledi; sistemlerin nereye gittiğini açıklamadı, F-35 ve F-16 satışının önünün açıldığını belirtti | S-400 devri ↑ | bedelsiz (sözlü) | orta | Bloomberg, Reuters, ANI/Tribune |
 | 2026-12-15 | İletişim Başkanlığı | Görüşme açıklamasında F-35 programına dönüş konusunda olumlu ilerlemeden memnuniyet duyulduğunu, engellerin kaldırılmasının istendiğini bildirdi; S-400'ten, imzalı belgeden ya da takvimden söz etmedi | F-35 dönüşü ↑, S-400 belirsiz | yarı bedelli (resmî metin) | orta | AA, NTV |
 | 15.12.2026 | Türkiye, ABD, Azerbaycan, Ermenistan, Kazakistan, Özbekistan | G20'de Zengezur/TRIPP belgesi imzalandı; Trump: Kazakistan ve Özbekistan fon taahhüt etti | Türkiye–ABD yakınlaşması + | bedelsiz (imza, takvim yok) | zayıf | NTV, Dünya, Sözcü, Bloomberg |
+| 16.12.2026 | Erdoğan | Endonezya ile S-400 teması ve Rusya ile istişare olduğunu açıkladı; F-35 sözünü olumlu karşıladı | devir yönünde | orta (Moskova'ya maliyet; Jakarta inkârı sürüyor) | 1,25 | Reuters/Defense News, AP |
 
 ## Denge
 Sözlü sinyaller iki başkentte de olumlu ama bedelli adım (resmî devir kararı, üçüncü ülke anlaşması, ABD feragat bildirimi) henüz yok; doğrulama şartı ve Ocak'taki Kongre değişimi hızı düşürüyor. Bu yüzden resmî devir kararı %25, CAATSA'nın kalkması %15 ile açıldı (02.12 öğle).
