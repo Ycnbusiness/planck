@@ -1,19 +1,13 @@
 {
- "guncelleme": "2026-12-16T21:15+00:00",
+ "guncelleme": "2026-12-16T21:30+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2312,
+ "kume_sayisi": 2297,
  "hatali_akislar": {
-  "Times of Israel": "HTTP Error 503: Service Unavailable",
-  "Middle East Eye": "HTTP Error 503: Service Unavailable",
-  "Google News: Reuters": "HTTP Error 503: Service Unavailable",
-  "Google News: AP": "HTTP Error 503: Service Unavailable",
-  "Google News: Bloomberg": "HTTP Error 503: Service Unavailable",
-  "Google News TR": "HTTP Error 503: Service Unavailable",
-  "Google News World": "HTTP Error 503: Service Unavailable",
-  "Google News Business": "HTTP Error 503: Service Unavailable",
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 241,
+ "iki_kaynakli": 254,
  "kumeler": [
   {
    "baslik": "US Supreme Court to hear Trump appeal in E. Jean Carroll case",
@@ -814,6 +808,93 @@
      "baslik": "İsrail BM tesisini 'yanlışlıkla' vurduğunu açıkladı: Ölü ve yaralılar var!",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQk91em50X0FmMVlSZ1ZkY2NHU1REX3R3QVdIYXJ0Vm80WkxTTWtjUTNyUnRXSk1STDQ2RmNWZ0NDX04yd1N3Q1FJUWNHNkZ4VW1qYzVfazFwcUZ5bEpNRk5pdWRsb3VMRDhqQldDM2xTVy0yQXBNLVJ3Sk9iU2F6VjJabGdyLWdFUk5NT21BS3FqRGdENGcyellLYzRLN1ZRRkYzbVBxQi10RTBvdE15dkRfbmI?oc=5",
      "zaman": "2026-12-16T17:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Minneapolis locals react as an immigration officer is charged with murder for shooting Alex Pretti",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "AP News",
+    "BBC World",
+    "CNBC Top",
+    "NPR World"
+   ],
+   "ilk": "2026-12-16T08:31+00:00",
+   "son": "2026-12-16T15:50+00:00",
+   "hikaye": [],
+   "puan": 9,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Reactions from Minneapolis as immigration officer charged in shooting death of Alex Pretti",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSnllRDVucVhSUk9xbllpLUowbjBBVDh0MkZqVU9NcWtudjlkbHVUTGtHT3ozZV9ENDEyOG5fOFNGa2NYS0tSTlpPZDE1RXdMSmQ1eGdFZjFuZ25aU1FQSEZIN3B4MEZBaTE0a2tNT3dlcjRGSml1WkFiZFNMbWFDbWxqLUhobkxpWEFnV3FIa3Bpd09NWDJaWGlUa194Mm9POENRNzhyX0Ffd0RLLWU1UURnbjhDRjktZ1ZncVVoOXpVajJBU2pKZmRCTWo0R1FNM3lzLU5yY3gtUW8ybXJINzFB?oc=5",
+     "zaman": "2026-12-16T08:31+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "An immigration officer is charged with murder for shooting Alex Pretti, takeaways from the G20",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ENEpvNEpQWXdwaDhfYm1LY1ZBZzZubmp2ZHpYYTBuQTBqOC1rRlJjRzFVbUxDeDQ4ZGhodXFjWXJkYnpMQWRfZWNpSXE0U2M4d0VsQzhYaHQxWEl4a1RsamtGMmh1YV8zYUVZ?oc=5",
+     "zaman": "2026-12-16T11:45+00:00"
+    },
+    {
+     "kaynak": "NPR World",
+     "baslik": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+     "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+     "zaman": "2026-12-16T12:30+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "US immigration agent charged with murder over Alex Pretti shooting",
+     "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-16T14:01+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+     "link": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
+     "zaman": "2026-12-16T14:45+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Minneapolis locals react as an immigration officer is charged with murder for shooting Alex Pretti",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUS10UDNzc3FkNWQ2T0pJaUhqa01WLWpLRzdyZ1luamJXX2R5anZySzdmOWtpbHdzc2tseFRLZTBPQ1U0YURxOGNZRmlpdlU2TEZ3d2p0MjFGcWN5alJSaXA3bGw1WW1YclI0dDdtbkhwUTdrSG11ODZoOUJZU3ZKejluVVk2bDByUXJjUFpqZ1ZyOHRSczFaV0xSbU9CWFR0LW11cy1xUUpBc0liTkF4T3VDRUtFVWcxS3A2Ynk5U3l1Vl9SLVBrQ3BmQ19FWXN4U0IzdVdUdG1UbXVRZ2VfWlV3VjFOenRfNFZkcg?oc=5",
+     "zaman": "2026-12-16T15:50+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Watch Nvidia Halves From Record High as Huang Scrutiny Grows",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com",
+    "Financial Times"
+   ],
+   "ilk": "2026-12-16T11:30+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "Financial Times",
+     "baslik": "Nvidia stock halves from October’s record high",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ1V5RjlpOFRESVVSOXlGVlNSZGxDTWJ1U3N1OXdYQzlUNjhSaGtaR3pFOFZJSGJGRUpLRTgyUWptS2tUWlctRkRLcUxFczhiNFR1WFVQSUFpOHhKVTU4cHNLaE10d1hlQ2ltZ1MxaWFTMW1tRFdoUE11c1B4WEIyQmd4NUw?oc=5",
+     "zaman": "2026-12-16T11:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch Nvidia Halves From Record High as Huang Scrutiny Grows",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQzNjLXQtWnBXZ3UwcUpuMGhEcWdqUkRacGk5S1JVbU1qQjVOTmRfNFZUZ20zTjhkdVdxMHg0STM5OGJNMzFjNWgyQzBpR3RnZTJwSktjQ0xWaWk0T1A0WnRDQkRGYy1OLVR4RTNUMjh6Tk40NjNINERGRjJuSjNkekJnaFpXdnM?oc=5",
+     "zaman": "2026-12-16T20:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch Nvidia Halves From Record High as Huang Scrutiny Grows",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQzNjLXQtWnBXZ3UwcUpuMGhEcWdqUkRacGk5S1JVbU1qQjVOTmRfNFZUZ20zTjhkdVdxMHg0STM5OGJNMzFjNWgyQzBpR3RnZTJwSktjQ0xWaWk0T1A0WnRDQkRGYy1OLVR4RTNUMjh6Tk40NjNINERGRjJuSjNkekJnaFpXdnM?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
     }
    ]
   },
@@ -2274,35 +2355,351 @@
    ]
   },
   {
-   "baslik": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
-   "kaynak_sayisi": 3,
+   "baslik": "Trump Warns Against Pushing Jensen Huang’s Chip Genius to China",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Al Jazeera",
-    "Euronews",
-    "Reuters"
+    "Bloomberg",
+    "Bloomberg.com"
    ],
-   "ilk": "2026-12-16T12:45+00:00",
-   "son": "2026-12-16T15:15+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "ilk": "2026-12-16T06:31+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "Reuters",
-     "baslik": "UK activist Tommy Robinson spared jail for harassing two journalists",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONG9fcFdfNXB1ODhROTU4U0lGMHItZENzSHpLbFo0SXF5SDQ3VGZndzJGenhaR2J5ZS0tb1lwb3BZZmticXQxd2NzYWJDS3hUdDVkcXJzUUQyUElXaVY1c1pNa1JNY1JvcXYtNlFBOWd4NkNtSGlGZ1JxdnctZVRCRjhXY1JpSGZWckduWm1zRU9Zdl9pb201SVhYc00zT3BBZmRhaWlMZmU4dFBkOURrTEpDMXJrUGFzbGg5a1FiMTg?oc=5",
+     "kaynak": "Bloomberg",
+     "baslik": "Watch Trump Warns Against Pushing Nvidia’s Huang to China",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX0tudDZYXzE2UmE2dXdDb0JGSGVxekQ3d2Z6TXBKYlNlLVdmblRwak9qNU9qS280b0l5MHp3b3F3ekFmWlJ5TmhrZHJET1dDajBOa2plWUJrT2JRU2NpYndiQ1ZmMUFVYjZNOXB2aWdjZWxlRS1UUldSX0JCWm9qcFhLOUNkbVk?oc=5",
+     "zaman": "2026-12-16T06:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Trump Warns Against Pushing Jensen Huang’s Chip Genius to China",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM1N5OVU0SWJXRDlkZkdvdWxfdVVoNU0wTXBDcnNNdUJIY0JXOUZidDdKVUliZ2V1UGdxb1g2SzlVcERxaFk5R1pobVctbFl1V0JHVWZUcF9ibjBYYWNPQXN1ZEtkQVg4Y0hRZ3k5UGt2NVpoSlVyZmZuSVl4Z3p0T25uZ05YTnZSV0FsMGg5a1pMQllrS0hZdmNHUkFxeG40Z0w4anRLQU95RUJWWHhEdjAyWDc?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "China Says Trump Vowed to Cooperate on Chips",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T11:01+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSllPV1oxRzhsbU9FS29kY3NLbDdZaGowNXhUNi1lVlZ0UXdFYmMtanZ5ZndRbDBrb2RvMDBtR2JoUE1VM1J5RkRmV3RTTnN5eXFyakNQVjNGdEdiVnZjVDY0aGlCckE3NkJlbmpWYTdLN2hlRFRVSmJ5a29wQTlkTlJjRU9KWEZYMWt5VGRtUnBwTF9xMGU4blRZNk94RjNQdTVpeWhJR19ZdjNCWlJlR213?oc=5",
+     "zaman": "2026-12-16T11:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch Nvidia Plunges 50% From High, China Says Trump Vowed to ‘Cooperate’ on Chips",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM0JXYkdUakNvanQ1R2RncmU2R1FsalowTDVIcW5jMnViZ0tQTE13OFpJbHdKSlJhSUgycjhvSTVrZ0E1bUFfR3VPbXQ0aXlVZXA2SGlqXzItLTBkXzJlLURzZE5VcFpGZXZub1A4dmthOFN1V2N0TnN2bFJ6QlNWaURtaFpTVHhYRDVZ?oc=5",
+     "zaman": "2026-12-16T12:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "China Says Trump Vowed to Cooperate on Chips",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONU51akdRS1BoTlVZcmNLcG11SzhyX0V1Nm8xY2I0WnhzbVJHcXJrQndhQlZBN3VhUnJZXzVnVXpHN1BOa0t3cU51akJKRDR1STFBRTljWkpPT3VNVVBBNXJwa1BaNDkxWE5ESTY2SHhHNlhjeTJ5dzNMWFBBOFZFcUdfMVQtTkpaVnJGaFZtRmhhQTRmNFZpbU1Fa0sycGM?oc=5",
+     "zaman": "2026-12-16T12:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "China Says Trump Vowed to Cooperate on Chips",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONU51akdRS1BoTlVZcmNLcG11SzhyX0V1Nm8xY2I0WnhzbVJHcXJrQndhQlZBN3VhUnJZXzVnVXpHN1BOa0t3cU51akJKRDR1STFBRTljWkpPT3VNVVBBNXJwa1BaNDkxWE5ESTY2SHhHNlhjeTJ5dzNMWFBBOFZFcUdfMVQtTkpaVnJGaFZtRmhhQTRmNFZpbU1Fa0sycGM?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Anthropic Engages in Creative Financing That Looks Circular",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T11:45+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Anthropic Engages in Creative Financing That Looks Circular",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMUt4RHpyQl93Sm9obTRTbmpaSkxUZVFZVlQxX0lsX0NWaFdZcmROc3RkWUx1bGRFbDhwOC1VTmhxV0xXU083STFrMFNrdUpYNngzUEhscU94bjJiNzRpbXBGTlRCM3VfU3Jlbmt1ZWw0Z1dyend4NkJEY3FCbHN0UUt1QWpQVFJmTEZxSzBJNXpkR3dYWUJCMFc1LXFsUlBCMjVaek9kcWNsTHdUMmhQN1ZpY1NERldfNVJwZ3VIZUhTaU9n?oc=5",
+     "zaman": "2026-12-16T11:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Anthropic Engages in Creative Financing That Looks Circular",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMUt4RHpyQl93Sm9obTRTbmpaSkxUZVFZVlQxX0lsX0NWaFdZcmROc3RkWUx1bGRFbDhwOC1VTmhxV0xXU083STFrMFNrdUpYNngzUEhscU94bjJiNzRpbXBGTlRCM3VfU3Jlbmt1ZWw0Z1dyend4NkJEY3FCbHN0UUt1QWpQVFJmTEZxSzBJNXpkR3dYWUJCMFc1LXFsUlBCMjVaek9kcWNsTHdUMmhQN1ZpY1NERldfNVJwZ3VIZUhTaU9n?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Washington Signals Embrace of a Strong Dollar, Now Fueled by AI",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T12:30+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Washington Signals Embrace of a Strong Dollar, Now Fueled by AI",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd0lJN3pYZzR1OFpVQzV1MDVGNFBFNXdXYWk1dWhKSTNZOFFRRmpaalBBLU9KM3NRT1Rhc0pLSWFjZEJPalIwWnNTY2E4TzJ4bW5mQS1rS0w1QUhud3k0YmdhdXlpVHp6a3dHMEpqTjJFVHE5T3oxMmEwVHdwcmNoMkxSVV9lYnhRZ3dyNmNDeGNWOG5qWldVc3M4VUQ4M1dSanZyY1lQWEtZSHVYeXBBdUZtNmswcjA?oc=5",
+     "zaman": "2026-12-16T12:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Washington Signals Embrace of a Strong Dollar, Now Fueled by AI",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd0lJN3pYZzR1OFpVQzV1MDVGNFBFNXdXYWk1dWhKSTNZOFFRRmpaalBBLU9KM3NRT1Rhc0pLSWFjZEJPalIwWnNTY2E4TzJ4bW5mQS1rS0w1QUhud3k0YmdhdXlpVHp6a3dHMEpqTjJFVHE5T3oxMmEwVHdwcmNoMkxSVV9lYnhRZ3dyNmNDeGNWOG5qWldVc3M4VUQ4M1dSanZyY1lQWEtZSHVYeXBBdUZtNmswcjA?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "South Korea’s Pickle AI Agent Is Winning Over Users",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T12:30+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "South Korea’s Pickle AI Agent Is Winning Over Users",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOFZhTVZpbjd2SnBjUjZrakg2X1c1UUJJTU1zSjMyM1BqQVRBQTZXZEtfYVRXYVpBREZONjl4SERHaHB6LXdDMjFHdHVRLXBwX1p3TGNES1pkUkFvY3hWQURUSjZ2R0NxLVBZRzE2b214YVhfSU1zRHhEeFVtYkVJbk43UFBqTmloSzl0MTZIcnVNOElzbUFHQVhyRXJVMHAyQWIyM2paU1JiWVFCcDdVVHlrZ1BSLXEyanFF?oc=5",
+     "zaman": "2026-12-16T12:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "South Korea’s Pickle AI Agent Is Winning Over Users",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOFZhTVZpbjd2SnBjUjZrakg2X1c1UUJJTU1zSjMyM1BqQVRBQTZXZEtfYVRXYVpBREZONjl4SERHaHB6LXdDMjFHdHVRLXBwX1p3TGNES1pkUkFvY3hWQURUSjZ2R0NxLVBZRzE2b214YVhfSU1zRHhEeFVtYkVJbk43UFBqTmloSzl0MTZIcnVNOElzbUFHQVhyRXJVMHAyQWIyM2paU1JiWVFCcDdVVHlrZ1BSLXEyanFF?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T12:45+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [
+    "abd-iran-savasi",
+    "petrol-akaryakit"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUEhRSC1RZDI4a3lkSVNPa0JOZXRSdTIyZ0N0bjIyNXFTb1UzNU5PdmNPMmRGdmpycGxibDlObWs4SDlHYWR0WU1iblFKNldlWHJlYlVwYnl2OVBBU0lUaHVqSGVFMUlEMmdlYUhjbEYzYU5FVGRlQnJxRUNoUjZRWldFNFhMckhfcUEzcFpUYm1UTXhvRHdwWS1vSG1Ndw?oc=5",
      "zaman": "2026-12-16T12:45+00:00"
     },
     {
-     "kaynak": "Euronews",
-     "baslik": "UK far-right activist Tommy Robinson given suspended jail term for harassing journalists",
-     "link": "https://www.euronews.com/2026/12/16/uk-far-right-activist-tommy-robinson-given-suspended-jail-term-for-harassing-journalists",
-     "zaman": "2026-12-16T13:45+00:00"
+     "kaynak": "Bloomberg",
+     "baslik": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUEhRSC1RZDI4a3lkSVNPa0JOZXRSdTIyZ0N0bjIyNXFTb1UzNU5PdmNPMmRGdmpycGxibDlObWs4SDlHYWR0WU1iblFKNldlWHJlYlVwYnl2OVBBU0lUaHVqSGVFMUlEMmdlYUhjbEYzYU5FVGRlQnJxRUNoUjZRWldFNFhMckhfcUEzcFpUYm1UTXhvRHdwWS1vSG1Ndw?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Merz Basks in Trump’s Praise for His Dressing Down of Putin",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T12:45+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Merz Basks in Trump’s Praise for His Dressing Down of Putin",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzFHV3Nva182NG1KZ2QtNmJUOVFncjZnMlZDYzdmNjhOS3F2M2M4bllpcU5RMHFQLTlqVGZrcnp6UzMwWThDX1dTbWFmOXllMnd0MnNIYk1LdEQ0OVpwNGZpNmJTZlRXWDkxY3ViWnFadHlGYjhCbzg3TWJodnMxRzJXRzdDX1VKa2VWRHlLVVlDM28xUmtaNDVic1l3TXpPVkRPckNLcXotbWR4clY0?oc=5",
+     "zaman": "2026-12-16T12:45+00:00"
     },
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
-     "link": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
-     "zaman": "2026-12-16T15:15+00:00"
+     "kaynak": "Bloomberg",
+     "baslik": "Merz Basks in Trump’s Praise for His Dressing Down of Putin",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzFHV3Nva182NG1KZ2QtNmJUOVFncjZnMlZDYzdmNjhOS3F2M2M4bllpcU5RMHFQLTlqVGZrcnp6UzMwWThDX1dTbWFmOXllMnd0MnNIYk1LdEQ0OVpwNGZpNmJTZlRXWDkxY3ViWnFadHlGYjhCbzg3TWJodnMxRzJXRzdDX1VKa2VWRHlLVVlDM28xUmtaNDVic1l3TXpPVkRPckNLcXotbWR4clY0?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC",
+    "BBC Business"
+   ],
+   "ilk": "2026-12-16T18:45+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "BBC Business",
+     "baslik": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+     "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-16T18:45+00:00"
+    },
+    {
+     "kaynak": "BBC",
+     "baslik": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Watch Trump is 'Advocating for Putin,' Says Former NATO Commander",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T20:15+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch Trump is 'Advocating for Putin,' Says Former NATO Commander",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNXhSU19vdC1Tbndtd2owdzBrVk9qenNwbFpWc2ctenV2Y2g2WHBIMTFSX2JNTmlzYzkxdW91X2NWOGRqWjJwVnE0Unc4R21Ga1A5OE14empfTDB3YkdQV0Q5eVo5ampQd3pnV2drZ25BQlFzOE9wZnEzekdLRngxOFIwdnM4VTRsamg0b3RYTnNoRURnc19Sa1F0Q2poaUpjQmpGU29pZzBaVGFLcXZiTg?oc=5",
+     "zaman": "2026-12-16T20:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch Trump is 'Advocating for Putin,' Says Former NATO Commander",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNXhSU19vdC1Tbndtd2owdzBrVk9qenNwbFpWc2ctenV2Y2g2WHBIMTFSX2JNTmlzYzkxdW91X2NWOGRqWjJwVnE0Unc4R21Ga1A5OE14empfTDB3YkdQV0Q5eVo5ampQd3pnV2drZ25BQlFzOE9wZnEzekdLRngxOFIwdnM4VTRsamg0b3RYTnNoRURnc19Sa1F0Q2poaUpjQmpGU29pZzBaVGFLcXZiTg?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Nvidia Chip Smuggling May Have Been Broader Problem, Warner Says",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T20:15+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Nvidia Chip Smuggling May Have Been Broader Problem, Warner Says",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTXh0TXZMM1FEdDE5RkdCYTN6azQ4ZEdsaUdlSDRNakhzbk9iSWFtcWRXemZmbi1ocExwNHZhVWJyN0JIZ2VuNHFaRFV3U2ExdXlvb0tjeDhDOTFaejgzOGxrSnNkU2NvdkZidUdnblJHY0lMWVJCREg0aU5SYmxadnE5T1VSelJnc1NxV29EbXZWWGVJQWFYaEhGRmN4VzNLVmd0eHp4R0NPTVpPc3NDQ0NrU1M?oc=5",
+     "zaman": "2026-12-16T20:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Nvidia Chip Smuggling May Have Been Broader Problem, Warner Says",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTXh0TXZMM1FEdDE5RkdCYTN6azQ4ZEdsaUdlSDRNakhzbk9iSWFtcWRXemZmbi1ocExwNHZhVWJyN0JIZ2VuNHFaRFV3U2ExdXlvb0tjeDhDOTFaejgzOGxrSnNkU2NvdkZidUdnblJHY0lMWVJCREg0aU5SYmxadnE5T1VSelJnc1NxV29EbXZWWGVJQWFYaEhGRmN4VzNLVmd0eHp4R0NPTVpPc3NDQ0NrU1M?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "UKMTO reports tanker struck near Iraq's port of Basra",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Middle East Eye"
+   ],
+   "ilk": "2026-12-16T21:01+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [
+    "tayvan-siyaset"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Tanker struck by unidentified projectile near Iraq's Basra port: UK maritime agency",
+     "link": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unidentified-projectile-near-iraqs-basra-port-uk-maritime-agency/4162000",
+     "zaman": "2026-12-16T21:01+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "UKMTO reports tanker struck near Iraq's port of Basra",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT3JWS1pWR1p4VVBMX0RFa2VLd3czRzlmNHFUQm1PZU80cHZXMjNMaGlEbjEwaDZRRFRuSzZ1NHRZZHFzd0pGbDhwM21Wdkw3dkJFdEE3UDlXR25lM3drMmJEbi1yZnNWcmVHN21GVnVscmVXQ1Q0cnVjUXpVY3hQclFwYTZGdUdMejNzZnloRm5NOFd4d1FxZVBxTjhPRUpLU3V3M0xNdzUydw?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-16T21:30+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [
+    "kripto"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+     "link": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+     "zaman": "2026-12-16T21:30+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+     "link": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+     "zaman": "2026-12-16T21:30+00:00"
     }
    ]
   },
@@ -2672,34 +3069,6 @@
      "baslik": "Asgari Ücret Tespit Komisyonu ikinci toplantısını yaptı",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMl9tYXcyOFp0WmFTaXMxdkxIeTl3V2FTUTNab3l1TS1vOXBGQlBudHBLMlBncDd0MF9yb3dISHZ2NWpRek13OURmZ0Q1a09sOUNwOEk5Z1BhSzJOLWtnZDBLRjBTSG9nNjg1OW43cl9HMmtvTnJKSWdIYWNuRzYyTlJNNEd1dGZpVkdwM08xV1d3cWZkLVY5RkxHa0c?oc=5",
      "zaman": "2026-12-16T20:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Watch Nvidia Halves From Record High as Huang Scrutiny Grows",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "Financial Times"
-   ],
-   "ilk": "2026-12-16T11:30+00:00",
-   "son": "2026-12-16T20:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Financial Times",
-     "baslik": "Nvidia stock halves from October’s record high",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ1V5RjlpOFRESVVSOXlGVlNSZGxDTWJ1U3N1OXdYQzlUNjhSaGtaR3pFOFZJSGJGRUpLRTgyUWptS2tUWlctRkRLcUxFczhiNFR1WFVQSUFpOHhKVTU4cHNLaE10d1hlQ2ltZ1MxaWFTMW1tRFdoUE11c1B4WEIyQmd4NUw?oc=5",
-     "zaman": "2026-12-16T11:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Nvidia Halves From Record High as Huang Scrutiny Grows",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQzNjLXQtWnBXZ3UwcUpuMGhEcWdqUkRacGk5S1JVbU1qQjVOTmRfNFZUZ20zTjhkdVdxMHg0STM5OGJNMzFjNWgyQzBpR3RnZTJwSktjQ0xWaWk0T1A0WnRDQkRGYy1OLVR4RTNUMjh6Tk40NjNINERGRjJuSjNkekJnaFpXdnM?oc=5",
-     "zaman": "2026-12-16T20:01+00:00"
     }
    ]
   },
@@ -3289,57 +3658,34 @@
    ]
   },
   {
-   "baslik": "Tim Teter, Nvidia Corp: Profile and Biography",
-   "kaynak_sayisi": 2,
+   "baslik": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
+    "Al Jazeera",
+    "Euronews",
+    "Reuters"
    ],
-   "ilk": "2026-12-16T06:31+00:00",
+   "ilk": "2026-12-16T12:45+00:00",
    "son": "2026-12-16T15:15+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 6.5,
+   "hikaye": [],
+   "puan": 6,
    "linkler": [
     {
-     "kaynak": "Bloomberg",
-     "baslik": "Colette M Kress, Nvidia Corp: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43aUdodjZjb24tUjEwdzE4ZHR5QVRJekszbHBvbVI1OFZneGVIamxsRi14SDBWeUgzclg3aTVnZUJMWFBlbjA2cE5fbTJySEx4MEl0alJfSWU1WFl3Nnc?oc=5",
-     "zaman": "2026-12-16T06:31+00:00"
+     "kaynak": "Reuters",
+     "baslik": "UK activist Tommy Robinson spared jail for harassing two journalists",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONG9fcFdfNXB1ODhROTU4U0lGMHItZENzSHpLbFo0SXF5SDQ3VGZndzJGenhaR2J5ZS0tb1lwb3BZZmticXQxd2NzYWJDS3hUdDVkcXJzUUQyUElXaVY1c1pNa1JNY1JvcXYtNlFBOWd4NkNtSGlGZ1JxdnctZVRCRjhXY1JpSGZWckduWm1zRU9Zdl9pb201SVhYc00zT3BBZmRhaWlMZmU4dFBkOURrTEpDMXJrUGFzbGg5a1FiMTg?oc=5",
+     "zaman": "2026-12-16T12:45+00:00"
     },
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Tim Teter, Nvidia Corp: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zZUx4X3pPREZWV0lGbXhibXhKRVp1c1FWM3B6N3BQdDR0MUxKRmtmejFHWE1WRFFQRlBFZzdHUDhndlJYZUhFbnR0V05Ld19YUHFUOWRJa2tKWGoz?oc=5",
-     "zaman": "2026-12-16T15:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Iran taking concrete steps to break US blockade, top security official Rezaei says",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Middle East Eye",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-16T15:01+00:00",
-   "son": "2026-12-16T15:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Iran taking concrete steps to break US blockade, top security official says",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX3c5b0dxM3RNWlRJNm56S1JYRkN5bDNkRWQ0VWhrTng1Ti0tb1hQamtJMV9SWkdBOW5ieEIyenN2TFRJUk9RaHFqUnJLeXdkNW9WbjREZ0VoRGNQemJnVy1lcW1yQlo3QnFUcnpHaFJEb3ZNYmhNQ3BONDdPRzFfWVZmdF96Q2pBU3R5YTVBWmJzN0xldEN0RzdKVFdHU3daN1dsVGtUWEQwc0hnZlAyUGNrc01kMjdmaEdqUUs3eXo5MFNENEJB?oc=5",
-     "zaman": "2026-12-16T15:01+00:00"
+     "kaynak": "Euronews",
+     "baslik": "UK far-right activist Tommy Robinson given suspended jail term for harassing journalists",
+     "link": "https://www.euronews.com/2026/12/16/uk-far-right-activist-tommy-robinson-given-suspended-jail-term-for-harassing-journalists",
+     "zaman": "2026-12-16T13:45+00:00"
     },
     {
-     "kaynak": "The Times of Israel",
-     "baslik": "Iran taking concrete steps to break US blockade, top security official Rezaei says",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeEZMcTJEUGxwWmhmemZvZEpYUld6eXB1bHYxYzV2ektZM0FCYXdKUEVrcWNOdjVwR0RJZ0UtMFdIb2k0blFvZzZqNUZQdHRtX0VNNHBrclp1VzBDQkliaFVvUUFHSWt4STZNdXJNQ0lwY0ZubzRjcWNpRUhZM185S0NhOF9yeXppQjFqOVN3d25maEVfMlphRWNVV01WWEpZSzdOOEJrQk1WRXFzMTJYOTF6amN3MlF6V1RLM25RbzdILVllVkE?oc=5",
+     "kaynak": "Al Jazeera",
+     "baslik": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
+     "link": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
      "zaman": "2026-12-16T15:15+00:00"
     }
    ]
@@ -3378,90 +3724,6 @@
    ]
   },
   {
-   "baslik": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "BBC World",
-    "CNBC Top",
-    "DW"
-   ],
-   "ilk": "2026-12-16T05:47+00:00",
-   "son": "2026-12-16T14:45+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "DW",
-     "baslik": "US: ICE agent who killed Alex Pretti charged with murder",
-     "link": "https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-16T05:47+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "US immigration agent charged with murder over Alex Pretti shooting",
-     "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-16T14:01+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-     "link": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
-     "zaman": "2026-12-16T14:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Rescuers in India race to reach dozens trapped underground after mine blast",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "NPR",
-    "NPR World"
-   ],
-   "ilk": "2026-12-16T05:45+00:00",
-   "son": "2026-12-16T13:45+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "India coal mine blast toll climbs to 8 as dozens remain trapped underground",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQnZwWnJNUzZtRUZPZnpIZEZsZVZlSGl3dXRUa1FvWU1iQVNfbmtSWmd5ZFM3am5kVkFlUE9rbDREOFQ1U0R1NExXUUUzcVNZSWRUNU9uZGpWNGRYVjhMT05UbHlycFVsV2xUN3M3S2lGaEpkZzEweHhoME5lZDVUc1ZLOFFTVjExTTFlQjJ4MmI5WC1vSC1uUXl5eXpGNVc1d2xnS2d3?oc=5",
-     "zaman": "2026-12-16T05:45+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "India coal mine blast death toll climbs to 8 as dozens remain trapped underground",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaTVSTS1pd0JFRTBOOG41U1NXdUFCUzFfZUgzOHNTY2YzbU92azhJZ2ZOVVctT2tRbjhoX2NhZk5iQ2lFNHJkSGlTV3RSbkp2a0VoZlJkOTBXMjVPVWtpekdydHFXZW54b1pzX1hERFlseWVROUNCSm5ZWTRubXN1YmJKYS1aQmtiNUxCZUpXY25QSmVmUkNTNzdYZ2djeTM5NjFpRmNBMmh1MzhFQTlPLU5NU3ZKYzlxOTQzUmpGck9BLWEwT3oxRHo0U2JBcWxlRjBrSzVR?oc=5",
-     "zaman": "2026-12-16T08:15+00:00"
-    },
-    {
-     "kaynak": "NPR World",
-     "baslik": "Rescuers in India race to reach dozens trapped underground after mine blast",
-     "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
-     "zaman": "2026-12-16T09:31+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "India coal mine blast death toll climbs to 18 as dozens remain trapped underground",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQnZwWnJNUzZtRUZPZnpIZEZsZVZlSGl3dXRUa1FvWU1iQVNfbmtSWmd5ZFM3am5kVkFlUE9rbDREOFQ1U0R1NExXUUUzcVNZSWRUNU9uZGpWNGRYVjhMT05UbHlycFVsV2xUN3M3S2lGaEpkZzEweHhoME5lZDVUc1ZLOFFTVjExTTFlQjJ4MmI5WC1vSC1uUXl5eXpGNVc1d2xnS2d3?oc=5",
-     "zaman": "2026-12-16T10:45+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Up to 55 miners feared still trapped after India coal mine blast as death toll rises to 18",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQnZwWnJNUzZtRUZPZnpIZEZsZVZlSGl3dXRUa1FvWU1iQVNfbmtSWmd5ZFM3am5kVkFlUE9rbDREOFQ1U0R1NExXUUUzcVNZSWRUNU9uZGpWNGRYVjhMT05UbHlycFVsV2xUN3M3S2lGaEpkZzEweHhoME5lZDVUc1ZLOFFTVjExTTFlQjJ4MmI5WC1vSC1uUXl5eXpGNVc1d2xnS2d3?oc=5",
-     "zaman": "2026-12-16T11:45+00:00"
-    },
-    {
-     "kaynak": "NPR",
-     "baslik": "Rescuers in India race to reach dozens trapped underground after mine blast",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMFNNVlRJeS0td2lCd1UtLTZoSUQ1b3l1dTQzVEsyWmZOcXV5WVdWR1QtLUpicUFtR2pQOXlkaVZOMGh6bUVfZEppYXJadEpTVFJzN3F2bWl1OTlUcWhTeWtKZjZVNkFOeUZXa2VqRFNHSnRzMVZ6WFZpTlE2THpSdnZ0b3RZRE5qWk5JUEdjZGdicV95Qk9nSmRGRE5DZDdkUjNLZHlUQjJOVkE1RjZaNzFGN3MyU01Zbnc?oc=5",
-     "zaman": "2026-12-16T13:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Travelodge criticised for ending bookings for rough sleepers",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3496,6 +3758,51 @@
      "kaynak": "BBC Business",
      "baslik": "Travelodge criticised for ending bookings for rough sleepers",
      "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-16T13:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Rescuers in India race to reach dozens trapped underground after mine blast",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "AP News",
+    "NPR",
+    "NPR World"
+   ],
+   "ilk": "2026-12-16T08:15+00:00",
+   "son": "2026-12-16T13:45+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "India coal mine blast death toll climbs to 8 as dozens remain trapped underground",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaTVSTS1pd0JFRTBOOG41U1NXdUFCUzFfZUgzOHNTY2YzbU92azhJZ2ZOVVctT2tRbjhoX2NhZk5iQ2lFNHJkSGlTV3RSbkp2a0VoZlJkOTBXMjVPVWtpekdydHFXZW54b1pzX1hERFlseWVROUNCSm5ZWTRubXN1YmJKYS1aQmtiNUxCZUpXY25QSmVmUkNTNzdYZ2djeTM5NjFpRmNBMmh1MzhFQTlPLU5NU3ZKYzlxOTQzUmpGck9BLWEwT3oxRHo0U2JBcWxlRjBrSzVR?oc=5",
+     "zaman": "2026-12-16T08:15+00:00"
+    },
+    {
+     "kaynak": "NPR World",
+     "baslik": "Rescuers in India race to reach dozens trapped underground after mine blast",
+     "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+     "zaman": "2026-12-16T09:31+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "India coal mine blast death toll climbs to 18 as dozens remain trapped underground",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQnZwWnJNUzZtRUZPZnpIZEZsZVZlSGl3dXRUa1FvWU1iQVNfbmtSWmd5ZFM3am5kVkFlUE9rbDREOFQ1U0R1NExXUUUzcVNZSWRUNU9uZGpWNGRYVjhMT05UbHlycFVsV2xUN3M3S2lGaEpkZzEweHhoME5lZDVUc1ZLOFFTVjExTTFlQjJ4MmI5WC1vSC1uUXl5eXpGNVc1d2xnS2d3?oc=5",
+     "zaman": "2026-12-16T10:45+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Up to 55 miners feared still trapped after India coal mine blast as death toll rises to 18",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQnZwWnJNUzZtRUZPZnpIZEZsZVZlSGl3dXRUa1FvWU1iQVNfbmtSWmd5ZFM3am5kVkFlUE9rbDREOFQ1U0R1NExXUUUzcVNZSWRUNU9uZGpWNGRYVjhMT05UbHlycFVsV2xUN3M3S2lGaEpkZzEweHhoME5lZDVUc1ZLOFFTVjExTTFlQjJ4MmI5WC1vSC1uUXl5eXpGNVc1d2xnS2d3?oc=5",
+     "zaman": "2026-12-16T11:45+00:00"
+    },
+    {
+     "kaynak": "NPR",
+     "baslik": "Rescuers in India race to reach dozens trapped underground after mine blast",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMFNNVlRJeS0td2lCd1UtLTZoSUQ1b3l1dTQzVEsyWmZOcXV5WVdWR1QtLUpicUFtR2pQOXlkaVZOMGh6bUVfZEppYXJadEpTVFJzN3F2bWl1OTlUcWhTeWtKZjZVNkFOeUZXa2VqRFNHSnRzMVZ6WFZpTlE2THpSdnZ0b3RZRE5qWk5JUEdjZGdicV95Qk9nSmRGRE5DZDdkUjNLZHlUQjJOVkE1RjZaNzFGN3MyU01Zbnc?oc=5",
      "zaman": "2026-12-16T13:45+00:00"
     }
    ]
@@ -3612,36 +3919,58 @@
    ]
   },
   {
-   "baslik": "Goldman Sachs Predicts Global Energy Investment Boom After Hormuz Crisis",
+   "baslik": "Tim Teter, Nvidia Corp: Profile and Biography",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Crude Oil Prices Today | OilPrice.com",
-    "Reuters"
+    "Bloomberg",
+    "Bloomberg.com"
    ],
-   "ilk": "2026-12-16T05:30+00:00",
-   "son": "2026-12-16T15:01+00:00",
+   "ilk": "2026-12-16T06:31+00:00",
+   "son": "2026-12-16T15:15+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Colette M Kress, Nvidia Corp: Profile and Biography",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43aUdodjZjb24tUjEwdzE4ZHR5QVRJekszbHBvbVI1OFZneGVIamxsRi14SDBWeUgzclg3aTVnZUJMWFBlbjA2cE5fbTJySEx4MEl0alJfSWU1WFl3Nnc?oc=5",
+     "zaman": "2026-12-16T06:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Tim Teter, Nvidia Corp: Profile and Biography",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zZUx4X3pPREZWV0lGbXhibXhKRVp1c1FWM3B6N3BQdDR0MUxKRmtmejFHWE1WRFFQRlBFZzdHUDhndlJYZUhFbnR0V05Ld19YUHFUOWRJa2tKWGoz?oc=5",
+     "zaman": "2026-12-16T15:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Iran taking concrete steps to break US blockade, top security official Rezaei says",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Middle East Eye",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-16T15:01+00:00",
+   "son": "2026-12-16T15:15+00:00",
    "hikaye": [
     "abd-iran-savasi"
    ],
    "puan": 5.5,
    "linkler": [
     {
-     "kaynak": "Reuters",
-     "baslik": "Goldman Sachs expects Hormuz disruption to spur global energy investment",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVHNEZFNZVnJyZ1hDNzItZnN1VFFPM09OTGE1SjJPZ1RMeU8zalBucEI1WUdUeFFGUzFqTmNmM0Nuc2EwM00zeHV4Nk5rWm1aNjcyZDdWeHZIengzU1h0b2VER0FYcmdFcDdCaU1rNUhWWXMzWE1zT0VTR3p5M1hsV0NKV2k1b20zSURpQnlkWDh4akEta2pfMF9KZjlncXl2T3NrYU9WTlVyV2FxSDJlN19rek5qOVpfQlktNW9B?oc=5",
-     "zaman": "2026-12-16T05:30+00:00"
-    },
-    {
-     "kaynak": "Crude Oil Prices Today | OilPrice.com",
-     "baslik": "1. Goldman Sachs Predicts Global Energy Investment Boom After Hormuz Crisis",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcTRXc1ZuRmFMQTZ5TE1vMWlaOGlVdmtNVUJYZkhSczdndXpBYy1SOW5NazNpWG54Q1pLa1otTmIzRmNMR2R2ck5FQnJvM29QaTM4MTNkTng4NTdPU3FqMmNmYUgxU3o1OTZlOVg0Z1BNdUlncWl3YnQyVmxJOENLUXJ5NE9mSHNZXzhET2N0djYxT0otQ1hBYTFYQ3hTanYwdC0yOGphay0zeDRwTWVLdjhsWktaTklYaGtNa1BodmROYnJLb2s1Q2930gHPAUFVX3lxTE5TWkxVSnF2UGlPZ3N6Y1hRUGktOE9sVDFzX0JndHpueXJMNlJ0cmkxTm5KRndhWS1tTkdNQkVIcWgyQkt3eG5MMFNMNEZEVk04VW05LVRlSi1NZnZHN19GVjhfc1kzTWxZU081YTJuNy05dnpvSVFFenU4Wm5Ob1NQeGhtV2QzX24yT3UwZGFBUXBBazNFcFY3VllMdW9aTHV3UjRreHFBOUZGcVVqbXptTHN6cHFnOWVRb2N5UkkxTXRDRXZUdTdLbmxQTWZ6cw?oc=5",
-     "zaman": "2026-12-16T13:45+00:00"
-    },
-    {
-     "kaynak": "Crude Oil Prices Today | OilPrice.com",
-     "baslik": "Goldman Sachs Predicts Global Energy Investment Boom After Hormuz Crisis",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcTRXc1ZuRmFMQTZ5TE1vMWlaOGlVdmtNVUJYZkhSczdndXpBYy1SOW5NazNpWG54Q1pLa1otTmIzRmNMR2R2ck5FQnJvM29QaTM4MTNkTng4NTdPU3FqMmNmYUgxU3o1OTZlOVg0Z1BNdUlncWl3YnQyVmxJOENLUXJ5NE9mSHNZXzhET2N0djYxT0otQ1hBYTFYQ3hTanYwdC0yOGphay0zeDRwTWVLdjhsWktaTklYaGtNa1BodmROYnJLb2s1Q293?oc=5",
+     "kaynak": "Middle East Eye",
+     "baslik": "Iran taking concrete steps to break US blockade, top security official says",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX3c5b0dxM3RNWlRJNm56S1JYRkN5bDNkRWQ0VWhrTng1Ti0tb1hQamtJMV9SWkdBOW5ieEIyenN2TFRJUk9RaHFqUnJLeXdkNW9WbjREZ0VoRGNQemJnVy1lcW1yQlo3QnFUcnpHaFJEb3ZNYmhNQ3BONDdPRzFfWVZmdF96Q2pBU3R5YTVBWmJzN0xldEN0RzdKVFdHU3daN1dsVGtUWEQwc0hnZlAyUGNrc01kMjdmaEdqUUs3eXo5MFNENEJB?oc=5",
      "zaman": "2026-12-16T15:01+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Iran taking concrete steps to break US blockade, top security official Rezaei says",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeEZMcTJEUGxwWmhmemZvZEpYUld6eXB1bHYxYzV2ektZM0FCYXdKUEVrcWNOdjVwR0RJZ0UtMFdIb2k0blFvZzZqNUZQdHRtX0VNNHBrclp1VzBDQkliaFVvUUFHSWt4STZNdXJNQ0lwY0ZubzRjcWNpRUhZM185S0NhOF9yeXppQjFqOVN3d25maEVfMlphRWNVV01WWEpZSzdOOEJrQk1WRXFzMTJYOTF6amN3MlF6V1RLM25RbzdILVllVkE?oc=5",
+     "zaman": "2026-12-16T15:15+00:00"
     }
    ]
   },
@@ -3880,34 +4209,6 @@
      "baslik": "Ukraine and Russia begin second day of biggest prisoner swap",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
      "zaman": "2026-12-16T12:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Reuters",
-    "TechCrunch"
-   ],
-   "ilk": "2026-12-16T05:45+00:00",
-   "son": "2026-12-16T11:45+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTk2U21zNTJ3MU9odTI4ZXBJVW1UTXlxU3NOZjJ1Z0cxZHZyVzVoOHRYNGRiVDZvNkNFblFlUHVHZERtQmozLXB5ZUZhQlVCQm5qR0lMMDM0TDRvb1d0ck0zZzd5QXRsZjJRUWdUZElHUXdtQWFSZ0xmdmkzZTlCQmdBeFJaUDYyZFR4SHVDTkU0X2p0VEt5RmFPaVBlSU84ajVlc1JnS3NjaXNpWnZabGlHbjBwbFNQYUVndnNYTWttQzB3?oc=5",
-     "zaman": "2026-12-16T05:45+00:00"
-    },
-    {
-     "kaynak": "TechCrunch",
-     "baslik": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY2pqQ0JzM0VGSG1tVjFKR1o2T3VITmkwd3I3X3ltSWQ3WWJsTmtHR0VMVldxMXNQX05aSThNaXg2N2VtM2VuaE5LQ3ZwLVBwOTJCMjRwY21NVHlNc3BxWDRlRnI3WUFMX3ZyYkduTDE4RTU2dVhSSTZORzRZWm94d0lmQmxCTHcxWlpJbW5XTjNlVnc5V3NYeEppMEk?oc=5",
-     "zaman": "2026-12-16T11:45+00:00"
     }
    ]
   },
@@ -4379,34 +4680,6 @@
    ]
   },
   {
-   "baslik": "Cumhurbaşkanı Erdoğan: Zengezur Koridoru'na katkı sunmaya hazırız",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Hürriyet",
-    "TRT Haber"
-   ],
-   "ilk": "2026-12-16T05:45+00:00",
-   "son": "2026-12-16T07:15+00:00",
-   "hikaye": [
-    "turkiye-abd-savunma"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Hürriyet",
-     "baslik": "Zengezur Koridoru’nda 6 lider imza attı... Erdoğan: Bilfiil katkı sunmaya hazırız",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX2pJMHd6QnB3X2J3dUdfc0JSS1BDVE1WOEJtU0R0cDFmT0dNdWNPcFo5d0hnb3phNFFHQTlXa2JodmV6anB1N3J2MDlWajctTl9JT1hwaVVLdE5sMy10eDVQSkc1WnVjc3lqMHJBQ1VrUW1fdUhMYVZ2ejNndUltR0ZWeEtHbDhSVjhzc1J4NTBNRU53LWJNVGZjYkc2R0tpYWxsWG9sTjNJaGhCbElHRU9nbUs5bG41eXRqag?oc=5",
-     "zaman": "2026-12-16T05:45+00:00"
-    },
-    {
-     "kaynak": "TRT Haber",
-     "baslik": "Cumhurbaşkanı Erdoğan: Zengezur Koridoru'na katkı sunmaya hazırız",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRUU2X0RJZ3B1YUNiTTNpVFE2WWNaV0MzYlhTOFg2UTJLNVhONmZsWVJIVkxtdVhLVHU3ZnBIYTBBNjlockVDSzRycW1aM3lRRV9TYXlUWjFCNVlNR01BNHo2MF96MldhWEpYVTRuX0Q0Y0FaUnJBSE1XNmxJeEFMUEZvY29rRTliMW84NGtTWUZuMEk4RzFIc0VGRVpfWVl4dUZLSGhMMmxwakZEekZiU0w4bw?oc=5",
-     "zaman": "2026-12-16T07:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4463,31 +4736,300 @@
    ]
   },
   {
-   "baslik": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+   "baslik": "Guggenheim, Walter’s Insurers No Longer Subject of DOJ Probe",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
+    "Bloomberg",
+    "Bloomberg.com"
    ],
-   "ilk": "2026-12-16T05:30+00:00",
-   "son": "2026-12-16T05:30+00:00",
-   "hikaye": [
-    "yz-ekonomisi",
-    "siber-saldirilar"
-   ],
-   "puan": 5.5,
+   "ilk": "2026-12-16T08:01+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [],
+   "puan": 5,
    "linkler": [
     {
-     "kaynak": "CNBC Top",
-     "baslik": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-     "link": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-     "zaman": "2026-12-16T05:30+00:00"
+     "kaynak": "Bloomberg",
+     "baslik": "Mark Walter’s Insurance Firms No Longer Subject of DOJ Probe",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOWUtOUdhelpURlVHQVkxNTBoQ2NkcGt1dEVxSkZudGw0WHZSeXktZ2I1bXVhYWFiTU5GNC1BS3U2VzBZV2lNc2taVWpXbXZia2hQTWF2TXdDcUxkZmZvcHg1UlFKWGo4Z0NVT3NoaGphMXdPVFhjR3htb1ZuSy00QUZGWWxjdndhdWo2UUxqSzhfaTlvOUhjd2NEYzVqenVDSUJuaXJnZlhSNzI2M08zTw?oc=5",
+     "zaman": "2026-12-16T08:01+00:00"
     },
     {
-     "kaynak": "CNBC World",
-     "baslik": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-     "link": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-     "zaman": "2026-12-16T05:30+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Mark Walter’s Insurance Firms No Longer Subject of DOJ Probe",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOWUtOUdhelpURlVHQVkxNTBoQ2NkcGt1dEVxSkZudGw0WHZSeXktZ2I1bXVhYWFiTU5GNC1BS3U2VzBZV2lNc2taVWpXbXZia2hQTWF2TXdDcUxkZmZvcHg1UlFKWGo4Z0NVT3NoaGphMXdPVFhjR3htb1ZuSy00QUZGWWxjdndhdWo2UUxqSzhfaTlvOUhjd2NEYzVqenVDSUJuaXJnZlhSNzI2M08zTw?oc=5",
+     "zaman": "2026-12-16T09:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Guggenheim, Walter’s Insurers No Longer Subject of DOJ Probe",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOWUtOUdhelpURlVHQVkxNTBoQ2NkcGt1dEVxSkZudGw0WHZSeXktZ2I1bXVhYWFiTU5GNC1BS3U2VzBZV2lNc2taVWpXbXZia2hQTWF2TXdDcUxkZmZvcHg1UlFKWGo4Z0NVT3NoaGphMXdPVFhjR3htb1ZuSy00QUZGWWxjdndhdWo2UUxqSzhfaTlvOUhjd2NEYzVqenVDSUJuaXJnZlhSNzI2M08zTw?oc=5",
+     "zaman": "2026-12-16T12:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Guggenheim, Walter’s Insurers No Longer Subject of DOJ Probe",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOWUtOUdhelpURlVHQVkxNTBoQ2NkcGt1dEVxSkZudGw0WHZSeXktZ2I1bXVhYWFiTU5GNC1BS3U2VzBZV2lNc2taVWpXbXZia2hQTWF2TXdDcUxkZmZvcHg1UlFKWGo4Z0NVT3NoaGphMXdPVFhjR3htb1ZuSy00QUZGWWxjdndhdWo2UUxqSzhfaTlvOUhjd2NEYzVqenVDSUJuaXJnZlhSNzI2M08zTw?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Midterm Lesson: Money Could Matter Less in 2028 Campaigns",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T12:30+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Midterm Lesson: Money Could Matter Less in 2028 Campaigns",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUnV2S1VQQWlnYXlBbVluWmRVdUZrbnJFVzI4YjhlTUpCa2pOTUVXQ0FNcUpIOWlyMXBpTzJSSlYtMks5UkVNMmplZEVURkYxS3FkRDA5emVKQ0dtdlBLYmRhNTMzb2pqSEJLalNEaTNlT3ZEMTcyV2lYbmdCZHV5T3IwSEJ4bVpqSTZWeHY4M28yWlFiOFZ4T0dFX3UtUVJ1ZUxmY0FucmdtTG91aEdr?oc=5",
+     "zaman": "2026-12-16T12:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Midterm Lesson: Money Could Matter Less in 2028 Campaigns",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUnV2S1VQQWlnYXlBbVluWmRVdUZrbnJFVzI4YjhlTUpCa2pOTUVXQ0FNcUpIOWlyMXBpTzJSSlYtMks5UkVNMmplZEVURkYxS3FkRDA5emVKQ0dtdlBLYmRhNTMzb2pqSEJLalNEaTNlT3ZEMTcyV2lYbmdCZHV5T3IwSEJ4bVpqSTZWeHY4M28yWlFiOFZ4T0dFX3UtUVJ1ZUxmY0FucmdtTG91aEdr?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Sundar Pichai, Alphabet Inc: Profile and Biography",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T14:15+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Sundar Pichai, Alphabet Inc: Profile and Biography",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVYlVBOElhcjl1dFg3YjRCY0ZjMHdZVjBFZ21FZXk5Vzg0Z2laX2V3QTJ2UXo2ZXlrTF95RDBlMXVFWE9jb20zZXBzbXBDNE9lU2ZrQ2ViUUVUVkR1NUE?oc=5",
+     "zaman": "2026-12-16T14:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Sundar Pichai, Alphabet Inc: Profile and Biography",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVYlVBOElhcjl1dFg3YjRCY0ZjMHdZVjBFZ21FZXk5Vzg0Z2laX2V3QTJ2UXo2ZXlrTF95RDBlMXVFWE9jb20zZXBzbXBDNE9lU2ZrQ2ViUUVUVkR1NUE?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "FIFA to revamp its Peace Prize after backlash over award given to Donald Trump",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Euronews",
+    "Reuters"
+   ],
+   "ilk": "2026-12-16T15:31+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "FIFA's Peace Prize to be revamped after Trump award",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWnJQRWdJT0w2MElYX1lteVFQekY0d3YtNDlFd1VYekhtMDBjMmJsODhmdWowVjJjV2VzcVBJT2F2VmpWekZocnpHUVU1MnRQd25Gb2NWNXJvZWRreEprTFVIaFFqUEFCUW1RWU13UGJvZTI1Z2VDaldGZ0ZEdG9XZ2hrVi15WjJFUVA5TFNvc2FMZVJFVUNWOXFvUWxfZw?oc=5",
+     "zaman": "2026-12-16T15:31+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "FIFA to revamp its Peace Prize after backlash over award given to Donald Trump",
+     "link": "https://www.euronews.com/2026/12/16/fifa-to-revamp-its-peace-prize-after-backlash-over-award-given-to-donald-trump",
+     "zaman": "2026-12-16T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Hollywood Payroll Firm Faces Steep Cost to Refinance Debt",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T15:31+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Hollywood Payroll Firm Faces Steep Cost to Refinance Debt",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMWxyTUI1WHNZakUtaEt1ME1FSmpLajNVeHhOTlY3R2lBS0NBYWZzQWFvV2pNWTNCV3RtaXR4MXcyUXdfdFlSb1BGUlJxYkF3TTR4cnlVSjZaRS1IbmFOVjg1Wl9iLUV2WmtJOGdyQnR4Z0ROb2dwZWcxNlBzdFc4amNmWkdKZ3JtNGdPVms4bWIxQjRqd3JvU01fMWxURGlSeUY4cm9vTmlkWUhVZWtTdWtpZzFZSWFYQm5XcWxwa29VempoRnNPWF8wX25hZUU?oc=5",
+     "zaman": "2026-12-16T15:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Hollywood Payroll Firm Faces Steep Cost to Refinance Debt",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT2VMRnp1bFZORnZ1OWxzb1h3Umh5TndPR0p4Zkp5NlYtWUstWjdIbjFWdTZ3Y2hLcXZYdzdoRnFWcm14eFZuTEdZNXRTUENFV20xVklfb0U1WmJ5RFZTZzlBVkplc0NEOVlXQ0p5WXNnTldSR3JySmhneUNOdFI0TlY4Zm4wbGVqYlZQd3Fwd3NKMzlHSndvUU03RVdDcHpEelA1ZGZqSkg2UmFH?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Who Controls Vail Resorts?",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T19:45+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Who Controls Vail Resorts?",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYmJpRDdGZXY2MWlmNUJVOVV6a1o3dFlNSW1RcXFLdGdGbkdOX1NENFN1Zy1CWHVXaEYyQTBXNGt5ZGpkVmY5c3o4TDlwcFF3MF9OQUptYkxWaVVFbjA3Z19rV1NMRFNpM1M0UDlKWWZZcUJ6cFdXS2c1MEE4UjhXckQ5cm9vNncwVGc?oc=5",
+     "zaman": "2026-12-16T19:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Who Controls Vail Resorts?",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYmJpRDdGZXY2MWlmNUJVOVV6a1o3dFlNSW1RcXFLdGdGbkdOX1NENFN1Zy1CWHVXaEYyQTBXNGt5ZGpkVmY5c3o4TDlwcFF3MF9OQUptYkxWaVVFbjA3Z19rV1NMRFNpM1M0UDlKWWZZcUJ6cFdXS2c1MEE4UjhXckQ5cm9vNncwVGc?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Amex’s Resy Restaurant-Reservation Platform Faces Service Outage",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T20:01+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Amex’s Resy Restaurant-Reservation Platform Faces Service Outage",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaHpnbGhJX0FCTHJmNmlUa3VMSFNVVEsycEVaN0xtQWFQaFlJd3RrYkFqZjdrY0pFSGdodlQtT3lfT1pwamhIUU1RMS14MTdJdE5vek9JSmVJcUxxY2NiTzczSjlIN05oeVJuWEdCMm5SWHNuRGM3WkZHb1Z4T2xnZWlyWlRYRWR1bHhxRXRHamYwMVhpUVhYTlBucG9mRXNPLVZVNFJRaTVCTjBIT3lJRFFkNk1rVjg5Q2VNRHFDSEo5Q2YwanNRS0gwUDU?oc=5",
+     "zaman": "2026-12-16T20:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Amex’s Resy Restaurant-Reservation Platform Faces Service Outage",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaHpnbGhJX0FCTHJmNmlUa3VMSFNVVEsycEVaN0xtQWFQaFlJd3RrYkFqZjdrY0pFSGdodlQtT3lfT1pwamhIUU1RMS14MTdJdE5vek9JSmVJcUxxY2NiTzczSjlIN05oeVJuWEdCMm5SWHNuRGM3WkZHb1Z4T2xnZWlyWlRYRWR1bHhxRXRHamYwMVhpUVhYTlBucG9mRXNPLVZVNFJRaTVCTjBIT3lJRFFkNk1rVjg5Q2VNRHFDSEo5Q2YwanNRS0gwUDU?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Watch Goldman to Top US Equity Sale Ranks",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T20:01+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch Goldman to Top US Equity Sale Ranks",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSTB0QjZLcDJWUWhrMnQ5T19KbExEcXdqZW5EWm8xalYyQzZEbWZoQ3B4SnVlT0p3Q0RUX1Y4bWJwbFZaWXVJVTBDYTdtLWdRQTZzdVFGMzhvZTdha2RDOEhoSHBYTEI1OHlwRzhURzRORjU0TjZXTjAwcE03RlhuNm1Fa3FGRVZqWG9EUlE4OEotNlpP?oc=5",
+     "zaman": "2026-12-16T20:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch Goldman to Top US Equity Sale Ranks",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSTB0QjZLcDJWUWhrMnQ5T19KbExEcXdqZW5EWm8xalYyQzZEbWZoQ3B4SnVlT0p3Q0RUX1Y4bWJwbFZaWXVJVTBDYTdtLWdRQTZzdVFGMzhvZTdha2RDOEhoSHBYTEI1OHlwRzhURzRORjU0TjZXTjAwcE03RlhuNm1Fa3FGRVZqWG9EUlE4OEotNlpP?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump DOJ Teams Up With NYPD to Prosecute Violent Subway Crimes",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T20:31+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Trump DOJ Teams Up With NYPD to Prosecute Violent Subway Crimes",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZm9lbDZ3aHp1V1k1emkwMmhxcFRNWUtYcEp0MVl2NHQzLTVLdVZydldzVFcxMGptNW8wc1hNTVpodXVieUFkMEVkallaZ25SMHVhV1VJU0Nrdm96aHpUak82d3hSRFVJNFhNanhKSGhuX2N4VXhNdGI4YVlsVXpxTUQ4Ymd6WkNCT3R5bkhwdVlMQ2tPMXFNWFlXT1Z3WDRTZ0l5bkl0RWFCUFNBNTNnR3hHNFU4TlpQVmhlVUVUVFBCSDVqaXpUWDNibw?oc=5",
+     "zaman": "2026-12-16T20:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Trump DOJ Teams Up With NYPD to Prosecute Violent Subway Crimes",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTkU0ZEZUVFZWTG9mblUtb1ZpRVdyVy14RVQ1eTQ1YmRETnRpYk5pTzlsbFQ0VGkyUEhGWnZHMnBId21OMU9YVFdZQjdxOWJyOWowYlJMN1M5WVRFblp5ZWtlQXlZZmpSaWhjRXljMmxWZkF2UUszRkN0RDdGMGhTX3JqcVpheGJ1c1FHUzUzSjhtVWRQSjRfaVdvTFlyLVoydUduQ2d6akh6bmR1OHhPZnJzXzI?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Learjet Plunged 50,000 Feet Per Minute Before Crash in Florida",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T20:45+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Learjet Plunged 50,000 Feet Per Minute Before Crash in Florida",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU2FLa3pLMk14ODZuSnBibnVkWTJ6ZFN5M3l0QkVGYnJwWjVCMWFkOFlGQUQ2RzFPeE9xMFFHTTlaT0Y1X2w2QXo3c2JwMHd6TGtDVGpVOTBISDFuY3RxalJiVnpXWnF4RFFDLTVKaWFyZmdudTdpTDVRYkdST2hnSGxqc1VwTDZUTWxQRVNhckdsUnFRaEZFcDZBTlNSb01MQzJuZHQ4QkRCX3M4Yk1vRTY5QQ?oc=5",
+     "zaman": "2026-12-16T20:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Learjet Plunged 50,000 Feet Per Minute Before Crash in Florida",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU2FLa3pLMk14ODZuSnBibnVkWTJ6ZFN5M3l0QkVGYnJwWjVCMWFkOFlGQUQ2RzFPeE9xMFFHTTlaT0Y1X2w2QXo3c2JwMHd6TGtDVGpVOTBISDFuY3RxalJiVnpXWnF4RFFDLTVKaWFyZmdudTdpTDVRYkdST2hnSGxqc1VwTDZUTWxQRVNhckdsUnFRaEZFcDZBTlNSb01MQzJuZHQ4QkRCX3M4Yk1vRTY5QQ?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Merkley Looks to Build Bridges in New Post After Permitting Dustup",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T20:45+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Merkley Looks to Build Bridges in New Post After Permitting Dustup",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQalFicXpPM2tXSzU1eGd0b2VkVElfcWVtOXZFZ3FUZDJjUEJWb0JzeFF5X1FNNFNKRzJPd1FwU3J0Tkh4YUNxUGw1R0ptMlJNUV90ZWxtUDBMRGVKYUR6TmJWY2RjVjZlclh2ZWNsZUhJbVJELTQwdXZZSTRxUGFZUnl5VXpabHdYeUVpNlhxQUh1ZUNVMEl0Rk5ad3QySFc1R1Z2UktDa1JsbDBaeTYzWlhhSnVLVTZy?oc=5",
+     "zaman": "2026-12-16T20:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Merkley Looks to Build Bridges in New Post After Permitting Dustup",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQalFicXpPM2tXSzU1eGd0b2VkVElfcWVtOXZFZ3FUZDJjUEJWb0JzeFF5X1FNNFNKRzJPd1FwU3J0Tkh4YUNxUGw1R0ptMlJNUV90ZWxtUDBMRGVKYUR6TmJWY2RjVjZlclh2ZWNsZUhJbVJELTQwdXZZSTRxUGFZUnl5VXpabHdYeUVpNlhxQUh1ZUNVMEl0Rk5ad3QySFc1R1Z2UktDa1JsbDBaeTYzWlhhSnVLVTZy?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
     }
    ]
   },
@@ -5494,32 +6036,6 @@
    ]
   },
   {
-   "baslik": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-16T05:45+00:00",
-   "son": "2026-12-16T18:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "CNBC",
-     "baslik": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wdE5zTXhMc3I0bERObkI5RE0zcVNwaU0xYWd0LUNBTVVNUlB5WGRTLUREaVRsckstUFVDb2NFTUJ3Rm5SRmtHT2NERWxSUnBSaFBjeHhvVWpMa2ZrV2ZMZFp6MXpmQXhvREF3M1FFQdIBdEFVX3lxTE9XT2lBM19YQlAwTk9qWW5CNHdDWDJfQ29neEFLcjQ1SEVLbFdHaWVaUjVYR1BjTDV1Z2VIbjBvSk1aYl9Qa3NURmhRbnliZFJjVlhYWTJseWZ3TFRnQVFIUTNmSThhc3ZoWjk0OHRJMmhscVE3?oc=5",
-     "zaman": "2026-12-16T05:45+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-     "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-     "zaman": "2026-12-16T18:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Japan records trade deficit for 7th month in a row in November",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5964,469 +6480,6 @@
      "baslik": "G20'nin en tatlı sürprizi Meloni'nin kızından geldi",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRFd1eXZxeGRBUTBBTFp2SXlqVjV5UHY1eV9rOGFydTc4RDBXM1lwRXhJZWJIVjZrVmFraUNyaTE2SjZpY0Q3VUp2OEtBVmRPTENqRnBQTnVINFcwZjAwMWFzcFd6ZFl0amZQc3hoTXRGWWZVTG9WTFphVngzN21lVzN6dDRUMFZXdFEzd2NvbU9OcUVUeWF1QXdHRVM0bW9LVGfSAZsBQVVfeXFMT3NENUdRTTVwcVlXQzV0cno1REQ0N21GWUdOQXIzRU9DLWgyTzFsT21oMVItQkoycl9xel9oX1NZQWFNdk5BTkxjQ3RWTV9pOTVyMFNIYml5bFBDbjFwUmkzd3ZpRF8yakRtVUJXUVFZOTlQekNFbVZyV01LbWl2RldGdzUwVThGcmUtY2J4dmRFRWZFRzUtSnJLcE0?oc=5",
      "zaman": "2026-12-16T15:50+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Minneapolis locals react as an immigration officer is charged with murder for shooting Alex Pretti",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "NPR World"
-   ],
-   "ilk": "2026-12-16T08:31+00:00",
-   "son": "2026-12-16T15:50+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Reactions from Minneapolis as immigration officer charged in shooting death of Alex Pretti",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSnllRDVucVhSUk9xbllpLUowbjBBVDh0MkZqVU9NcWtudjlkbHVUTGtHT3ozZV9ENDEyOG5fOFNGa2NYS0tSTlpPZDE1RXdMSmQ1eGdFZjFuZ25aU1FQSEZIN3B4MEZBaTE0a2tNT3dlcjRGSml1WkFiZFNMbWFDbWxqLUhobkxpWEFnV3FIa3Bpd09NWDJaWGlUa194Mm9POENRNzhyX0Ffd0RLLWU1UURnbjhDRjktZ1ZncVVoOXpVajJBU2pKZmRCTWo0R1FNM3lzLU5yY3gtUW8ybXJINzFB?oc=5",
-     "zaman": "2026-12-16T08:31+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "An immigration officer is charged with murder for shooting Alex Pretti, takeaways from the G20",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ENEpvNEpQWXdwaDhfYm1LY1ZBZzZubmp2ZHpYYTBuQTBqOC1rRlJjRzFVbUxDeDQ4ZGhodXFjWXJkYnpMQWRfZWNpSXE0U2M4d0VsQzhYaHQxWEl4a1RsamtGMmh1YV8zYUVZ?oc=5",
-     "zaman": "2026-12-16T11:45+00:00"
-    },
-    {
-     "kaynak": "NPR World",
-     "baslik": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
-     "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
-     "zaman": "2026-12-16T12:30+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Minneapolis locals react as an immigration officer is charged with murder for shooting Alex Pretti",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUS10UDNzc3FkNWQ2T0pJaUhqa01WLWpLRzdyZ1luamJXX2R5anZySzdmOWtpbHdzc2tseFRLZTBPQ1U0YURxOGNZRmlpdlU2TEZ3d2p0MjFGcWN5alJSaXA3bGw1WW1YclI0dDdtbkhwUTdrSG11ODZoOUJZU3ZKejluVVk2bDByUXJjUFpqZ1ZyOHRSczFaV0xSbU9CWFR0LW11cy1xUUpBc0liTkF4T3VDRUtFVWcxS3A2Ynk5U3l1Vl9SLVBrQ3BmQ19FWXN4U0IzdVdUdG1UbXVRZ2VfWlV3VjFOenRfNFZkcg?oc=5",
-     "zaman": "2026-12-16T15:50+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Greetings from India's Himalayan village dotted with 'ghost houses'",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "NPR",
-    "NPR World"
-   ],
-   "ilk": "2026-12-16T14:15+00:00",
-   "son": "2026-12-16T15:50+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "NPR World",
-     "baslik": "Greetings from India's Himalayan village dotted with 'ghost houses'",
-     "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
-     "zaman": "2026-12-16T14:15+00:00"
-    },
-    {
-     "kaynak": "NPR",
-     "baslik": "Greetings from India's Himalayan village dotted with 'ghost houses'",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pSFhObnpIQTBZWHF1OFRILUhyUVJZRlhPekFJLVJmRU44UU94SWZsa3k4ZFlGQzIzanp4ZE9JRk9IMTBuSjExejFBeWpuczYwZC1aVzd4ZDBobUF0UnF4aGY3aDM0cHNSVW1XZjVFMmg?oc=5",
-     "zaman": "2026-12-16T15:50+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "H&R Block to pay $5 million in refunds in free tax filing settlement",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-16T15:50+00:00",
-   "son": "2026-12-16T15:50+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "H&R Block to pay $5 million in refunds in free tax filing settlement",
-     "link": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html",
-     "zaman": "2026-12-16T15:50+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "H&R Block to pay $5 million in refunds in free tax filing settlement",
-     "link": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html",
-     "zaman": "2026-12-16T15:50+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "AppLovin Agrees to Buy French Ad Firm Criteo for $1.5 Billion",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T14:15+00:00",
-   "son": "2026-12-16T15:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "AppLovin offers about $1.5 billion for French adtech firm Criteo",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDhOdHUwUkFpbjRBTUlmUFRfdW5kUDRfV25zSldQWWZweDNDaGQ0SGhLNlZNMW1jSnV0SUdlTHdUTUlmeU1vMTM5eFRxRXNQbi1xTDlBUnIxbEJYSklYVjFwMmpLcjBHcjRpdmxBbWdVUTNiWUhvc0ktUDZCWmhiX2oxQ2VzQlp1MVNteEY0amVkNExPMW1ZZkYwUlhVZVNCR0NFX2dURWxyazJIUVlNQ2dZSzg?oc=5",
-     "zaman": "2026-12-16T14:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "AppLovin Agrees to Buy French Ad Firm Criteo for $1.5 Billion",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbm1EOFlVdnZzTDZiRnpMbVNzdFZ0SWk1M01NLU1qdUg3bEZlX0F6N0dLblhUYnBxRGF3Z3J3anl3aEFyNHB3b2dxQ1dNaUphZVR2UG9rOFZBZ0FwS21USnBtZk1qclJybU1iRUdmYVZmMzBNWHpVUHRGUXljLVpyYkI1OEdGWFJwbXdpcVQxTUNydWluXzFTZjE0YjBIRG5BNmFhWW9oMjYtUFpiZC05Nw?oc=5",
-     "zaman": "2026-12-16T15:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Saudi Bank Dynasty Expands UK Family Office in Global Revamp",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-16T05:30+00:00",
-   "son": "2026-12-16T15:31+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Saudi Bank Dynasty Expands London Family Office in Global Revamp",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY1JkTnV4RXZzMnZuYk5DYTl1bHo5V0V6OHBLYjJNRVVPXzlmY2tPVE5lR2lXSDBkZGFQc0w5Q1FJN3k0OHhFazVONmdhamtUNTgySHZhN19VRnVnSHNKTUNEWG1xdVQtTTRjRmRIN0VaQm5NOEk5SXIyU1Fra05WNGJtekh4cWl1NEdlMnhkbVpZSWxvLWVlclBwT3padHlIcmFXd0hwTXJGTzl3NnRHcWVoYTFrQQ?oc=5",
-     "zaman": "2026-12-16T05:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Saudi Bank Dynasty Expands London Family Office in Global Revamp",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY1JkTnV4RXZzMnZuYk5DYTl1bHo5V0V6OHBLYjJNRVVPXzlmY2tPVE5lR2lXSDBkZGFQc0w5Q1FJN3k0OHhFazVONmdhamtUNTgySHZhN19VRnVnSHNKTUNEWG1xdVQtTTRjRmRIN0VaQm5NOEk5SXIyU1Fra05WNGJtekh4cWl1NEdlMnhkbVpZSWxvLWVlclBwT3padHlIcmFXd0hwTXJGTzl3NnRHcWVoYTFrQQ?oc=5",
-     "zaman": "2026-12-16T14:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Saudi Bank Dynasty Expands UK Family Office in Global Revamp",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY1JkTnV4RXZzMnZuYk5DYTl1bHo5V0V6OHBLYjJNRVVPXzlmY2tPVE5lR2lXSDBkZGFQc0w5Q1FJN3k0OHhFazVONmdhamtUNTgySHZhN19VRnVnSHNKTUNEWG1xdVQtTTRjRmRIN0VaQm5NOEk5SXIyU1Fra05WNGJtekh4cWl1NEdlMnhkbVpZSWxvLWVlclBwT3padHlIcmFXd0hwTXJGTzl3NnRHcWVoYTFrQQ?oc=5",
-     "zaman": "2026-12-16T15:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Çorum FK, Burak Yılmaz’la yollarını ayırdı - 10 maçlık dönem sona erdi",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Sözcü Gazetesi",
-    "Transfermarkt"
-   ],
-   "ilk": "2026-12-16T12:15+00:00",
-   "son": "2026-12-16T15:31+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Sözcü Gazetesi",
-     "baslik": "Çorum FK, Burak Yılmaz ile yollarını ayırdı",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY3hSb3RJM1paZkl3VzBuLXRHVWctbGFPTUNtUmpLR0h2R3pLQjF3M3UyZ093bzY0UXBJSnoyZzRsSklaakRaVkQ0SVdGRF9MMDNHRWRUQXpPdGl3QVZaVUdhWDFxdzNXbFdXNUVSdEIzbkNVY2FBNEFJOUtrYU5adw?oc=5",
-     "zaman": "2026-12-16T12:15+00:00"
-    },
-    {
-     "kaynak": "Transfermarkt",
-     "baslik": "Çorum FK, Burak Yılmaz’la yollarını ayırdı - 10 maçlık dönem sona erdi",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTGdsNk42bFlZaHl4MU1YU25MWkg3YVBlclZWbXlHWlQwZjV4dEFKODhRYmgtSVRUZTNXUU4weFExaW5FWFNORngwN2VQVjBxMFREbjBUalhILXMwRVJDVjBmamNURzVrbzIzdHR0cnFmYmJnN045X0lTbk8ta2twVGhRbzRhbUE4Zkk0SHhnVjlpRWhKajFOdDNoQUZaUzlnNGZoZ1RRTnM0T0I3SHJWTzZpenJTSFE?oc=5",
-     "zaman": "2026-12-16T15:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Saudi wealth fund PIF combines EA, Savvy to create video game giant",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T13:31+00:00",
-   "son": "2026-12-16T15:31+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Saudi’s PIF to Unite EA and Savvy to Create Video Game Giant",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBmczB1cEFuZ1EzbDFBX3FTTjlSVEdqLWdick5rc1pZY0N2aUlnV1dZOGpJd2RFc1drMVdsX2NLN2lHVzdGYzV1UFA2eUJGUThkOXpmWFVwY3EzMUgydE5JY1dWc2RXU2c3VC03VElIa0tNUE5ZM3h1aDJpUHFvdnNjb2hwWmpyS1pUYk4xdFoyaU5RVVFYR25GSmt4RW9IUGJLMk1QWlhacmhzckRqag?oc=5",
-     "zaman": "2026-12-16T13:31+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Saudi wealth fund PIF combines EA, Savvy to create video game giant",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSURiUTh2d1JmQUNnZnVwaEstUGV5dDRtVEM1UGlJeDRZd3Y1N09MdHEyUFRXUTZmT1hIS3JaMDlBLUtkV1o1QmFLMVcxSE10OWp4ZWdDajFzX0lkaUItWUt3azJSTWlqV3F3ME92VGIxSUxCR284bm05dzlGSkJmM2tXRzhRTXliYzJiYmhMMFFfRFV6MTBSa3FfakxKODhKenpXRHJ0cF80QzlBd2dWbjZpVnFIV2dU?oc=5",
-     "zaman": "2026-12-16T15:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "The mortgage market is 'frozen,' says MBA economist",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC",
-    "CNBC Top"
-   ],
-   "ilk": "2026-12-16T12:15+00:00",
-   "son": "2026-12-16T15:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "The mortgage market is 'frozen,' says MBA economist",
-     "link": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html",
-     "zaman": "2026-12-16T12:15+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "The mortgage market is 'frozen,' says MBA economist",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUTJselhZWjRBLTA4LUJTcVZPdkI3YW9aNEFrRHlUWXhUTXFxQzY4bks4Uko1QXdOWHpqdmtLOERSb3lCbnhJNHR0dmpmRmR0RkFUeFFIU3paUGQyRXhPS2ZwMmNuSlhDYjYwRGktWnBoLVZYNnJISXhnaFhDMHpjRHR5VTZTT0REZ3AwTzB30gGTAUFVX3lxTE5Ha2NTMnZMYnpTVG5CSHRmQ2M5YU1TX3g1QzgwN0ZqUGtMRUxRZHZGUDVxTnlfZzNLZHZSdlEyUWMxU2JDVUJzTVBUdnhIbDRuQXFVVUx3c0lyWUpaMXBrQUpGUUpXNlhMSHNoazRULV95eDhuOWJNRk5hRWx5ZmxHSEtHeWRfMDZnU1JqZUg1akc4OA?oc=5",
-     "zaman": "2026-12-16T15:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Kourtney Kardashian Sold Lemme for $1 Billion",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "The Cut",
-    "WWD"
-   ],
-   "ilk": "2026-12-16T13:31+00:00",
-   "son": "2026-12-16T15:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "WWD",
-     "baslik": "EXCLUSIVE: The Quality Group Acquires Kourtney Kardashian Barker’s Lemme in $1 Billion Deal",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTHN1bkV0UVY4OXNBbmJocG9iUHJsLXp5OXc5ei1fTlMxVmJDc0JFbVhkbndzODAtYzRhVzBNeWdkR0ZYdjl3VlJSMU9fQmFkYmRuOXN0S3lTZnVXVWhFbE1YdHZrdk5raGhMR3hKa1NVWEpobnB0WmFVRGVDUkNDTTFDNlo4bGI3UzdoTnFQZEtaNlVKaUFjNXFLX2NkNkx2UEJ2WXd0MnZGQXpreXZVSHA5U1I?oc=5",
-     "zaman": "2026-12-16T13:31+00:00"
-    },
-    {
-     "kaynak": "The Cut",
-     "baslik": "Kourtney Kardashian Sold Lemme for $1 Billion",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZndseUNwMkt6c3NhYld6RFVHdGo5SHBTWTh0b0JFWGltZXZKZ2JZajJRcXpxenlzZmtSaGJaNWdhcTVJWl9sWGJzRWtTQ2pVQ3pOc1NrWFpGNXhhY0IwNTExLUIxNUN2bWlBYldsN2J5UUVWR3dBeFYxbEFWd1ZuclQ5UmZpQVVBLXI4?oc=5",
-     "zaman": "2026-12-16T15:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "The Supreme Court tosses out lower court finding that Alabama map discriminates against Black voters",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T15:01+00:00",
-   "son": "2026-12-16T15:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "US Supreme Court throws out ruling against Alabama Republicans in voting map fight",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLXV2ck91bWNyVFhxQnhYaHlhUWVyaS1QWW1Jbkh4d2szdXZtR3NEbHBmX2VJeEY5cU96MHFzSXRWVTA5MWxRTVg3WFpZalQxeGxsYWo0OFRuaGt4S2lvUGt5Mmswc0RiakRGRzlqUEV2Ym1TZ2IxaWd2Q2V6Yy1jVVdoU2ZpeEFoZkRZSWU3Mm1sc3FJRlZYNEVSeTZYS1Bqa2puaVdyTFZBb0tvTmRybE5DaGNFdHN4MFVLWTZ3?oc=5",
-     "zaman": "2026-12-16T15:01+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "The Supreme Court tosses out lower court finding that Alabama map discriminates against Black voters",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQmNXYmI1dDB2OGlSRzJPZGtMOGpoTURvM3BpY1Naa0Z0clVfRWFfZncxb3hwck43bnNwYjRBMjROME5KaURpc3FZQkc5S2U5YUpkZURzUWQyeXdvNE5Ub1dlX0QyU0ZPNkhzTHRqaUpsS1Q4WnJKaXNYREdWU29lVWVUNWlNaEtmYU9vYlRIeGROOU9uSFdLZXdndlliX29aMXJnSlFiR0hQRlBqZ0NtT2pTVC1yTnRMS0t1b3Z1NW0?oc=5",
-     "zaman": "2026-12-16T15:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-16T15:15+00:00",
-   "son": "2026-12-16T15:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-     "link": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
-     "zaman": "2026-12-16T15:15+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-     "link": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
-     "zaman": "2026-12-16T15:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Japan's Murata eyes AI agents as electronic devices become more complex",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Nikkei Asia"
-   ],
-   "ilk": "2026-12-16T21:15+00:00",
-   "son": "2026-12-16T21:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Nikkei Asia",
-     "baslik": "Japan's Murata eyes AI agents as electronic devices become more complex",
-     "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-murata-eyes-ai-agents-as-electronic-devices-become-more-complex",
-     "zaman": "2026-12-16T21:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trend Micro struggles to cash in on blitz of Japan cyberattacks",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Nikkei Asia"
-   ],
-   "ilk": "2026-12-16T21:15+00:00",
-   "son": "2026-12-16T21:15+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Nikkei Asia",
-     "baslik": "Trend Micro struggles to cash in on blitz of Japan cyberattacks",
-     "link": "https://asia.nikkei.com/spotlight/cybersecurity/trend-micro-struggles-to-cash-in-on-blitz-of-japan-cyberattacks",
-     "zaman": "2026-12-16T21:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T14:15+00:00",
-   "son": "2026-12-16T21:01+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Oil prices rise almost 3% on Middle East tanker attacks",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
-     "zaman": "2026-12-16T14:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Oil prices rise more than 2% on US crude stock draw, Middle East tanker attacks",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
-     "zaman": "2026-12-16T18:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
-     "zaman": "2026-12-16T21:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Hybrid war: 'we have to have consequences that matter to Russia', former CIA officer says",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "France 24"
-   ],
-   "ilk": "2026-12-16T21:01+00:00",
-   "son": "2026-12-16T21:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "France 24",
-     "baslik": "Hybrid war: 'we have to have consequences that matter to Russia', former CIA officer says",
-     "link": "https://www.france24.com/en/hybrid-war-we-have-to-have-consequences-that-matter-to-russia-former-cia-officer-says",
-     "zaman": "2026-12-16T21:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Exiled Russian film director Andrey Zvyagintsev granted Moldovan citizenship",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Euronews"
-   ],
-   "ilk": "2026-12-16T21:01+00:00",
-   "son": "2026-12-16T21:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Exiled Russian film director Andrey Zvyagintsev granted Moldovan citizenship",
-     "link": "https://www.euronews.com/2026/12/16/exiled-russian-film-director-andrey-zvyagintsev-granted-moldovan-citizenship",
-     "zaman": "2026-12-16T21:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Google's $1B settlement, Ukraine-Russia prisoner swap, Israel protests (Updated) - Reuters",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T21:01+00:00",
-   "son": "2026-12-16T21:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Google's $1B settlement, Ukraine-Russia prisoner swap, Israel protests (Updated) - Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTTRpX1hOSG5KZXJsTEY1bEhiLTRMMWduTzlNMTExWGtlSGtiM25jLVZKZmlZdTM1WVRBQmQ1V1hDWXh0ODZPMUdEbUN4NEdWTEVoSEh3ck92Q0FkUEVUc0FRZTF1OFF4Y3lOX0pLdW1acDQzOVQ0VlhkbWNRRGxIR0YzXzRCOUlGQWxr?oc=5",
-     "zaman": "2026-12-16T21:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "The House Republican majority comes to a close. Turmoil was its trademark",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "AP News"
-   ],
-   "ilk": "2026-12-16T21:01+00:00",
-   "son": "2026-12-16T21:01+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "The House Republican majority comes to a close. Turmoil was its trademark",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb1pHVE0xOHNscFZJSTlob0JjWnlXcXNFNXc3ZlgyYXhjb2pOQlNtbFZQMk5NNzFyN08xSkVtRzBfZ21QOHJFNHNWRGFRMFJKT3BWYVdUUkE2OF9fMGtTNTVTSll0X0hvejUyel9ILWRYTjJNcGFObmRTd1pqTE1BSVJkdVZhOURvc3FKSzl5TVRYeHV5aDFnTVp1cFJneU53X2lja1QtX1JuQjVqVmdkUkc3Uzlaa0py?oc=5",
-     "zaman": "2026-12-16T21:01+00:00"
     }
    ]
   }
