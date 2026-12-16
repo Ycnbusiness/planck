@@ -1,9 +1,14 @@
 {
- "guncelleme": "2026-12-16T19:15+00:00",
+ "guncelleme": "2026-12-16T19:31+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2334,
- "hatali_akislar": {},
- "iki_kaynakli": 234,
+ "kume_sayisi": 2326,
+ "hatali_akislar": {
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 236,
  "kumeler": [
   {
    "baslik": "Nvidia CEO Jensen Huang reportedly disclosed additional affairs with foreign nationals",
@@ -78,6 +83,62 @@
    ]
   },
   {
+   "baslik": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+   "kaynak_sayisi": 6,
+   "kaynaklar": [
+    "AP News",
+    "Anadolu (EN)",
+    "CNBC Top",
+    "CNBC World",
+    "Guardian Business",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-16T16:30+00:00",
+   "son": "2026-12-16T18:58+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 14.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "2 arrested after stolen Nvidia chips worth over $200M recovered in California",
+     "link": "https://www.aa.com.tr/en/world/2-arrested-after-stolen-nvidia-chips-worth-over-200m-recovered-in-california/4161753",
+     "zaman": "2026-12-16T16:30+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+     "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+     "zaman": "2026-12-16T17:15+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+     "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+     "zaman": "2026-12-16T17:15+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHZENkZzMnlMd19ZTDM5dF94MmdNc3ZvRVB3dTlpQldFU0xrQ2tULVczMWpYUUp0UWptVG9UeDhkeVh3NFlxTUp6ZEhZY2JWbHVCc0tDbjBkaEhjTmhTb21DVGFrZHg4MzZ4Z1VxMHZuVmhGblRCQ2hmLUNvclpRdDhXcEtIQQ?oc=5",
+     "zaman": "2026-12-16T18:45+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+     "link": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
+     "zaman": "2026-12-16T18:58+00:00"
+    },
+    {
+     "kaynak": "Guardian Business",
+     "baslik": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+     "link": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
+     "zaman": "2026-12-16T18:58+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "US Supreme Court to hear Trump administration appeal of his loss in E. Jean Carroll case",
    "kaynak_sayisi": 6,
    "kaynaklar": [
@@ -140,55 +201,6 @@
      "baslik": "US Supreme Court to hear Trump administration appeal of his loss in E. Jean Carroll case",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNenY2cl9DaE02VUNPT1RiaGhsYm5acGFfaGxlenFXOW8yZldQa3J2WVZHMlU2a3puUlhtZlR5MnNVZlJqaHV5OHkzRVVCUVpDV1FjNUp3NzluQmNmQVFpbndLN3A0eUFvREhfVHVnSDNvLWFSNEpsYVc1VnpuVUNGdGpYUGpSMzZPVkVvM0tvVll0TFJkYm9fZVhPSVBkVEw3RzY3OC1MQmJpem1SblhFVWZHdFo5dlU?oc=5",
      "zaman": "2026-12-16T18:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "AP News",
-    "Anadolu (EN)",
-    "CNBC Top",
-    "CNBC World",
-    "Guardian World"
-   ],
-   "ilk": "2026-12-16T16:30+00:00",
-   "son": "2026-12-16T18:58+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 12.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "2 arrested after stolen Nvidia chips worth over $200M recovered in California",
-     "link": "https://www.aa.com.tr/en/world/2-arrested-after-stolen-nvidia-chips-worth-over-200m-recovered-in-california/4161753",
-     "zaman": "2026-12-16T16:30+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-     "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-     "zaman": "2026-12-16T17:15+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-     "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-     "zaman": "2026-12-16T17:15+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHZENkZzMnlMd19ZTDM5dF94MmdNc3ZvRVB3dTlpQldFU0xrQ2tULVczMWpYUUp0UWptVG9UeDhkeVh3NFlxTUp6ZEhZY2JWbHVCc0tDbjBkaEhjTmhTb21DVGFrZHg4MzZ4Z1VxMHZuVmhGblRCQ2hmLUNvclpRdDhXcEtIQQ?oc=5",
-     "zaman": "2026-12-16T18:45+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
-     "link": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
-     "zaman": "2026-12-16T18:58+00:00"
     }
    ]
   },
@@ -603,48 +615,6 @@
      "baslik": "Death toll in India coal mine blast rises to 18 as hopes of survivors fade",
      "link": "https://www.france24.com/en/video/20261216-death-toll-in-india-coal-mine-blast-rises-to-18-as-hopes-of-survivors-fade",
      "zaman": "2026-12-16T14:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "Reuters",
-    "WSJ",
-    "aol.com"
-   ],
-   "ilk": "2026-12-16T03:45+00:00",
-   "son": "2026-12-16T15:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 10.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5",
-     "zaman": "2026-12-16T03:45+00:00"
-    },
-    {
-     "kaynak": "aol.com",
-     "baslik": "TSMC picks Texas for new $22 . 6 billion chip campus , governor says",
-     "link": "https://www.aol.com/articles/tsmc-picks-texas-22-6-032253000.html",
-     "zaman": "2026-12-16T05:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0s4dVh1VXlpbXFKc0ljMmd3aDZXemVYOUFodHVLaVdDVVl3VmVoY21pQ1IzdnFTOTRHN29WbnFwekFia3JaZjd2ZXlac0Mzdk9LMmNnV3lHcWhGLTMyalJJNThCY1dRZlgtNTB3T0tBbWNaN0l1eWg4Zk5sMmE0anYyc3pMdzZWaG56LUxOYVBWYnphMGxIeWx4OUEzdU5NMjBLTEJfQmtKTVNKVlE?oc=5",
-     "zaman": "2026-12-16T10:01+00:00"
-    },
-    {
-     "kaynak": "WSJ",
-     "baslik": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdEw1Vmc1NUlEOElJR0JYa1ZHVmdLb3h1VUR1Uno1bUR6bVFmWTBQLVM1aHdmNXZic2hVcTZqUkcyUVlMRzFrNVVRUE9raU9kd2M2WGdyTXhKTkNUV1NRa2FSNmpYb2I2ckdBOVFqOUJJWlA5OGJXNE94Q3NHcHN4eEs3UmVuVHQyMWJRUUcyNV8yQVh2cjFJ?oc=5",
-     "zaman": "2026-12-16T15:01+00:00"
     }
    ]
   },
@@ -1317,6 +1287,41 @@
    ]
   },
   {
+   "baslik": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Bloomberg.com",
+    "WSJ",
+    "aol.com"
+   ],
+   "ilk": "2026-12-16T05:30+00:00",
+   "son": "2026-12-16T15:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "aol.com",
+     "baslik": "TSMC picks Texas for new $22 . 6 billion chip campus , governor says",
+     "link": "https://www.aol.com/articles/tsmc-picks-texas-22-6-032253000.html",
+     "zaman": "2026-12-16T05:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0s4dVh1VXlpbXFKc0ljMmd3aDZXemVYOUFodHVLaVdDVVl3VmVoY21pQ1IzdnFTOTRHN29WbnFwekFia3JaZjd2ZXlac0Mzdk9LMmNnV3lHcWhGLTMyalJJNThCY1dRZlgtNTB3T0tBbWNaN0l1eWg4Zk5sMmE0anYyc3pMdzZWaG56LUxOYVBWYnphMGxIeWx4OUEzdU5NMjBLTEJfQmtKTVNKVlE?oc=5",
+     "zaman": "2026-12-16T10:01+00:00"
+    },
+    {
+     "kaynak": "WSJ",
+     "baslik": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdEw1Vmc1NUlEOElJR0JYa1ZHVmdLb3h1VUR1Uno1bUR6bVFmWTBQLVM1aHdmNXZic2hVcTZqUkcyUVlMRzFrNVVRUE9raU9kd2M2WGdyTXhKTkNUV1NRa2FSNmpYb2I2ckdBOVFqOUJJWlA5OGJXNE94Q3NHcHN4eEs3UmVuVHQyMWJRUUcyNV8yQVh2cjFJ?oc=5",
+     "zaman": "2026-12-16T15:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "New York Fed President Williams points to more rate hikes, cites AI's impact",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1673,6 +1678,51 @@
      "baslik": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
      "link": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
      "zaman": "2026-12-16T07:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "PSG beat Mamelodi Sundowns 2-0 in Qatar to retain FIFA Intercontinental Cup title",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Euronews",
+    "Reuters"
+   ],
+   "ilk": "2026-12-16T13:31+00:00",
+   "son": "2026-12-16T19:31+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "PSG vs Mamelodi Sundown LIVE: FIFA Intercontinental Cup Final",
+     "link": "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final?traffic_source=rss",
+     "zaman": "2026-12-16T13:31+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "PSG vs Mamelodi Sundowns LIVE: FIFA Intercontinental Cup Final",
+     "link": "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final?traffic_source=rss",
+     "zaman": "2026-12-16T16:15+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
+     "link": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
+     "zaman": "2026-12-16T18:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "PSG beat Mamelodi Sundowns to retain Intercontinental Cup",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb0xCWkRpSmhCVEdDdUh3UFJhWE1XUnJfXzBlU25ZNXRWY2NrUnVTM1d2MXc0SWVaTFZ3U1laUDA3Q0tYRnVINVhQMFd5VFdCYV8wdjVBbk1FN21fVUNaLThqNTdESnd5QXNlRE5rbU5kaUZGQmp0NHFiTTd2Y3VuYlozVWxVVkkxVTlZSUV3b3JTZVQtR1lmN3MxVElxV2JZU0d1U2ZYWQ?oc=5",
+     "zaman": "2026-12-16T18:45+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "PSG beat Mamelodi Sundowns 2-0 in Qatar to retain FIFA Intercontinental Cup title",
+     "link": "https://www.euronews.com/2026/12/16/psg-beat-mamelodi-sundowns-2-0-in-qatar-to-retain-fifa-intercontinental-cup-title",
+     "zaman": "2026-12-16T19:31+00:00"
     }
    ]
   },
@@ -2270,6 +2320,35 @@
      "baslik": "Son dakika... Malatya'da korkutan deprem!",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtM0gtdUdtOS1Nc0U5SElLYnMtMUJfWmkyZVhtQnBVcWo3V2J2b1RIQmEyaDV0OWVCT1NaWFA0akJSM2hTSmEzcHFSSnJKc1FWQk56azhMNDBJSXZmUXd4ZmNaa0xYVko0TlNfVUhMNnNlNWZrb0lGZzZn0gF_QVVfeXFMT1NSb1JtTlVXdzQzN25kODBSdjNmUDhNY1p5eEszT0Z2Y1d3ZnFrTGFfU1k5MHhsUWxGYnJtYnJEYlgyMlJWNzBWeHBKZVFCYkRwZ3B4by1YTUlnUWtxeTBtTWdUU080bXYtOXlvR0gxTk51UnAtZm1SN1RxX1dQdw?oc=5",
      "zaman": "2026-12-16T13:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-16T19:31+00:00",
+   "son": "2026-12-16T19:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi",
+    "siber-saldirilar"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+     "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+     "zaman": "2026-12-16T19:31+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+     "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+     "zaman": "2026-12-16T19:31+00:00"
     }
    ]
   },
@@ -4294,63 +4373,6 @@
    ]
   },
   {
-   "baslik": "Trump At G20 : Says Putin Wants A Deal , But Zelensky Doesnt ; Zelensky Accuses US Of Helping Putin Save Face",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC World",
-    "i24news.tv"
-   ],
-   "ilk": "2026-12-16T03:45+00:00",
-   "son": "2026-12-16T05:30+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-     "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-16T03:45+00:00"
-    },
-    {
-     "kaynak": "i24news.tv",
-     "baslik": "Trump At G20 : Says Putin Wants A Deal , But Zelensky Doesnt ; Zelensky Accuses US Of Helping Putin Save Face",
-     "link": "https://www.i24news.tv/en/news/international/artc-trump-at-g20-says-putin-wants-a-deal-but-zelensky-doesn-t-zelensky-accuses-us-of-helping-putin-save-face",
-     "zaman": "2026-12-16T05:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Taipei mayor calls for less confrontation with China at Shanghai forum",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Reuters",
-    "whbl.com"
-   ],
-   "ilk": "2026-12-16T03:45+00:00",
-   "son": "2026-12-16T05:30+00:00",
-   "hikaye": [
-    "yz-ekonomisi",
-    "tayvan-siyaset"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Taipei mayor calls for less confrontation with China at Shanghai forum",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYXZMNVZjcG9RdVl5d2ZReHliaTU4QWZ6bFp0Umk1dlVjRXZCTTFpOEhwVXRXYmdEX1V6YVVvLXp3eXRtSjBNNjZsd0RjVHRVUThULUd0QjFXd1FsbFNVWTFaRDJSOW4tN2U2RGdQVDBiaXlsV1luZE01SGhwaXhwNEdTM2N2N0xldXVMMTY1alFfMk9ERnpVVWFxc0tXaEhfaDREcU1UcXpNWm5zNUVaRg?oc=5",
-     "zaman": "2026-12-16T03:45+00:00"
-    },
-    {
-     "kaynak": "whbl.com",
-     "baslik": "Taipei mayor calls for less confrontation with China at Shanghai forum",
-     "link": "https://whbl.com/2026/12/15/taipei-mayor-calls-for-less-confrontation-with-china-at-shanghai-forum/",
-     "zaman": "2026-12-16T05:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4492,6 +4514,206 @@
    ]
   },
   {
+   "baslik": "Kızılyıldız maçı kamp kadromuz belli oldu",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Cumhuriyet",
+    "Trabzonspor Kulübü Resmi Web Sitesi"
+   ],
+   "ilk": "2026-12-16T10:31+00:00",
+   "son": "2026-12-16T19:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Cumhuriyet",
+     "baslik": "Trabzonspor'un Kızılyıldız maçı kamp kadrosu belli oldu: Kritik maç öncesi Mohamed Salah kararı",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMnU1MmhpRTBFMWZFZDN0cVNnU2JJU1J5Z0ZXZE8wU0NpR1pyOGhDaG92dmRCaGZNMnV2LVlXN0lYS2FaQU9Eb3lmZGhhbHpXbUtIUVBld293UEc4TTZYbDRRMzhnMXUtZWNzUVE3UXdUVU5GY0lhRTdydWplYnI2TWxraGpadXNJN0djZm4yRkp2UDVYTWdvU18xUXlGYmJqeTlqWlY0Zm0xR2hRZ1Q2dDlXU0dfcExfa3JZZTdSS3JTaFRzZkpmZnFJMnVyRGE2cnVj?oc=5",
+     "zaman": "2026-12-16T10:31+00:00"
+    },
+    {
+     "kaynak": "Trabzonspor Kulübü Resmi Web Sitesi",
+     "baslik": "Kızılyıldız maçı kamp kadromuz belli oldu",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTW0yckJORTNLcTVGWWItYVFWZ1FON0lZWS1QbmhscDFsXzc3V0V1X3Z6d1BDZjdBTzZSaWIxOWNxVl9fdl9DclczT3NnbU1aWUtCaEZTQk1lZDRwOGIwSHlMUFRkMkpwYmZGNldRa09EbkJ6T0hsbVRjdGgxRFVWa2Z3ZHZnRnBKUVNjQ3BRVU1KUQ?oc=5",
+     "zaman": "2026-12-16T19:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Watch India, EU Sign Trade Pact in Shift Away From Trump",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg.com",
+    "Reuters"
+   ],
+   "ilk": "2026-12-16T15:31+00:00",
+   "son": "2026-12-16T19:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "EU and India sign free trade agreement",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTTB1V3dsTWJrMWlwSFJ2LVFRU19yS1FndklBQS1mNkFjbzdPVVpzZFlhTVl0MFBtZTZIak5MMUtqLVFqTzdCNkppVlhrUjA4ckJJeXhmbWxBWnpTZFRRbW5rZXNNOElwS0pEMWNjRldwSlZoYnFzQ2lDRWdveXBaR1oxZkxNZzU1amc?oc=5",
+     "zaman": "2026-12-16T15:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "EU and India Sign Trade Agreement in Shift Away From Trump",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZzdvOHBjTkgxT1Y5bE1STXNLYVhVTUpRNzB1dUNyeExUSEQtX0lSajhWcFVvWVRSRGc1WDdzbFZ4NmdtemxmSmdVcl80aVhhVjdGZW13NkJna09OcEhXY0pWdlh0ejdhUjNjMjZsRTMyTElqc21BSHhhRG0tclpIcU5GSWNvOHVfem1Ja1BFZTAyLUYzcUFkbm91QVQ4eW1kb0JXN3NwNGZrbTY2YXc?oc=5",
+     "zaman": "2026-12-16T15:50+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch India, EU Sign Trade Pact in Shift Away From Trump",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHJjMHRHU1IwSXotazVuZWUwc0ctcmtKNE1NUUtMdGd0NEgwVU1kdUZxMi1XSmtXYmhLcWRQUFlsMkdmT3JMeWlrNlJvTUtrM1NmeXNHSHRDTHdaX09iMzJWNnJORWtCUG90VkFCczhvYWJYQlFiRU9iZ2VqcXRPc1FBZ3ZIb3JxRUFpcmpacWtNVTVoZXRWcEFnSzc1bnVaREtvNllXYw?oc=5",
+     "zaman": "2026-12-16T19:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Israeli military 'inadvertently' hit UN post in Syria, killing two peacekeepers",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "© Ali Haj Suleiman, AP",
+    "© Ayal Margolin, Reuters"
+   ],
+   "ilk": "2026-12-16T16:30+00:00",
+   "son": "2026-12-16T19:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "© Ali Haj Suleiman, AP",
+     "baslik": "Israeli says military 'inadvertently' hit UN post in Syria, killing two peacekeepers",
+     "link": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
+     "zaman": "2026-12-16T16:30+00:00"
+    },
+    {
+     "kaynak": "© Ali Haj Suleiman, AP",
+     "baslik": "Israeli military 'inadvertently' hit UN post in Syria, killing two peacekeepers",
+     "link": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
+     "zaman": "2026-12-16T18:01+00:00"
+    },
+    {
+     "kaynak": "© Ayal Margolin, Reuters",
+     "baslik": "Israeli military 'inadvertently' hit UN post in Syria, killing two peacekeepers",
+     "link": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
+     "zaman": "2026-12-16T19:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "BBC World"
+   ],
+   "ilk": "2026-12-16T17:31+00:00",
+   "son": "2026-12-16T19:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "India condemns attack on UN peacekeepers in southern Syria, calls for accountability",
+     "link": "https://www.aa.com.tr/en/asia-pacific/india-condemns-attack-on-un-peacekeepers-in-southern-syria-calls-for-accountability/4161807",
+     "zaman": "2026-12-16T17:31+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Nepal condemns Israeli attack that killed 4 Nepalese UN peacekeepers in southern Syria",
+     "link": "https://www.aa.com.tr/en/asia-pacific/nepal-condemns-israeli-attack-that-killed-4-nepalese-un-peacekeepers-in-southern-syria/4161850",
+     "zaman": "2026-12-16T18:15+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+     "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-16T19:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "BBC World"
+   ],
+   "ilk": "2026-12-16T17:31+00:00",
+   "son": "2026-12-16T19:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Minnesota waits to see if the immigration officer charged in Alex Pretti's death turns himself in",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNHZXWndMc0wybm80bHoydjg2TERZbDFkWmdfVE5UZ0xaTGFYZElWMEpnb2lnVHFCbUI1bHVudkJCekNsZktISmJHd3U4bndVNjRvcGt3Y0l3bjZKNWtFYXFmZEZHdWhJLXBfdGR5QkJ1cjdPNUU1RVVWNlZZT2EwNC1aOXd6aHhkYk41M0JBTzlDcF9QZVZTWGg2N0V6TFEyS1BUa2JaSWkwNFpa?oc=5",
+     "zaman": "2026-12-16T17:31+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+     "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-16T19:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Rohit Sharma’s 179 helps India beat Sri Lanka by 96 runs to level ODI series",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Reuters"
+   ],
+   "ilk": "2026-12-16T17:45+00:00",
+   "son": "2026-12-16T19:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Rohit runs riot against Sri Lanka as India roar back to level series",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlVYWGZ2aldwUDMwTnNZOEdqS0tURlpNaURoUC11QXN2VGo4dkF5dFRlRDhJNHVUTHNrZXVkVHpLU2ZJNDlQa3Zzam8zaVN0cUtsUWFYa3RpVmpLMTVVbjlNMzhuVlBTVGZYV2xmUnUzYTJTTTFHU0FvNXRSeW1SVXFBZ2NXVnM5VVpiQU1BWFY3SjdZVUlWWnhBODBKSU04SjVPUHUyOVVXbjV6eUEwblcxcw?oc=5",
+     "zaman": "2026-12-16T17:45+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Rohit Sharma’s 179 helps India beat Sri Lanka by 96 runs to level ODI series",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSzc0QzZlcS1LMEdzWmlxV1doQUd5YmxkNHRHVnZFQ0duT3dVMm9DY1dkM3dqUDh4c2pwYkZtOHN1UTVaVEpsd3B5RnNHWFlMb0QzaEFWOHR3dzVWNDVNLTliT3VQMlYzcE9kREYzem5raldZcS1ucXdRNWhhMzdkNnphYXhVZw?oc=5",
+     "zaman": "2026-12-16T19:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Indigenous leader Raoni laid to rest in Brazilian Amazon village",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Reuters"
+   ],
+   "ilk": "2026-12-16T18:45+00:00",
+   "son": "2026-12-16T19:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Brazilian Amazon defender Raoni laid to rest, family pledges continued struggle",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcVhiYTZpbWdWVWxrb2dlVHl1b1V3cDBTNXROUVA2bldhLU44dHNpWmx0ZW10Ul8zU01EajE1OTRXN0I1YzNTM2pIMVZveWxTVTNLQ3lxa0otT2RzeF9waER5dHlrV3owbkVITlJtdmYxR1A1U1JfdzZNTzRNN1JFVnF2bzlsWjNHcTZPN291dUtZM3ZpVlFpVUNsU2ZYVFNOZkluNHVNdklwVS0wR2VMUTA2eXBnU2JQcF91VFJBWmg0cWRR?oc=5",
+     "zaman": "2026-12-16T18:45+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Indigenous leader Raoni laid to rest in Brazilian Amazon village",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN1I1QWpPV05vLXAxM2E5Ymd3T1EyY01LRy1XQ1JVUXZla1BqblpUa1NBSUt0U29PaTNraUJvd0ZpYVhURWp0VndPSmdsZnJkLVg0OW1lTEhteHV1Qjl1SDBWRW9HQzRfOEVkTTVlaTFoQ1JOVks5eElUNnZFeV9ycmZuRWNHbGljT0lYaVk2ZFcxX3FFemJjRDYyTW53bjA?oc=5",
+     "zaman": "2026-12-16T19:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Israeli artillery hits a UN facility in Syria, killing 2 Nepalese peacekeepers",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4603,44 +4825,6 @@
      "kaynak": "BBC Business",
      "baslik": "New BBC licence fee plan for every household set out by Nandy",
      "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-16T18:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "PSG beat Mamelodi Sundowns to retain Intercontinental Cup",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T13:31+00:00",
-   "son": "2026-12-16T18:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "PSG vs Mamelodi Sundown LIVE: FIFA Intercontinental Cup Final",
-     "link": "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final?traffic_source=rss",
-     "zaman": "2026-12-16T13:31+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "PSG vs Mamelodi Sundowns LIVE: FIFA Intercontinental Cup Final",
-     "link": "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final?traffic_source=rss",
-     "zaman": "2026-12-16T16:15+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
-     "link": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
-     "zaman": "2026-12-16T18:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "PSG beat Mamelodi Sundowns to retain Intercontinental Cup",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb0xCWkRpSmhCVEdDdUh3UFJhWE1XUnJfXzBlU25ZNXRWY2NrUnVTM1d2MXc0SWVaTFZ3U1laUDA3Q0tYRnVINVhQMFd5VFdCYV8wdjVBbk1FN21fVUNaLThqNTdESnd5QXNlRE5rbU5kaUZGQmp0NHFiTTd2Y3VuYlozVWxVVkkxVTlZSUV3b3JTZVQtR1lmN3MxVElxV2JZU0d1U2ZYWQ?oc=5",
      "zaman": "2026-12-16T18:45+00:00"
     }
    ]
@@ -5326,32 +5510,6 @@
    ]
   },
   {
-   "baslik": "EU and India Sign Trade Agreement in Shift Away From Trump",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T15:31+00:00",
-   "son": "2026-12-16T15:50+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "EU and India sign free trade agreement",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTTB1V3dsTWJrMWlwSFJ2LVFRU19yS1FndklBQS1mNkFjbzdPVVpzZFlhTVl0MFBtZTZIak5MMUtqLVFqTzdCNkppVlhrUjA4ckJJeXhmbWxBWnpTZFRRbW5rZXNNOElwS0pEMWNjRldwSlZoYnFzQ2lDRWdveXBaR1oxZkxNZzU1amc?oc=5",
-     "zaman": "2026-12-16T15:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "EU and India Sign Trade Agreement in Shift Away From Trump",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZzdvOHBjTkgxT1Y5bE1STXNLYVhVTUpRNzB1dUNyeExUSEQtX0lSajhWcFVvWVRSRGc1WDdzbFZ4NmdtemxmSmdVcl80aVhhVjdGZW13NkJna09OcEhXY0pWdlh0ejdhUjNjMjZsRTMyTElqc21BSHhhRG0tclpIcU5GSWNvOHVfem1Ja1BFZTAyLUYzcUFkbm91QVQ4eW1kb0JXN3NwNGZrbTY2YXc?oc=5",
-     "zaman": "2026-12-16T15:50+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "H&R Block to pay $5 million in refunds in free tax filing settlement",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5400,32 +5558,6 @@
      "baslik": "AppLovin Agrees to Buy French Ad Firm Criteo for $1.5 Billion",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbm1EOFlVdnZzTDZiRnpMbVNzdFZ0SWk1M01NLU1qdUg3bEZlX0F6N0dLblhUYnBxRGF3Z3J3anl3aEFyNHB3b2dxQ1dNaUphZVR2UG9rOFZBZ0FwS21USnBtZk1qclJybU1iRUdmYVZmMzBNWHpVUHRGUXljLVpyYkI1OEdGWFJwbXdpcVQxTUNydWluXzFTZjE0YjBIRG5BNmFhWW9oMjYtUFpiZC05Nw?oc=5",
      "zaman": "2026-12-16T15:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "UnitedHealth’s Initial 2027 Profit View Tops Estimates by a Hair",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "Yahoo Finance"
-   ],
-   "ilk": "2026-12-16T04:01+00:00",
-   "son": "2026-12-16T15:31+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "UnitedHealth’s 2027 Profit View Tops Estimates by a Hair",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTmRBbzFPQnZTNDFOWHpsck1aNUhSWWZ3V21EMV9fQTJPYmIwT2FJemFwVXZrTm9LY3VBaUVuT1NEVnViWDJsOU5zSno4QkVmcWtOTm1idWVUTS1uQTRSRnpmWjkxbDByQ3dzWjMwUXBNWjZ5SUtHdU43YVctalZCbldXZkVTaXU3cjB4RnpUUnp1UUt4VW1ySGNuMA?oc=5",
-     "zaman": "2026-12-16T04:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "UnitedHealth’s Initial 2027 Profit View Tops Estimates by a Hair",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOVBDV3MzbF9PY1NLeDVQZHdFQlBCZUxpSzFCSHdiajJ3MTJZV3pZeXNxbkRtQmNTUnVUeUJRRlhoNlJCVFVOUVNJRTZPOWlQOFpKMWVmQTFKRmViaTlJa3o0dm9kdlpNS2NDZHU2SXVQYnV5czNEVkdJaFdkNUhIaVhjMDJVOUpHMHJ0LWtzWWdZS1FHbGxVNEs5YTNBV2lvd2prTkI4SEVvbDVNQkYyemtwdlhNUQ?oc=5",
-     "zaman": "2026-12-16T15:31+00:00"
     }
    ]
   },
@@ -5934,34 +6066,168 @@
    ]
   },
   {
-   "baslik": "Inwit’s Top Investors to Pool Stakes, Plan Take-Private Bid",
-   "kaynak_sayisi": 2,
+   "baslik": "'Made in EU': Türkiye'yi dışlayan tasarıya tepkiler ne oldu? - BBC News Türkçe",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
+    "BBC"
    ],
-   "ilk": "2026-12-16T08:31+00:00",
-   "son": "2026-12-16T13:15+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-16T15:15+00:00",
+   "son": "2026-12-16T19:31+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Bloomberg",
-     "baslik": "Inwit’s Top Investors to Pool Stakes, Plan Take-Private Offer",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU0t4eUd1cDZOcFVTMjhwNVZqQTVxYTJadDdnUEp1d2JUa3laTjJnbzF2b01KeTd0QUNrVElBaHRvWXh1ZnVsUkN3SzBPUVZ3bHpUNnhISnFld3pUdWdHSFJrYXRVTEJ0anhybEk4U1hRMWs3QTBXRnVFdTExbWJmTHpZU1RZUFhhaEpMaXlzdW96NkVjbTdsZVJjSENpRW9xVl9WclZINW5icEQ1c3d5Mw?oc=5",
-     "zaman": "2026-12-16T08:31+00:00"
+     "kaynak": "BBC",
+     "baslik": "'Made in EU': Türkiye'yi dışlayan taslağa tepkiler ne oldu? - BBC News Türkçe",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RZlhuSXNPSV9DWFR0M3Q1RWQ0aFVSTGVlQ0ZTNnJKMGVRRGFaZks1R01LbFk5RDAtSnhlRjJrRWJTNXBTZnlUYnpBZ1JJU2ZKZnREVlVnU2NNUEZtM2c?oc=5",
+     "zaman": "2026-12-16T15:15+00:00"
     },
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Inwit’s Top Investors to Pool Stakes, Plan Take-Private Offer",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU0t4eUd1cDZOcFVTMjhwNVZqQTVxYTJadDdnUEp1d2JUa3laTjJnbzF2b01KeTd0QUNrVElBaHRvWXh1ZnVsUkN3SzBPUVZ3bHpUNnhISnFld3pUdWdHSFJrYXRVTEJ0anhybEk4U1hRMWs3QTBXRnVFdTExbWJmTHpZU1RZUFhhaEpMaXlzdW96NkVjbTdsZVJjSENpRW9xVl9WclZINW5icEQ1c3d5Mw?oc=5",
-     "zaman": "2026-12-16T08:45+00:00"
+     "kaynak": "BBC",
+     "baslik": "'Made in EU': Türkiye'yi dışlayan tasarıya tepkiler ne oldu?",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RZlhuSXNPSV9DWFR0M3Q1RWQ0aFVSTGVlQ0ZTNnJKMGVRRGFaZks1R01LbFk5RDAtSnhlRjJrRWJTNXBTZnlUYnpBZ1JJU2ZKZnREVlVnU2NNUEZtM2fSAWNBVV95cUxNSDdCaU4yY0F0aW15NzA2aWpZVHllU1NOdjhRZVNHYnVmYlk5Vm9SNTlFVUpLdGN6V0hMSlhoV0dyTkZXcFY1cUVsZDZscnNsRWo5RnBNVzlocjZKUFpUZW5lQjQ?oc=5",
+     "zaman": "2026-12-16T17:15+00:00"
     },
     {
+     "kaynak": "BBC",
+     "baslik": "'Made in EU': Türkiye'yi dışlayan tasarıya tepkiler ne oldu? - BBC News Türkçe",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RZlhuSXNPSV9DWFR0M3Q1RWQ0aFVSTGVlQ0ZTNnJKMGVRRGFaZks1R01LbFk5RDAtSnhlRjJrRWJTNXBTZnlUYnpBZ1JJU2ZKZnREVlVnU2NNUEZtM2c?oc=5",
+     "zaman": "2026-12-16T19:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Yashar dismisses ex-ministers’ ‘lies’ after they claim Eisenkot blocked Iran strike",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-16T16:45+00:00",
+   "son": "2026-12-16T19:31+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Yashar rejects ex-ministers’ ‘lies’ after they claim Eisenkot blocked Iran strike",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbGdTbHhTVFQ5SHpEd1h0RU9lckhXRkZDTEd5SWxZM3FvVFVuOHFQdVBaeTR4LWlkY2N3OV9FdXdUUThOb3Zha19zNDM5aXAzaXVzb1VWbXRfTUpOZ3NGNkhqSTVCaUVEOF9fdmFEN1Q4RFVEc1Z0X09Ic0RwSFdYS3ZvYlo3RTZEd3ZZYTctM0xOQUZmUHhTTXNwVG05ank2NTluc19KVlZBRnEtSEHSAbMBQVVfeXFMT3doUHRpLUswZlZja2VNZ1M5cG05WjdFQks5Qk42SWlIMHlWM3V4OG9UUXN4am9GM29ITzFTaTNJdERfczUtaXBCSDAtbG80WTNxYldkSkU0c2FqVlFoSUxKbWM2RUFkNkMtZEJJRjFJZnR1YWdYWUpGRldkR1MyMS1CUkxOcjZiazFrZU5CQmUwWUdIYXJXN0JfNS12OUl1cG5COHJRY25xWFBnMVhrdGVwVUU?oc=5",
+     "zaman": "2026-12-16T16:45+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Yashar dismisses ex-ministers’ ‘lies’ after they claim Eisenkot blocked Iran strike",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbGdTbHhTVFQ5SHpEd1h0RU9lckhXRkZDTEd5SWxZM3FvVFVuOHFQdVBaeTR4LWlkY2N3OV9FdXdUUThOb3Zha19zNDM5aXAzaXVzb1VWbXRfTUpOZ3NGNkhqSTVCaUVEOF9fdmFEN1Q4RFVEc1Z0X09Ic0RwSFdYS3ZvYlo3RTZEd3ZZYTctM0xOQUZmUHhTTXNwVG05ank2NTluc19KVlZBRnEtSEHSAbMBQVVfeXFMT3doUHRpLUswZlZja2VNZ1M5cG05WjdFQks5Qk42SWlIMHlWM3V4OG9UUXN4am9GM29ITzFTaTNJdERfczUtaXBCSDAtbG80WTNxYldkSkU0c2FqVlFoSUxKbWM2RUFkNkMtZEJJRjFJZnR1YWdYWUpGRldkR1MyMS1CUkxOcjZiazFrZU5CQmUwWUdIYXJXN0JfNS12OUl1cG5COHJRY25xWFBnMVhrdGVwVUU?oc=5",
+     "zaman": "2026-12-16T19:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "NPR World"
+   ],
+   "ilk": "2026-12-16T19:31+00:00",
+   "son": "2026-12-16T19:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "NPR World",
+     "baslik": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+     "link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+     "zaman": "2026-12-16T19:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "A massive trade just happened in Anthropic. Watch Options Action live",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "CNBC Top"
+   ],
+   "ilk": "2026-12-16T19:31+00:00",
+   "son": "2026-12-16T19:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "A massive trade just happened in Anthropic. Watch Options Action live",
+     "link": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
+     "zaman": "2026-12-16T19:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "EU summit: Leaders slam Putin's 'ridiculous' G20 speech",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Euronews"
+   ],
+   "ilk": "2026-12-16T19:31+00:00",
+   "son": "2026-12-16T19:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "EU summit: Leaders slam Putin's 'ridiculous' G20 speech",
+     "link": "https://www.euronews.com/2026/12/16/eu-summit-leaders-to-meet-modi-after-free-trade-deal-signature",
+     "zaman": "2026-12-16T19:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "A North Dakota airport goes the ‘extra mile’ to reunite a girl with her stuffed otter Pinky",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "AP News"
+   ],
+   "ilk": "2026-12-16T19:31+00:00",
+   "son": "2026-12-16T19:31+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "A North Dakota airport goes the ‘extra mile’ to reunite a girl with her stuffed otter Pinky",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWjFYVTFaLUhHMk1OYkhCUXRCSTh4QUNJOUt3ZHNqS2VGZU1DNEhlTENvX2RNVkswVTNleFFzSXQ0RVlQV3RoTHJNOXhiTWo2U091b3lvckV2YkFBOHNFNzg2ejN6YlRPUEdIZVpINTh3aUpiQlhhN2duVXg5MGhFa0lXWHJUS0ZxWHF5QjB6UnU3dGI2YWZ5RG85ZDAzdHhnTkE?oc=5",
+     "zaman": "2026-12-16T19:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Justice: Cyber Incident Hit Legacy System, NY AG Nvidia Probe",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T19:31+00:00",
+   "son": "2026-12-16T19:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "siber-saldirilar"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
      "kaynak": "Bloomberg.com",
-     "baslik": "Inwit’s Top Investors to Pool Stakes, Plan Take-Private Bid",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU0t4eUd1cDZOcFVTMjhwNVZqQTVxYTJadDdnUEp1d2JUa3laTjJnbzF2b01KeTd0QUNrVElBaHRvWXh1ZnVsUkN3SzBPUVZ3bHpUNnhISnFld3pUdWdHSFJrYXRVTEJ0anhybEk4U1hRMWs3QTBXRnVFdTExbWJmTHpZU1RZUFhhaEpMaXlzdW96NkVjbTdsZVJjSENpRW9xVl9WclZINW5icEQ1c3d5Mw?oc=5",
-     "zaman": "2026-12-16T13:15+00:00"
+     "baslik": "Justice: Cyber Incident Hit Legacy System, NY AG Nvidia Probe",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaXlUY2ZELVkxR29JbmRzdFVKRDFyQ0xlLUhGZUlsbHh6SFRyd2xfb3dqeEJPd3d4QW45LXBvUXlqU25Kb1JvUklHUjJkbkdNZVp3N01VeVN1MGtHRzJySTcwLS1UYUo3Rl8wdFBwQVZueFBOdHZCNHp2ajctbGJ4ak9GMFF0a1hiaEZvcnMxM0tORWd3MTFhcmlJM0hpYTRVUjViaHhicWw4ZXM?oc=5",
+     "zaman": "2026-12-16T19:31+00:00"
     }
    ]
   },
@@ -6164,225 +6430,6 @@
      "baslik": "Ukraine war latest: Ukraine returns 1002 POWs over 2 days in biggest prisoner exchange of Russia's war",
      "link": "https://kyivindependent.com/ukraine-war-latest-ukraine-returns-1002-pows-over-2-days-in-the-biggest-prisoner-exchange-of-russias-war/",
      "zaman": "2026-12-16T19:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Erdogan says Turkey talking to Indonesia and Russia about offloading defence systems",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T19:01+00:00",
-   "son": "2026-12-16T19:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna",
-    "turkiye-ekonomi",
-    "turkiye-abd-savunma"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Erdogan says Turkey talking to Indonesia and Russia about offloading defence systems",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOUVJQlFMX0E4MGZudnB5UV9WRXY5Yk5YSEF4UFVNOE9CaFVJS3RxU0NOOEVBcGFLbnNuenRlTXNsUFJOMGF1elpXaDc1NjJBRjY4eWVZXzVfSk5RMzAzVmo1b3IwTkhGdndPYjhkU2tYdGtfdDBrU2N6Q3dYZVVGb0NvaHFpSEN1ODZ3ZzJkU0ZaVTVBWHpfQ0RjQmdVd3dTMzJnNWQ4ME1VX256ckZSRERNQ05hUDFaWlk3UE5PUTZxSk1NeW1BdTJoNHdPZlFLTVVkMA?oc=5",
-     "zaman": "2026-12-16T19:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ramp's valuation soars to $78 billion as investors bet big on AI fintech",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T19:01+00:00",
-   "son": "2026-12-16T19:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Ramp's valuation soars to $78 billion as investors bet big on AI fintech",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUR3Nk5SQ1Q0eXFJR1RmMEl5c1FxcFp3d2VLZFFIcEhzeGg0LU1ibElXb0s5UFEtLVVMRDBWT3lkR3RJcXdYaFhLUFV5MXU2eHI2bld3bGNRa3IxM2NGdW1tQXI0MUJiTVRLWUdlc3Y5WmNtN09hTjRVM21hTFFxMHItSXVRZXY3TzV5MHluWTQyelBpYkZIc1NBWWFqcmJiLXd1ZlkxeUtHZFBH?oc=5",
-     "zaman": "2026-12-16T19:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T19:01+00:00",
-   "son": "2026-12-16T19:01+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaEpfMUg4ZWlIRHZmRGx0UGU2RlpyR0hraXVCRTE0VVhrSF9UOEpTcWJVcFptNUVhR2QxTXZUT05yT1M2M1RPNFhVblV5TzZtelNXazhsSWNvVFJiaVV3TTd6M3g4bFdPRGlqUFNWX2w1Z1pRMDRvbHpFbEdJUXZYTm55NGhmcmo2Z0hiTVkyR1pvSXkteUVVUXY5c043MXI1V3paeW5KUjhYMVJ2NmphcTEtSW0zRGR4QzNHejRrN3g3Sy0tOVByVEVybDdsb0R6cW00VVM5ZnNidUVfMHB1V1V3?oc=5",
-     "zaman": "2026-12-16T19:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "What some world leaders have been saying about AI at the G20 summit in Florida",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "AP News"
-   ],
-   "ilk": "2026-12-16T19:01+00:00",
-   "son": "2026-12-16T19:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "What some world leaders have been saying about AI at the G20 summit in Florida",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWGVMSEh0YmN2RVBfU2tXUldyN1I5Vk5oaE1xZEt0YmdseHVDR2Jvby1nZmxNN2xUa2lwQ29TOFZ2U0lUNEpXVnRVcnFYa20xOTZzVG1FUnZPTVVQNDQ2N3hkdndHZEN2amYzeUtLMXEwZnNOM09vZFRIYUhFRUFKV2djWUo4ZjM2cEtiall2dUdJZkJqdmUyZ3Z6S0lVTl9zRHNGWFhQLWhzRk54RG9HX29LZXdVZ3RFWjViRE1RRy14Mjh1Qi1EOTZQaDRzMjlFZmc?oc=5",
-     "zaman": "2026-12-16T19:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Bitcoin’s Exposure to Quantum Attacks Eases as Downturn Endures",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-16T19:01+00:00",
-   "son": "2026-12-16T19:01+00:00",
-   "hikaye": [
-    "kripto"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Bitcoin’s Exposure to Quantum Attacks Eases as Downturn Endures",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRDVHY25vU1BueXgzYjVIaDhxb2J1dzR3QTlLV21HM1JUbEtqT1ZZcW00eThYY0dHZHlUc1hQX3VLdUNzeXhpdjFlQUI2VWdOQ0ZOT3lGTllzUkNSV0k4TWF1THZ5dkJsMm1LaGRONFRRRnhscWxnM3NLWU5MTWhUZmpQZ2ppamxYd3c1WFVTdGZMUWtfWHZ4ZmoxelhXUVZMVThXUE53VWc1VEZxWlljWUpHckw3UQ?oc=5",
-     "zaman": "2026-12-16T19:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Oil-Patch Hunt for Scale Limited by Shrinking Number of Targets",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-16T19:01+00:00",
-   "son": "2026-12-16T19:01+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Oil-Patch Hunt for Scale Limited by Shrinking Number of Targets",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQnBlbjB0cHQtenFwaE83ZXBjUzdENXhob3FhSEdaVFFDYnEyUzFFaGVrOWlnUmtVaDNUR2NER09iN3k2YzJqeW9BRVZ1MHhfU1FPMGVkck5FVUpCZDh4blgzanJFTGlheU1qNkpjQzdTZXk2eHNHRVZvYUNlTEV3YTJJcG5GT09mUjVzTW9IUlhuQURwU0dHUTNBRHZtZkFNR2trZGFPaWVsM1JlTkY0d1VHcExaanFkTkM0aDRJUl9HenNKZkRnYzhNLURqOUZp?oc=5",
-     "zaman": "2026-12-16T19:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Macron to Trump: 'Ukraine won't accept capitulation'",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Euronews.com"
-   ],
-   "ilk": "2026-12-16T19:01+00:00",
-   "son": "2026-12-16T19:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna",
-    "fransa-siyaset"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Euronews.com",
-     "baslik": "Macron to Trump: 'Ukraine won't accept capitulation'",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNnlVUk42RWZUcmtiV2F6b3ZpdUVnZjBOdzBDWjAwRlhKeGttczQyaDlVYklYSEJBZG01TUZwUVRtT004ZlFRWkJWZzBrU1VLZmhYZFYwNTM2ZUZWcmltTEpQZy1aSVFBYV9MTGVrLWZQdXNONEpIRnFzdkZNbGc1UERHZVdiYzFpb3k1UEFRSWZ4LXRJQm0zazVISGNzcEpGNE05UzBPWlR3eUk2ZlBVUG02VHZrTVk1YkExOFFn?oc=5",
-     "zaman": "2026-12-16T19:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Five Resilient Dow Jones Stocks Flash A Warning As Nvidia Hits New Low",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Investor's Business Daily"
-   ],
-   "ilk": "2026-12-16T19:01+00:00",
-   "son": "2026-12-16T19:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Investor's Business Daily",
-     "baslik": "Five Resilient Dow Jones Stocks Flash A Warning As Nvidia Hits New Low",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaUxUQ0xjUUs4UWVyLWdrZTFFbEpRTHVWT3pVTVpmbkc3ZHl0WHR5c29sQjZxaTVKbzA0ZXFTN1p6dVE5WGMzWFVQOE5hZkdScXlHbF94OERxSGtxUFR6TWJZUjdmbFhZTm9DcWxjeW85VVljcE5La19UT21Ub0xuSTNNZzZMby1HdUJ3OER0WWw?oc=5",
-     "zaman": "2026-12-16T19:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "It Turns Out the NSA Has Been Pulling Strings at OpenAI and Anthropic as This Whole Encryption Debacle Has Unfolded",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Futurism"
-   ],
-   "ilk": "2026-12-16T19:01+00:00",
-   "son": "2026-12-16T19:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Futurism",
-     "baslik": "It Turns Out the NSA Has Been Pulling Strings at OpenAI and Anthropic as This Whole Encryption Debacle Has Unfolded",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVnlFeUlYbUpNdk10Wlh1cDlCbmpuZWhyNnF4NE55Nlg4b0g4ZWpPQmhIb1dxclM5enY5bVhoUVFNYXFUVzlXc19td1hTR3Y0SUdUZWw0TXE3RTdVdHFBaHo3RTRfdVI1eW1CWThtZGNaTld4RVNrRWU5T1ZKMkk2X1pFV3RlUnB2NmFWamd3R1FoVkRsdlE?oc=5",
-     "zaman": "2026-12-16T19:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "EU has right to vet small deals but was too late in Nvidia case, court says",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T10:15+00:00",
-   "son": "2026-12-16T18:45+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "EU has right to vet small deals, but was too late in Nvidia case, court says",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTXhrMEJJNDd3R0ozdEZYWWRZQUFkdUg5bzlPd2lyenlCaXBrY2hWNTlpX016akRKb2o3UDZveVpXNUNhd2xfRGxLZEFZaFFMWHBaLXNwN2xNd2JwUHNkand4Xzh4MUVLSldud051cExGcUV2MnE4angwUjFkNlJtaldPU1JNZDYta3pRck1WTUhmV0tjNEFwZXZmeENFSGRSbER4TFNkYnhXd1RQRS13?oc=5",
-     "zaman": "2026-12-16T10:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "EU has right to vet small deals but was too late in Nvidia case, court says",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTXhrMEJJNDd3R0ozdEZYWWRZQUFkdUg5bzlPd2lyenlCaXBrY2hWNTlpX016akRKb2o3UDZveVpXNUNhd2xfRGxLZEFZaFFMWHBaLXNwN2xNd2JwUHNkand4Xzh4MUVLSldud051cExGcUV2MnE4angwUjFkNlJtaldPU1JNZDYta3pRck1WTUhmV0tjNEFwZXZmeENFSGRSbER4TFNkYnhXd1RQRS13?oc=5",
-     "zaman": "2026-12-16T18:45+00:00"
     }
    ]
   }
