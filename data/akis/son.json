@@ -1,9 +1,15 @@
 {
- "guncelleme": "2026-12-16T22:55+00:00",
+ "guncelleme": "2026-12-16T23:01+00:00",
  "haber_sayisi": 3000,
  "kume_sayisi": 2303,
- "hatali_akislar": {},
- "iki_kaynakli": 260,
+ "hatali_akislar": {
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Middle East Eye": "HTTP Error 429: Too Many Requests",
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 259,
  "kumeler": [
   {
    "baslik": "California police nab more than $200 million in stolen Nvidia chips",
@@ -2144,6 +2150,80 @@
    ]
   },
   {
+   "baslik": "US Envoys Arrive in Belarus for Ukraine-Russia Prisoner Swap",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Reuters"
+   ],
+   "ilk": "2026-12-16T10:31+00:00",
+   "son": "2026-12-16T23:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "In Belarus, US envoys hail Ukraine-Russia prisoner swap as progress toward peace",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
+     "zaman": "2026-12-16T10:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "US Envoys Arrive in Belarus for Ukraine-Russia Prisoner Swap",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSjJ3aHpDQzVlUUEwbE9sS2UyNl85bHZyWGVaNHEzTDlwOGowMG1MMDExSUEzSUxJRjQtOWlUUDJRVllud09qTFA2aUJqeE92MzVyZ0t4QUNueGdUZTdicVdKdVdjQUU2aVRXNld3c281SmROVkdfQnJYUExsWHNuYkFQVExISFpQZENzVXRwU281Y3haRG0xVFhGMUNZc3ZxRXJkd1NCOTMxbGd2cXVGeQ?oc=5",
+     "zaman": "2026-12-16T23:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T11:01+00:00",
+   "son": "2026-12-16T23:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSllPV1oxRzhsbU9FS29kY3NLbDdZaGowNXhUNi1lVlZ0UXdFYmMtanZ5ZndRbDBrb2RvMDBtR2JoUE1VM1J5RkRmV3RTTnN5eXFyakNQVjNGdEdiVnZjVDY0aGlCckE3NkJlbmpWYTdLN2hlRFRVSmJ5a29wQTlkTlJjRU9KWEZYMWt5VGRtUnBwTF9xMGU4blRZNk94RjNQdTVpeWhJR19ZdjNCWlJlR213?oc=5",
+     "zaman": "2026-12-16T11:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch Nvidia Plunges 50% From High, China Says Trump Vowed to ‘Cooperate’ on Chips",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM0JXYkdUakNvanQ1R2RncmU2R1FsalowTDVIcW5jMnViZ0tQTE13OFpJbHdKSlJhSUgycjhvSTVrZ0E1bUFfR3VPbXQ0aXlVZXA2SGlqXzItLTBkXzJlLURzZE5VcFpGZXZub1A4dmthOFN1V2N0TnN2bFJ6QlNWaURtaFpTVHhYRDVZ?oc=5",
+     "zaman": "2026-12-16T12:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "China Says Trump Vowed to Cooperate on Chips",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONU51akdRS1BoTlVZcmNLcG11SzhyX0V1Nm8xY2I0WnhzbVJHcXJrQndhQlZBN3VhUnJZXzVnVXpHN1BOa0t3cU51akJKRDR1STFBRTljWkpPT3VNVVBBNXJwa1BaNDkxWE5ESTY2SHhHNlhjeTJ5dzNMWFBBOFZFcUdfMVQtTkpaVnJGaFZtRmhhQTRmNFZpbU1Fa0sycGM?oc=5",
+     "zaman": "2026-12-16T12:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "China Says Trump Vowed to Cooperate on Chips",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONU51akdRS1BoTlVZcmNLcG11SzhyX0V1Nm8xY2I0WnhzbVJHcXJrQndhQlZBN3VhUnJZXzVnVXpHN1BOa0t3cU51akJKRDR1STFBRTljWkpPT3VNVVBBNXJwa1BaNDkxWE5ESTY2SHhHNlhjeTJ5dzNMWFBBOFZFcUdfMVQtTkpaVnJGaFZtRmhhQTRmNFZpbU1Fa0sycGM?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSllPV1oxRzhsbU9FS29kY3NLbDdZaGowNXhUNi1lVlZ0UXdFYmMtanZ5ZndRbDBrb2RvMDBtR2JoUE1VM1J5RkRmV3RTTnN5eXFyakNQVjNGdEdiVnZjVDY0aGlCckE3NkJlbmpWYTdLN2hlRFRVSmJ5a29wQTlkTlJjRU9KWEZYMWt5VGRtUnBwTF9xMGU4blRZNk94RjNQdTVpeWhJR19ZdjNCWlJlR213?oc=5",
+     "zaman": "2026-12-16T23:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Saudi Arabia intercepts cruise missile launched by Yemen's Houthis towards Riyadh",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2694,46 +2774,6 @@
      "baslik": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5",
      "zaman": "2026-12-16T21:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "China Says Trump Vowed to Cooperate on Chips",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-16T11:01+00:00",
-   "son": "2026-12-16T21:30+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSllPV1oxRzhsbU9FS29kY3NLbDdZaGowNXhUNi1lVlZ0UXdFYmMtanZ5ZndRbDBrb2RvMDBtR2JoUE1VM1J5RkRmV3RTTnN5eXFyakNQVjNGdEdiVnZjVDY0aGlCckE3NkJlbmpWYTdLN2hlRFRVSmJ5a29wQTlkTlJjRU9KWEZYMWt5VGRtUnBwTF9xMGU4blRZNk94RjNQdTVpeWhJR19ZdjNCWlJlR213?oc=5",
-     "zaman": "2026-12-16T11:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Nvidia Plunges 50% From High, China Says Trump Vowed to ‘Cooperate’ on Chips",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM0JXYkdUakNvanQ1R2RncmU2R1FsalowTDVIcW5jMnViZ0tQTE13OFpJbHdKSlJhSUgycjhvSTVrZ0E1bUFfR3VPbXQ0aXlVZXA2SGlqXzItLTBkXzJlLURzZE5VcFpGZXZub1A4dmthOFN1V2N0TnN2bFJ6QlNWaURtaFpTVHhYRDVZ?oc=5",
-     "zaman": "2026-12-16T12:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "China Says Trump Vowed to Cooperate on Chips",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONU51akdRS1BoTlVZcmNLcG11SzhyX0V1Nm8xY2I0WnhzbVJHcXJrQndhQlZBN3VhUnJZXzVnVXpHN1BOa0t3cU51akJKRDR1STFBRTljWkpPT3VNVVBBNXJwa1BaNDkxWE5ESTY2SHhHNlhjeTJ5dzNMWFBBOFZFcUdfMVQtTkpaVnJGaFZtRmhhQTRmNFZpbU1Fa0sycGM?oc=5",
-     "zaman": "2026-12-16T12:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "China Says Trump Vowed to Cooperate on Chips",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONU51akdRS1BoTlVZcmNLcG11SzhyX0V1Nm8xY2I0WnhzbVJHcXJrQndhQlZBN3VhUnJZXzVnVXpHN1BOa0t3cU51akJKRDR1STFBRTljWkpPT3VNVVBBNXJwa1BaNDkxWE5ESTY2SHhHNlhjeTJ5dzNMWFBBOFZFcUdfMVQtTkpaVnJGaFZtRmhhQTRmNFZpbU1Fa0sycGM?oc=5",
-     "zaman": "2026-12-16T21:30+00:00"
     }
    ]
   },
@@ -4494,41 +4534,6 @@
      "baslik": "North Korea fires short-range ballistic missiles off its west coast, Seoul says",
      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMVdQbGt3cndqOHd5TUctQWtPSS1vRlRSaVM0WDk3bE5ORHAydE9PRGIydGFIbmVJampHS3FOWjlyRER2Nk55TkRTZkZZZFB3YlFsU3hTZzNnYWttQXZIazBGcVVyWkV3ckxTWFMwM3UzX09xQVlLR0VaelRzanBPYzNtWUxIeTg0LWpDUm1ZeEpkZ1l0NFJUcWM0RHhJUnJhTzRXaVVlWnpqeFlaZU5rb3V6c2x0QzF5WkxzR0o4ZnNzcUFxZ3pkNEdFS2M1QQ?oc=5",
      "zaman": "2026-12-16T09:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Nvidia Faces Even More Scrutiny Over Jensen Huang",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-16T08:15+00:00",
-   "son": "2026-12-16T09:15+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "abd-ekonomi-fed"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "More Huang Affairs Reported, UK Inflation Stands Still, More",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ3Fib2hwcFZJMkIwSGpRWHJIbDRIUU45bXMxakp6elNwYlRGdjg5Y2RnazlpSEUtVUctVE9kVmEtTXlKbUNtTVQySkFOYUduT2dOTUFsMndOWndlNGpfUVZKNWt3UW1GQ2hHYks5UjZmeWtGT1FMTEVoSWl0eUlsTEhhRjlQMWpZcDZKRENhQkNZU0taMDRDcktTcUZudmkzX1VSb3FTTlp2dw?oc=5",
-     "zaman": "2026-12-16T08:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Nvidia Faces Further Scrutiny, UK Inflation Stands Still, More",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTmpfd3djUy1mWUNsQkJKcFVSX0NpMVp6cW42emMyTE9FRVhTZExzLW9MTVAzQjFKemUwLTFIYkc3TnZsN0piOFQyV1RNelJKeXdzTU4wVm1PQUlubTdzNkV6T2hDYnNMbGxZSy04eFE5clNmRkMzX2hOcUt5YkVVeTVaWmJlYTZKNHExSHdfVDNXdjlEckN5QV9pM29hUnQ3WlBLUXZTWHUySF9i?oc=5",
-     "zaman": "2026-12-16T08:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Nvidia Faces Even More Scrutiny Over Jensen Huang",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb3kxMENGWDM1OU9YN0dndzdzNWJleDhXeHdpOVNtUDJFMlRqS3ZyNk44T1JZZ1VEZVEwMnhDU2I1NmxjTy04YjNsRjVNV3VzWG90aTVmaTBqUUxkRFhXdy01X29vdjNrRkJxM3JMd0NjVVZ2a2JRUnRNOUFzRzE3SGVkR1FnS0pJNUF4N01kY2wwakktNGtxa3V0YTA4X21rejRybGdB?oc=5",
-     "zaman": "2026-12-16T09:15+00:00"
     }
    ]
   },
