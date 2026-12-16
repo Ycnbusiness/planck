@@ -1,11 +1,12 @@
 {
- "guncelleme": "2026-12-16T23:15+00:00",
+ "guncelleme": "2026-12-16T23:30+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2312,
+ "kume_sayisi": 2330,
  "hatali_akislar": {
-  "GDELT": "HTTP Error 429: Too Many Requests"
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 252,
+ "iki_kaynakli": 254,
  "kumeler": [
   {
    "baslik": "California police nab more than $200 million in stolen Nvidia chips",
@@ -248,6 +249,67 @@
    ]
   },
   {
+   "baslik": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "AP News",
+    "BBC World",
+    "Bloomberg.com",
+    "Reuters",
+    "© AP via Russian Defence Ministry Press Service"
+   ],
+   "ilk": "2026-12-16T09:15+00:00",
+   "son": "2026-12-16T13:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 11.5,
+   "linkler": [
+    {
+     "kaynak": "© AP via Russian Defence Ministry Press Service",
+     "baslik": "Live: US envoys Witkoff, Kushner arrive in Belarus for second day of prisoner swap",
+     "link": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
+     "zaman": "2026-12-16T09:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "US envoys arrive in Belarus for second day of major prisoner swap",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
+     "zaman": "2026-12-16T09:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "US Envoys Arrive in Belarus for Ukraine-Russia Prisoner Swap",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSjJ3aHpDQzVlUUEwbE9sS2UyNl85bHZyWGVaNHEzTDlwOGowMG1MMDExSUEzSUxJRjQtOWlUUDJRVllud09qTFA2aUJqeE92MzVyZ0t4QUNueGdUZTdicVdKdVdjQUU2aVRXNld3c281SmROVkdfQnJYUExsWHNuYkFQVExISFpQZENzVXRwU281Y3haRG0xVFhGMUNZc3ZxRXJkd1NCOTMxbGd2cXVGeQ?oc=5",
+     "zaman": "2026-12-16T09:15+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+     "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-16T12:15+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "US envoys Witkoff and Kushner arrive in Belarus for final stage of Russia-Ukraine prisoner exchange",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWFlMbFZ4X2ZzVVlPckFxYzltLWcxcXpVVUxsem1Xb1FYT19GTUU2MDFUSVFiZDIzbVRlMHlIb2k0VUFDbGx4TjNmelhSN3Z6NHJKanlja1dJU0g0YlN4cmFkTERyVFVRN1JfbVlvTmZnbncyRkg0VElBOTJfampBb2VmZVc5Vjlxb2kzNWtOZzlWa25YUDdENWlDb2NvaENkRTFBaVN5SU0zS1A1N3JnMXFuUUN5Tmh4SjZPT1VKcmFLRl9BeEhLN012ZEhpemNsZ29kdzRYYlpvMmhaVG13M0FPeVlDaXNtZzJFZlFR?oc=5",
+     "zaman": "2026-12-16T12:45+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "US envoys Kushner and Witkoff attend second day of Russia-Ukraine prisoner swap",
+     "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-16T13:01+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+     "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-16T13:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Israeli strike on UN site in Syria kills three Nepalese peacekeepers and injures a dozen others",
    "kaynak_sayisi": 5,
    "kaynaklar": [
@@ -467,60 +529,6 @@
    ]
   },
   {
-   "baslik": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "BBC World",
-    "Bloomberg.com",
-    "Reuters",
-    "© AP via Russian Defence Ministry Press Service"
-   ],
-   "ilk": "2026-12-16T09:15+00:00",
-   "son": "2026-12-16T13:31+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 9.5,
-   "linkler": [
-    {
-     "kaynak": "© AP via Russian Defence Ministry Press Service",
-     "baslik": "Live: US envoys Witkoff, Kushner arrive in Belarus for second day of prisoner swap",
-     "link": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
-     "zaman": "2026-12-16T09:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "US envoys arrive in Belarus for second day of major prisoner swap",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
-     "zaman": "2026-12-16T09:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "US Envoys Arrive in Belarus for Ukraine-Russia Prisoner Swap",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSjJ3aHpDQzVlUUEwbE9sS2UyNl85bHZyWGVaNHEzTDlwOGowMG1MMDExSUEzSUxJRjQtOWlUUDJRVllud09qTFA2aUJqeE92MzVyZ0t4QUNueGdUZTdicVdKdVdjQUU2aVRXNld3c281SmROVkdfQnJYUExsWHNuYkFQVExISFpQZENzVXRwU281Y3haRG0xVFhGMUNZc3ZxRXJkd1NCOTMxbGd2cXVGeQ?oc=5",
-     "zaman": "2026-12-16T09:15+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
-     "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-16T12:15+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "US envoys Kushner and Witkoff attend second day of Russia-Ukraine prisoner swap",
-     "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-16T13:01+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-     "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-16T13:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -621,6 +629,41 @@
      "baslik": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRGVnVVNIbUFVX1N6dGoxUXNxU1NWNDFtd09XQlY3cjhHX1R3ZkJKV0hwbFZ4bm1uNEFhTVlHbnZwb0o0M2V4SWhfb2s4ZzFjX2djYlV2bUVuMWJKbmxFaEpnSW13V2otdWxiMzNlTFR3QThUU0c5NHBvNVF5WWJOckpKZU1yOHlZbWM0UTVwR2RBSzhJQ183UXdZdzJZX3ktbnBUdHQxbXZtZ3U4RGJ30gG0AUFVX3lxTFA1MjR5XzJUTmdRUmtPc3dTSzItY3BDVHBZTzVOTU1MSFNkTzhjTmJzaXB1eEM5aUE3ZE8tYVo5VkIwUFhjUml1ellZSHcySmhicTQwRjhXQ1U0eEc2TGttOWx1Z0diZm5WWjNiczlKU2VUcndaVTVESnR0RHRHWV9lNlhocTBpMU4weEJJNDZiV3lXaUM4bUxkYVFyVUYwLUI1Y3M4R3hpM2dmRHF2VjJ1cUtZQg?oc=5",
      "zaman": "2026-12-16T17:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Top US Senate Republican sees no path for Iran war restrictions in funding talks",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Middle East Eye",
+    "Reuters",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-16T19:15+00:00",
+   "son": "2026-12-16T23:30+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Top US Senate Republican sees no path for Iran war restrictions in funding talks",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeGd5ek15ZUM4aXFUbGhINmdlZ24wZm0tSC1JX1lKSjBKckgtT0VwTkxrSURXZkZhOVVvWGNVSFZuTXpNWDhCR1F1UXczYWh2Nl9CNHNLdlI2TW1uMmxOc255VGNOUF9qT3c1SHNCQnYzZHZlRUVnWW9QQ2lmTFZLY1pzUGFUbUJFMjZIZ1d4REoxQXB3TUpFdk1BT2lyYllxVWtibTBRV0dRZE5nanE1azdXclEzZw?oc=5",
+     "zaman": "2026-12-16T19:15+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "No path forward on Iran war funding restrictions, US senate majority leader says",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY0U2a2FJeGdFVHRiaTBfaEUzYUE1Q1hKb1I3T01nRGhKeHU4VV9xUkIwamwwWDM1UDZWaVJSZ3ZyYUpYRTE4ckRxX1ZkUmEwRlUxZENlUlgyNWFCdGlCT1JkNWdCMDRwUlk0bnJ0cEx2QnJnb3J1YXpwZ2lLeW13cVZ0NV96QkZmWUVEcU1qYzVMc0FMMzFuN3hVWWZOMGNjMjYtLTRxRGxKWHNULVl2YzJkcUhrVjBUalNpLXBEdlhLNU1jcTU0?oc=5",
+     "zaman": "2026-12-16T20:15+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Top US Senate Republican sees no path for Iran war restrictions in funding talks",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdXNyekN2MGdYS3FIMTM0ZTJDcTVPNkRQOHVqRDRYQlRoY2JlWGF6NENQbW1QWEhsc2JyT3dYQXF0blMzU2w4NlhfNEczX0d4dV9wN0xOd0NNQXhla0JvSm5CelR6R1F0bnNEZ2h4R0c0aEdmZnpwTEQwaW1WRXJDbFFNcDI2M1huNk42dGtCSmFYN1VWdWdmYk9BMDZYaDU2eV84Q1ZmalNudUZseE8zakFMNzBSSmNlYXVMQ01lTVBSVmlX?oc=5",
+     "zaman": "2026-12-16T23:30+00:00"
     }
    ]
   },
@@ -984,42 +1027,6 @@
    ]
   },
   {
-   "baslik": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-16T16:15+00:00",
-   "son": "2026-12-16T17:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi",
-    "siber-saldirilar"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-     "link": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-     "zaman": "2026-12-16T16:15+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-     "link": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-     "zaman": "2026-12-16T16:15+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5",
-     "zaman": "2026-12-16T17:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "İsrail BM tesisini 'yanlışlıkla' vurduğunu açıkladı: Ölü ve yaralılar var!",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -1068,17 +1075,11 @@
     "CNBC Top",
     "NPR World"
    ],
-   "ilk": "2026-12-16T08:31+00:00",
+   "ilk": "2026-12-16T11:45+00:00",
    "son": "2026-12-16T15:50+00:00",
    "hikaye": [],
    "puan": 8,
    "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Reactions from Minneapolis as immigration officer charged in shooting death of Alex Pretti",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSnllRDVucVhSUk9xbllpLUowbjBBVDh0MkZqVU9NcWtudjlkbHVUTGtHT3ozZV9ENDEyOG5fOFNGa2NYS0tSTlpPZDE1RXdMSmQ1eGdFZjFuZ25aU1FQSEZIN3B4MEZBaTE0a2tNT3dlcjRGSml1WkFiZFNMbWFDbWxqLUhobkxpWEFnV3FIa3Bpd09NWDJaWGlUa194Mm9POENRNzhyX0Ffd0RLLWU1UURnbjhDRjktZ1ZncVVoOXpVajJBU2pKZmRCTWo0R1FNM3lzLU5yY3gtUW8ybXJINzFB?oc=5",
-     "zaman": "2026-12-16T08:31+00:00"
-    },
     {
      "kaynak": "AP News",
      "baslik": "An immigration officer is charged with murder for shooting Alex Pretti, takeaways from the G20",
@@ -1108,6 +1109,42 @@
      "baslik": "Minneapolis locals react as an immigration officer is charged with murder for shooting Alex Pretti",
      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUS10UDNzc3FkNWQ2T0pJaUhqa01WLWpLRzdyZ1luamJXX2R5anZySzdmOWtpbHdzc2tseFRLZTBPQ1U0YURxOGNZRmlpdlU2TEZ3d2p0MjFGcWN5alJSaXA3bGw1WW1YclI0dDdtbkhwUTdrSG11ODZoOUJZU3ZKejluVVk2bDByUXJjUFpqZ1ZyOHRSczFaV0xSbU9CWFR0LW11cy1xUUpBc0liTkF4T3VDRUtFVWcxS3A2Ynk5U3l1Vl9SLVBrQ3BmQ19FWXN4U0IzdVdUdG1UbXVRZ2VfWlV3VjFOenRfNFZkcg?oc=5",
      "zaman": "2026-12-16T15:50+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-16T16:15+00:00",
+   "son": "2026-12-16T17:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi",
+    "siber-saldirilar"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+     "link": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+     "zaman": "2026-12-16T16:15+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+     "link": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+     "zaman": "2026-12-16T16:15+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5",
+     "zaman": "2026-12-16T17:15+00:00"
     }
    ]
   },
@@ -1432,6 +1469,39 @@
      "baslik": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR3lrd1JnQ21iRHdDYkoxa256Z2VnMEdOR2Npa2ZRbzhPblM5MlUzWjFmaXRZWDJTYmU0MFV3eVFhRmRGcHZNeG9LZnozWHBWQ3F1Ty1zVnBGajl3NEpNY1V2UC1FZnBCMWlBNnpQRmZmRVFKYXZiZGEyMmIxVWc5cm5ZZFFuT2fSAYwBQVVfeXFMT0NGMHZMbG4xX09lVGFPNU9IUUVOdGp4QVM5ZmdKOW5IZjF4QTQ4VWtWa1RHRDJKX1dGMVZhNFVveHVBZ1dNY3k1NDNWZV85eDlUeDNEYVJCR2xqdmE2YkMzOGdjV0ptT2RjTGRXcURscWhWR2tCSDBuSVJFdzE1NTdoYjAtbmFzeHp5Mlg?oc=5",
      "zaman": "2026-12-16T12:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Israel approves new settlement expansion in occupied West Bank",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Guardian World",
+    "Reuters",
+    "The Guardian"
+   ],
+   "ilk": "2026-12-16T19:23+00:00",
+   "son": "2026-12-16T23:30+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Israel approves new settlement expansion in occupied West Bank",
+     "link": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
+     "zaman": "2026-12-16T19:23+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Israel approves the advancement of new settlement plans in occupied West Bank",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdmVKQWcxSE15aGFuLTFpTkpwRUtBMjdCeTBUY3A2YUdzRVdUNkpVNjVjaEtNRXcxdWtBUTRZcHlsekxlMHNmeVJBQUl0SlRXME1UVzZ0OGV1V1daOW0teGlYNEE2ZEEtaUNnX3ktOUVMS1BoOWl2bXFadmtEUWNsLTFzSkNreUZKRHRpMTc1UTdiYnlIWE1Kakg3VWhjSFdndG9sSC1hNzhWOFY1Uml5T3kxRW9SYWtVYmthWVpn?oc=5",
+     "zaman": "2026-12-16T20:31+00:00"
+    },
+    {
+     "kaynak": "The Guardian",
+     "baslik": "Israel approves new settlement expansion in occupied West Bank",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVFQUTZ0RlpLdmIxS1Z6S3BLcGo1VC1rM2F2V0VFWURQV0tvNDlZQjVEakhaV3JyRjlkX1BYQ2UwMG9DY0cxTWlYbXl2U0kxMXNyOTN3bUFYa0VTdS1lR2JQR3MzSFRHa2MyTjZUQ1RteXh3aTVMRkk4NGU4NXpkRl9JV0NLbm1PUjFCSWpNa1FvQUhXNEpBTUJlV21OWGdudTdBaFB3?oc=5",
+     "zaman": "2026-12-16T23:30+00:00"
     }
    ]
   },
@@ -2045,6 +2115,34 @@
    ]
   },
   {
+   "baslik": "Dollar Inches Closer to Erasing Losses From 2025 Trump Tariffs",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T17:45+00:00",
+   "son": "2026-12-16T23:30+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Dollar Inches Closer to Erasing Losses From 2025 Trump Tariffs",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2xrRHdRaEI2ZnZRcnE4ejAxWnBGekF1M3BpUkFDaTluREVZN1NIS2pBMzIyWGFZdDc5UmdVeTBJMFVIdmNPSGkwYWxwTmEyNXJWTUQyZHRzcXM5U0pHVkhHcVZjd3d0c2R6VUdtYTZhd2RhUTU3b3B3a2hOM3gwME1vY3dIQWhWOVFLUnRmWnVHQU0wbUlKMlNaTUJ6ZlRkZnZCZkNwSEtBVEY5ZWg3TDhvUQ?oc=5",
+     "zaman": "2026-12-16T17:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Dollar Inches Closer to Erasing Losses From 2025 Trump Tariffs",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2xrRHdRaEI2ZnZRcnE4ejAxWnBGekF1M3BpUkFDaTluREVZN1NIS2pBMzIyWGFZdDc5UmdVeTBJMFVIdmNPSGkwYWxwTmEyNXJWTUQyZHRzcXM5U0pHVkhHcVZjd3d0c2R6VUdtYTZhd2RhUTU3b3B3a2hOM3gwME1vY3dIQWhWOVFLUnRmWnVHQU0wbUlKMlNaTUJ6ZlRkZnZCZkNwSEtBVEY5ZWg3TDhvUQ?oc=5",
+     "zaman": "2026-12-16T23:30+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Putin Tells Aides He’ll Take All of Ukraine’s Donbas by June",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2177,40 +2275,6 @@
      "baslik": "China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSllPV1oxRzhsbU9FS29kY3NLbDdZaGowNXhUNi1lVlZ0UXdFYmMtanZ5ZndRbDBrb2RvMDBtR2JoUE1VM1J5RkRmV3RTTnN5eXFyakNQVjNGdEdiVnZjVDY0aGlCckE3NkJlbmpWYTdLN2hlRFRVSmJ5a29wQTlkTlJjRU9KWEZYMWt5VGRtUnBwTF9xMGU4blRZNk94RjNQdTVpeWhJR19ZdjNCWlJlR213?oc=5",
      "zaman": "2026-12-16T23:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Saudi Arabia intercepts cruise missile launched by Yemen's Houthis towards Riyadh",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T08:31+00:00",
-   "son": "2026-12-16T22:55+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Saudi Arabia intercepts cruise missile fired by Houthis, and other Mideast news",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcklyZ2R6NzEtcVNITzJBMzdjdUtTcGxqd0lJdFN1Vl9oelR1NnFqaUxmVS1hZXdRZzZoa3Q0WUNPanpRdkpmVWtSTXZkQ1FTNi1pUWpfOEtleUQ4TE0xR3gwQjhQSVlzcDlUQVRKQnl4YnFXQUhwdFhoY29ZZW93Z09sLWJVU0xycU9xbjNmUUhwdGg3TlZManlEUEtjdFRCa3FB?oc=5",
-     "zaman": "2026-12-16T08:31+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX?oc=5",
-     "zaman": "2026-12-16T10:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Saudi Arabia intercepts cruise missile launched by Yemen's Houthis towards Riyadh",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWkhXWXBRdUNNSHVreDV2UjBUaWxpRk9sOHRRRkNHY0FDM1hpcG43VTl3SmV1VFUtaFFBbzlKWDludDhmNldyN1dSMTQ1N0RtWU1XM1ZZa2VZbG5YR2s2ZE9LRWxpYWlOVWNEdVhJZ3hrb2xtaGV0VVl6MlU0QnBLakVqcnUtQXExWndWaUxVQTd1cWQyMm1LVXB3UDRoRGdmeGRPVkZrRW1WQUNVRE4tVzJTSjR2alptZ2Viclk3bUdadnZOS3k5M2JTc2RYVjg?oc=5",
-     "zaman": "2026-12-16T22:55+00:00"
     }
    ]
   },
@@ -2498,34 +2562,6 @@
      "kaynak": "Bloomberg",
      "baslik": "G20 Wins Include US-China Chip Cooperation After Private Dinner",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG13R3RjcVNMUmMyUXdZSkpJbkQ2RklRUzNYV0hyNXVEVF95UkwzODdENXJWbGJ1SmtHbXVTa3BHRjVYSUFjeVlRWXRUTzJrTzRaLVZDbzRzdURQVjY5Z3V6ZmRWY0lNMXNzT0pQS09MTmdraHZIM21WUjN5WFJKUkltZGVIU1MxWllJR21odV82TmJRZ29CQmhHMms1X2VqWU5wNDVGaVRpdi0tR1dzM2UyelNmRnZG?oc=5",
-     "zaman": "2026-12-16T22:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Watch US Envoys Oversee Russian-Ukraine Prisoner Exchange on Belarus Border",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Euronews"
-   ],
-   "ilk": "2026-12-16T13:31+00:00",
-   "son": "2026-12-16T22:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Ukraine-Russia prisoner exchange ends in Belarus overseen by US envoys",
-     "link": "https://www.euronews.com/2026/12/16/ukraine-russia-prisoner-exchange-ends-in-belarus-overseen-by-us-envoys",
-     "zaman": "2026-12-16T13:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Watch US Envoys Oversee Russian-Ukraine Prisoner Exchange on Belarus Border",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNUJJMUNpYjVucVFWaWNISGJHV19sU1JSc0FRRElhb1A3TEQtLTJTeGRQNGhZNS01U1RqUlFfcnZHZGNoYUlQME9tX01hbzhibFRaeWtScGYtaWoybnFYZDZ6bHFzZHEtdjRGamZxRnE5RDdRZGllSUVOb2hISUYxWnlKN3phal93V3RRVFRuMTV4SDVtaEpzRVFGR3U5aWlYSU84LVVpZXM2Zw?oc=5",
      "zaman": "2026-12-16T22:01+00:00"
     }
    ]
@@ -3301,34 +3337,6 @@
    ]
   },
   {
-   "baslik": "No path forward on Iran war funding restrictions, US senate majority leader says",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Middle East Eye",
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T19:15+00:00",
-   "son": "2026-12-16T20:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Top US Senate Republican sees no path for Iran war restrictions in funding talks",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeGd5ek15ZUM4aXFUbGhINmdlZ24wZm0tSC1JX1lKSjBKckgtT0VwTkxrSURXZkZhOVVvWGNVSFZuTXpNWDhCR1F1UXczYWh2Nl9CNHNLdlI2TW1uMmxOc255VGNOUF9qT3c1SHNCQnYzZHZlRUVnWW9QQ2lmTFZLY1pzUGFUbUJFMjZIZ1d4REoxQXB3TUpFdk1BT2lyYllxVWtibTBRV0dRZE5nanE1azdXclEzZw?oc=5",
-     "zaman": "2026-12-16T19:15+00:00"
-    },
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "No path forward on Iran war funding restrictions, US senate majority leader says",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY0U2a2FJeGdFVHRiaTBfaEUzYUE1Q1hKb1I3T01nRGhKeHU4VV9xUkIwamwwWDM1UDZWaVJSZ3ZyYUpYRTE4ckRxX1ZkUmEwRlUxZENlUlgyNWFCdGlCT1JkNWdCMDRwUlk0bnJ0cEx2QnJnb3J1YXpwZ2lLeW13cVZ0NV96QkZmWUVEcU1qYzVMc0FMMzFuN3hVWWZOMGNjMjYtLTRxRGxKWHNULVl2YzJkcUhrVjBUalNpLXBEdlhLNU1jcTU0?oc=5",
-     "zaman": "2026-12-16T20:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Asgari Ücret Tespit Komisyonu ikinci toplantısını yaptı",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3697,103 +3705,6 @@
    ]
   },
   {
-   "baslik": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Guardian World",
-    "The Guardian"
-   ],
-   "ilk": "2026-12-16T13:12+00:00",
-   "son": "2026-12-16T17:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna",
-    "fransa-siyaset"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "‘If any country deserves peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
-     "link": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-     "zaman": "2026-12-16T13:12+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
-     "link": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-     "zaman": "2026-12-16T14:53+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened",
-     "link": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-     "zaman": "2026-12-16T15:43+00:00"
-    },
-    {
-     "kaynak": "The Guardian",
-     "baslik": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNR2lQdkZLeVJFRFd3MFZ5bGJ0dzNLcFNHNGhBWG9YMGtCSnYyUWd6MlBXZklGbTF4QVljSFl4cXYtWW9UNUhHU19jRVczcVB4dVhrS0duLUZuVmVrRDBIaEhJZGlqQ2RQNjFwN1YyekNrdmtUUzFoTkpUSHNnbU5HbWNQS0x3M2c4NFZzU1BYNzBmYVd3ZFhtZDBaZ0dyZ2dyVzlpZi1wVkplRHBvZ2xkOXV6TXcyQ1VEUEhWdkZQbkNXS3NLQmJfNm10d2VSRFZKTjZmMFZral9UbDRSbTNHTkliTVVvVUVrM3pmbUxBOUdON1k?oc=5",
-     "zaman": "2026-12-16T17:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Chevron wins Texas regulator permit approval for data center power plant",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T16:15+00:00",
-   "son": "2026-12-16T17:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Texas Approves Chevron Power Plant for Microsoft Data Center",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTdBSjZLS3Y0c0Q2UzJYUEcyLXNwcW5Vbk96aFRGRDJPNFdLaWZBcThxY0c5UFkzcVY2S3IxZTRBN09jWW1LdkZlQXY0M0pxVU5fMGNyRVVYSGlUNnh0dWF6ZmRKY3kwY2tkTF9VUGc2MzdkT180eVlGSUZPWHpleGtGZ1hFbE0tTXNWNEtkNV91LWVTemNUUC05emwxZVhSSXpVQ2R4ZmM3V0x2Si1wQg?oc=5",
-     "zaman": "2026-12-16T16:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Chevron wins Texas regulator permit approval for data center power plant",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOempqU0VyZ2tLcXYyWEJMbUFFT3lWM0VPdEY3VV9nU3FZTXQwYnZtUE85VVpvMU10ZWpGdkFaX2g0Z21sYWlIaE02QVlpZlQzeGhidXcwS1Fyb09oeFRDWjk3LUJSelR6azh4d25VQjRMZ3JzVTJYNVBPQ2xrdHZ5NmNNSVdWZWd5bFlFT002blRSR3FEbmdjMm9ha212RFpkMm1CRE1rT3gxa0djN2lPdmlyX0ZEZ1VfVnlWcw?oc=5",
-     "zaman": "2026-12-16T17:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ray Dalio says heavily indebted countries like the U.S. won’t default—instead, they’ll devalue their currency as inflation runs rampant",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Fortune",
-    "Yahoo Finance"
-   ],
-   "ilk": "2026-12-16T17:01+00:00",
-   "son": "2026-12-16T17:15+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "Ray Dalio says heavily indebted countries like the U.S. won’t default—instead, they’ll devalue their currency as inflation runs rampant",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLUpYbnl0VjZhdWsyc2F2ekFfdGVkYzBiVFBZMDY1OVNwd0I3ZlF5SGRkTWR1bGFlYU9fUURPZ0ZMVDdwcnpvYkNHSjVLNWFybTZjUEdrZGNzMV9ONm9LWmg2Um5MLUlrbmpSNmtCY2lyRmN6UVhtUXo3bWZjeWxLVWI3bTdabll3RGdhWk9vSk9EcXc0ZEtGTXpJZVM?oc=5",
-     "zaman": "2026-12-16T17:01+00:00"
-    },
-    {
-     "kaynak": "Fortune",
-     "baslik": "Ray Dalio says heavily indebted countries like the U.S. won’t default—instead, they’ll devalue their currency as inflation runs rampant",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQWh5NU82R1J4OTEwOFpnbXZGTURXN1VuQk5GSmRrSmg3Z25iNE9Pa25OYTEtWnp3ZEtRY0lMYndScW5CR2xPM0dzQklDOEVCMVRCSGpUSndtYVRaQUZUYlJyS1FMcGNKbmxROGZuaFZFLWpuV1JkZXhRWnExNEdCSlk5U2VaUlNzYVJuYWQyVGJGYmVaZC1MUmdOYm1uQ3otOWxmd3FwMEFxdTRjcWVQcWMwaGZ1ZU9jYnlVNFpmWm9BeVgtTUZ5NF9pSGtzRVFIS2J5WXp6cTZyM2ZxV2oxQ2NBYWFYVHM2RkxRbnl0RUZtNWlYMFE?oc=5",
-     "zaman": "2026-12-16T17:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -4109,6 +4020,103 @@
    ]
   },
   {
+   "baslik": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Guardian World",
+    "The Guardian"
+   ],
+   "ilk": "2026-12-16T13:12+00:00",
+   "son": "2026-12-16T17:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna",
+    "fransa-siyaset"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "‘If any country deserves peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
+     "link": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+     "zaman": "2026-12-16T13:12+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
+     "link": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+     "zaman": "2026-12-16T14:53+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened",
+     "link": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+     "zaman": "2026-12-16T15:43+00:00"
+    },
+    {
+     "kaynak": "The Guardian",
+     "baslik": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNR2lQdkZLeVJFRFd3MFZ5bGJ0dzNLcFNHNGhBWG9YMGtCSnYyUWd6MlBXZklGbTF4QVljSFl4cXYtWW9UNUhHU19jRVczcVB4dVhrS0duLUZuVmVrRDBIaEhJZGlqQ2RQNjFwN1YyekNrdmtUUzFoTkpUSHNnbU5HbWNQS0x3M2c4NFZzU1BYNzBmYVd3ZFhtZDBaZ0dyZ2dyVzlpZi1wVkplRHBvZ2xkOXV6TXcyQ1VEUEhWdkZQbkNXS3NLQmJfNm10d2VSRFZKTjZmMFZral9UbDRSbTNHTkliTVVvVUVrM3pmbUxBOUdON1k?oc=5",
+     "zaman": "2026-12-16T17:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Chevron wins Texas regulator permit approval for data center power plant",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg.com",
+    "Reuters"
+   ],
+   "ilk": "2026-12-16T16:15+00:00",
+   "son": "2026-12-16T17:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Texas Approves Chevron Power Plant for Microsoft Data Center",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTdBSjZLS3Y0c0Q2UzJYUEcyLXNwcW5Vbk96aFRGRDJPNFdLaWZBcThxY0c5UFkzcVY2S3IxZTRBN09jWW1LdkZlQXY0M0pxVU5fMGNyRVVYSGlUNnh0dWF6ZmRKY3kwY2tkTF9VUGc2MzdkT180eVlGSUZPWHpleGtGZ1hFbE0tTXNWNEtkNV91LWVTemNUUC05emwxZVhSSXpVQ2R4ZmM3V0x2Si1wQg?oc=5",
+     "zaman": "2026-12-16T16:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Chevron wins Texas regulator permit approval for data center power plant",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOempqU0VyZ2tLcXYyWEJMbUFFT3lWM0VPdEY3VV9nU3FZTXQwYnZtUE85VVpvMU10ZWpGdkFaX2g0Z21sYWlIaE02QVlpZlQzeGhidXcwS1Fyb09oeFRDWjk3LUJSelR6azh4d25VQjRMZ3JzVTJYNVBPQ2xrdHZ5NmNNSVdWZWd5bFlFT002blRSR3FEbmdjMm9ha212RFpkMm1CRE1rT3gxa0djN2lPdmlyX0ZEZ1VfVnlWcw?oc=5",
+     "zaman": "2026-12-16T17:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ray Dalio says heavily indebted countries like the U.S. won’t default—instead, they’ll devalue their currency as inflation runs rampant",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Fortune",
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-16T17:01+00:00",
+   "son": "2026-12-16T17:15+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Ray Dalio says heavily indebted countries like the U.S. won’t default—instead, they’ll devalue their currency as inflation runs rampant",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLUpYbnl0VjZhdWsyc2F2ekFfdGVkYzBiVFBZMDY1OVNwd0I3ZlF5SGRkTWR1bGFlYU9fUURPZ0ZMVDdwcnpvYkNHSjVLNWFybTZjUEdrZGNzMV9ONm9LWmg2Um5MLUlrbmpSNmtCY2lyRmN6UVhtUXo3bWZjeWxLVWI3bTdabll3RGdhWk9vSk9EcXc0ZEtGTXpJZVM?oc=5",
+     "zaman": "2026-12-16T17:01+00:00"
+    },
+    {
+     "kaynak": "Fortune",
+     "baslik": "Ray Dalio says heavily indebted countries like the U.S. won’t default—instead, they’ll devalue their currency as inflation runs rampant",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQWh5NU82R1J4OTEwOFpnbXZGTURXN1VuQk5GSmRrSmg3Z25iNE9Pa25OYTEtWnp3ZEtRY0lMYndScW5CR2xPM0dzQklDOEVCMVRCSGpUSndtYVRaQUZUYlJyS1FMcGNKbmxROGZuaFZFLWpuV1JkZXhRWnExNEdCSlk5U2VaUlNzYVJuYWQyVGJGYmVaZC1MUmdOYm1uQ3otOWxmd3FwMEFxdTRjcWVQcWMwaGZ1ZU9jYnlVNFpmWm9BeVgtTUZ5NF9pSGtzRVFIS2J5WXp6cTZyM2ZxV2oxQ2NBYWFYVHM2RkxRbnl0RUZtNWlYMFE?oc=5",
+     "zaman": "2026-12-16T17:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Ukraine strikes major gunpowder plant in Russia's Perm Krai, General Staff confirms",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4315,6 +4323,34 @@
    ]
   },
   {
+   "baslik": "Ukraine-Russia prisoner exchange ends in Belarus overseen by US envoys",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Euronews"
+   ],
+   "ilk": "2026-12-16T12:45+00:00",
+   "son": "2026-12-16T13:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Trump envoys go to Belarus to see major Russia-Ukraine prisoner exchange",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDRtRTJka3d2X0VXMVVLWFJCWGQ3Vk03YXZ3LXVwd1dOakxEbWlZUklvV2hiUTZ6LTE4YXpuWEFkdU1zMTUxcTZMNDFNVkJ1WEZrSFdzeEZKaTJKTXhra2ZvbWs1X052b1ZBMlFsY0ozcGd4V3UzN1hMVFVLR3NFNWhYWVRTc2RmeklDSjlJS1RNZXlvTDFVQTFXa1JFMm8zVVhQYk5MYw?oc=5",
+     "zaman": "2026-12-16T12:45+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Ukraine-Russia prisoner exchange ends in Belarus overseen by US envoys",
+     "link": "https://www.euronews.com/2026/12/16/ukraine-russia-prisoner-exchange-ends-in-belarus-overseen-by-us-envoys",
+     "zaman": "2026-12-16T13:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Will the Nvidia scandal help rival chip makers?",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4367,40 +4403,6 @@
      "baslik": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
      "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
      "zaman": "2026-12-16T12:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Watch Fresh Jensen Huang Revelations Deepen Nvidia Scrutiny As Stock Plunges 50% from High",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-16T08:31+00:00",
-   "son": "2026-12-16T12:30+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Watch Nvidia Shares Plunge 50% From High Over Jensen Huang Scandals",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZzJWVVpOU3dDYXpScmtzMzVoSENEdVJ3b1Z2VXZDUmk5Y1FHZG92TnFRSFN3UHl0bWpPaUtEWERtZWV0cjlXOThhU1FRMU1JbXpOWHc4aHNkRjJQbjA4SGtud2JUMEJmT09GeDBjaDJva2xCY2NPdzY4bFZPSTZGbVVUTXl1a19x?oc=5",
-     "zaman": "2026-12-16T08:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Nvidia Shares Plunge 50% From High Over Jensen Huang Scandals",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZzJWVVpOU3dDYXpScmtzMzVoSENEdVJ3b1Z2VXZDUmk5Y1FHZG92TnFRSFN3UHl0bWpPaUtEWERtZWV0cjlXOThhU1FRMU1JbXpOWHc4aHNkRjJQbjA4SGtud2JUMEJmT09GeDBjaDJva2xCY2NPdzY4bFZPSTZGbVVUTXl1a19x?oc=5",
-     "zaman": "2026-12-16T09:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Fresh Jensen Huang Revelations Deepen Nvidia Scrutiny As Stock Plunges 50% from High",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa21WSXNpMUFjXzkxcEEyQjlfc181cG9YYXQ2c0h2OW9GbHktUVJtSWotak1UcENyTTVEam84TEliS2c3Y3prREhKTVdZSlBRQ0Nzc1R1TXVGUmN0elVSZTdKQjR3T1RkYi0xMUtwVTljSDJPbUQ1NnA5TTZnWGZVRFU3YzNEOUZMbWMwSGhPNnNpQ29yYlU4eEVNY0U?oc=5",
-     "zaman": "2026-12-16T12:30+00:00"
     }
    ]
   },
@@ -4573,6 +4575,84 @@
    ]
   },
   {
+   "baslik": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-16T18:45+00:00",
+   "son": "2026-12-16T23:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "The Blogs: What Morocco’s First Ambassador Means for Israel",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEpPM1FtTjhscnJJeFhPNmtmbHRheFBUeEJpNUdSNTB0YzhnblpYWFdCRkh1R1RRcjFhS2Rid1lqeEducnhDRWMybjhOWTR6OHBndEw5YzAwTjY1T0NTZzd0eUxTS2NDQzhEVWV6ZUNuT09BWmJtOGpoYzd2WF95dUxyazAzWkE?oc=5",
+     "zaman": "2026-12-16T18:45+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTWYtYkR5LXlYUW9kS1hZWktfcU9NUUJsa25KSWlrY3dGSlJMQTFfaFJVT0FYcWpKSzZER2NhWE4tTEh3dGNycjVyX0pqRG02eVduSk1xN2pFRmRrcURxQmkyamExRUJTRmNxV0RseEhUOVA3SWlha2hVOUZMQzk5dE9ILXB0YkdtZmlXSmRmLVozcWZFM3dNemxTNEpOdGJVZEHSAacBQVVfeXFMTnBqa1RUaEk2UWJyendWRV9fMHVDOWVCSEtlY2hPbWtUemZ3SXJTY1BsVnNST2w4RWV6N1JKNUFMV05PRTFTQXV2dV95a2ZIVjJqUDB1WFlYRVVmSkprRzhCSHJEbWtuQzVGeHRqWUNlZmhMWUhxbk42TUdfUTI3SUJ2bXU0OXNrc1dLUW5DTXlkWi1pZG9jS2p1YzN1aldLdWVESHB6TUk?oc=5",
+     "zaman": "2026-12-16T23:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Minnesota faces obstacles to prosecuting the immigration officer charged in Alex Pretti’s death",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "BBC World"
+   ],
+   "ilk": "2026-12-16T19:15+00:00",
+   "son": "2026-12-16T23:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "US immigration agent charged over death of Alex Pretti still being sought",
+     "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-16T19:15+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Minnesota faces obstacles to prosecuting the immigration officer charged in Alex Pretti’s death",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNHZXWndMc0wybm80bHoydjg2TERZbDFkWmdfVE5UZ0xaTGFYZElWMEpnb2lnVHFCbUI1bHVudkJCekNsZktISmJHd3U4bndVNjRvcGt3Y0l3bjZKNWtFYXFmZEZHdWhJLXBfdGR5QkJ1cjdPNUU1RVVWNlZZT2EwNC1aOXd6aHhkYk41M0JBTzlDcF9QZVZTWGg2N0V6TFEyS1BUa2JaSWkwNFpa?oc=5",
+     "zaman": "2026-12-16T23:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Canada, Brazil, Mexico to deepen trade ties after G20 talks",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Reuters"
+   ],
+   "ilk": "2026-12-16T21:45+00:00",
+   "son": "2026-12-16T23:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Mexico will continue pushing for trade deal with US after boosting ties with Brazil and Canada",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM0c3VHlwQ0FDZFRHdjlJamtmSk9jdzU3YkJPUk5oc216RDVMeWp2VkZEUmNzNVpseTBmcDZjV1gtNkxGRi1fSVV3ZkpXTHFtdnVnaFdfQ05JRkxka1JpajViQ1NtVDNKUUhvT0Z0NUhaWHJvb1B3dzlhV29GazI3QTVtLUZ0amtZQkd3NUhMal8xRk10MVliZ1NCbE1TYUF4aVFtZzBn?oc=5",
+     "zaman": "2026-12-16T21:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Canada, Brazil, Mexico to deepen trade ties after G20 talks",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXFQaHBWYXpkVUpJLVdGZHFXc2w0VFRYV1hrMWtiSHJ6ak53YW5oSWwzejJWNHY0MHdmc0dnUURmS1JJY05mSk5BVTZWN19qNVJEc3dyVms4Z3o5ZnA4OE9RaEk5Nnl6ZE1lMjIyUFRnMUxNSUJIbWlIQmlsZnREZHBNWW9HR0FXLWo2WlFzQVRrQml4ZjJmTWd4aEJ3NEVka2JqVW1sajhkemduR05Odnp3?oc=5",
+     "zaman": "2026-12-16T23:30+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Israel green-lights new settlement construction for first time under Eisenkot government",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4741,7 +4821,7 @@
    ]
   },
   {
-   "baslik": "Banksy confirms new mural on wall of Newport vape shop is his work",
+   "baslik": "Banksy confirms new mural on Newport vape shop is his work",
    "kaynak_sayisi": 2,
    "kaynaklar": [
     "Euronews",
@@ -4761,6 +4841,12 @@
     {
      "kaynak": "Guardian World",
      "baslik": "Banksy confirms new mural on wall of Newport vape shop is his work",
+     "link": "https://www.theguardian.com/artanddesign/2026/dec/16/banksy-confirms-new-mural-on-wall-of-newport-vape-shop-is-his-work",
+     "zaman": "2026-12-16T22:49+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Banksy confirms new mural on Newport vape shop is his work",
      "link": "https://www.theguardian.com/artanddesign/2026/dec/16/banksy-confirms-new-mural-on-wall-of-newport-vape-shop-is-his-work",
      "zaman": "2026-12-16T22:49+00:00"
     }
@@ -6113,32 +6199,6 @@
    ]
   },
   {
-   "baslik": "Israel approves the advancement of new settlement plans in occupied West Bank",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Guardian World",
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T19:23+00:00",
-   "son": "2026-12-16T20:31+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Israel approves new settlement expansion in occupied West Bank",
-     "link": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
-     "zaman": "2026-12-16T19:23+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Israel approves the advancement of new settlement plans in occupied West Bank",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdmVKQWcxSE15aGFuLTFpTkpwRUtBMjdCeTBUY3A2YUdzRVdUNkpVNjVjaEtNRXcxdWtBUTRZcHlsekxlMHNmeVJBQUl0SlRXME1UVzZ0OGV1V1daOW0teGlYNEE2ZEEtaUNnX3ktOUVMS1BoOWl2bXFadmtEUWNsLTFzSkNreUZKRHRpMTc1UTdiYnlIWE1Kakg3VWhjSFdndG9sSC1hNzhWOFY1Uml5T3kxRW9SYWtVYmthWVpn?oc=5",
-     "zaman": "2026-12-16T20:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Fire breaks out at LyondellBasell Channelview, Texas facility North Plant",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -6373,64 +6433,6 @@
      "baslik": "Kızılyıldız maçı kamp kadromuz belli oldu",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTW0yckJORTNLcTVGWWItYVFWZ1FON0lZWS1QbmhscDFsXzc3V0V1X3Z6d1BDZjdBTzZSaWIxOWNxVl9fdl9DclczT3NnbU1aWUtCaEZTQk1lZDRwOGIwSHlMUFRkMkpwYmZGNldRa09EbkJ6T0hsbVRjdGgxRFVWa2Z3ZHZnRnBKUVNjQ3BRVU1KUQ?oc=5",
      "zaman": "2026-12-16T19:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Rohit Sharma’s 179 helps India beat Sri Lanka by 96 runs to level ODI series",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T17:45+00:00",
-   "son": "2026-12-16T19:31+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Rohit runs riot against Sri Lanka as India roar back to level series",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlVYWGZ2aldwUDMwTnNZOEdqS0tURlpNaURoUC11QXN2VGo4dkF5dFRlRDhJNHVUTHNrZXVkVHpLU2ZJNDlQa3Zzam8zaVN0cUtsUWFYa3RpVmpLMTVVbjlNMzhuVlBTVGZYV2xmUnUzYTJTTTFHU0FvNXRSeW1SVXFBZ2NXVnM5VVpiQU1BWFY3SjdZVUlWWnhBODBKSU04SjVPUHUyOVVXbjV6eUEwblcxcw?oc=5",
-     "zaman": "2026-12-16T17:45+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Rohit Sharma’s 179 helps India beat Sri Lanka by 96 runs to level ODI series",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSzc0QzZlcS1LMEdzWmlxV1doQUd5YmxkNHRHVnZFQ0duT3dVMm9DY1dkM3dqUDh4c2pwYkZtOHN1UTVaVEpsd3B5RnNHWFlMb0QzaEFWOHR3dzVWNDVNLTliT3VQMlYzcE9kREYzem5raldZcS1ucXdRNWhhMzdkNnphYXhVZw?oc=5",
-     "zaman": "2026-12-16T19:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Lower gasoline prices curb US retail sales, but consumer spending remains resilient",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T15:31+00:00",
-   "son": "2026-12-16T18:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Lower gasoline prices curb US retail sales in November, but other spending strong",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUV1UlhjSkVJem13WHpjY0JNY1VhR2RqaUw3RmNYT1lwVDRrSlpSaDNCV3k4c1ZwUVo4elhxaUN3eHh0azdDZnh4dFBicGY5Y0RlU3Jua1dVRl9xLTgwWXNBazBWUzBBWGZqWFk3ejVBMHB6am9BcWJwYXVHY29GS0lJVmNJZ3FEcVhCSjQyZjJCdw?oc=5",
-     "zaman": "2026-12-16T15:31+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Retail sales flatten in November from October but lower gas prices masked strong spending elsewhere",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeVFoZGlpcTJUTk03T3UyNWVDZVVlQ2ZTTG9UODVpdHowNGNyWGIwN25tNHhoT29WeFZSN2JxTG9NVnpqYXZyS0liSDgzVW9TbG9vOFFoTHhxZWF3M1JsWUJ4THlnTkE4QzduZThGTmM5SDNaSnJYclg2NGs2WW13WjlnR1V6WnlOQm1xRHlMN3F6Y1dQ?oc=5",
-     "zaman": "2026-12-16T18:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Lower gasoline prices curb US retail sales, but consumer spending remains resilient",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUV1UlhjSkVJem13WHpjY0JNY1VhR2RqaUw3RmNYT1lwVDRrSlpSaDNCV3k4c1ZwUVo4elhxaUN3eHh0azdDZnh4dFBicGY5Y0RlU3Jua1dVRl9xLTgwWXNBazBWUzBBWGZqWFk3ejVBMHB6am9BcWJwYXVHY29GS0lJVmNJZ3FEcVhCSjQyZjJCdw?oc=5",
-     "zaman": "2026-12-16T18:45+00:00"
     }
    ]
   }
