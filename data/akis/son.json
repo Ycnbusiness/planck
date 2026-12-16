@@ -1,16 +1,20 @@
 {
- "guncelleme": "2026-12-16T12:45+00:00",
+ "guncelleme": "2026-12-16T13:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2287,
+ "kume_sayisi": 2285,
  "hatali_akislar": {
-  "France 24": "HTTP Error 403: Forbidden"
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 276,
+ "iki_kaynakli": 278,
  "kumeler": [
   {
-   "baslik": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
-   "kaynak_sayisi": 10,
+   "baslik": "Nvidia CEO Jensen Huang reportedly disclosed additional affairs with foreign nationals",
+   "kaynak_sayisi": 11,
    "kaynaklar": [
+    "Anadolu (EN)",
     "CNBC",
     "CNBC Top",
     "CNBC World",
@@ -23,18 +27,12 @@
     "whbl.com"
    ],
    "ilk": "2026-12-16T02:30+00:00",
-   "son": "2026-12-16T09:47+00:00",
+   "son": "2026-12-16T13:01+00:00",
    "hikaye": [
     "abd-cin-teknoloji"
    ],
-   "puan": 22.5,
+   "puan": 24.5,
    "linkler": [
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-     "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-     "zaman": "2026-12-16T04:31+00:00"
-    },
     {
      "kaynak": "CNBC",
      "baslik": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
@@ -76,6 +74,12 @@
      "baslik": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
      "link": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
      "zaman": "2026-12-16T09:47+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Nvidia CEO Jensen Huang reportedly disclosed additional affairs with foreign nationals",
+     "link": "https://www.aa.com.tr/en/americas/nvidia-ceo-jensen-huang-reportedly-disclosed-additional-affairs-with-foreign-nationals/4161294",
+     "zaman": "2026-12-16T13:01+00:00"
     }
    ]
   },
@@ -189,7 +193,7 @@
    ]
   },
   {
-   "baslik": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+   "baslik": "US envoys Kushner and Witkoff attend second day of Russia-Ukraine prisoner swap",
    "kaynak_sayisi": 4,
    "kaynaklar": [
     "BBC World",
@@ -198,7 +202,7 @@
     "© AP via Russian Defence Ministry Press Service"
    ],
    "ilk": "2026-12-16T09:15+00:00",
-   "son": "2026-12-16T12:15+00:00",
+   "son": "2026-12-16T13:01+00:00",
    "hikaye": [
     "rusya-ukrayna"
    ],
@@ -227,6 +231,12 @@
      "baslik": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-16T12:15+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "US envoys Kushner and Witkoff attend second day of Russia-Ukraine prisoner swap",
+     "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-16T13:01+00:00"
     }
    ]
   },
@@ -702,6 +712,42 @@
    ]
   },
   {
+   "baslik": "🔴 Macron hosts Zelensky at Ukraine anti-ballistic missile coalition meeting",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "France 24",
+    "© Roni Rekomaa/Lehtikuva via AP",
+    "© Yoan Valat, AP"
+   ],
+   "ilk": "2026-12-16T11:15+00:00",
+   "son": "2026-12-16T13:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna",
+    "fransa-siyaset"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "© Roni Rekomaa/Lehtikuva via AP",
+     "baslik": "Live: Macron hosts Zelensky for anti-ballistic missile coalition meeting",
+     "link": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
+     "zaman": "2026-12-16T11:15+00:00"
+    },
+    {
+     "kaynak": "© Yoan Valat, AP",
+     "baslik": "Live: Macron hosts Zelensky for anti-ballistic missile coalition meeting",
+     "link": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
+     "zaman": "2026-12-16T12:30+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "🔴 Macron hosts Zelensky at Ukraine anti-ballistic missile coalition meeting",
+     "link": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
+     "zaman": "2026-12-16T13:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -733,41 +779,6 @@
      "baslik": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR3lrd1JnQ21iRHdDYkoxa256Z2VnMEdOR2Npa2ZRbzhPblM5MlUzWjFmaXRZWDJTYmU0MFV3eVFhRmRGcHZNeG9LZnozWHBWQ3F1Ty1zVnBGajl3NEpNY1V2UC1FZnBCMWlBNnpQRmZmRVFKYXZiZGEyMmIxVWc5cm5ZZFFuT2fSAYwBQVVfeXFMT0NGMHZMbG4xX09lVGFPNU9IUUVOdGp4QVM5ZmdKOW5IZjF4QTQ4VWtWa1RHRDJKX1dGMVZhNFVveHVBZ1dNY3k1NDNWZV85eDlUeDNEYVJCR2xqdmE2YkMzOGdjV0ptT2RjTGRXcURscWhWR2tCSDBuSVJFdzE1NTdoYjAtbmFzeHp5Mlg?oc=5",
      "zaman": "2026-12-16T12:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-15T17:45+00:00",
-   "son": "2026-12-16T12:30+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "US gasoline prices fall to lowest since early March as crude oil slides 25% from late October",
-     "link": "https://www.aa.com.tr/en/economy/us-gasoline-prices-fall-to-lowest-since-early-march-as-crude-oil-slides-25-from-late-october/4160337",
-     "zaman": "2026-12-15T17:45+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
-     "link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
-     "zaman": "2026-12-16T12:30+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
-     "link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
-     "zaman": "2026-12-16T12:30+00:00"
     }
    ]
   },
@@ -1043,47 +1054,6 @@
    ]
   },
   {
-   "baslik": "Nvidia’s Huang Admitted to Sex With More Foreign Women, Report Says",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Bloomberg",
-    "Reuters",
-    "Yahoo Finance"
-   ],
-   "ilk": "2026-12-16T00:45+00:00",
-   "son": "2026-12-16T06:45+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Nvidia’s Huang Admitted to Sex With More Foreign Women, NYT Says",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNF9LUy0zNjlDNE9NaDM3SnBPRVBFZjk1cS0zcUZtT0Vsa3lRZHROZDhjaGhKUTd0eVowTEpoM1EwUTdKRUhvemE3TjlMNzQ1eVJyaFJQWlY3NTVBUENhcFVUc1NTRVB0RVNDd1lReGNFem8xMjQ4dlRBUklMUHdXNlVkRVl1Z2UtMWhEN3REaXRmVV8tS2F3QnJJYVBrR0ZxQWVpZ0wtNFppNXRNWE01cnlsTlg?oc=5",
-     "zaman": "2026-12-16T00:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Nvidia CEO Huang disclosed more sexual encounters with foreign nationals, NYT reports",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
-     "zaman": "2026-12-16T01:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Nvidia’s Huang Admitted to Sex With More Foreign Women, Report Says",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNF9LUy0zNjlDNE9NaDM3SnBPRVBFZjk1cS0zcUZtT0Vsa3lRZHROZDhjaGhKUTd0eVowTEpoM1EwUTdKRUhvemE3TjlMNzQ1eVJyaFJQWlY3NTVBUENhcFVUc1NTRVB0RVNDd1lReGNFem8xMjQ4dlRBUklMUHdXNlVkRVl1Z2UtMWhEN3REaXRmVV8tS2F3QnJJYVBrR0ZxQWVpZ0wtNFppNXRNWE01cnlsTlg?oc=5",
-     "zaman": "2026-12-16T01:01+00:00"
-    },
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "Nvidia’s Huang Admitted to Sex With More Foreign Women, Report Says",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcS1BcDhSR2c2UFpsbXRYdlk2OHlSQWhMcGVUQmtfMzFYT0NWbXgtNTZ4cWl5UDVtWi1uUGkxVlYycG9jN1lPR01Sd2JYR3hjeFMzT3BDYjNXMUhyYXhVLW1CYjN0cF9UVFloblRuVE10NTY0WDFXZDRwa0Vtd1lvSkFWZ3UtUUFudGtaRFZxN05FUGxSNnc?oc=5",
-     "zaman": "2026-12-16T06:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Saudi Arabia to host G20 summit in 2030",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -1120,6 +1090,47 @@
      "baslik": "Saudi Arabia to host G20 summit in 2030",
      "link": "https://pajhwok.com/2026/12/16/saudi-arabia-to-host-g20-summit-in-2030/",
      "zaman": "2026-12-16T05:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Nvidia’s Huang Admitted to Sex With More Foreign Women, Report Says",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Bloomberg",
+    "Reuters",
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-16T00:45+00:00",
+   "son": "2026-12-16T06:45+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Nvidia’s Huang Admitted to Sex With More Foreign Women, NYT Says",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNF9LUy0zNjlDNE9NaDM3SnBPRVBFZjk1cS0zcUZtT0Vsa3lRZHROZDhjaGhKUTd0eVowTEpoM1EwUTdKRUhvemE3TjlMNzQ1eVJyaFJQWlY3NTVBUENhcFVUc1NTRVB0RVNDd1lReGNFem8xMjQ4dlRBUklMUHdXNlVkRVl1Z2UtMWhEN3REaXRmVV8tS2F3QnJJYVBrR0ZxQWVpZ0wtNFppNXRNWE01cnlsTlg?oc=5",
+     "zaman": "2026-12-16T00:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Nvidia CEO Huang disclosed more sexual encounters with foreign nationals, NYT reports",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
+     "zaman": "2026-12-16T01:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Nvidia’s Huang Admitted to Sex With More Foreign Women, Report Says",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNF9LUy0zNjlDNE9NaDM3SnBPRVBFZjk1cS0zcUZtT0Vsa3lRZHROZDhjaGhKUTd0eVowTEpoM1EwUTdKRUhvemE3TjlMNzQ1eVJyaFJQWlY3NTVBUENhcFVUc1NTRVB0RVNDd1lReGNFem8xMjQ4dlRBUklMUHdXNlVkRVl1Z2UtMWhEN3REaXRmVV8tS2F3QnJJYVBrR0ZxQWVpZ0wtNFppNXRNWE01cnlsTlg?oc=5",
+     "zaman": "2026-12-16T01:01+00:00"
+    },
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Nvidia’s Huang Admitted to Sex With More Foreign Women, Report Says",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcS1BcDhSR2c2UFpsbXRYdlk2OHlSQWhMcGVUQmtfMzFYT0NWbXgtNTZ4cWl5UDVtWi1uUGkxVlYycG9jN1lPR01Sd2JYR3hjeFMzT3BDYjNXMUhyYXhVLW1CYjN0cF9UVFloblRuVE10NTY0WDFXZDRwa0Vtd1lvSkFWZ3UtUUFudGtaRFZxN05FUGxSNnc?oc=5",
+     "zaman": "2026-12-16T06:45+00:00"
     }
    ]
   },
@@ -1776,6 +1787,34 @@
    ]
   },
   {
+   "baslik": "Will the Nvidia scandal help rival chip makers?",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC Business",
+    "BBC World"
+   ],
+   "ilk": "2026-12-16T12:45+00:00",
+   "son": "2026-12-16T13:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "BBC Business",
+     "baslik": "Will the Nvidia scandal help rival chip makers?",
+     "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-16T12:45+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Will the Nvidia scandal help rival chip makers?",
+     "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-16T13:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -1986,35 +2025,6 @@
      "kaynak": "Bloomberg.com",
      "baslik": "Watch Fresh Jensen Huang Revelations Deepen Nvidia Scrutiny As Stock Plunges 50% from High",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa21WSXNpMUFjXzkxcEEyQjlfc181cG9YYXQ2c0h2OW9GbHktUVJtSWotak1UcENyTTVEam84TEliS2c3Y3prREhKTVdZSlBRQ0Nzc1R1TXVGUmN0elVSZTdKQjR3T1RkYi0xMUtwVTljSDJPbUQ1NnA5TTZnWGZVRFU3YzNEOUZMbWMwSGhPNnNpQ29yYlU4eEVNY0U?oc=5",
-     "zaman": "2026-12-16T12:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Live: Macron hosts Zelensky for anti-ballistic missile coalition meeting",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "© Roni Rekomaa/Lehtikuva via AP",
-    "© Yoan Valat, AP"
-   ],
-   "ilk": "2026-12-16T11:15+00:00",
-   "son": "2026-12-16T12:30+00:00",
-   "hikaye": [
-    "rusya-ukrayna",
-    "fransa-siyaset"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "© Roni Rekomaa/Lehtikuva via AP",
-     "baslik": "Live: Macron hosts Zelensky for anti-ballistic missile coalition meeting",
-     "link": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
-     "zaman": "2026-12-16T11:15+00:00"
-    },
-    {
-     "kaynak": "© Yoan Valat, AP",
-     "baslik": "Live: Macron hosts Zelensky for anti-ballistic missile coalition meeting",
-     "link": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
      "zaman": "2026-12-16T12:30+00:00"
     }
    ]
@@ -4001,40 +4011,6 @@
    ]
   },
   {
-   "baslik": "Watch AI Guardrails in Focus as Trump Hosts Xi for Post-G20 Dinner",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-15T17:45+00:00",
-   "son": "2026-12-16T05:45+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Trump Downplays Expectations for Xi Dinner at G20",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeDBCbnZSbnBVSnBjWUkyWlVKX2M2UmpmdkU3MVk1VEVVUjRmLUtqUTAyd01UVVJ6V2FCT3FxY1FCZW1tYjJsMEJwUk1hUk9VS05zYW9fQUVaNmFycFluTDlFUTgzX0lIUGFQRHNPWlpZUF9TMlpwY0I2Y3lKT2pMQVVpMm9FeFdDSWFKazdyR0pwM29VTlRyRWdTaHE1ZUZ2RTc1R3R1Yw?oc=5",
-     "zaman": "2026-12-15T17:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Trump, Xi to Discuss AI Guardrails at G20",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTEk3Y2RfeS1XbVk0Nm0waEFIWWVtODlsT281TDJmdUtaSG5qeVZvWF9ZWGpSSHdjZmNsRk1fTFp5ZHdWVWFXSW9LY0ZQbFYtNXlZSmxPbVh2M2dYT0k3LTZJMEdyT3FzcGFQQk5fcVRTN2RndlIxbEZZWGw0U241c243Wmsya1JNdi15bUVtV0ZsSkVaaWlEZ0s4Zw?oc=5",
-     "zaman": "2026-12-15T20:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Watch AI Guardrails in Focus as Trump Hosts Xi for Post-G20 Dinner",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMHM0c2ZZaHhYXzhWUTFoazQ3cndKbFhqNVBQU1RKOURuV2Z5MVNmbThXcTFqOFFsRnMxQ3cyTXJ2ZEVwcEhTQkU4NzBzb0lzSEJLUlBlSmRleldIWVRZdWJLSl9acTE2M29FZVBnTUFjYzFGcGF1eXVheGMwbGpoVHJjQnlsd3M?oc=5",
-     "zaman": "2026-12-16T05:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Nvidia provided Oracle $15 . 7 billion equipment financing , Semafor reports",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4403,35 +4379,6 @@
      "baslik": "Australia cricket captain Cummins is out of the 2nd test vs New Zealand with a shoulder injury",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLW5xOEFXQW5JcTkwaHN1VW4zSDlDX3lBWnhQR1czdHhHa3RiemE5NW5jbkI1S2NIMllPZ0dZdHZjb3FFcXlYQUtSMmp0TnU3OFFjRFk4bGFxX3J1UjdfMnVCd1NRN09Ndk1Va0hGRzZERlVTcWkzbEpaODEyb0xPNTBHbnNUVHRZcjVCV0wzVC0yOTlQNmtqZThXZGJ3bHhEblNVc3BhbC0?oc=5",
      "zaman": "2026-12-16T03:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Russian firm used AI to lure foreign recruits into war against Ukraine, tech companies say",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Kyiv Independent",
-    "Reuters"
-   ],
-   "ilk": "2026-12-15T17:45+00:00",
-   "son": "2026-12-16T02:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna",
-    "yz-ekonomisi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOU5kejlzdENSdlZWRFlKUVFVS2R2dnRGNG5EVU8tek5leEhONnRHaEZCWUp3V0thOTlmZzBMOElwQkRzbDREZ0tOZnRsVDBleWtiejhXNVhUeHdiUG1fLUI0bkxWMDUyelFVRlBxSDlReUVpQkhQWHNQSEJoMVk2RVZ5NDMwN0R0d0tnQ0hOR2FsVUhjdnp1RW5OU3p0YjdndExQRHJUMlpBWWRYZmJRc1JTYlgtZw?oc=5",
-     "zaman": "2026-12-15T17:45+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Russian firm used AI to lure foreign recruits into war against Ukraine, tech companies say",
-     "link": "https://kyivindependent.com/russian-firm-used-ai-to-lure-foreign-recruits-into-war-against-ukraine-tech-companies-say/",
-     "zaman": "2026-12-16T02:45+00:00"
     }
    ]
   },
@@ -5316,6 +5263,84 @@
    ]
   },
   {
+   "baslik": "'Everything is destroyed': Serbian villagers return to homes devastated by deadly factory blast",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Euronews"
+   ],
+   "ilk": "2026-12-15T22:30+00:00",
+   "son": "2026-12-16T13:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Residents return to wrecked homes after deadly Serbia factory blast",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
+     "zaman": "2026-12-15T22:30+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "'Everything is destroyed': Serbian villagers return to homes devastated by deadly factory blast",
+     "link": "https://www.euronews.com/video/2026/12/16/everything-is-destroyed-serbian-villagers-return-to-homes-devastated-by-deadly-factory-bla",
+     "zaman": "2026-12-16T13:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "BBC World"
+   ],
+   "ilk": "2026-12-16T11:01+00:00",
+   "son": "2026-12-16T13:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "US President Trump to answer questions next month under oath in $10B BBC defamation lawsuit",
+     "link": "https://www.aa.com.tr/en/americas/us-president-trump-to-answer-questions-next-month-under-oath-in-10b-bbc-defamation-lawsuit/4161141",
+     "zaman": "2026-12-16T11:01+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+     "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-16T13:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-16T12:45+00:00",
+   "son": "2026-12-16T13:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market",
+     "link": "https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html",
+     "zaman": "2026-12-16T12:45+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market",
+     "link": "https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html",
+     "zaman": "2026-12-16T13:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "ABD'de tek kan örneğiyle onlarca kanser türünü tarayabilen teste onay verildi",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5453,6 +5478,32 @@
      "kaynak": "Hürriyet",
      "baslik": "Malatya’da 4.7 büyüklüğünde deprem - Son Dakika Haberleri İnternet",
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSkpoV05SLW91NW9SUUVaWnhFVGV2OTg1dXFzX2tXSW11enRPMzh1dkxPOGxCSzQ4bnRKZVV6eVFwZjVrY2tLQl9ycWFnQ1FxajJTb0FsV0ViVE9nanVzb3BEX2ZDQkI2emR0MlhGU09WMUVzMmRibUVPd1lOTkRnZV9zRQ?oc=5",
+     "zaman": "2026-12-16T12:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-16T12:30+00:00",
+   "son": "2026-12-16T12:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+     "link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+     "zaman": "2026-12-16T12:30+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+     "link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
      "zaman": "2026-12-16T12:30+00:00"
     }
    ]
@@ -5847,6 +5898,38 @@
      "kaynak": "NPR",
      "baslik": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pckQ1dlRTWDlOUUhZSGVfVTBsWkNCLU14dGtCVl80YUVxM1JBY2pYaU1Md3ZZX3htNDltVXlHWkxUQ1EtVm4wQW9nZW5vU01kaVZzbEpFUjNTWUJjTGtVUnBpbEpFdTFlbW96OTN3RkU3b1ItU3l3?oc=5",
+     "zaman": "2026-12-16T11:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Guardian Business",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-16T11:01+00:00",
+   "son": "2026-12-16T11:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "New-gas powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+     "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+     "zaman": "2026-12-16T11:01+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+     "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+     "zaman": "2026-12-16T11:01+00:00"
+    },
+    {
+     "kaynak": "Guardian Business",
+     "baslik": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+     "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
      "zaman": "2026-12-16T11:01+00:00"
     }
    ]
@@ -6386,90 +6469,6 @@
      "baslik": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
      "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
      "zaman": "2026-12-16T09:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-16T03:31+00:00",
-   "son": "2026-12-16T08:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTFVIeVQxU2kzbDdZOWhWcVdiRmJmVWdSYTJhR25CSWIxeFduRjFuUzBuSE9aWFVVcXk5OTNHV3ViTFN0djVXYWpDdFJxOFc4MzBfMUpMZkJWbnROczE2d0dUNUkwaGU2QXdJT252NFdQMnFTRHhHaktGbUhmb3FURWcyd1Y1cFFNVHVlTFdtLUlSc0Z5amI2VnRkaHBRSG40eVVrTlFKRFp4Qzg0aTRjenZ3?oc=5",
-     "zaman": "2026-12-16T03:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTFVIeVQxU2kzbDdZOWhWcVdiRmJmVWdSYTJhR25CSWIxeFduRjFuUzBuSE9aWFVVcXk5OTNHV3ViTFN0djVXYWpDdFJxOFc4MzBfMUpMZkJWbnROczE2d0dUNUkwaGU2QXdJT252NFdQMnFTRHhHaktGbUhmb3FURWcyd1Y1cFFNVHVlTFdtLUlSc0Z5amI2VnRkaHBRSG40eVVrTlFKRFp4Qzg0aTRjenZ3?oc=5",
-     "zaman": "2026-12-16T08:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Algeria’s Olympic boxing champion Imane Khelif wins professional debut",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-16T04:01+00:00",
-   "son": "2026-12-16T08:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Algeria’s Olympic champion Imane Khelif wins first professional boxing bout",
-     "link": "https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout?traffic_source=rss",
-     "zaman": "2026-12-16T04:01+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Algeria’s Olympic boxing champ Khelif wins first fight as a pro",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/algerias-olympic-boxing-champ-khelif-wins-first-fight-as-a-pro?traffic_source=rss",
-     "zaman": "2026-12-16T06:45+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Algeria’s Olympic boxing champion Imane Khelif wins professional debut",
-     "link": "https://www.aa.com.tr/en/sports/algeria-s-olympic-boxing-champion-imane-khelif-wins-professional-debut/4160938",
-     "zaman": "2026-12-16T08:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Hedge Funds Bet on Deeper Slide in Aussie From 18-Month Low",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-16T04:52+00:00",
-   "son": "2026-12-16T08:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Hedge Funds Bet on Deeper Slide in Aussie From 16-Month Low: AUD/USD",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUXRGcDF2azFBLUpUVl9mSXZOSDZReGhGdHlscWJTWXo0N0dUdnNfWndNcHZ4UHFDZUk4aHA3c25zalJzWTBXTkg0ZU8taDNGb3ktTHBXVmZrLW92MmZDaFZRTllCN1BhSHVUOGEtOVcxR294aWNRUDh3SnlZc2xjZFktTzZlRTJwQ29sLW5xbENxWl9LVERiSTRHZHpUcGFGNkIzbXJqS0dzWmFaUGlz?oc=5",
-     "zaman": "2026-12-16T04:52+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Hedge Funds Bet on Deeper Slide in Aussie From 18-Month Low",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUXRGcDF2azFBLUpUVl9mSXZOSDZReGhGdHlscWJTWXo0N0dUdnNfWndNcHZ4UHFDZUk4aHA3c25zalJzWTBXTkg0ZU8taDNGb3ktTHBXVmZrLW92MmZDaFZRTllCN1BhSHVUOGEtOVcxR294aWNRUDh3SnlZc2xjZFktTzZlRTJwQ29sLW5xbENxWl9LVERiSTRHZHpUcGFGNkIzbXJqS0dzWmFaUGlz?oc=5",
-     "zaman": "2026-12-16T08:45+00:00"
     }
    ]
   }
