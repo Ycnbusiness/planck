@@ -1,4 +1,5 @@
-// Planck sunucu Reel'i (pilot, 16.12.2026): Claude'un nokta silueti + tasarlanmış ses.
+// Planck sunucu Reel'i (pilot v2, 17.12.2026): 100 noktalı dönen olasılık küresi + işlenmiş ses.
+// Küre konuşurken dalgalanır; sayı söylenince 'çöker' (10x10 ızgara), sonra iki geleceğe ayrılır, sonra yeniden küre olur.
 // Kullanım: node scripts/sunucu.js spec.json çıktı.mp4
 // spec: {audio, env (30 fps genlik dizisi json yolu), kayit:"16.12.2026", cevap:"15.02.2027", soru, p, soru_id, alan,
 //        t:{kayit,cevap,soru,sayi,dunya,donus,son} (saniye), altyazi:[[bas,bit,"metin"],...]}
@@ -29,6 +30,11 @@ const sil=[];{ // baş: 34 nokta (iç içe halkalar), omuz/göğüs: 66 nokta
  const cx=540,hy=820;const rings=[[0,1],[46,7],[92,12],[138,14]];rings.forEach(([r,n])=>{for(let i=0;i<n;i++){const a=i/n*Math.PI*2+r*.01;sil.push([cx+Math.cos(a)*r,hy+Math.sin(a)*r*1.12]);}});
  const rows=[[1065,4,90],[1115,10,330],[1170,12,430],[1228,13,460],[1286,13,470],[1344,14,470]];rows.forEach(([y,n,w])=>{for(let i=0;i<n;i++){const k=n==1?0:i/(n-1)*2-1;const yy=y+Math.abs(k)*k*0+ (Math.abs(k)>.8?18*(Math.abs(k)-.8)/.2:0);sil.push([cx+k*w/2,yy]);}});
  while(sil.length<N)sil.push([cx,hy]);sil.length=N;}
+const FIB=[];for(let i=0;i<N;i++){const y=1-(i+.5)/N*2,r=Math.sqrt(1-y*y),th=i*2.399963;FIB.push([Math.cos(th)*r,y,Math.sin(th)*r]);}
+function sph(i,t,amp){const [a,b,c]=FIB[i];const ry=t*.35,rx=.42+Math.sin(t*.2)*.08;
+ let X=a*Math.cos(ry)+c*Math.sin(ry),Z=-a*Math.sin(ry)+c*Math.cos(ry),Y=b;const Y2=Y*Math.cos(rx)-Z*Math.sin(rx),Z2=Y*Math.sin(rx)+Z*Math.cos(rx);
+ const w=1+.035*Math.sin(t*1.1)+amp*.16*Math.sin(3*Math.atan2(b,a)+t*7+c*4);const R=300*w,f=1/(1-.28*Z2);
+ return [540+X*R*f,1040+Y2*R*f,Z2];}
 const grid=[];for(let i=0;i<N;i++){const r=Math.floor(i/10),q=i%10;grid.push([540-4.5*64+q*64,760+r*64]);}
 // iki dünya: soldaki "olursa" P nokta seyrek sütun, sağdaki "olmazsa" 100-P nokta yoğun küme
 const two=[];{let a=0,b=0;for(let i=0;i<N;i++){if(i<P){const r=Math.floor(a/3),q=a%3;two.push([200+q*70,760+r*70]);a++;}else{const r=Math.floor(b/9),q=b%9;two.push([560+q*50,700+r*50]);b++;}}}
@@ -44,14 +50,18 @@ function draw(t){bg(t);hud(t);const tt=S.t;const fi=Math.min(S.envArr.length-1,M
  // faz ağırlıkları
  const toGrid=E(seg(t,tt.sayi-.2,1.0)), toTwo=E(seg(t,tt.dunya,1.2)), back=E(seg(t,tt.donus,1.4)), out=seg(t,tt.son+.2,.8);
  const unc=L(1,.25,toGrid)*(1-back)+back*1; // siluette belirsizlik titreşimi
- for(let i=0;i<N;i++){let p=sil[i];
-  if(toGrid>0)p=lerp2(p,grid[i],toGrid); if(toTwo>0)p=lerp2(p,two[i],toTwo); if(back>0)p=lerp2(p,sil[i],back);
-  const j=jit[i];const dx=Math.sin(t*1.7*j[2]+j[0])*7*unc+Math.sin(t*9+j[1])*amp*9*unc*(1-toGrid*(1-back));
-  const dy=Math.cos(t*1.3*j[2]+j[1])*7*unc;const lit=i<P;
+ // merkezde soluk ħ
+ {const ho=(1-toGrid*(1-back))*(1-out)*(.18+amp*.45);if(ho>0.01){x.save();x.globalAlpha=ho;x.fillStyle=BLUE;x.shadowColor=BLUE;x.shadowBlur=30;F(150,400);x.textAlign='center';x.fillText('ħ',540,1090);x.restore();}}
+ const pts=[];for(let i=0;i<N;i++){const sp=sph(i,t,amp);pts.push([i,sp]);}
+ pts.sort((a,b)=>a[1][2]-b[1][2]);
+ for(const [i,sp] of pts){let p=[sp[0],sp[1]];const dep=(sp[2]+1)/2;
+  if(toGrid>0)p=lerp2(p,grid[i],toGrid); if(toTwo>0)p=lerp2(p,two[i],toTwo); if(back>0)p=lerp2(p,[sp[0],sp[1]],back);
+  const j=jit[i];const sphW=1-toGrid*(1-back);const dx=Math.sin(t*1.7*j[2]+j[0])*2.5*unc*sphW;
+  const dy=Math.cos(t*1.3*j[2]+j[1])*2.5*unc*sphW;const lit=i<P;
   const on=(toGrid>0.05&&back<.95)?(lit?1:0):1; // ızgarada yalnız P nokta dolu
-  const rad=L(9,15,toGrid*(1-back))*(1-out*.4)+amp*3*(1-toGrid*(1-back));
-  x.save();x.globalAlpha=(1-out)*(on?1:.9);
-  if(on&&!(toGrid>0.05&&back<.95)){x.fillStyle=INK;x.shadowColor=BLUE;x.shadowBlur=10+amp*28;}
+  const rad=L(L(4.5,11,dep)+amp*2.5,15,1-sphW)*(1-out*.4);
+  x.save();x.globalAlpha=(1-out)*(on?1:.9)*L(L(.3,1,dep),1,1-sphW);
+  if(on&&!(toGrid>0.05&&back<.95)){x.fillStyle=INK;x.shadowColor=BLUE;x.shadowBlur=(6+amp*26)*L(.4,1,dep);}
   else if(on){x.fillStyle=BLUE;x.shadowColor=BLUE;x.shadowBlur=16;}
   else{x.strokeStyle=DIM;x.lineWidth=3;x.beginPath();x.arc(p[0]+dx,p[1]+dy,rad-2,0,6.283);x.stroke();x.restore();continue;}
   x.beginPath();x.arc(p[0]+dx,p[1]+dy,rad,0,6.283);x.fill();x.restore();}
