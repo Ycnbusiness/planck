@@ -1,12 +1,8 @@
 {
- "guncelleme": "2026-12-17T01:01+00:00",
+ "guncelleme": "2026-12-17T01:15+00:00",
  "haber_sayisi": 3000,
  "kume_sayisi": 2345,
- "hatali_akislar": {
-  "Google News TR": "HTTP Error 429: Too Many Requests",
-  "Google News Business": "HTTP Error 429: Too Many Requests",
-  "GDELT": "HTTP Error 429: Too Many Requests"
- },
+ "hatali_akislar": {},
  "iki_kaynakli": 254,
  "kumeler": [
   {
@@ -141,26 +137,32 @@
    ]
   },
   {
-   "baslik": "5 dead, including child, after eating anthrax-infected hippo meat in Kenya",
+   "baslik": "5 dead after eating anthrax-infected hippo meat, dozens hospitalized",
    "kaynak_sayisi": 6,
    "kaynaklar": [
     "Anadolu (EN)",
     "BBC World",
-    "CBS News",
+    "DW",
     "Euronews",
     "FOX 8 News",
-    "Reuters"
+    "USA Today"
    ],
-   "ilk": "2026-12-16T13:15+00:00",
-   "son": "2026-12-16T22:15+00:00",
+   "ilk": "2026-12-16T11:11+00:00",
+   "son": "2026-12-17T00:15+00:00",
    "hikaye": [],
    "puan": 13,
    "linkler": [
     {
-     "kaynak": "Reuters",
-     "baslik": "At least five dead in Kenya after hundreds eat hippo meat infected with anthrax",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbFlULTR3elg3U0ozSi03QUhlWV81eFd1a0h2dmF3VktuRHJvSHkwUzhyUFJCRUhKUlJHSDl0QXpQazdjZkwxNnlGMlpXWlB3c041dXktY1ZRVHJmMlB6aDZkOFF5bjZnOFpDcmNPSFUwai1OX0NIRjNxS0NJcGFyVnRzT09FdFBTQ0xmcDNacWxMSWUwb3F4UkhPNGZILTlXWVJfbElyWmRUSGE5WlhfSDdONTZSTElpemFBQ195a0VqQjdYQjdDUnVabWxwRDg?oc=5",
-     "zaman": "2026-12-16T13:15+00:00"
+     "kaynak": "DW",
+     "baslik": "Kenya: Anthrax-infected hippo meat kills five, infects dozens",
+     "link": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-five-infects-dozens/a-80238714?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-16T11:11+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "Kenya: Anthrax-infected hippo meat kills 5, infects dozens",
+     "link": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-16T11:11+00:00"
     },
     {
      "kaynak": "Euronews",
@@ -181,16 +183,16 @@
      "zaman": "2026-12-16T14:01+00:00"
     },
     {
-     "kaynak": "CBS News",
-     "baslik": "5 dead after eating hippo meat contaminated with anthrax in Kenya",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuLThXRmFZNUtETmxnRHMta1pDTWJfYnFaMTZ2ZmJEc1d2QVU0WktpMmRmSEZHZXEtY2l6Sjh1ME1adWVBTEdMMzBPRVI3WUhrUWZoLU00bGptLXo2QnVxaFpvRXZlSHRteFdfMlM4dVZzYnI4UUE?oc=5",
-     "zaman": "2026-12-16T15:45+00:00"
-    },
-    {
      "kaynak": "FOX 8 News",
      "baslik": "5 dead, including child, after eating anthrax-infected hippo meat in Kenya",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2VleWNoZEwwZkNlLVNjWkl2NDB3Z05Gd0o3WFVCZ2gtemJVUWZjdS1odE44dlpDVVV5QWxab1JpNzVidDlNMDN5RGg0ZEZRU1l3RjRTVUpFUktaaUJQSDlvY2NCUmwyM2ZIUHNFZG9OSVVsX1ZSMXkwTFpycUZXY0dHM0Z2QVVOcUJ4VXRVdFdpQzV5NnhsWUk2RdIBoAFBVV95cUxNbndYczhzNUhMc3BESUZxc1U5Z1R4RHVPLWw0M3JqX055VVFjS0UzV2NGVl9xVXd5czN0UzJ1c0FYNldRZkotczlab0UtVm5WdFN0VFhwRS0xYVA2ZGJUb0tiNVI3OEh2TUxpWEN2cHhuSzcwR1NjQjhLNTRfUktVNERIUUFtTWVwUURDd044THp0TWxaSmprSmRYV0tJSFgz?oc=5",
      "zaman": "2026-12-16T22:15+00:00"
+    },
+    {
+     "kaynak": "USA Today",
+     "baslik": "5 dead after eating anthrax-infected hippo meat, dozens hospitalized",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOGUwSGVVbGtrM1VSQzBwVVQ2WlRmTmZ3SDhhWVJBUVN4NWZKLXotMVdpMUhBTTZWeDhGak40T0VfOFZhTnJZdTZWM05yUmVia192MFhEdUZDbENEc2xhWUNTWWdvWGd0WV9ZLUhrTUhPd0lMYlpiamZNX3dBeEp3NzBReER1WU55ZnZobkEwdVhidWxTREh6RGtjRDRxSDVH?oc=5",
+     "zaman": "2026-12-17T00:15+00:00"
     }
    ]
   },
@@ -413,6 +415,48 @@
      "baslik": "Israeli strike on UN site in Syria kills three Nepalese peacekeepers and injures a dozen others",
      "link": "https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth",
      "zaman": "2026-12-16T21:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top",
+    "CNBC World",
+    "Reuters"
+   ],
+   "ilk": "2026-12-16T15:31+00:00",
+   "son": "2026-12-17T01:15+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+     "link": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+     "zaman": "2026-12-16T15:31+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Samsung to increase chips investment in Texas to $133 billion",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeV9GTHVsUEc3WTRuTnpkNjBnbVBkVFdYRjdYNVFLM1J5bnhHYlVHdTJrWjVqS203eFg3TTFqWUNOYXBpX1VaVHpJZ2E3ZGVpX2p0QlY1UFo2UWNBblNBMDQtaFlEbWZ3bE1pbm8yazdWTlF1cFJuSGUwbzJvS0huZm1VcFBJSmtMbnplZExsblBoNmNkZjc1TGZueGM?oc=5",
+     "zaman": "2026-12-16T16:45+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+     "link": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+     "zaman": "2026-12-16T17:01+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13ZVhFM1E3SlVobWJ4eDdMXy1yWjljdG1TemgwY3g4aEZjMnB6TmVXajZmTzRoTVJ3WmpJX0pZU1VGbmJpaDRqcVlTZHJSeld4UFRIZF8xb295QUZZczZheld5VHFRV0tuLWlNcGQyNWVOLXJSdVNrQtIBfkFVX3lxTE11cURvdFhYX0lCampUNnd0RG9Fa3BRS0E3MG5JdTZLX2JTRUtTN044MnJLOWUtLVg5aEhSbkJHcGMxUDI3RjVVUXpiY3VTSHh6RVhkaFQzNlIzSEdWSXZucHB0MmZQbXBBdl9sMnp4UEJEQVh0RGRHRmRua21FZw?oc=5",
+     "zaman": "2026-12-17T01:15+00:00"
     }
    ]
   },
@@ -1235,6 +1279,47 @@
    ]
   },
   {
+   "baslik": "'Thank God we're home' — Ukraine returns 502 POWs on 2nd day of largest prisoner exchange of Russia's war",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "BBC World",
+    "Kyiv Independent",
+    "Reuters"
+   ],
+   "ilk": "2026-12-16T10:45+00:00",
+   "son": "2026-12-16T17:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "Russia and Ukraine begin largest prisoner exchange of the war",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-16T10:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Ukraine and Russia begin second day of biggest prisoner swap",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
+     "zaman": "2026-12-16T12:15+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "Ukraine brings home 502 POWs on 2nd day of largest prisoner exchange of Russia's war",
+     "link": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/",
+     "zaman": "2026-12-16T13:45+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "'Thank God we're home' — Ukraine returns 502 POWs on 2nd day of largest prisoner exchange of Russia's war",
+     "link": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/",
+     "zaman": "2026-12-16T17:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1267,41 +1352,6 @@
      "baslik": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5",
      "zaman": "2026-12-16T17:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World",
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T15:31+00:00",
-   "son": "2026-12-16T17:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
-     "link": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
-     "zaman": "2026-12-16T15:31+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Samsung to increase chips investment in Texas to $133 billion",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeV9GTHVsUEc3WTRuTnpkNjBnbVBkVFdYRjdYNVFLM1J5bnhHYlVHdTJrWjVqS203eFg3TTFqWUNOYXBpX1VaVHpJZ2E3ZGVpX2p0QlY1UFo2UWNBblNBMDQtaFlEbWZ3bE1pbm8yazdWTlF1cFJuSGUwbzJvS0huZm1VcFBJSmtMbnplZExsblBoNmNkZjc1TGZueGM?oc=5",
-     "zaman": "2026-12-16T16:45+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
-     "link": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
-     "zaman": "2026-12-16T17:01+00:00"
     }
    ]
   },
@@ -1560,6 +1610,39 @@
    ]
   },
   {
+   "baslik": "Watch India, EU Sign Landmark Trade Agreement",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Bloomberg",
+    "Euronews",
+    "Euronews.com"
+   ],
+   "ilk": "2026-12-16T15:45+00:00",
+   "son": "2026-12-17T01:15+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "EU and India sign landmark trade deal, creating a market of 2 billion people",
+     "link": "https://www.euronews.com/2026/12/16/eu-and-india-sign-landmark-trade-deal-creating-a-market-of-2-billion-people",
+     "zaman": "2026-12-16T15:45+00:00"
+    },
+    {
+     "kaynak": "Euronews.com",
+     "baslik": "EU and India sign landmark trade deal, creating a market of 2 billion people",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb3lIRWVNM2lSX1dUMVg3VnlHclJraEMwZi1EdmhwclVpdmRYTTItWFljbnV5RkVFNElYVFkyNnZLNEc0bGVOY045U2g1c0JseXA4Z3F1U2FoODZETDZhUC1iSjY4ZUdKa2lMQk45Q2J3SzNWUmpZcFdGY3hjMnhnUkpxUkNDWmE1bEowV1o2dEhpZ1drTWhhTGNEdWJOSW1YRDE5VHctSnFqY3lYcGFZbA?oc=5",
+     "zaman": "2026-12-16T22:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch India, EU Sign Landmark Trade Agreement",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcTk3TjQ5OExDcXN5eVJhY0ZqUjFSYXRjbjdXOVhZZGszak5iUVdZT3VPSVlfLXVGMEJSN3BJVDljYzZuYzFZRmpzNkdTM1BBMUlFRDNpY3hMQU00dXc0X3Y0Zlh1eGo2VHFqWmU3TnZKNERld2xfemx4cTFkMGxvdElGRDkzSXRySGVIbTVHRWRPLW1tLUxPcg?oc=5",
+     "zaman": "2026-12-17T01:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Outrage after Israeli strike on UN facility in Syria kills four",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1655,45 +1738,6 @@
      "baslik": "Guggenheim & Mark Walter’s insurers no longer under DOJ probe, Dodgers owner now negotiating to avoid indictments",
      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNUVKdEtONDJOUFNrLWRFdWhsRVlzZ1VlMU5LLTNzdUR0eEMyZ2F0LXA2Ny15UjdOUzBSa3M4Q00tY1o2SXl5LXlxd2YxVXhIMU03OTNkcjFicVZsS1hycGdudXRtbFNtUnVNWmJvNzE2dndpbG5mU3h5RlJUOUp5NWhpdUpXMDVaSlFtdHpjLURjd3dDMmNjYUJoTkRhX0xyQUp5WTVtRUJDTlloYkNoSHpyMVB6MkstS0FvSmdabTF4bFhZVVBlcWs2TGFEOXlySlNjSnJ5QWVBbVNFZWs0bg?oc=5",
      "zaman": "2026-12-16T23:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "DW",
-    "Euronews"
-   ],
-   "ilk": "2026-12-16T09:31+00:00",
-   "son": "2026-12-16T22:55+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Anthrax-infected hippo meat kills five people and sends 23 to hospital in Kenya",
-     "link": "https://www.euronews.com/2026/12/16/anthrax-infected-hippo-meat-kills-five-people-and-sends-23-to-hospital-in-kenya",
-     "zaman": "2026-12-16T09:31+00:00"
-    },
-    {
-     "kaynak": "DW",
-     "baslik": "Kenya: Anthrax-infected hippo meat kills five, infects dozens",
-     "link": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-five-infects-dozens/a-80238714?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-16T11:11+00:00"
-    },
-    {
-     "kaynak": "DW",
-     "baslik": "Kenya: Anthrax-infected hippo meat kills 5, infects dozens",
-     "link": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-16T11:11+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRVpPZWxzV0JVTEFmdE5TczJjMVk1MWdfS1lraU4tcW9XV3RCdFdVQ2FkcWlibWRDTy1xUm14dkt3Q1AzbHpkaW5ISGstUGtJeFFOM1B2WXdNOXgtT0dKMzI5VU5OM0F5X0UtSGJJVzZKTzNwSVh3Z1pDMngwb1RmaXdXZ3NrdG9Pbjk4Mjh2WmpPdWFfcTd6dTZDTjk1YlR6RVVvRGh2WE0?oc=5",
-     "zaman": "2026-12-16T22:55+00:00"
     }
    ]
   },
@@ -2097,41 +2141,36 @@
    ]
   },
   {
-   "baslik": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
-   "kaynak_sayisi": 3,
+   "baslik": "The Crisis in AI: Trending News, Latest Updates, Analysis",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)",
-    "Middle East Eye"
+    "Bloomberg",
+    "Bloomberg.com"
    ],
-   "ilk": "2026-12-16T10:15+00:00",
-   "son": "2026-12-16T19:01+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "ilk": "2026-12-16T19:15+00:00",
+   "son": "2026-12-17T01:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Conjoined Palestinian twins die in Gaza after Israeli restrictions prevent medical evacuation",
-     "link": "https://www.aa.com.tr/en/middle-east/conjoined-palestinian-twins-die-in-gaza-after-israeli-restrictions-prevent-medical-evacuation/4161084",
-     "zaman": "2026-12-16T10:15+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "War in Ukraine: Trending News, Latest Updates, Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wMmdmWUgtRFZ4SjNRLXNHQ2tWTkxKcV93M1AwU1JGc0c1TzZyYl9xeXdFRTAyM2lRTlU2ZHVWeU9Rb3M3UDVnTWZBX1VHT1IyRHJZMkhuWDJpeGs?oc=5",
+     "zaman": "2026-12-16T19:15+00:00"
     },
     {
-     "kaynak": "Middle East Eye",
-     "baslik": "Conjoined twins die in Gaza as Israeli siege blocks medical evacuation",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYzJtcEt0YlV0WnFKTm1FZzAtTVYzTXIweUd6Uzg5RVRKbEd2ZjZ3cEhEMzBqajB5XzR5U2dTT1lHX3ZGY1prSnYxRUJpWWR5Snc4TEpBR1JYUHIzaFBuVXM1SmJtR0tQT28tMU9FanAxTzRjcUMyZ3BLMWlRZGRuNEN5OGhtZkN0TFRFMmthYURyX2IwaVQtbncyenRTVE5F?oc=5",
-     "zaman": "2026-12-16T12:15+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "The Crisis in AI: Trending News, Latest Updates, Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05elNZWi0zaXlObHRpZ2M1UGhManFaSE1WdU94MHZNenZPZ2QxUkZBNGRYYzhZSTJBdWVUa0w1bTk1amhIXzlhelV1enF4c1VRYkN1ZmN4MA?oc=5",
+     "zaman": "2026-12-16T20:15+00:00"
     },
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
-     "link": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
-     "zaman": "2026-12-16T18:15+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
-     "zaman": "2026-12-16T19:01+00:00"
+     "kaynak": "Bloomberg",
+     "baslik": "The Crisis in AI: Trending News, Latest Updates, Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05elNZWi0zaXlObHRpZ2M1UGhManFaSE1WdU94MHZNenZPZ2QxUkZBNGRYYzhZSTJBdWVUa0w1bTk1amhIXzlhelV1enF4c1VRYkN1ZmN4MA?oc=5",
+     "zaman": "2026-12-17T01:15+00:00"
     }
    ]
   },
@@ -3674,6 +3713,45 @@
    ]
   },
   {
+   "baslik": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Anadolu (EN)",
+    "Middle East Eye"
+   ],
+   "ilk": "2026-12-16T10:15+00:00",
+   "son": "2026-12-16T19:01+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Conjoined Palestinian twins die in Gaza after Israeli restrictions prevent medical evacuation",
+     "link": "https://www.aa.com.tr/en/middle-east/conjoined-palestinian-twins-die-in-gaza-after-israeli-restrictions-prevent-medical-evacuation/4161084",
+     "zaman": "2026-12-16T10:15+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Conjoined twins die in Gaza as Israeli siege blocks medical evacuation",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYzJtcEt0YlV0WnFKTm1FZzAtTVYzTXIweUd6Uzg5RVRKbEd2ZjZ3cEhEMzBqajB5XzR5U2dTT1lHX3ZGY1prSnYxRUJpWWR5Snc4TEpBR1JYUHIzaFBuVXM1SmJtR0tQT28tMU9FanAxTzRjcUMyZ3BLMWlRZGRuNEN5OGhtZkN0TFRFMmthYURyX2IwaVQtbncyenRTVE5F?oc=5",
+     "zaman": "2026-12-16T12:15+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
+     "link": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
+     "zaman": "2026-12-16T18:15+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
+     "zaman": "2026-12-16T19:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "United Airlines taps former American exec Raja to run lucrative loyalty program",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3773,78 +3851,6 @@
    ]
   },
   {
-   "baslik": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-16T09:31+00:00",
-   "son": "2026-12-16T16:45+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
-     "link": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
-     "zaman": "2026-12-16T09:31+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
-     "link": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
-     "zaman": "2026-12-16T11:45+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaW5rUGt0WkcyWmVFTDExX0gyR0xLbGhGR1VPSnA4ZFE0QlI1eGxIaVhxY2JZa291SXV3NUpLVUlqMHA1cFlLVDEwSWVRTnRGR2RhRzRKOG55RDRFN2U4R1YwMXpEQ25URlhtQ2NJN0JUdkl1OHZ1LWdSU0dkZDhDZkNHc2hjN2UtMVp3QjJ1MNIBlAFBVV95cUxPMUtFNFpVNlc5dUYxMTBxTXp1aWdGZlNjd3REWm9Zb2ZrOHk5bjhHcFplcGZROEVzR1pXS3FuV01TQmU4dUdyTWczZ2FJN0xRMk1fVlFudFVMd0lxMlBvS0VGWlFGR21EcWJsOUlNajJ6ODNXV0RaZXZqRmZ1YjNTN1NLbXZlQ1dmeUVESnIzU09fTm1o?oc=5",
-     "zaman": "2026-12-16T16:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Rescuers in India race to reach dozens of workers trapped underground after coal mine explosion",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "NPR",
-    "NPR World"
-   ],
-   "ilk": "2026-12-16T09:31+00:00",
-   "son": "2026-12-16T15:50+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "NPR World",
-     "baslik": "Rescuers in India race to reach dozens trapped underground after mine blast",
-     "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
-     "zaman": "2026-12-16T09:31+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "India coal mine blast death toll climbs to 18 as dozens remain trapped underground",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQnZwWnJNUzZtRUZPZnpIZEZsZVZlSGl3dXRUa1FvWU1iQVNfbmtSWmd5ZFM3am5kVkFlUE9rbDREOFQ1U0R1NExXUUUzcVNZSWRUNU9uZGpWNGRYVjhMT05UbHlycFVsV2xUN3M3S2lGaEpkZzEweHhoME5lZDVUc1ZLOFFTVjExTTFlQjJ4MmI5WC1vSC1uUXl5eXpGNVc1d2xnS2d3?oc=5",
-     "zaman": "2026-12-16T10:45+00:00"
-    },
-    {
-     "kaynak": "NPR",
-     "baslik": "Rescuers in India race to reach dozens trapped underground after mine blast",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMFNNVlRJeS0td2lCd1UtLTZoSUQ1b3l1dTQzVEsyWmZOcXV5WVdWR1QtLUpicUFtR2pQOXlkaVZOMGh6bUVfZEppYXJadEpTVFJzN3F2bWl1OTlUcWhTeWtKZjZVNkFOeUZXa2VqRFNHSnRzMVZ6WFZpTlE2THpSdnZ0b3RZRE5qWk5JUEdjZGdicV95Qk9nSmRGRE5DZDdkUjNLZHlUQjJOVkE1RjZaNzFGN3MyU01Zbnc?oc=5",
-     "zaman": "2026-12-16T13:45+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Rescuers in India race to reach dozens of workers trapped underground after coal mine explosion",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWk1sZmpuLWdMV1BYZk5mTEhWX0Fla2Y1Rk5ySTF1TGdfaEtXQ2h0MmVqZmNoLURZcm9mQzllWmFEX1B5c3MxRnVpazUzU2VHSXc0QWktbERJVURTdDVIZ25KdGk5VHVaMFVPaXVUbnpnVnVHbFQ3QnRwSFFkWkx2dDh3S3U5bS1lbGQzT28yMDRyZTlzb1VyVDg2ZFA4NUJhTElZMWZn?oc=5",
-     "zaman": "2026-12-16T15:50+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Rojin Kabaiş iddianamesi: Dokuz yurt çalışanına suçlama",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3940,45 +3946,6 @@
      "baslik": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
      "link": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
      "zaman": "2026-12-16T15:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Death toll in India coal mine blast rises to 18 as hopes of survivors fade",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "France 24",
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T11:30+00:00",
-   "son": "2026-12-16T14:31+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "India coal mine blast toll rises to 18, hopes of survivors fade",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
-     "zaman": "2026-12-16T11:30+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Families weep as India coal mine blast death toll rises",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwTzJmRjdkMmRWQzZEWEU0aEhVM2xCZVhBYmxWOENBbWc0NUlUdWdIZGxxcE56LU1uUXBFQVFTNUpiVHM0RDBqdFRPcnpzekNiUWJDam9zRlJGdEVaV3B6SlZRbXd4eDg?oc=5",
-     "zaman": "2026-12-16T11:45+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Up to 55 miners feared still trapped after India coal mine blast as death toll rises to 18",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQnZwWnJNUzZtRUZPZnpIZEZsZVZlSGl3dXRUa1FvWU1iQVNfbmtSWmd5ZFM3am5kVkFlUE9rbDREOFQ1U0R1NExXUUUzcVNZSWRUNU9uZGpWNGRYVjhMT05UbHlycFVsV2xUN3M3S2lGaEpkZzEweHhoME5lZDVUc1ZLOFFTVjExTTFlQjJ4MmI5WC1vSC1uUXl5eXpGNVc1d2xnS2d3?oc=5",
-     "zaman": "2026-12-16T11:45+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "Death toll in India coal mine blast rises to 18 as hopes of survivors fade",
-     "link": "https://www.france24.com/en/video/20261216-death-toll-in-india-coal-mine-blast-rises-to-18-as-hopes-of-survivors-fade",
-     "zaman": "2026-12-16T14:31+00:00"
     }
    ]
   },
@@ -4216,40 +4183,6 @@
      "baslik": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
      "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
      "zaman": "2026-12-16T17:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "'Thank God we're home' — Ukraine returns 502 POWs on 2nd day of largest prisoner exchange of Russia's war",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC World",
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-16T10:45+00:00",
-   "son": "2026-12-16T17:31+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "Russia and Ukraine begin largest prisoner exchange of the war",
-     "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-16T10:45+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Ukraine brings home 502 POWs on 2nd day of largest prisoner exchange of Russia's war",
-     "link": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/",
-     "zaman": "2026-12-16T13:45+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "'Thank God we're home' — Ukraine returns 502 POWs on 2nd day of largest prisoner exchange of Russia's war",
-     "link": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/",
-     "zaman": "2026-12-16T17:31+00:00"
     }
    ]
   },
@@ -4737,30 +4670,66 @@
    ]
   },
   {
-   "baslik": "Ukraine and Russia begin second day of biggest prisoner swap",
+   "baslik": "Philippine Senate set to vote in impeachment trial of Sarah Duterte",
    "kaynak_sayisi": 2,
    "kaynaklar": [
     "Al Jazeera",
     "Reuters"
    ],
-   "ilk": "2026-12-16T09:31+00:00",
-   "son": "2026-12-16T12:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
+   "ilk": "2026-12-16T12:01+00:00",
+   "son": "2026-12-17T01:15+00:00",
+   "hikaye": [],
+   "puan": 5,
    "linkler": [
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
-     "link": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
-     "zaman": "2026-12-16T09:31+00:00"
+     "kaynak": "Reuters",
+     "baslik": "Philippine VP Duterte impeachment trial heads to Senate vote",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU1d0Z0hGclpNTTdIWWVTRGtDRm5OeTlreWwxd2lUZnh3X1c3MHNvaDN5YUZaZGxkbWE3RlhSaG9Md25xT2ZuR2lRTG5SOU9TbzFQUHc0NnN6dEVSTnZQb2V3S3JtTFNuTEl1TG9Qd0hIeS1fQlpBSnR2YTVfNjJwS1k4QWhpQldNWjZuVl9tOXF0UU9lVXRSOXdPeUJMa21YeFZEeERQNHM4UVdTMVI5ZzUtcHZ3cTJ5OUlmVG5mMjA3Ykx5aTl0cjdzaG8?oc=5",
+     "zaman": "2026-12-16T12:01+00:00"
     },
     {
-     "kaynak": "Reuters",
-     "baslik": "Ukraine and Russia begin second day of biggest prisoner swap",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
-     "zaman": "2026-12-16T12:15+00:00"
+     "kaynak": "Al Jazeera",
+     "baslik": "Philippine Senate set to vote in impeachment trial of VP Sara Duterte",
+     "link": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
+     "zaman": "2026-12-17T00:45+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Philippine Senate set to vote in impeachment trial of Sarah Duterte",
+     "link": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
+     "zaman": "2026-12-17T01:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Suriye'nin güneyindeki İsrail saldırısında dört BM barış gücü askeri öldürüldü",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC",
+    "BBC Türkçe"
+   ],
+   "ilk": "2026-12-16T19:45+00:00",
+   "son": "2026-12-17T01:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "BBC Türkçe",
+     "baslik": "Suriye'nin güneyindeki İsrail saldırısında üç BM barış gücü askeri öldürüldü",
+     "link": "https://www.bbc.com/turkce/articles/ck62py2en2plo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-16T19:45+00:00"
+    },
+    {
+     "kaynak": "BBC Türkçe",
+     "baslik": "Suriye'nin güneyindeki İsrail saldırısında dört BM barış gücü askeri öldürüldü",
+     "link": "https://www.bbc.com/turkce/articles/ck62py2en2plo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-16T21:15+00:00"
+    },
+    {
+     "kaynak": "BBC",
+     "baslik": "Suriye'nin güneyindeki İsrail saldırısında dört BM barış gücü askeri öldürüldü",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qQVBqcFBVc202WFVYWHhJRkp1TklpMy1ha3NQaXhMamdVVi10a0V3MEp2ZlhQeHJPVTBDNUhXdDMxNWlQaVZoQWtUTnJ1X1d4U0t2cUVhOENrcDdEX2fSAWNBVV95cUxQcm1LeUZwMHlkUlladXJrWUl5clpybUFrbWp6dFU5czdSMTQ3bm10Ri1ZTkZzcjFRUkJ1VUxEM1Iwd184MTd0Tktwc3BwRkJTRmMxWXJKenpCWDhuNFVOMHpaN3c?oc=5",
+     "zaman": "2026-12-17T01:15+00:00"
     }
    ]
   },
@@ -4813,32 +4782,6 @@
      "baslik": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
      "link": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
      "zaman": "2026-12-17T01:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Philippine Senate set to vote in impeachment trial of VP Sara Duterte",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T12:01+00:00",
-   "son": "2026-12-17T00:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Philippine VP Duterte impeachment trial heads to Senate vote",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU1d0Z0hGclpNTTdIWWVTRGtDRm5OeTlreWwxd2lUZnh3X1c3MHNvaDN5YUZaZGxkbWE3RlhSaG9Md25xT2ZuR2lRTG5SOU9TbzFQUHc0NnN6dEVSTnZQb2V3S3JtTFNuTEl1TG9Qd0hIeS1fQlpBSnR2YTVfNjJwS1k4QWhpQldNWjZuVl9tOXF0UU9lVXRSOXdPeUJMa21YeFZEeERQNHM4UVdTMVI5ZzUtcHZ3cTJ5OUlmVG5mMjA3Ykx5aTl0cjdzaG8?oc=5",
-     "zaman": "2026-12-16T12:01+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Philippine Senate set to vote in impeachment trial of VP Sara Duterte",
-     "link": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
-     "zaman": "2026-12-17T00:45+00:00"
     }
    ]
   },
@@ -5323,32 +5266,6 @@
      "baslik": "Banksy confirms new mural on Newport vape shop is his work",
      "link": "https://www.theguardian.com/artanddesign/2026/dec/16/banksy-confirms-new-mural-on-wall-of-newport-vape-shop-is-his-work",
      "zaman": "2026-12-16T22:49+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "EU and India sign landmark trade deal, creating a market of 2 billion people",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Euronews",
-    "Euronews.com"
-   ],
-   "ilk": "2026-12-16T15:45+00:00",
-   "son": "2026-12-16T22:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "EU and India sign landmark trade deal, creating a market of 2 billion people",
-     "link": "https://www.euronews.com/2026/12/16/eu-and-india-sign-landmark-trade-deal-creating-a-market-of-2-billion-people",
-     "zaman": "2026-12-16T15:45+00:00"
-    },
-    {
-     "kaynak": "Euronews.com",
-     "baslik": "EU and India sign landmark trade deal, creating a market of 2 billion people",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb3lIRWVNM2lSX1dUMVg3VnlHclJraEMwZi1EdmhwclVpdmRYTTItWFljbnV5RkVFNElYVFkyNnZLNEc0bGVOY045U2g1c0JseXA4Z3F1U2FoODZETDZhUC1iSjY4ZUdKa2lMQk45Q2J3SzNWUmpZcFdGY3hjMnhnUkpxUkNDWmE1bEowV1o2dEhpZ1drTWhhTGNEdWJOSW1YRDE5VHctSnFqY3lYcGFZbA?oc=5",
-     "zaman": "2026-12-16T22:45+00:00"
     }
    ]
   },
@@ -6481,6 +6398,84 @@
      "baslik": "Watch AI-Fueled Deals Drive Wall St. to Brink of $5T Year",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHFzZjBhTVktdTRVaEVXTXdLNHN5N2ZxSmpjMmE4RjhEQ0k5alA5eXBCOXg5Wk5vbk0tYUJydjBPS0s4emd3UVplbVJHdnVNclkyek5aN012allyVGZnblVaWVNUX2VZak1xN3RScmNkNmRqS2dkckwwTHZObEpodTJCZWRxZ3hWaEVaTkxaMlJaZ2xiLWJzbzlIY3BPU0I1UzZBVGZMMA?oc=5",
      "zaman": "2026-12-16T21:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "US Sentinel Nuclear Missile Program Delayed By Five Years",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T20:45+00:00",
+   "son": "2026-12-16T21:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "US Sentinel Nuclear Missile Program Delayed By Five Years",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZi1kcGNNUS1QUV9KSXRFZlo0MWpWUno2T0lkQ2MyOFc5WksxX2ZKb1JJNUo4ZXVxaVJBWk5QM3p0bkEyd0lQMUI2RnZ5c0JPWnVGSHNpdURBbXd0UVc1cUJaSFkxRWI2N2tKMmV4ZEtSdWRjQ1kxSFFLa0NtTVVHajgzSjl2RXczV1RiZUJPU0V6bTRqVUFLczlqZnUtaXowc0ItR2h4aVhpblZn?oc=5",
+     "zaman": "2026-12-16T20:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "US Sentinel Nuclear Missile Program Delayed By Five Years",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZi1kcGNNUS1QUV9KSXRFZlo0MWpWUno2T0lkQ2MyOFc5WksxX2ZKb1JJNUo4ZXVxaVJBWk5QM3p0bkEyd0lQMUI2RnZ5c0JPWnVGSHNpdURBbXd0UVc1cUJaSFkxRWI2N2tKMmV4ZEtSdWRjQ1kxSFFLa0NtTVVHajgzSjl2RXczV1RiZUJPU0V6bTRqVUFLczlqZnUtaXowc0ItR2h4aVhpblZn?oc=5",
+     "zaman": "2026-12-16T21:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Disney Extends Jimmy Kimmel’s Late-Night Contract by One Year",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "CNBC Top"
+   ],
+   "ilk": "2026-12-16T21:01+00:00",
+   "son": "2026-12-16T21:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
+     "link": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
+     "zaman": "2026-12-16T21:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Disney Extends Jimmy Kimmel’s Late-Night Contract by One Year",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV19aR2dpYlhpek9aQkVabGJneDUzUDZWb0ZjdW9samRfRW0waEw3alZVb1RMRF9SdVVvUC11NFNfSEhFUHJ1U3JMVGVBVjBYaHNHcEdWOXBhVU9tcHdpWnpnSmZHcVc4TEN0bEVwa1Zma1ZiNERHNjF3a1F6RXN6UFh1a0ZXdC1ySV9KdVdwWng0dlNCNURRZkFBOFY4NUp1Zkp1Y2xCYWNuUUpINHY5bThn?oc=5",
+     "zaman": "2026-12-16T21:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Fire breaks out at LyondellBasell Channelview, Texas facility North Plant",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Reuters"
+   ],
+   "ilk": "2026-12-16T20:01+00:00",
+   "son": "2026-12-16T20:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Fire breaks out at LyondellBasell chemical plant in Texas, prompting shelter-in-place order",
+     "link": "https://www.aa.com.tr/en/americas/fire-breaks-out-at-lyondellbasell-chemical-plant-in-texas-prompting-shelter-in-place-order/4161949",
+     "zaman": "2026-12-16T20:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Fire breaks out at LyondellBasell Channelview, Texas facility North Plant",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ0dCWi02VVc0N1VQV1Zwb2dlU093WUVmVnVFOTRKZlpuRGdwZzA4YWZXYS1EOFJpaV84cElXTjdVbnpnaF9wODF3bWtXcVpObDBYTmF4YXRiWlBVR1ZSWVhac25UUEI4SVNDVC15ZXZqa3RGMzI0Sm5qOHRZSDdCLUpjem1jZEgwX3NqSXZEREdJVnp1ejFSZ0Y0ZVpfLWgxVjZ1X19rTDZrTi1NS3NnSUM5bjFHbDd2ODN4Q01n?oc=5",
+     "zaman": "2026-12-16T20:31+00:00"
     }
    ]
   }
