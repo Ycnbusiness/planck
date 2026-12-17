@@ -57,9 +57,9 @@ function draw(t){const tt=S.t;const fi=Math.min(S.envArr.length-1,Math.floor(t*3
  const LD=S.LEAD,lk=E(seg(t,LD-.25,.25));bg(t);hud(t,lk);
  // açılış: tarih geri sayar (cevap günü → bugün), sinyal kilitlenir
  if(t<LD+.6){const k=E(seg(t,.1,LD-.35));const ms=S.k0+Math.round(S.gun*(1-k))*864e5;const o=1-seg(t,LD+.1,.4);
-  const jx=(1-lk)*(rnd()-.5)*14;T('SİNYAL · GELECEKTEN',540,560,26,BLUE,o,500,true,6,'center');
-  x.save();x.globalAlpha=o*.6;F(118,500,true);x.textAlign='center';x.fillStyle=RED+'1)';x.fillText(fmt(ms),540-6+jx,700);x.fillStyle=CYN+'1)';x.fillText(fmt(ms),540+6+jx,700);x.restore();
-  T(fmt(ms),540+jx,700,118,INK,o,500,true,0,'center');T(k<1?'GERİ SAYIM: −'+Math.round(S.gun*(1-k))+' GÜN':'KİLİTLENDİ',540,770,24,MUT,o,500,true,4,'center');
+  const jx=(1-lk)*(rnd()-.5)*14;T('SİNYAL · GELECEKTEN',540,560+(S.baslik?120:0),26,BLUE,o,500,true,6,'center');
+  x.save();x.globalAlpha=o*.6;F(118,500,true);x.textAlign='center';x.fillStyle=RED+'1)';x.fillText(fmt(ms),540-6+jx,700+(S.baslik?120:0));x.fillStyle=CYN+'1)';x.fillText(fmt(ms),540+6+jx,700+(S.baslik?120:0));x.restore();
+  T(fmt(ms),540+jx,700+(S.baslik?120:0),118,INK,o,500,true,0,'center');T(k<1?'GERİ SAYIM: −'+Math.round(S.gun*(1-k))+' GÜN':'KİLİTLENDİ',540,770+(S.baslik?120:0),24,MUT,o,500,true,4,'center');
   const fl=seg(t,LD-.3,.08)*(1-seg(t,LD-.2,.3));if(fl>0){x.globalAlpha=fl*.35;x.fillStyle=INK;x.fillRect(0,0,W,H);x.globalAlpha=1;}}
  const toGrid=E(seg(t,tt.sayi-.2,1.0)), toTwo=E(seg(t,tt.dunya,1.2)), back=E(seg(t,tt.donus,1.4)), out=seg(t,tt.son+.2,.8);
  const tw=1-toGrid*(1-back);const spin=SPIN[Math.min(SPIN.length-1,fi)];
@@ -80,10 +80,12 @@ function draw(t){const tt=S.t;const fi=Math.min(S.envArr.length-1,Math.floor(t*3
   dot(p[0],p[1],r,inGrid?BLUE:INK,a*L(L(.35,1,dep),1,1-tw),inGrid?16:(8+amp*24)*dep,inGrid?0:split*dep);}
  x.restore();
  // metinler
- const a0=seg(t,tt.kayit,.6)*(1-seg(t,(tt.tanis||tt.soru)-.4,.4));T('KAYIT',96,380,28,MUT,a0,500,true,4);T(S.kayit_uzun,96,450,58,INK,a0,700);
+ const BY=S.baslik?190:0;
+ if(S.baslik){const ab=(1-seg(t,tt.soru-.4,.4));x.save();x.globalAlpha=ab*.5;F(72,700);x.fillStyle=RED+'1)';x.fillText(S.baslik,96-3*(1-lk),330);x.fillStyle=CYN+'1)';x.fillText(S.baslik,96+3*(1-lk),330);x.restore();T(S.baslik,96,330,72,INK,ab,700);T(S.ust||'',96,250,26,BLUE,ab,500,true,4);}
+ const a0=seg(t,tt.kayit,.6)*(1-seg(t,(tt.tanis||tt.soru)-.4,.4));T('KAYIT',96,380+BY,28,MUT,a0,500,true,4);T(S.kayit_uzun,96,450+BY,58,INK,a0,700);
  if(tt.tanis){const ai=seg(t,tt.tanis,.6)*(1-seg(t,tt.cevap-.4,.4));if(ai>0){T('SUNUCU',96,380,28,BLUE,ai,500,true,4);T('Claude',96,470,96,INK,ai,700);T("Planck'in sunucusu · yapay zekâ · Anthropic",96,535,30,SUB,ai,400);
   const ak=seg(t,tt.ilke||1e9,.5)*(1-seg(t,tt.cevap-.4,.4));if(ak>0){T('HER SAYI · BİR SON TARİH · BİR HESAP',96,610,24,MUT,ak,500,true,3);}}}
- const a1=seg(t,tt.cevap,.6)*(1-seg(t,tt.soru-.4,.4));T('CEVAP GÜNÜ · BEN ORADAYIM',96,540,28,BLUE,a1,500,true,4);T(S.cevap_uzun,96,610,58,INK,a1,700);
+ const a1=seg(t,tt.cevap,.6)*(1-seg(t,tt.soru-.4,.4));T('CEVAP GÜNÜ · BEN ORADAYIM',96+(BY?470:0),380+BY*(BY?1:0)+(BY?0:160),28,BLUE,a1,500,true,4);T(S.cevap_uzun,96+(BY?470:0),450+BY*(BY?1:0)+(BY?0:160),58,INK,a1,700);
  const aq=seg(t,tt.soru,.5)*(1-seg(t,tt.dunya-.2,.4));if(aq>0){T('SORU',96,360,28,BLUE,aq,500,true,4);wrap(S.soru,96,440,54,880,64,INK,aq,700);}
  const an=seg(t,tt.sayi+.6,.5)*(1-seg(t,tt.dunya-.2,.4));if(an>0){T('%'+P,96,1525,170,BLUE,an,500,true,-6);T("100'DE "+P+' · SON TARİH '+S.cevap,420,1500,28,MUT,an,500,true,2);}
  const aw=seg(t,tt.dunya+.6,.5)*(1-seg(t,tt.donus-.2,.4));if(aw>0){T('OLURSA · '+P,165,640,28,BLUE,aw,500,true,3);T('OLMAZSA · '+(100-P),560,640,28,MUT,aw,500,true,3);wrap(S.dunya_not,96,1330,40,880,54,SUB,aw,400);}
