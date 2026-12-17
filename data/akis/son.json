@@ -1,14 +1,14 @@
 {
- "guncelleme": "2026-12-16T23:45+00:00",
+ "guncelleme": "2026-12-17T00:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2323,
+ "kume_sayisi": 2330,
  "hatali_akislar": {
   "Times of Israel": "HTTP Error 429: Too Many Requests",
-  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
   "Google News World": "HTTP Error 429: Too Many Requests",
-  "GDELT": "HTTP Error 429: Too Many Requests"
+  "Google News Business": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 254,
+ "iki_kaynakli": 255,
  "kumeler": [
   {
    "baslik": "Supreme Court to Hear Appeal on Carroll Verdict Against Trump",
@@ -212,13 +212,19 @@
     "Guardian World",
     "The Guardian"
    ],
-   "ilk": "2026-12-16T09:47+00:00",
+   "ilk": "2026-12-16T09:15+00:00",
    "son": "2026-12-16T14:01+00:00",
    "hikaye": [
     "abd-cin-teknoloji"
    ],
    "puan": 11.5,
    "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Nvidia Faces Even More Scrutiny Over Jensen Huang",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb3kxMENGWDM1OU9YN0dndzdzNWJleDhXeHdpOVNtUDJFMlRqS3ZyNk44T1JZZ1VEZVEwMnhDU2I1NmxjTy04YjNsRjVNV3VzWG90aTVmaTBqUUxkRFhXdy01X29vdjNrRkJxM3JMd0NjVVZ2a2JRUnRNOUFzRzE3SGVkR1FnS0pJNUF4N01kY2wwakktNGtxa3V0YTA4X21rejRybGdB?oc=5",
+     "zaman": "2026-12-16T09:15+00:00"
+    },
     {
      "kaynak": "Guardian World",
      "baslik": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
@@ -230,12 +236,6 @@
      "baslik": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
      "link": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
      "zaman": "2026-12-16T09:47+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump-Xi Chip Cooperation, Jensen Huang New Affairs, More",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMWsycE9IZVBLM0lDOTVsQ1IwR0VFRTlYV09JTjdHeXd2R2UzMktYODdYTllWdXFvWWlEODBiNHpTTzlTbW5KYmZ2VUNnU0JCT3JqYUFQMDNPTmswM3k4VlZZTy1vMGVGNHp4YXFOaXMwV3hjSWtKVkZiSy1yeUNvOWJJUk1IQk9Rdl9yemZiQzM3MXBiNnVQck1SRnByUUNmSnNvMkVB?oc=5",
-     "zaman": "2026-12-16T10:45+00:00"
     },
     {
      "kaynak": "Al Jazeera",
@@ -676,46 +676,6 @@
    ]
   },
   {
-   "baslik": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Al Jazeera",
-    "DW.com",
-    "Euronews",
-    "Euronews.com"
-   ],
-   "ilk": "2026-12-16T11:30+00:00",
-   "son": "2026-12-16T17:45+00:00",
-   "hikaye": [],
-   "puan": 9,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Colombia cuts diplomatic ties with Cuba and Nicaragua, president says",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSHU5S3NRMzdZOUJCMUNWLVRUSTJ3VEtHM0xYaTRnRkgwVHZCVWRoclZfRjcyRzUydk5HMTVfYnFuRmdST1dDbm1oQWl3SUR5N3NJa1FZVzhLYkVENDQ3eF9tajlnRHBDY3pMckFyWFkzNGZuOXJ6YmZhNXE1X2VlTGFmbGtkZGZGVFNiLUxjTk91WHpVdlVlellvR2xfT1NxRFRldjgzRVcxYTRnUTBsUHBZb2szZTVFckhtMA?oc=5",
-     "zaman": "2026-12-16T11:30+00:00"
-    },
-    {
-     "kaynak": "DW.com",
-     "baslik": "Colombia cuts diplomatic ties with Cuba and Nicaragua",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUGRBVzg3TTl4M1l4aFNrZHBnMk5zWWRZRE84M3E1YXU0SUw4VjEwcEdsNF9tdnhRSVhwT3hYY09rMlFBdExvVG9XZ2cwWmhEY1ZzMTVvSFdHaThYODNCRmlmaVNMRE1WdU1jbjdrMTdHZkIxS2dXUDdmMzE5MTNJZTFjendvSjdFM3UzajdiWdIBjwFBVV95cUxPLVgtUUQyRTNqZ2x2dTcwel9MX0tIYTRvX1lCN0Z5c0w2QUJIUTkzWDExcWtfRkM4dktuR05GZTFCNF9HUmd1WEZUS3h6cXVSbFV2eFFmVEFCV2R5LXFtRkZ5MDV4Z0lpQkxFYURQVXdxbzNRRkFGRFhHYmRrR21LZ3VqTjNxTmFCOFhlWmJ3TQ?oc=5",
-     "zaman": "2026-12-16T11:45+00:00"
-    },
-    {
-     "kaynak": "Euronews.com",
-     "baslik": "Colombia cuts diplomatic ties with Cuba and Nicaragua, president says",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSHU5S3NRMzdZOUJCMUNWLVRUSTJ3VEtHM0xYaTRnRkgwVHZCVWRoclZfRjcyRzUydk5HMTVfYnFuRmdST1dDbm1oQWl3SUR5N3NJa1FZVzhLYkVENDQ3eF9tajlnRHBDY3pMckFyWFkzNGZuOXJ6YmZhNXE1X2VlTGFmbGtkZGZGVFNiLUxjTk91WHpVdlVlellvR2xfT1NxRFRldjgzRVcxYTRnUTBsUHBZb2szZTVFckhtMA?oc=5",
-     "zaman": "2026-12-16T16:45+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRGVnVVNIbUFVX1N6dGoxUXNxU1NWNDFtd09XQlY3cjhHX1R3ZkJKV0hwbFZ4bm1uNEFhTVlHbnZwb0o0M2V4SWhfb2s4ZzFjX2djYlV2bUVuMWJKbmxFaEpnSW13V2otdWxiMzNlTFR3QThUU0c5NHBvNVF5WWJOckpKZU1yOHlZbWM0UTVwR2RBSzhJQ183UXdZdzJZX3ktbnBUdHQxbXZtZ3U4RGJ30gG0AUFVX3lxTFA1MjR5XzJUTmdRUmtPc3dTSzItY3BDVHBZTzVOTU1MSFNkTzhjTmJzaXB1eEM5aUE3ZE8tYVo5VkIwUFhjUml1ellZSHcySmhicTQwRjhXQ1U0eEc2TGttOWx1Z0diZm5WWjNiczlKU2VUcndaVTVESnR0RHRHWV9lNlhocTBpMU4weEJJNDZiV3lXaUM4bUxkYVFyVUYwLUI1Y3M4R3hpM2dmRHF2VjJ1cUtZQg?oc=5",
-     "zaman": "2026-12-16T17:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Justice Department breached as part of AI-powered hacking wave",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1141,6 +1101,46 @@
      "baslik": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
      "link": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
      "zaman": "2026-12-16T18:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Al Jazeera",
+    "DW.com",
+    "Euronews",
+    "Euronews.com"
+   ],
+   "ilk": "2026-12-16T11:30+00:00",
+   "son": "2026-12-16T17:45+00:00",
+   "hikaye": [],
+   "puan": 8,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "Colombia cuts diplomatic ties with Cuba and Nicaragua, president says",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSHU5S3NRMzdZOUJCMUNWLVRUSTJ3VEtHM0xYaTRnRkgwVHZCVWRoclZfRjcyRzUydk5HMTVfYnFuRmdST1dDbm1oQWl3SUR5N3NJa1FZVzhLYkVENDQ3eF9tajlnRHBDY3pMckFyWFkzNGZuOXJ6YmZhNXE1X2VlTGFmbGtkZGZGVFNiLUxjTk91WHpVdlVlellvR2xfT1NxRFRldjgzRVcxYTRnUTBsUHBZb2szZTVFckhtMA?oc=5",
+     "zaman": "2026-12-16T11:30+00:00"
+    },
+    {
+     "kaynak": "DW.com",
+     "baslik": "Colombia cuts diplomatic ties with Cuba and Nicaragua",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUGRBVzg3TTl4M1l4aFNrZHBnMk5zWWRZRE84M3E1YXU0SUw4VjEwcEdsNF9tdnhRSVhwT3hYY09rMlFBdExvVG9XZ2cwWmhEY1ZzMTVvSFdHaThYODNCRmlmaVNMRE1WdU1jbjdrMTdHZkIxS2dXUDdmMzE5MTNJZTFjendvSjdFM3UzajdiWdIBjwFBVV95cUxPLVgtUUQyRTNqZ2x2dTcwel9MX0tIYTRvX1lCN0Z5c0w2QUJIUTkzWDExcWtfRkM4dktuR05GZTFCNF9HUmd1WEZUS3h6cXVSbFV2eFFmVEFCV2R5LXFtRkZ5MDV4Z0lpQkxFYURQVXdxbzNRRkFGRFhHYmRrR21LZ3VqTjNxTmFCOFhlWmJ3TQ?oc=5",
+     "zaman": "2026-12-16T11:45+00:00"
+    },
+    {
+     "kaynak": "Euronews.com",
+     "baslik": "Colombia cuts diplomatic ties with Cuba and Nicaragua, president says",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSHU5S3NRMzdZOUJCMUNWLVRUSTJ3VEtHM0xYaTRnRkgwVHZCVWRoclZfRjcyRzUydk5HMTVfYnFuRmdST1dDbm1oQWl3SUR5N3NJa1FZVzhLYkVENDQ3eF9tajlnRHBDY3pMckFyWFkzNGZuOXJ6YmZhNXE1X2VlTGFmbGtkZGZGVFNiLUxjTk91WHpVdlVlellvR2xfT1NxRFRldjgzRVcxYTRnUTBsUHBZb2szZTVFckhtMA?oc=5",
+     "zaman": "2026-12-16T16:45+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRGVnVVNIbUFVX1N6dGoxUXNxU1NWNDFtd09XQlY3cjhHX1R3ZkJKV0hwbFZ4bm1uNEFhTVlHbnZwb0o0M2V4SWhfb2s4ZzFjX2djYlV2bUVuMWJKbmxFaEpnSW13V2otdWxiMzNlTFR3QThUU0c5NHBvNVF5WWJOckpKZU1yOHlZbWM0UTVwR2RBSzhJQ183UXdZdzJZX3ktbnBUdHQxbXZtZ3U4RGJ30gG0AUFVX3lxTFA1MjR5XzJUTmdRUmtPc3dTSzItY3BDVHBZTzVOTU1MSFNkTzhjTmJzaXB1eEM5aUE3ZE8tYVo5VkIwUFhjUml1ellZSHcySmhicTQwRjhXQ1U0eEc2TGttOWx1Z0diZm5WWjNiczlKU2VUcndaVTVESnR0RHRHWV9lNlhocTBpMU4weEJJNDZiV3lXaUM4bUxkYVFyVUYwLUI1Y3M4R3hpM2dmRHF2VjJ1cUtZQg?oc=5",
+     "zaman": "2026-12-16T17:45+00:00"
     }
    ]
   },
@@ -2138,6 +2138,34 @@
    ]
   },
   {
+   "baslik": "Iran plans 2-hour household power cuts amid winter energy shortages",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Middle East Eye"
+   ],
+   "ilk": "2026-12-16T20:45+00:00",
+   "son": "2026-12-17T00:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Iran announces winter power cuts to address energy crisis",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWHdlbGJGTnczSlpBWGtTVG54bmRnOThBdlBjNkVXUDNCRzA1VHVFMnZnOWdsRGtscE5PdlFyUHhtRXJoQXZCNVBpWGd3QWFvZDlfSFB5NXhXbVMzaVhTZmxvZDUzOENaSmFScmQ3WXJnZ3lfVmV5SXpCYmVobnlJYkZOWS1NNW1lcEgtWnk2UVB4aEo2OTlXUFdnOXJiWExTYnh6LWlKbmpLQ0lhOFhqdA?oc=5",
+     "zaman": "2026-12-16T20:45+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Iran plans 2-hour household power cuts amid winter energy shortages",
+     "link": "https://www.aa.com.tr/en/middle-east/iran-plans-2-hour-household-power-cuts-amid-winter-energy-shortages/4162077",
+     "zaman": "2026-12-17T00:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2473,34 +2501,6 @@
      "baslik": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORmJOeTVpRWtNZ3BwSXR5QVpZQ1JJZDRWVklyUUdqdjJySWlFMmhXcl9Pa3lGN3AtXzdRT1pBNS1UcjN0c2JQUGJOZ3ZkcDBqelc3czNYSk83eUU4V1MtSTJ5ZDVhSzhJR3Z1cVE3dDVIUXZRSWlBUmQ2ZHVmZDZIRXE2dVhPVjA?oc=5",
      "zaman": "2026-12-16T22:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Hacking Latest, Hedge Funds Bet on a Lower Aussie",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-16T08:45+00:00",
-   "son": "2026-12-16T22:15+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Hedge Funds Bet on Deeper Slide in Aussie From 18-Month Low",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUXRGcDF2azFBLUpUVl9mSXZOSDZReGhGdHlscWJTWXo0N0dUdnNfWndNcHZ4UHFDZUk4aHA3c25zalJzWTBXTkg0ZU8taDNGb3ktTHBXVmZrLW92MmZDaFZRTllCN1BhSHVUOGEtOVcxR294aWNRUDh3SnlZc2xjZFktTzZlRTJwQ29sLW5xbENxWl9LVERiSTRHZHpUcGFGNkIzbXJqS0dzWmFaUGlz?oc=5",
-     "zaman": "2026-12-16T08:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Hacking Latest, Hedge Funds Bet on a Lower Aussie",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa3doMEhzbGJRa0QxNGdMdkVSZ1ZORFlXakphemdsNlF2X3BfX0tQX1NjcnNlVWR2WlFBdXRpM05JSW82SHM4VzE5TFpHMjFPaWk4TngwckNpRG9OWTBhRkl6cFU4N25TSmdDNnVrNmV2Sk9TS1dsblBuQWFTNFg4SkZTX0dJX1JGS3N2OHZyYnBJZzFNMFNKNWVkZFBYZW5lbjVXTzM3cDI?oc=5",
-     "zaman": "2026-12-16T22:15+00:00"
     }
    ]
   },
@@ -3638,34 +3638,6 @@
    ]
   },
   {
-   "baslik": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-16T17:45+00:00",
-   "son": "2026-12-16T17:45+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-     "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
-     "zaman": "2026-12-16T17:45+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-     "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
-     "zaman": "2026-12-16T17:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -4010,6 +3982,34 @@
      "baslik": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVjBrV3hUcjdYMENxS1JYWUFmTUVtZ3VXVjhSOVJpbFU4X3BGd0FfM1JUajlocFBhTXo4XzBrMTlFTEtuZHJWd0ViVnFRcUFnbEFMM09LRW5tTXJWa0VTeXJlb1hjMzd4OVFTNHFmMkxJdEoxTlFqbHloaVRyVVFQUjUzS3Y5YzdvbUlJYg?oc=5",
      "zaman": "2026-12-16T11:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-16T17:45+00:00",
+   "son": "2026-12-16T17:45+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+     "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+     "zaman": "2026-12-16T17:45+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+     "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+     "zaman": "2026-12-16T17:45+00:00"
     }
    ]
   },
@@ -4627,6 +4627,58 @@
      "baslik": "North Korea fires short-range ballistic missiles off its west coast, Seoul says",
      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMVdQbGt3cndqOHd5TUctQWtPSS1vRlRSaVM0WDk3bE5ORHAydE9PRGIydGFIbmVJampHS3FOWjlyRER2Nk55TkRTZkZZZFB3YlFsU3hTZzNnYWttQXZIazBGcVVyWkV3ckxTWFMwM3UzX09xQVlLR0VaelRzanBPYzNtWUxIeTg0LWpDUm1ZeEpkZ1l0NFJUcWM0RHhJUnJhTzRXaVVlWnpqeFlaZU5rb3V6c2x0QzF5WkxzR0o4ZnNzcUFxZ3pkNEdFS2M1QQ?oc=5",
      "zaman": "2026-12-16T09:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-16T21:30+00:00",
+   "son": "2026-12-17T00:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+     "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+     "zaman": "2026-12-16T21:30+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+     "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+     "zaman": "2026-12-17T00:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Senate passes bill banning Chinese automakers in U.S.",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-17T00:01+00:00",
+   "son": "2026-12-17T00:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Senate passes bill banning Chinese automakers in U.S.",
+     "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+     "zaman": "2026-12-17T00:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Senate passes bill banning Chinese automakers in U.S.",
+     "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+     "zaman": "2026-12-17T00:01+00:00"
     }
    ]
   },
@@ -6387,82 +6439,6 @@
      "baslik": "Yeşilçam'ın çocuk yıldızıydı: Menderes Utku 64 yaşında baba olmaya hazırlanıyor",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQmM1MGszSGdqNkVyUmlrRWlhVWhRRGdySy04UDBNSlZQc19qbzZuRVRWUVlfbUZxUXlyTVlodF9weW9PV3MxWk9vNUFpVHYxZDB6amVZeElWNXBFSUxBUEtWQnFrRW9yd285dkNKR3RrYkJ5OUk0ejFJUHpmTmF5STJHV2M4V0JfTF9acS1NMGVwcFA2TnNLVFh1aUFlTjVteVYyTFJsUlJ2NkxiMG9PVUotUUx1V2FnQ3U4WWktdw?oc=5",
      "zaman": "2026-12-16T20:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Watch Altria, Japan Tobacco Sweeten Imperial Bid to £28.5B",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T16:45+00:00",
-   "son": "2026-12-16T19:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Altria, Japan Tobacco raise Imperial bid to $36.4 billion after two rejections",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTFZod3c2NGFnWkFCd0p2Rzllem1pVHMzVXRNQ1lfNG9UeUpQNVdMSWdHbWtEX3FJNGNKekl1SE9XU3czb2xGYWxZdEtXTXh6UGg0VWFrZkFQd1NLVmdnVld1YTFNMVo0MFBTUnVyNXZtSGQxbTFYRm9pa01IRnZpTjdCZ2JLQWhEempGZEV3eHRYYWtqRFpmNjdVVkpISVNMSWdwN0NCaVVwT2Q3N2Z2UVRkbw?oc=5",
-     "zaman": "2026-12-16T16:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Altria, Japan Tobacco Offer £28.5 Billion for Imperial Brands",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNm5HbWwwZXhQUXplVGcwUmwtZXNySlV6N1cwaGZxUEk1UXFtVFJkclZySGRrTmpudVlQMlUxUUdTNWs5UlBZZmJyTS1HS29tQVhkdmxOMTBnRWRudjlUeVd2ZTdsMzJtRHlvMmVXcllyd25CTldNMUJqY1d4OEtNemFDeGxLdVFVZm1UTFNWUlYzOHBZSDhWTzRFeGFSM2VSMGVIQ3dYenltZ2lkdm5r?oc=5",
-     "zaman": "2026-12-16T16:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Altria, Japan Tobacco sweeten Imperial bid to $36.4 billion after two rejections",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTFZod3c2NGFnWkFCd0p2Rzllem1pVHMzVXRNQ1lfNG9UeUpQNVdMSWdHbWtEX3FJNGNKekl1SE9XU3czb2xGYWxZdEtXTXh6UGg0VWFrZkFQd1NLVmdnVld1YTFNMVo0MFBTUnVyNXZtSGQxbTFYRm9pa01IRnZpTjdCZ2JLQWhEempGZEV3eHRYYWtqRFpmNjdVVkpISVNMSWdwN0NCaVVwT2Q3N2Z2UVRkbw?oc=5",
-     "zaman": "2026-12-16T18:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Altria, Japan Tobacco Sweeten Imperial Bid to £28.5 Billion",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNm5HbWwwZXhQUXplVGcwUmwtZXNySlV6N1cwaGZxUEk1UXFtVFJkclZySGRrTmpudVlQMlUxUUdTNWs5UlBZZmJyTS1HS29tQVhkdmxOMTBnRWRudjlUeVd2ZTdsMzJtRHlvMmVXcllyd25CTldNMUJqY1d4OEtNemFDeGxLdVFVZm1UTFNWUlYzOHBZSDhWTzRFeGFSM2VSMGVIQ3dYenltZ2lkdm5r?oc=5",
-     "zaman": "2026-12-16T19:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Altria, Japan Tobacco Sweeten Imperial Bid to £28.5B",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTzROakRrQjBrNnlydG5rYTNqTnRLSGM4WXFucTRoMFk0cjBFQ3NjUUpaWXE2Z3BHQW14alNkTGE1bEJLeF9zWHNjdUlpcFhQeF83WjlHcl9DT29QeUdRV1haQmgzY1B3NW4yTVZEYnN3U2xSQVIwbzhpMDU5cDE1OUp4VFI3LXQ0WnJSWDlUYTFNZXdkcXNaMkoxZUlhODlPZUJZREFRRXM?oc=5",
-     "zaman": "2026-12-16T19:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Death toll from errant Israeli shelling of UN post in Syria rises to 3",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Middle East Eye",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-16T17:31+00:00",
-   "son": "2026-12-16T19:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Death toll from Israeli strike on UN peacekeepers rises to three",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdHhHRmVPdUdQZThWV09ZcEc1R0xENjQ4TDltUDZFQnNvalY3blF6WW1BelBnN1pYREtjLWtFQzFtZWdtbWRJUGhreHlacC0tVm1VX2JLb3RGOGdIRXF0QUlneExfNEY0UWlQLWlDM3hzZjN3MWZRVVFXN0lfSkExS0V6SmIxNllCYXpjU3d4QVBldXR3M25Ld3NGT1JYTzI1TnlaczVNRGxpVFQ3SURB?oc=5",
-     "zaman": "2026-12-16T17:31+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Death toll rises to 4 in errant Israeli shelling of UN post in Syria",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaVg4dW9FWFNFZ1BoZDhLMmhKSURRWEt2eUd5RFBfU2tjLWhZNUhfb0RfQnNxcW1aTlE3UHFDeUZVX2tWR041bEFrRHpPYk5IZ092V2ZLejAyOEdVbmlrM01VWDdocEJqSUdjcXNic24xbUhNNWF3T2V1SUgzNWV0TU1IRzFqMnhIX1JUWm45QWlUUVlWWUpqTDViejM3aHF2QlY5aG9FaU1zUXItdVBqYzdQano?oc=5",
-     "zaman": "2026-12-16T18:31+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Death toll from errant Israeli shelling of UN post in Syria rises to 3",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWG8zWHIzTVV5aFRkNmE0VFVYNTREQkRYSC1kYU45VzZqUUpYNkk1SmVVdkxjZmFWalItQ1RMMnV0d1V0YW1ibDgybFY3b1h2b3hUWTRpVUZlT2ozNWdzdU5pYUJzajBKTFJaeF9OZGdXVV9UWWJCWDJRRGVMRkRsX3hpcE1IU0hGTTNGVnE4RlVEdW1palhZTXpzblpkaUl4Z1VsRWFEX09oZS00LTRNX1lkazZ3c1U?oc=5",
-     "zaman": "2026-12-16T19:45+00:00"
     }
    ]
   }
