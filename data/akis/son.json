@@ -1,12 +1,13 @@
 {
- "guncelleme": "2026-12-17T05:15+00:00",
+ "guncelleme": "2026-12-17T05:30+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2333,
+ "kume_sayisi": 2327,
  "hatali_akislar": {
-  "France 24": "HTTP Error 403: Forbidden",
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 270,
+ "iki_kaynakli": 275,
  "kumeler": [
   {
    "baslik": "$200 million of Nvidia chips found in stolen trucks in California",
@@ -1884,35 +1885,148 @@
    ]
   },
   {
-   "baslik": "Guggenheim & Mark Walter’s insurers no longer under DOJ probe, Dodgers owner now negotiating to avoid indictments",
-   "kaynak_sayisi": 3,
+   "baslik": "Washington Signals Embrace of a Strong Dollar, Now Fueled by AI",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
     "Bloomberg",
-    "Bloomberg.com",
-    "Dodgers Digest"
+    "Bloomberg.com"
    ],
-   "ilk": "2026-12-16T12:30+00:00",
-   "son": "2026-12-16T23:45+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "ilk": "2026-12-16T21:30+00:00",
+   "son": "2026-12-17T05:30+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Guggenheim, Walter’s Insurers No Longer Subject of DOJ Probe",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOWUtOUdhelpURlVHQVkxNTBoQ2NkcGt1dEVxSkZudGw0WHZSeXktZ2I1bXVhYWFiTU5GNC1BS3U2VzBZV2lNc2taVWpXbXZia2hQTWF2TXdDcUxkZmZvcHg1UlFKWGo4Z0NVT3NoaGphMXdPVFhjR3htb1ZuSy00QUZGWWxjdndhdWo2UUxqSzhfaTlvOUhjd2NEYzVqenVDSUJuaXJnZlhSNzI2M08zTw?oc=5",
-     "zaman": "2026-12-16T12:30+00:00"
-    },
-    {
      "kaynak": "Bloomberg",
-     "baslik": "Guggenheim, Walter’s Insurers No Longer Subject of DOJ Probe",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOWUtOUdhelpURlVHQVkxNTBoQ2NkcGt1dEVxSkZudGw0WHZSeXktZ2I1bXVhYWFiTU5GNC1BS3U2VzBZV2lNc2taVWpXbXZia2hQTWF2TXdDcUxkZmZvcHg1UlFKWGo4Z0NVT3NoaGphMXdPVFhjR3htb1ZuSy00QUZGWWxjdndhdWo2UUxqSzhfaTlvOUhjd2NEYzVqenVDSUJuaXJnZlhSNzI2M08zTw?oc=5",
+     "baslik": "Washington Signals Embrace of a Strong Dollar, Now Fueled by AI",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd0lJN3pYZzR1OFpVQzV1MDVGNFBFNXdXYWk1dWhKSTNZOFFRRmpaalBBLU9KM3NRT1Rhc0pLSWFjZEJPalIwWnNTY2E4TzJ4bW5mQS1rS0w1QUhud3k0YmdhdXlpVHp6a3dHMEpqTjJFVHE5T3oxMmEwVHdwcmNoMkxSVV9lYnhRZ3dyNmNDeGNWOG5qWldVc3M4VUQ4M1dSanZyY1lQWEtZSHVYeXBBdUZtNmswcjA?oc=5",
      "zaman": "2026-12-16T21:30+00:00"
     },
     {
-     "kaynak": "Dodgers Digest",
-     "baslik": "Guggenheim & Mark Walter’s insurers no longer under DOJ probe, Dodgers owner now negotiating to avoid indictments",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNUVKdEtONDJOUFNrLWRFdWhsRVlzZ1VlMU5LLTNzdUR0eEMyZ2F0LXA2Ny15UjdOUzBSa3M4Q00tY1o2SXl5LXlxd2YxVXhIMU03OTNkcjFicVZsS1hycGdudXRtbFNtUnVNWmJvNzE2dndpbG5mU3h5RlJUOUp5NWhpdUpXMDVaSlFtdHpjLURjd3dDMmNjYUJoTkRhX0xyQUp5WTVtRUJDTlloYkNoSHpyMVB6MkstS0FvSmdabTF4bFhZVVBlcWs2TGFEOXlySlNjSnJ5QWVBbVNFZWs0bg?oc=5",
-     "zaman": "2026-12-16T23:45+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Washington Signals Embrace of a Strong Dollar, Now Fueled by AI",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd0lJN3pYZzR1OFpVQzV1MDVGNFBFNXdXYWk1dWhKSTNZOFFRRmpaalBBLU9KM3NRT1Rhc0pLSWFjZEJPalIwWnNTY2E4TzJ4bW5mQS1rS0w1QUhud3k0YmdhdXlpVHp6a3dHMEpqTjJFVHE5T3oxMmEwVHdwcmNoMkxSVV9lYnhRZ3dyNmNDeGNWOG5qWldVc3M4VUQ4M1dSanZyY1lQWEtZSHVYeXBBdUZtNmswcjA?oc=5",
+     "zaman": "2026-12-17T05:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "South Korea’s Pickle AI Agent Is Winning Over Users",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T21:30+00:00",
+   "son": "2026-12-17T05:30+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "South Korea’s Pickle AI Agent Is Winning Over Users",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOFZhTVZpbjd2SnBjUjZrakg2X1c1UUJJTU1zSjMyM1BqQVRBQTZXZEtfYVRXYVpBREZONjl4SERHaHB6LXdDMjFHdHVRLXBwX1p3TGNES1pkUkFvY3hWQURUSjZ2R0NxLVBZRzE2b214YVhfSU1zRHhEeFVtYkVJbk43UFBqTmloSzl0MTZIcnVNOElzbUFHQVhyRXJVMHAyQWIyM2paU1JiWVFCcDdVVHlrZ1BSLXEyanFF?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "South Korea’s Pickle AI Agent Is Winning Over Users",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOFZhTVZpbjd2SnBjUjZrakg2X1c1UUJJTU1zSjMyM1BqQVRBQTZXZEtfYVRXYVpBREZONjl4SERHaHB6LXdDMjFHdHVRLXBwX1p3TGNES1pkUkFvY3hWQURUSjZ2R0NxLVBZRzE2b214YVhfSU1zRHhEeFVtYkVJbk43UFBqTmloSzl0MTZIcnVNOElzbUFHQVhyRXJVMHAyQWIyM2paU1JiWVFCcDdVVHlrZ1BSLXEyanFF?oc=5",
+     "zaman": "2026-12-17T05:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Texas Grid Plans to Delay Data Center Reviews Until April",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T23:30+00:00",
+   "son": "2026-12-17T05:30+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Texas Grid Plans to Delay Data Center Reviews Until April",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS3pHT1FCWlVxM3lvZEdqMHZmTER4bjlYcnM0VkRhY0VUcU5CeFNZVXpJMG9KdTV0bUY3cEhhUWt5eGZEeUtnR2I1N2FVdG45SE1wdlBnZnVxVUtZcjBnMXItT3haRXQ3OUFQREIyc2NlYllvZEFwWi1fc2tzYi1FLW1XVVh4ZGxZZjE4ZzdpSEg0bVF5cTRjSlJJV3RlSmFpVGJtWmljalc4QUNR?oc=5",
+     "zaman": "2026-12-16T23:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Texas Grid Plans to Delay Data Center Reviews Until April",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS3pHT1FCWlVxM3lvZEdqMHZmTER4bjlYcnM0VkRhY0VUcU5CeFNZVXpJMG9KdTV0bUY3cEhhUWt5eGZEeUtnR2I1N2FVdG45SE1wdlBnZnVxVUtZcjBnMXItT3haRXQ3OUFQREIyc2NlYllvZEFwWi1fc2tzYi1FLW1XVVh4ZGxZZjE4ZzdpSEg0bVF5cTRjSlJJV3RlSmFpVGJtWmljalc4QUNR?oc=5",
+     "zaman": "2026-12-17T05:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "'Made in EU': Türkiye lehine son dakika değişikliği olur mu?",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC",
+    "BBC Türkçe"
+   ],
+   "ilk": "2026-12-17T00:15+00:00",
+   "son": "2026-12-17T05:30+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "BBC Türkçe",
+     "baslik": "'Made in EU' süreci bitmedi: Türkiye lehine son dakika değişikliği olur mu?",
+     "link": "https://www.bbc.com/turkce/articles/ckx28qv33z8qo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-17T00:15+00:00"
+    },
+    {
+     "kaynak": "BBC",
+     "baslik": "'Made in EU': Türkiye lehine son dakika değişikliği olur mu?",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90d2JVZjdZbUlabVRKckNaaEhhMGVwYzFGOFY2cXR4N0J6cFNYbzgxZHZiQ2h4Y0xKdWNBU2ctLTlEUU1QczhUYkRSYlR4Rm9OeVJxbVBzRmU4TW9LTkHSAWNBVV95cUxPQWF0S2h5RVVtX3FMczBzWVkxWU5hbG1GNG5yNExOU2JFT3ZabzVpbHJFeUFSTENxWThGTk5DQlJnMjhNdjUwNGlUeUxLd3U3Znp6RWFfeWpWU00xVFFQVm1IMkU?oc=5",
+     "zaman": "2026-12-17T05:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Data Center Backlash: Trending News, Latest Updates, Analysis",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-17T02:15+00:00",
+   "son": "2026-12-17T05:30+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Data Center Backlash: Trending News, Latest Updates, Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxX1llUFZiNFRDOWZybDAtb0xucmNDakxtX2M5akFDVHpmWkpFZG1nUm82bmZrNzA2ZDNDZkE1bGVPN2NzZ01lT3VDNTEwZlFPTW5xOGZsODM1SzZyelE?oc=5",
+     "zaman": "2026-12-17T02:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Japan Yen Intervention: Trending News, Latest Updates, Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JcFNIS2sxSHY5cnBIVVZoVXQ3NUVoVVliRU4wZlJJcUViWDVNVzJwSUxlcGxFUDdjUGtFR1d4MG8wdWRNcnBKcUl6d2V5V3BqNFBOZnV0MFF1LTUydWswZw?oc=5",
+     "zaman": "2026-12-17T03:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Data Center Backlash: Trending News, Latest Updates, Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxX1llUFZiNFRDOWZybDAtb0xucmNDakxtX2M5akFDVHpmWkpFZG1nUm82bmZrNzA2ZDNDZkE1bGVPN2NzZ01lT3VDNTEwZlFPTW5xOGZsODM1SzZyelE?oc=5",
+     "zaman": "2026-12-17T05:30+00:00"
     }
    ]
   },
@@ -2089,34 +2203,6 @@
      "kaynak": "Euronews.com",
      "baslik": "Europe Tonight: EU seals landmark India trade deal as Zelenskyy offers to step down",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeGM0VjlPYlg1MHNNSnhQcFIwTVJTekVDakJIcVRBZVNlMk1OSnJZSkVjcXVwam0yM2lnTEtCdkM5X2Q3ZDNkcTZ3STFRQUxfZDdSS0h3bkpVN21tbHFqRzNjZ2xhZU5yX3drMEdZb0FDUWtNWXZwMFJPRWVBWEdsNDNQUmlzeVNMNXZjcEE3cEJsTF9mU0pwNUJQb0lmRHc2ck1DMVJTQ050Nks2bW5SRXZDRjV5MTRuSXc?oc=5",
-     "zaman": "2026-12-17T03:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Japan Yen Intervention: Trending News, Latest Updates, Analysis",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-17T02:15+00:00",
-   "son": "2026-12-17T03:31+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Data Center Backlash: Trending News, Latest Updates, Analysis",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxX1llUFZiNFRDOWZybDAtb0xucmNDakxtX2M5akFDVHpmWkpFZG1nUm82bmZrNzA2ZDNDZkE1bGVPN2NzZ01lT3VDNTEwZlFPTW5xOGZsODM1SzZyelE?oc=5",
-     "zaman": "2026-12-17T02:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Japan Yen Intervention: Trending News, Latest Updates, Analysis",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JcFNIS2sxSHY5cnBIVVZoVXQ3NUVoVVliRU4wZlJJcUViWDVNVzJwSUxlcGxFUDdjUGtFR1d4MG8wdWRNcnBKcUl6d2V5V3BqNFBOZnV0MFF1LTUydWswZw?oc=5",
      "zaman": "2026-12-17T03:31+00:00"
     }
    ]
@@ -2827,68 +2913,6 @@
    ]
   },
   {
-   "baslik": "Putin Tells Aides He’ll Take All of Ukraine’s Donbas by June",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-16T13:45+00:00",
-   "son": "2026-12-16T23:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Putin Tells Aides He’ll Take All of Ukraine’s Donbas by June",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNEFHOElqNHR4ZVN3YmhuMUtRWkVCdjUtaUtoSXJiYS01MHh0WmRlamloQ1E3NFA0UjNvTVRtU1htdzMyMmdJREJQMHBVZjlOQU1LYmVLbU1Bd2xKaGhMeVRnMGRyWlhDOURIU2dQRkNWUE5SVS1taHlsWUt4Vl9VSUlLaUtGWFM2LUlnZHRoMXZfTk1zejhTdEpjLUhOai01RFdyRFFWc19NT19YY05TMg?oc=5",
-     "zaman": "2026-12-16T13:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Putin Tells Aides He’ll Take All of Ukraine’s Donbas by June",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNm5tRlAxbG43Y29STVA5QzhURUpYMUd4dExMZnQ3RGhjbXhadThBNWRWT1FST1ZMOGg5Ylp5MFUxNUZ6STVCZmkxZm8zbm9tMXZnSUcwZGxpcHNlYlB4YklZYnlmNGlCZGpVU0s4VFAyUEo5cGVqcHNLcVEwUUR1eUtrLWNQbjYyRHRwcUdNQ2hXY2NpTEg4Y19ZY3J0UlkyYzNQTnI3ZWo?oc=5",
-     "zaman": "2026-12-16T17:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Putin Tells Aides He’ll Take All of Ukraine’s Donbas by June",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNEFHOElqNHR4ZVN3YmhuMUtRWkVCdjUtaUtoSXJiYS01MHh0WmRlamloQ1E3NFA0UjNvTVRtU1htdzMyMmdJREJQMHBVZjlOQU1LYmVLbU1Bd2xKaGhMeVRnMGRyWlhDOURIU2dQRkNWUE5SVS1taHlsWUt4Vl9VSUlLaUtGWFM2LUlnZHRoMXZfTk1zejhTdEpjLUhOai01RFdyRFFWc19NT19YY05TMg?oc=5",
-     "zaman": "2026-12-16T23:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Stock Movers: Anthropic, Jabil, Trimble",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-16T15:31+00:00",
-   "son": "2026-12-16T23:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Stock Movers: Anthropic, Caterpillar, Alkermes",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTDVQczZobGE3RldHX29lLWZWWVVTQy1TOEEwb3VpckliS0Q2dlpOVU1rcXJkZmE1T1FpUnJZYjdFTndwZlhGQmZ5NUZldEl0N2lKbjlFXzBUd2U1U25ZR05GNTR3TWtBRGNGR2xrMFJ6SXdXSjh1RFdJQkFvSDF6bFNxWVZSUW1VcVA4WjlRa3lXb183TFlXM2MwaVU0Vk8z?oc=5",
-     "zaman": "2026-12-16T15:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Stock Movers: Anthropic, Jabil, Trimble",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMEZvenpxajhQekN3OUc1emxvOWo3NzJwc1lKb2U1NlpJbmMteEJGSFpQTmRkbndDejJEc0dCaHd6ZV9QMUxMNGZ3UmEzVW1BSW9PZVVBUk5XbXh1LWZORFRkR3dQeGFWY192YWtMMzlkUk55Nm95Q2NNcmFoRzZOQjhhSGUyM1FSR1lnSWVmNzB5Ri1IUkhN?oc=5",
-     "zaman": "2026-12-16T23:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Venezuelan man shot during ICE encounter in Texas pleads guilty to simple assault",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3420,6 +3444,102 @@
    ]
   },
   {
+   "baslik": "Putin Tells Aides He’ll Take All of Ukraine’s Donbas by June",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T13:45+00:00",
+   "son": "2026-12-16T23:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Putin Tells Aides He’ll Take All of Ukraine’s Donbas by June",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNEFHOElqNHR4ZVN3YmhuMUtRWkVCdjUtaUtoSXJiYS01MHh0WmRlamloQ1E3NFA0UjNvTVRtU1htdzMyMmdJREJQMHBVZjlOQU1LYmVLbU1Bd2xKaGhMeVRnMGRyWlhDOURIU2dQRkNWUE5SVS1taHlsWUt4Vl9VSUlLaUtGWFM2LUlnZHRoMXZfTk1zejhTdEpjLUhOai01RFdyRFFWc19NT19YY05TMg?oc=5",
+     "zaman": "2026-12-16T13:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch Putin Tells Aides He’ll Take All of Ukraine’s Donbas by June",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNm5tRlAxbG43Y29STVA5QzhURUpYMUd4dExMZnQ3RGhjbXhadThBNWRWT1FST1ZMOGg5Ylp5MFUxNUZ6STVCZmkxZm8zbm9tMXZnSUcwZGxpcHNlYlB4YklZYnlmNGlCZGpVU0s4VFAyUEo5cGVqcHNLcVEwUUR1eUtrLWNQbjYyRHRwcUdNQ2hXY2NpTEg4Y19ZY3J0UlkyYzNQTnI3ZWo?oc=5",
+     "zaman": "2026-12-16T17:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Putin Tells Aides He’ll Take All of Ukraine’s Donbas by June",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNEFHOElqNHR4ZVN3YmhuMUtRWkVCdjUtaUtoSXJiYS01MHh0WmRlamloQ1E3NFA0UjNvTVRtU1htdzMyMmdJREJQMHBVZjlOQU1LYmVLbU1Bd2xKaGhMeVRnMGRyWlhDOURIU2dQRkNWUE5SVS1taHlsWUt4Vl9VSUlLaUtGWFM2LUlnZHRoMXZfTk1zejhTdEpjLUhOai01RFdyRFFWc19NT19YY05TMg?oc=5",
+     "zaman": "2026-12-16T23:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Stock Movers: Anthropic, Jabil, Trimble",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T15:31+00:00",
+   "son": "2026-12-16T23:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Stock Movers: Anthropic, Caterpillar, Alkermes",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTDVQczZobGE3RldHX29lLWZWWVVTQy1TOEEwb3VpckliS0Q2dlpOVU1rcXJkZmE1T1FpUnJZYjdFTndwZlhGQmZ5NUZldEl0N2lKbjlFXzBUd2U1U25ZR05GNTR3TWtBRGNGR2xrMFJ6SXdXSjh1RFdJQkFvSDF6bFNxWVZSUW1VcVA4WjlRa3lXb183TFlXM2MwaVU0Vk8z?oc=5",
+     "zaman": "2026-12-16T15:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Stock Movers: Anthropic, Jabil, Trimble",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMEZvenpxajhQekN3OUc1emxvOWo3NzJwc1lKb2U1NlpJbmMteEJGSFpQTmRkbndDejJEc0dCaHd6ZV9QMUxMNGZ3UmEzVW1BSW9PZVVBUk5XbXh1LWZORFRkR3dQeGFWY192YWtMMzlkUk55Nm95Q2NNcmFoRzZOQjhhSGUyM1FSR1lnSWVmNzB5Ri1IUkhN?oc=5",
+     "zaman": "2026-12-16T23:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T12:45+00:00",
+   "son": "2026-12-16T23:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "China says Trump Vowed to Cooperate on Chips, Huang Reportedly Admits to More Affairs, More",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd01RNm1JSUQ0bDBpMUxHZGVfYmktbWp0U0NwN1pfQ3pzcGdibURYOUVMOU5CSDRMTE92ejdkZXVxdzE2c1RFNzM5RWJBVExiWkNGSVNWTmFjd2pENDhRQ0pESU9fR3d0X2gyeFJOTEpPRGdZeTI1WXZEX1l6UXBtd3ZOeWUzOUExaTFwOUp6Q1Q4MHRqVkVHOWdjV2QtWExxZUpELVBNeG1XN0ZhXzZXOA?oc=5",
+     "zaman": "2026-12-16T12:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "China Says Trump Vowed to Cooperate on Chips",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONU51akdRS1BoTlVZcmNLcG11SzhyX0V1Nm8xY2I0WnhzbVJHcXJrQndhQlZBN3VhUnJZXzVnVXpHN1BOa0t3cU51akJKRDR1STFBRTljWkpPT3VNVVBBNXJwa1BaNDkxWE5ESTY2SHhHNlhjeTJ5dzNMWFBBOFZFcUdfMVQtTkpaVnJGaFZtRmhhQTRmNFZpbU1Fa0sycGM?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSllPV1oxRzhsbU9FS29kY3NLbDdZaGowNXhUNi1lVlZ0UXdFYmMtanZ5ZndRbDBrb2RvMDBtR2JoUE1VM1J5RkRmV3RTTnN5eXFyakNQVjNGdEdiVnZjVDY0aGlCckE3NkJlbmpWYTdLN2hlRFRVSmJ5a29wQTlkTlJjRU9KWEZYMWt5VGRtUnBwTF9xMGU4blRZNk94RjNQdTVpeWhJR19ZdjNCWlJlR213?oc=5",
+     "zaman": "2026-12-16T23:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "‘Good Buy Signal’: Ross Gerber Sees Potential Opportunity as Nvidia Stock Crashes to 19-Month Low",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3823,46 +3943,6 @@
      "baslik": "Stock Market for Dec. 16, 2026: Dow snaps 5-session skid, S&P 500 logs 1.2% gain and Nasdaq finishes back in green for 2026 as tech stocks bounce — live updates",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdGtxX3p3RDV4U19FZndoME9KY2tobVktRzVzOWM1VXZkdUhLMGlzSnJ1OVpDSnJ3SGxxNGphZTBVZUJzdnpKYjVaQWRqNmFZNXdSQV83TXI2cmdyZTRRUmxZVHo0bDZ0THV4TWtDbmk4VUhBQ3lCWk5DZ2FkaWc1dFBIMFZHZlF4MWdtT1NnRVYwQUo2RUFJWVJWLW9KbjdWR3FrNkhKUGREWG02MnNtYQ?oc=5",
      "zaman": "2026-12-16T21:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "China Says Trump Vowed to Cooperate on Chips",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-16T12:30+00:00",
-   "son": "2026-12-16T21:30+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Nvidia Plunges 50% From High, China Says Trump Vowed to ‘Cooperate’ on Chips",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM0JXYkdUakNvanQ1R2RncmU2R1FsalowTDVIcW5jMnViZ0tQTE13OFpJbHdKSlJhSUgycjhvSTVrZ0E1bUFfR3VPbXQ0aXlVZXA2SGlqXzItLTBkXzJlLURzZE5VcFpGZXZub1A4dmthOFN1V2N0TnN2bFJ6QlNWaURtaFpTVHhYRDVZ?oc=5",
-     "zaman": "2026-12-16T12:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "China Says Trump Vowed to Cooperate on Chips",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONU51akdRS1BoTlVZcmNLcG11SzhyX0V1Nm8xY2I0WnhzbVJHcXJrQndhQlZBN3VhUnJZXzVnVXpHN1BOa0t3cU51akJKRDR1STFBRTljWkpPT3VNVVBBNXJwa1BaNDkxWE5ESTY2SHhHNlhjeTJ5dzNMWFBBOFZFcUdfMVQtTkpaVnJGaFZtRmhhQTRmNFZpbU1Fa0sycGM?oc=5",
-     "zaman": "2026-12-16T12:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "China says Trump Vowed to Cooperate on Chips, Huang Reportedly Admits to More Affairs, More",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd01RNm1JSUQ0bDBpMUxHZGVfYmktbWp0U0NwN1pfQ3pzcGdibURYOUVMOU5CSDRMTE92ejdkZXVxdzE2c1RFNzM5RWJBVExiWkNGSVNWTmFjd2pENDhRQ0pESU9fR3d0X2gyeFJOTEpPRGdZeTI1WXZEX1l6UXBtd3ZOeWUzOUExaTFwOUp6Q1Q4MHRqVkVHOWdjV2QtWExxZUpELVBNeG1XN0ZhXzZXOA?oc=5",
-     "zaman": "2026-12-16T12:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "China Says Trump Vowed to Cooperate on Chips",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONU51akdRS1BoTlVZcmNLcG11SzhyX0V1Nm8xY2I0WnhzbVJHcXJrQndhQlZBN3VhUnJZXzVnVXpHN1BOa0t3cU51akJKRDR1STFBRTljWkpPT3VNVVBBNXJwa1BaNDkxWE5ESTY2SHhHNlhjeTJ5dzNMWFBBOFZFcUdfMVQtTkpaVnJGaFZtRmhhQTRmNFZpbU1Fa0sycGM?oc=5",
-     "zaman": "2026-12-16T21:30+00:00"
     }
    ]
   },
@@ -4277,34 +4357,6 @@
      "baslik": "Canada’s spy chief points to possible Iranian role in shootings at synagogues and US consulate",
      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQb2pmb0RFZFFXS0RIeGlRTkRvNkZkalozNEt4LVk2bEdYbHZOUjN3Q05kYjZHWkZkczVGcjdobm5VR0lzRlhYSm05ck5JUU9kRVg4U1QzMWV6U2FyZWdyckN3S1IxQUFMdEVSaTJnUlNGeXFuZ25McTBsZXBSR1NJaS1mSktzM0t4SEVKTklNNjJudkpiRnFGUnB6SEhPVVBhbFlxTDZJek83dEVXUk5vSzgtT1JZbGFtcnpIaWRUNHpmWjdVdFUxYVkyS29oclVndERaRjBn?oc=5",
      "zaman": "2026-12-16T20:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Police find over 200 pounds of cocaine hidden in fake onions in Spain: \"Operation with many layers\"",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CBS News",
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T12:30+00:00",
-   "son": "2026-12-16T20:15+00:00",
-   "hikaye": [
-    "ispanya-siyaset"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Spanish police find 100 kg of cocaine hidden in fake onions",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdktyLU1UekItUXRqT2FRNlJRU3RaNlJnVWl6d2dHZnNsdjl2UEIyUUt4UVFUZ3EtdVpIRnVjbXk5anBRcGk4NHJpVWhtTXNUcVdtZ0dfTzB5dkMtVnFBY0luSjlvNVp2MnBsQWNVN3ItTG9nNFFDdHV3RUlDY3JnVVIteFpoV0tFSzBoLXkteDJyQmotUU8xYjRtaw?oc=5",
-     "zaman": "2026-12-16T12:30+00:00"
-    },
-    {
-     "kaynak": "CBS News",
-     "baslik": "Police find over 200 pounds of cocaine hidden in fake onions in Spain: \"Operation with many layers\"",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rNVA5ZDZ5MFdkSU1rU2NCdkpfeUJVOF9hSndxNFpOT0l0TkQ1OGpNaTNPc3hzazJKZ1dHWUNZdlNHam9XaEdreGNaWTk3RHdwb05WbkRWcXdKOFM1MzVPeFNZRFFRUk8welRVN1ppNFdSYmljeWdFaDVaYjNvalU?oc=5",
-     "zaman": "2026-12-16T20:15+00:00"
     }
    ]
   },
@@ -4902,40 +4954,6 @@
    ]
   },
   {
-   "baslik": "Databricks valued at $236 billion in latest funding round",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Reuters",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-16T12:30+00:00",
-   "son": "2026-12-16T14:15+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Cybersecurity company Cyera valued at $20 billion in latest funding round",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM0JWTnNsc1czSXY0Q1VqTldMX2F0dlpibjlEWU4wZDNMOXVab1FvUUxmSmRuMWg0VU5vWGpXNU4ybm1MRVkxdlUwMVBVRE5FZlI5V2pxQnB2OVE2LTVEeXNBZ3UwaGQ0a3FSS3FGR2d4dmhPZDFTVDNwLW5rRlNaN2hUTmdGYVE1S3Z3ZUdNc1c2WFBtQWVsLXRWNF9VZ3puNWNZNzRjb1ZaS2VoOHdmcXZnNA?oc=5",
-     "zaman": "2026-12-16T12:30+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Israeli-founded data security firm Cyera valued at $20 billion after latest funding round",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNS0hjX3N1c1RJbm10YV93LU8ta1JkbGczVnpkbTVtUUQ0SUJ4WGREZjVDMy1BRmtVZDJDbWZHRjliUEdjQzdkUF9MODNISjBORWNqcHMxeDluWFBWcmI0bjVBQThjajFKVXZMWVdKeGdxbV9HNWNDbmVOYlpqOXNQbmFCR05vWENFZXBYT3MwTEF2MzBBa2hvdFNDWmVWXzBLdHdlM3ZkWG5QeERxQWlYZXhDRWNTamdHVWVEdlRfajdCdXgtV0hGUnA4Y2dRa0E?oc=5",
-     "zaman": "2026-12-16T13:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Databricks valued at $236 billion in latest funding round",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEJra0RJbTZQZHphX1VlOU92WUF4YWlyMUhrejQtMmJMempCMURUQkJoeVJiU3BFQ1BYNEI1VHJfQTFGUkpxM2dPYmVnRkhSZmh6ZDVOU1JnbEl1RTFFSlMyZHNuTjNsbWpmSVNYS3FMVEhwWlpSbzBLcm9RYmIyalI5dEFlbFQtdEk3eGdUVmJGdVA1V1N3bEpZWmIySms?oc=5",
-     "zaman": "2026-12-16T14:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5045,6 +5063,58 @@
      "baslik": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
      "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
      "zaman": "2026-12-16T12:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Can the government, and billions of dollars, make flying safer and more efficient?",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-16T17:01+00:00",
+   "son": "2026-12-17T05:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Can the government, and billions of dollars, make flying safer and more efficient?",
+     "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+     "zaman": "2026-12-16T17:01+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Can the government, and billions of dollars, make flying safer and more efficient?",
+     "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+     "zaman": "2026-12-17T05:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Conjoined twins die in Gaza as Israeli siege blocks medical evacuation",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Middle East Eye"
+   ],
+   "ilk": "2026-12-16T18:15+00:00",
+   "son": "2026-12-17T05:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
+     "link": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
+     "zaman": "2026-12-16T18:15+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Conjoined twins die in Gaza as Israeli siege blocks medical evacuation",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYzJtcEt0YlV0WnFKTm1FZzAtTVYzTXIweUd6Uzg5RVRKbEd2ZjZ3cEhEMzBqajB5XzR5U2dTT1lHX3ZGY1prSnYxRUJpWWR5Snc4TEpBR1JYUHIzaFBuVXM1SmJtR0tQT28tMU9FanAxTzRjcUMyZ3BLMWlRZGRuNEN5OGhtZkN0TFRFMmthYURyX2IwaVQtbncyenRTVE5F?oc=5",
+     "zaman": "2026-12-17T05:30+00:00"
     }
    ]
   },
@@ -6387,6 +6457,32 @@
    ]
   },
   {
+   "baslik": "Guggenheim & Mark Walter’s insurers no longer under DOJ probe, Dodgers owner now negotiating to avoid indictments",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Dodgers Digest"
+   ],
+   "ilk": "2026-12-16T21:30+00:00",
+   "son": "2026-12-16T23:45+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Guggenheim, Walter’s Insurers No Longer Subject of DOJ Probe",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOWUtOUdhelpURlVHQVkxNTBoQ2NkcGt1dEVxSkZudGw0WHZSeXktZ2I1bXVhYWFiTU5GNC1BS3U2VzBZV2lNc2taVWpXbXZia2hQTWF2TXdDcUxkZmZvcHg1UlFKWGo4Z0NVT3NoaGphMXdPVFhjR3htb1ZuSy00QUZGWWxjdndhdWo2UUxqSzhfaTlvOUhjd2NEYzVqenVDSUJuaXJnZlhSNzI2M08zTw?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    },
+    {
+     "kaynak": "Dodgers Digest",
+     "baslik": "Guggenheim & Mark Walter’s insurers no longer under DOJ probe, Dodgers owner now negotiating to avoid indictments",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNUVKdEtONDJOUFNrLWRFdWhsRVlzZ1VlMU5LLTNzdUR0eEMyZ2F0LXA2Ny15UjdOUzBSa3M4Q00tY1o2SXl5LXlxd2YxVXhIMU03OTNkcjFicVZsS1hycGdudXRtbFNtUnVNWmJvNzE2dndpbG5mU3h5RlJUOUp5NWhpdUpXMDVaSlFtdHpjLURjd3dDMmNjYUJoTkRhX0xyQUp5WTVtRUJDTlloYkNoSHpyMVB6MkstS0FvSmdabTF4bFhZVVBlcWs2TGFEOXlySlNjSnJ5QWVBbVNFZWs0bg?oc=5",
+     "zaman": "2026-12-16T23:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -6409,116 +6505,6 @@
      "baslik": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTWYtYkR5LXlYUW9kS1hZWktfcU9NUUJsa25KSWlrY3dGSlJMQTFfaFJVT0FYcWpKSzZER2NhWE4tTEh3dGNycjVyX0pqRG02eVduSk1xN2pFRmRrcURxQmkyamExRUJTRmNxV0RseEhUOVA3SWlha2hVOUZMQzk5dE9ILXB0YkdtZmlXSmRmLVozcWZFM3dNemxTNEpOdGJVZEHSAacBQVVfeXFMTnBqa1RUaEk2UWJyendWRV9fMHVDOWVCSEtlY2hPbWtUemZ3SXJTY1BsVnNST2w4RWV6N1JKNUFMV05PRTFTQXV2dV95a2ZIVjJqUDB1WFlYRVVmSkprRzhCSHJEbWtuQzVGeHRqWUNlZmhMWUhxbk42TUdfUTI3SUJ2bXU0OXNrc1dLUW5DTXlkWi1pZG9jS2p1YzN1aldLdWVESHB6TUk?oc=5",
      "zaman": "2026-12-16T23:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Minnesota faces obstacles to prosecuting the immigration officer charged in Alex Pretti’s death",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "BBC World"
-   ],
-   "ilk": "2026-12-16T19:15+00:00",
-   "son": "2026-12-16T23:30+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "US immigration agent charged over death of Alex Pretti still being sought",
-     "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-16T19:15+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Minnesota faces obstacles to prosecuting the immigration officer charged in Alex Pretti’s death",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNHZXWndMc0wybm80bHoydjg2TERZbDFkWmdfVE5UZ0xaTGFYZElWMEpnb2lnVHFCbUI1bHVudkJCekNsZktISmJHd3U4bndVNjRvcGt3Y0l3bjZKNWtFYXFmZEZHdWhJLXBfdGR5QkJ1cjdPNUU1RVVWNlZZT2EwNC1aOXd6aHhkYk41M0JBTzlDcF9QZVZTWGg2N0V6TFEyS1BUa2JaSWkwNFpa?oc=5",
-     "zaman": "2026-12-16T23:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Canada, Brazil, Mexico to deepen trade ties after G20 talks",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T21:45+00:00",
-   "son": "2026-12-16T23:30+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Mexico will continue pushing for trade deal with US after boosting ties with Brazil and Canada",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM0c3VHlwQ0FDZFRHdjlJamtmSk9jdzU3YkJPUk5oc216RDVMeWp2VkZEUmNzNVpseTBmcDZjV1gtNkxGRi1fSVV3ZkpXTHFtdnVnaFdfQ05JRkxka1JpajViQ1NtVDNKUUhvT0Z0NUhaWHJvb1B3dzlhV29GazI3QTVtLUZ0amtZQkd3NUhMal8xRk10MVliZ1NCbE1TYUF4aVFtZzBn?oc=5",
-     "zaman": "2026-12-16T21:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Canada, Brazil, Mexico to deepen trade ties after G20 talks",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXFQaHBWYXpkVUpJLVdGZHFXc2w0VFRYV1hrMWtiSHJ6ak53YW5oSWwzejJWNHY0MHdmc0dnUURmS1JJY05mSk5BVTZWN19qNVJEc3dyVms4Z3o5ZnA4OE9RaEk5Nnl6ZE1lMjIyUFRnMUxNSUJIbWlIQmlsZnREZHBNWW9HR0FXLWo2WlFzQVRrQml4ZjJmTWd4aEJ3NEVka2JqVW1sajhkemduR05Odnp3?oc=5",
-     "zaman": "2026-12-16T23:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Israel green-lights new settlement construction for first time under Eisenkot government",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-16T15:31+00:00",
-   "son": "2026-12-16T23:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Israel strikes Lebanon in first attack under new Eisenkot government",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdUszT3F5eXJVZHJkY1VvS0tSNmxHX1N2cVF5LWVieGtLQ3phVzhEdXFpdEpjdWtnc1FjU2hxSVB1OEp1N0JPRmdOclZuWXpBcWg3c2J4blE0R1BfdU9WOHpRMEpXV3d6eHpzM0JzR25RV1E5eS1HQUhDMU1tVUpObHBELU43SWgyN3QwdGJraWhTOUw1dEo4dHRmLTkwTnJRTTdYZThVenM1WEgzMW9r0gG0AUFVX3lxTFBYS1NfRkxPRG9WZ2xiTS1kS2hRS2hQdXRQazRpVjlVeGlSR0piTGpLdDc5bFVLY2NCTnZPM09VSUpYWjlOSE9BN2NQSUUwbi1NZE5kaEg3cXhXYjFWbE9kWDI2ckRqOWVBVE1COVdLZ3BsNTdodWtTdEYyUEpBanE4bGVkRzFxVWFjWVlDb2lDQkFzU1lnTlkzcW8xbmpkNEJWNFVRTWhpb29HQWpBS1pCQ0QwRA?oc=5",
-     "zaman": "2026-12-16T15:31+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Israel greenlights new settlement construction for first time under Eisenkot government",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY3daRWc0Q1lYUlZjc1l0S3AzR2lXbTZmMFZLUGZXZ0FVZV81YkJMNS11dmUzWWxDd1pPWU5Zal85Rm5GSkp4Z1JTS2xwWERoSVdQWVRlajdGTHR2emZMb3hMMFBpZ2RJNGJpTkt5eEZxWmFHRmVKRHBDMnpRcnY3eF92aENLMF82M2M1X29Pb1FuSTlaVXVTTERTRmlEbVp3TmlxdnU1ZWNHTDJFVWVTSlBvQ0hIRlBkSmfSAb8BQVVfeXFMTmFkTFVJeXVGTWl4SzZCN0JvUEdrNEtFVjdKZDVYdUJHdUdBNTBwcnl0WVJsd1phcUMxZk9DdVVpbFExeHZSTjVub2w3OEZ3SkZ3WUVYck56dXdKaFg0X0l4OHpFUnhaYzRBa3laNTNBV0RHRnFDemh1eDdyOTgyVllVNnh3SFBkOWxhS0V4Sl83cS1FUTJnYXJzbFlwV0x4TmZjSko1TURlaEtkZFpSeGNDYk00RDRkTzl6bjMyeEU?oc=5",
-     "zaman": "2026-12-16T22:45+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Israel green-lights new settlement construction for first time under Eisenkot government",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeFp0Vm9pWFRaajBKdTZETl9yYi13aTFYZU4xVDhScGUyckhrY2hZSXhzQjFpak5OLUExbUZFc2Z6U05rLWxqdWpwTjd2dzlNU3RzX3RWNDRPWWVncWw5TFFtOWRzT0h0SkxxeWFRRWVUWjNsTmE2R3praDVzWkwyWkVGeE9BcGtyakRTSGlraXdPUHBCSFJ4aFhQRG9pQjJzaTlxRmJrU2JkbDdENldZNlZDSWlZMlNER2dMejJRWTVtNHFzWF85QVh3a2RoUnc?oc=5",
-     "zaman": "2026-12-16T23:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Burnham Vows Tough Decisions to Shape UK’s Next Decade",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-16T17:15+00:00",
-   "son": "2026-12-16T23:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Burnham Vows Tough Decisions in Plan to Shape UK’s Next Decade",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnp2dmljOG9HMlRiVXFzSU11ZVVqT3VNVUVOaEZtdWM1RTJUM2o5dHRPemwzaXNsZjYwSzBKOVdNeEhiUHZiZ1ZFV0hBNFBIOTFsLXE0Q1pHWVdpR18wdFRzYTZEY2xSUlY2dEgyajlXVGFXNVZ3RDVtWVMxM0VwbzNzRW1mMHo4REF4bTZOcUczZV92Zmhfa2FQZnE0bUxQVjZDZmNwYzhQeUJRQWp0bGxQUQ?oc=5",
-     "zaman": "2026-12-16T17:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Burnham Vows Tough Decisions to Shape UK’s Next Decade",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnp2dmljOG9HMlRiVXFzSU11ZVVqT3VNVUVOaEZtdWM1RTJUM2o5dHRPemwzaXNsZjYwSzBKOVdNeEhiUHZiZ1ZFV0hBNFBIOTFsLXE0Q1pHWVdpR18wdFRzYTZEY2xSUlY2dEgyajlXVGFXNVZ3RDVtWVMxM0VwbzNzRW1mMHo4REF4bTZOcUczZV92Zmhfa2FQZnE0bUxQVjZDZmNwYzhQeUJRQWp0bGxQUQ?oc=5",
-     "zaman": "2026-12-16T23:15+00:00"
     }
    ]
   }
