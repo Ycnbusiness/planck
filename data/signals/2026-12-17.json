@@ -342,5 +342,123 @@
  "ogle_taramasi": {
   "pencere": "17.12 07:00 → 12:40 TSİ",
   "not": "Ana akış adayı yok. Sabah taramasından sonra yeni büyük gelişme düşmedi; 16.12'de kaçan eyalet YZ davası olasılıksız Dosya maddesi olarak eklendi. ECB kararı 16:15 TSİ'de (henüz açıklanmadı) — akşam turu bakar. Ses ve İz 07.12'de kapandığı için aday listesine satır eklenmedi."
+ },
+ "aksam": {
+  "scan_window": "17.12 08:00 → 20:15 TSİ",
+  "risk_degisim": {
+   "abd-cin-teknoloji": [
+    63,
+    64
+   ],
+   "siber": [
+    48,
+    49
+   ]
+  },
+  "events": [
+   {
+    "id": "amb-ucuncu-artirim",
+    "risk": "enerji",
+    "delta": 0,
+    "turkiye_bagi": 1,
+    "kuresel_onem": "Δ0; haber kapısı 2+1+1=4",
+    "yonlendirme": "Dosya",
+    "sources": [
+     "euronews",
+     "reuters",
+     "ap",
+     "dw",
+     "aa",
+     "cnbc",
+     "guardian"
+    ]
+   },
+   {
+    "id": "tiktok-ab-ceza",
+    "risk": null,
+    "delta": 0,
+    "turkiye_bagi": 0,
+    "haber_kapisi": {
+     "olcek": 2,
+     "yenilik": 2,
+     "acik_uc": 1
+    },
+    "yonlendirme": "Dosya (pq yok)",
+    "sources": [
+     "euronews",
+     "dw",
+     "aljazeera",
+     "cnbc",
+     "reuters",
+     "ap",
+     "guardian"
+    ]
+   },
+   {
+    "id": "cin-otomobil-kongre",
+    "risk": "abd-cin-teknoloji",
+    "delta": 1,
+    "turkiye_bagi": 0,
+    "kuresel_onem": "1×2=2",
+    "yonlendirme": "Dosya (sabahki maddenin güncellemesi)",
+    "sources": [
+     "cnbc",
+     "claimsjournal/bloomberg",
+     "yahoo finance"
+    ]
+   },
+   {
+    "id": "siber-principal-yz",
+    "risk": "siber",
+    "delta": 1,
+    "turkiye_bagi": 1,
+    "kuresel_onem": "1×2=2",
+    "yonlendirme": "Dosya (güncelleme)",
+    "sources": [
+     "cnbc",
+     "bloomberg"
+    ],
+    "not": "Schwab Thinkorswim kesintisi yalnız CNBC kaynaklı; kullanılmadı."
+   },
+   {
+    "id": "bm-baris-gucu-dort",
+    "risk": "catisma",
+    "delta": 0,
+    "yonlendirme": "Dosya (ölü sayısı 2→4)",
+    "sources": [
+     "aljazeera",
+     "aa",
+     "washington post",
+     "reuters",
+     "euronews"
+    ]
+   },
+   {
+    "id": "duterte-gorevden",
+    "risk": "kurumlar",
+    "delta": 0,
+    "turkiye_bagi": 0,
+    "haber_kapisi": {
+     "olcek": 1,
+     "yenilik": 2,
+     "acik_uc": 1
+    },
+    "yonlendirme": "Dosya",
+    "sources": [
+     "ap",
+     "npr",
+     "nyt",
+     "aljazeera"
+    ]
+   }
+  ],
+  "elenen": [
+   "Epstein dosyaları vetosu ve Meclis'in veto aşımı (ABD iç siyaseti, Dosya kapasitesi)",
+   "UCM'nin iki Venezuelalı yetkili için tutuklama kararı (süren yargı süreci)",
+   "Cibuti açıklarında Suudi bağlantılı tanker yangını (neden belirsiz)",
+   "Fed'den Hammack'ın artırım sözleri (tek yayıncı)",
+   "Alice Huang iddianamesi (süren dava)"
+  ],
+  "ana_akis_adayi": "Yok (≥12 olay çıkmadı)"
  }
 }
