@@ -1,19 +1,14 @@
 {
- "guncelleme": "2026-12-17T01:31+00:00",
+ "guncelleme": "2026-12-17T01:45+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2346,
+ "kume_sayisi": 2344,
  "hatali_akislar": {
-  "Times of Israel": "HTTP Error 503: Service Unavailable",
-  "Middle East Eye": "HTTP Error 503: Service Unavailable",
-  "Google News: Reuters": "HTTP Error 503: Service Unavailable",
-  "Google News: AP": "HTTP Error 503: Service Unavailable",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
   "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
-  "Google News TR": "HTTP Error 503: Service Unavailable",
-  "Google News World": "HTTP Error 503: Service Unavailable",
-  "Google News Business": "HTTP Error 503: Service Unavailable",
-  "GDELT": "HTTP Error 429: Too Many Requests"
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 251,
+ "iki_kaynakli": 252,
  "kumeler": [
   {
    "baslik": "Supreme Court to Hear Appeal on Carroll Verdict Against Trump",
@@ -2164,47 +2159,30 @@
    ]
   },
   {
-   "baslik": "PSG beat Mamelodi Sundowns 2-0 in Qatar to retain FIFA Intercontinental Cup title",
-   "kaynak_sayisi": 3,
+   "baslik": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Al Jazeera",
-    "Euronews",
-    "Reuters"
+    "CNBC Top",
+    "CNBC World"
    ],
-   "ilk": "2026-12-16T13:31+00:00",
-   "son": "2026-12-16T19:31+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "ilk": "2026-12-17T01:31+00:00",
+   "son": "2026-12-17T01:45+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "PSG vs Mamelodi Sundown LIVE: FIFA Intercontinental Cup Final",
-     "link": "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final?traffic_source=rss",
-     "zaman": "2026-12-16T13:31+00:00"
+     "kaynak": "CNBC World",
+     "baslik": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+     "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+     "zaman": "2026-12-17T01:31+00:00"
     },
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "PSG vs Mamelodi Sundowns LIVE: FIFA Intercontinental Cup Final",
-     "link": "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final?traffic_source=rss",
-     "zaman": "2026-12-16T16:15+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
-     "link": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
-     "zaman": "2026-12-16T18:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "PSG beat Mamelodi Sundowns to retain Intercontinental Cup",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb0xCWkRpSmhCVEdDdUh3UFJhWE1XUnJfXzBlU25ZNXRWY2NrUnVTM1d2MXc0SWVaTFZ3U1laUDA3Q0tYRnVINVhQMFd5VFdCYV8wdjVBbk1FN21fVUNaLThqNTdESnd5QXNlRE5rbU5kaUZGQmp0NHFiTTd2Y3VuYlozVWxVVkkxVTlZSUV3b3JTZVQtR1lmN3MxVElxV2JZU0d1U2ZYWQ?oc=5",
-     "zaman": "2026-12-16T18:45+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "PSG beat Mamelodi Sundowns 2-0 in Qatar to retain FIFA Intercontinental Cup title",
-     "link": "https://www.euronews.com/2026/12/16/psg-beat-mamelodi-sundowns-2-0-in-qatar-to-retain-fifa-intercontinental-cup-title",
-     "zaman": "2026-12-16T19:31+00:00"
+     "kaynak": "CNBC Top",
+     "baslik": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+     "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+     "zaman": "2026-12-17T01:45+00:00"
     }
    ]
   },
@@ -2839,34 +2817,6 @@
      "baslik": "Stock market today: Dow, S&P 500, Nasdaq rebound as Nvidia, Micron lead chip sector higher",
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRnNkWTl3M1B1elZVUU43d0lPSjE1YkJxNHJna2NpZjBoeDNqYk9VZmx0bFRSaU8xdy1BTExMWWpjY2RHUWJVSDgwVDRzTzZEdExLdnhpZlE1VUdvWDFBS1RFTVdCQUJWd3pnY21VaU5rbVJob0ZHRnhObENNYUFha0hlR2JVVUpYTnFzOXhST2Z4aVhiemtXbm9tTldpVzFRc0N5YmZVakpWQ29GUkdHcWpvYlI0c3NGZXMtZzBkYzg1LS03ZGp4VmFseGRSeUFCVms3aw?oc=5",
      "zaman": "2026-12-16T22:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "G20 Wins Include US-China Chip Cooperation After Private Dinner",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-16T09:45+00:00",
-   "son": "2026-12-16T22:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "G20 Wins Include US-China Chip Cooperation After Private Dinner",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG13R3RjcVNMUmMyUXdZSkpJbkQ2RklRUzNYV0hyNXVEVF95UkwzODdENXJWbGJ1SmtHbXVTa3BHRjVYSUFjeVlRWXRUTzJrTzRaLVZDbzRzdURQVjY5Z3V6ZmRWY0lNMXNzT0pQS09MTmdraHZIM21WUjN5WFJKUkltZGVIU1MxWllJR21odV82TmJRZ29CQmhHMms1X2VqWU5wNDVGaVRpdi0tR1dzM2UyelNmRnZG?oc=5",
-     "zaman": "2026-12-16T09:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "G20 Wins Include US-China Chip Cooperation After Private Dinner",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG13R3RjcVNMUmMyUXdZSkpJbkQ2RklRUzNYV0hyNXVEVF95UkwzODdENXJWbGJ1SmtHbXVTa3BHRjVYSUFjeVlRWXRUTzJrTzRaLVZDbzRzdURQVjY5Z3V6ZmRWY0lNMXNzT0pQS09MTmdraHZIM21WUjN5WFJKUkltZGVIU1MxWllJR21odV82TmJRZ29CQmhHMms1X2VqWU5wNDVGaVRpdi0tR1dzM2UyelNmRnZG?oc=5",
-     "zaman": "2026-12-16T22:01+00:00"
     }
    ]
   },
@@ -3720,6 +3670,51 @@
      "baslik": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
      "link": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
      "zaman": "2026-12-16T19:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "PSG beat Mamelodi Sundowns 2-0 in Qatar to retain FIFA Intercontinental Cup title",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Euronews",
+    "Reuters"
+   ],
+   "ilk": "2026-12-16T13:31+00:00",
+   "son": "2026-12-16T19:31+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "PSG vs Mamelodi Sundown LIVE: FIFA Intercontinental Cup Final",
+     "link": "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final?traffic_source=rss",
+     "zaman": "2026-12-16T13:31+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "PSG vs Mamelodi Sundowns LIVE: FIFA Intercontinental Cup Final",
+     "link": "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final?traffic_source=rss",
+     "zaman": "2026-12-16T16:15+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
+     "link": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
+     "zaman": "2026-12-16T18:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "PSG beat Mamelodi Sundowns to retain Intercontinental Cup",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb0xCWkRpSmhCVEdDdUh3UFJhWE1XUnJfXzBlU25ZNXRWY2NrUnVTM1d2MXc0SWVaTFZ3U1laUDA3Q0tYRnVINVhQMFd5VFdCYV8wdjVBbk1FN21fVUNaLThqNTdESnd5QXNlRE5rbU5kaUZGQmp0NHFiTTd2Y3VuYlozVWxVVkkxVTlZSUV3b3JTZVQtR1lmN3MxVElxV2JZU0d1U2ZYWQ?oc=5",
+     "zaman": "2026-12-16T18:45+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "PSG beat Mamelodi Sundowns 2-0 in Qatar to retain FIFA Intercontinental Cup title",
+     "link": "https://www.euronews.com/2026/12/16/psg-beat-mamelodi-sundowns-2-0-in-qatar-to-retain-fifa-intercontinental-cup-title",
+     "zaman": "2026-12-16T19:31+00:00"
     }
    ]
   },
@@ -4734,6 +4729,58 @@
      "baslik": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
      "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
      "zaman": "2026-12-16T12:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "FDA'dan kanser tarama testine onay: Tek kan örneğiyle onlarca kanser türü tespit edilebilecek",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Sözcü Gazetesi",
+    "TRT Haber"
+   ],
+   "ilk": "2026-12-16T12:45+00:00",
+   "son": "2026-12-17T01:45+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "TRT Haber",
+     "baslik": "ABD'de tek kan örneğiyle onlarca kanser türünü tarayabilen teste onay verildi",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWFZuT1p3M2ZMeWhzazBXeEpjeEowOWZzR3hQbGgtYlJacnhtRVVXZWxPVjM3VklUalVaMnNJQjRtVDhVcGtEOWtJRGctSERaYnM0eVVVd01ILWU0WmtBS0J5ZkFTVlRTd2N1N0hLSGFneHZrYzh1QVpJYmtOWGdiaFJDLU1iM0FyYUFWUjNnTkpwcG1oVXF5a29OcjNXUWVvcjM1UEVkaHpETU9sSzNlSHFHU3JidHBiRWcwVC13OFdkRGJt?oc=5",
+     "zaman": "2026-12-16T12:45+00:00"
+    },
+    {
+     "kaynak": "Sözcü Gazetesi",
+     "baslik": "FDA'dan kanser tarama testine onay: Tek kan örneğiyle onlarca kanser türü tespit edilebilecek",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CUS1vTERrUjB6V1c3XzN3QjZXWlhGUGFwc0l3Rjd1SENLNHp2YTZTdkExX3Z2d2tSeEpOSl9UYWE0Z0t0WmZGTnNhRHlwZVMydUliQkJPMTFVNjBTQWNta0RLSHBiYUpZTlVNRXI4blpYWFBrUnc?oc=5",
+     "zaman": "2026-12-17T01:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-17T01:45+00:00",
+   "son": "2026-12-17T01:45+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+     "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+     "zaman": "2026-12-17T01:45+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+     "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+     "zaman": "2026-12-17T01:45+00:00"
     }
    ]
   },
@@ -6465,58 +6512,6 @@
      "kaynak": "Bloomberg",
      "baslik": "Watch AI-Fueled Deals Drive Wall St. to Brink of $5T Year",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHFzZjBhTVktdTRVaEVXTXdLNHN5N2ZxSmpjMmE4RjhEQ0k5alA5eXBCOXg5Wk5vbk0tYUJydjBPS0s4emd3UVplbVJHdnVNclkyek5aN012allyVGZnblVaWVNUX2VZak1xN3RScmNkNmRqS2dkckwwTHZObEpodTJCZWRxZ3hWaEVaTkxaMlJaZ2xiLWJzbzlIY3BPU0I1UzZBVGZMMA?oc=5",
-     "zaman": "2026-12-16T21:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "US Sentinel Nuclear Missile Program Delayed By Five Years",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-16T20:45+00:00",
-   "son": "2026-12-16T21:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "US Sentinel Nuclear Missile Program Delayed By Five Years",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZi1kcGNNUS1QUV9KSXRFZlo0MWpWUno2T0lkQ2MyOFc5WksxX2ZKb1JJNUo4ZXVxaVJBWk5QM3p0bkEyd0lQMUI2RnZ5c0JPWnVGSHNpdURBbXd0UVc1cUJaSFkxRWI2N2tKMmV4ZEtSdWRjQ1kxSFFLa0NtTVVHajgzSjl2RXczV1RiZUJPU0V6bTRqVUFLczlqZnUtaXowc0ItR2h4aVhpblZn?oc=5",
-     "zaman": "2026-12-16T20:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "US Sentinel Nuclear Missile Program Delayed By Five Years",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZi1kcGNNUS1QUV9KSXRFZlo0MWpWUno2T0lkQ2MyOFc5WksxX2ZKb1JJNUo4ZXVxaVJBWk5QM3p0bkEyd0lQMUI2RnZ5c0JPWnVGSHNpdURBbXd0UVc1cUJaSFkxRWI2N2tKMmV4ZEtSdWRjQ1kxSFFLa0NtTVVHajgzSjl2RXczV1RiZUJPU0V6bTRqVUFLczlqZnUtaXowc0ItR2h4aVhpblZn?oc=5",
-     "zaman": "2026-12-16T21:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Disney Extends Jimmy Kimmel’s Late-Night Contract by One Year",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "CNBC Top"
-   ],
-   "ilk": "2026-12-16T21:01+00:00",
-   "son": "2026-12-16T21:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
-     "link": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
-     "zaman": "2026-12-16T21:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Disney Extends Jimmy Kimmel’s Late-Night Contract by One Year",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV19aR2dpYlhpek9aQkVabGJneDUzUDZWb0ZjdW9samRfRW0waEw3alZVb1RMRF9SdVVvUC11NFNfSEhFUHJ1U3JMVGVBVjBYaHNHcEdWOXBhVU9tcHdpWnpnSmZHcVc4TEN0bEVwa1Zma1ZiNERHNjF3a1F6RXN6UFh1a0ZXdC1ySV9KdVdwWng0dlNCNURRZkFBOFY4NUp1Zkp1Y2xCYWNuUUpINHY5bThn?oc=5",
      "zaman": "2026-12-16T21:01+00:00"
     }
    ]
