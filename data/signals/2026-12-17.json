@@ -181,6 +181,166 @@
     "https://www.sabah.com.tr/ekonomi/ikinci-randevudan-rakam-cikmadi-7486501"
    ],
    "yonlendirme": "Zayıf sinyal"
+  },
+  {
+   "id": "eyaletler-yz-dava-ogle",
+   "class": "KIRMIZI ÇİZGİ",
+   "risk": "yz",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 6
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Kentucky, New Hampshire, New Mexico ve Rhode Island 16.12'de Rhode Island federal mahkemesinde Anthropic, OpenAI, Alphabet/Google, Meta, SpaceX ve dört Çinli laboratuvara (Alibaba, DeepSeek, Moonshot AI, Z.ai) karşı yüksek riskli modellerin durdurulması talebiyle dava açtı.",
+   "rationale": "Kırmızı çizgi — olasılık yok (süren dava). Haber kapısı 6 → v2.2 md.3: olasılıksız Dosya maddesi. Sabah taraması kaçırmıştı (olay ~16:00 TSİ). Çıkar beyanı: Anthropic davalı. Editör 2. turda YAYINLA. Yarın için emsal sorusu önerisi: '31 Mart 2027'ye kadar başka bir ABD eyaleti ya da federal kurum öncü YZ şirketlerine model güvenliği gerekçesiyle yeni dava açar ya da bu davaya katılır mı?' (açılırken çıkar beyanı).",
+   "sources": [
+    "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
+    "https://spectrumlocalnews.com/us/snplus/business/2026/12/16/4-states-sue-ai-companies",
+    "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+    "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+   ],
+   "yonlendirme": "Dosya (olasılıksız madde, 21:00)",
+   "hikaye": "yz-ekonomisi",
+   "ogle": true,
+   "delta": 0,
+   "sorular": {},
+   "lr": ""
+  },
+  {
+   "id": "epstein-veto-ogle",
+   "class": "YEŞİL",
+   "risk": "abd-kurumlar",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "ABD Başkanı, daha fazla Epstein belgesinin yayımlanmasını zorunlu kılan tasarıyı veto etti; Temsilciler Meclisi veto aşma oylaması planlıyor.",
+   "rationale": "Haber kapısı 3; ABD iç siyaseti, sicilde bağlı soru yok; soruşturma belgeleri ve adı geçen kişiler nedeniyle olasılık konusu yapılmaz. Zayıf sinyal.",
+   "sources": [
+    "AP, NYT, Guardian, Bloomberg, Reuters (akış kümesi, 6 kaynak, 17.12 05:15 UTC)"
+   ],
+   "yonlendirme": "Zayıf sinyal",
+   "ogle": true,
+   "delta": 0,
+   "sorular": {},
+   "lr": ""
+  },
+  {
+   "id": "hindistan-maden-ogle",
+   "class": "YEŞİL",
+   "risk": "",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 0,
+    "puan": 1
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Hindistan'da kömür madeni patlamasında ölü sayısı 33'e yükseldi.",
+   "rationale": "Yerel endüstriyel kaza; haber kapısını geçmedi; şiddet/kayıp olasılık konusu olmaz.",
+   "sources": [
+    "AP, Al Jazeera, BBC, NDTV (akış kümesi, 4 kaynak)"
+   ],
+   "yonlendirme": "Zayıf sinyal",
+   "ogle": true,
+   "delta": 0,
+   "sorular": {},
+   "lr": ""
+  },
+  {
+   "id": "fransa-15-yas-sosyal-medya-ogle",
+   "class": "YEŞİL",
+   "risk": "",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Fransa, 15 yaş altına sosyal medya erişimini yasaklayan tasarının gözden geçirilmiş halini görüşmeye hazırlanıyor.",
+   "rationale": "Beklenen yasama adımı; haber kapısı 3.",
+   "sources": [
+    "France 24, Euronews (akış kümesi, 2 kaynak)"
+   ],
+   "yonlendirme": "Zayıf sinyal",
+   "hikaye": "fransa-siyaset",
+   "ogle": true,
+   "delta": 0,
+   "sorular": {},
+   "lr": ""
+  },
+  {
+   "id": "tcmb-reeskont-ogle",
+   "class": "YEŞİL",
+   "risk": "turkiye-ekonomi",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 0,
+    "puan": 1
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "event": "Resmî Gazete 33463'te TCMB reeskont ve avans faiz oranlarının tespiti tebliği yayımlandı (Bloomberg HT: oranlar düşürüldü; rakam teyit edilmedi).",
+   "rationale": "Politika faizini izleyen teknik ayar; yeni kanıt değil. Rakam iki kaynakla doğrulanmadı.",
+   "sources": [
+    "https://www.bloomberght.com/resmi-gazete-de-bugun-17122026-3797963",
+    "https://www.turkgun.com/gundem/resmi-gazete-17-aralik-2026-kararlari/426823"
+   ],
+   "yonlendirme": "Zayıf sinyal",
+   "ogle": true,
+   "delta": 0,
+   "sorular": {},
+   "lr": ""
+  },
+  {
+   "id": "tr-cinayet-ogle",
+   "class": "KIRMIZI ÇİZGİ",
+   "risk": "",
+   "haber_kapisi": {
+    "olcek": 0,
+    "yenilik": 1,
+    "acik_uc": 0,
+    "puan": 1
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "event": "Sivas'ta bir kamu görevlisinin karıştığı cinayet-intihar olayı (4 kaynaklı akış kümesi).",
+   "rationale": "Kırmızı çizgi — olasılık yok (adı geçen kişilerin hukuki durumu, şiddet). Yayın yok.",
+   "sources": [
+    "Türk basını (akış kümesi, 4 kaynak)"
+   ],
+   "yonlendirme": "Signals (kırmızı çizgi — olasılık yok)",
+   "ogle": true,
+   "delta": 0,
+   "sorular": {},
+   "lr": ""
   }
- ]
+ ],
+ "ogle_taramasi": {
+  "pencere": "17.12 07:00 → 12:40 TSİ",
+  "not": "Ana akış adayı yok. Sabah taramasından sonra yeni büyük gelişme düşmedi; 16.12'de kaçan eyalet YZ davası olasılıksız Dosya maddesi olarak eklendi. ECB kararı 16:15 TSİ'de (henüz açıklanmadı) — akşam turu bakar. Ses ve İz 07.12'de kapandığı için aday listesine satır eklenmedi."
+ }
 }
