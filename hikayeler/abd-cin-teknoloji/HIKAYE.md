@@ -28,6 +28,7 @@ ABD, Kasım'da Çin'e uzaktan hesaplama erişimini kısıtlayan yeni bir çip ku
 | 2026-12-11 | ABD | Bazı kuantum ve yarı iletken teknolojilerine ihracat lisansı şartı | ayrışma | orta | zayıf | Reuters, Bloomberg, AA |
 | 16.12.2026 | Samsung | Teksas yatırımını 133 milyar dolara çıkardı, 3 yeni fab | ABD'de üretim yönünde | güçlü (sermaye taahhüdü) | — | CNBC, Reuters |
 | 2026-12-16 | Samsung, Apple–Micron | Samsung Teksas yatırımını 133 mlr $'a çıkardı (3 yeni fab); Apple, Micron ile 8,5 mlr $ ABD üretimi bellek anlaşması | ABD'de tedarik yerlileşmesi | sicilde ilgili açık soru yok | orta | CNBC, Reuters |
+| 2026-12-17 | ABD Kongresi | Çin bağlantılı araç yasağını (2042'ye kadar) iki kanattan geçirip Trump'a gönderdi | ayrışma | ABD–Çin teknoloji ayrışması (2031) %64 | güçlü | CBT News, SAFE, OODA |
 
 ## Denge
 Kısıtlama yönü güçleniyor (bedelli kural + kaçakçılık bulgusu), ama Başkan'ın ticaret ateşkesine verdiği önem genel yasağı frenliyor: H200 askıya alma %29.
