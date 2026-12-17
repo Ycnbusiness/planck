@@ -1,9 +1,19 @@
 {
- "guncelleme": "2026-12-17T01:15+00:00",
+ "guncelleme": "2026-12-17T01:31+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2345,
- "hatali_akislar": {},
- "iki_kaynakli": 254,
+ "kume_sayisi": 2346,
+ "hatali_akislar": {
+  "Times of Israel": "HTTP Error 503: Service Unavailable",
+  "Middle East Eye": "HTTP Error 503: Service Unavailable",
+  "Google News: Reuters": "HTTP Error 503: Service Unavailable",
+  "Google News: AP": "HTTP Error 503: Service Unavailable",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "Google News TR": "HTTP Error 503: Service Unavailable",
+  "Google News World": "HTTP Error 503: Service Unavailable",
+  "Google News Business": "HTTP Error 503: Service Unavailable",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 251,
  "kumeler": [
   {
    "baslik": "Supreme Court to Hear Appeal on Carroll Verdict Against Trump",
@@ -982,77 +992,6 @@
    ]
   },
   {
-   "baslik": "Anthropic stock falls as states sue to halt advanced AI development",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Axios",
-    "Yahoo Finance",
-    "Yahoo Finance Singapore"
-   ],
-   "ilk": "2026-12-16T13:31+00:00",
-   "son": "2026-12-16T19:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Axios",
-     "baslik": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
-     "zaman": "2026-12-16T13:31+00:00"
-    },
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "Anthropic stock climbs 4% even as states sue to halt advanced AI development",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMHNHVVhUSUwxc0JaWmNRSVBSTW9DYXc5ckFWdk94QVJwWnhaV2xQR3k1RDVnRHZnOTVDbTN2eGFNRnc4OUZNaExnU1JDMlZSOFZUQnN3ZW9uVFFuUVdxVDFUR1NVY3ZFc2Ewam91bjBhQmZSM0Vad0lKWjBLQ2lsR242dWxta0FVaXlDQlNPMWVWRlQ3TkhRaFJROEtmMFc2c2Qwa3Vvd3lzTm9wTEFsSGZGY2U0dWozMndiT0NFcTEzV0MxYklBc1lCOUU2X1g1?oc=5",
-     "zaman": "2026-12-16T18:45+00:00"
-    },
-    {
-     "kaynak": "Yahoo Finance Singapore",
-     "baslik": "Anthropic stock falls as states sue to halt advanced AI development",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaW8tSEhNX19Qb251RDd0X3Q3Tm1hNVdTZ1pBUXpuWm91VVhKTDZydXA4bnphbFNSVzdscGp3MkNWVk5MVjBWR2ItcHdhb3J5V3I3RE9VYmFRSXRrdTZOMGNyMG9qTkJEVkpZajE0TEtySnJRMzNOd3BXdlVBQ0xOZ3Q2VWNTTlhSdzlobTFCRFFFQzdkcnBfV1Qxaml1bEpMY1F1T2NwMTFqbTd6a0FrWEt4TWQzRERTSF9KWVdKRGxQUQ?oc=5",
-     "zaman": "2026-12-16T19:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Four oil tankers on fire in Strait of Hormuz, Iran’s IRGC says",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Middle East Eye",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-16T17:31+00:00",
-   "son": "2026-12-16T19:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi",
-    "petrol-akaryakit"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Iran says 4 oil tankers hit by explosions, catch fire near Strait of Hormuz",
-     "link": "https://www.aa.com.tr/en/us-israel-iran-war/iran-says-4-oil-tankers-hit-by-explosions-catch-fire-near-strait-of-hormuz/4161811",
-     "zaman": "2026-12-16T17:31+00:00"
-    },
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "IRGC says four oil tankers exploded near Strait of Hormuz",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPay1LdnJqMU40dUQxcEVwUmxTcldOUDg1TjdUY3FJUHJzM2JacXpVVWVRbjNGbDBSeENUaTFCelh6WVAzNmZ3VXFXNmIwX1NrTzJFVVJTNEpVMmp4SkozemZlZjhzMGJFREh1UVJfYWMxLVdPRUFwYThuX1dPeTNmZlZBZVhUdWJaa3QyTDREblp2VG1PYlV5WC1Ubm9LcU5GUmhhSlB4elFMRVFRbGI3Vw?oc=5",
-     "zaman": "2026-12-16T18:01+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Four oil tankers on fire in Strait of Hormuz, Iran’s IRGC says",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS2l2eUh0Mkt0NFdzbHkzSElhUUJhOUhoYU9pNVJpZE4ybTdaZURtbHBDcE5LTUZFOTR0WS14QWY4SHYwNENoT2NBNmNRLXU4YTVweGFnNHA1LTVFSjVtQTYzMmk3N2VJNUJ3bW9IT2RlQkpaVFZCak1RdTdkOXJueUlTei1tRGpkWk1sbkZEWGVoMTMyU3E1RXR1T1ZfZkFySVhocU10WDdGQQ?oc=5",
-     "zaman": "2026-12-16T19:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -1239,6 +1178,135 @@
      "baslik": "Minneapolis locals react as an immigration officer is charged with murder for shooting Alex Pretti",
      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUS10UDNzc3FkNWQ2T0pJaUhqa01WLWpLRzdyZ1luamJXX2R5anZySzdmOWtpbHdzc2tseFRLZTBPQ1U0YURxOGNZRmlpdlU2TEZ3d2p0MjFGcWN5alJSaXA3bGw1WW1YclI0dDdtbkhwUTdrSG11ODZoOUJZU3ZKejluVVk2bDByUXJjUFpqZ1ZyOHRSczFaV0xSbU9CWFR0LW11cy1xUUpBc0liTkF4T3VDRUtFVWcxS3A2Ynk5U3l1Vl9SLVBrQ3BmQ19FWXN4U0IzdVdUdG1UbXVRZ2VfWlV3VjFOenRfNFZkcg?oc=5",
      "zaman": "2026-12-16T15:50+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Tommy Robinson says he is ‘very happy’ as he avoids jail for harassing journalists – as it happened",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "AP News",
+    "Euronews",
+    "Guardian World",
+    "Reuters"
+   ],
+   "ilk": "2026-12-16T11:58+00:00",
+   "son": "2026-12-16T14:20+00:00",
+   "hikaye": [],
+   "puan": 8,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Tommy Robinson being sentenced for harassing journalists – live updates",
+     "link": "https://www.theguardian.com/uk-news/live/2026/dec/16/tommy-robinson-sentenced-court-harassing-journalists-mailonline-latest-news-updates",
+     "zaman": "2026-12-16T11:58+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Tommy Robinson avoids jail after harassing journalists – live updates",
+     "link": "https://www.theguardian.com/uk-news/live/2026/dec/16/tommy-robinson-sentenced-court-harassing-journalists-mailonline-latest-news-updates",
+     "zaman": "2026-12-16T12:11+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Far-right British activist known as Tommy Robinson avoids jail term for harassing journalists",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdUtQV3FKbWdEdzZ3Mm4zbFZnMVRucnRjc2xTOUx3RVZzQmhIS1hjM1VqOUlPSVlKOWZ0dF9mV1pSWlVmTlF6QkR5R1V1QTZ1MmxXVnVDVU1BazBuV25YTmtNMUJEWmlrUzNaUjFNWHBRaHc3cnpVZkF0S1d6Y3YzMktfVUNJbWppOFY4VzViU3ItOEljdkZtckZBUWk?oc=5",
+     "zaman": "2026-12-16T12:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "UK activist Tommy Robinson spared jail for harassing two journalists",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONG9fcFdfNXB1ODhROTU4U0lGMHItZENzSHpLbFo0SXF5SDQ3VGZndzJGenhaR2J5ZS0tb1lwb3BZZmticXQxd2NzYWJDS3hUdDVkcXJzUUQyUElXaVY1c1pNa1JNY1JvcXYtNlFBOWd4NkNtSGlGZ1JxdnctZVRCRjhXY1JpSGZWckduWm1zRU9Zdl9pb201SVhYc00zT3BBZmRhaWlMZmU4dFBkOURrTEpDMXJrUGFzbGg5a1FiMTg?oc=5",
+     "zaman": "2026-12-16T12:45+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Tommy Robinson says he is ‘very happy’ as he avoids jail for harassing journalists – live updates",
+     "link": "https://www.theguardian.com/uk-news/live/2026/dec/16/tommy-robinson-sentenced-court-harassing-journalists-mailonline-latest-news-updates",
+     "zaman": "2026-12-16T13:00+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "UK far-right activist Tommy Robinson given suspended jail term for harassing journalists",
+     "link": "https://www.euronews.com/2026/12/16/uk-far-right-activist-tommy-robinson-given-suspended-jail-term-for-harassing-journalists",
+     "zaman": "2026-12-16T13:45+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Tommy Robinson says he is ‘very happy’ as he avoids jail for harassing journalists – as it happened",
+     "link": "https://www.theguardian.com/uk-news/live/2026/dec/16/tommy-robinson-sentenced-court-harassing-journalists-mailonline-latest-news-updates",
+     "zaman": "2026-12-16T14:20+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Anthropic stock falls as states sue to halt advanced AI development",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Axios",
+    "Yahoo Finance",
+    "Yahoo Finance Singapore"
+   ],
+   "ilk": "2026-12-16T13:31+00:00",
+   "son": "2026-12-16T19:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "Axios",
+     "baslik": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
+     "zaman": "2026-12-16T13:31+00:00"
+    },
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Anthropic stock climbs 4% even as states sue to halt advanced AI development",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMHNHVVhUSUwxc0JaWmNRSVBSTW9DYXc5ckFWdk94QVJwWnhaV2xQR3k1RDVnRHZnOTVDbTN2eGFNRnc4OUZNaExnU1JDMlZSOFZUQnN3ZW9uVFFuUVdxVDFUR1NVY3ZFc2Ewam91bjBhQmZSM0Vad0lKWjBLQ2lsR242dWxta0FVaXlDQlNPMWVWRlQ3TkhRaFJROEtmMFc2c2Qwa3Vvd3lzTm9wTEFsSGZGY2U0dWozMndiT0NFcTEzV0MxYklBc1lCOUU2X1g1?oc=5",
+     "zaman": "2026-12-16T18:45+00:00"
+    },
+    {
+     "kaynak": "Yahoo Finance Singapore",
+     "baslik": "Anthropic stock falls as states sue to halt advanced AI development",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaW8tSEhNX19Qb251RDd0X3Q3Tm1hNVdTZ1pBUXpuWm91VVhKTDZydXA4bnphbFNSVzdscGp3MkNWVk5MVjBWR2ItcHdhb3J5V3I3RE9VYmFRSXRrdTZOMGNyMG9qTkJEVkpZajE0TEtySnJRMzNOd3BXdlVBQ0xOZ3Q2VWNTTlhSdzlobTFCRFFFQzdkcnBfV1Qxaml1bEpMY1F1T2NwMTFqbTd6a0FrWEt4TWQzRERTSF9KWVdKRGxQUQ?oc=5",
+     "zaman": "2026-12-16T19:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Four oil tankers on fire in Strait of Hormuz, Iran’s IRGC says",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Middle East Eye",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-16T17:31+00:00",
+   "son": "2026-12-16T19:15+00:00",
+   "hikaye": [
+    "abd-iran-savasi",
+    "petrol-akaryakit"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Iran says 4 oil tankers hit by explosions, catch fire near Strait of Hormuz",
+     "link": "https://www.aa.com.tr/en/us-israel-iran-war/iran-says-4-oil-tankers-hit-by-explosions-catch-fire-near-strait-of-hormuz/4161811",
+     "zaman": "2026-12-16T17:31+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "IRGC says four oil tankers exploded near Strait of Hormuz",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPay1LdnJqMU40dUQxcEVwUmxTcldOUDg1TjdUY3FJUHJzM2JacXpVVWVRbjNGbDBSeENUaTFCelh6WVAzNmZ3VXFXNmIwX1NrTzJFVVJTNEpVMmp4SkozemZlZjhzMGJFREh1UVJfYWMxLVdPRUFwYThuX1dPeTNmZlZBZVhUdWJaa3QyTDREblp2VG1PYlV5WC1Ubm9LcU5GUmhhSlB4elFMRVFRbGI3Vw?oc=5",
+     "zaman": "2026-12-16T18:01+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Four oil tankers on fire in Strait of Hormuz, Iran’s IRGC says",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS2l2eUh0Mkt0NFdzbHkzSElhUUJhOUhoYU9pNVJpZE4ybTdaZURtbHBDcE5LTUZFOTR0WS14QWY4SHYwNENoT2NBNmNRLXU4YTVweGFnNHA1LTVFSjVtQTYzMmk3N2VJNUJ3bW9IT2RlQkpaVFZCak1RdTdkOXJueUlTei1tRGpkWk1sbkZEWGVoMTMyU3E1RXR1T1ZfZkFySVhocU10WDdGQQ?oc=5",
+     "zaman": "2026-12-16T19:15+00:00"
     }
    ]
   },
@@ -1606,6 +1674,39 @@
      "baslik": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR3lrd1JnQ21iRHdDYkoxa256Z2VnMEdOR2Npa2ZRbzhPblM5MlUzWjFmaXRZWDJTYmU0MFV3eVFhRmRGcHZNeG9LZnozWHBWQ3F1Ty1zVnBGajl3NEpNY1V2UC1FZnBCMWlBNnpQRmZmRVFKYXZiZGEyMmIxVWc5cm5ZZFFuT2fSAYwBQVVfeXFMT0NGMHZMbG4xX09lVGFPNU9IUUVOdGp4QVM5ZmdKOW5IZjF4QTQ4VWtWa1RHRDJKX1dGMVZhNFVveHVBZ1dNY3k1NDNWZV85eDlUeDNEYVJCR2xqdmE2YkMzOGdjV0ptT2RjTGRXcURscWhWR2tCSDBuSVJFdzE1NTdoYjAtbmFzeHp5Mlg?oc=5",
      "zaman": "2026-12-16T12:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Rescuers in India race to reach dozens trapped underground after mine blast",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "AP News",
+    "NPR",
+    "NPR World"
+   ],
+   "ilk": "2026-12-16T13:45+00:00",
+   "son": "2026-12-17T01:31+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "NPR",
+     "baslik": "Rescuers in India race to reach dozens trapped underground after mine blast",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMFNNVlRJeS0td2lCd1UtLTZoSUQ1b3l1dTQzVEsyWmZOcXV5WVdWR1QtLUpicUFtR2pQOXlkaVZOMGh6bUVfZEppYXJadEpTVFJzN3F2bWl1OTlUcWhTeWtKZjZVNkFOeUZXa2VqRFNHSnRzMVZ6WFZpTlE2THpSdnZ0b3RZRE5qWk5JUEdjZGdicV95Qk9nSmRGRE5DZDdkUjNLZHlUQjJOVkE1RjZaNzFGN3MyU01Zbnc?oc=5",
+     "zaman": "2026-12-16T13:45+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Rescuers in India race to reach dozens of workers trapped underground after coal mine explosion",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWk1sZmpuLWdMV1BYZk5mTEhWX0Fla2Y1Rk5ySTF1TGdfaEtXQ2h0MmVqZmNoLURZcm9mQzllWmFEX1B5c3MxRnVpazUzU2VHSXc0QWktbERJVURTdDVIZ25KdGk5VHVaMFVPaXVUbnpnVnVHbFQ3QnRwSFFkWkx2dDh3S3U5bS1lbGQzT28yMDRyZTlzb1VyVDg2ZFA4NUJhTElZMWZn?oc=5",
+     "zaman": "2026-12-16T15:50+00:00"
+    },
+    {
+     "kaynak": "NPR World",
+     "baslik": "Rescuers in India race to reach dozens trapped underground after mine blast",
+     "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+     "zaman": "2026-12-17T01:31+00:00"
     }
    ]
   },
@@ -2104,39 +2205,6 @@
      "baslik": "PSG beat Mamelodi Sundowns 2-0 in Qatar to retain FIFA Intercontinental Cup title",
      "link": "https://www.euronews.com/2026/12/16/psg-beat-mamelodi-sundowns-2-0-in-qatar-to-retain-fifa-intercontinental-cup-title",
      "zaman": "2026-12-16T19:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "BBC Business",
-    "Guardian Business",
-    "The Independent"
-   ],
-   "ilk": "2026-12-16T12:25+00:00",
-   "son": "2026-12-16T19:15+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "Guardian Business",
-     "baslik": "Kourtney Kardashian Barker’s gummy supplements brand sold for reported $1bn",
-     "link": "https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn",
-     "zaman": "2026-12-16T12:25+00:00"
-    },
-    {
-     "kaynak": "The Independent",
-     "baslik": "Kourtney Kardashian ‘sells’ wellness brand Lemme in reported $1bn deal",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcjVreXVPMFo2Mm1NSUNTV3Z5TFdNLWo3dmhxX04zMmNZcC1mUFdmdFY0V1RIRlNZa1BxZmlEZEc2cllHU3Vfc04xNlVBRGRDeDIxVnloeEZKVlNHUThTZWQ2WVMwSng3OWkzOENiYjV0b2kyZHJZckpHcWFTUTFkSXdRcnM5d1NYc0Zfa1JCMEQ3ZEZLN0tnMC1FZTdZVi1TVjRDX1JMa1ZpR1NUcnI1Z0Nn?oc=5",
-     "zaman": "2026-12-16T15:01+00:00"
-    },
-    {
-     "kaynak": "BBC Business",
-     "baslik": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-     "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-16T19:15+00:00"
     }
    ]
   },
@@ -3656,58 +3724,34 @@
    ]
   },
   {
-   "baslik": "Wall St inches up in choppy trade as AI rebound wobbles, Fed hike bets linger",
-   "kaynak_sayisi": 2,
+   "baslik": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Reuters",
-    "Yahoo Finance"
+    "BBC Business",
+    "Guardian Business",
+    "The Independent"
    ],
-   "ilk": "2026-12-16T18:15+00:00",
+   "ilk": "2026-12-16T12:25+00:00",
    "son": "2026-12-16T19:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi",
-    "abd-ekonomi-fed"
-   ],
-   "puan": 6.5,
+   "hikaye": [],
+   "puan": 6,
    "linkler": [
     {
-     "kaynak": "Reuters",
-     "baslik": "Wall St inches up in choppy trade as AI rebound wobbles, Fed hike bets linger",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
-     "zaman": "2026-12-16T18:15+00:00"
+     "kaynak": "Guardian Business",
+     "baslik": "Kourtney Kardashian Barker’s gummy supplements brand sold for reported $1bn",
+     "link": "https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn",
+     "zaman": "2026-12-16T12:25+00:00"
     },
     {
-     "kaynak": "Yahoo Finance",
-     "baslik": "Wall St inches up in choppy trade as AI rebound wobbles, Fed hike bets linger",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaEQzR19LWDJER3ljZUV5MG1lYnZxOHRFZDZhaUQtRGJyVDlncDIxeWVFZWhLX29xTTdUUy1KdUFuLW9oQndCSjJqRm55NmtST1lzVm5ZUUgxM1Vxb3Y1R29ONlRaWDlLMzVTTVduOGZ3OHRtbUNULXdJVVFRUmFMSFRNaGdJRGxPcVBNb09KOGRzYTA?oc=5",
-     "zaman": "2026-12-16T19:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "AI-Powered Cyberattacks Target The Justice Department",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Forbes",
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T19:01+00:00",
-   "son": "2026-12-16T19:15+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "US Justice Department targeted in AI-powered cyberattacks, Forbes reports",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTViOXJyaUdoaDhEN0tyYms1SXBKLVJVZldlWTBkM05TdkhrWURnVFJ3Z0YtWXRyWERQVmxyY1lyZFItaXo2N2tyODRZRWthNURMWF94WW4ySTVIMkE3NEhiWnk3Zk15M0VsdnQ4Qi1KeEZxMVBaZjJKelFaUTBkWlFHRUI2eXZGNkhjRmN0WEZJU051UnBxUGt2YXlCeFVSbXJMR3hfSWl2UklPX0xPZw?oc=5",
-     "zaman": "2026-12-16T19:01+00:00"
+     "kaynak": "The Independent",
+     "baslik": "Kourtney Kardashian ‘sells’ wellness brand Lemme in reported $1bn deal",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcjVreXVPMFo2Mm1NSUNTV3Z5TFdNLWo3dmhxX04zMmNZcC1mUFdmdFY0V1RIRlNZa1BxZmlEZEc2cllHU3Vfc04xNlVBRGRDeDIxVnloeEZKVlNHUThTZWQ2WVMwSng3OWkzOENiYjV0b2kyZHJZckpHcWFTUTFkSXdRcnM5d1NYc0Zfa1JCMEQ3ZEZLN0tnMC1FZTdZVi1TVjRDX1JMa1ZpR1NUcnI1Z0Nn?oc=5",
+     "zaman": "2026-12-16T15:01+00:00"
     },
     {
-     "kaynak": "Forbes",
-     "baslik": "AI-Powered Cyberattacks Target The Justice Department",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS0hCb2hEZktZYmFYZXFKRjF4TE5aek03a3EtUjdxdG1ua1JQOU9OSVQ2WkV0TEpmZmpwNGhnckN5Rkt4dmVWeU53WlcyajlpUjYwdGdKS0FySjNDOTJQekcwTkZKYjZ4TlBDT1RDV2FEb2EtTUZKM0pYTlA1T01Ha0V5Vi1EN2lwU3JTV1dCZW54QnV1SGdEU0hPdG5tb3RIMVM5MTJCY0c0UG5YX0NJamI0dlhUaXhX?oc=5",
+     "kaynak": "BBC Business",
+     "baslik": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+     "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-16T19:15+00:00"
     }
    ]
@@ -3917,39 +3961,6 @@
    ]
   },
   {
-   "baslik": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Euronews",
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T12:45+00:00",
-   "son": "2026-12-16T15:15+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "UK activist Tommy Robinson spared jail for harassing two journalists",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONG9fcFdfNXB1ODhROTU4U0lGMHItZENzSHpLbFo0SXF5SDQ3VGZndzJGenhaR2J5ZS0tb1lwb3BZZmticXQxd2NzYWJDS3hUdDVkcXJzUUQyUElXaVY1c1pNa1JNY1JvcXYtNlFBOWd4NkNtSGlGZ1JxdnctZVRCRjhXY1JpSGZWckduWm1zRU9Zdl9pb201SVhYc00zT3BBZmRhaWlMZmU4dFBkOURrTEpDMXJrUGFzbGg5a1FiMTg?oc=5",
-     "zaman": "2026-12-16T12:45+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "UK far-right activist Tommy Robinson given suspended jail term for harassing journalists",
-     "link": "https://www.euronews.com/2026/12/16/uk-far-right-activist-tommy-robinson-given-suspended-jail-term-for-harassing-journalists",
-     "zaman": "2026-12-16T13:45+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
-     "link": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
-     "zaman": "2026-12-16T15:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Son dakika... Malatya'da korkutan deprem!",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -4018,6 +4029,63 @@
      "baslik": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVjBrV3hUcjdYMENxS1JYWUFmTUVtZ3VXVjhSOVJpbFU4X3BGd0FfM1JUajlocFBhTXo4XzBrMTlFTEtuZHJWd0ViVnFRcUFnbEFMM09LRW5tTXJWa0VTeXJlb1hjMzd4OVFTNHFmMkxJdEoxTlFqbHloaVRyVVFQUjUzS3Y5YzdvbUlJYg?oc=5",
      "zaman": "2026-12-16T11:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Wall St inches up in choppy trade as AI rebound wobbles, Fed hike bets linger",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Reuters",
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-16T18:15+00:00",
+   "son": "2026-12-16T19:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi",
+    "abd-ekonomi-fed"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Wall St inches up in choppy trade as AI rebound wobbles, Fed hike bets linger",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+     "zaman": "2026-12-16T18:15+00:00"
+    },
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Wall St inches up in choppy trade as AI rebound wobbles, Fed hike bets linger",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaEQzR19LWDJER3ljZUV5MG1lYnZxOHRFZDZhaUQtRGJyVDlncDIxeWVFZWhLX29xTTdUUy1KdUFuLW9oQndCSjJqRm55NmtST1lzVm5ZUUgxM1Vxb3Y1R29ONlRaWDlLMzVTTVduOGZ3OHRtbUNULXdJVVFRUmFMSFRNaGdJRGxPcVBNb09KOGRzYTA?oc=5",
+     "zaman": "2026-12-16T19:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "AI-Powered Cyberattacks Target The Justice Department",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Forbes",
+    "Reuters"
+   ],
+   "ilk": "2026-12-16T19:01+00:00",
+   "son": "2026-12-16T19:15+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "US Justice Department targeted in AI-powered cyberattacks, Forbes reports",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTViOXJyaUdoaDhEN0tyYms1SXBKLVJVZldlWTBkM05TdkhrWURnVFJ3Z0YtWXRyWERQVmxyY1lyZFItaXo2N2tyODRZRWthNURMWF94WW4ySTVIMkE3NEhiWnk3Zk15M0VsdnQ4Qi1KeEZxMVBaZjJKelFaUTBkWlFHRUI2eXZGNkhjRmN0WEZJU051UnBxUGt2YXlCeFVSbXJMR3hfSWl2UklPX0xPZw?oc=5",
+     "zaman": "2026-12-16T19:01+00:00"
+    },
+    {
+     "kaynak": "Forbes",
+     "baslik": "AI-Powered Cyberattacks Target The Justice Department",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS0hCb2hEZktZYmFYZXFKRjF4TE5aek03a3EtUjdxdG1ua1JQOU9OSVQ2WkV0TEpmZmpwNGhnckN5Rkt4dmVWeU53WlcyajlpUjYwdGdKS0FySjNDOTJQekcwTkZKYjZ4TlBDT1RDV2FEb2EtTUZKM0pYTlA1T01Ha0V5Vi1EN2lwU3JTV1dCZW54QnV1SGdEU0hPdG5tb3RIMVM5MTJCY0c0UG5YX0NJamI0dlhUaXhX?oc=5",
+     "zaman": "2026-12-16T19:15+00:00"
     }
    ]
   },
@@ -6450,32 +6518,6 @@
      "baslik": "Disney Extends Jimmy Kimmel’s Late-Night Contract by One Year",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV19aR2dpYlhpek9aQkVabGJneDUzUDZWb0ZjdW9samRfRW0waEw3alZVb1RMRF9SdVVvUC11NFNfSEhFUHJ1U3JMVGVBVjBYaHNHcEdWOXBhVU9tcHdpWnpnSmZHcVc4TEN0bEVwa1Zma1ZiNERHNjF3a1F6RXN6UFh1a0ZXdC1ySV9KdVdwWng0dlNCNURRZkFBOFY4NUp1Zkp1Y2xCYWNuUUpINHY5bThn?oc=5",
      "zaman": "2026-12-16T21:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Fire breaks out at LyondellBasell Channelview, Texas facility North Plant",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T20:01+00:00",
-   "son": "2026-12-16T20:31+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Fire breaks out at LyondellBasell chemical plant in Texas, prompting shelter-in-place order",
-     "link": "https://www.aa.com.tr/en/americas/fire-breaks-out-at-lyondellbasell-chemical-plant-in-texas-prompting-shelter-in-place-order/4161949",
-     "zaman": "2026-12-16T20:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Fire breaks out at LyondellBasell Channelview, Texas facility North Plant",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ0dCWi02VVc0N1VQV1Zwb2dlU093WUVmVnVFOTRKZlpuRGdwZzA4YWZXYS1EOFJpaV84cElXTjdVbnpnaF9wODF3bWtXcVpObDBYTmF4YXRiWlBVR1ZSWVhac25UUEI4SVNDVC15ZXZqa3RGMzI0Sm5qOHRZSDdCLUpjem1jZEgwX3NqSXZEREdJVnp1ejFSZ0Y0ZVpfLWgxVjZ1X19rTDZrTi1NS3NnSUM5bjFHbDd2ODN4Q01n?oc=5",
-     "zaman": "2026-12-16T20:31+00:00"
     }
    ]
   }
