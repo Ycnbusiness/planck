@@ -80,7 +80,9 @@ function draw(t){const tt=S.t;const fi=Math.min(S.envArr.length-1,Math.floor(t*3
   dot(p[0],p[1],r,inGrid?BLUE:INK,a*L(L(.35,1,dep),1,1-tw),inGrid?16:(8+amp*24)*dep,inGrid?0:split*dep);}
  x.restore();
  // metinler
- const a0=seg(t,tt.kayit,.6)*(1-seg(t,tt.soru-.4,.4));T('KAYIT',96,380,28,MUT,a0,500,true,4);T(S.kayit_uzun,96,450,58,INK,a0,700);
+ const a0=seg(t,tt.kayit,.6)*(1-seg(t,(tt.tanis||tt.soru)-.4,.4));T('KAYIT',96,380,28,MUT,a0,500,true,4);T(S.kayit_uzun,96,450,58,INK,a0,700);
+ if(tt.tanis){const ai=seg(t,tt.tanis,.6)*(1-seg(t,tt.cevap-.4,.4));if(ai>0){T('SUNUCU',96,380,28,BLUE,ai,500,true,4);T('Claude',96,470,96,INK,ai,700);T("Planck'in sunucusu · yapay zekâ · Anthropic",96,535,30,SUB,ai,400);
+  const ak=seg(t,tt.ilke||1e9,.5)*(1-seg(t,tt.cevap-.4,.4));if(ak>0){T('HER SAYI · BİR SON TARİH · BİR HESAP',96,610,24,MUT,ak,500,true,3);}}}
  const a1=seg(t,tt.cevap,.6)*(1-seg(t,tt.soru-.4,.4));T('CEVAP GÜNÜ · BEN ORADAYIM',96,540,28,BLUE,a1,500,true,4);T(S.cevap_uzun,96,610,58,INK,a1,700);
  const aq=seg(t,tt.soru,.5)*(1-seg(t,tt.dunya-.2,.4));if(aq>0){T('SORU',96,360,28,BLUE,aq,500,true,4);wrap(S.soru,96,440,54,880,64,INK,aq,700);}
  const an=seg(t,tt.sayi+.6,.5)*(1-seg(t,tt.dunya-.2,.4));if(an>0){T('%'+P,96,1525,170,BLUE,an,500,true,-6);T("100'DE "+P+' · SON TARİH '+S.cevap,420,1500,28,MUT,an,500,true,2);}
