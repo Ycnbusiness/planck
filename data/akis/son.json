@@ -1,9 +1,13 @@
 {
- "guncelleme": "2026-12-17T03:04+00:00",
+ "guncelleme": "2026-12-17T03:15+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2331,
- "hatali_akislar": {},
- "iki_kaynakli": 265,
+ "kume_sayisi": 2329,
+ "hatali_akislar": {
+  "France 24": "not well-formed (invalid token): line 10, column 92",
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 270,
  "kumeler": [
   {
    "baslik": "Supreme Court to Hear Appeal on Carroll Verdict Against Trump",
@@ -509,6 +513,46 @@
      "baslik": "Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSk1qZi0xd3VWWHNPVktVOXBVdEdjSUNJc3FKVFF5a25YT1pXVG53ZzJpTGhVYUNHZC1PWjlGRnoxS3EtRDlmZHZ0cXRaMWs5RlZVU3ZaYk81NzhlVEREZEtPOFdqalVjY1RmczFEbzA4RlNJaUdBZThKRGVRUWtfTmpjaTVkeS1rZlFuaHFVc2cxc1o4eVdjZll3?oc=5",
      "zaman": "2026-12-16T15:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "The Sphere Is Coming to Orlando: 18,000-Seat Venue Proposed Next to Universal’s Epic Universe",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World",
+    "The Hollywood Reporter",
+    "WESH"
+   ],
+   "ilk": "2026-12-16T16:15+00:00",
+   "son": "2026-12-17T03:15+00:00",
+   "hikaye": [],
+   "puan": 9,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
+     "link": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
+     "zaman": "2026-12-16T16:15+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
+     "link": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
+     "zaman": "2026-12-16T17:01+00:00"
+    },
+    {
+     "kaynak": "WESH",
+     "baslik": "Sphere plans immersive 18,000-seat venue near Universal Epic Universe in Orlando",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR0VIZ0d1OEV1dk9uOWZsc0ZTYUQtZkpNYWE2djYtM3ZGeU5rY0s4MmQ5cHg3YzM5aXZ3R2hlaUs1Wm9nWDJTLWRpd2FRTFNJbzZjTmZ2TFhvMVlFX1BIaGV1MWZqb0pEU25xSnZaQ3FIdDZCZXRhNnpmMm4tM0xYTjRfQWEtZDJVRWc?oc=5",
+     "zaman": "2026-12-17T02:15+00:00"
+    },
+    {
+     "kaynak": "The Hollywood Reporter",
+     "baslik": "The Sphere Is Coming to Orlando: 18,000-Seat Venue Proposed Next to Universal’s Epic Universe",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU2JyRDNGSmRkd0pHbVhwMEZ2VWlJZHpIanB4NWRzZHlCM2UzUDZ2ZVVZdVFXVXUyMzd4N2tuYXRuSzNQM2VvSFkzTDhXVHlWZ0NJcV81VXY1dzFRZHF5c2dkZnB6cWJ2MWRKRkdaclVyOFU4V0czamlNZV9pWVdINVIyR3Z2cHFBSGZYUXV6NnpDZTU0ZGVNX3M5WkFQdEhJLVo3WmtleGxBcmxyTWRlVg?oc=5",
+     "zaman": "2026-12-17T03:15+00:00"
     }
    ]
   },
@@ -1370,47 +1414,6 @@
    ]
   },
   {
-   "baslik": "'Thank God we're home' — Ukraine returns 502 POWs on 2nd day of largest prisoner exchange of Russia's war",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "BBC World",
-    "Kyiv Independent",
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T10:45+00:00",
-   "son": "2026-12-16T17:31+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "Russia and Ukraine begin largest prisoner exchange of the war",
-     "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-16T10:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Ukraine and Russia begin second day of biggest prisoner swap",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
-     "zaman": "2026-12-16T12:15+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Ukraine brings home 502 POWs on 2nd day of largest prisoner exchange of Russia's war",
-     "link": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/",
-     "zaman": "2026-12-16T13:45+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "'Thank God we're home' — Ukraine returns 502 POWs on 2nd day of largest prisoner exchange of Russia's war",
-     "link": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/",
-     "zaman": "2026-12-16T17:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Jensen Huang admitted to sex with more foreign nationals in closed testimony, reports say",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1764,39 +1767,6 @@
      "baslik": "Bread sold in 12 states recalled over possible aluminum contamination",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLUV6RFVvREdtOUVCbDBwM01CZ3dBOFpkX1FXbS11emhiX1ZTcVFaak1lY3VfenZySzQwSmstYWFOM2ZxSE9BcVlVaHh0NU5NNExpaGYzWDA5TTBmWlJOSmIxckpKeWNnUmxSOGU4UEJOLWlyNktEWTBuV0NlTGN5WDJkbDVKZHFrWXAxRDI5TWM2LTTSAZgBQVVfeXFMUEtrSi1HRlItTHRHU2xXbDU3b2FXRmNRZUhwekFuOC1KekVGczFGVGRvUlY0bUFQWDl3R3BIRDcyOUFDc0ZaR2gtNlFLcEU5X29sTlNQTUkwWHc0dElUUGptMGp5azB3MWEyQlJpcUlGakpiRHEzVlB5MU1XRXotOG55RWQ5QkZmMWMtbjFINjlOMmlhTFk4Rk0?oc=5",
      "zaman": "2026-12-17T02:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Sphere plans immersive 18,000-seat venue near Universal Epic Universe in Orlando",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World",
-    "WESH"
-   ],
-   "ilk": "2026-12-16T16:15+00:00",
-   "son": "2026-12-17T02:15+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
-     "link": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
-     "zaman": "2026-12-16T16:15+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
-     "link": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
-     "zaman": "2026-12-16T17:01+00:00"
-    },
-    {
-     "kaynak": "WESH",
-     "baslik": "Sphere plans immersive 18,000-seat venue near Universal Epic Universe in Orlando",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR0VIZ0d1OEV1dk9uOWZsc0ZTYUQtZkpNYWE2djYtM3ZGeU5rY0s4MmQ5cHg3YzM5aXZ3R2hlaUs1Wm9nWDJTLWRpd2FRTFNJbzZjTmZ2TFhvMVlFX1BIaGV1MWZqb0pEU25xSnZaQ3FIdDZCZXRhNnpmMm4tM0xYTjRfQWEtZDJVRWc?oc=5",
-     "zaman": "2026-12-17T02:15+00:00"
     }
    ]
   },
@@ -2470,47 +2440,6 @@
    ]
   },
   {
-   "baslik": "Data Center Backlash: Trending News, Latest Updates, Analysis",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-16T19:15+00:00",
-   "son": "2026-12-17T02:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna",
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "War in Ukraine: Trending News, Latest Updates, Analysis",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wMmdmWUgtRFZ4SjNRLXNHQ2tWTkxKcV93M1AwU1JGc0c1TzZyYl9xeXdFRTAyM2lRTlU2ZHVWeU9Rb3M3UDVnTWZBX1VHT1IyRHJZMkhuWDJpeGs?oc=5",
-     "zaman": "2026-12-16T19:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "The Crisis in AI: Trending News, Latest Updates, Analysis",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05elNZWi0zaXlObHRpZ2M1UGhManFaSE1WdU94MHZNenZPZ2QxUkZBNGRYYzhZSTJBdWVUa0w1bTk1amhIXzlhelV1enF4c1VRYkN1ZmN4MA?oc=5",
-     "zaman": "2026-12-16T20:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "The Crisis in AI: Trending News, Latest Updates, Analysis",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05elNZWi0zaXlObHRpZ2M1UGhManFaSE1WdU94MHZNenZPZ2QxUkZBNGRYYzhZSTJBdWVUa0w1bTk1amhIXzlhelV1enF4c1VRYkN1ZmN4MA?oc=5",
-     "zaman": "2026-12-17T01:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Data Center Backlash: Trending News, Latest Updates, Analysis",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxX1llUFZiNFRDOWZybDAtb0xucmNDakxtX2M5akFDVHpmWkpFZG1nUm82bmZrNzA2ZDNDZkE1bGVPN2NzZ01lT3VDNTEwZlFPTW5xOGZsODM1SzZyelE?oc=5",
-     "zaman": "2026-12-17T02:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2563,6 +2492,58 @@
      "baslik": "Microsoft and Amazon join Trump's voluntary AI safety pact",
      "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
      "zaman": "2026-12-17T01:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "The Crisis in AI: Trending News, Latest Updates, Analysis",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T14:31+00:00",
+   "son": "2026-12-17T01:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Ebola Outbreak: Trending News, Latest Updates, Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYTWg0SHpjcGowbDkzU19CZWxONVhhREY4aUI0ZVNmOUhXN09FN2NibTdhczdWM2xfcEhTNjMtVVBRSzdvMUVJOUNsSE5vUWpzaGZ0NWJn?oc=5",
+     "zaman": "2026-12-16T14:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Indonesia Markets: Trending News, Latest Updates, Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pQ1M5eDhWMDM2aW9fZ2gzMkpoemEwUGxXZzBSaFlwSFRJRWNMeVRCUFc1cEF3SV9JQzVfSFNheUl1WFNiNG5ZWkJyNGE4bTRTOFMwX3JzMlN6Zw?oc=5",
+     "zaman": "2026-12-16T18:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "El Niño: Trending News, Latest Updates, Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yZmVvWHkxYVUwMGVyWU9XUTlKZU9kV0FDaTRLWVJzQUFBeWFnVWNXNHlxZzJJZ19taUw3ZzRvdXk0bG02Qi1KejdBSkM?oc=5",
+     "zaman": "2026-12-16T19:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "War in Ukraine: Trending News, Latest Updates, Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wMmdmWUgtRFZ4SjNRLXNHQ2tWTkxKcV93M1AwU1JGc0c1TzZyYl9xeXdFRTAyM2lRTlU2ZHVWeU9Rb3M3UDVnTWZBX1VHT1IyRHJZMkhuWDJpeGs?oc=5",
+     "zaman": "2026-12-16T19:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "The Crisis in AI: Trending News, Latest Updates, Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05elNZWi0zaXlObHRpZ2M1UGhManFaSE1WdU94MHZNenZPZ2QxUkZBNGRYYzhZSTJBdWVUa0w1bTk1amhIXzlhelV1enF4c1VRYkN1ZmN4MA?oc=5",
+     "zaman": "2026-12-16T20:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "The Crisis in AI: Trending News, Latest Updates, Analysis",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05elNZWi0zaXlObHRpZ2M1UGhManFaSE1WdU94MHZNenZPZ2QxUkZBNGRYYzhZSTJBdWVUa0w1bTk1amhIXzlhelV1enF4c1VRYkN1ZmN4MA?oc=5",
+     "zaman": "2026-12-17T01:15+00:00"
     }
    ]
   },
@@ -2885,52 +2866,6 @@
      "baslik": "Stock Movers: Anthropic, Jabil, Trimble",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMEZvenpxajhQekN3OUc1emxvOWo3NzJwc1lKb2U1NlpJbmMteEJGSFpQTmRkbndDejJEc0dCaHd6ZV9QMUxMNGZ3UmEzVW1BSW9PZVVBUk5XbXh1LWZORFRkR3dQeGFWY192YWtMMzlkUk55Nm95Q2NNcmFoRzZOQjhhSGUyM1FSR1lnSWVmNzB5Ri1IUkhN?oc=5",
      "zaman": "2026-12-16T23:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-16T11:01+00:00",
-   "son": "2026-12-16T23:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSllPV1oxRzhsbU9FS29kY3NLbDdZaGowNXhUNi1lVlZ0UXdFYmMtanZ5ZndRbDBrb2RvMDBtR2JoUE1VM1J5RkRmV3RTTnN5eXFyakNQVjNGdEdiVnZjVDY0aGlCckE3NkJlbmpWYTdLN2hlRFRVSmJ5a29wQTlkTlJjRU9KWEZYMWt5VGRtUnBwTF9xMGU4blRZNk94RjNQdTVpeWhJR19ZdjNCWlJlR213?oc=5",
-     "zaman": "2026-12-16T11:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Nvidia Plunges 50% From High, China Says Trump Vowed to ‘Cooperate’ on Chips",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM0JXYkdUakNvanQ1R2RncmU2R1FsalowTDVIcW5jMnViZ0tQTE13OFpJbHdKSlJhSUgycjhvSTVrZ0E1bUFfR3VPbXQ0aXlVZXA2SGlqXzItLTBkXzJlLURzZE5VcFpGZXZub1A4dmthOFN1V2N0TnN2bFJ6QlNWaURtaFpTVHhYRDVZ?oc=5",
-     "zaman": "2026-12-16T12:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "China Says Trump Vowed to Cooperate on Chips",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONU51akdRS1BoTlVZcmNLcG11SzhyX0V1Nm8xY2I0WnhzbVJHcXJrQndhQlZBN3VhUnJZXzVnVXpHN1BOa0t3cU51akJKRDR1STFBRTljWkpPT3VNVVBBNXJwa1BaNDkxWE5ESTY2SHhHNlhjeTJ5dzNMWFBBOFZFcUdfMVQtTkpaVnJGaFZtRmhhQTRmNFZpbU1Fa0sycGM?oc=5",
-     "zaman": "2026-12-16T12:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "China Says Trump Vowed to Cooperate on Chips",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONU51akdRS1BoTlVZcmNLcG11SzhyX0V1Nm8xY2I0WnhzbVJHcXJrQndhQlZBN3VhUnJZXzVnVXpHN1BOa0t3cU51akJKRDR1STFBRTljWkpPT3VNVVBBNXJwa1BaNDkxWE5ESTY2SHhHNlhjeTJ5dzNMWFBBOFZFcUdfMVQtTkpaVnJGaFZtRmhhQTRmNFZpbU1Fa0sycGM?oc=5",
-     "zaman": "2026-12-16T21:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "China Says Trump Vowed to ‘Cooperate’ on Chips at Xi Dinner",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSllPV1oxRzhsbU9FS29kY3NLbDdZaGowNXhUNi1lVlZ0UXdFYmMtanZ5ZndRbDBrb2RvMDBtR2JoUE1VM1J5RkRmV3RTTnN5eXFyakNQVjNGdEdiVnZjVDY0aGlCckE3NkJlbmpWYTdLN2hlRFRVSmJ5a29wQTlkTlJjRU9KWEZYMWt5VGRtUnBwTF9xMGU4blRZNk94RjNQdTVpeWhJR19ZdjNCWlJlR213?oc=5",
-     "zaman": "2026-12-16T23:01+00:00"
     }
    ]
   },
@@ -3365,6 +3300,46 @@
      "kaynak": "Bloomberg",
      "baslik": "Anthropic Engages in Creative Financing That Looks Circular",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMUt4RHpyQl93Sm9obTRTbmpaSkxUZVFZVlQxX0lsX0NWaFdZcmROc3RkWUx1bGRFbDhwOC1VTmhxV0xXU083STFrMFNrdUpYNngzUEhscU94bjJiNzRpbXBGTlRCM3VfU3Jlbmt1ZWw0Z1dyend4NkJEY3FCbHN0UUt1QWpQVFJmTEZxSzBJNXpkR3dYWUJCMFc1LXFsUlBCMjVaek9kcWNsTHdUMmhQN1ZpY1NERldfNVJwZ3VIZUhTaU9n?oc=5",
+     "zaman": "2026-12-16T21:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "China Says Trump Vowed to Cooperate on Chips",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T12:30+00:00",
+   "son": "2026-12-16T21:30+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch Nvidia Plunges 50% From High, China Says Trump Vowed to ‘Cooperate’ on Chips",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM0JXYkdUakNvanQ1R2RncmU2R1FsalowTDVIcW5jMnViZ0tQTE13OFpJbHdKSlJhSUgycjhvSTVrZ0E1bUFfR3VPbXQ0aXlVZXA2SGlqXzItLTBkXzJlLURzZE5VcFpGZXZub1A4dmthOFN1V2N0TnN2bFJ6QlNWaURtaFpTVHhYRDVZ?oc=5",
+     "zaman": "2026-12-16T12:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "China Says Trump Vowed to Cooperate on Chips",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONU51akdRS1BoTlVZcmNLcG11SzhyX0V1Nm8xY2I0WnhzbVJHcXJrQndhQlZBN3VhUnJZXzVnVXpHN1BOa0t3cU51akJKRDR1STFBRTljWkpPT3VNVVBBNXJwa1BaNDkxWE5ESTY2SHhHNlhjeTJ5dzNMWFBBOFZFcUdfMVQtTkpaVnJGaFZtRmhhQTRmNFZpbU1Fa0sycGM?oc=5",
+     "zaman": "2026-12-16T12:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "China says Trump Vowed to Cooperate on Chips, Huang Reportedly Admits to More Affairs, More",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd01RNm1JSUQ0bDBpMUxHZGVfYmktbWp0U0NwN1pfQ3pzcGdibURYOUVMOU5CSDRMTE92ejdkZXVxdzE2c1RFNzM5RWJBVExiWkNGSVNWTmFjd2pENDhRQ0pESU9fR3d0X2gyeFJOTEpPRGdZeTI1WXZEX1l6UXBtd3ZOeWUzOUExaTFwOUp6Q1Q4MHRqVkVHOWdjV2QtWExxZUpELVBNeG1XN0ZhXzZXOA?oc=5",
+     "zaman": "2026-12-16T12:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "China Says Trump Vowed to Cooperate on Chips",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONU51akdRS1BoTlVZcmNLcG11SzhyX0V1Nm8xY2I0WnhzbVJHcXJrQndhQlZBN3VhUnJZXzVnVXpHN1BOa0t3cU51akJKRDR1STFBRTljWkpPT3VNVVBBNXJwa1BaNDkxWE5ESTY2SHhHNlhjeTJ5dzNMWFBBOFZFcUdfMVQtTkpaVnJGaFZtRmhhQTRmNFZpbU1Fa0sycGM?oc=5",
      "zaman": "2026-12-16T21:30+00:00"
     }
    ]
@@ -4502,6 +4477,40 @@
    ]
   },
   {
+   "baslik": "The Range, Homebase and Wilko hit by cybersecurity incident",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Guardian Business",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-16T14:24+00:00",
+   "son": "2026-12-16T19:24+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "The Range, Homebase and Wilko hit by ‘cybersecurity incident’",
+     "link": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
+     "zaman": "2026-12-16T14:24+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "The Range, Homebase and Wilko hit by cybersecurity incident",
+     "link": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
+     "zaman": "2026-12-16T17:37+00:00"
+    },
+    {
+     "kaynak": "Guardian Business",
+     "baslik": "The Range, Homebase and Wilko hit by cybersecurity incident",
+     "link": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
+     "zaman": "2026-12-16T19:24+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Wall St inches up in choppy trade as AI rebound wobbles, Fed hike bets linger",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4609,9 +4618,9 @@
    "kaynak_sayisi": 2,
    "kaynaklar": [
     "AP News",
-    "NBC News"
+    "Reuters"
    ],
-   "ilk": "2026-12-16T14:01+00:00",
+   "ilk": "2026-12-16T12:15+00:00",
    "son": "2026-12-16T18:31+00:00",
    "hikaye": [
     "rusya-ukrayna"
@@ -4619,16 +4628,10 @@
    "puan": 5.5,
    "linkler": [
     {
-     "kaynak": "NBC News",
-     "baslik": "Trump envoys oversee major prisoner swap even as U.S. warmth with Russia dismays Ukraine",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSUZHSy13SVd1TGloWWV3M2M0dk5RVEJYYWgzN2tvWURrd3kzY19wZWk4Uzk1MmI3bC1iVTczUGFQemUxYVZ5VlhDa0JLMGtLdjBhSkZXdHhPNU9QcWpFRndtUUZmS2pFSWhoMGpvUTdwVmpXTmF5amtMQW9kNUtIMVZSaXgtY2x5ekNZRGdlYmpWOGRDeUhfeDJWNGh6YUM2MGlEREVwSWVKRTg4WTRQOW9rd0tCMklW?oc=5",
-     "zaman": "2026-12-16T14:01+00:00"
-    },
-    {
-     "kaynak": "NBC News",
-     "baslik": "Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSUZHSy13SVd1TGloWWV3M2M0dk5RVEJYYWgzN2tvWURrd3kzY19wZWk4Uzk1MmI3bC1iVTczUGFQemUxYVZ5VlhDa0JLMGtLdjBhSkZXdHhPNU9QcWpFRndtUUZmS2pFSWhoMGpvUTdwVmpXTmF5amtMQW9kNUtIMVZSaXgtY2x5ekNZRGdlYmpWOGRDeUhfeDJWNGh6YUM2MGlEREVwSWVKRTg4WTRQOW9rd0tCMklW?oc=5",
-     "zaman": "2026-12-16T14:45+00:00"
+     "kaynak": "Reuters",
+     "baslik": "Ukraine and Russia begin second day of biggest prisoner swap",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
+     "zaman": "2026-12-16T12:15+00:00"
     },
     {
      "kaynak": "AP News",
@@ -5051,6 +5054,162 @@
      "baslik": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
      "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
      "zaman": "2026-12-16T12:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Asian Stocks Set for Gains as US Tech Firms Rally: Markets Wrap",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-16T22:30+00:00",
+   "son": "2026-12-17T03:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Asian Stocks Set for Gains as US Tech Firms Rally: Markets Wrap",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5",
+     "zaman": "2026-12-16T22:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Asian Stocks Set for Gains as US Tech Firms Rally: Markets Wrap",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5",
+     "zaman": "2026-12-17T03:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Synergy Capital Raises $827 Million Credit Fund With India Focus",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-17T02:15+00:00",
+   "son": "2026-12-17T03:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Synergy Capital Raises $827 Million Credit Fund With India Focus",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeTl2WnhzeFdWSDlxUG90SE9sV3VEVmtKN05zRnlrMk13RTN5WHJLOENET05mSkZGaXQ5QXo0bmVpOG1jUS1iaHl2b2lhQ19QbUFSNFZrVHZEMW42RERSTHBWUHU4SU8wUTlpMmRNZW9CVm5HYVZmbGNCZ2Q1WkxXTFZjUnl4TkxyYzlEM1p0WmJFUzFxRDNjMk1JZm1aMlc3Q3lVR3dUY2kzWTVpNmduejVRVGU?oc=5",
+     "zaman": "2026-12-17T02:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Synergy Capital Raises $827 Million Credit Fund With India Focus",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeTl2WnhzeFdWSDlxUG90SE9sV3VEVmtKN05zRnlrMk13RTN5WHJLOENET05mSkZGaXQ5QXo0bmVpOG1jUS1iaHl2b2lhQ19QbUFSNFZrVHZEMW42RERSTHBWUHU4SU8wUTlpMmRNZW9CVm5HYVZmbGNCZ2Q1WkxXTFZjUnl4TkxyYzlEM1p0WmJFUzFxRDNjMk1JZm1aMlc3Q3lVR3dUY2kzWTVpNmduejVRVGU?oc=5",
+     "zaman": "2026-12-17T03:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Exxon JV Greenlights $14 Billion LNG Plant in Papua New Guinea",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-17T02:31+00:00",
+   "son": "2026-12-17T03:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Exxon JV Greenlights $14 Billion LNG Plant in Papua New Guinea",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRjhXakhmWTc3UzZ4SXB1Q2pKZ1dPczZWOEN2Z2lTcjNWXy16M0VLNXpQams5cGN2VlM4Z2VaRU5aMVA1LVczbno3cUFqSTI3eW5mSktVY1ZCUnZ6Ul9mbzNuVWlxQ1Z4QU9sXzk0QkhqMk1Bcm5wZl9MRmZyNjlYRUx6NXBfUlJ6NVA1Ujg3M3Uybi1lQTZLVS1KZUZkbXg0MTlrdFU1UTdQTEMxLXhmRHFB?oc=5",
+     "zaman": "2026-12-17T02:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Exxon JV Greenlights $14 Billion LNG Plant in Papua New Guinea",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRjhXakhmWTc3UzZ4SXB1Q2pKZ1dPczZWOEN2Z2lTcjNWXy16M0VLNXpQams5cGN2VlM4Z2VaRU5aMVA1LVczbno3cUFqSTI3eW5mSktVY1ZCUnZ6Ul9mbzNuVWlxQ1Z4QU9sXzk0QkhqMk1Bcm5wZl9MRmZyNjlYRUx6NXBfUlJ6NVA1Ujg3M3Uybi1lQTZLVS1KZUZkbXg0MTlrdFU1UTdQTEMxLXhmRHFB?oc=5",
+     "zaman": "2026-12-17T03:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Aussie to Resume Slide Despite Jobs Surprise, Strategists Say",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-17T02:31+00:00",
+   "son": "2026-12-17T03:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Aussie to Resume Slide Despite Jobs Surprise, Strategists Say",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaWF0ck55TXZfMnd3bEY1MnhWYVZya3NnejB2OHVYY3hGaEZGX05YWWczbXIwbUcxRFQ1N094cERicWhhbjFxa1ItSVUxSWdURXowR0FiaE5XSV9ucTA0d0U3TVVpVk5iMlVBSkdyLVFVTlpPSTVHcnpBM3pHVE90dFlCV0R4XzhoQ3hWWEMxb3ZLWUlKWTB6WV9ZVVdVdmVHR3plNEsxSVRzLUszd2pUdg?oc=5",
+     "zaman": "2026-12-17T02:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Aussie to Resume Slide Despite Jobs Surprise, Strategists Say",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaWF0ck55TXZfMnd3bEY1MnhWYVZya3NnejB2OHVYY3hGaEZGX05YWWczbXIwbUcxRFQ1N094cERicWhhbjFxa1ItSVUxSWdURXowR0FiaE5XSV9ucTA0d0U3TVVpVk5iMlVBSkdyLVFVTlpPSTVHcnpBM3pHVE90dFlCV0R4XzhoQ3hWWEMxb3ZLWUlKWTB6WV9ZVVdVdmVHR3plNEsxSVRzLUszd2pUdg?oc=5",
+     "zaman": "2026-12-17T03:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "PBOC Fixes Yuan Stronger Than Estimates, First Time Since March",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-17T02:31+00:00",
+   "son": "2026-12-17T03:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "PBOC Fixes Yuan Stronger Than Estimates, First Time Since March",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORjFLYjZmQ0M2MUZSWDJtYzFobmh5Q2tORHpvSlFqYzlVLW52UnZmUTA2QnpkQ2kzM0JRTlVhYTRUOXhlOEsyY2p6VXRkbnZoMG9TWXhHVDUwY3otc19ORjVzZ3NVYkluX1hLMUk5YVFSR21waGtlNnV5bmRjSWdDY3NkSnotUEo1ZXEwTnlPVnFwOHNnWk9ETUxyZVZwX0JWcEtBSVFILXVKd0Y4Y1RKV3JhSQ?oc=5",
+     "zaman": "2026-12-17T02:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "PBOC Fixes Yuan Stronger Than Estimates, First Time Since March",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORjFLYjZmQ0M2MUZSWDJtYzFobmh5Q2tORHpvSlFqYzlVLW52UnZmUTA2QnpkQ2kzM0JRTlVhYTRUOXhlOEsyY2p6VXRkbnZoMG9TWXhHVDUwY3otc19ORjVzZ3NVYkluX1hLMUk5YVFSR21waGtlNnV5bmRjSWdDY3NkSnotUEo1ZXEwTnlPVnFwOHNnWk9ETUxyZVZwX0JWcEtBSVFILXVKd0Y4Y1RKV3JhSQ?oc=5",
+     "zaman": "2026-12-17T03:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "BlackRock Asia Private Credit Fund Seals No Deals Amid Extension",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-17T02:45+00:00",
+   "son": "2026-12-17T03:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "BlackRock Asia Private Credit Fund Seals No Deals Amid Extension",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcl90ckhlc1U3OF9Ka3ROb1JiN3UxSzVVNWZjcjNRYk9CT0Y2WDRERXpMcmpWU0k5TlcyS2JtODJ0LVF3R0s2N3NIMV94TFpYQlFjV1lfd3BHWVdTZm9YMHFqb3d0WUlSSjUyVlRmVFBWczNKM0s5WE9xenMtMl9OZUg1SHhGQm5FTWdLYWhjNzR2MFpJQmExV2Y1cWVJOF9uY29rLWlRYXEtZ0c2SGRtZVlxeG8xZw?oc=5",
+     "zaman": "2026-12-17T02:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "BlackRock Asia Private Credit Fund Seals No Deals Amid Extension",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcl90ckhlc1U3OF9Ka3ROb1JiN3UxSzVVNWZjcjNRYk9CT0Y2WDRERXpMcmpWU0k5TlcyS2JtODJ0LVF3R0s2N3NIMV94TFpYQlFjV1lfd3BHWVdTZm9YMHFqb3d0WUlSSjUyVlRmVFBWczNKM0s5WE9xenMtMl9OZUg1SHhGQm5FTWdLYWhjNzR2MFpJQmExV2Y1cWVJOF9uY29rLWlRYXEtZ0c2SGRtZVlxeG8xZw?oc=5",
+     "zaman": "2026-12-17T03:15+00:00"
     }
    ]
   },
@@ -6381,174 +6540,6 @@
      "baslik": "UN Faces Prospect of Interim Secretary-General After Deadlock",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaEU2X2hETk1EeEVrSlFYZFhPNlBSMk0tejBpS0U1MkRTZVZIZjhKem4wSThuaWs0eGxTWWNKd3lDWWFnbVpDV01RVElBMW4yUC1qQjUySEZ5M1FUQWZ0dXMwQnlYaGZyY3VkdUs3eUY3Wl9XREdvSzJRTVZBOHhITFhFVk41Sjg5UjNDTXR0WDRxMV9NUFQzUUs3SEpOc0xGNHNCeFRmNjE3WGhJU1BRcE13?oc=5",
      "zaman": "2026-12-16T22:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Stock Movers: Micron, Jabil, Northrop Grumman",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-16T16:30+00:00",
-   "son": "2026-12-16T22:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Stock Movers: Applovin, Micron, and Stellantis",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORXpfemZUZkRUalZIRlpmVzJHWllrUUFGSDR2U3N0T19qOVEtZ0VUdFVUdkd1VU9EbTZNLUNOWThwQklSaFgzanZJdTdNZlpnbWdZVGk1cmdKZGVSaXpRRGNNMmtNbDREcHp6U2RRV2loOE9BRHBIOG9WUzhueFgzR0pNeVNSejZPLW5mMkJFMksya2tRbUpCYlJfNmI0aWxu?oc=5",
-     "zaman": "2026-12-16T16:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Stock Movers: Micron, Jabil, Northrop Grumman",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVkJFTlBuU1BNQjhoZ3FhY0NVZU1SaDVSMlBhMFZSejQ5cFoyNWdVVHNSYXpZeEs5X3IySjVzTUl6XzNWVWo1QjY4WVdldzJWWjNuR3M1ZTlPX3pWRkJRbksxZm9FZ3NWX2xVNE54STM2djI2YU94bzExRE1BM1QzWnNGVTF0Unl6c1JXSUVkaUlKWktoTEVGeU5ERWJiZlk?oc=5",
-     "zaman": "2026-12-16T22:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "BTG, J&F Among Bidders Looking at Raizen’s $8 Billion Fuel Arm",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-16T20:15+00:00",
-   "son": "2026-12-16T22:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "BTG, J&F Among Bidders Looking at Raizen’s $8 Billion Fuel Arm",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmJLekdXTXhFMXVOS052VTg4dkg1dlJZemxSMFhndWN5SElfblZYeTRLSk8yTjJJTDZXS0hsMzNMNVI0MjRuUG5FSG1lYmEtWFRRektCRll0Y1BQaVI0cUozT21VZmluSW5RX3F6Y3NabFd3aWdXNC1KLWpfR1pjT0JBbzlnamtUeHdpUHRHTzlUenVIRW0xQ2lCVWd6ZDBQS19oWGMwQ3ZEblRHYUZ3Vg?oc=5",
-     "zaman": "2026-12-16T20:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "BTG, J&F Among Bidders Looking at Raizen’s $8 Billion Fuel Arm",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmJLekdXTXhFMXVOS052VTg4dkg1dlJZemxSMFhndWN5SElfblZYeTRLSk8yTjJJTDZXS0hsMzNMNVI0MjRuUG5FSG1lYmEtWFRRektCRll0Y1BQaVI0cUozT21VZmluSW5RX3F6Y3NabFd3aWdXNC1KLWpfR1pjT0JBbzlnamtUeHdpUHRHTzlUenVIRW0xQ2lCVWd6ZDBQS19oWGMwQ3ZEblRHYUZ3Vg?oc=5",
-     "zaman": "2026-12-16T22:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Watch Vail Resorts Board Says It’s Reviewing Shareholder Vote Results",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-16T20:15+00:00",
-   "son": "2026-12-16T22:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Vail Resorts Board Says It’s Reviewing Shareholder Vote Results",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY3p3WTJaUVI5REJ5QnNzTmhPMjduYUVHSjgweWJnZ3BJcmh5bmlWRlJGdVlycGhCU04tcEc1Y3hObzlaMzBvSXVDcjVEeGtGVjRBa3BGTGNCQ3pXSG9DOEt6dERGUEJkVXdKWlQ3ekFnYkVUMEhuY2o4UTNpVXRNYVo5SHlfWm5NTlBNblQtX1RTVUYtZlNaZzJkTXdENW9ZWml0NE9fbUd6UQ?oc=5",
-     "zaman": "2026-12-16T20:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Watch Vail Resorts Board Says It’s Reviewing Shareholder Vote Results",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY3p3WTJaUVI5REJ5QnNzTmhPMjduYUVHSjgweWJnZ3BJcmh5bmlWRlJGdVlycGhCU04tcEc1Y3hObzlaMzBvSXVDcjVEeGtGVjRBa3BGTGNCQ3pXSG9DOEt6dERGUEJkVXdKWlQ3ekFnYkVUMEhuY2o4UTNpVXRNYVo5SHlfWm5NTlBNblQtX1RTVUYtZlNaZzJkTXdENW9ZWml0NE9fbUd6UQ?oc=5",
-     "zaman": "2026-12-16T22:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "NYC Violent Subway Crime to Be Prosecuted by Trump DOJ, NYPD",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-16T20:31+00:00",
-   "son": "2026-12-16T22:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump DOJ Teams Up With NYPD to Prosecute Violent Subway Crimes",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZm9lbDZ3aHp1V1k1emkwMmhxcFRNWUtYcEp0MVl2NHQzLTVLdVZydldzVFcxMGptNW8wc1hNTVpodXVieUFkMEVkallaZ25SMHVhV1VJU0Nrdm96aHpUak82d3hSRFVJNFhNanhKSGhuX2N4VXhNdGI4YVlsVXpxTUQ4Ymd6WkNCT3R5bkhwdVlMQ2tPMXFNWFlXT1Z3WDRTZ0l5bkl0RWFCUFNBNTNnR3hHNFU4TlpQVmhlVUVUVFBCSDVqaXpUWDNibw?oc=5",
-     "zaman": "2026-12-16T20:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Trump DOJ Teams Up With NYPD to Prosecute Violent Subway Crimes",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTkU0ZEZUVFZWTG9mblUtb1ZpRVdyVy14RVQ1eTQ1YmRETnRpYk5pTzlsbFQ0VGkyUEhGWnZHMnBId21OMU9YVFdZQjdxOWJyOWowYlJMN1M5WVRFblp5ZWtlQXlZZmpSaWhjRXljMmxWZkF2UUszRkN0RDdGMGhTX3JqcVpheGJ1c1FHUzUzSjhtVWRQSjRfaVdvTFlyLVoydUduQ2d6akh6bmR1OHhPZnJzXzI?oc=5",
-     "zaman": "2026-12-16T21:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "NYC Violent Subway Crime to Be Prosecuted by Trump DOJ, NYPD",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTkU0ZEZUVFZWTG9mblUtb1ZpRVdyVy14RVQ1eTQ1YmRETnRpYk5pTzlsbFQ0VGkyUEhGWnZHMnBId21OMU9YVFdZQjdxOWJyOWowYlJMN1M5WVRFblp5ZWtlQXlZZmpSaWhjRXljMmxWZkF2UUszRkN0RDdGMGhTX3JqcVpheGJ1c1FHUzUzSjhtVWRQSjRfaVdvTFlyLVoydUduQ2d6akh6bmR1OHhPZnJzXzI?oc=5",
-     "zaman": "2026-12-16T22:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Israeli artillery hits a UN facility in Syria, killing 4 UN personnel",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-16T19:15+00:00",
-   "son": "2026-12-16T21:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Errant Israeli shell hits UN site in Syria, IDF says, killing 4 Nepalese peacekeepers",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMXRDMWoxRVczeEF3RWx0dENUQnNXWUFtdXNMVHdYQXp3dUxzMTB3RmpLbFc0T2IzZXZYWTc0QjhkNUFJNHo2c3ZINHBtMVlfS21GTE9jdUNYSl9zZ0NjQWdsYzVuU09RN3hFemJ5RDE4S2lQSThhTTY2RkFIR2dzRVZFRG5GdmYtRnA5X0NheVFNSVphM3ZtbE5kLTdobEdmaWxWcXY0aU42cW1tMTJDb0x2dnE?oc=5",
-     "zaman": "2026-12-16T19:15+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Israeli artillery hits a UN facility in Syria, killing 2 Nepalese peacekeepers",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWmpzVm9sRTZwaDFyM0RpNXpXVXJhMlFuMGp4TDJYYnpKMzY4SWtqVG5UbGw5UkMySldzREs4S2xfOUd2TElGSUV6V3g0T0F1Y19uWXpaVXZ1cFY4NWI3dWQ1WVdJZVBpb3Izc3pLdXg4WjR4RDAweUpmQ25OQzZOWTRseXVPOTk0Q21fUmw0Yzg5SnR6WjdMUFV2WEVzN2QxbEE?oc=5",
-     "zaman": "2026-12-16T19:15+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Israeli artillery hits a UN facility in Syria, killing 4 UN personnel",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWmpzVm9sRTZwaDFyM0RpNXpXVXJhMlFuMGp4TDJYYnpKMzY4SWtqVG5UbGw5UkMySldzREs4S2xfOUd2TElGSUV6V3g0T0F1Y19uWXpaVXZ1cFY4NWI3dWQ1WVdJZVBpb3Izc3pLdXg4WjR4RDAweUpmQ25OQzZOWTRseXVPOTk0Q21fUmw0Yzg5SnR6WjdMUFV2WEVzN2QxbEE?oc=5",
-     "zaman": "2026-12-16T21:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Jags coach: WR Parker Washington 'full go' for Wednesday practice",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Reuters"
-   ],
-   "ilk": "2026-12-16T21:01+00:00",
-   "son": "2026-12-16T21:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Jaguars WR Parker Washington will be 'full go' in practice in anticipation of returning vs. Texans",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdzZNRF9nWTdQSGpQNElFUk1MeDB2ZEtJOUtzY0JVNzJOSk1EWkpfYTUxRWw2c3owekp0V3JqT2ltc1Ayb3RUNFdpZVVJQ3F4M1V4SWZGQWJJREZWTVhRNktZYTdJZko2M3VUVVQ5NFN4ck94ZEgydjRpZ2w4VHQwSjRsRzF3aU1QdjVDQkdB?oc=5",
-     "zaman": "2026-12-16T21:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Jags coach: WR Parker Washington 'full go' for Wednesday practice",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVVJYRUVPaXk5ak9iMEh1dHlwOEk2X0o4VDJQSTNwLVo2SDA1TGVSMmY1ZXdneTJ0QmRwTVdzcjViYnlkNC1EN2hXVnNxXzFyYlhfMl9QOV9nX1VieEk0VmZYazZ4SkZwMEpiT0hpaDNXMm9FSFpGVE95anBZZXMtQnJqclhTUmZRdExhMzFQMmVnN0stektIR1ZYREVlWHhNTEpwNmxNM2lxUQ?oc=5",
-     "zaman": "2026-12-16T21:45+00:00"
     }
    ]
   }
