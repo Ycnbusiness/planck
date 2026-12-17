@@ -1,0 +1,89 @@
+{
+ "date": "17 ARALIK 2026",
+ "tag": "Hürmüz · Enerji",
+ "haber": {
+  "title": "Körfez'de tankerler yine hedefte, petrol sıçradı",
+  "text": "İran Devrim Muhafızları, 16 Aralık'ta Hürmüz Boğazı'nda dört tankerin patlamaların ardından yandığını ve boğazdaki gemi trafiğini daha sıkı denetleyeceğini açıkladı; iddia bağımsız olarak doğrulanmadı. İngiltere'nin deniz güvenliği birimi UKMTO, Suudi Arabistan açıklarında bir tankerin kimliği belirsiz bir mermiyle vurulduğunu bildirdi. Brent gün içinde yaklaşık %3,7 yükselerek 86 doları aştı.",
+  "kaynak": "REUTERS · TASS · IRAN INTERNATIONAL · UKMTO · ANGEL ONE"
+ },
+ "neden": {
+  "text": "İran'ın açıklamasına göre yangınların ikisi gemiden gemiye aktarma sırasında çıktı; UKMTO'nun bildirdiği olay ise boğazdan uzakta, Körfez'in kuzeyinde Suudi kıyısı açıklarında. Fiyat bir gün önce dört ayın en düşük seviyesindeydi; yükselişte ABD'de petrol stoklarının beklenmedik düşüşü de pay sahibi.",
+  "taraflar": [
+   [
+    "İran",
+    "Yanan tankerlerin izinsiz rotada ve ABD koruması altında olduğunu söylüyor; kurallara uymayan gemilere boğazdan çıktıktan sonra da işlem yapılabileceğini duyurdu."
+   ],
+   [
+    "ABD",
+    "ABD Merkez Kuvvetler Komutanlığı daha önce boğazdaki ana geçiş yollarının mayınlardan temizlendiğini açıklamıştı; İran'ın son açıklamasına henüz yanıt vermedi."
+   ],
+   [
+    "Piyasa",
+    "2027 için beklenen arz fazlası yükselişi sınırlıyor; saldırı haberleri sürdükçe fiyata risk primi ekleniyor."
+   ]
+  ],
+  "alt": "TARAFLARIN BEYANLARI · KENDİ CÜMLELERİMİZLE · İDDİA DOĞRULANMADI"
+ },
+ "senaryolar": {
+  "baslik": "Brent 31 Aralık'ta nerede kapanır?",
+  "dallar": [
+   {
+    "ad": "90 doların altında",
+    "p": 62,
+    "kosul": "Saldırılar boğazdan geçen toplam akışı belirgin biçimde düşürmez; arz fazlası beklentisi ağır basar.",
+    "olursa": "Fiyat 80'li dolarlarda dalgalanır; pompa üzerindeki baskı sınırlı kalır.",
+    "emsal": "Kasım sonu ve Aralık başındaki saldırı günlerinde de sıçramalar birkaç gün içinde geri verildi.",
+    "iz": "Hürmüz'den haftalık tanker geçiş sayısı."
+   },
+   {
+    "ad": "90 ile 100 dolar arası",
+    "p": 30,
+    "kosul": "Aktarma noktalarına saldırılar sürer, savaş riski sigortası pahalanır, bazı yüklemeler ertelenir.",
+    "olursa": "Taşıma ve sigorta maliyeti fiyata eklenir; Ocak'ta akaryakıta yukarı yönlü baskı artar.",
+    "emsal": "Brent 2 Aralık'ta 95 doların üstündeydi.",
+    "iz": "Savaş riski sigorta primleri ve navlun endeksleri."
+   },
+   {
+    "ad": "100 doların üstünde",
+    "p": 8,
+    "kosul": "Körfez'den çıkışı haftalarca durduran büyük bir kesinti ya da doğrudan bir ABD–İran çatışmasının genişlemesi.",
+    "olursa": "Kısa sürede sert sıçrama; ithalatçı ülkelerde enflasyon ve kur baskısı.",
+    "emsal": "Emsal yok: bu soruyu açtığımızdan beri Brent 100 doları görmedi; en yüksek seviye 2 Aralık'ta 95 dolar civarıydı.",
+    "iz": "Körfez limanlarında yüklemelerin durduğuna dair resmî açıklama."
+   }
+  ]
+ },
+ "uzman": {
+  "baslik": "Bu gelişmeyi iki uzman nasıl okur?",
+  "mercekler": [
+   {
+    "kim": "Enerji ekonomisti",
+    "bakar": "Saldırıların fiilen ne kadar petrolü yoldan çıkardığına.",
+    "bekler": "Akış sürdükçe fiyatın arz fazlasına geri döneceğini, ama her saldırının risk primini biraz daha kalıcı hale getireceğini bekler.",
+    "izler": "Ocak başında açıklanacak Aralık ihracat verileri ve sigorta primleri."
+   },
+   {
+    "kim": "Uluslararası ilişkiler uzmanı",
+    "bakar": "İran'ın boğaz üzerindeki denetimini kurala bağlama çabasına.",
+    "bekler": "Denetimin, müzakere masasında pazarlık kozu olarak sürdürüleceğini; açık bir kapatma yerine seçici baskı uygulanacağını bekler.",
+    "izler": "Umman ya da Katar kanalından yeni bir görüşme tarihi."
+   }
+  ],
+  "ayrisma": "Biri varil sayar, öbürü niyet okur. Yıl sonu fiyatını, iddiaların gerçek bir akış kaybına dönüşüp dönüşmemesi belirleyecek."
+ },
+ "olasilik": {
+  "q": "Brent petrolün 31 Aralık 2026 kapanışı 90 doların altında olur mu?",
+  "motor": 66,
+  "ayar": -4,
+  "ayar_neden": "Tanker olayları aktarma noktalarına ve Körfez'in kuzeyine yayıldı; İran boğazda denetimi sıkılaştıracağını açıkladı. Bu, kısa vadede fiyatın yukarı kayma riskini artırıyor.",
+  "p": 62,
+  "frekans": "Brent 15 Aralık'ta dört ayın en düşük seviyesine inmişti; 16 Aralık'taki yükseliş 25 Kasım'dan beri en büyük günlük artış oldu."
+ },
+ "karne": {
+  "konu": "Bu soruyu 18 Kasım'da %42 ile açtık; 11 Aralık'tan beri %66'ydı. 31 Aralık'ta kapanacak.",
+  "genel": "18 soru kapandı. Az örnek: 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "İstanbul'da motorin 31 Ocak'ta 90 TL'nin altında olur mu? Sayımız %41'den %38'e indi.",
+  "eylem": "Tek günlük bir sıçrama, yakıt alımını öne çekmek için yeterli bir işaret değil. Körfez üzerinden uçuşu ya da sevkiyatı olanlar havayolu ve taşıyıcı duyurularını takip etmeli."
+ },
+ "question": "Sizce Körfez'deki saldırılar yıl sonuna kadar petrol fiyatını kalıcı olarak yukarı taşır mı?"
+}

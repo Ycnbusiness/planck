@@ -36,6 +36,7 @@ Brent, Orta Doğu ihracatının toparlanmasıyla Kasım'da üç hafta üst üste
 | 2026-12-11 | Piyasa | Brent %5+ düştü, 85 $ altı (Ağustos'tan beri en düşük); ABD Meclisi İran kararı ve Netanyahu sonrası | gerilim primi siliniyor | motorin indirimi ihtimali | yüksek | CNBC, The National |
 | 2026-12-16 | Hazine (ÖTV, RG) | Benzin ve motorinde ÖTV beklenen indirim kadar artırıldı; pompa değişmedi | pompa ↓ yolu kapandı | bedelli (yürürlükte vergi) | yüksek | Bloomberg HT, Ekotürk, Takvim, Cumhuriyet |
 | 2026-12-16 | Hazine (Resmî Gazete) | Benzin ve motorinde ÖTV, beklenen indirim kadar artırıldı; pompa sabit | indirim yolu kapandı | İstanbul motorin 90 TL altı (31 Ocak) 58→41 | güçlü | Resmî Gazete, Ekotürk, Cumhuriyet |
+| 16.12.2026 | Piyasa | Brent gün içinde %3,7 yükselişle 86 $ üstü; tanker saldırıları ve ABD stok düşüşü; motorin 90 TL altı sorusu 41→38 | yukarı | bedelli (fiyat) | orta | Reuters (Korea Times), Angel One |
 
 ## Denge
 Kısa vadede aşağı yönlü (arz toparlanıyor) ama vergi takvimi pompa fiyatını yukarı itiyor; Türkiye için belirleyici olan Brent'ten çok ÖTV ve kur.

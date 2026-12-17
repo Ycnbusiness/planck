@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "sorular": [
   {
    "id": "risk-catisma",
@@ -134,7 +134,7 @@
    ],
    "on_otopsi": "Yanılırsak en olası sebep: Hürmüz'ün 2027 başında açılması, OPEC kapasitesinin dönmesi ve talep zayıflığıyla fiyatın 2028'den itibaren 70–80 bandına inmesi.",
    "motor": 55.0,
-   "p": 73,
+   "p": 74,
    "ilk_p": 71,
    "durum": "acik",
    "sonuc": null,
@@ -199,6 +199,12 @@
      "p": 73,
      "motor": 55.0,
      "neden": "02.12: Brent 1 Aralık'ta ≈%5 yükseldi; ABD anlaşma aramadığını, İran Hürmüz'ün abluka kalkmadan açılmayacağını söyledi. Yeşil, +1."
+    },
+    {
+     "t": "2026-12-17",
+     "p": 74,
+     "motor": 55.0,
+     "neden": "17.12: Körfez'de tanker saldırı iddiaları aktarma noktalarına yayıldı, İran Hürmüz'de denetimi kurala bağlıyor; Brent +%3,7. risks.json ile eşlendi."
     }
    ]
   },
@@ -1433,7 +1439,7 @@
    ],
    "on_otopsi": "Yanılırsak en olası sebep: yazılı anlaşma olmadan fiilî geçiş düzeninin (Umman koridoru) trafiği hızla yarıya taşıması.",
    "motor": 30.0,
-   "p": 15,
+   "p": 13,
    "ilk_p": 35,
    "durum": "acik",
    "sonuc": null,
@@ -1486,6 +1492,12 @@
      "p": 15,
      "motor": 30.0,
      "neden": "Öğle 15.12: Nakilat, ortak sahibi olduğu LNG tankeri Al Kharsaah'ın 14 Aralık'ta Hürmüz'den geçerken kimliği belirsiz bir cisimle vurulduğunu açıkladı (AA, Al Arabiya/borsa bildirimi, Al Jazeera); Nakilat gemisine altı haftadaki üçüncü saldırı (Al Mayeda 30.10, Umm Slal 7.12). Geçiş trafiğine dönük saldırıların sürdüğünü doğrulayan zayıf kanıt (LR 0,8). Not (editör): Kpler'e göre Kasım'da Hürmüz LNG trafiği savaş öncesinin yarısını aştı; kriterdeki 'tanker'in LNG taşıyıcılarını kapsayıp kapsamadığı haftalık gözden geçirmede ele alınmalı."
+    },
+    {
+     "t": "2026-12-17",
+     "p": 13,
+     "motor": 30.0,
+     "neden": "17.12: IRGC 16.12'de dört tankerin yandığını ve geçişte denetimi sıkılaştıracağını açıkladı; UKMTO Suudi açıklarında yeni saldırı bildirdi. Geçişi zorlaştırıcı, bedelli/bedelsiz karışık sinyal; LR 0,85."
     }
    ],
    "bagli": "risk-enerji"
@@ -1781,8 +1793,8 @@
     "Uluslararası ilişkiler: yazılı ABD–İran anlaşması Hürmüz'ü açarsa Brent hızla 70'lere inebilir"
    ],
    "on_otopsi": "Yanılırsak en olası sebep: Ocak'ta ÖTV veya KDV ayarlaması ya da kurdaki sıçramanın petroldeki düşüşü silmesi; ya da tersine, ani bir İran anlaşmasının petrolü 75 doların altına indirmesi.",
-   "motor": 56.0,
-   "p": 41,
+   "motor": 52.0,
+   "p": 38,
    "ilk_p": 25,
    "durum": "acik",
    "sonuc": null,
@@ -1865,6 +1877,12 @@
      "p": 41,
      "motor": 56.0,
      "neden": "16.12: RG ile benzin/motorin ÖTV'si beklenen indirim kadar artırıldı, pompa değişmedi (Bloomberg HT, Ekotürk, Takvim, Cumhuriyet). Aşağı yönlü yol vergiye aktarılıyor; Ocak ÖTV güncellemesi ve kur yukarı. LR 0,5 (58→41); Motor 56 korunur, Claude −15."
+    },
+    {
+     "t": "2026-12-17",
+     "p": 38,
+     "motor": 52.0,
+     "neden": "17.12: Brent 16.12'de %3,7 yükselerek 86 $'ı aştı (Reuters, Angel One); ÖTV düşüşleri emiyor, artışlar pompaya geçebilir. LR 0,88; Motor 52, Claude −14."
     }
    ],
    "bagli": "risk-enerji"
@@ -2400,8 +2418,8 @@
     "enerji"
    ],
    "on_otopsi": "Yanılırsak: Hürmüz/ABD–İran tarafında beklenmedik ateşkes ya da tersine arz kesintisi.",
-   "motor": 68.0,
-   "p": 66,
+   "motor": 66.0,
+   "p": 62,
    "ilk_p": 42,
    "durum": "acik",
    "sonuc": null,
@@ -2478,6 +2496,12 @@
      "p": 66,
      "motor": 68.0,
      "neden": "11.12 öğle, Motor yeniden hesabı: Brent gün içinde ≈−%5 ile ≈85,7 $ (Reuters, CNBC; ABD Meclisi İran kararı + İsrail'de hükümet değişikliği). 14 işlem günü, σ %45 → Motor 68; Claude −2: gün içi fiyat, kapanış değil; Hürmüz/tanker saldırısı yukarı riski (Motor altı ayar)."
+    },
+    {
+     "t": "2026-12-17",
+     "p": 62,
+     "motor": 66.0,
+     "neden": "17.12 sabah: IRGC 16.12'de Hürmüz'de dört tankerin yandığını ve boğazda trafiği daha sıkı denetleyeceğini açıkladı (teyitsiz; Reuters, AA, TASS, Iran International); UKMTO Ras Al Khafji'nin 96 mil doğusunda bir tankerin mermiyle vurulduğunu bildirdi. Brent gün içinde %3,7 ile 86,2 $ (25.11'den beri en büyük günlük artış; ABD stok düşüşü de etkili) ve 17.12 sabahı 86,7 $ (Reuters/Korea Times, Angel One). Motor %66 (spot 86,7, σ %45, 10 işlem günü); Claude −4 (saldırıların aktarma noktalarına yayılması, yukarı kuyruk)."
     }
    ]
   },
@@ -2730,7 +2754,7 @@
    ],
    "on_otopsi": "Yanılırsak: ateşkes sorusunu da birlikte ıskalamışızdır; ya da İran ekonomik baskıyla tek taraflı açılışa gittiyse.",
    "motor": 18,
-   "p": 11,
+   "p": 9,
    "ilk_p": 18,
    "durum": "acik",
    "sonuc": null,
@@ -2759,6 +2783,12 @@
      "p": 11,
      "motor": 18,
      "neden": "13.12 akşam: IRGC Deniz Kuvvetleri iki açıklamada 13 Aralık'ta beş tankerin Hürmüz'de mayına çarpıp yandığını, gemilerin 'izinsiz rotada' olduğunu açıkladı (Reuters/gCaptain, Al Arabiya, AA, CNBC). Bağımsız teyit yok (Reuters doğrulayamadı; JMIC Aralık başından beri 3 tanker vurulduğunu bildirmişti). IRGC'nin geçiş denetimini sürdürdüğünü gösteren zayıf kanıt, LR 0,9."
+    },
+    {
+     "t": "2026-12-17",
+     "p": 9,
+     "motor": 18,
+     "neden": "17.12: IRGC 'yeni yönetim dönemi' ile kurallara uymayan gemilere boğazdan çıktıktan sonra da işlem yapılabileceğini duyurdu (Reuters/MarineLink, TASS, Iran International) — şartsız açılışın tersi yönde; LR 0,8."
     }
    ],
    "bagli": "pk-2026-11-18-abd-iran-ateskes"
@@ -2882,8 +2912,8 @@
     "enerji"
    ],
    "on_otopsi": "Yanılırsak: oynaklık varsayımı yanlış (savaş primi sönümlendiyse düşük, yeni arz şokunda yüksek).",
-   "motor": 15.0,
-   "p": 15,
+   "motor": 11.0,
+   "p": 12,
    "ilk_p": 52,
    "durum": "acik",
    "sonuc": null,
@@ -2966,6 +2996,12 @@
      "p": 15,
      "motor": 15.0,
      "neden": "11.12 öğle, Motor yeniden hesabı: Brent ≈85,7 $ (Reuters, CNBC), eşik +%16,6, 14 işlem günü, σ %45 → %15."
+    },
+    {
+     "t": "2026-12-17",
+     "p": 12,
+     "motor": 11.0,
+     "neden": "17.12: Brent 86,7 $, eşik +%15,3, 10 işlem günü, σ %45 → Motor %11; Claude +1 (tanker saldırılarının yayılması)."
     }
    ]
   },

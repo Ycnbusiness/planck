@@ -1,0 +1,186 @@
+{
+ "date": "2026-12-17",
+ "scan_window": "16.12 06:40 → 17.12 07:00 TSİ",
+ "yontem": "Yöntem v2.2",
+ "hakem": {
+  "vadesi_gelen": [],
+  "kapanan": [],
+  "not": "sicil.py vadesi boş döndü."
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 1,
+  "yesil": 5,
+  "not": "2031 endeksinde yalnız enerji 73→74. 5 soru güncellendi: Brent yıl sonu 90 altı 66→62, Brent 100 dokunma 15→12, Hürmüz geçişi yarıya döner 15→13, Hürmüz şartsız açılış 11→9, motorin 90 TL altı 41→38. Ana akış: Körfez tanker saldırıları (S×K 2,8). Not: zamanlanmış görev metni v1 (pekibiz.js, 4 sayfa) diyordu; TARAMA.md v1'i arşivlediği için önceki günlerle aynı v2 formatı (olaycevap2.js, 6 sayfa) kullanıldı. Kısıt: AA sayfası okunamadı; Basra'da iki tankerin İHA ile vurulduğu haberi tek kaynaklı (Reuters, adı verilmeyen yetkililer) olduğu için içerikte kullanılmadı. Fiyat rakamı Reuters + Angel One (17.12 sabah); ikinci bağımsız rakam teyidi zayıf."
+ },
+ "events": [
+  {
+   "id": "hurmuz-tanker-yayiliyor",
+   "class": "SARI",
+   "risk": "enerji",
+   "delta": 1,
+   "sorular": {
+    "pk-2026-11-18-brent-90-yilsonu": [
+     66,
+     62
+    ],
+    "pk-2026-11-18-brent-100-dokunma": [
+     15,
+     12
+    ],
+    "on-enerji-hurmuz-gecis": [
+     15,
+     13
+    ],
+    "pk-2026-11-18-hurmuz-acilis": [
+     11,
+     9
+    ],
+    "pb-2026-11-11-motorin-90": [
+     41,
+     38
+    ]
+   },
+   "lr": "0,85 (ana soru)",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.94,
+   "K": 3,
+   "onem": 2.82,
+   "turkiye_bagi": 2,
+   "event": "IRGC 16.12'de Hürmüz'de dört tankerin patlama sonrası yandığını (ikisi gemiden gemiye aktarma sırasında, ikisi mayın) ve boğazda trafiği daha sıkı denetleyeceğini açıkladı (teyitsiz). UKMTO Ras Al Khafji'nin 96 mil doğusunda bir tankerin mermiyle vurulup makine dairesinde yangın çıktığını bildirdi. Brent gün içinde +%3,7 (86,23 $), 17.12 sabahı 86,68 $.",
+   "rationale": "Saldırı iddiaları aktarma noktalarına yayıldı; İran denetimi kurala bağlıyor. Fiyat yükselişinin bir kısmı ABD stok düşüşünden. S = 0,17+0,26+0,17+0,22+0,12 ≈ 0,94; K=3 (pompa fiyatı, Türkiye). Önem (TARAMA v2 S×K) 2,8 → ana akış. Görev metnindeki eski formülle (|Δ|×bağ×etki) 2031 Δ=1 × 2 × 3 = 6.",
+   "sources": [
+    "https://wtaq.com/2026/12/16/iran-says-oil-tankers-on-fire-in-hormuz-announces-new-phase-of-management/",
+    "https://www.marinelink.com/news/iran-announces-new-phase-management-four-545143",
+    "https://tass.com/world/2236525",
+    "https://www.iranintl.com/en/202612162767",
+    "https://www.koreatimes.co.kr/world/20261217/oil-climbs-over-3-on-surprise-us-crude-draw-middle-east-tanker-attacks",
+    "https://www.angelone.in/news/commodities/crude-oil-prices-gain-as-middle-east-tanker-attacks-revive-supply-concerns-december-17-2026"
+   ],
+   "yonlendirme": "Reel 11:00 + carousel 12:00 + Dosya 1. madde",
+   "hikaye": "abd-iran-savasi",
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması): karne tarihi, İran/ABD/Piyasa beyanları, neden metni iddia-olgu ayrımı, emsal satırları (2 Aralık 95 $), caption'dan yorum cümlesi çıkarıldı, Reel caption künyesi; Dosya: Suriye coğrafyası ve teyitsiz ayrıntılar, siber tarih ve kaynak, AB–Hindistan risk eşlemesi."
+  },
+  {
+   "id": "ab-hindistan-sta",
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "S": 0,
+   "K": 2,
+   "onem": 0.5,
+   "turkiye_bagi": 1,
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "event": "AB ile Hindistan 16.12'de serbest ticaret anlaşmasını imzaladı.",
+   "rationale": "Beklenen imza (Konsey 9–10.12'de onaylamıştı); sicilde bağlı soru yok. Dosya maddesi.",
+   "sources": [
+    "https://www.euronews.com/2026/12/16/eu-and-india-sign-landmark-trade-deal-creating-a-market-of-2-billion-people",
+    "Bloomberg (akış kümesi)"
+   ],
+   "yonlendirme": "Dosya"
+  },
+  {
+   "id": "abd-adalet-siber",
+   "class": "YEŞİL",
+   "risk": "siber",
+   "delta": 0,
+   "S": 0.1,
+   "K": 2,
+   "onem": 0.2,
+   "turkiye_bagi": 1,
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "event": "ABD Adalet Bakanlığı yapay zekâ destekli saldırı dalgasında ihlal edildi; Avustralya'da Woolworths siber saldırıyla raflar boşaldı.",
+   "rationale": "Mevcut eğilimi doğruluyor; siber risk 48 sabit.",
+   "sources": [
+    "Reuters, CNBC, Forbes (akış kümesi)",
+    "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+    "AP, Euronews (akış kümesi)"
+   ],
+   "yonlendirme": "Dosya"
+  },
+  {
+   "id": "israil-bm-suriye",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "event": "İsrail'in güney Suriye'de BM tesisine saldırısında iki Nepalli barış gücü askeri öldü.",
+   "rationale": "Çatışma riski 91 sabit; Dosya.",
+   "sources": [
+    "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+    "Reuters, Bloomberg, MEE (akış kümesi)"
+   ],
+   "yonlendirme": "Dosya"
+  },
+  {
+   "id": "senato-cin-otomobil",
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "event": "ABD Senatosu Çinli otomobil üreticilerini en az 2042'ye kadar yasaklayan tasarıyı kabul etti.",
+   "rationale": "Ayrışma eğilimini doğruluyor; 63 sabit.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+    "Reuters (akış kümesi)"
+   ],
+   "yonlendirme": "Dosya"
+  },
+  {
+   "id": "asgari-ucret-2-toplanti",
+   "class": "YEŞİL",
+   "risk": "gida",
+   "delta": 0,
+   "S": 0,
+   "K": 3,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 2,
+    "puan": 3
+   },
+   "event": "Asgari Ücret Tespit Komisyonu ikinci toplantısını yaptı, rakam çıkmadı.",
+   "rationale": "Haber kapısını geçmedi; pk-2026-11-18-asgari-ucret-25 (%52) değişmedi.",
+   "sources": [
+    "https://www.bloomberght.com/asgari-ucrette-ikinci-randevu-tamamlandi-3764206",
+    "https://www.sabah.com.tr/ekonomi/ikinci-randevudan-rakam-cikmadi-7486501"
+   ],
+   "yonlendirme": "Zayıf sinyal"
+  }
+ ]
+}

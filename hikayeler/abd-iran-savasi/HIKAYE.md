@@ -62,6 +62,7 @@ ABD ile İran arasındaki savaş Nisan 2026 ateşkesine rağmen düşük yoğunl
 | 2026-12-14 | İran DMO | Hengam saldırısına karşılık Kuveyt Ali Al Salem üssüne İHA saldırısı açıkladı; ABD mayın iddiasını yalanladı | tırmanma | resmî ateşkes olasılığı 10→7 | orta | AP, Al Jazeera, Stars and Stripes |
 | 15.12.2026 | Nakilat | Al Kharsaah LNG tankerinin 14.12'de Hürmüz'de vurulduğunu açıkladı; altı haftada üçüncü Nakilat gemisi | geçişi zorlaştırıcı | bedelli (gemi hasarı) | zayıf | AA, Al Arabiya, Al Jazeera |
 | 2026-12-15 | Nakilat (Katar) | Al Kharsaah LNG tankeri 14.12 Hürmüz'de kimliği belirsiz cisimle vuruldu, yaralı yok | tırmanma | Hürmüz geçişlerinin 31 Mart'a kadar yarıya dönmesi 18→15 | orta | Al Jazeera, Khaleej Times, Nakilat |
+| 16.12.2026 | IRGC Deniz Kuvvetleri / UKMTO | IRGC Hürmüz'de dört tankerin patlama sonrası yandığını ve trafiği daha sıkı denetleyeceğini açıkladı (teyitsiz); UKMTO Suudi açıklarında bir tankerin mermiyle vurulduğunu bildirdi | tırmanma | karışık (iddia + bir teyitli saldırı) | orta | Reuters/MarineLink, TASS, Iran International, UKMTO (Reuters) |
 
 ## Denge
 Olumsuz sinyaller ağır basıyor: iki taraf da sahada bedelli adımlar atıyor (saldırılar), olumlu sinyaller yalnız sözlü (10 Kasım 'savaş bitti' beyanı). Ateşkes sorusu 18→10'a indi (03.12); iki taraf da sahada bedelli adımlar atıyor, arabuluculukta yeni tarih yok. Bu yön, arabulucudan tarih gelene kadar değişmez görünüyor.
