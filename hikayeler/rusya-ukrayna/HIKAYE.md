@@ -49,6 +49,7 @@ Kasım'da iki hat birlikte ilerledi: masada ABD arabuluculuğunda Abu Dabi gör�
 | 2026-12-15 | Rusya ve Ukrayna | Belarus'ta savaşın en büyük esir takası başladı, ilk gün 500'e 500 | yumuşama | genel ateşkes (30 Nisan) 13→14 | zayıf | AP, Reuters |
 | 2026-12-17 | Romanya | Savunma ve enerji tesislerini hedef alan Rus bağlantılı sabotaj planlarını engellediğini açıkladı | NATO doğu kanadında gerilim | bedelli | orta | AP, Bloomberg, Euronews |
 | 17–18.12 | Peskov / Aksyonov | tatil ateşkesi Karadeniz'i koşullu kapsar; ertesi sabah Kırım köprüsüne saldırı, Kerç–Taman trenleri durdu | ateşkes öncesi sınama | bedelsiz (açıklama) / bedelli (saldırı) | zayıf | Reuters, Meduza, Moscow Times |
+| 2026-12-17 | Kremlin / Ukrayna | Peskov tatil ateşkesinin Karadeniz'i kapsayacağını söyledi; ertesi sabah Kırım köprüsüne üçüncü saldırı, demiryolu durdu; AB 22. paketi kabul etti (735 gemi gölge filo) | karışık | genel ateşkes %14 sabit | orta | Moscow Times, Kyiv Post, Meduza, AB Konseyi |
 
 ## Denge
 Olumsuz ağır basıyor. Bedelli sinyallerin tamamı (büyük saldırılar, altyapı hedefleri, savaşın Baltık ve Akdeniz'e taşması) tırmanma yönünde; olumlu sinyaller (Abu Dabi, Şenzhen) düşük bedelli ve sonuçsuz. Esir takası tek somut adım.

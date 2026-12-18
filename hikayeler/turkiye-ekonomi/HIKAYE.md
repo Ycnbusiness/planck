@@ -27,6 +27,7 @@ TCMB'nin Aralık'ta indirim döngüsünü sürdürüp sürdürmeyeceği, dış k
 | 10.12.2026 | TCMB | PPK kararı bugün 14:00; Matriks anketinde 32/32 ekonomist sabit %36 bekliyor | sabit | bedelsiz | orta | Borsagündem, Ekonomist |
 | 18.12 | BDDK | kart/ihtiyaç kredisi/KMH borçlarına 48 aya kadar yapılandırma, nakit avansa 40 bin TL tavan | hane borcu rahatlama, kart kredisi daralma | bedelli (düzenleme) | orta | AA, CNBC-e, Medyascope |
 | 18.12 | Ticaret Bakanlığı | Made in EU: tedbir alınacak, karşılıklılık seçenek, somut adım yok | AB ile gerilim | bedelsiz | zayıf | Dünya, Sabah, Cumhuriyet |
+| 2026-12-17 | BDDK | Kart, ihtiyaç kredisi ve KMH borçlarına başvuruyla 48 aya kadar yapılandırma; taksitli nakit avans 3 ay/40 bin TL sınırı | gevşeme | hane borç yükü; bağlı soru yok | orta | AA, CNBC-e, Medyascope |
 
 ## Denge
 Belirsiz, sıkılaşma yönüne kaydı (27.11 öğle): TCMB 26.11'de faizi değiştirmeden fonlamayı ~3 puan pahalılaştırdı; haftalık repo arası verilen son iki durumda sonraki PPK'da indirim gelmedi. TCMB-aralık-35 %60→%45 (Motor 48); denge 3 Aralık TÜFE'si ve repo ihalelerinin yeniden başlayıp başlamamasıyla netleşir.

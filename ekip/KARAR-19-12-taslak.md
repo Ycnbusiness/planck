@@ -17,3 +17,14 @@ Karar Yusuf'un. Bu belge yalnız seçenekleri ve veriyi dizer; 19.12 sabahı Yus
 
 ## Taslak öneri
 **B.** Konu değişince oynatma değişmiyor (144–155); değişmesi gereken şey biçim ve açılış. Sunucu pilotu (16.12) hazır; ses seçilirse 20.12'den itibaren 7 gün denenir, 27.12'de aynı ölçütle karar.
+
+## Güncelleme · 18.12 akşam (ızgara sayıları)
+| Reel | Format | Yaş | Oynatma |
+|---|---|---|---|
+| 17.12 18:15 tanışma | sunucu | ~26 sa | 178 |
+| 17.12 20:20 Made in EU | sunucu | ~24 sa | 152 |
+| 18.12 13:50 Made in EU olay | eski | ~7 sa | 143 |
+| 17.12 11:00 Hürmüz olay | eski | ~33 sa | 90 |
+| Önceki 7 eski format (12–16.12) | eski | 2+ gün | 146–155 |
+
+Okuma: Sunucu ortalaması 165, eski formatın oturmuş bandı 146–155. Fark +%10 civarı, iki örnekle; tavan kırılmadı. Format tek başına tavanı kırmıyor gibi; dağıtım ~150'de kesiliyor. B seçeneği (sunucu kanca testi) hâlâ en ucuz deney, ama beklenti "büyük sıçrama" değil "küçük artış" olarak yazılmalı. Karar Yusuf'un.
