@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "sorular": [
   {
    "id": "risk-catisma",
@@ -134,7 +134,7 @@
    ],
    "on_otopsi": "Yanılırsak en olası sebep: Hürmüz'ün 2027 başında açılması, OPEC kapasitesinin dönmesi ve talep zayıflığıyla fiyatın 2028'den itibaren 70–80 bandına inmesi.",
    "motor": 55.0,
-   "p": 74,
+   "p": 75,
    "ilk_p": 71,
    "durum": "acik",
    "sonuc": null,
@@ -205,6 +205,12 @@
      "p": 74,
      "motor": 55.0,
      "neden": "17.12: Körfez'de tanker saldırı iddiaları aktarma noktalarına yayıldı, İran Hürmüz'de denetimi kurala bağlıyor; Brent +%3,7. risks.json ile eşlendi."
+    },
+    {
+     "t": "2026-12-18",
+     "p": 75,
+     "motor": 55.0,
+     "neden": "Tanker saldırılarının Körfez'den Aden Körfezi'ne yayılması; savaşın en yüksek günlük saldırı sayısı"
     }
    ]
   },
@@ -1793,8 +1799,8 @@
     "Uluslararası ilişkiler: yazılı ABD–İran anlaşması Hürmüz'ü açarsa Brent hızla 70'lere inebilir"
    ],
    "on_otopsi": "Yanılırsak en olası sebep: Ocak'ta ÖTV veya KDV ayarlaması ya da kurdaki sıçramanın petroldeki düşüşü silmesi; ya da tersine, ani bir İran anlaşmasının petrolü 75 doların altına indirmesi.",
-   "motor": 52.0,
-   "p": 38,
+   "motor": 48.0,
+   "p": 33,
    "ilk_p": 25,
    "durum": "acik",
    "sonuc": null,
@@ -1883,6 +1889,12 @@
      "p": 38,
      "motor": 52.0,
      "neden": "17.12: Brent 16.12'de %3,7 yükselerek 86 $'ı aştı (Reuters, Angel One); ÖTV düşüşleri emiyor, artışlar pompaya geçebilir. LR 0,88; Motor 52, Claude −14."
+    },
+    {
+     "t": "2026-12-18",
+     "p": 33,
+     "motor": 48.0,
+     "neden": "Brent iki günde ≈%8 yükselip 89,66 $; 90 TL altı için ≈83 $ altı gerekiyor; Motor 48, Claude −15"
     }
    ],
    "bagli": "risk-enerji"
@@ -2418,8 +2430,8 @@
     "enerji"
    ],
    "on_otopsi": "Yanılırsak: Hürmüz/ABD–İran tarafında beklenmedik ateşkes ya da tersine arz kesintisi.",
-   "motor": 66.0,
-   "p": 62,
+   "motor": 53.0,
+   "p": 52,
    "ilk_p": 42,
    "durum": "acik",
    "sonuc": null,
@@ -2502,6 +2514,18 @@
      "p": 62,
      "motor": 66.0,
      "neden": "17.12 sabah: IRGC 16.12'de Hürmüz'de dört tankerin yandığını ve boğazda trafiği daha sıkı denetleyeceğini açıkladı (teyitsiz; Reuters, AA, TASS, Iran International); UKMTO Ras Al Khafji'nin 96 mil doğusunda bir tankerin mermiyle vurulduğunu bildirdi. Brent gün içinde %3,7 ile 86,2 $ (25.11'den beri en büyük günlük artış; ABD stok düşüşü de etkili) ve 17.12 sabahı 86,7 $ (Reuters/Korea Times, Angel One). Motor %66 (spot 86,7, σ %45, 10 işlem günü); Claude −4 (saldırıların aktarma noktalarına yayılması, yukarı kuyruk)."
+    },
+    {
+     "t": "2026-12-18",
+     "p": 47,
+     "motor": 48.0,
+     "neden": "17.12'de 24 saatte en az 8 tanker vuruldu (savaşın en yüksek günlük sayısı), Brent 89,66 $ kapanış (+%4); 9 işlem günü, eşik %0,4 yukarıda; Motor 48, Claude −1"
+    },
+    {
+     "t": "2026-12-18",
+     "p": 52,
+     "motor": 53.0,
+     "neden": "Editör düzeltmesi: martingal Motor 53 (S=89,66, 9 işlem günü, σ≈%45–50), Claude −1. 24 saatte en az 8 tanker saldırısı; Brent 89,66 $"
     }
    ]
   },
@@ -2912,8 +2936,8 @@
     "enerji"
    ],
    "on_otopsi": "Yanılırsak: oynaklık varsayımı yanlış (savaş primi sönümlendiyse düşük, yeni arz şokunda yüksek).",
-   "motor": 11.0,
-   "p": 12,
+   "motor": 21.0,
+   "p": 18,
    "ilk_p": 52,
    "durum": "acik",
    "sonuc": null,
@@ -3002,6 +3026,12 @@
      "p": 12,
      "motor": 11.0,
      "neden": "17.12: Brent 86,7 $, eşik +%15,3, 10 işlem günü, σ %45 → Motor %11; Claude +1 (tanker saldırılarının yayılması)."
+    },
+    {
+     "t": "2026-12-18",
+     "p": 18,
+     "motor": 21.0,
+     "neden": "Brent 89,66 $; 9 işlem gününde +%11,5 dokunma, σ≈%9,4 → Motor 21; analistler akışın bozulmadığını söylüyor, Claude −3"
     }
    ]
   },

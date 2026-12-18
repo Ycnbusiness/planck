@@ -18,6 +18,7 @@ _Doldurulacak._
 | 10.12.2026 | ABD Senatosu | rakip paket 45-50 ile takıldı; Thune Meclis'in 19 Mart'a kadarki geçici bütçesi için cloture verdi, oylama cuma | kapanma riski hafif yukarı | bedelli (oy) | orta | AA, The Boston Report |
 | 2026-12-11 | ABD Senatosu | Geçici bütçe tasarısını kapanmaya saatler kala kabul etti | kapanma aleyhine | yüksek (oy) | güçlü (LR 0,25) | Reuters, Bloomberg, BBC, AA |
 | 2026-12-12 | ABD Başkanı | Geçici bütçe tasarısını imzaladı; kapanma önlendi, pk-2026-12-08-abd-kapanma HAYIR kapandı | kurumlar istikrar ↑ | bedelli (yasa) | orta | AP, Bloomberg, Al Jazeera, AA |
+| 2026-12-17 | ABD Kongresi | Epstein dosyaları yasasına konan veto iki mecliste aşıldı, yasa yürürlüğe girdi | yasama denetimi | bedelli (oy) | orta | Guardian, DW, Bloomberg |
 
 ## Denge
 _Olumlu / olumsuz hangisi ağır basıyor ve neden._

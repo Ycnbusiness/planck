@@ -1,0 +1,89 @@
+{
+ "date": "18 ARALIK 2026",
+ "tag": "Körfez · Enerji",
+ "haber": {
+  "title": "Bir günde sekiz tanker vuruldu, Brent 90 dolara dayandı",
+  "text": "Denizcilik güvenlik kaynaklarına göre 17 Aralık'a kadarki 24 saatte Hürmüz, Fucayra açıkları ve Basra çevresinde en az sekiz tanker saldırıya uğradı; Şubat'ta savaş başladığından beri tek günde görülen en yüksek sayı bu. Brent 17 Aralık'ı %4 artışla 89,66 dolardan kapattı; iki günlük yükseliş yaklaşık %8. 16 Aralık'ta Aden Körfezi'nde Suudi bağlantılı Lilac tankeri bir mermiyle vurulup battı, Cibuti cumhurbaşkanlığına göre yedi kişi kayıp.",
+  "kaynak": "REUTERS · UKMTO · THE NEW ARAB · DAILY SABAH · CNBC"
+ },
+ "neden": {
+  "text": "Vurulan sekiz tankerin altısı ham petrol yüklüydü. Reuters'ın denizcilik kaynakları saldırıları İran'a bağlıyor; İranlı yetkililer yorum talebine yanıt vermedi. Lilac'ı kimin vurduğu bilinmiyor; saldırıyı üstlenen olmadı.",
+  "taraflar": [
+   [
+    "İran",
+    "Devrim Muhafızları, Hürmüz'deki dört yangını aktarma sırasında çıkan patlamalara ve mayınlara bağladı; boğazda yeni bir yönetim aşamasına geçtiğini duyurdu."
+   ],
+   [
+    "ABD",
+    "İran petrol ihracatına uyguladığı ablukayı sürdürüyor; ABD Enerji Bakanı, ABD ham petrolünün Çin'e satışı için ilk görüşmelerin başladığını açıkladı."
+   ],
+   [
+    "Piyasa",
+    "Bir DBS analisti Körfez ihracatının savaş öncesinin %80–90'ı düzeyinde sürdüğünü, fiyatın 2027'nin ilk çeyreğinde dalgalanabileceğini söylüyor."
+   ]
+  ],
+  "alt": "TARAFLARIN BEYANLARI · KENDİ CÜMLELERİMİZLE · İRAN'IN İDDİASI DOĞRULANMADI"
+ },
+ "senaryolar": {
+  "baslik": "Brent 31 Aralık'ta nerede kapanır?",
+  "dallar": [
+   {
+    "ad": "90 doların altında",
+    "p": 52,
+    "kosul": "Saldırılar akışı düşürmez; tatil haftasında işlem azalır ve risk primi bir kısmını geri verir.",
+    "olursa": "Fiyat 85–90 dolar bandında yılı kapatır; Ocak akaryakıt fiyatlarında yukarı baskı sınırlı kalır.",
+    "emsal": "Brent 2 Aralık'ta 95 doların üstündeydi; sonraki iki haftada 83 dolar civarına geriledi.",
+    "iz": "Hürmüz ve Fucayra'dan günlük tanker çıkışları."
+   },
+   {
+    "ad": "90 ile 100 dolar arası",
+    "p": 39,
+    "kosul": "Saldırı temposu sürer, savaş riski sigortası pahalanır, bazı yüklemeler ertelenir.",
+    "olursa": "Taşıma maliyeti fiyata yerleşir; ithalatçı ülkelerde Ocak enflasyonuna enerji kaynaklı ek baskı gelir.",
+    "emsal": "2 Aralık'ta Brent bu bandın üst yarısındaydı.",
+    "iz": "Körfez çıkışlı tanker navlunları ve sigorta primleri."
+   },
+   {
+    "ad": "100 doların üstünde",
+    "p": 9,
+    "kosul": "Körfez limanlarında yüklemeyi günlerce durduran bir kesinti ya da ABD ile İran arasında doğrudan çatışmanın yeniden başlaması.",
+    "olursa": "Kısa sürede sert sıçrama; kur ve enflasyon üzerinden ithalatçı ekonomilere hızlı yansıma.",
+    "emsal": "Emsal yok: soruyu açtığımız 18 Kasım'dan beri Brent 100 doların üstünde kapanmadı.",
+    "iz": "Körfez'de bir ihracat limanının kapandığına dair resmî açıklama."
+   }
+  ]
+ },
+ "uzman": {
+  "baslik": "Bu gelişmeyi iki uzman nasıl okur?",
+  "mercekler": [
+   {
+    "kim": "Enerji ekonomisti",
+    "bakar": "Saldırıların fiilen kaç varili yoldan çıkardığına.",
+    "bekler": "Akış sürdükçe fiyatın 2027'deki arz fazlası beklentisine geri çekileceğini, ama saldırı sıklığı arttıkça risk priminin kalıcılaşacağını bekler.",
+    "izler": "Ocak başında yayımlanacak Aralık ihracat verileri."
+   },
+   {
+    "kim": "Deniz ticareti uzmanı",
+    "bakar": "Gemi sahiplerinin rota ve sigorta kararlarına.",
+    "bekler": "Aden Körfezi'nde de bir tanker batınca bazı armatörlerin Kızıldeniz rotasını yeniden askıya alacağını, maliyetin tüketiciye navlun üzerinden yansıyacağını bekler.",
+    "izler": "Süveyş Kanalı'ndan haftalık geçiş sayısı."
+   }
+  ],
+  "ayrisma": "Biri varili sayar, öbürü rotayı. Yıl sonu fiyatını, maliyet artışının gerçek bir arz kaybına dönüşüp dönüşmemesi belirleyecek."
+ },
+ "olasilik": {
+  "q": "Brent petrolün 31 Aralık 2026 kapanışı 90 doların altında olur mu?",
+  "motor": 53,
+  "ayar": -1,
+  "ayar_neden": "Fiyat eşiğin hemen altında; kalan dokuz işlem gününde iki yön de neredeyse eşit olası. Aden Körfezi'nde de bir tankerin batması yukarı yönlü riski hafifçe artırıyor.",
+  "p": 52,
+  "frekans": "Brent 2 Aralık'ta 95 doların üstündeydi, 15 Aralık'ta 83 dolar civarına indi; bu düşüşün yaklaşık yarısı iki günde geri alındı."
+ },
+ "karne": {
+  "konu": "Bu soruyu 18 Kasım'da %42 ile açtık; dün %62'ydi. 31 Aralık'ta kapanacak. Soru kaydı: pk-2026-11-18-brent-90-yilsonu.",
+  "genel": "18 soru kapandı. Az örnek: 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "İstanbul'da motorin 31 Ocak'ta 90 TL'nin altında olur mu? Sayımız %38'den %33'e indi.",
+  "eylem": "İki günlük sıçrama tek başına yakıt alımını öne çekmek için yeterli bir işaret değil. Körfez ya da Kızıldeniz üzerinden sevkiyatı olanlar taşıyıcıların rota ve ek ücret duyurularını takip etmeli."
+ },
+ "question": "Sizce Aden Körfezi'ndeki saldırı Kızıldeniz ticaretini yeniden durdurur mu?"
+}
