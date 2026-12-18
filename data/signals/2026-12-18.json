@@ -297,10 +297,60 @@
     "https://haber.doviz.com/gundem-haberleri/hakemler-sorusturmasinda-2-si-eski-futbolcu-6-kisi-gozaltina-alindi/970936"
    ],
    "yonlendirme": "Yok (kırmızı çizgi)"
+  },
+  {
+   "id": "ab-22-yaptirim-paketi",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "event": "AB Konseyi 17.12'de Rusya'ya 22. yaptırım paketini kabul etti: 163 listeleme, 74 yeni gemi (gölge filo listesi 735), ekonomik yaptırımlar Aralık 2029 sonuna uzatıldı; Annex IV çift kullanım listesine Rusya, Türkiye, Tayland, BAE, Hindistan ve Sırbistan'dan 19 kuruluş eklendi. Petrol tavan fiyatı değişmedi.",
+   "rationale": "Beklenen adım, sicil oynamıyor; Türkiye kuruluşları listede olduğu için Dosya (ne demek).",
+   "sources": [
+    "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+    "https://sofiaglobe.com/2026/12/17/eu-adopts-22nd-package-of-sanctions-against-russia/"
+   ],
+   "yonlendirme": "Dosya",
+   "hikaye": "rusya-ukrayna",
+   "tur": "akşam Dosya"
+  },
+  {
+   "id": "hokkaido-deprem-7-1",
+   "class": "YEŞİL",
+   "risk": "-",
+   "delta": 0,
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "18.12'de Hokkaido doğu açıklarında USGS'ye göre 7,1 (JMA ilk 7,2), 79,7 km derinlikte deprem; tsunami tehdidi kalktı, ilk raporlarda hasar ya da yaralı yok, Aomori nükleer santralinde anormallik yok.",
+   "rationale": "Küresel önem |Δ|0 × etki = 0 → Dosya'ya girmez.",
+   "sources": [
+    "https://cyprus-mail.com/2026/12/18/tsunami-threat-lifted-after-magnitude-7-1-quake-strikes-near-hokkaido-japan",
+    "https://www.nbclosangeles.com/news/earthquakes/japan-earthquake-hokkaido/3984368/"
+   ],
+   "yonlendirme": "Yok (kayıt)",
+   "tur": "akşam Dosya"
   }
  ],
  "ogle": {
   "tarama": "18.12 07:00 → 12:30 TSİ (öğle taraması)",
   "not": "Ana akış adayı yok (Made in EU bugünün ana içeriği; tavan günde 1). Dosya'ya 2 madde eklendi (BDDK yapılandırması, Karadeniz ateşkesi/Kırım köprüsü); 2 zayıf sinyal; 1 kırmızı çizgi. Sicilde sayı değişmedi (LR 1,0). Not: kuyruktaki tanker 11:00/12:00 öğeleri, sabah yayın turunun Made in EU kararı (commit da35d1a) ile güncellenmemiş görünüyor."
+ },
+ "aksam_dosya": {
+  "tarama": "18.12 07:00 → 23:00 TSİ",
+  "yeni_olay": 2,
+  "dosyaya_eklenen": 1,
+  "sicil_degisimi": "yok",
+  "not": "Brent 18.12 gün içinde 88,5–89,5 $ (Reuters); yeni tanker saldırısı bildirilmedi. ≥12 olay yok. Yeni Peki Biz? sorusu açılmadı."
  }
 }
