@@ -23,3 +23,9 @@ Ortanca **145** (7 Reel). Taban (deney öncesi): ~190. Deney öncesi son 10 Reel
 ## 19.12'de eklenecek
 - Carousel erişim/kaydetme (taban 66), Dosya erişimi (taban ~60): Yusuf'tan İstatistikler ekran görüntüsü.
 - Takipçi sayısı: 16.12 itibarıyla 247.
+
+## Ek · 18.12 sabah — ilk sunucu Reel'leri (ızgara, ~12–15 saat)
+- 17.12 18:15 tanışma (sunucu, Starship): 175
+- 17.12 20:20 Made in EU (sunucu, soru başlık): 138
+- 17.12 11:00 Hürmüz olay Reel'i (eski format): 60
+- Okuma: sunucu ortalaması ~157, eski format ortancası 145. Fark küçük, saat erken; 19.12'de 48 saatlik sayıyla tekrar bakılacak. Aynı gün eski formatın 60'ta kalması dikkat çekici.

@@ -35,6 +35,7 @@ Yayın turları (sabah 08:00, akşam 20:40) her çalışmada bu dosyayı okur, o
 - [x] 16.12 (akşam) · 19.12 karar taslağı yazıldı (`ekip/KARAR-19-12-taslak.md`): A tavan 2 / B sunucu kanca testi / C Reel'i bırak; taslak öneri B. Karar Yusuf'un.
 - [x] 17.12 · Eksik W50 haftalık özeti yazıldı (`ekip/haftalik/2026-W50.md`): günlük yayın tablosu, Reel oynatmaları, kırpılan Dosya maddeleri, süreç olayları.
 - [x] 17.12 (akşam) · Sunucu formatı belgelendi (`ekip/SUNUCU.md`): görsel (hiperküp, geri sayım), ses kimliği ve işleme ayarı, metin kalıbı, başlık kancası.
+- [x] 18.12 · İlk iki sunucu Reel'inin erken oynatmaları ara ölçüme eklendi (175 / 138; aynı gün eski format 60). 19.12 kararı B seçeneği için ilk veri.
 - [x] 07.12 · Ses ve İz: **bırakıldı** (KARAR §2.6 ölçütüyle). Pilotun 2–3. haftasında (24 Kas–6 Ara) hiç sayı çıkmadı (posts/ ve yayin-log'da Ses ve İz kaydı yok); "dört haftanın ikisinde soru yazılamazsa format biter" koşulu kalan iki haftada tutturulamaz. Perşembe slotu Reels'e (BUYUME §1) döner. Yusuf isterse yeniden açılır. Eski madde: Ses ve İz devam/bırak kararı
 - [x] 14.12 · Pilot raporu v1 yazıldı (ekip/PILOT-RAPORU.md, son bölüm). - [x] 07.12 · Pilot raporu taslak v0 + Anayasa v3 öneri listesi: `ekip/PILOT-RAPORU.md` (Yusuf'a gönderildi; 14.12'de son hafta verisiyle v1). Eski madde: Pilot raporu + Anayasa v3 taslağı → Yusuf
 - [x] 15.12 · Süreç soruları kapısı açıldı: `ekip/SUREC-KAPISI.md` (4 maddelik kapı testi, geçer/geçmez örnekleri, işleyiş). Eski madde: 15 Aralık: süreç soruları kapısı açılır (Anayasa §9)
