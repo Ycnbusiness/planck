@@ -1,0 +1,79 @@
+{
+ "date": "18 ARALIK 2026",
+ "tag": "AB · Türkiye · Otomotiv",
+ "haber": {
+  "title": "Made in EU'da ne olacak?",
+  "text": "Avrupa Parlamentosu 17 Aralık'ta Sanayi Hızlandırıcı Yasası için üye ülkelerle müzakere yetkisini 318'e karşı 185 oyla onayladı. Yasa, kamu ihalelerinde ve devlet desteklerinde Avrupa'da üretilene öncelik veriyor. Otomobilde araç AB, İngiltere ya da EFTA'da monte edilmeli; batarya hariç parça değerinin en az %75'i uygun ülkelerden gelmeli. Japonya ve Güney Kore parçaları sayılabiliyor, Türkiye'ninkiler sayılmıyor.",
+  "kaynak": "TÜRKİYE TODAY · MLEX · NTV · CUMHURİYET · T24"
+ },
+ "neden": {
+  "text": "Bu bir gümrük vergisi değil; Türk otomobilinin AB'ye satışı sürüyor. Etki yatırımda: üreticiler yeni model ve elektrikli araç kararlarında AB desteklerine uygun sayılacak ülkeyi seçer. AB, 2026'nın ilk 11 ayında Türkiye'nin otomotiv ihracatının %73,6'sını aldı (28,4 milyar dolar).",
+  "taraflar": [
+   ["Parlamento", "Metni, otomobilde yalnız AB, İngiltere ve EFTA montajını kabul edecek şekilde onayladı; Türkiye için başvuru yolu da açmadı."],
+   ["Otomotiv sanayi", "Avrupa otomotiv üreticileri birliği ACEA, Türkiye'nin tedarik zincirinin parçası olduğunu belirterek tam dahil edilmesini destekliyor."],
+   ["Ankara", "Ticaret Bakanı Bolat, gümrük birliği ortağı olarak Türkiye'nin dahil edilmesinin iki taraf için de kazançlı olacağını savunuyor."]
+  ],
+  "alt": "TARAFLARIN BEYANLARI · KENDİ CÜMLELERİMİZLE"
+ },
+ "senaryolar": {
+  "baslik": "30 Haziran'a kadar üye ülkeler ne der?",
+  "dallar": [
+   {
+    "ad": "Türkiye otomotivde dahil",
+    "p": 20,
+    "kosul": "Almanya ya da Fransa, Türkiye'deki fabrikalarının tedarik zinciri için gümrük birliği ortaklarına koşullu kapı açılmasını Konsey'de savunur.",
+    "olursa": "Türkiye'de üretilen araç ve parçalar AB desteklerinde sayılır; yeni model atamalarındaki belirsizlik kalkar.",
+    "emsal": "Komisyon'un Mart 2026 taslağı gümrük birliği ortaklarını koşullu olarak kapsıyordu.",
+    "iz": "Konsey'de Alman ve Fransız temsilcilerin otomotiv maddesine önerileri."
+   },
+   {
+    "ad": "Konsey tutumu var, Türkiye dışarıda",
+    "p": 45,
+    "kosul": "Konsey, dönem başkanlığının taslağındaki çizgiyle yalnız EFTA ve İngiltere'yi kabul eder.",
+    "olursa": "Konu 2027'deki üçlü müzakereye kalır; sanayinin baskısı orada sınanır.",
+    "emsal": "Parlamento metni de aynı çizgide çıktı.",
+    "iz": "Konsey genel yaklaşım metninin otomotiv maddesi."
+   },
+   {
+    "ad": "30 Haziran'a kadar Konsey tutumu yok",
+    "p": 35,
+    "kosul": "Üye ülkeler eşikler ve kapsam üzerinde anlaşamaz, karar 2027'nin ikinci yarısına kalır.",
+    "olursa": "Belirsizlik uzar; yatırım kararları ertelenir.",
+    "emsal": "Büyük sanayi yasalarında Konsey tutumu çoğu zaman bir yılı aşıyor.",
+    "iz": "Rekabet Konseyi toplantı gündemleri."
+   }
+  ]
+ },
+ "uzman": {
+  "baslik": "Bu kararı iki uzman nasıl okur?",
+  "mercekler": [
+   {
+    "kim": "AB siyaseti uzmanı",
+    "bakar": "Parlamento ile Konsey taslağının aynı çizgide olup olmadığına.",
+    "bekler": "İki kurum Türkiye'yi dışarıda bıraktıkça Konsey'de tersine dönüşün zorlaşacağını, kapının en erken 2027 üçlü müzakeresinde açılabileceğini bekler.",
+    "izler": "Almanya ve Fransa'nın Konsey'deki otomotiv önerileri."
+   },
+   {
+    "kim": "Sanayi ekonomisti",
+    "bakar": "Türkiye'deki fabrikaların Avrupa markalarının tedarik zincirindeki ağırlığına.",
+    "bekler": "Dışarıda kalmanın bugünkü satışı değil, 2028–2030 yeni model atamalarını ve yan sanayi siparişlerini etkileyeceğini bekler.",
+    "izler": "Türkiye'deki üreticilerin yeni model ve elektrikli araç yatırım duyuruları."
+   }
+  ],
+  "ayrisma": "Biri Brüksel'deki oyları sayar, öbürü fabrikaları. Sonucu, sanayinin baskısının Konsey'e mi yoksa ancak üçlü müzakereye mi yetişeceği belirleyecek."
+ },
+ "olasilik": {
+  "q": "AB Konseyi, 30 Haziran 2027'ye kadar kabul edeceği tutumda Türkiye'yi otomotiv kapsamına alır mı?",
+  "motor": 20,
+  "ayar": 0,
+  "ayar_neden": "Bu soru için kurallı motor yok; sayı taban yok etiketiyle Claude'un yargısıdır ve ayar sınırı yarıya iner.",
+  "p": 20,
+  "frekans": "Tabanı yok. Bu tür 100 tahminimizin yaklaşık 20'sinin gerçekleşmesini bekleriz."
+ },
+ "karne": {
+  "konu": "Bu soruyu 17 Aralık'ta %20 ile açtık. 30 Haziran 2027'de kapanacak. Soru kaydı: pk-2026-12-17-made-in-eu-turkiye.",
+  "genel": "18 soru kapandı. Az örnek: 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "Konsey'in genel yaklaşım metni otomotiv maddesinde gümrük birliği ortaklarından söz ederse sayımız yükselir.",
+  "eylem": "Bireysel olarak yapılacak bir şey yok. AB'ye parça satan yan sanayi firmaları müşterilerinin 2028 sonrası tedarik planlarını şimdiden sormalı."
+ }
+}
