@@ -1,13 +1,19 @@
 {
- "guncelleme": "2026-12-18T16:45+00:00",
+ "guncelleme": "2026-12-18T17:01+00:00",
  "haber_sayisi": 3000,
  "kume_sayisi": 2297,
  "hatali_akislar": {
-  "Middle East Eye": "HTTP Error 429: Too Many Requests",
-  "Google News World": "HTTP Error 429: Too Many Requests",
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Middle East Eye": "HTTP Error 503: Service Unavailable",
+  "Google News: Reuters": "HTTP Error 503: Service Unavailable",
+  "Google News: AP": "HTTP Error 503: Service Unavailable",
+  "Google News: Bloomberg": "HTTP Error 503: Service Unavailable",
+  "Google News TR": "HTTP Error 503: Service Unavailable",
+  "Google News World": "HTTP Error 503: Service Unavailable",
+  "Google News Business": "HTTP Error 503: Service Unavailable",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 285,
+ "iki_kaynakli": 284,
  "kumeler": [
   {
    "baslik": "Theranos founder Elizabeth Holmes files motion to vacate conviction",
@@ -4082,6 +4088,32 @@
    ]
   },
   {
+   "baslik": "US Senate passes multibillion-dollar farm bill and sends it to Trump’s desk",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Guardian World",
+    "Reuters"
+   ],
+   "ilk": "2026-12-18T16:16+00:00",
+   "son": "2026-12-18T16:45+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "US Senate passes farm bill, sending bipartisan legislation to Trump's desk",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeEpxejRqaC1lRVRHOXNCd1ZRdGNjMmxKTDRyYi1fSHRPQzZrSHBuSnRCUlFDV2hrWjNzaERWMWR4V2swNnJZLWR3VjRIN0ZWT0NlRzR4NS1rYVJ4ODR4eG5aOU5HeUxrbU11bWdyUHBDNkowVmhfMFBDZWhyWXBjN0ozSzNxdGxNQld1VDBBYWdXWjFweHBrNmdfTGVuYkRjMk80ZVczbVFZTnVpdjJOSW1XTFVWbGZxaF9LYUUtYw?oc=5",
+     "zaman": "2026-12-18T16:16+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "US Senate passes multibillion-dollar farm bill and sends it to Trump’s desk",
+     "link": "https://www.theguardian.com/us-news/2026/dec/18/us-senate-farm-bill",
+     "zaman": "2026-12-18T16:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "The EU fines TikTok $2 billion over its 'addictive' design",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -6180,32 +6212,6 @@
      "baslik": "Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand",
      "link": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
      "zaman": "2026-12-18T12:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Japan's central bank hikes interest rates to highest level since 1995 - as it happened",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Reuters"
-   ],
-   "ilk": "2026-12-18T09:15+00:00",
-   "son": "2026-12-18T12:31+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Japan hikes interest rates to highest level since 1995",
-     "link": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
-     "zaman": "2026-12-18T09:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Japan's central bank hikes interest rates to highest level since 1995 - as it happened",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOWNQRHJyWVh3ak9WU0xpTU9tdTVJY1RsMkVReUpwZkZ1d3JCMU5MY2Y5OFRGTFZiUGNlMzVlNlJJeG5pWlZIT2ZaOXFEbGhQTE03Um5NVHhxbE9zd0NuQjc0VWxETXctU0pYanFrR3pDTnVtbWMxV2s5Q19ibmFsb2g5ZGx0bjVpYmlyR09wLVJPQ05BLUtqTU9PWHNJcGRJTUhhLVhXYVk5aHdHZm1FSFZR?oc=5",
-     "zaman": "2026-12-18T12:31+00:00"
     }
    ]
   }
