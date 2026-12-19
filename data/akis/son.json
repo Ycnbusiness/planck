@@ -1,8 +1,13 @@
 {
- "guncelleme": "2026-12-19T12:45+00:00",
+ "guncelleme": "2026-12-19T13:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2155,
- "hatali_akislar": {},
+ "kume_sayisi": 2154,
+ "hatali_akislar": {
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
  "iki_kaynakli": 220,
  "kumeler": [
   {
@@ -1150,6 +1155,34 @@
    ]
   },
   {
+   "baslik": "Live: France braces for new protests amid fears of a repeat of October unrest",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "© Emma da Silva, AP",
+    "© Teresa Suarez, AP"
+   ],
+   "ilk": "2026-12-19T07:31+00:00",
+   "son": "2026-12-19T13:01+00:00",
+   "hikaye": [
+    "fransa-siyaset"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "© Emma da Silva, AP",
+     "baslik": "Live: France deploys 70,000 police officers amid fears of repeat of October 17 unrest",
+     "link": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
+     "zaman": "2026-12-19T07:31+00:00"
+    },
+    {
+     "kaynak": "© Teresa Suarez, AP",
+     "baslik": "Live: France braces for new protests amid fears of a repeat of October unrest",
+     "link": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
+     "zaman": "2026-12-19T13:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "EU forces board Russian shadow fleet tanker in Gulf of Aden",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -1545,40 +1578,6 @@
    ]
   },
   {
-   "baslik": "At least six tankers hit near Hormuz as IRGC announces tighter control",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Euronews",
-    "Euronews.com"
-   ],
-   "ilk": "2026-12-18T18:16+00:00",
-   "son": "2026-12-19T06:45+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "At least six tankers hit near Hormuz as IRGC announces tighter control",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ0xxajJyazI5OWllTVc1R2puTzVZc2VrOFdWa3A0MVVjVnlvSGFUS2RTN1RIY0Z1NVRNS1loSEpudmMxcnUwZ25PenVWU2g5bDEtcHBjajZqSlQzb2RhQ09nX0w1VzlPeGxaUmtVdTk2dXhCTzhYR2pUNTU0WDJSanJVVVlPRlpmMjdXTUowZkUyU2Q2X1V0eTFqWEJ3R2NscGtQLVN4UE1FOTBLcng2cQ?oc=5",
-     "zaman": "2026-12-18T18:16+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "At least six tankers hit near Hormuz as IRGC announces 'new phase' of control",
-     "link": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control",
-     "zaman": "2026-12-19T01:15+00:00"
-    },
-    {
-     "kaynak": "Euronews.com",
-     "baslik": "At least six tankers hit near Hormuz as IRGC announces tighter control",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ0xxajJyazI5OWllTVc1R2puTzVZc2VrOFdWa3A0MVVjVnlvSGFUS2RTN1RIY0Z1NVRNS1loSEpudmMxcnUwZ25PenVWU2g5bDEtcHBjajZqSlQzb2RhQ09nX0w1VzlPeGxaUmtVdTk2dXhCTzhYR2pUNTU0WDJSanJVVVlPRlpmMjdXTUowZkUyU2Q2X1V0eTFqWEJ3R2NscGtQLVN4UE1FOTBLcng2cQ?oc=5",
-     "zaman": "2026-12-19T06:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1719,6 +1718,40 @@
      "baslik": "UN Security Council adopts resolution to proceed with withdrawal of Lebanon observer force",
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc0c0VThOVUlfYlMwOUhlUDNEcTZLOEZjRGpBUDV5YzZtSHZwMmlCaS05ZlBaNjVJcl9SLTk5bk9NMXZrdjc3RzFTbzQ2NVp3ejRpcFRESE40ZlVTX1JDQTcwUUxGYWZGb3otMDVpb0V5S2FXOVYxZEhoMXE5M1ZGRjZKR3cwd2Z1OElLMU5yOF9ZTEowWXBleTNheDZNNV9tVjZROFpkT2ZnQkZHVEZzU0dtSXQ4QnRlWEFPUjlR0gHDAUFVX3lxTE5CZ0VUT0xwZnAxQl9OX0kzOUlhdlpEX1ZIaE1BcW44Y21DT1dlQVJJdXBkT1AwWVlLZ1VLU3NlalFKdVFVd1RPYm4zRUVfNFFyS09neVlMVVFCUnRPTzZ2Mzk5eHV3SFlsUmtZS285MjlUYUx6YlZlWmFRU0lhZEdLS3RjQzV4bXhZcHJScHg3cUhlLWx0dlNYT0VHME5FZUtQVUFyMUVvcEVFSnJiVHRveUhCNTBwV3ctNjgxcTBFV3NMaw?oc=5",
      "zaman": "2026-12-18T23:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "At least six tankers hit near Hormuz as IRGC announces tighter control",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Euronews",
+    "Euronews.com"
+   ],
+   "ilk": "2026-12-18T18:16+00:00",
+   "son": "2026-12-19T06:45+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "At least six tankers hit near Hormuz as IRGC announces tighter control",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ0xxajJyazI5OWllTVc1R2puTzVZc2VrOFdWa3A0MVVjVnlvSGFUS2RTN1RIY0Z1NVRNS1loSEpudmMxcnUwZ25PenVWU2g5bDEtcHBjajZqSlQzb2RhQ09nX0w1VzlPeGxaUmtVdTk2dXhCTzhYR2pUNTU0WDJSanJVVVlPRlpmMjdXTUowZkUyU2Q2X1V0eTFqWEJ3R2NscGtQLVN4UE1FOTBLcng2cQ?oc=5",
+     "zaman": "2026-12-18T18:16+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "At least six tankers hit near Hormuz as IRGC announces 'new phase' of control",
+     "link": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control",
+     "zaman": "2026-12-19T01:15+00:00"
+    },
+    {
+     "kaynak": "Euronews.com",
+     "baslik": "At least six tankers hit near Hormuz as IRGC announces tighter control",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ0xxajJyazI5OWllTVc1R2puTzVZc2VrOFdWa3A0MVVjVnlvSGFUS2RTN1RIY0Z1NVRNS1loSEpudmMxcnUwZ25PenVWU2g5bDEtcHBjajZqSlQzb2RhQ09nX0w1VzlPeGxaUmtVdTk2dXhCTzhYR2pUNTU0WDJSanJVVVlPRlpmMjdXTUowZkUyU2Q2X1V0eTFqWEJ3R2NscGtQLVN4UE1FOTBLcng2cQ?oc=5",
+     "zaman": "2026-12-19T06:45+00:00"
     }
    ]
   },
@@ -3712,86 +3745,23 @@
    ]
   },
   {
-   "baslik": "Trump administration moves to deport 4,400 Somali refugees",
-   "kaynak_sayisi": 2,
+   "baslik": "Made in EU: İngiltere'ye tanınan ayrıcalık Türkiye'ye neden sağlanmadı?",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Anadolu (EN)",
-    "DW"
+    "DW.com"
    ],
-   "ilk": "2026-12-19T05:45+00:00",
-   "son": "2026-12-19T07:00+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-19T13:01+00:00",
+   "son": "2026-12-19T13:01+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "US moves to deport thousands of Somali refugees without permanent residency",
-     "link": "https://www.aa.com.tr/en/americas/us-moves-to-deport-thousands-of-somali-refugees-without-permanent-residency/4164361",
-     "zaman": "2026-12-19T05:45+00:00"
-    },
-    {
-     "kaynak": "DW",
-     "baslik": "Trump administration moves to deport 4,400 Somali refugees",
-     "link": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-19T07:00+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Hull City under investigation by regulator over stadium security disclosure",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Reuters"
-   ],
-   "ilk": "2026-12-18T17:45+00:00",
-   "son": "2026-12-19T06:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Hull being investigated by football regulator over stadium security disclosure",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObXFGbTczdTdvemI2eXFwTkI1OWI4dkttaWhkWXQta0pKeC1YQW1sTTg0R0FIcDB6TnZYM2VpM1ZHWlVSTkhpZjU5OG8yLWdJd2s2eGVXaW56aXFhM0lxUDQ5WW9KbDlCMkMyMjNKMkw4Sl9IRElzSHZiRXhkNnJEWTRZUzhSaGV3MG00eEV5Zlk3TnVvQWx2TEJ2YWtCOGJVNVBtdk9UbHI1azRpYnNZX3hPSm9wREMtRXR0bWMxZzRoZkZCRk5v?oc=5",
-     "zaman": "2026-12-18T17:45+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Hull City under investigation by regulator over stadium security disclosure",
-     "link": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss",
-     "zaman": "2026-12-19T06:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "LAX ground stop: Partial radar outage prompts FAA to issue brief ground stop at Los Angeles International Airport",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "ABC7 Los Angeles",
-    "Reuters"
-   ],
-   "ilk": "2026-12-19T02:45+00:00",
-   "son": "2026-12-19T06:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "FAA imposes ground stop at Los Angeles airport over radar outage",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5",
-     "zaman": "2026-12-19T02:45+00:00"
-    },
-    {
-     "kaynak": "ABC7 Los Angeles",
-     "baslik": "LAX ground stop: Partial radar outage prompts FAA to issue ground stop at Los Angeles International Airport",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU3RFN3M1cVBMVnNrV1dBMDJaWUVZdXBRWmxPVnd4NlpFZVhUdVpheGxfbXpYYnExTElDakgwY0NwbW9kSmtNdGltemd6TjRNdHFYMHo1T2hWaG0xWWpMZ2xSd085eExEUE9qOTF4U1R6ME1TbjJ1OVZQZm1SQWVvMXN0QTNFaVMwX1hrZ3VIOS1CV1JrUnIyM2s2Q2JjeXhPX2ZWWTVMR3FjcEpJVVdLZTNZQVAyZ0xSQnhBRtIBwgFBVV95cUxNTnc2TDNJUVd4UUN6YWl1Y1I3ejJqU3Y3aExicDRVN2NqZXNmRXNDSzJTNUJHeUFyYVl4WlJyTkdhRjAxV3B1bmpueEdYekVQSnBRQ1Zta05PekJSdEoyclhnSzA1eXRxQk5tdkl4OEtldkpSMUVUOG9TOFR3RDcxVlFoM1RZSlRSOXlvNEh6NmZKOXRWMHVCeDEyV2JlSV9VWmQ5RGFlNTgzTEcwZDFHZTZxN2JhZWcyX3ltM3MwZm83QQ?oc=5",
-     "zaman": "2026-12-19T04:45+00:00"
-    },
-    {
-     "kaynak": "ABC7 Los Angeles",
-     "baslik": "LAX ground stop: Partial radar outage prompts FAA to issue brief ground stop at Los Angeles International Airport",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU3RFN3M1cVBMVnNrV1dBMDJaWUVZdXBRWmxPVnd4NlpFZVhUdVpheGxfbXpYYnExTElDakgwY0NwbW9kSmtNdGltemd6TjRNdHFYMHo1T2hWaG0xWWpMZ2xSd085eExEUE9qOTF4U1R6ME1TbjJ1OVZQZm1SQWVvMXN0QTNFaVMwX1hrZ3VIOS1CV1JrUnIyM2s2Q2JjeXhPX2ZWWTVMR3FjcEpJVVdLZTNZQVAyZ0xSQnhBRtIBwgFBVV95cUxNTnc2TDNJUVd4UUN6YWl1Y1I3ejJqU3Y3aExicDRVN2NqZXNmRXNDSzJTNUJHeUFyYVl4WlJyTkdhRjAxV3B1bmpueEdYekVQSnBRQ1Zta05PekJSdEoyclhnSzA1eXRxQk5tdkl4OEtldkpSMUVUOG9TOFR3RDcxVlFoM1RZSlRSOXlvNEh6NmZKOXRWMHVCeDEyV2JlSV9VWmQ5RGFlNTgzTEcwZDFHZTZxN2JhZWcyX3ltM3MwZm83QQ?oc=5",
-     "zaman": "2026-12-19T06:45+00:00"
+     "kaynak": "DW.com",
+     "baslik": "Made in EU: İngiltere'ye tanınan ayrıcalık Türkiye'ye neden sağlanmadı?",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVTktTEJWWktkQ255eTdBWGVKNF85aFN4Zmxfc3N2clN1dVFaUHpvLUxPM3l3NUJzaTJVRFBoNmRFYXZSTDEtUDFPcWZ3TGNZMjBYUjlWWWx4MnUxY2xNNV8yaW95anc3RlVsM2hrVzdUalI3WG1EdlZva1VfNEFLY3Z1MVhlcktleU9yR053eGlvcjFfYWlsei1JVkozVkVWUENnVW10SFZld0k1cFlZ0gGvAUFVX3lxTE96djNIZi1XblNYdEVPZ1g1RmZfRWI2cmV2UVIwaEtUbWRIRWxmR0JNRElibTlGdXh1em9YdUxqeGhjcnZtVXdPOWNDS3kzcWM3VmNyb21DdHNQQ2pEZkwxbVZFajR2MHh2THVnczVLVE1pNDI1N1dWdEJGUG5mZkF2YkhkTjFCRHpGbXBxS082eHYwUjNvNlVYRHpqd2hUNy1rdE9weDJCOFgzd0ZSbWc?oc=5",
+     "zaman": "2026-12-19T13:01+00:00"
     }
    ]
   },
@@ -5562,6 +5532,33 @@
      "baslik": "Who is Australia's greatest slip catcher?",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWFFZclBtSGgyV0VuX2NSWEk4RFdIelhUQWZMR3AzY3F5WUdCeXVsV1ZqMVVHZDlMclJhTzZYWnRuc3NGQTNJUkQ3MHNJcU1FSHRZZWxIaVNhNXNqUVI5RnJhX3Ric1o5bEE2TElGNm91M2hkbWRpLXQxaG5PNmNDMDB1TWNDZ9IBlwFBVV95cUxOMjI2TEFUM2FhMGNkbG53Um5tMXAzbzFPLURoczVYX1ZfelU4SHVWYUVTT1hGbUNVZlZFZ1o0a3ByLXRfMDFrTi1INlI4ZWs4WXVzLWF1T0pybGlSR19JU0xCUjNUMG5OV2VLS1lSYS1PSHIzaE5NY21yTXNoVTVrNXBzMkF0RjVWX1dyeVkxOEFydVhVcEdn?oc=5",
      "zaman": "2026-12-19T09:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "'You have to keep dancing': In Ukraine, raving in the face of war",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "© Assiya Hamza, FRANCE 24"
+   ],
+   "ilk": "2026-12-19T08:45+00:00",
+   "son": "2026-12-19T09:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "© Assiya Hamza, FRANCE 24",
+     "baslik": "In Ukraine, raving to survive the war",
+     "link": "https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war",
+     "zaman": "2026-12-19T08:45+00:00"
+    },
+    {
+     "kaynak": "© Assiya Hamza, FRANCE 24",
+     "baslik": "'You have to keep dancing': In Ukraine, raving in the face of war",
+     "link": "https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war",
+     "zaman": "2026-12-19T09:31+00:00"
     }
    ]
   }
