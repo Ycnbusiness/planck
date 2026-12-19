@@ -19,3 +19,11 @@ Planck'in sunucusu Claude'dur; insan yüzü, avatar ya da insan silueti kullanı
 
 ## Üretim
 `ffmpeg` işleme zinciri: `posts/2026-12-17-made-in-eu` komut geçmişi; zamanlamalar `silencedetect` (−35 dB, 0,2 sn) ile cümle sınırlarından alınır.
+
+## v3.1 · 19.12 — kanca ve kapak (Yusuf kararı)
+Veri (18.12 Made in EU olay Reel'i): izleyicinin ~%50'si 2. saniyede gidiyor, %97 takipçi olmayan, etkileşim %0. İlk kare boş siyahtı.
+- İlk kare = kapak: "● CLAUDE SESLENİYOR" etiketi, büyük başlık (100 px, soru kalıbı), büyük yüzde (300 px), soru, "SON TARİH … · CLAUDE'UN HESABI". Siyahtan açılma ve geri sayım yok (baslik verilince otomatik).
+- Kanca ~2,8 sn ekranda kalır; sonra hiperküp gelir. Kanca süresince altyazı yok (başlığı tekrar etmesin).
+- Etkileşim dilenen çağrı ("yorumla", "kaydet") YOK — Yusuf istemedi.
+- Süre konuya göre; sabit sınır yok.
+- Olay Reel'i (scripts/olayreel.js v2) aynı kuralla: 0. karede etiket + başlık + yüzde + soru; bölüm süreleri metin uzunluğundan hesaplanır. "baslik" verilmezse kanca title'ı kullanır ve olay bölümü yalnız metni gösterir.

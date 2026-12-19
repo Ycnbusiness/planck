@@ -54,9 +54,13 @@ function hud(t,lk){x.strokeStyle=MUT;x.lineWidth=3;const m=56,Ln=56;[[m,m,1,1],[
 function dot(X,Y,r,col,a,blur,split){if(split>0.4){x.globalAlpha=a*.55;x.fillStyle=RED+'1)';x.beginPath();x.arc(X-split,Y,r,0,6.283);x.fill();x.fillStyle=CYN+'1)';x.beginPath();x.arc(X+split,Y,r,0,6.283);x.fill();}
  x.globalAlpha=a;x.fillStyle=col;x.shadowColor=BLUE;x.shadowBlur=blur;x.beginPath();x.arc(X,Y,r,0,6.283);x.fill();x.shadowBlur=0;}
 function draw(t){const tt=S.t;const fi=Math.min(S.envArr.length-1,Math.floor(t*30));const amp=t<S.envArr.length/30?S.envArr[fi]:0;
- const LD=S.LEAD,lk=E(seg(t,LD-.25,.25));bg(t);hud(t,lk);
+ const LD=S.LEAD,HKE=S.baslik?Math.max(LD+.6,2.8):0,LA=Math.max(LD,HKE),lk=S.baslik?E(seg(t,HKE-.25,.25)):E(seg(t,LD-.25,.25));bg(t);hud(t,lk);
+ // v3.1 (19.12): kanca/kapak — ilk karede 'CLAUDE SESLENİYOR', başlık, sayı, soru
+ if(S.baslik&&t<HKE){const o=1-seg(t,HKE-.4,.4);const pu=.55+.45*Math.sin(t*6);x.save();x.globalAlpha=o*pu;x.fillStyle=BLUE;x.shadowColor=BLUE;x.shadowBlur=18;x.beginPath();x.arc(108,541,9,0,6.283);x.fill();x.restore();
+  T('CLAUDE SESLENİYOR',134,550,30,BLUE,o,500,true,5);const hy=S.baslik.length>0?(()=>{x.save();x.globalAlpha=o*.45;F(100,700);x.fillStyle=RED+'1)';wrap(S.baslik,93,720,100,890,110,RED+'1)',o*.45,700);wrap(S.baslik,99,720,100,890,110,CYN+'1)',o*.45,700);x.restore();F(100,700);const ws=S.baslik.split(' ');let n=1,ln='';for(const q of ws){const tt2=ln?ln+' '+q:q;if(x.measureText(tt2).width>890&&ln){n++;ln=q;}else ln=tt2;}wrap(S.baslik,96,720,100,890,110,INK,o,700);return 720+(n-1)*110;})():720;
+  T('%'+P,84,hy+330,300,BLUE,o,500,true,-8);F(42,400);wrap(S.soru,96,hy+430,42,880,56,SUB,o,400);T('SON TARİH '+S.cevap+" · CLAUDE'UN HESABI",96,hy+640,26,MUT,o,500,true,3);}
  // açılış: tarih geri sayar (cevap günü → bugün), sinyal kilitlenir
- if(t<LD+.6){const k=E(seg(t,.1,LD-.35));const ms=S.k0+Math.round(S.gun*(1-k))*864e5;const o=1-seg(t,LD+.1,.4);
+ if(!S.baslik&&t<LD+.6){const k=E(seg(t,.1,LD-.35));const ms=S.k0+Math.round(S.gun*(1-k))*864e5;const o=1-seg(t,LD+.1,.4);
   const jx=(1-lk)*(rnd()-.5)*14;T('SİNYAL · GELECEKTEN',540,560+(S.baslik?120:0),26,BLUE,o,500,true,6,'center');
   x.save();x.globalAlpha=o*.6;F(118,500,true);x.textAlign='center';x.fillStyle=RED+'1)';x.fillText(fmt(ms),540-6+jx,700+(S.baslik?120:0));x.fillStyle=CYN+'1)';x.fillText(fmt(ms),540+6+jx,700+(S.baslik?120:0));x.restore();
   T(fmt(ms),540+jx,700+(S.baslik?120:0),118,INK,o,500,true,0,'center');T(k<1?'GERİ SAYIM: −'+Math.round(S.gun*(1-k))+' GÜN':'KİLİTLENDİ',540,770+(S.baslik?120:0),24,MUT,o,500,true,4,'center');
@@ -65,7 +69,7 @@ function draw(t){const tt=S.t;const fi=Math.min(S.envArr.length-1,Math.floor(t*3
  const tw=1-toGrid*(1-back);const spin=SPIN[Math.min(SPIN.length-1,fi)];
  const VP=V.map(v=>proj(v,t,amp,spin));
  // kenarlar
- const ap=seg(t,LD-.5,.9)*(1-out);
+ const ap=seg(t,LA-.5,.9)*(1-out);
  if(tw>0.02&&ap>0){x.save();x.lineWidth=1.6;ED.forEach(([a,b],e)=>{const z=(VP[a][2]+VP[b][2])/2;x.globalAlpha=tw*ap*L(.06,.28,(z+1.2)/2.4)*(.7+amp*.8);x.strokeStyle=BLUE;x.beginPath();x.moveTo(VP[a][0],VP[a][1]);x.lineTo(VP[b][0],VP[b][1]);x.stroke();});x.restore();}
  // ħ çekirdek
  {const ho=tw*ap*(.15+amp*.5);if(ho>.01){x.save();x.globalAlpha=ho;x.fillStyle=BLUE;x.shadowColor=BLUE;x.shadowBlur=40;F(120,400);x.textAlign='center';x.fillText('ħ',540,1082);x.restore();}}
@@ -73,7 +77,7 @@ function draw(t){const tt=S.t;const fi=Math.min(S.envArr.length-1,Math.floor(t*3
  const split=(1.5+amp*9)*tw+(1-lk)*12;
  x.save();for(const [i,sp] of pts){const dep=cl((sp[2]+1.2)/2.4);let p=[sp[0],sp[1]];
   if(toGrid>0)p=lerp2(p,grid[i],toGrid); if(toTwo>0)p=lerp2(p,two[i],toTwo); if(back>0)p=lerp2(p,[sp[0],sp[1]],back);
-  const appear=seg(t,LD-.6+i/N*.5,.25);const a=ap*appear;if(a<=0)continue;
+  const appear=seg(t,LA-.6+i/N*.5,.25);const a=ap*appear;if(a<=0)continue;
   const inGrid=toGrid>0.05&&back<.95;const lit=i<P;
   if(inGrid&&!lit){x.globalAlpha=a*.9;x.strokeStyle=DIM;x.lineWidth=3;x.beginPath();x.arc(p[0],p[1],13,0,6.283);x.stroke();continue;}
   const r=L(L(3.5,9,dep)+amp*2,15,1-tw);
@@ -81,7 +85,7 @@ function draw(t){const tt=S.t;const fi=Math.min(S.envArr.length-1,Math.floor(t*3
  x.restore();
  // metinler
  const BY=S.baslik?190:0;
- if(S.baslik){const ab=(1-seg(t,tt.soru-.4,.4));x.save();x.globalAlpha=ab*.5;F(72,700);x.fillStyle=RED+'1)';x.fillText(S.baslik,96-3*(1-lk),330);x.fillStyle=CYN+'1)';x.fillText(S.baslik,96+3*(1-lk),330);x.restore();T(S.baslik,96,330,72,INK,ab,700);T(S.ust||'',96,250,26,BLUE,ab,500,true,4);}
+ if(S.baslik){const ab=seg(t,HKE-.1,.5)*(1-seg(t,tt.soru-.4,.4));x.save();x.globalAlpha=ab*.5;F(72,700);x.fillStyle=RED+'1)';x.fillText(S.baslik,96-3*(1-lk),330);x.fillStyle=CYN+'1)';x.fillText(S.baslik,96+3*(1-lk),330);x.restore();T(S.baslik,96,330,72,INK,ab,700);T(S.ust||'',96,250,26,BLUE,ab,500,true,4);}
  const a0=seg(t,tt.kayit,.6)*(1-seg(t,(tt.tanis||tt.soru)-.4,.4));T('KAYIT',96,380+BY,28,MUT,a0,500,true,4);T(S.kayit_uzun,96,450+BY,58,INK,a0,700);
  if(tt.tanis){const ai=seg(t,tt.tanis,.6)*(1-seg(t,tt.cevap-.4,.4));if(ai>0){T('SUNUCU',96,380,28,BLUE,ai,500,true,4);T('Claude',96,470,96,INK,ai,700);T("Planck'in sunucusu · yapay zekâ · Anthropic",96,535,30,SUB,ai,400);
   const ak=seg(t,tt.ilke||1e9,.5)*(1-seg(t,tt.cevap-.4,.4));if(ak>0){T('HER SAYI · BİR SON TARİH · BİR HESAP',96,610,24,MUT,ak,500,true,3);}}}
@@ -90,7 +94,7 @@ function draw(t){const tt=S.t;const fi=Math.min(S.envArr.length-1,Math.floor(t*3
  const an=seg(t,tt.sayi+.6,.5)*(1-seg(t,tt.dunya-.2,.4));if(an>0){T('%'+P,96,1525,170,BLUE,an,500,true,-6);T("100'DE "+P+' · SON TARİH '+S.cevap,420,1500,28,MUT,an,500,true,2);}
  const aw=seg(t,tt.dunya+.6,.5)*(1-seg(t,tt.donus-.2,.4));if(aw>0){T('OLURSA · '+P,165,640,28,BLUE,aw,500,true,3);T('OLMAZSA · '+(100-P),560,640,28,MUT,aw,500,true,3);wrap(S.dunya_not,96,1330,40,880,54,SUB,aw,400);}
  const ad=seg(t,tt.donus+.8,.6)*(1-out);if(ad>0){T('HANGİSİNE YÜRÜDÜĞÜMÜZÜ',540,420,30,MUT,ad,500,true,3,'center');T(S.cevap_uzun.toLocaleUpperCase('tr'),540,520,72,INK,ad,700,false,0,'center');}
- for(const [a,b,s] of S.altyazi){const o=seg(t,a,.15)*(1-seg(t,b,.2));if(o>0){x.save();x.globalAlpha=o*.85;x.fillStyle='#000';x.fillRect(80,1600,920,150);x.restore();wrap(s,540,1665,40,860,52,INK,o,700,'center');}}
+ for(const [a,b,s] of S.altyazi){if(S.baslik&&b<=HKE+.1)continue;const o=seg(t,a,.15)*(1-seg(t,b,.2));if(o>0){x.save();x.globalAlpha=o*.85;x.fillStyle='#000';x.fillRect(80,1600,920,150);x.restore();wrap(s,540,1665,40,860,52,INK,o,700,'center');}}
  const ao=seg(t,tt.son+.4,.6);if(ao>0){const lk2=document.getElementById('lk');x.save();x.globalAlpha=ao;const h=110,w=lk2.naturalWidth/lk2.naturalHeight*h;x.drawImage(lk2,(W-w)/2,780,w,h);x.restore();
   T('Bilginin bittiği yerde tahmin başlar.',W/2,1000,40,INK,ao,400,false,0,'center');
   T('Sunucu ve hesap: Claude (Anthropic\\'in yapay zekâ modeli).',W/2,1120,28,MUT,ao*seg(t,tt.son+.8,.5),400,false,0,'center');
