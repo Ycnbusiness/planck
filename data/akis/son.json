@@ -1,8 +1,16 @@
 {
- "guncelleme": "2026-12-19T06:45+00:00",
+ "guncelleme": "2026-12-19T07:01+00:00",
  "haber_sayisi": 3000,
  "kume_sayisi": 2119,
  "hatali_akislar": {
+  "Times of Israel": "HTTP Error 503: Service Unavailable",
+  "Middle East Eye": "HTTP Error 429: Too Many Requests",
+  "Google News: Reuters": "HTTP Error 503: Service Unavailable",
+  "Google News: AP": "HTTP Error 503: Service Unavailable",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "Google News TR": "HTTP Error 503: Service Unavailable",
+  "Google News World": "HTTP Error 503: Service Unavailable",
+  "Google News Business": "HTTP Error 503: Service Unavailable",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
  "iki_kaynakli": 265,
@@ -198,6 +206,53 @@
      "baslik": "Watch Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaVM0LUR5QlA5aktPOFI5NTMzY3dybDhzWTdvZlB0OUxzeHBrazI3RXRrUC1MNWFMU3RLVjVSMkpuSXgtR2VPdDZfNmpRZkQ1RnhncXZrUmF6ZlM1a0Vramw5Q1hZRUpZbUV4LV9qOTFsZFJOSnhLSnJOVi00a1N4My1ZSHJmR3dJcDNOa250MnQ1LWk4SU1Hb0Y5V29LNWNSMXRHNUNvYw?oc=5",
      "zaman": "2026-12-19T01:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "AP News",
+    "Anadolu (EN)",
+    "Bloomberg",
+    "Bloomberg.com",
+    "Euronews"
+   ],
+   "ilk": "2026-12-18T21:45+00:00",
+   "son": "2026-12-19T07:01+00:00",
+   "hikaye": [],
+   "puan": 11,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
+     "zaman": "2026-12-18T21:45+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Luigi Mangione sentenced to over 35 years in prison for killing US executive",
+     "link": "https://www.aa.com.tr/en/americas/luigi-mangione-sentenced-to-over-35-years-in-prison-for-killing-us-executive/4164306",
+     "zaman": "2026-12-18T22:16+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Luigi Mangione Sentenced to 35 Years in Prison",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS2hhSFpiN2RKcEhUbUdyLVZwNjVWYm45cTA0ZV9ETWpiaFpRaS05R0J3SmdKZjUxZkxvRlVJc1N0Q0pLNXZtSXEwM1QtYlVfTTZKZldvYXBVMWI3djZFdnc0czhlNjJmWFpieVF1Rjh2TjdBMm9FNzIzTVYzTG5WM3M3N3UzNjFQLUFaX1JmanBxNHNUU21QVndB?oc=5",
+     "zaman": "2026-12-18T22:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Luigi Mangione Sentenced to 35 Years in Prison",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZzJpLUlLdGxIazYzQjJsS0tKcXpTMEd1Z2NXMWhRWHUyQ3F4MEl5Q1VhdU9WZ2pycWd6Y3A5RnVVbFN5cGZRQ0JGUDV0MDlkYU5uYzU2eGdnazBGTzIzeVY0R0hDTllJUkZ6ZWZoNGI4c0R6OWd3U0hzVVZTZ0tNTlhtdm50T3duYW1pbmlUUUNiUGF5dlNibmNNa3lGeDk0M1o4Skl2Y19mLVRhSGRpb1lQekg?oc=5",
+     "zaman": "2026-12-19T00:01+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
+     "link": "https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive",
+     "zaman": "2026-12-19T07:01+00:00"
     }
    ]
   },
@@ -453,46 +508,6 @@
      "baslik": "Data Center Backlash: Trending News, Latest Updates, Analysis",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxX1llUFZiNFRDOWZybDAtb0xucmNDakxtX2M5akFDVHpmWkpFZG1nUm82bmZrNzA2ZDNDZkE1bGVPN2NzZ01lT3VDNTEwZlFPTW5xOGZsODM1SzZyelE?oc=5",
      "zaman": "2026-12-19T01:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Luigi Mangione Sentenced to 35 Years in Prison",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "AP News",
-    "Anadolu (EN)",
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-18T21:45+00:00",
-   "son": "2026-12-19T00:01+00:00",
-   "hikaye": [],
-   "puan": 8,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
-     "zaman": "2026-12-18T21:45+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Luigi Mangione sentenced to over 35 years in prison for killing US executive",
-     "link": "https://www.aa.com.tr/en/americas/luigi-mangione-sentenced-to-over-35-years-in-prison-for-killing-us-executive/4164306",
-     "zaman": "2026-12-18T22:16+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Luigi Mangione Sentenced to 35 Years in Prison",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS2hhSFpiN2RKcEhUbUdyLVZwNjVWYm45cTA0ZV9ETWpiaFpRaS05R0J3SmdKZjUxZkxvRlVJc1N0Q0pLNXZtSXEwM1QtYlVfTTZKZldvYXBVMWI3djZFdnc0czhlNjJmWFpieVF1Rjh2TjdBMm9FNzIzTVYzTG5WM3M3N3UzNjFQLUFaX1JmanBxNHNUU21QVndB?oc=5",
-     "zaman": "2026-12-18T22:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Luigi Mangione Sentenced to 35 Years in Prison",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZzJpLUlLdGxIazYzQjJsS0tKcXpTMEd1Z2NXMWhRWHUyQ3F4MEl5Q1VhdU9WZ2pycWd6Y3A5RnVVbFN5cGZRQ0JGUDV0MDlkYU5uYzU2eGdnazBGTzIzeVY0R0hDTllJUkZ6ZWZoNGI4c0R6OWd3U0hzVVZTZ0tNTlhtdm50T3duYW1pbmlUUUNiUGF5dlNibmNNa3lGeDk0M1o4Skl2Y19mLVRhSGRpb1lQekg?oc=5",
-     "zaman": "2026-12-19T00:01+00:00"
     }
    ]
   },
@@ -1109,39 +1124,6 @@
    ]
   },
   {
-   "baslik": "Death toll from India coal mine explosion rises to 42",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "Al Jazeera",
-    "Euronews"
-   ],
-   "ilk": "2026-12-18T13:31+00:00",
-   "son": "2026-12-19T02:31+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Death toll at Indian coal mine blast rises to 42 as rescue efforts temporarily pause",
-     "link": "https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause",
-     "zaman": "2026-12-18T13:31+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Death toll at explosion-hit coal mine in eastern India rises to 42",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkZHaVZjY01pUS1Wbi13aHJ4aGRzM3FHR1VEMkY3UnJ6YTc5X0VidkZacENzZ3dDaVZ5ZU9FMUNpdUhwZTFCNzlLMTZDUlRPTW0ySU5ZemRpS0NCV3N4S08tMnF3LUhINEQ3V2V4NmNVV3ZyVW5HMWJmcHB0SXNzQVRvSUlWSWNDdVd3SnN0MmtmcTg1NHEtWWVWd2RwSEtidDRqVGRn?oc=5",
-     "zaman": "2026-12-18T22:46+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Death toll from India coal mine explosion rises to 42",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT3dtT3dVM0FzVWVBU0ZqM2hBWHVGRFBEbW5wRXpZRE5jSFdqY3NZYjBxYTBGc3VtdnZMOTZueWpRcU0zZE00ZkdMLU05TXNaZnE4UmlHOG1jMXJvWG4yQmlmVTl6ZGZhanFRbnpWczB1WlhkeHMwZ1pKbzNRZlNBemRIV0dJUHZ4MFJxV2c2T1JaWjFNaEwzUXl3Y9IBoAFBVV95cUxOcDRKZFA5Y3BCdmVUU2ZCR29QT3EyMUR5RGhjU0gyVWVFaF80UWRzdEpBSnkySGxiRFhndkM2WHBiSWRYS2hYZ1dHeXRRUkVZZ2lyMTlUS3pGbjIxX0JRN0NlYV9QOTdBaXVIc083YndpeEJJNnVSMTAtTFNIb1gwVWhrZlo5cDRkU3NJR0RES1NMSGhNb2I2T01kaEVfWms0?oc=5",
-     "zaman": "2026-12-19T02:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Magnitude 7.2 earthquake strikes off northern Japan",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1204,78 +1186,6 @@
      "baslik": "Death toll from mudslide in Peruvian Andes rises to 21",
      "link": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
      "zaman": "2026-12-19T01:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "Al Jazeera",
-    "Guardian World"
-   ],
-   "ilk": "2026-12-18T15:00+00:00",
-   "son": "2026-12-19T00:45+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Luigi Mangione to be sentenced over killing of UnitedHealthcare CEO Brian Thompson – live",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
-     "zaman": "2026-12-18T15:00+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Luigi Mangione is set to be sentenced in the killing of UnitedHealthcare’s CEO",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
-     "zaman": "2026-12-18T15:15+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Luigi Mangione arrives in court to be sentenced in killing of UnitedHealthcare CEO Brian Thompson – live",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
-     "zaman": "2026-12-18T16:32+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
-     "zaman": "2026-12-19T00:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "BBC World",
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-18T23:01+00:00",
-   "son": "2026-12-19T00:45+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdFk0dWJkZENVakM4OVp4VEtUZlRiUlcyYlVMWlR1Q2oxVnVpcWFKRkVnQW1mWm1kVFRXSzdfRWdqVk9MdkJvOHdLaWVZSURTS2JQUVcyMk9uLXFzRk1VdEVWVGFybGFTTFEwZTg5YnpGelIweC01LVlpVVFGeDlBMTEtaUc4elFmekRtMnVJcEJySXhTYm8tTHpBaHBZWnZxQnh2WTFPcXlqdVo3?oc=5",
-     "zaman": "2026-12-18T23:01+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-     "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-18T23:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdFk0dWJkZENVakM4OVp4VEtUZlRiUlcyYlVMWlR1Q2oxVnVpcWFKRkVnQW1mWm1kVFRXSzdfRWdqVk9MdkJvOHdLaWVZSURTS2JQUVcyMk9uLXFzRk1VdEVWVGFybGFTTFEwZTg5YnpGelIweC01LVlpVVFGeDlBMTEtaUc4elFmekRtMnVJcEJySXhTYm8tTHpBaHBZWnZxQnh2WTFPcXlqdVo3?oc=5",
-     "zaman": "2026-12-19T00:45+00:00"
     }
    ]
   },
@@ -1786,63 +1696,73 @@
    ]
   },
   {
-   "baslik": "EU Deadlocked on Efforts to Protect Ailing Car Industry",
-   "kaynak_sayisi": 2,
+   "baslik": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
+    "AP News",
+    "Al Jazeera",
+    "Guardian World"
    ],
-   "ilk": "2026-12-18T14:15+00:00",
+   "ilk": "2026-12-18T15:00+00:00",
    "son": "2026-12-19T00:45+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 6.5,
+   "hikaye": [],
+   "puan": 6,
    "linkler": [
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "EU Deadlocked on Efforts to Protect Ailing Car Industry",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNThsTnVYSHpZcmFWRk96Uy1DTXhTeUhWWVEyWDRXeXVuUFJpeFY5UjNySFl5Mml6OURqTTR1RVc2WVdQRlhVZEVGUndFbjV6UXJkbDdYX3RYNm0tTHZrM0tGd2k1bnRFaUlfUURKamItemwwYlpMY1YtOFM3aVRCUGR4bWVSMUNaczZYdW1Na2V4T184NEtCVWhWdlJ0ZkJUSTZnOFh2Y3RhYnZtakE?oc=5",
-     "zaman": "2026-12-18T14:15+00:00"
+     "kaynak": "Guardian World",
+     "baslik": "Luigi Mangione to be sentenced over killing of UnitedHealthcare CEO Brian Thompson – live",
+     "link": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+     "zaman": "2026-12-18T15:00+00:00"
     },
     {
-     "kaynak": "Bloomberg",
-     "baslik": "EU Deadlocked on Efforts to Protect Ailing Car Industry",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNThsTnVYSHpZcmFWRk96Uy1DTXhTeUhWWVEyWDRXeXVuUFJpeFY5UjNySFl5Mml6OURqTTR1RVc2WVdQRlhVZEVGUndFbjV6UXJkbDdYX3RYNm0tTHZrM0tGd2k1bnRFaUlfUURKamItemwwYlpMY1YtOFM3aVRCUGR4bWVSMUNaczZYdW1Na2V4T184NEtCVWhWdlJ0ZkJUSTZnOFh2Y3RhYnZtakE?oc=5",
+     "kaynak": "AP News",
+     "baslik": "Luigi Mangione is set to be sentenced in the killing of UnitedHealthcare’s CEO",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
+     "zaman": "2026-12-18T15:15+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Luigi Mangione arrives in court to be sentenced in killing of UnitedHealthcare CEO Brian Thompson – live",
+     "link": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+     "zaman": "2026-12-18T16:32+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
      "zaman": "2026-12-19T00:45+00:00"
     }
    ]
   },
   {
-   "baslik": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO",
-   "kaynak_sayisi": 2,
+   "baslik": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
-    "The New York Times",
-    "Yahoo Finance"
+    "BBC World",
+    "Bloomberg",
+    "Bloomberg.com"
    ],
-   "ilk": "2026-12-18T17:45+00:00",
+   "ilk": "2026-12-18T23:01+00:00",
    "son": "2026-12-19T00:45+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 6.5,
+   "hikaye": [],
+   "puan": 6,
    "linkler": [
     {
-     "kaynak": "The New York Times",
-     "baslik": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV25fVnVib3kwRXpDYmFKSXlsNVJ6UklxdE56aXpWdDFrU1dRWS1PRVZmQmlQaklpaUppWEU3Yk8xMVhQM0R6VGw0dGtXdTVxMjJYdFlxLTNYeWM1X3NCNGxhMUU3QWhkWEludUtjRU05S0FGc0ZJUkI2R3JOMkE1d2V5TlBGTzVPTlV1LTB2VnotX2swVXhj?oc=5",
-     "zaman": "2026-12-18T17:45+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdFk0dWJkZENVakM4OVp4VEtUZlRiUlcyYlVMWlR1Q2oxVnVpcWFKRkVnQW1mWm1kVFRXSzdfRWdqVk9MdkJvOHdLaWVZSURTS2JQUVcyMk9uLXFzRk1VdEVWVGFybGFTTFEwZTg5YnpGelIweC01LVlpVVFGeDlBMTEtaUc4elFmekRtMnVJcEJySXhTYm8tTHpBaHBZWnZxQnh2WTFPcXlqdVo3?oc=5",
+     "zaman": "2026-12-18T23:01+00:00"
     },
     {
-     "kaynak": "Yahoo Finance",
-     "baslik": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO: Report",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSDFBT3NZSnR0WHVMcHhyM2treXhmXzNkMGlZYlh0TjY5N2ZIMllBRTNVZGpaa0cyYkN4eDQyWHNlbTAzcnNKUXNYMWo3Wng2OERqdlZNUmIxR3lPZ3FVT2lkQjJqUUh5b3JJcUp1bW5PeUg1S3YxUW1kZVJJbkNwT2hFd0JvVXFZYUFVOTVFZGVDVVp0aThkMFFqT0JuVzhWUkdneTlIZy1hY1MzdzZXdWpwdUhyNEQ5c0ZSbVozemNaZHg1Q0U3SlRwU2s2R1Z6empRUWpxZTFCMGFLQmFncDdobGhhTkgtWlRNYw?oc=5",
-     "zaman": "2026-12-19T00:01+00:00"
+     "kaynak": "BBC World",
+     "baslik": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+     "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-18T23:31+00:00"
     },
     {
-     "kaynak": "Yahoo Finance",
-     "baslik": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaVcxNWhnQzE3RzFWM3FVNlFQTERBZEM5MlZhZzZCUndvT3M3S0dHVmZPMDR2a2dLemVyVlI2QmVCLVVPYUNqODZybWJTeUlOYURnUTN6b0hzNnQ5QnZlUzhSQXcyaUJCSnBNeVp3NkVqUC16TzZ1QUdPUUd6bkFTLUZkWkdPSnQwMXpvbUNWQWl1N1B4cEdreHMtWDg4WGtCNlJ1Z1dBa21fRWtwSnpldjNuWWR2ZWxaTkFPSjFNU2VoRGEyTFRiMDctb3h5dHhMRXlKSFhNSHJJV0NhLXBGY2NXbw?oc=5",
+     "kaynak": "Bloomberg",
+     "baslik": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdFk0dWJkZENVakM4OVp4VEtUZlRiUlcyYlVMWlR1Q2oxVnVpcWFKRkVnQW1mWm1kVFRXSzdfRWdqVk9MdkJvOHdLaWVZSURTS2JQUVcyMk9uLXFzRk1VdEVWVGFybGFTTFEwZTg5YnpGelIweC01LVlpVVFGeDlBMTEtaUc4elFmekRtMnVJcEJySXhTYm8tTHpBaHBZWnZxQnh2WTFPcXlqdVo3?oc=5",
      "zaman": "2026-12-19T00:45+00:00"
     }
    ]
@@ -2114,6 +2034,68 @@
      "baslik": "US Congress overwhelmingly overrides Trump’s veto to pass law releasing more Epstein files",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZXpmU0x5UmN5MVRVWko4elVqSWVhY0ZYaXVrLXZQTk9nNHF3V29rQjlFM2xSODVSUkxOY1V4a2xncnphaVZaN0wxNDYwcUdsTlB5Q0tsNWQxMUF5QXdBc3Zxb0Vxc2VuclFTbVFCeDdWVDNPRzg0TXdtbGhKUzlSNzJoSlZDN0VIR25SRnlINXhRcDhaRGZXU3lSaEJucXMyMDZVcG5uRk1zSFd6ZnFYeWp2b9IBuAFBVV95cUxNTTg5anlubHAwcFo2VU94TWFLa003VzNKaUU2UDNxdUc5Rl9USlV3OVAxVjAwLTVFck9xUVUwUFVGVnFWZW1aRk9VMXBkWHlwcFQ1TGYtdkZHVFBzakZhN2pZN0ctSFYxVVlRMXNFc3dNSy1tRm9vYktDaU9nTXFYRzV4VnZKLTRIU3dFNmZPUE9GUGRXaUxmNzdiWUhZUjhMU3pBRjVrMmZxVlRuZlZncnNEVlBvdmRT?oc=5",
      "zaman": "2026-12-18T15:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "EU Deadlocked on Efforts to Protect Ailing Car Industry",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-18T14:15+00:00",
+   "son": "2026-12-19T00:45+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "EU Deadlocked on Efforts to Protect Ailing Car Industry",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNThsTnVYSHpZcmFWRk96Uy1DTXhTeUhWWVEyWDRXeXVuUFJpeFY5UjNySFl5Mml6OURqTTR1RVc2WVdQRlhVZEVGUndFbjV6UXJkbDdYX3RYNm0tTHZrM0tGd2k1bnRFaUlfUURKamItemwwYlpMY1YtOFM3aVRCUGR4bWVSMUNaczZYdW1Na2V4T184NEtCVWhWdlJ0ZkJUSTZnOFh2Y3RhYnZtakE?oc=5",
+     "zaman": "2026-12-18T14:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "EU Deadlocked on Efforts to Protect Ailing Car Industry",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNThsTnVYSHpZcmFWRk96Uy1DTXhTeUhWWVEyWDRXeXVuUFJpeFY5UjNySFl5Mml6OURqTTR1RVc2WVdQRlhVZEVGUndFbjV6UXJkbDdYX3RYNm0tTHZrM0tGd2k1bnRFaUlfUURKamItemwwYlpMY1YtOFM3aVRCUGR4bWVSMUNaczZYdW1Na2V4T184NEtCVWhWdlJ0ZkJUSTZnOFh2Y3RhYnZtakE?oc=5",
+     "zaman": "2026-12-19T00:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "The New York Times",
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-18T17:45+00:00",
+   "son": "2026-12-19T00:45+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "The New York Times",
+     "baslik": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV25fVnVib3kwRXpDYmFKSXlsNVJ6UklxdE56aXpWdDFrU1dRWS1PRVZmQmlQaklpaUppWEU3Yk8xMVhQM0R6VGw0dGtXdTVxMjJYdFlxLTNYeWM1X3NCNGxhMUU3QWhkWEludUtjRU05S0FGc0ZJUkI2R3JOMkE1d2V5TlBGTzVPTlV1LTB2VnotX2swVXhj?oc=5",
+     "zaman": "2026-12-18T17:45+00:00"
+    },
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO: Report",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSDFBT3NZSnR0WHVMcHhyM2treXhmXzNkMGlZYlh0TjY5N2ZIMllBRTNVZGpaa0cyYkN4eDQyWHNlbTAzcnNKUXNYMWo3Wng2OERqdlZNUmIxR3lPZ3FVT2lkQjJqUUh5b3JJcUp1bW5PeUg1S3YxUW1kZVJJbkNwT2hFd0JvVXFZYUFVOTVFZGVDVVp0aThkMFFqT0JuVzhWUkdneTlIZy1hY1MzdzZXdWpwdUhyNEQ5c0ZSbVozemNaZHg1Q0U3SlRwU2s2R1Z6empRUWpxZTFCMGFLQmFncDdobGhhTkgtWlRNYw?oc=5",
+     "zaman": "2026-12-19T00:01+00:00"
+    },
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaVcxNWhnQzE3RzFWM3FVNlFQTERBZEM5MlZhZzZCUndvT3M3S0dHVmZPMDR2a2dLemVyVlI2QmVCLVVPYUNqODZybWJTeUlOYURnUTN6b0hzNnQ5QnZlUzhSQXcyaUJCSnBNeVp3NkVqUC16TzZ1QUdPUUd6bkFTLUZkWkdPSnQwMXpvbUNWQWl1N1B4cEdreHMtWDg4WGtCNlJ1Z1dBa21fRWtwSnpldjNuWWR2ZWxaTkFPSjFNU2VoRGEyTFRiMDctb3h5dHhMRXlKSFhNSHJJV0NhLXBGY2NXbw?oc=5",
+     "zaman": "2026-12-19T00:45+00:00"
     }
    ]
   },
@@ -4088,6 +4070,32 @@
    ]
   },
   {
+   "baslik": "Death toll from India coal mine explosion rises to 42",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Al Jazeera"
+   ],
+   "ilk": "2026-12-18T22:46+00:00",
+   "son": "2026-12-19T02:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Death toll at explosion-hit coal mine in eastern India rises to 42",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkZHaVZjY01pUS1Wbi13aHJ4aGRzM3FHR1VEMkY3UnJ6YTc5X0VidkZacENzZ3dDaVZ5ZU9FMUNpdUhwZTFCNzlLMTZDUlRPTW0ySU5ZemRpS0NCV3N4S08tMnF3LUhINEQ3V2V4NmNVV3ZyVW5HMWJmcHB0SXNzQVRvSUlWSWNDdVd3SnN0MmtmcTg1NHEtWWVWd2RwSEtidDRqVGRn?oc=5",
+     "zaman": "2026-12-18T22:46+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Death toll from India coal mine explosion rises to 42",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT3dtT3dVM0FzVWVBU0ZqM2hBWHVGRFBEbW5wRXpZRE5jSFdqY3NZYjBxYTBGc3VtdnZMOTZueWpRcU0zZE00ZkdMLU05TXNaZnE4UmlHOG1jMXJvWG4yQmlmVTl6ZGZhanFRbnpWczB1WlhkeHMwZ1pKbzNRZlNBemRIV0dJUHZ4MFJxV2c2T1JaWjFNaEwzUXl3Y9IBoAFBVV95cUxOcDRKZFA5Y3BCdmVUU2ZCR29QT3EyMUR5RGhjU0gyVWVFaF80UWRzdEpBSnkySGxiRFhndkM2WHBiSWRYS2hYZ1dHeXRRUkVZZ2lyMTlUS3pGbjIxX0JRN0NlYV9QOTdBaXVIc083YndpeEJJNnVSMTAtTFNIb1gwVWhrZlo5cDRkU3NJR0RES1NMSGhNb2I2T01kaEVfWms0?oc=5",
+     "zaman": "2026-12-19T02:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "EU pledges €60 million to Serbia after deadly factory disaster",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4302,80 +4310,23 @@
    ]
   },
   {
-   "baslik": "Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO",
-   "kaynak_sayisi": 2,
+   "baslik": "Russia, Ukraine overnight strikes kill 1, injure 16",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Bloomberg",
-    "Reuters"
+    "Anadolu (EN)"
    ],
-   "ilk": "2026-12-18T22:46+00:00",
-   "son": "2026-12-19T00:45+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-19T07:01+00:00",
+   "son": "2026-12-19T07:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Reuters",
-     "baslik": "Diagonal Therapeutics files for US IPO, adding to wave of biotech listings",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNHRSdUh1MGFTTUtBY2w1OWlWUnVyYm9kLUR3dm5vNW1JekprUFZ4bE1CUzF6RUJjVHY4RlM4QmQ5MUx5aURtMXM1cnVHTHJlSllrYXh4TlBwUTRSaEltQ0hiVlhzSEJhMjIyNXhVUW0ySm9UUnplcG5NcW5hQWV1NGlXOTR6VkZoNjZ1YWdRTjVOelF4Y1lwVEZMMEZEQkF4NlplY0tKX29uOVhjRW5XWHFRamcyblk?oc=5",
-     "zaman": "2026-12-18T22:46+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdlBab1ZRV21Xdk9rLVRGbFNtUDJ5dTBsNlJkWXUyM0pGZmV2aWVuaURvbzFoVHE0LVppNkRIQmk0Z0wxT1duS2Z0aFNjdnVNb1V4d25RcTZ3WkNkVlItUmVBT0ZHMmFlU0hUZWRJdURRWTQwbWowOXBqTDZIX2w2WjI3WE80OExpeEU3YUtwU3QzY1ZxeHVVTDhwSXJxNGs5T3VDUkxpMm5oWHZpWm5paw?oc=5",
-     "zaman": "2026-12-19T00:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Mark Walter’s Insurers Get Credit Ratings Downgraded by AM Best",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-18T23:01+00:00",
-   "son": "2026-12-19T00:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Mark Walter’s Insurers Get Credit Ratings Downgraded by AM Best",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcjdLVk8tWTlPZWtnV1pPREp4ellLbG9jUTc1QS1aQlNTY3JIWmxsbzM4TVUtRGgzSF9lQWwxUFJSbjJwQy15MWxkTTU2YTRWSGJlX3R0VVRpcEVrakYxVF9sOXVYWGJiUU8xRVZhMkZUMlotME43YjR5eWtvS1doLTdmWHowdERqbnFOYTI1YTdKd2ZBWU14MmRQNFBoZnFrV0RhZnpPV0oyT1Rqc2lwUnd5aVg?oc=5",
-     "zaman": "2026-12-18T23:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Mark Walter’s Insurers Get Credit Ratings Downgraded by AM Best",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcjdLVk8tWTlPZWtnV1pPREp4ellLbG9jUTc1QS1aQlNTY3JIWmxsbzM4TVUtRGgzSF9lQWwxUFJSbjJwQy15MWxkTTU2YTRWSGJlX3R0VVRpcEVrakYxVF9sOXVYWGJiUU8xRVZhMkZUMlotME43YjR5eWtvS1doLTdmWHowdERqbnFOYTI1YTdKd2ZBWU14MmRQNFBoZnFrV0RhZnpPV0oyT1Rqc2lwUnd5aVg?oc=5",
-     "zaman": "2026-12-19T00:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "McDonald’s Eyes Fresh Late-Night Push in Bid to Revive US Sales",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-18T23:01+00:00",
-   "son": "2026-12-19T00:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "McDonald’s Eyes Fresh Late-Night Push in Bid to Revive US Sales",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY1RMQVlwM1Q3OENlM2ZLZVk1Zm5zQjF1UGhhZFdEMmc3MmQtOWpKYnJfaVdMSHVtc2FORDluNDlQU3hYeW9SLXpqUF9lSGRscnpuUmxpd1BUMzZqeU9oY0t5b2owb3Z3VjQ3Z1R3ZDRPZ3FjUDQtdWNfdm1FN29wX0t0WmZXbnpHQUdTMDBxQk03ak1iaFZHX0NtV2lhY0hsOE9DYWVuRTVlVmJ0b3VZcDY0V2M?oc=5",
-     "zaman": "2026-12-18T23:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "McDonald’s Eyes Fresh Late-Night Push in Bid to Revive US Sales",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY1RMQVlwM1Q3OENlM2ZLZVk1Zm5zQjF1UGhhZFdEMmc3MmQtOWpKYnJfaVdMSHVtc2FORDluNDlQU3hYeW9SLXpqUF9lSGRscnpuUmxpd1BUMzZqeU9oY0t5b2owb3Z3VjQ3Z1R3ZDRPZ3FjUDQtdWNfdm1FN29wX0t0WmZXbnpHQUdTMDBxQk03ak1iaFZHX0NtV2lhY0hsOE9DYWVuRTVlVmJ0b3VZcDY0V2M?oc=5",
-     "zaman": "2026-12-19T00:45+00:00"
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Russia, Ukraine overnight strikes kill 1, injure 16",
+     "link": "https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-overnight-strikes-kill-1-injure-16/4164388",
+     "zaman": "2026-12-19T07:01+00:00"
     }
    ]
   },
@@ -5793,6 +5744,49 @@
      "kaynak": "Bloomberg",
      "baslik": "Raymond M Tofolo, Global Industrial Co: Profile and Biography",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5YUhibEdPZ1VlMFVSVXIxeVZqakhsVFZvYVo1ZGRfT0Q5Ym1UQlprWjZLTnI4RVJUZHZZSFhOamxyZjJZYVhvT1RQNVY3cDZvRGQ0dEU5RG1OQjdMQ3c?oc=5",
+     "zaman": "2026-12-19T02:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Australian Discounter Kmart Joins Hacked Brands Blaming Yotpo",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg"
+   ],
+   "ilk": "2026-12-19T02:01+00:00",
+   "son": "2026-12-19T02:01+00:00",
+   "hikaye": [
+    "siber-saldirilar",
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Australian Discounter Kmart Joins Hacked Brands Blaming Yotpo",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRmo5STBDRlo4a0FSc18tZW1GRGlUR0lVczA2T0daeUktdXdjZkEycXdFb2cwNEgtS0lzZldMY205RnZNN24xdkNGbndlV3Y2ektLSGRkcnlGcldxMG5EZ2k5WlUxbTI1TklCbVFqdXpWRXFuWlIwcVVLbHVLckVTSWZwR016MWRlVGdxdzQtQ3NCdU45UGI1Wjlqelp5NFdVSVc0Y1lndmxqbEZoYmQtenJn?oc=5",
+     "zaman": "2026-12-19T02:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Martina Kondratavice, Vilniaus Baldai AB: Profile and Biography",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg"
+   ],
+   "ilk": "2026-12-19T02:01+00:00",
+   "son": "2026-12-19T02:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Martina Kondratavice, Vilniaus Baldai AB: Profile and Biography",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9IWEszOW5zaWNVS0VheWJGdmhvWUQyQUxHU1BOWC1yTTZLWlJZYUVyZG80MGRuYXljT0I5YXEtSGdDZGpCUllUMXBwU1dYbjV4aG1uVVJCb1pHTWlySXZyd2E3UnppUnJkYWdoYTZMaTI3SlppYUN2N2RRVQ?oc=5",
      "zaman": "2026-12-19T02:01+00:00"
     }
    ]
