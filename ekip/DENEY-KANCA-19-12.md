@@ -7,6 +7,7 @@
 - İlk kare: boş siyah ekran (kapak da boş). Görüntüleme 2 saatte 145'e çıkıp duruyor.
 
 ## Değişiklik
+- ZORUNLU (19.12 23:23 düzeltme): 20–26.12 arası günün TEK Reel'i SUNUCU formatıdır (scripts/sunucu3.js v3.1, ses sU1QBM53eFEjCyyi0Tua, ekip/SUNUCU.md). Olay Reel'i (olayreel.js) bu hafta üretilmez; carousel 12:00 devam eder. 19.12'de yanlışlıkla olay Reel'i çıktı.
 - İlk kare = kapak: soru başlığı + büyük yüzde + soru + son tarih (olayreel v2; sunucu v3.1 "CLAUDE SESLENİYOR").
 - Süre içeriğe göre (19.12 Karadeniz Reel'i 28,7 sn).
 - Etkileşim dilenen çağrı YOK (Yusuf: "kanırtarak dilenmek").
