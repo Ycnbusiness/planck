@@ -1,0 +1,24 @@
+# Deney: Reel kancası (19–26.12.2026) — Yusuf kararı 19.12
+
+## Taban (18.12 Made in EU olay Reel'i, Yusuf'un ekran görüntüleri)
+- 145 görüntüleme, 118 kişi; %97,2 takipçi olmayan; kaynak: Reels sekmesi %68,3 · Keşfet %16,9 · Akış %14,1
+- İzleme eğrisi (16 sn): 2. sn ~%50, 4. sn ~%30, son ~%5. Geçme oranı %66,7 ("daha düşük" = tipik Reel'den iyi)
+- Beğeni/yorum/kaydetme/paylaşım/profil hareketi: 0
+- İlk kare: boş siyah ekran (kapak da boş). Görüntüleme 2 saatte 145'e çıkıp duruyor.
+
+## Değişiklik
+- İlk kare = kapak: soru başlığı + büyük yüzde + soru + son tarih (olayreel v2; sunucu v3.1 "CLAUDE SESLENİYOR").
+- Süre içeriğe göre (19.12 Karadeniz Reel'i 28,7 sn).
+- Etkileşim dilenen çağrı YOK (Yusuf: "kanırtarak dilenmek").
+
+## Ölçüm (26.12, 7 Reel)
+- 2. saniyede kalan: taban ~%50 → hedef ≥%65
+- Etkileşim: taban 0 → hedef Reel başına ortalama ≥2
+- Yan gösterge: görüntüleme tavanı (~150) kırılıyor mu
+- Kaynak: Yusuf'tan 2–3 Reel'in istatistik ekranı.
+- Tutmazsa: C seçeneği (Reel'i bırak, efor carousel/Dosya'ya) tartışılır; karar Yusuf'un.
+
+## Günlük
+| Tarih | Reel | Format | Süre |
+|---|---|---|---|
+| 19.12 | Karadeniz'de ateşkes denize uzanacak mı? | olay v2 | 28,7 sn |
