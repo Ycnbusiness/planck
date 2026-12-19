@@ -145,6 +145,144 @@
    "yonlendirme": "İzleme (BEKLET)",
    "hikaye": "abd-iran-savasi",
    "editor": "BEKLET → Dosya'dan çıkarıldı; '200' rakamı A/B katmanında doğrulanamadı (Al Jazeera 4.12: 150). izleme.json'a 26.12 bitişle girdi."
+  },
+  {
+   "id": "abd-bis-47-kurulus",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "sorular": {
+    "nv-3": [
+     47,
+     53
+    ],
+    "on-abdcin-entity-10": [
+     35,
+     35
+    ]
+   },
+   "lr": "nv-3 1,25 (sessiz, Quant; puanlanır) · entity-10 ≈1,0 (iki yönlü)",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0.22,
+   "K": 2,
+   "onem": 0.44,
+   "onem_editor": 0,
+   "turkiye_bagi": 0,
+   "event": "BIS 18.12'de 12 ülkeden 47 şirket/kişiyi Entity List'e ekledi (51 kayıt); 43'ü gelişmiş çip/sunucu aktarımı; Megaspeed Endonezya, Novagate Cloud, Ubitus, Aolani, ZData; yalnız 3'ü Hong Kong adresli. Lisans şartı, ret karinesi; Federal Register 2026-26009, 22.12'de yayım; yoldaki sevkiyat 19.01.2027'ye kadar.",
+   "rationale": "Sabah taramasında yoktu (duyuru 18.12 ABD saati). Haber kapısı 4 → Dosya maddesi. nv-3 Quant kanalında ve sessiz izlemede olduğu için içerikte News sorusu on-abdcin-entity-10 kullanıldı; eşik (10 Çin merkezli) dolmadı. Editör notu: S'yi taşıyan nv-3 90 gün dışı → editör kaydında S=0; format haber kapısıyla Dosya (01.12 emsali). Hakem notu (editör): kural 3 Hong Kong kuruluşuna bütün EAR ürünleri için lisans şartı getiriyor; nv-3 kriterini karşılayıp karşılamadığı hakem/Yusuf kararına.",
+   "sources": [
+    "https://public-inspection.federalregister.gov/2026-26009.pdf",
+    "https://usnewsamerica.com/us-adds-47-entities-in-12-countries-to-export-blacklist-over-ai-chip-diversion/",
+    "https://www.stocktitan.net/articles/entity-list-47-additions-ai-chip-diversion-december-2026",
+    "WSJ (akış kümesi)"
+   ],
+   "yonlendirme": "Günün Dosyası 3. madde",
+   "hikaye": "abd-cin-teknoloji",
+   "editor": "DÜZELT → uygulandı → YAYINLA (ayrı editör alt çalıştırması, 2 tur)"
+  },
+  {
+   "id": "motorin-zam-22-12",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-11-11-motorin-90": [
+     33,
+     33
+    ]
+   },
+   "lr": "yok (beklenen aktarım)",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 3,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "event": "Sektör kaynaklarına göre motorine 22 Aralık Salı'dan geçerli ≈3,19 TL zam bekleniyor (Cumhuriyet/ANKA 3,15 TL); İstanbul Avrupa Yakası 86,00 TL'den ≈89,1 TL'ye. Benzinde şimdilik değişiklik beklenmiyor.",
+   "rationale": "17–18.12 Brent yükselişinin pompaya beklenen aktarımı; Motor 48 bunu zaten içeriyor (aynı olgunun ikinci haberi). Haber kapısı 2 → Zayıf Sinyal. Not: 89,1 TL eşiğin (90) hemen altında; kesinleşince akşam turu Motor yeniden hesabını yapsın (kesin girdi istisnası). Okura pratik bilgi (salıdan önce depo) akşam Dosya'da eylem satırı olarak kullanılabilir.",
+   "sources": [
+    "https://www.ntv.com.tr/ntvpara/tabelalar-degisiyor-motorinde-fiyat-artisi-1756225",
+    "https://cumhuriyet.com.tr/turkiye/akaryakita-yeni-zam-yolda-tarih-belli-oldu-motorinin-litresi-90-lirayi-asacak-2566245",
+    "https://www.ilkhaber-gazetesi.com/ekonomi/motorine-3-19-tl-zam-bekleniyor-19-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-476225"
+   ],
+   "yonlendirme": "Zayıf Sinyal",
+   "hikaye": "petrol-akaryakit"
+  },
+  {
+   "id": "hurmuz-mayin-iki-tanker",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "event": "İran, Hürmüz'de iki petrol tankerinin deniz mayınına çarpıp yandığını açıkladı (Al Jazeera, AA, MEE; 19.12 ~11:00 TSİ).",
+   "rationale": "8 Aralık'tan beri neredeyse her gün tekrarlanan İran açıklaması (iddia, bağımsız teyit yok; ABD bir önceki vakada mayın iddiasına itiraz etti). Yenilik 0, Hürmüz konu sınırı. Brent soruları oynamaz.",
+   "sources": [
+    "Al Jazeera, Anadolu (EN), Middle East Eye (akış kümesi)",
+    "https://gulfnews.com/world/mena/us-disputes-iran-mine-claim-says-el-gaia-crude-oil-tanker-was-hit-by-iranian-missile-and-drone-instead-1.500674671"
+   ],
+   "yonlendirme": "Zayıf Sinyal",
+   "hikaye": "abd-iran-savasi"
+  },
+  {
+   "id": "istanbul-1160-gozalti",
+   "ogle": true,
+   "class": "KIRMIZI ÇİZGİ",
+   "delta": 0,
+   "S": 0,
+   "K": null,
+   "onem": null,
+   "event": "İstanbul'da bir operasyonda 1.160 kişinin gözaltına alındığı bildirildi (Cumhuriyet, Sözcü).",
+   "rationale": "kırmızı çizgi — olasılık yok (§9: süren soruşturma). Yalnız kayıt.",
+   "sources": [
+    "Cumhuriyet (akış kümesi)",
+    "Sözcü (akış kümesi)"
+   ],
+   "yonlendirme": "Yok"
+  },
+  {
+   "id": "nvidia-lutnick-ifade",
+   "ogle": true,
+   "class": "KIRMIZI ÇİZGİ",
+   "delta": 0,
+   "S": 0,
+   "K": null,
+   "onem": null,
+   "event": "Nvidia hisseleri, Ticaret Bakanı Lutnick'in şirket CEO'sunun suçlama ile karşılaşmaması gerektiğini söylemesinin ardından yaklaşık %12 yükseldi (Euronews).",
+   "rationale": "kırmızı çizgi — olasılık yok (§9(3) adı geçen kişinin hukuki durumu; tekil hisse yönü). Kara liste haberi ayrı olay olarak işlendi.",
+   "sources": [
+    "Euronews (akış kümesi)",
+    "CNBC (akış)"
+   ],
+   "yonlendirme": "Yok"
   }
- ]
+ ],
+ "ogle": {
+  "tarama": "19.12 07:00 → 12:15 TSİ",
+  "not": "Öğle taraması: ana akış adayı yok (önem ≥1,4 olay çıkmadı). Dosya'ya 1 madde (BIS 47 kuruluş). Zayıf sinyal: motorin zammı beklentisi, Hürmüz mayın iddiası, Polonya hava alarmı/Romanya sabotaj, Bouygues–SFR, Ukrayna–Moldova AB adımı. Kırmızı çizgi: İstanbul 1.160 gözaltı, Lutnick–Nvidia CEO ifadesi. Hakem notu: pb-2026-11-10-fransa-butce — Ulusal Meclis 16.12'de 2027 devlet bütçesini kabul etti, Euronews 19.12 'gensorular reddedildi, bütçe kabul edildi' diyor; nihai kabul (Senato/son okuma) teyidi ve kapanış yarın sabah hakeminde. Ses ve İz formatı 07.12'de kapandığı için aday satırı yazılmadı.",
+  "sicil": [
+   "nv-3 47→53 (LR 1,25)",
+   "on-abdcin-entity-10 35=35 (LR≈1, gerekçe kaydı)"
+  ]
+ }
 }

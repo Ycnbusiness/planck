@@ -921,7 +921,7 @@
    "mercekler": [],
    "on_otopsi": "Ticaret müzakeresi nedeniyle kısıtlama ertelenir.",
    "motor": null,
-   "p": 47,
+   "p": 53,
    "ilk_p": 30,
    "durum": "acik",
    "sonuc": null,
@@ -950,6 +950,12 @@
      "p": 47,
      "motor": null,
      "neden": "04.12 sabah: Huang 3 Aralık Senato Bankacılık Komitesi oturumunda Nvidia çiplerini içeren bilgisayarların kaçırıldığını kabul etti; iki partiden senatörler sert tepki gösterdi, Demokratlar denetimi artıracağını söyledi (AP/BNN Bloomberg, Al Jazeera, Dawn). Yeni kural ya da BIS adımı henüz yok. LR 1,1."
+    },
+    {
+     "t": "2026-12-19",
+     "p": 53,
+     "motor": null,
+     "neden": "Öğle 19.12: BIS 18.12'de 12 ülkeden 47 kuruluşu Entity List'e ekledi (43'ü YZ çipi/sunucu aktarımı; Megaspeed Endonezya, Novagate Cloud, Ubitus); lisans şartı, ret karinesi; Federal Register 2026-26009, 22.12'de yayım. Eğilimi doğrulayan sıkılaştırma, Çin'e doğrudan yeni kural değil → LR 1,25 (zayıf): 47→53. Kaynak: Federal Register kamu incelemesi (StockTitan aktarımı), Reuters (usnewsamerica aktarımı), WSJ (akış)."
     }
    ]
   },
@@ -2105,7 +2111,7 @@
     "Güvenlik: çip kaçakçılığı haberleri sıkılaştırma talebini artırır, yukarı"
    ],
    "on_otopsi": "Yanılırsak en olası sebep: ateşkese rağmen çip kaçakçılığına karşı toplu bir listeleme kararı.",
-   "motor": 45,
+   "motor": 45.0,
    "p": 35,
    "ilk_p": 35,
    "durum": "acik",
@@ -2129,6 +2135,12 @@
      "p": 35,
      "motor": 45,
      "neden": "DÜZELTME (editör 28.11): Blackwell bulgusu tek kaynaklı (Bloomberg); Anayasa §9 tek kaynaklı iddia olasılık oynatmaz; aynı gün geri alındı, ikinci bağımsız teyit gelirse yeniden işlenir"
+    },
+    {
+     "t": "2026-12-19",
+     "p": 35,
+     "motor": 45.0,
+     "neden": "Öğle 19.12: BIS 18.12'de 47 kuruluşluk toplu listeleme yaptı (ön-otopsideki senaryo) ama yalnız 3'ü Hong Kong adresli; Çin merkezli firmalar bilerek dışarıda. İki yönlü kanıt, net LR ≈1,0 → sayı oynamaz (Federal Register 2026-26009; Reuters)."
     }
    ],
    "bagli": "risk-abd-cin-teknoloji"
