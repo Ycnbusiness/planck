@@ -1,11 +1,18 @@
 {
- "guncelleme": "2026-12-19T03:31+00:00",
+ "guncelleme": "2026-12-19T03:46+00:00",
  "haber_sayisi": 3000,
  "kume_sayisi": 2178,
  "hatali_akislar": {
-  "Times of Israel": "HTTP Error 429: Too Many Requests",
-  "Middle East Eye": "HTTP Error 429: Too Many Requests",
-  "Google News Business": "HTTP Error 429: Too Many Requests"
+  "Anadolu (EN)": "The read operation timed out",
+  "Times of Israel": "HTTP Error 503: Service Unavailable",
+  "Middle East Eye": "HTTP Error 503: Service Unavailable",
+  "Google News: Reuters": "HTTP Error 503: Service Unavailable",
+  "Google News: AP": "HTTP Error 503: Service Unavailable",
+  "Google News: Bloomberg": "HTTP Error 503: Service Unavailable",
+  "Google News TR": "HTTP Error 503: Service Unavailable",
+  "Google News World": "HTTP Error 503: Service Unavailable",
+  "Google News Business": "HTTP Error 503: Service Unavailable",
+  "GDELT": "HTTP Error 429: Too Many Requests"
  },
  "iki_kaynakli": 302,
  "kumeler": [
@@ -576,41 +583,6 @@
    ]
   },
   {
-   "baslik": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CBS News",
-    "CNBC",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-18T18:01+00:00",
-   "son": "2026-12-18T21:45+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
-     "link": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
-     "zaman": "2026-12-18T18:01+00:00"
-    },
-    {
-     "kaynak": "CBS News",
-     "baslik": "Anthropic co-founder Daniela Amodei is now the richest self-made woman in America",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZndZMGpITFBwN21PMFgxd0h2NEtjVWZRLXY5Y2RNZmpLNGIydU5FT3F4aFRXcWVBeW9JZHF6U1ZZQ3pXRFcySG5OV2xSeEstcEhpemE3X2NfN2JMRDQ5ZDRnYWloTXhveHRfYkdoMlZaMU1JQnBjTUhZUG43aElQUDBDS0FMNzZFaElUektHUTZldw?oc=5",
-     "zaman": "2026-12-18T19:01+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVFVTT1BBeWdaMVF5NW5fM041dE0tSGVCSC1pRVN1eUtuZTNUX25nQ1R1d0ZiMmE3NTBzeThHLUJQNEtRV18zM0VXQ0hjaUstaklOYXlSdzNKVmM4eXY1azNjTldfeGNlVjkwbFNuREhuWnN3a1lfdG90NnloRWVsTXlxNjc1cFNrSllXajhxMzJocnk4b1JSX3ZkUTU4bHJTU3J6RzVQYnHSAa4BQVVfeXFMTW15blRCQ1lYWVJSalRDaEF2TzMxaER0ZTJ1T0RranpBVDZ5YkczTEl1MkZSMHF2RlZZR2pzLXZOOVF6bndCVEt0OWFRcl9rQnp0aGV1NmM5dndqUGNidlVfcWFFRnFxMmdYNk45dThsZGNSNU56dDlmTXNvRVRPMkx1RC1qZjZ2QkJPVDFtcjhWdVdfd2FmWWJadzdkSWNkNU91d2ttNDEwQzY1OHp3?oc=5",
-     "zaman": "2026-12-18T21:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Luigi Mangione Faces US Sentencing for Insurance CEO Killing",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -745,6 +717,41 @@
      "baslik": "Shipwreck off Italian island of Lampedusa kills at least 16 migrants, including 8 children",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdDRCNFR5eHloSC1haTJXMjlKUk44M1lLenpialBsb0ZsYzdGWHVjT2VCRnJlVVNVdVdGT2JzUElXalMzbklmbUs2YUZrVTl0R3VscTJhMzFfSmR2QzVfSjgybVFWSzA1RzE1d01ncXJPZjdSRXBuZjRhaHZVXzJwZ2JYazJoN0ZhSHNXUGlkNTc5R1lzVzlnMm9GTjBvT0pZTFloa1hfNFUzWGRMeGc?oc=5",
      "zaman": "2026-12-18T17:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CBS News",
+    "CNBC",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-18T18:01+00:00",
+   "son": "2026-12-18T21:45+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+     "link": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+     "zaman": "2026-12-18T18:01+00:00"
+    },
+    {
+     "kaynak": "CBS News",
+     "baslik": "Anthropic co-founder Daniela Amodei is now the richest self-made woman in America",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZndZMGpITFBwN21PMFgxd0h2NEtjVWZRLXY5Y2RNZmpLNGIydU5FT3F4aFRXcWVBeW9JZHF6U1ZZQ3pXRFcySG5OV2xSeEstcEhpemE3X2NfN2JMRDQ5ZDRnYWloTXhveHRfYkdoMlZaMU1JQnBjTUhZUG43aElQUDBDS0FMNzZFaElUektHUTZldw?oc=5",
+     "zaman": "2026-12-18T19:01+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVFVTT1BBeWdaMVF5NW5fM041dE0tSGVCSC1pRVN1eUtuZTNUX25nQ1R1d0ZiMmE3NTBzeThHLUJQNEtRV18zM0VXQ0hjaUstaklOYXlSdzNKVmM4eXY1azNjTldfeGNlVjkwbFNuREhuWnN3a1lfdG90NnloRWVsTXlxNjc1cFNrSllXajhxMzJocnk4b1JSX3ZkUTU4bHJTU3J6RzVQYnHSAa4BQVVfeXFMTW15blRCQ1lYWVJSalRDaEF2TzMxaER0ZTJ1T0RranpBVDZ5YkczTEl1MkZSMHF2RlZZR2pzLXZOOVF6bndCVEt0OWFRcl9rQnp0aGV1NmM5dndqUGNidlVfcWFFRnFxMmdYNk45dThsZGNSNU56dDlmTXNvRVRPMkx1RC1qZjZ2QkJPVDFtcjhWdVdfd2FmWWJadzdkSWNkNU91d2ttNDEwQzY1OHp3?oc=5",
+     "zaman": "2026-12-18T21:45+00:00"
     }
    ]
   },
@@ -1248,72 +1255,6 @@
      "baslik": "Germany’s MTU considers counter-offer for UK aerospace group Melrose",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVDl2MmZBWm81WW9YUUYxN1pSY3VzSHczSFhmeS0zT3libkZSMWV6Z0FjYmwySlZsUm1LdmdpdEFaUnFRTHZSMndRTTJGai1GR1pkQWx0Nzk1M1hMdEF4QTNKc2FCb25uMWVGMzlpYVJPZk1NVXMwZkR1eWx4SmR6NGVWeXg?oc=5",
      "zaman": "2026-12-18T22:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Rate Hike Momentum Propels Central Banks Into 2027",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com",
-    "Reuters"
-   ],
-   "ilk": "2026-12-18T13:01+00:00",
-   "son": "2026-12-18T21:31+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Global central banks enter 2027 at different hike speeds",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmZVdGhyQU9rUE94RkZRdjRaUGQ4MjRwSFlfcmVOMU82S24wVHdOTGRIbXc2YzY5T2gyRGhxd0JhejBaakJYUWE4elRaM2NoNzltUjhadXBIdnNrVDQ0NVFHenpBbkk0alZCMXRvUm9iUlpXcXlfOEtzRWIway1jLXAxbktsaUdQNlN1eF9vNW55T045X0tob1RlbTlDcXhNSGprVjUteEFpTTFCM0g4TllHM1dydw?oc=5",
-     "zaman": "2026-12-18T13:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Rate Hike Momentum Propels Central Banks Into 2027",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbXA3YlFLeTRWdTZkSEtXekQtd241SF9QMU5ScUVQMDVJTkRidXhOcWljS0pCVmNNTHQzVnV0VXRhOTRSR0V6amNsV2o1bHNBRHRGTmFwSGxRa29pallIdXg1MzQ5TVlxX0VTb0J6QW5nazVPdW0wMFhVN3ptbm9CTEFYeldLZDZtZVlRc3plOHVxNkNQcER5LXpZNWhlWnJzYXkzclBOTQ?oc=5",
-     "zaman": "2026-12-18T17:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Rate Hike Momentum Propels Central Banks Into 2027",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbXA3YlFLeTRWdTZkSEtXekQtd241SF9QMU5ScUVQMDVJTkRidXhOcWljS0pCVmNNTHQzVnV0VXRhOTRSR0V6amNsV2o1bHNBRHRGTmFwSGxRa29pallIdXg1MzQ5TVlxX0VTb0J6QW5nazVPdW0wMFhVN3ptbm9CTEFYeldLZDZtZVlRc3plOHVxNkNQcER5LXpZNWhlWnJzYXkzclBOTQ?oc=5",
-     "zaman": "2026-12-18T21:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "CD sales are surging — here's why Gen Z are driving a physical music revival",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-18T15:15+00:00",
-   "son": "2026-12-18T21:31+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "CNBC",
-     "baslik": "CD sales are surging — here's why Gen Z are driving a physical music revival",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HN21xN1RObU5qQW9hcUhLXzg3bWk2MHZmUjNmTHV5dVV1VUVPSFBHWElTN19lQm9veGR1V1V0QVJhc2VKWEk5SjZLM2hiUTdyMENfcklPSG5ENVJjN2dlcnZuOEdreklmT1pObEZMZVZDb285dVN4WUdOVdIBgAFBVV95cUxNMGZpMC1hVHJsekoyZkttMjNUaE5qMW1xcWk5WEhncjZoZzk0WVpDMHBFcmpsSTRjN0RBQmhuRmdPZzFRbU1TY0d5RUd0VnBzWDA5SHZLN1NpeUMyMXpObmt4YlJ3ZHdHT2Y3cW9SR2pfN1dPajhScExodmZDMXEyZg?oc=5",
-     "zaman": "2026-12-18T15:15+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "CD sales are surging — here's why Gen Z are driving a physical music revival",
-     "link": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
-     "zaman": "2026-12-18T21:31+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "CD sales are surging — here's why Gen Z are driving a physical music revival",
-     "link": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
-     "zaman": "2026-12-18T21:31+00:00"
     }
    ]
   },
@@ -2010,34 +1951,6 @@
    ]
   },
   {
-   "baslik": "Spanish police raid Vox headquarters in EU fraud investigation",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Financial Times",
-    "France 24"
-   ],
-   "ilk": "2026-12-18T11:15+00:00",
-   "son": "2026-12-18T22:46+00:00",
-   "hikaye": [
-    "ispanya-siyaset"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Financial Times",
-     "baslik": "EU prosecutors raid headquarters of Spain’s far-right Vox in fraud probe",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaFFTREV4bGs0QU5tY05UbEt2V0dqUS1TYm93MXlJTDcxamNjQVpVaUxZeHFjaHlHQUROak95TGFnaC1fWDFaMUJUWGtzdzhjSFB4R1daby14QlV3c3gxcDRIWVcwemdCTzBLNWVjd2Q0eVlRUDg4ajlzRUgyYXhGMXFhNnY?oc=5",
-     "zaman": "2026-12-18T11:15+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "Spanish police raid Vox headquarters in EU fraud investigation",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM3doSVFGLURpemhXaE9GUHRYQnlBbklOV1JtekRCYkVVajJqREFrd2lFVm0xYzVDUG5uYnMzZDlFa2JhZXh2MXljYll3TTdNSUE5VnpMYzQ1U3VQSlRSLWd3SGNFaFdPZmhjRDF2VFNXekhmRTRoZ1k0R2xNQmY0ZFY1czM2dU9ycG9ZNXZodU0wRWxlcng5UHc3d2VZaEU5TGs1T1gxRkYxdw?oc=5",
-     "zaman": "2026-12-18T22:46+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "New Dictionary Words of the Year Spell AI Anxiety",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2214,6 +2127,72 @@
      "baslik": "Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0JqN2steU1ITkVzci1EXzVGT0dFdjQ3bVlXN2g2WGlSZm85Qm5YMXEzTmtSdGIwUXJUQ1IwWjlzb0RpYVRnSmlYQjV1OGVHdW9fb3VuS3hRYUpIS0E1U2xxV1lsbVRLcGZFN3I2ZmhQQTZFOF9hWDUtS2N4VDRJSkFlOHlYXzFLWXFrQWtBdkdsbmM1M05JOU5UU2wtS2xibmFuR0ZB?oc=5",
      "zaman": "2026-12-18T22:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Rate Hike Momentum Propels Central Banks Into 2027",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com",
+    "Reuters"
+   ],
+   "ilk": "2026-12-18T13:01+00:00",
+   "son": "2026-12-18T21:31+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Global central banks enter 2027 at different hike speeds",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmZVdGhyQU9rUE94RkZRdjRaUGQ4MjRwSFlfcmVOMU82S24wVHdOTGRIbXc2YzY5T2gyRGhxd0JhejBaakJYUWE4elRaM2NoNzltUjhadXBIdnNrVDQ0NVFHenpBbkk0alZCMXRvUm9iUlpXcXlfOEtzRWIway1jLXAxbktsaUdQNlN1eF9vNW55T045X0tob1RlbTlDcXhNSGprVjUteEFpTTFCM0g4TllHM1dydw?oc=5",
+     "zaman": "2026-12-18T13:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Rate Hike Momentum Propels Central Banks Into 2027",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbXA3YlFLeTRWdTZkSEtXekQtd241SF9QMU5ScUVQMDVJTkRidXhOcWljS0pCVmNNTHQzVnV0VXRhOTRSR0V6amNsV2o1bHNBRHRGTmFwSGxRa29pallIdXg1MzQ5TVlxX0VTb0J6QW5nazVPdW0wMFhVN3ptbm9CTEFYeldLZDZtZVlRc3plOHVxNkNQcER5LXpZNWhlWnJzYXkzclBOTQ?oc=5",
+     "zaman": "2026-12-18T17:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Rate Hike Momentum Propels Central Banks Into 2027",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbXA3YlFLeTRWdTZkSEtXekQtd241SF9QMU5ScUVQMDVJTkRidXhOcWljS0pCVmNNTHQzVnV0VXRhOTRSR0V6amNsV2o1bHNBRHRGTmFwSGxRa29pallIdXg1MzQ5TVlxX0VTb0J6QW5nazVPdW0wMFhVN3ptbm9CTEFYeldLZDZtZVlRc3plOHVxNkNQcER5LXpZNWhlWnJzYXkzclBOTQ?oc=5",
+     "zaman": "2026-12-18T21:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-18T15:15+00:00",
+   "son": "2026-12-18T21:31+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "CNBC",
+     "baslik": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HN21xN1RObU5qQW9hcUhLXzg3bWk2MHZmUjNmTHV5dVV1VUVPSFBHWElTN19lQm9veGR1V1V0QVJhc2VKWEk5SjZLM2hiUTdyMENfcklPSG5ENVJjN2dlcnZuOEdreklmT1pObEZMZVZDb285dVN4WUdOVdIBgAFBVV95cUxNMGZpMC1hVHJsekoyZkttMjNUaE5qMW1xcWk5WEhncjZoZzk0WVpDMHBFcmpsSTRjN0RBQmhuRmdPZzFRbU1TY0d5RUd0VnBzWDA5SHZLN1NpeUMyMXpObmt4YlJ3ZHdHT2Y3cW9SR2pfN1dPajhScExodmZDMXEyZg?oc=5",
+     "zaman": "2026-12-18T15:15+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+     "link": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+     "zaman": "2026-12-18T21:31+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+     "link": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+     "zaman": "2026-12-18T21:31+00:00"
     }
    ]
   },
@@ -3882,6 +3861,32 @@
    ]
   },
   {
+   "baslik": "UN to appoint caretaker leader after failing to pick new secretary-general",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Al Jazeera"
+   ],
+   "ilk": "2026-12-18T23:45+00:00",
+   "son": "2026-12-19T03:46+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "UN Security Council agrees to a senior UN official as caretaker after failing to pick a new leader",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORGVGeEl6LW5pZEpwclZEc3ZTTFhLTll2R2tzYlFldFZrOFM1cEtaa3VOUW5GMmRad05sQ1lSQjZxT0F1RE1nSkhTbHctY1ZuZ3dVRVdzT09UUmZDb3ZSeE5oMFFoOUQwRXF1N3d6ck1mRHl6dGhFN254OEZsSUlSMmg1Y0JYRGpVaHBaT3dyQzNNSEU2am5GMmhzUmRXWTdT?oc=5",
+     "zaman": "2026-12-18T23:45+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "UN to appoint caretaker leader after failing to pick new secretary-general",
+     "link": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
+     "zaman": "2026-12-19T03:46+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "VietJet to Take Delivery of 14 New Aircraft After Legal Dispute",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5286,124 +5291,65 @@
    ]
   },
   {
-   "baslik": "FDA Approves New Weight Loss Drug With an Added Ingredient",
-   "kaynak_sayisi": 2,
+   "baslik": "How France is helping Kazakhstan to kick its fossil fuel addiction for good",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Gizmodo",
-    "NBC News"
+    "Euronews"
    ],
-   "ilk": "2026-12-18T18:16+00:00",
-   "son": "2026-12-18T21:45+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-19T03:46+00:00",
+   "son": "2026-12-19T03:46+00:00",
+   "hikaye": [
+    "fransa-siyaset"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "NBC News",
-     "baslik": "FDA approves new combination weight loss drug from Novo Nordisk",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOHVfazU4Q0doRU1ZOVVHSVBQUmJvMy1nOHJWVVFhX25UMXI5UVM2clFtQTVSWlIzS0ozaDcxRm5vbEVCUXBWSDZxOGZUeDRNeWh1SkFiSWo2RXh4SWIyZ3FOSFhKZENadzVwX1lidFB1bTN1T2FEYjA2Zl9rekZIM3dBU3dXeW11X0E5NlQ3ZGlXTF9xbzhuelJWdnNfMDhROWFtYzRyd1l3ajJiS2d4MUlsQ3NlWWVyOFE?oc=5",
-     "zaman": "2026-12-18T18:16+00:00"
-    },
-    {
-     "kaynak": "Gizmodo",
-     "baslik": "FDA Approves New Weight Loss Drug With an Added Ingredient",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWZ0U2MweUlBaDk3ejBhd25zZlM1MVBUaHZFUVAyekVndTJhVjlYZFR2aG82dnlYSzRjRE1LcTZFSkpmbTNJck1LZTBpck12LVU0OVREbFVYbTV5Yk53Y29nQVp0ejhtT3ZuTEM3VHQ0dWhfY3BNdlB6enVmc2pfMEFwTVFhZHdqQS1PcTFUOWE5eE1kZ0NpcGQ2bEx6VWxEYmw4MkhRalFpdjdBQzVF?oc=5",
-     "zaman": "2026-12-18T21:45+00:00"
+     "kaynak": "Euronews",
+     "baslik": "How France is helping Kazakhstan to kick its fossil fuel addiction for good",
+     "link": "https://www.euronews.com/2026/12/18/how-france-is-helping-kazakhstan-to-kick-its-fossil-fuel-addiction-for-good",
+     "zaman": "2026-12-19T03:46+00:00"
     }
    ]
   },
   {
-   "baslik": "Indiana appeals court overturns convictions and 130-year sentence in Delphi teen murders",
-   "kaynak_sayisi": 2,
+   "baslik": "Ukraine aims to complete EU accession talks by 2028, ambassador says",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "AP News",
-    "Guardian World"
+    "Euronews"
    ],
-   "ilk": "2026-12-18T15:31+00:00",
-   "son": "2026-12-18T21:31+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-19T03:46+00:00",
+   "son": "2026-12-19T03:46+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "AP News",
-     "baslik": "Indiana appeals court overturns Richard Allen’s 130-year sentence in Delphi teen murders",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY1JWV1lVcHdRcjI4MWZWbXpJR2hmQkh6LXU3d3FOUVY5Z0h1eEc4V3ZmajVDNUJYS0o5ekROS3VhQV8xOUxpZWo3ZWQwM2JIQUdPUVZkVjg0UU1YWUtUbXd6clVVdTZNRGdrQmQwMXE0bjRteEo5SGV2U05SVlRKaXJ1cHR6UDVrNTFxQkxGMUFHZi1CSWZlNERTMS1YTGNYa2FFcy1yNUpZOFBpWmtqTVl2b1JYMnRu?oc=5",
-     "zaman": "2026-12-18T15:31+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Indiana appeals court overturns 130-year sentence of man in teen murder case",
-     "link": "https://www.theguardian.com/us-news/2026/dec/18/indiana-richard-allen-overturn-murder-conviction",
-     "zaman": "2026-12-18T16:16+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Indiana appeals court overturns convictions and 130-year sentence in Delphi teen murders",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY1JWV1lVcHdRcjI4MWZWbXpJR2hmQkh6LXU3d3FOUVY5Z0h1eEc4V3ZmajVDNUJYS0o5ekROS3VhQV8xOUxpZWo3ZWQwM2JIQUdPUVZkVjg0UU1YWUtUbXd6clVVdTZNRGdrQmQwMXE0bjRteEo5SGV2U05SVlRKaXJ1cHR6UDVrNTFxQkxGMUFHZi1CSWZlNERTMS1YTGNYa2FFcy1yNUpZOFBpWmtqTVl2b1JYMnRu?oc=5",
-     "zaman": "2026-12-18T21:31+00:00"
+     "kaynak": "Euronews",
+     "baslik": "Ukraine aims to complete EU accession talks by 2028, ambassador says",
+     "link": "https://www.euronews.com/2026/12/18/ukraine-aims-to-complete-eu-accession-talks-by-2028-ambassador-says",
+     "zaman": "2026-12-19T03:46+00:00"
     }
    ]
   },
   {
-   "baslik": "Watch Lutnick Hearing Exposes Cabinet Rift",
-   "kaynak_sayisi": 2,
+   "baslik": "Trump hints at possible meeting with North Korea's Kim next year",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
+    "Nikkei Asia"
    ],
-   "ilk": "2026-12-18T20:15+00:00",
-   "son": "2026-12-18T21:31+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-19T03:46+00:00",
+   "son": "2026-12-19T03:46+00:00",
+   "hikaye": [
+    "kore-yarimadasi"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Bloomberg",
-     "baslik": "Balance of Power: Lutnick Hearing Exposes Cabinet Rift",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaDRRbl9yR0VMeVFwZzg2SEZXcWJBVUhleDY5WHM2Q25KX3p3NmQxRlVHeDlhSU9BdWtpQVBEcmFXcGR0dEtoOHhmSTNNRkNtS2E5eDdiZmdWMTFGTm56b0dvaHlncWlySGw3cWFaVnJSZWROUW5WV2pjVmhGVmRRbUJZSVFxNGwyUDhOREdHaTBOWWdKVUdCbG84T3A4cmVvcGhUaU5oaXN6bXdjRUE?oc=5",
-     "zaman": "2026-12-18T20:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Watch Lutnick Hearing Exposes Cabinet Rift",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUTJHbm1COWcteU1WcjBlUWJtV1BmSDBPT3pKeE90QzFBVVpTeTVUVkVrTTNHMzlRZVdWOUR2S29QeE9OSHFXVGR0ZnZ4RC1yR1NvVmRGU0dkX1Z1RGFJQmZjOVNOa3gzYjVKM19qT2J4S2JFdmVDZXJRbTgxMlB3U01hazVCWG9FR0RjQ1FMYXkza3llNUpvQ2Qzd0g?oc=5",
-     "zaman": "2026-12-18T20:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Balance of Power: Lutnick Hearing Exposes Cabinet Rift",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaDRRbl9yR0VMeVFwZzg2SEZXcWJBVUhleDY5WHM2Q25KX3p3NmQxRlVHeDlhSU9BdWtpQVBEcmFXcGR0dEtoOHhmSTNNRkNtS2E5eDdiZmdWMTFGTm56b0dvaHlncWlySGw3cWFaVnJSZWROUW5WV2pjVmhGVmRRbUJZSVFxNGwyUDhOREdHaTBOWWdKVUdCbG84T3A4cmVvcGhUaU5oaXN6bXdjRUE?oc=5",
-     "zaman": "2026-12-18T20:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Lutnick Hearing Exposes Cabinet Rift",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUTJHbm1COWcteU1WcjBlUWJtV1BmSDBPT3pKeE90QzFBVVpTeTVUVkVrTTNHMzlRZVdWOUR2S29QeE9OSHFXVGR0ZnZ4RC1yR1NvVmRGU0dkX1Z1RGFJQmZjOVNOa3gzYjVKM19qT2J4S2JFdmVDZXJRbTgxMlB3U01hazVCWG9FR0RjQ1FMYXkza3llNUpvQ2Qzd0g?oc=5",
-     "zaman": "2026-12-18T21:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Geneviève Bujold, Oscar-nominated star of ‘Anne of the Thousand Days,’ dies at 84",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Guardian World"
-   ],
-   "ilk": "2026-12-18T20:48+00:00",
-   "son": "2026-12-18T21:31+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-     "link": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
-     "zaman": "2026-12-18T20:48+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Geneviève Bujold, Oscar-nominated star of ‘Anne of the Thousand Days,’ dies at 84",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPenNkQU4xWE91TV9oTWFFaFp5TUZqZGJubDNVd1Y4STVBNWF1QnBJMHJQMWhlUUNrQmh0LUs2NEx1YWpTaDRzMEh3aUlaemFxTzJPdE1RTGdmaERLV2dERXA4RmhYWlJlTXVhWS03OHlLdmVQbVVfd180WUNDMnNPTkJZSVJEYmZM?oc=5",
-     "zaman": "2026-12-18T21:31+00:00"
+     "kaynak": "Nikkei Asia",
+     "baslik": "Trump hints at possible meeting with North Korea's Kim next year",
+     "link": "https://asia.nikkei.com/politics/international-relations/trump-hints-at-possible-meeting-with-north-korea-s-kim-next-year",
+     "zaman": "2026-12-19T03:46+00:00"
     }
    ]
   },
@@ -6062,6 +6008,27 @@
      "kaynak": "Reuters",
      "baslik": "Radient Technologies Inc (RDDTF.PK) | Stock Price & Latest News",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SN3hzOHdDOHJ1QVhYVjNHaHIySzdvV082TXIzM0xxQzlXSkxobDhpNnMyUlRnZ2s4WGlCR2Q4ZHlDR0lxRTJLVkg2dDlNMkM1ZzJHY1VVQlJVSEg4eHZYNTFfX05OQ0J0SVFmMGNB?oc=5",
+     "zaman": "2026-12-19T01:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "BBC Business"
+   ],
+   "ilk": "2026-12-19T01:01+00:00",
+   "son": "2026-12-19T01:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "BBC Business",
+     "baslik": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+     "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-19T01:01+00:00"
     }
    ]
