@@ -1,0 +1,150 @@
+{
+ "date": "2026-12-19",
+ "scan_window": "18.12 06:40 → 19.12 07:00 TSİ",
+ "yontem": "Yöntem v2.2",
+ "hakem": {
+  "vadesi_gelen": [],
+  "kapanan": [],
+  "not": "sicil.py vadesi boş döndü."
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 1,
+  "yesil": 3,
+  "not": "2031 endeksleri değişmedi. 2 yeni soru (Ukrayna Karadeniz ateşkesi %40, ABD Kore asker azaltımı %18), 1 güncelleme (Trump–Kim görüşmesi 18→20). Ana akış: Romanya açıklarında üç gemi (S×K 2,1). Hürmüz 3. gün → konu sınırı gereği yalnız Dosya. Görev metni v1 (pekibiz.js, |Δ|×bağ×etki) diyordu; TARAMA.md v1'i arşivlediği için olaycevap2.js (6 sayfa) ve S×K kullanıldı, eski formül de kaydedildi. Önce açılan 'Karadeniz'de gemi vurulur mu' sorusu bahis testi m.15 (şiddetin kendisi) gereği geri çekildi ve süreç sorusuyla değiştirildi; pb-2026-11-16-karadeniz-turk-gemi zaten 18.11'de aynı gerekçeyle iptal edilmişti. Kısıt: WebFetch birçok sayfada izin bekletmesi nedeniyle çalışmadı (CNBC, Euronews, BBC, AA); bu olaylarda başlık düzeyi iki yayıncı (akış kümesi) esas alındı. Elenen: Anthropic piyasa değeri (çıkar çatışması; Planck Claude ile üretiliyor), YZ oyuncakları (tek ajans kopyası), Mangione cezası ve Polymarket davası (dava/suç), Japonya 7,1 depremi (hasar bildirimi yok). Editör: ana akış ve Story DÜZELT→uygulandı; Dosya 4→2 madde (Fed tekrar, Hürmüz 200 BEKLET)."
+ },
+ "events": [
+  {
+   "id": "karadeniz-uc-gemi",
+   "class": "SARI",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-19-ukrayna-karadeniz-ateskes": [
+     null,
+     40
+    ]
+   },
+   "lr": "açılış (motor 45, Claude −5)",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.69,
+   "K": 3,
+   "onem": 2.1,
+   "onem_eski_formul": 12,
+   "turkiye_bagi": 2,
+   "event": "Romanya 18.12'de Sulina Kanalı açıklarında üç ticari geminin İHA ile vurulduğunu açıkladı. Panama bayraklı boş tanker ORIS SOFI (İzmail'e gidiyordu) Romanya karasularında, kanalın ~6 deniz mili güneyinde yandı; Türk vatandaşı kaptan kayıp, 13 mürettebat güvende (Reuters). Fail açıklanmadı. Reuters: Ekim–Kasım'da bölgede 15 gemi vuruldu. Kremlin 17.12'de tatil ateşkesinin Ukrayna saldırmazsa Karadeniz'i kapsayacağını söylemişti.",
+   "rationale": "2031 çatışma endeksi 91 sabit (eğilimi doğruluyor). Haber kapısı 4. Yeni süreç sorusu (açılış S≥0,69), K=3 (Türk kaptan, Boğazlar–Tuna ticareti) → 2,1, ana akış. Diğer iki gemi (GMA Sultan → İskenderun, Queen B II Tekirdağ çıkışlı) yalnız Cyprus Inform'da; tek kaynak, içerikte kullanılmadı. Eski formül |Δ|2×bağ2×etki3=12.",
+   "sources": [
+    "https://www.al-monitor.com/originals/2026/12/romania-searching-missing-captain-cargo-ship-struck-drone-black-sea",
+    "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea",
+    "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing",
+    "https://www.marinelink.com/news/romania-searches-missing-cargo-ship-545219",
+    "https://www.kiprinform.com/en/news/romanian-officials-drones-hit-three-merchant-ships-off-sulina-in-black-sea-tanker-on-fire-captain-missing/",
+    "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550"
+   ],
+   "yonlendirme": "Reel 11:00 + carousel 12:00 + Dosya 1. madde",
+   "hikaye": "rusya-ukrayna",
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması): iddia dili, Kiev yanıt tarihi, ateşkes koşulu, kaynaksız 'Ocak' ifadesi, dal 3 dışlayıcılık; sicil tabanında köprü saldırısı Kırım yönetiminin açıklaması olarak düzeltildi."
+  },
+  {
+   "id": "abd-kore-asker",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-19-abd-kore-asker": [
+     null,
+     18
+    ],
+    "pk-2026-12-01-trump-kim-gorusme": [
+     18,
+     20
+    ]
+   },
+   "lr": "açılış + 1,15",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 6
+   },
+   "S": 0.82,
+   "K": 2,
+   "onem": 1.6,
+   "onem_eski_formul": 2,
+   "turkiye_bagi": 0,
+   "event": "ABD Başkanı 18.12'de Mar-a-Lago'da Güney Kore Devlet Başkanı Lee Jae Myung ile görüştü; ticaret açığı/askerî maliyet konusunda anlaşma olmazsa ~28.500 ABD askerinin ayrılacağını söyledi. Lee savunma harcamasını GSYH'nin %3,5'ine çıkarma hedefini yineledi. Kim ile görüşmenin gelecek yıl yapılacağını, yerin belli olmadığını söyledi.",
+   "rationale": "S×K 1,6 eşiği geçiyor ama günde 1 ana akış kuralı → Story (Reel) + Dosya. Türkiye bağı 0: Peki Biz yazılmadı. ABC7: Kongre savunma yasası indirimi sınırlıyor; mal ticareti açığı Ekim'e kadar 81 milyar $ (SBS 90 milyar diyor; rakam içerikte kullanılmadı).",
+   "sources": [
+    "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached",
+    "https://abc7.com/post/north-korea-news-president-trump-says-hell-meet-year-kim-jong-threatening-pull-us-troops-south/20176843/",
+    "https://news.sbs.co.kr/english/article.do?news_id=N1008900709",
+    "https://www.aa.com.tr/en/americas/trump-says-meeting-with-north-koreas-kim-jong-un-may-take-place-next-year/4164304"
+   ],
+   "yonlendirme": "Story 15:00 + Dosya",
+   "hikaye": "kore-yarimadasi",
+   "editor": "DÜZELT → uygulandı: koşul 'ticaret ve askerî maliyetler' (PBS/AP), risk metni sicille eşlendi, kriter tarihi 19.12'den başlatıldı, izlenecek yer cümlesi eklendi, künye okunan kaynaklarla."
+  },
+  {
+   "id": "fed-williams-faiz",
+   "class": "YEŞİL",
+   "risk": "yz-issizlik",
+   "delta": 0,
+   "S": 0,
+   "K": 2,
+   "onem": 0.5,
+   "turkiye_bagi": 1,
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "event": "New York Fed Başkanı Williams, yapay zekâ kaynaklı enflasyon nedeniyle faizin muhtemelen yükselmesi gerekeceğini söyledi.",
+   "rationale": "Sicilde bağlı soru yok; başlık düzeyi iki yayıncı (CNBC, Bloomberg), sayfa okunamadı. Dosya.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+    "Bloomberg (akış kümesi)"
+   ],
+   "yonlendirme": "Yok (tekrar)",
+   "hikaye": "abd-ekonomi-fed",
+   "editor": "DÜZELT → Dosya'dan çıkarıldı: 16.12'de aynı görüş açıklanmış ve pk-2026-12-05-fed-ocak-artirim güncellenmişti (m.3, yeni olay değil). Soru sabit.",
+   "sorular": {
+    "pk-2026-12-05-fed-ocak-artirim": [
+     33,
+     33
+    ]
+   }
+  },
+  {
+   "id": "hurmuz-200-gemi",
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "event": "Savaşın başından beri Hürmüz'de en az 200 gemi saldırıya uğradı (Times of Israel, Middle East Eye derlemeleri).",
+   "rationale": "Birikimli sayı; yeni olay değil, Brent sorusu 52 sabit. Hürmüz hikâyesi 3. gün → ana akış yok; Dosya bağlam maddesi.",
+   "sources": [
+    "The Times of Israel (akış kümesi)",
+    "Middle East Eye (akış kümesi)"
+   ],
+   "yonlendirme": "İzleme (BEKLET)",
+   "hikaye": "abd-iran-savasi",
+   "editor": "BEKLET → Dosya'dan çıkarıldı; '200' rakamı A/B katmanında doğrulanamadı (Al Jazeera 4.12: 150). izleme.json'a 26.12 bitişle girdi."
+  }
+ ]
+}

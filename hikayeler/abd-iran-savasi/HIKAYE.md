@@ -66,6 +66,7 @@ ABD ile İran arasındaki savaş Nisan 2026 ateşkesine rağmen düşük yoğunl
 | 2026-12-17 | İsrail (Golan) | BM barış gücü mevzisine saldırı, 4 Nepalli asker öldü; İsrail kasıtsız dedi | bölgesel tırmanma | sicilde doğrudan soru yok | orta | BM, Al Jazeera |
 | 2026-12-17 | İran (Reuters denizcilik kaynaklarına göre) | 24 saatte en az 8 tanker saldırısı: Hürmüz, Fucayra, Basra; savaşın en yüksek günlük sayısı. Brent 89,66 $ (+%4) | tırmanma | bedelli (deniz kuvveti, ablukaya karşılık) | yüksek | Reuters/AsiaOne, The Nation, CNBC |
 | 2026-12-17 | İran/Husiler | 24 saatte en az 8 tanker saldırısı, Aden'de Suudi bağlantılı tanker battı | tırmanma | Brent %4 artışla 89,66 $; brent-90 %62→52 | yüksek | CNBC, The New Arab, Daily Sabah |
+| 2026-12-18 | Derleme | Savaş başından beri Hürmüz'de en az 200 gemi saldırıya uğradı | − | — | düşük | Times of Israel, Middle East Eye |
 
 ## Denge
 Olumsuz sinyaller ağır basıyor: iki taraf da sahada bedelli adımlar atıyor (saldırılar), olumlu sinyaller yalnız sözlü (10 Kasım 'savaş bitti' beyanı). Ateşkes sorusu 18→10'a indi (03.12); iki taraf da sahada bedelli adımlar atıyor, arabuluculukta yeni tarih yok. Bu yön, arabulucudan tarih gelene kadar değişmez görünüyor.

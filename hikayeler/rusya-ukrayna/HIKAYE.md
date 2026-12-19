@@ -50,6 +50,7 @@ Kasım'da iki hat birlikte ilerledi: masada ABD arabuluculuğunda Abu Dabi gör�
 | 2026-12-17 | Romanya | Savunma ve enerji tesislerini hedef alan Rus bağlantılı sabotaj planlarını engellediğini açıkladı | NATO doğu kanadında gerilim | bedelli | orta | AP, Bloomberg, Euronews |
 | 17–18.12 | Peskov / Aksyonov | tatil ateşkesi Karadeniz'i koşullu kapsar; ertesi sabah Kırım köprüsüne saldırı, Kerç–Taman trenleri durdu | ateşkes öncesi sınama | bedelsiz (açıklama) / bedelli (saldırı) | zayıf | Reuters, Meduza, Moscow Times |
 | 2026-12-17 | Kremlin / Ukrayna | Peskov tatil ateşkesinin Karadeniz'i kapsayacağını söyledi; ertesi sabah Kırım köprüsüne üçüncü saldırı, demiryolu durdu; AB 22. paketi kabul etti (735 gemi gölge filo) | karışık | genel ateşkes %14 sabit | orta | Moscow Times, Kyiv Post, Meduza, AB Konseyi |
+| 2026-12-18 | Romanya | Sulina açıklarında üç ticari gemi İHA ile vuruldu; İzmail'e giden tankerin Türk kaptanı kayıp; fail açıklanmadı | − | yüksek | orta | Reuters, Bloomberg, Al Jazeera |
 
 ## Denge
 Olumsuz ağır basıyor. Bedelli sinyallerin tamamı (büyük saldırılar, altyapı hedefleri, savaşın Baltık ve Akdeniz'e taşması) tırmanma yönünde; olumlu sinyaller (Abu Dabi, Şenzhen) düşük bedelli ve sonuçsuz. Esir takası tek somut adım.

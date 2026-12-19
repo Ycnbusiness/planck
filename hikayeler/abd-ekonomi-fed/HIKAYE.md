@@ -36,6 +36,7 @@ Fed, enflasyon yeniden hızlanırken faiz artırımına yöneliyor. Ekim tutanak
 | 2026-12-15 | NY Fed (Williams) | Yapay zekâ kaynaklı fiyat baskısıyla yeni artırımlara işaret etti; artırım beklentisi güçlendi | artırım ↑ | bedelsiz (söz) | orta (LR 1,25) | CNBC, Quartz, Bloomberg |
 | 2026-12-16 | NY Fed Başkanı Williams | YZ kaynaklı fiyat baskısıyla yeni artırımlara işaret etti; Goldman artırım beklentisini Ocak'a çekti | sıkılaştırma | Fed'in 31 Ocak'a kadar artırması 28→33 | orta | CNBC, Reuters |
 | 2026-12-17 | AMB ve İngiltere MB | AMB faizi yılın üçüncü artışıyla 25 bp yükseltti; İngiltere MB sürpriz biçimde %4'te tuttu | küresel sıkılaştırma | Fed Ocak artırım sorusu %33 değişmedi | orta | CNBC, AP |
+| 2026-12-18 | NY Fed (Williams) | YZ kaynaklı enflasyon nedeniyle faizin muhtemelen yükselmesi gerektiğini söyledi | şahin | düşük | orta | CNBC, Bloomberg |
 
 ## Denge
 05.12: 9 Aralık artırımı için denge değişmedi (artış yönü ağır). Ocak sorusu (%28) için denge aşağı: istihdam −6 bin ve −78 bin revizyon bedelli veri; karşı ağırlık PCE %3,8.

@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "sorular": [
   {
    "id": "risk-catisma",
@@ -3588,7 +3588,7 @@
    ],
    "on_otopsi": "Yanılırsak en olası sebep: Pekin ziyaretinde ABD'ye iletilen mesajın G20 sonrasında hızlı bir sınır hattı (DMZ) görüşmesine dönmesi.",
    "motor": 14,
-   "p": 18,
+   "p": 20,
    "ilk_p": 18,
    "durum": "acik",
    "sonuc": null,
@@ -3599,6 +3599,12 @@
      "p": 18,
      "motor": 14,
      "neden": "açılış"
+    },
+    {
+     "t": "2026-12-19",
+     "p": 20,
+     "motor": 14,
+     "neden": "19.12: ABD Başkanı 18.12'de Kim ile görüşmenin gelecek yıl planlanacağını söyledi; tarih ve yer yok, pencere yılın ilk çeyreği (AP, Reuters, Bloomberg). LR 1,15."
     }
    ],
    "bagli": [
@@ -4458,6 +4464,66 @@
      "p": 20,
      "motor": null,
      "neden": "açılış (Yusuf'un isteğiyle): Parlamento ve dönem başkanlığı taslağı Türkiye'yi dışarıda bırakıyor; Konsey tutumu 30 Haziran'a kadar çıkmayabilir."
+    }
+   ]
+  },
+  {
+   "id": "pk-2026-12-19-abd-kore-asker",
+   "kanal": "news",
+   "tur": "surec",
+   "q": "ABD hükümeti 30 Haziran 2027'ye kadar Güney Kore'deki asker sayısını azaltma kararını resmen açıklar mı?",
+   "acilis": "2026-12-19",
+   "deadline": "2027-06-30",
+   "kriter": "19 Aralık 2026 – 30 Haziran 2027 arasında Beyaz Saray ya da Pentagon, Güney Kore'deki ABD askerî varlığından kalıcı bir birlik ya da asker sayısı azaltımını resmî olarak duyurursa EVET. Rotasyon değişikliği, tatbikat azaltımı, tehdit ya da 'değerlendiriyoruz' beyanı sayılmaz.",
+   "kaynak_cozum": "Beyaz Saray / Pentagon açıklaması + Reuters ve AP",
+   "taban": "Motor %12: ABD Başkanı 2018–2020'de ve 18.12.2026'da benzer tehditler dile getirdi; 2018 sonrası resmî azaltım 0. Kongre yıllık savunma yasasında 28.500 altına indirmeyi kısıtlıyor (AP). Claude +6: tehdit, zirvede ticaret açığına açık koşulla bağlandı; mal ticareti açığı Ekim'e kadar 81 milyar $ (AP, Census).",
+   "mercekler": [
+    "Uluslararası ilişkiler: tehdit pazarlık kaldıracı; Seul savunma harcamasını GSYH'nin %3,5'ine çıkarma sözüyle karşılık verdi, aşağı",
+    "Siyaset bilimi: Kongre kısıtı yürütmenin elini bağlıyor ama yasa yeniden yazılabilir, nötr"
+   ],
+   "on_otopsi": "Yanılırsak (evet çıkarsa) en olası sebep: ticaret anlaşmasının çökmesi ve yürütmenin Kongre kısıtını rotasyon kesintisi üzerinden aşması.",
+   "motor": 12,
+   "p": 18,
+   "ilk_p": 18,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-12-19",
+     "p": 18,
+     "motor": 12,
+     "neden": "açılış: 18.12 Mar-a-Lago zirvesi (PBS/AP, SBS, Reuters)"
+    }
+   ]
+  },
+  {
+   "id": "pk-2026-12-19-ukrayna-karadeniz-ateskes",
+   "kanal": "news",
+   "tur": "surec",
+   "q": "Ukrayna hükümeti 24 Aralık 2026'ya kadar tatil ateşkesinin Karadeniz'i de kapsadığını resmen kabul eder mi?",
+   "acilis": "2026-12-19",
+   "deadline": "2026-12-24",
+   "kriter": "19–24 Aralık 2026 (24 Aralık 23:59 TSİ dahil) arasında Ukrayna Devlet Başkanlığı, Dışişleri Bakanlığı ya da Genelkurmay, 24 Aralık–8 Ocak tatil ateşkesinin Karadeniz'deki deniz harekâtını/ticari gemicilik alanını da kapsadığını ya da Rusya'nın Karadeniz koşulunu kabul ettiğini resmî bir açıklamayla duyurursa EVET. Genel 'ateşkese uyacağız' beyanı, deniz açıkça anılmadıkça sayılmaz.",
+   "kaynak_cozum": "Ukrayna Devlet Başkanlığı / Dışişleri açıklaması + Reuters ve AP",
+   "taban": "Motor %45: Kiev Kasım sonunda Karadeniz ateşkesi önermişti (Al Jazeera 27.11); Kremlin 17.12'de koşullu olarak denizi dahil etti (Moscow Times, Kyiv Post); Kiev iki gün yanıt vermedi; 18.12'de Kırım yönetimi köprüye saldırı olduğunu açıkladı, Kiev yorum yapmadı (BBC, Guardian). Önerinin sahibi olması kabulü kolaylaştırıyor; kısa pencere ve 'açıkça deniz' şartı zorlaştırıyor. Claude −5: 18.12'de Romanya açıklarındaki gemi saldırıları (fail açıklanmadı) ortamı sertleştirdi.",
+   "mercekler": [
+    "Uluslararası ilişkiler: Kiev kendi önerisini reddetmiş görünmek istemez, yukarı",
+    "Oyun teorisi: Rusya'nın 'Ukrayna saldırmazsa' koşulu Kiev'e bağlayıcı yük getiriyor; sessiz kalmak daha az bedelli, aşağı"
+   ],
+   "on_otopsi": "Yanılırsak (evet çıkarsa) en olası sebep: ABD arabulucuların 24 Aralık öncesi deniz maddesini yazılı hâle getirmesi.",
+   "motor": 45,
+   "p": 40,
+   "ilk_p": 40,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-12-19",
+     "p": 40,
+     "motor": 45,
+     "neden": "açılış: 18.12 Sulina açıklarında üç gemi vuruldu; ateşkesin denizi kapsayıp kapsamayacağı belirsiz"
     }
    ]
   }

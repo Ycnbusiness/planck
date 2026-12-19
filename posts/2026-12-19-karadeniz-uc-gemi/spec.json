@@ -1,0 +1,89 @@
+{
+ "date": "19 ARALIK 2026",
+ "tag": "Karadeniz · Deniz ticareti",
+ "haber": {
+  "title": "Romanya açıklarında üç gemi vuruldu, Türk kaptan kayıp",
+  "text": "Romanya, 18 Aralık'ta Tuna'nın Karadeniz'e açılan kapısı Sulina Kanalı açıklarında üç ticari geminin İHA ile vurulduğunu açıkladı. Panama bayraklı boş bir tanker, kanalın yaklaşık 6 deniz mili güneyinde, Romanya karasularında yandı; gemi Ukrayna'nın İzmail limanına gidiyordu. Tankerin Türk vatandaşı kaptanı kayıp, diğer 13 mürettebat güvende.",
+  "kaynak": "REUTERS · BLOOMBERG · AL JAZEERA · MARINELINK"
+ },
+ "neden": {
+  "text": "Romanya yetkilileri İHA'ların nereden geldiğini açıklamadı. Reuters'a göre bölgede Ekim ve Kasım aylarında 15 ticari gemi vurulmuştu. Saldırı, Kremlin'in 24 Aralık'ta başlayacak 48 saatlik tatil ateşkeslerinin, Ukrayna saldırmazsa Karadeniz'i de kapsayacağını söylemesinden bir gün sonra geldi.",
+  "taraflar": [
+   [
+    "Romanya",
+    "Ulaştırma bakan yardımcısı geminin bir İHA ile vurulduğunu, türünün henüz bilinmediğini söyledi; kayıp kaptan için arama sürüyor."
+   ],
+   [
+    "Rusya",
+    "Ukrayna'ya komşu ülkeleri hedef aldığı yönündeki suçlamaları daha önce defalarca reddetti. Kremlin, Ukrayna saldırmazsa tatil ateşkesinin Karadeniz'i de kapsayacağını açıkladı."
+   ],
+   [
+    "Ukrayna",
+    "Kiev, ateşkesin Karadeniz'e uzatılması koşuluna 19 Aralık sabahına kadar kamuoyu önünde yanıt vermedi."
+   ]
+  ],
+  "alt": "TARAFLARIN BEYANLARI · KENDİ CÜMLELERİMİZLE · SALDIRININ FAİLİ AÇIKLANMADI"
+ },
+ "senaryolar": {
+  "baslik": "Tatil ateşkesi Karadeniz'i kapsayacak mı?",
+  "dallar": [
+   {
+    "ad": "Kiev denizi açıkça kabul eder",
+    "p": 40,
+    "kosul": "ABD'li arabulucular deniz maddesini netleştirir; Kiev Kasım'daki kendi önerisine dayanır.",
+    "olursa": "Karadeniz ilk kez bir ateşkesin kapsamına girer; Boğazlar'dan geçen gemiler için birkaç günlük nefes.",
+    "emsal": "2022'deki Tahıl Girişimi bir yıl boyunca koridordaki gemileri büyük ölçüde korudu.",
+    "iz": "Kiev'in 24 Aralık öncesi resmî açıklamaları."
+   },
+   {
+    "ad": "Deniz belirsiz kalır",
+    "p": 45,
+    "kosul": "Kiev genel ateşkese uyar ama denizi ayrıca anmaz.",
+    "olursa": "Gemiler için güvence doğmaz; sigortacılar Tuna ağzına giden gemiler için ek primi korur.",
+    "emsal": "Mart 2025'te ABD aracılığıyla duyurulan Karadeniz düzenlemesi uygulamaya geçmedi.",
+    "iz": "Sulina ve Odesa hattındaki gemi trafiği."
+   },
+   {
+    "ad": "Rusya koşulu geri çeker",
+    "p": 15,
+    "kosul": "Kiev yanıt vermeden Moskova, Kırım köprüsüne yapılan saldırıyı gerekçe göstererek koşulu geri çeker.",
+    "olursa": "Deniz ateşkes dışında kalır; kara pencereleri de tartışmaya açılır.",
+    "emsal": "Emsal yok: Karadeniz'i kapsayan bir tatil ateşkesi bu savaşta ilk kez deneniyor.",
+    "iz": "Kremlin sözcüsünün 24 Aralık öncesi açıklamaları."
+   }
+  ]
+ },
+ "uzman": {
+  "baslik": "Bu gelişmeyi iki uzman nasıl okur?",
+  "mercekler": [
+   {
+    "kim": "Deniz ticareti uzmanı",
+    "bakar": "Saldırıların NATO üyesi bir ülkenin karasularında, Tuna ticaretinin giriş noktasında olmasına.",
+    "bekler": "Sigortacıların Tuna ağzına giden gemiler için ek primi yükselteceğini, bir kısım armatörün Romanya ve Ukrayna limanlarına seferi erteleyeceğini bekler; bu maliyet tahıl ve çelik navlunu üzerinden halka yansır.",
+    "izler": "Karadeniz'e giden gemilerin savaş riski sigorta primlerindeki değişim."
+   },
+   {
+    "kim": "Uluslararası ilişkiler uzmanı",
+    "bakar": "Tatil ateşkesinin denizi kapsayıp kapsamadığına ve Romanya'nın müttefiklerinden ne istediğine.",
+    "bekler": "Ateşkes pencerelerinin karada daha kolay, denizde daha zor tutacağını; failin açıklanmaması nedeniyle Romanya'nın tepkisinin diplomatik düzeyde kalacağını bekler.",
+    "izler": "24–26 Aralık'taki ilk 48 saatlik pencerede Karadeniz'den gelen raporlar."
+   }
+  ],
+  "ayrisma": "Biri maliyeti sayar, öbürü niyeti. Önümüzdeki iki haftayı, ateşkesin denizi gerçekten kapsayıp kapsamadığı belirleyecek."
+ },
+ "olasilik": {
+  "q": "Ukrayna hükümeti 24 Aralık 2026'ya kadar tatil ateşkesinin Karadeniz'i de kapsadığını resmen kabul eder mi?",
+  "motor": 45,
+  "ayar": -5,
+  "ayar_neden": "Kiev deniz ateşkesini Kasım'da kendisi önermişti; ancak iki gündür sessiz ve 18 Aralık'taki gemi saldırıları ortamı sertleştirdi.",
+  "p": 40,
+  "frekans": "Bu savaşta duyurulup uygulanan bir deniz ateşkesi örneği yok; Mart 2025'teki düzenleme kâğıtta kaldı."
+ },
+ "karne": {
+  "konu": "Bu soruyu bugün açtık; 24 Aralık'ta kapanacak. Soru kaydı: pk-2026-12-19-ukrayna-karadeniz-ateskes.",
+  "genel": "18 soru kapandı. Az örnek: 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "Rusya ile Ukrayna 30 Nisan 2027'ye kadar genel ateşkes ilan eder mi? Sayımız %14'te sabit.",
+  "eylem": "Tuna ağzına ya da Ukrayna limanlarına sevkiyatı olan ihracatçılar ve armatörler, sigortacıların ek prim duyurularını ve Romanya'nın seyir uyarılarını takip etmeli."
+ },
+ "question": "Sizce tatil ateşkesi Karadeniz'de de tutar mı?"
+}
