@@ -1,11 +1,13 @@
 {
- "guncelleme": "2026-12-19T00:08+00:00",
+ "guncelleme": "2026-12-19T00:15+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2249,
+ "kume_sayisi": 2245,
  "hatali_akislar": {
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 295,
+ "iki_kaynakli": 296,
  "kumeler": [
   {
    "baslik": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
@@ -433,6 +435,54 @@
      "baslik": "At least 15 migrants dead as dinghy hits rocks off Italian island",
      "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-18T16:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ukraine again strikes Kerch bridge linking Russia to Crimea, Moscow-appointed governor says",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Al Jazeera",
+    "CBS News",
+    "DW",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-18T10:34+00:00",
+   "son": "2026-12-18T14:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 9.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Ukraine launches fresh strike on Kerch bridge linking annexed Crimea to Russia",
+     "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+     "zaman": "2026-12-18T10:34+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "Ukraine reportedly strikes Kerch Bridge linking Crimea with Russia",
+     "link": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-18T10:39+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Ukraine strikes key bridge that connects Russia with Crimea",
+     "link": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+     "zaman": "2026-12-18T11:01+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+     "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+     "zaman": "2026-12-18T11:22+00:00"
+    },
+    {
+     "kaynak": "CBS News",
+     "baslik": "Ukraine again strikes Kerch bridge linking Russia to Crimea, Moscow-appointed governor says",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbHl3OW1PLUR1YnlaTXRNektEbDE5UzB2SGFPS1NrYkI1dVg5WmdTWFd5V0sxdlFLMFp0Q0FheFB4VlhLYjlJRGJvSktodzRNOXk4N3JreFBwYXhoMmNYUlFKVGVWVHNKU2stZWFRLWtqQlk5TjZraEhaMV9ZVlRNcDBGY0Q?oc=5",
+     "zaman": "2026-12-18T14:15+00:00"
     }
    ]
   },
@@ -1055,41 +1105,6 @@
    ]
   },
   {
-   "baslik": "Ukraine again strikes Kerch bridge linking Russia to Crimea, Moscow-appointed governor says",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "Al Jazeera",
-    "CBS News"
-   ],
-   "ilk": "2026-12-18T09:31+00:00",
-   "son": "2026-12-18T14:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Ukraine strikes the Kerch Bridge in Crimea again, a Russia-appointed official says",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGZaZXM2YmlwaVQzMFdqQktneHZzM1JXVEtzMTVHd1dQNm04cHFVcExDc3NHMVlieXJXeTZibTl4RWxFWDQ0TXFMZGRYVjlINlM0d0N0UVFmaEhNZmlWYWRxaG5uZExLRjE3Nlp1SXVITVZCQW5fRHAtd20xT21ldnNDTGduT1dDb2pFWG9nWkVIaW5BV1I3VkMwVVJZeXc?oc=5",
-     "zaman": "2026-12-18T09:31+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Ukraine strikes key bridge that connects Russia with Crimea",
-     "link": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
-     "zaman": "2026-12-18T11:01+00:00"
-    },
-    {
-     "kaynak": "CBS News",
-     "baslik": "Ukraine again strikes Kerch bridge linking Russia to Crimea, Moscow-appointed governor says",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbHl3OW1PLUR1YnlaTXRNektEbDE5UzB2SGFPS1NrYkI1dVg5WmdTWFd5V0sxdlFLMFp0Q0FheFB4VlhLYjlJRGJvSktodzRNOXk4N3JreFBwYXhoMmNYUlFKVGVWVHNKU2stZWFRLWtqQlk5TjZraEhaMV9ZVlRNcDBGY0Q?oc=5",
-     "zaman": "2026-12-18T14:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Germany’s MTU considers counter-offer for UK aerospace group Melrose",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1341,6 +1356,34 @@
      "baslik": "Death toll in Serbia's explosives factory blast rises to 16",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOC13a0NpNjAxcmtyZjFMeXNSNUpnakxCRHVCSHpjS21iaVZUbnpvUS1pQW04SWVDdjBTaUxycDl0ZTd4RG8zTHRGbmZ2SkZ6emtGWjZFMkNvaFpzb3lidl9BbWFiLTJHWG9YOFhqcXZ6eC1DVVh6dEU1QW9XVS1uc2FMcWw4bVFvSUNnMTlXS1M2SUhvRmN6Qk13?oc=5",
      "zaman": "2026-12-18T18:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Canada, US ‘Almost There’ on Tariff Deal, Carney Tells CBC",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-18T23:31+00:00",
+   "son": "2026-12-19T00:15+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Canada, US ‘Almost There’ on Tariff Deal, Carney Tells CBC",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOXgwZmlaSmhnSktGczk4dl85VTFoOVpaNEFkdU5EV0hDZU04VkdjV3UyeTlNM0MzNVRzMDR3RlJmSDFSMUdNdUNKemZuQjg2ekRPWjFDa2prcFF2ZDY0b3JxWDdKNGtDSEYxUDQwdElPRXBSX1NLYWVOUFI4dXpNaGJzcHg4RFY1dFFrbkxMMUdSaEVqRDNtU2hFeUJEaEstQXVRSDRadEY?oc=5",
+     "zaman": "2026-12-18T23:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Canada, US ‘Almost There’ on Tariff Deal, Carney Tells CBC",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOXgwZmlaSmhnSktGczk4dl85VTFoOVpaNEFkdU5EV0hDZU04VkdjV3UyeTlNM0MzNVRzMDR3RlJmSDFSMUdNdUNKemZuQjg2ekRPWjFDa2prcFF2ZDY0b3JxWDdKNGtDSEYxUDQwdElPRXBSX1NLYWVOUFI4dXpNaGJzcHg4RFY1dFFrbkxMMUdSaEVqRDNtU2hFeUJEaEstQXVRSDRadEY?oc=5",
+     "zaman": "2026-12-19T00:15+00:00"
     }
    ]
   },
@@ -3818,40 +3861,6 @@
    ]
   },
   {
-   "baslik": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "DW",
-    "Guardian World"
-   ],
-   "ilk": "2026-12-18T10:34+00:00",
-   "son": "2026-12-18T11:22+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Ukraine launches fresh strike on Kerch bridge linking annexed Crimea to Russia",
-     "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
-     "zaman": "2026-12-18T10:34+00:00"
-    },
-    {
-     "kaynak": "DW",
-     "baslik": "Ukraine reportedly strikes Kerch Bridge linking Crimea with Russia",
-     "link": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-18T10:39+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-     "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
-     "zaman": "2026-12-18T11:22+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3905,6 +3914,64 @@
      "baslik": "We have never seen this many cyber-attacks. This is why they're happening",
      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-18T09:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump Threatens to Withdraw Troops From Korea Over Trade Deficit",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-18T23:15+00:00",
+   "son": "2026-12-19T00:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Trump Threatens to Withdraw Troops From Korea Over Trade Deficit",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVVI0blNCLWxkcFRQOFZtNjRpdmx5emFMci0xYnpaSEhmQ3hUN3E5dU5DWGF3bWFfQzNkZjNvNi1meTNnVzB6aVpzcmMxOU1HalBkTTNKa3NhdE1RMW5nOExxTXVHRVkyRHlnV2pMTG9VUFdockQ1ZGkxcjJneUFsZTVNa0YyUXZJaEpRUUZhbTVUU2M1aFJmZXBRalViSGF2M3Y2Rk5KNDdFeXlmdG9Udkpac1gxUQ?oc=5",
+     "zaman": "2026-12-18T23:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Trump Threatens to Withdraw Troops From Korea Over Trade Deficit",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVVI0blNCLWxkcFRQOFZtNjRpdmx5emFMci0xYnpaSEhmQ3hUN3E5dU5DWGF3bWFfQzNkZjNvNi1meTNnVzB6aVpzcmMxOU1HalBkTTNKa3NhdE1RMW5nOExxTXVHRVkyRHlnV2pMTG9VUFdockQ1ZGkxcjJneUFsZTVNa0YyUXZJaEpRUUZhbTVUU2M1aFJmZXBRalViSGF2M3Y2Rk5KNDdFeXlmdG9Udkpac1gxUQ?oc=5",
+     "zaman": "2026-12-19T00:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Luigi Mangione Gets 35 Years, Maduro Betting Case Conviction, More",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-18T23:31+00:00",
+   "son": "2026-12-19T00:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Mangione Gets 35 Years, Maduro Betting Case Conviction, More",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMk1HRjRaM0JXY1lSdVpmOXNISllpVjBxYzNpVTBiZG01THRNaW9UMnN0NkE3bXJHNS1lU2tGZDFfYTFnTjRJVVFjSS1waFcxd0l5el91eFNXOUxkWEtTVDRLcEVMdFp1N1pnZDJGR0hxam5uRnN1bEtwM3czT18zU01EaTUxZEN3WXR0NW8xcUhkb25HLVdobndNU2d4ek16WmFpRVVtaWxaQQ?oc=5",
+     "zaman": "2026-12-18T23:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Mangione Gets 35 Years, Maduro Betting Case Conviction, More",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMk1HRjRaM0JXY1lSdVpmOXNISllpVjBxYzNpVTBiZG01THRNaW9UMnN0NkE3bXJHNS1lU2tGZDFfYTFnTjRJVVFjSS1waFcxd0l5el91eFNXOUxkWEtTVDRLcEVMdFp1N1pnZDJGR0hxam5uRnN1bEtwM3czT18zU01EaTUxZEN3WXR0NW8xcUhkb25HLVdobndNU2d4ek16WmFpRVVtaWxaQQ?oc=5",
+     "zaman": "2026-12-18T23:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Luigi Mangione Gets 35 Years, Maduro Betting Case Conviction, More",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX3R5b2EyUEgxQUp6ZHozWGdnT2RHTWVlMUM1UF9mLXFPVUdvVndNS2U0WENvZTBYTzdfcFNaN05Ua0RSd2owWUY1RVZfTnBuUjJwZmNsY2k0MWNzaFZxRnk1cGZ1dDNPeUxCeGNKVnNFZTRMaEhfSzkxbHFpbm9BR3ZfQmJQTHFzSTY5THdfMkVsakM0dkRVR2lTUUNsVks5MS1CODBSVFNBZEdGRGFwRjZ3?oc=5",
+     "zaman": "2026-12-19T00:15+00:00"
     }
    ]
   },
@@ -4362,32 +4429,6 @@
      "kaynak": "Bloomberg",
      "baslik": "Watch Closing Out 2026, Riding Out Volatility, ‘Cash-Maxxxing’",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT1BVUEpySmZBYWFPRWRUVExCZDR3Y01udW1DSXYtdllxU1VDYkgyR2ZubUtIbHVxOFlCRmlVTElKTWJwRGM5UGNwNzF4ZUJGd1UtaXE4NThMUV9GNl9SNE5QUHd4WVJfYjFRNFZob2hLRjJIMmZaR2tBZWkwaGhTd0JCNS1DOUpW?oc=5",
-     "zaman": "2026-12-18T23:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Mangione Gets 35 Years, Maduro Betting Case Conviction, More",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-18T23:31+00:00",
-   "son": "2026-12-18T23:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Mangione Gets 35 Years, Maduro Betting Case Conviction, More",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMk1HRjRaM0JXY1lSdVpmOXNISllpVjBxYzNpVTBiZG01THRNaW9UMnN0NkE3bXJHNS1lU2tGZDFfYTFnTjRJVVFjSS1waFcxd0l5el91eFNXOUxkWEtTVDRLcEVMdFp1N1pnZDJGR0hxam5uRnN1bEtwM3czT18zU01EaTUxZEN3WXR0NW8xcUhkb25HLVdobndNU2d4ek16WmFpRVVtaWxaQQ?oc=5",
-     "zaman": "2026-12-18T23:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Mangione Gets 35 Years, Maduro Betting Case Conviction, More",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMk1HRjRaM0JXY1lSdVpmOXNISllpVjBxYzNpVTBiZG01THRNaW9UMnN0NkE3bXJHNS1lU2tGZDFfYTFnTjRJVVFjSS1waFcxd0l5el91eFNXOUxkWEtTVDRLcEVMdFp1N1pnZDJGR0hxam5uRnN1bEtwM3czT18zU01EaTUxZEN3WXR0NW8xcUhkb25HLVdobndNU2d4ek16WmFpRVVtaWxaQQ?oc=5",
      "zaman": "2026-12-18T23:45+00:00"
     }
    ]
@@ -6188,32 +6229,6 @@
      "kaynak": "The Times of Israel",
      "baslik": "Board of Peace inks deal with Egypt to start training new Gaza police force",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTDdpSVNzN1NGWExNa05IRzFKcUpNTXVCcWo0T2xHN3VlOVV3NHlDekR1VWZYOFpNdnNBdk1RZU9GRzBpWjFJeXhuOGtCX0otOEh1dklyZE8wRTRHcVpOdXhmbXd5cU1scEMyOGFVSjZlbWwyM0QzbkVadHdJdW9Sc0s4eDFaLVIwc2xhbTJfaFFQN1hJY19mS24teDdWcTdKdzhKd0hEVUVVbnJQNWJ0anpPUkFVMHljdFdnTUgya9IBxAFBVV95cUxPUTdRYzZiN2FwTEhfVS02c2V4czRwd1R5bFoybURzaFVHTFRZYWRwaEZtTk5FT2tnQ2d5Mm1LVTQyYkhWT2tOQ2pLY0pxMmNCU2s0eF8yeXN0enM2aXZiTVhfNkVCeXRsdld0V1BGSmJrb2xJcHBOOUpaSWZlUUF4NnhBSlhWeTlRckdjVnpEWFVjcGpsZGhPdV9BcTZmWWdFVGtLMWRVZzg4d2lXWjFQSmtRRzJ2WFFtTzhXSU5EeE1DRVc4?oc=5",
-     "zaman": "2026-12-18T18:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "HSBC Holdings PLC",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-18T15:15+00:00",
-   "son": "2026-12-18T18:31+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Aradel Holdings PLC",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RU2tMY0luVVloQ0g5T21wYngwa0JBSGJpc1Z2cE93clg3UzhNb2pYbTJUaUpxRDZxMWdmUS15MUxubFRtVXZnUHlsNVBVNV94aV9n?oc=5",
-     "zaman": "2026-12-18T15:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "HSBC Holdings PLC",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FLWU0VHpoUU5QeUJMcXBPN2FzLVQ5UnZFMDV1QmtfZERreXgxY2JsR0M1ZkVCZDVPTFU1SG9FWmJUWV9waTIyWXNIUmRVWlE1?oc=5",
      "zaman": "2026-12-18T18:31+00:00"
     }
    ]
