@@ -22,3 +22,4 @@
 | Tarih | Reel | Format | Süre |
 |---|---|---|---|
 | 19.12 | Karadeniz'de ateşkes denize uzanacak mı? | olay v2 | 28,7 sn |
+- 19.12 21:00 ölçüm (~10 sa): ızgarada 127 görüntüleme; kapak soru + %40 olarak görünüyor (kanca kapağı çalışıyor). Görüntüleme henüz tabanın (145–155) altında; tek gün, karar için erken. İzleme eğrisi için Yusuf'tan istatistik ekranı gerekecek.

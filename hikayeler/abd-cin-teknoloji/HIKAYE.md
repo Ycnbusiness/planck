@@ -30,6 +30,7 @@ ABD, Kasım'da Çin'e uzaktan hesaplama erişimini kısıtlayan yeni bir çip ku
 | 2026-12-16 | Samsung, Apple–Micron | Samsung Teksas yatırımını 133 mlr $'a çıkardı (3 yeni fab); Apple, Micron ile 8,5 mlr $ ABD üretimi bellek anlaşması | ABD'de tedarik yerlileşmesi | sicilde ilgili açık soru yok | orta | CNBC, Reuters |
 | 2026-12-17 | ABD Kongresi | Çin bağlantılı araç yasağını (2042'ye kadar) iki kanattan geçirip Trump'a gönderdi | ayrışma | ABD–Çin teknoloji ayrışması (2031) %64 | güçlü | CBT News, SAFE, OODA |
 | 2026-12-18 | ABD Ticaret Bakanlığı (BIS) | 12 ülkeden 47 kuruluş Entity List'e; 43'ü YZ çipi aktarımı, yalnız 3'ü Hong Kong | ABD sıkılaştırma, aracılara | bedelli (lisans ret karinesi, şirketlere ticari kayıp) | orta | Federal Register 2026-26009; Reuters; WSJ |
+| 2026-12-18 | ABD Ticaret Bakanlığı | 12 ülkeden 47 kuruluş çip aktarımı gerekçesiyle kara listede (Megaspeed Endonezya, Ubitus); yalnız 3'ü Hong Kong adresli | sıkılaşma, aracılara yönelik | entity-10 %35 sabit | orta | CNBC, Digitimes, Federal Register |
 
 ## Denge
 Kısıtlama yönü güçleniyor (bedelli kural + kaçakçılık bulgusu), ama Başkan'ın ticaret ateşkesine verdiği önem genel yasağı frenliyor: H200 askıya alma %29.

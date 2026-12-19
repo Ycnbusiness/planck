@@ -21,6 +21,7 @@ Kuzey Kore lideri Kim Jong Un 30 Kasım'da Çin'e devlet ziyaretine çıktı; 19
 | 2026-12-01 | Xi Jinping, Kim Jong Un | Pekin'de ilk gün zirvesi; ilişkileri derinleştirme vurgusu, nükleer silahsızlanma ve ABD diyaloğu anılmadı | senaryo 1 (ekonomik yakınlaşma) ↑ | bedelli (devlet ziyareti) | zayıf | SBS, Yonhap/CBS |
 | 2026-12-02 | Çin / Kuzey Kore | Xi ve Kim egemenlik ve güvenliği birlikte savunmada anlaştı (devlet medyası); Kim Tianjin'i gezip dönüyor | ABD diyaloğu ↓ (zayıf) | bedelsiz (söz) | zayıf | AA, Tribune (Reuters), SBS |
 | 2026-12-18 | ABD | Mar-a-Lago zirvesinde ticaret açığı kapanmazsa Kore'den asker çekme tehdidi; Kim ile görüşme gelecek yıl | − (ittifak) / + (görüşme) | düşük (sözlü) | orta | AP, Reuters, Bloomberg, SBS |
+| 2026-12-18 | ABD Başkanı | Mar-a-Lago'da Lee ile görüşmede ticaret anlaşması olmazsa ~28.500 askerin ayrılacağını söyledi; Kim ile 2027'de görüşme | baskı | abd-kore-asker %18, Kim görüşmesi 18→20 | orta | AP, Reuters, Al Jazeera |
 
 ## Denge
 Bedelli sinyaller Pekin–Pyongyang yakınlaşmasını gösteriyor (en üst protokol, önceden duyuru, Haziran'daki karşılıklı ziyaret). ABD tarafındaki sinyaller sözlü (görüşme isteği); Kuzey Kore tarafı görüşmeyi zorunluluk saymıyor. Fırlatma sıklığı 2026 boyunca yüksek; diplomatik takvimin frenleyici etkisi geçmiş örneklerde zayıf kaldı. Füze sorusu %55, Trump–Kim görüşmesi %18.
