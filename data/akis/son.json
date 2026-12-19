@@ -1,21 +1,81 @@
 {
- "guncelleme": "2026-12-19T03:46+00:00",
+ "guncelleme": "2026-12-19T04:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2178,
+ "kume_sayisi": 2161,
  "hatali_akislar": {
-  "Anadolu (EN)": "The read operation timed out",
-  "Times of Israel": "HTTP Error 503: Service Unavailable",
-  "Middle East Eye": "HTTP Error 503: Service Unavailable",
-  "Google News: Reuters": "HTTP Error 503: Service Unavailable",
-  "Google News: AP": "HTTP Error 503: Service Unavailable",
-  "Google News: Bloomberg": "HTTP Error 503: Service Unavailable",
-  "Google News TR": "HTTP Error 503: Service Unavailable",
-  "Google News World": "HTTP Error 503: Service Unavailable",
-  "Google News Business": "HTTP Error 503: Service Unavailable",
+  "Google News TR": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
  "iki_kaynakli": 302,
  "kumeler": [
+  {
+   "baslik": "Watch Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
+   "kaynak_sayisi": 7,
+   "kaynaklar": [
+    "AP News",
+    "Anadolu (EN)",
+    "BBC World",
+    "Bloomberg",
+    "Bloomberg.com",
+    "Guardian World",
+    "© Steven Hirsch, Pool New York Post"
+   ],
+   "ilk": "2026-12-18T21:34+00:00",
+   "son": "2026-12-19T01:01+00:00",
+   "hikaye": [],
+   "puan": 15,
+   "linkler": [
+    {
+     "kaynak": "© Steven Hirsch, Pool New York Post",
+     "baslik": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
+     "link": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
+     "zaman": "2026-12-18T21:45+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
+     "zaman": "2026-12-18T21:45+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Luigi Mangione sentenced to 35 years in prison in killing of healthcare CEO – as it happened",
+     "link": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+     "zaman": "2026-12-18T22:00+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Luigi Mangione sentenced to over 35 years in prison for killing US executive",
+     "link": "https://www.aa.com.tr/en/americas/luigi-mangione-sentenced-to-over-35-years-in-prison-for-killing-us-executive/4164306",
+     "zaman": "2026-12-18T22:16+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+     "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-18T23:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcmlLUzM2ZGdQOVJFUU1tOTRyUDJvR0lwbDRHMHNkNVZzRHVucmxGd0ZaRzZjQnhTeE5NdWpTTXhwZVZOZDVoaWR1ZTV1NFNFN0NINlRLcWdOU3lDN2NoVmVSWHRUMkpUWl9ZakwxOHJtSlI3cG1jQjFvcnhYaWh3azVTYVR4NjZqajJzc050dWlqYmNIbk9fdnluX3A3SHlfNHc3T044V1VvNGc5Vm1PX19xWQ?oc=5",
+     "zaman": "2026-12-18T23:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaVM0LUR5QlA5aktPOFI5NTMzY3dybDhzWTdvZlB0OUxzeHBrazI3RXRrUC1MNWFMU3RLVjVSMkpuSXgtR2VPdDZfNmpRZkQ1RnhncXZrUmF6ZlM1a0Vramw5Q1hZRUpZbUV4LV9qOTFsZFJOSnhLSnJOVi00a1N4My1ZSHJmR3dJcDNOa250MnQ1LWk4SU1Hb0Y5V29LNWNSMXRHNUNvYw?oc=5",
+     "zaman": "2026-12-18T23:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Watch Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaVM0LUR5QlA5aktPOFI5NTMzY3dybDhzWTdvZlB0OUxzeHBrazI3RXRrUC1MNWFMU3RLVjVSMkpuSXgtR2VPdDZfNmpRZkQ1RnhncXZrUmF6ZlM1a0Vramw5Q1hZRUpZbUV4LV9qOTFsZFJOSnhLSnJOVi00a1N4My1ZSHJmR3dJcDNOa250MnQ1LWk4SU1Hb0Y5V29LNWNSMXRHNUNvYw?oc=5",
+     "zaman": "2026-12-19T01:01+00:00"
+    }
+   ]
+  },
   {
    "baslik": "Trump says he will meet North Korea’s Kim ‘sometime next year’",
    "kaynak_sayisi": 6,
@@ -139,26 +199,56 @@
    ]
   },
   {
-   "baslik": "Watch Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
+   "baslik": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
    "kaynak_sayisi": 6,
    "kaynaklar": [
     "Al Jazeera",
-    "Anadolu (EN)",
-    "BBC World",
     "Bloomberg",
     "Bloomberg.com",
+    "DW",
+    "Guardian World",
     "Reuters"
    ],
-   "ilk": "2026-12-18T22:01+00:00",
-   "son": "2026-12-19T01:01+00:00",
+   "ilk": "2026-12-18T11:45+00:00",
+   "son": "2026-12-18T23:45+00:00",
    "hikaye": [],
    "puan": 13,
    "linkler": [
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Luigi Mangione sentenced to over 35 years in prison for killing US executive",
-     "link": "https://www.aa.com.tr/en/americas/luigi-mangione-sentenced-to-over-35-years-in-prison-for-killing-us-executive/4164306",
-     "zaman": "2026-12-18T22:16+00:00"
+     "kaynak": "DW",
+     "baslik": "Luigi Mangione gets 35 years in prison over healthcare CEO killing",
+     "link": "https://www.dw.com/en/luigi-mangione-gets-35-years-in-prison-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-18T21:30+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "Luigi Mangione sentenced to 35 years over healthcare CEO killing",
+     "link": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-18T21:30+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Mangione Gets 35 Years in US Prison for Killing Healthcare CEO",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcmlLUzM2ZGdQOVJFUU1tOTRyUDJvR0lwbDRHMHNkNVZzRHVucmxGd0ZaRzZjQnhTeE5NdWpTTXhwZVZOZDVoaWR1ZTV1NFNFN0NINlRLcWdOU3lDN2NoVmVSWHRUMkpUWl9ZakwxOHJtSlI3cG1jQjFvcnhYaWh3azVTYVR4NjZqajJzc050dWlqYmNIbk9fdnluX3A3SHlfNHc3T044V1VvNGc5Vm1PX19xWQ?oc=5",
+     "zaman": "2026-12-18T21:31+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
+     "link": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+     "zaman": "2026-12-18T21:33+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Luigi Mangione sentenced to over 35 years after health exec killing",
+     "link": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+     "zaman": "2026-12-18T22:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWtlN1NXWjhtUVFUOUpmamFHSXV5LUpYZVB3RVQ3OFlaZl9JQW9FSnBoVTIwcC1MUVRLbGF3b2d6UDlhakE2bFVuanc0UDJmdjNWSUFTbWZGOTUtaElEYmh3YkNYWjlEb1JNdzVZaVlfMXE2VlpqRnRRaTRQMGNYYTdUZlZCTGctMm9uX0tDLXNlZG5OcjJZaFNaVjdvY1RJWkFlWWVWRFJyMGo4Q0ZN?oc=5",
+     "zaman": "2026-12-18T22:01+00:00"
     },
     {
      "kaynak": "Al Jazeera",
@@ -167,40 +257,10 @@
      "zaman": "2026-12-18T22:31+00:00"
     },
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Luigi Mangione Sentenced to 35 Years in Prison",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS2hhSFpiN2RKcEhUbUdyLVZwNjVWYm45cTA0ZV9ETWpiaFpRaS05R0J3SmdKZjUxZkxvRlVJc1N0Q0pLNXZtSXEwM1QtYlVfTTZKZldvYXBVMWI3djZFdnc0czhlNjJmWFpieVF1Rjh2TjdBMm9FNzIzTVYzTG5WM3M3N3UzNjFQLUFaX1JmanBxNHNUU21QVndB?oc=5",
-     "zaman": "2026-12-18T22:31+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-     "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-18T23:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcmlLUzM2ZGdQOVJFUU1tOTRyUDJvR0lwbDRHMHNkNVZzRHVucmxGd0ZaRzZjQnhTeE5NdWpTTXhwZVZOZDVoaWR1ZTV1NFNFN0NINlRLcWdOU3lDN2NoVmVSWHRUMkpUWl9ZakwxOHJtSlI3cG1jQjFvcnhYaWh3azVTYVR4NjZqajJzc050dWlqYmNIbk9fdnluX3A3SHlfNHc3T044V1VvNGc5Vm1PX19xWQ?oc=5",
-     "zaman": "2026-12-18T23:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaVM0LUR5QlA5aktPOFI5NTMzY3dybDhzWTdvZlB0OUxzeHBrazI3RXRrUC1MNWFMU3RLVjVSMkpuSXgtR2VPdDZfNmpRZkQ1RnhncXZrUmF6ZlM1a0Vramw5Q1hZRUpZbUV4LV9qOTFsZFJOSnhLSnJOVi00a1N4My1ZSHJmR3dJcDNOa250MnQ1LWk4SU1Hb0Y5V29LNWNSMXRHNUNvYw?oc=5",
-     "zaman": "2026-12-18T23:45+00:00"
-    },
-    {
      "kaynak": "Bloomberg",
      "baslik": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcmlLUzM2ZGdQOVJFUU1tOTRyUDJvR0lwbDRHMHNkNVZzRHVucmxGd0ZaRzZjQnhTeE5NdWpTTXhwZVZOZDVoaWR1ZTV1NFNFN0NINlRLcWdOU3lDN2NoVmVSWHRUMkpUWl9ZakwxOHJtSlI3cG1jQjFvcnhYaWh3azVTYVR4NjZqajJzc050dWlqYmNIbk9fdnluX3A3SHlfNHc3T044V1VvNGc5Vm1PX19xWQ?oc=5",
      "zaman": "2026-12-18T23:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Watch Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaVM0LUR5QlA5aktPOFI5NTMzY3dybDhzWTdvZlB0OUxzeHBrazI3RXRrUC1MNWFMU3RLVjVSMkpuSXgtR2VPdDZfNmpRZkQ1RnhncXZrUmF6ZlM1a0Vramw5Q1hZRUpZbUV4LV9qOTFsZFJOSnhLSnJOVi00a1N4My1ZSHJmR3dJcDNOa250MnQ1LWk4SU1Hb0Y5V29LNWNSMXRHNUNvYw?oc=5",
-     "zaman": "2026-12-19T01:01+00:00"
     }
    ]
   },
@@ -248,71 +308,6 @@
      "baslik": "Amazon signs deal with rival Zipline to boost drone deliveries",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZGNMbm5sb0JySEcxNEtKamtyY2c2Xy01b1c3akIzMF9EZ1RJZmdFRDNXM25wUjhHdHFSRjREWVp6Ni16RHp3U1lNYlY1RGptUlhZcDBGbXZvWTlRRzB5cG1ueW8xT0g3V2FySWM5WndqUXBKaTN0TUgzWUhQVHlWcU9IZFhGVEtpUGkySlVLbHFidDk3QXFwSUY5OWM1WkVR0gGmAUFVX3lxTE05SWN6NEt3cFJkenVPRGxCXzlTVk0tVno1XzVGZ2ItUkozZElTUEhGeURJZXYyMGZLMzNqZGdjeC1EeFNvQURuQmZwSl91MnVLVk1tQzkxWC13NjBSZ1RpZFVWeDlLTzg5ckd0Uk9Qdl94dDQ2dkc3YmhWNGxyb3lzYk5ORUVzUm81WDhnS3d1bGhyNGtfYXVTZnZDUE52RHRHTGhkR1E?oc=5",
      "zaman": "2026-12-18T23:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Luigi Mangione sentenced to 35 years in prison in killing of healthcare CEO – as it happened",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "AP News",
-    "Bloomberg.com",
-    "DW",
-    "Guardian World",
-    "© Steven Hirsch, Pool New York Post"
-   ],
-   "ilk": "2026-12-18T21:30+00:00",
-   "son": "2026-12-18T22:00+00:00",
-   "hikaye": [],
-   "puan": 11,
-   "linkler": [
-    {
-     "kaynak": "DW",
-     "baslik": "Luigi Mangione sentenced to 35 years over healthcare CEO killing",
-     "link": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-18T21:30+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Mangione Gets 35 Years in US Prison for Killing Healthcare CEO",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcmlLUzM2ZGdQOVJFUU1tOTRyUDJvR0lwbDRHMHNkNVZzRHVucmxGd0ZaRzZjQnhTeE5NdWpTTXhwZVZOZDVoaWR1ZTV1NFNFN0NINlRLcWdOU3lDN2NoVmVSWHRUMkpUWl9ZakwxOHJtSlI3cG1jQjFvcnhYaWh3azVTYVR4NjZqajJzc050dWlqYmNIbk9fdnluX3A3SHlfNHc3T044V1VvNGc5Vm1PX19xWQ?oc=5",
-     "zaman": "2026-12-18T21:31+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
-     "link": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
-     "zaman": "2026-12-18T21:33+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Luigi Mangione sentenced to more than 35 years in prison – live updates",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
-     "zaman": "2026-12-18T21:34+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Luigi Mangione sentenced to 35 years in prison in killing of healthcare CEO – live updates",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
-     "zaman": "2026-12-18T21:44+00:00"
-    },
-    {
-     "kaynak": "© Steven Hirsch, Pool New York Post",
-     "baslik": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
-     "link": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
-     "zaman": "2026-12-18T21:45+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
-     "zaman": "2026-12-18T21:45+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Luigi Mangione sentenced to 35 years in prison in killing of healthcare CEO – as it happened",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
-     "zaman": "2026-12-18T22:00+00:00"
     }
    ]
   },
@@ -397,6 +392,65 @@
      "baslik": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb2k3OWFnMERZZE1lcVhBczEwbzRhRm1XRWlkbHVWbUJuYmNFM1ExUXU4XzNpWnlWLURuT3NBSGNOSF9RaFg2SnIyNXN6bUJjVzRGTTV2OFpiQ2JTY2VaZnM2Q1JpelJ1WXE2czJZNHUxMTB5QjF5TlVTNkFPVWVEQmtDVXlIQWs?oc=5",
      "zaman": "2026-12-18T23:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Shipwreck off Italian island of Lampedusa kills at least 16 migrants, including 8 children",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "ABC News - Breaking News, Latest News and Videos",
+    "AP News",
+    "Al Jazeera",
+    "BBC World",
+    "Euronews"
+   ],
+   "ilk": "2026-12-18T12:31+00:00",
+   "son": "2026-12-18T17:15+00:00",
+   "hikaye": [],
+   "puan": 10,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+     "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-18T12:31+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "15 migrants dead after vessel hits rocks off Italy's Lampedusa Island",
+     "link": "https://www.euronews.com/2026/12/18/14-migrants-dead-after-vessel-hits-rocks-off-italys-lampedusa-island",
+     "zaman": "2026-12-18T14:01+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Shipwreck off Italian island of Lampedusa kills at least 15 migrants, including 7 children",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdDRCNFR5eHloSC1haTJXMjlKUk44M1lLenpialBsb0ZsYzdGWHVjT2VCRnJlVVNVdVdGT2JzUElXalMzbklmbUs2YUZrVTl0R3VscTJhMzFfSmR2QzVfSjgybVFWSzA1RzE1d01ncXJPZjdSRXBuZjRhaHZVXzJwZ2JYazJoN0ZhSHNXUGlkNTc5R1lzVzlnMm9GTjBvT0pZTFloa1hfNFUzWGRMeGc?oc=5",
+     "zaman": "2026-12-18T15:01+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Shipwreck off Italy’s Lampedusa kills at least 15 migrants",
+     "link": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
+     "zaman": "2026-12-18T15:15+00:00"
+    },
+    {
+     "kaynak": "ABC News - Breaking News, Latest News and Videos",
+     "baslik": "At least 14 migrants dead after dinghy strikes rocks off Italian island of Lampedusa",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZWpIa2NDbG4tMWVZdlNWbERhd25SVjRXR3YzbEpfR1ZnV2gzOG44cHJFaTVHTVFEZ0lRZFFzMnVHS09uNENQSDRJWnZuTWpqNjlocEhRRlhONUJCVXVCNHAyc2IzQVllRldMYml0TFQyS3RPS3BqLUVMRkFLRHEwbUtYMmg0WWV1QnlZazFuTVQwUTQ3MkEzNmJXVU9LcUdpZmo40gGoAUFVX3lxTFB4b0tJb09uZmF6Y2RBdy02emVNOFY1ME5mLVN0djRfdi14MXpCZE9iMklrTEZqWG1iYjB0ZlI4M0kyeUtPNEotUDJjYW55V01KdDZrREsyVjNuTHpOaEZKYU5lR1hNRmc1RTI0NXZMZEZhdFZkUmo2NkxQMFBwVGRVZEhnTUgzU3JLRDJ3UEk0SUVFRm9Mdy1EMnNxYkJNQjE5NFRldmw4Mw?oc=5",
+     "zaman": "2026-12-18T15:15+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+     "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-18T16:30+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Shipwreck off Italian island of Lampedusa kills at least 16 migrants, including 8 children",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdDRCNFR5eHloSC1haTJXMjlKUk44M1lLenpialBsb0ZsYzdGWHVjT2VCRnJlVVNVdVdGT2JzUElXalMzbklmbUs2YUZrVTl0R3VscTJhMzFfSmR2QzVfSjgybVFWSzA1RzE1d01ncXJPZjdSRXBuZjRhaHZVXzJwZ2JYazJoN0ZhSHNXUGlkNTc5R1lzVzlnMm9GTjBvT0pZTFloa1hfNFUzWGRMeGc?oc=5",
+     "zaman": "2026-12-18T17:15+00:00"
     }
    ]
   },
@@ -583,52 +637,6 @@
    ]
   },
   {
-   "baslik": "Luigi Mangione Faces US Sentencing for Insurance CEO Killing",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com",
-    "France 24",
-    "Reuters"
-   ],
-   "ilk": "2026-12-18T11:15+00:00",
-   "son": "2026-12-18T18:45+00:00",
-   "hikaye": [],
-   "puan": 8,
-   "linkler": [
-    {
-     "kaynak": "France 24",
-     "baslik": "Mangione faces sentencing over killing of US health care boss",
-     "link": "https://www.france24.com/en/video/20261218-mangione-faces-sentencing-over-killing-of-us-health-care-boss",
-     "zaman": "2026-12-18T11:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Mangione due for sentencing in health insurance CEO killing case",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWtlN1NXWjhtUVFUOUpmamFHSXV5LUpYZVB3RVQ3OFlaZl9JQW9FSnBoVTIwcC1MUVRLbGF3b2d6UDlhakE2bFVuanc0UDJmdjNWSUFTbWZGOTUtaElEYmh3YkNYWjlEb1JNdzVZaVlfMXE2VlpqRnRRaTRQMGNYYTdUZlZCTGctMm9uX0tDLXNlZG5OcjJZaFNaVjdvY1RJWkFlWWVWRFJyMGo4Q0ZN?oc=5",
-     "zaman": "2026-12-18T11:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Luigi Mangione Faces US Sentencing for Healthcare CEO Killing",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ3VCdElUbmhUbmM5bjBXREdPQXJmSmZfNlY5cXBUSkdpTFdMZU1JTVBjN1U2bzFjdGx1YVgwMGctaGZtVmxHLXVPdWVqVXQ0SzNpNldDa3hDUHVjMGRFUWtmMHNiU0czZEVLc2dEZWd4WnhzYWJtVzg3eTBPdTFQYW5XamRVcDhETEIxcUo3WDZSUFNES3ZaWm5ELU5tTDRyTjgyODQxREFlQXExckF5MXpR?oc=5",
-     "zaman": "2026-12-18T11:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Luigi Mangione Faces US Sentencing for Healthcare CEO Killing",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ3VCdElUbmhUbmM5bjBXREdPQXJmSmZfNlY5cXBUSkdpTFdMZU1JTVBjN1U2bzFjdGx1YVgwMGctaGZtVmxHLXVPdWVqVXQ0SzNpNldDa3hDUHVjMGRFUWtmMHNiU0czZEVLc2dEZWd4WnhzYWJtVzg3eTBPdTFQYW5XamRVcDhETEIxcUo3WDZSUFNES3ZaWm5ELU5tTDRyTjgyODQxREFlQXExckF5MXpR?oc=5",
-     "zaman": "2026-12-18T14:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Luigi Mangione Faces US Sentencing for Insurance CEO Killing",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ3VCdElUbmhUbmM5bjBXREdPQXJmSmZfNlY5cXBUSkdpTFdMZU1JTVBjN1U2bzFjdGx1YVgwMGctaGZtVmxHLXVPdWVqVXQ0SzNpNldDa3hDUHVjMGRFUWtmMHNiU0czZEVLc2dEZWd4WnhzYWJtVzg3eTBPdTFQYW5XamRVcDhETEIxcUo3WDZSUFNES3ZaWm5ELU5tTDRyTjgyODQxREFlQXExckF5MXpR?oc=5",
-     "zaman": "2026-12-18T18:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Trendyol Süper Lig de kulüp başkanı istifa etti",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -665,58 +673,6 @@
      "baslik": "Trendyol Süper Lig de kulüp başkanı istifa etti",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORmI1ejJaNEVvc1NQOXM0TWNrNVM1OEZfeDlDNlFyelRRZ1ZibVJfUXF0dFFmcExOQVZpOTk4T1JfZkZqUFZMOUZaeU9wejlXTXhmUk1naTIzbk1OYUNPNVZ3VVFTX2s2ajJRbHVKWU0tVXY2cHB2QVFhTVhDN0VSMDJPanjSAYwBQVVfeXFMTXdRNHNBUFVEQkI0RWhxSjhqclFPdHh2OXBSZkhzNUdCZzNQbFZfazRKeDV3TGM4LWpERXBlNGR4LS1kNFRHZ1hLUzVkOW9qb2VUUFlwWnNXUVVkZ29zM2lteUdoVFVJWFJ6bTUyV3paVmlBakdLMUVhaXVzeG9PYUZYanR4ckR4eXRaUlE?oc=5",
      "zaman": "2026-12-18T18:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Shipwreck off Italian island of Lampedusa kills at least 16 migrants, including 8 children",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "AP News",
-    "Al Jazeera",
-    "Reuters",
-    "© Tiziana Fabi, AFP"
-   ],
-   "ilk": "2026-12-18T11:15+00:00",
-   "son": "2026-12-18T17:15+00:00",
-   "hikaye": [],
-   "puan": 8,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Fourteen migrants, including children, drown off Italy's Lampedusa",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMXdQTjhZT3ZHelJLc1h0NVM5eFdMLUNOY19vZGxPbkREclhrU3RDYlZPenhYNDZYVGs4T1lISHNOQ0doZ1dnZ1hNd2VlUjBKMGdPMW5CQ0F3bDFJUVNZR3F6eXNFaTdCeWxGZHNBMURCN3cwaXhUdUFIUExqYWVXQkFGYl8yNjM3U2dWZFctRWlLYWpIcm9CMmdBbFc1NE1YVFNpV3BCcThXX1kwR1Z5VVdHWQ?oc=5",
-     "zaman": "2026-12-18T11:15+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Shipwreck off Italian island of Lampedusa kills at least 15 migrants, including 7 children",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdDRCNFR5eHloSC1haTJXMjlKUk44M1lLenpialBsb0ZsYzdGWHVjT2VCRnJlVVNVdVdGT2JzUElXalMzbklmbUs2YUZrVTl0R3VscTJhMzFfSmR2QzVfSjgybVFWSzA1RzE1d01ncXJPZjdSRXBuZjRhaHZVXzJwZ2JYazJoN0ZhSHNXUGlkNTc5R1lzVzlnMm9GTjBvT0pZTFloa1hfNFUzWGRMeGc?oc=5",
-     "zaman": "2026-12-18T15:01+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Shipwreck off Italy’s Lampedusa kills at least 15 migrants",
-     "link": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
-     "zaman": "2026-12-18T15:15+00:00"
-    },
-    {
-     "kaynak": "© Tiziana Fabi, AFP",
-     "baslik": "At least 15 women and children drown in migrant shipwreck off Lampedusa",
-     "link": "https://www.france24.com/en/italy/20261218-at-least-15-women-and-children-drown-in-migrant-shipwreck-off-lampedusa",
-     "zaman": "2026-12-18T15:15+00:00"
-    },
-    {
-     "kaynak": "© Tiziana Fabi, AFP",
-     "baslik": "At least 16 women and children drown in migrant shipwreck off Lampedusa",
-     "link": "https://www.france24.com/en/italy/20261218-at-least-15-women-and-children-drown-in-migrant-shipwreck-off-lampedusa",
-     "zaman": "2026-12-18T15:45+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Shipwreck off Italian island of Lampedusa kills at least 16 migrants, including 8 children",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdDRCNFR5eHloSC1haTJXMjlKUk44M1lLenpialBsb0ZsYzdGWHVjT2VCRnJlVVNVdVdGT2JzUElXalMzbklmbUs2YUZrVTl0R3VscTJhMzFfSmR2QzVfSjgybVFWSzA1RzE1d01ncXJPZjdSRXBuZjRhaHZVXzJwZ2JYazJoN0ZhSHNXUGlkNTc5R1lzVzlnMm9GTjBvT0pZTFloa1hfNFUzWGRMeGc?oc=5",
-     "zaman": "2026-12-18T17:15+00:00"
     }
    ]
   },
@@ -1020,26 +976,20 @@
    ]
   },
   {
-   "baslik": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "baslik": "Ukraine strikes Crimea's Kerch Bridge again but causes no critical damage, a Russian official says",
    "kaynak_sayisi": 3,
    "kaynaklar": [
+    "AP News",
     "BBC World",
-    "CBS News",
-    "Guardian World"
+    "CBS News"
    ],
-   "ilk": "2026-12-18T11:22+00:00",
-   "son": "2026-12-18T15:01+00:00",
+   "ilk": "2026-12-18T14:15+00:00",
+   "son": "2026-12-18T15:31+00:00",
    "hikaye": [
     "rusya-ukrayna"
    ],
    "puan": 7.5,
    "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-     "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
-     "zaman": "2026-12-18T11:22+00:00"
-    },
     {
      "kaynak": "CBS News",
      "baslik": "Ukraine again strikes Kerch bridge linking Russia to Crimea, Moscow-appointed governor says",
@@ -1051,6 +1001,12 @@
      "baslik": "Ukraine strikes Russian bridge to Crimea, Russia says",
      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-18T15:01+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Ukraine strikes Crimea's Kerch Bridge again but causes no critical damage, a Russian official says",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGZaZXM2YmlwaVQzMFdqQktneHZzM1JXVEtzMTVHd1dQNm04cHFVcExDc3NHMVlieXJXeTZibTl4RWxFWDQ0TXFMZGRYVjlINlM0d0N0UVFmaEhNZmlWYWRxaG5uZExLRjE3Nlp1SXVITVZCQW5fRHAtd20xT21ldnNDTGduT1dDb2pFWG9nWkVIaW5BV1I3VkMwVVJZeXc?oc=5",
+     "zaman": "2026-12-18T15:31+00:00"
     }
    ]
   },
@@ -1255,6 +1211,46 @@
      "baslik": "Germany’s MTU considers counter-offer for UK aerospace group Melrose",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVDl2MmZBWm81WW9YUUYxN1pSY3VzSHczSFhmeS0zT3libkZSMWV6Z0FjYmwySlZsUm1LdmdpdEFaUnFRTHZSMndRTTJGai1GR1pkQWx0Nzk1M1hMdEF4QTNKc2FCb25uMWVGMzlpYVJPZk1NVXMwZkR1eWx4SmR6NGVWeXg?oc=5",
      "zaman": "2026-12-18T22:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "The Motley Fool",
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-18T14:01+00:00",
+   "son": "2026-12-19T04:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "The Motley Fool",
+     "baslik": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRURfeW45Z2ZZSXF6RWFYSkRUSEFEYV8zdFFzU1JST2J4YkJZU1lWOFhJU1RDcC1jR0xZU1N1NHI5czR2T19OWE5JOEYyQWg0dEFjR3k5Z0R3ZHRlMFpjSWU2eUNrR2hiY2o0Z1FCV0ZJRGNkZ1BkR0Z2SXhDVWhodEhPNEtoelI0VWNaa3FhYU9KR0pBUlVxbE1Qc2hIYm9LbElFRDQ5QTl5MkZtOEE?oc=5",
+     "zaman": "2026-12-18T14:01+00:00"
+    },
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN0Uyd0xHZGxVZWxpOF9TUzBCYktHTHlnZy1vYndPX19zZUJWdXlQZ080ZTJ1WXBnUXV6XzIzcGJfaG01MFhWYzJ4dlp0ZkJwNWZrYnhDVnhJanM1dWdyMkVsa1FJOXJBQ0RlTDR3YUEzNFZFOVh4U2J6V2FhZTZUSFpuNkxFZXhtVWJPU00xdDlVNU9WMFZLVVJ6c1BFME1t?oc=5",
+     "zaman": "2026-12-18T14:45+00:00"
+    },
+    {
+     "kaynak": "The Motley Fool",
+     "baslik": "Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0JqN2steU1ITkVzci1EXzVGT0dFdjQ3bVlXN2g2WGlSZm85Qm5YMXEzTmtSdGIwUXJUQ1IwWjlzb0RpYVRnSmlYQjV1OGVHdW9fb3VuS3hRYUpIS0E1U2xxV1lsbVRLcGZFN3I2ZmhQQTZFOF9hWDUtS2N4VDRJSkFlOHlYXzFLWXFrQWtBdkdsbmM1M05JOU5UU2wtS2xibmFuR0ZB?oc=5",
+     "zaman": "2026-12-18T22:16+00:00"
+    },
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR2VLVGR1a19xYms1Rk1qRGJ3bFJGTGk4YU1mdVpkNkNyWTNhRTU5T2JDTzA2NlhteWp1Zi11Wlk2YVhGMXRQWUVlblFXNVd5SVFFS2djaVNlVW5SOWg4Q0hreXZ1aHY0Wl9SQkZobktaeUlFMjFQTXhRQXNOU29OaUhLNzQtWU43c2hDNjh4N3BVTXJ5aUpOWUNn?oc=5",
+     "zaman": "2026-12-19T04:01+00:00"
     }
    ]
   },
@@ -2097,40 +2093,6 @@
    ]
   },
   {
-   "baslik": "Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "The Motley Fool",
-    "Yahoo Finance"
-   ],
-   "ilk": "2026-12-18T14:01+00:00",
-   "son": "2026-12-18T22:16+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "The Motley Fool",
-     "baslik": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRURfeW45Z2ZZSXF6RWFYSkRUSEFEYV8zdFFzU1JST2J4YkJZU1lWOFhJU1RDcC1jR0xZU1N1NHI5czR2T19OWE5JOEYyQWg0dEFjR3k5Z0R3ZHRlMFpjSWU2eUNrR2hiY2o0Z1FCV0ZJRGNkZ1BkR0Z2SXhDVWhodEhPNEtoelI0VWNaa3FhYU9KR0pBUlVxbE1Qc2hIYm9LbElFRDQ5QTl5MkZtOEE?oc=5",
-     "zaman": "2026-12-18T14:01+00:00"
-    },
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN0Uyd0xHZGxVZWxpOF9TUzBCYktHTHlnZy1vYndPX19zZUJWdXlQZ080ZTJ1WXBnUXV6XzIzcGJfaG01MFhWYzJ4dlp0ZkJwNWZrYnhDVnhJanM1dWdyMkVsa1FJOXJBQ0RlTDR3YUEzNFZFOVh4U2J6V2FhZTZUSFpuNkxFZXhtVWJPU00xdDlVNU9WMFZLVVJ6c1BFME1t?oc=5",
-     "zaman": "2026-12-18T14:45+00:00"
-    },
-    {
-     "kaynak": "The Motley Fool",
-     "baslik": "Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0JqN2steU1ITkVzci1EXzVGT0dFdjQ3bVlXN2g2WGlSZm85Qm5YMXEzTmtSdGIwUXJUQ1IwWjlzb0RpYVRnSmlYQjV1OGVHdW9fb3VuS3hRYUpIS0E1U2xxV1lsbVRLcGZFN3I2ZmhQQTZFOF9hWDUtS2N4VDRJSkFlOHlYXzFLWXFrQWtBdkdsbmM1M05JOU5UU2wtS2xibmFuR0ZB?oc=5",
-     "zaman": "2026-12-18T22:16+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Rate Hike Momentum Propels Central Banks Into 2027",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2382,45 +2344,6 @@
      "baslik": "US Senate passes $1.4T farm bill, sends measure to Trump’s desk",
      "link": "https://www.aa.com.tr/en/americas/us-senate-passes-14t-farm-bill-sends-measure-to-trump-s-desk/4164116",
      "zaman": "2026-12-18T17:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "ABC News - Breaking News, Latest News and Videos",
-    "BBC World",
-    "Euronews"
-   ],
-   "ilk": "2026-12-18T12:31+00:00",
-   "son": "2026-12-18T16:30+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-     "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-18T12:31+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "15 migrants dead after vessel hits rocks off Italy's Lampedusa Island",
-     "link": "https://www.euronews.com/2026/12/18/14-migrants-dead-after-vessel-hits-rocks-off-italys-lampedusa-island",
-     "zaman": "2026-12-18T14:01+00:00"
-    },
-    {
-     "kaynak": "ABC News - Breaking News, Latest News and Videos",
-     "baslik": "At least 14 migrants dead after dinghy strikes rocks off Italian island of Lampedusa",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZWpIa2NDbG4tMWVZdlNWbERhd25SVjRXR3YzbEpfR1ZnV2gzOG44cHJFaTVHTVFEZ0lRZFFzMnVHS09uNENQSDRJWnZuTWpqNjlocEhRRlhONUJCVXVCNHAyc2IzQVllRldMYml0TFQyS3RPS3BqLUVMRkFLRHEwbUtYMmg0WWV1QnlZazFuTVQwUTQ3MkEzNmJXVU9LcUdpZmo40gGoAUFVX3lxTFB4b0tJb09uZmF6Y2RBdy02emVNOFY1ME5mLVN0djRfdi14MXpCZE9iMklrTEZqWG1iYjB0ZlI4M0kyeUtPNEotUDJjYW55V01KdDZrREsyVjNuTHpOaEZKYU5lR1hNRmc1RTI0NXZMZEZhdFZkUmo2NkxQMFBwVGRVZEhnTUgzU3JLRDJ3UEk0SUVFRm9Mdy1EMnNxYkJNQjE5NFRldmw4Mw?oc=5",
-     "zaman": "2026-12-18T15:15+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-     "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-18T16:30+00:00"
     }
    ]
   },
@@ -3861,6 +3784,58 @@
    ]
   },
   {
+   "baslik": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Reuters",
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-18T13:15+00:00",
+   "son": "2026-12-19T04:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTZoQmU0dFVoRGNpbnRSMmV6aHZYRUpBWU1Yanc3eE1rUmVvRWN2VXFMNlhmdHp1U2FNSmE0VnRvZzNHdVNFcVZadU5RZ3BLR2lzamhoYTRfVWE1SUREOEstZ1h2RXBIdXBvbERvRXNLTGdsaDlveEpNYlpYUGQtWkpZUmlsOFhhcXlxT0dORThIbjFpT0tZNVhYMlVGWFNfbWh6am81WkczaXE2?oc=5",
+     "zaman": "2026-12-18T13:15+00:00"
+    },
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUDJQMFVlUTFtWG00TjRkMUpFV3dlY3h4TnBJLXVEbXBEaTh1d0JfOEhucXRVeXEyYk93bjV4ZHlpTlFWWHFHR1hFakRVNVlhNjViZWl2VVVTdC0xMUczVWVQNXZPUG5aZEsya0lFa3MwT0RWRlNHOFpCOE5zaFJ3M0lRMjU2b3MyVVFwM1JKM0owLVY3VE42MHFqdUNieUU?oc=5",
+     "zaman": "2026-12-19T04:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Pistons snap 3-game skid with 118-109 win over Cavaliers",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Reuters"
+   ],
+   "ilk": "2026-12-19T04:01+00:00",
+   "son": "2026-12-19T04:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Pistons snap skid, take control against Cavaliers",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWFdFWllnOV9xQUlvdVpFcUZnbDdjVTN1QkFXMTRFZDJYdXhsdVNHOTFnb1UtUnJnek04Mng4WkU1SFFlMk9CWXZFWHhuVm5BUnRrTl9RWGoxbkt5bE5fZkIzbjNLZU9fU2pRTkktM1ZNUWZFUUY3RF9JRUhmekYxRC1OZjdGejBHaUQ5Z09IUERDckpMTkdCWEZMRHUxbjRpQUpYckg0S2VRY3c?oc=5",
+     "zaman": "2026-12-19T04:01+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Pistons snap 3-game skid with 118-109 win over Cavaliers",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1NlanVJbW5nX0xGVTQtdGkxUmJpUnMyeXBucm81cGs1RUJnZ0pnYTlTeTdjbHdBX19NM0VaX3VkNHUzZ24zS1dWV2RmS3pSLVlzYjBmNzhYT3UzbHF3TWhXcjkzZ0xENTBRc0VqMkZUbkdGOUV6bDRGTlRzb0txQld2VDJ2TnlOc3dV?oc=5",
+     "zaman": "2026-12-19T04:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "UN to appoint caretaker leader after failing to pick new secretary-general",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4760,6 +4735,12 @@
    "linkler": [
     {
      "kaynak": "Bloomberg.com",
+     "baslik": "Luigi Mangione Sentenced to 35 Years in Prison",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS2hhSFpiN2RKcEhUbUdyLVZwNjVWYm45cTA0ZV9ETWpiaFpRaS05R0J3SmdKZjUxZkxvRlVJc1N0Q0pLNXZtSXEwM1QtYlVfTTZKZldvYXBVMWI3djZFdnc0czhlNjJmWFpieVF1Rjh2TjdBMm9FNzIzTVYzTG5WM3M3N3UzNjFQLUFaX1JmanBxNHNUU21QVndB?oc=5",
+     "zaman": "2026-12-18T22:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
      "baslik": "Instant Reaction: Luigi Mangione Gets 35 Years",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUkt1U1BCTllwVlpwWVRhbUUtNC0xaVFjRmhaREF6VHJfckU3RzB5MnpXUFdSQml0TGc0c0FxVnI5ZUI0M1FMaGV2ajlFTWdaczJOZ2tJWnFDU3VtMjdLZ2gyTjh4bmxwdzlqaUpQZWZucEFRV0FYQ3NpM21GQWdzRnd5YjNfQk1tTnVhZHpHYk15NmZVanhPRGx0bE9LR0tQS1FJ?oc=5",
      "zaman": "2026-12-18T22:31+00:00"
@@ -5291,6 +5272,231 @@
    ]
   },
   {
+   "baslik": "BetaPro S P 500 2x Daily Bull ETF Class A (SPXU.TO) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-18T17:31+00:00",
+   "son": "2026-12-19T04:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Direxion Daily Semiconductors Top 5 Bull 2X ETF (TSXU.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qTzRCMTdTWXJ5TmdTd0E1dmQxUjlkcWV0aU1YX1lBR09WTUl0aF8yUVFMTWszYnZFdkhsdzdWcl9JM0lGd3lIVk1uS0doWlZWSGlCS0l0d1g?oc=5",
+     "zaman": "2026-12-18T17:31+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "BetaPro S P 500 2x Daily Bull ETF Class A (SPXU.TO) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1va2VrdjBrRHFmOGxESDJTYUFpblhpZkd2RzZaeVBzOEx5ekdjNm83eGhkWWtHaE14NWQ2YUlES1F4Rm5CeTFBUTdJUHRGUE04VEVZam5CVUNvRzZWWmhoMXNxcEx4WEVzYlpPMw?oc=5",
+     "zaman": "2026-12-19T04:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "TKS Technologies PCL (TKS_n.BK) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-19T01:01+00:00",
+   "son": "2026-12-19T04:01+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Ingress Industrial Thailand PCL (INGRS_n.BK) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fNU5XOVNfdXB2Qk42bEtyVW1LVlJUSjNXM0l2di13MDVQcWE3YU5HSXhmcDAzZ192dHZHTHBUSXktSTJKNjQzajV6OWZqS0RhQ0g5ZU9NTXZneGJUbTMyMVJXZkhlZHdQYW1WclplaWw?oc=5",
+     "zaman": "2026-12-19T01:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "PNHHF.PK%5EG16 - | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTkh0WmhjTDZjWi1rMzFWY3FST1ZEbmVzWTVMa3VuRVFYNXN5WjYzaTBpdUl3ODd5N2ZlZ3ZhdGxtTmZ2NlpPWE1STmN4ZmlfY0lvYnQxU3U3TTc3R3ZpcjlJdGFYVGtBZHZjOTQ3V3BGU3FBNVdkeUdXSDZiSFZaT1E2aldudw?oc=5",
+     "zaman": "2026-12-19T01:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "TKS Technologies PCL (TKS_n.BK) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tUWpiZVI2c2taT0xJRmNRcktOSjhMVXc5UW95bEM1dmZlMXVTRHZTcnpFX3hyVzduUklMTXpZNm9QR1daaFZJMHphLVM0WlRWVVlwa3VOTG1iUWpVWkNXdWZCZzZmOTFYdG0xTjkybw?oc=5",
+     "zaman": "2026-12-19T04:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Anthropic expands Claude safeguards on AI research",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-19T02:16+00:00",
+   "son": "2026-12-19T04:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Anthropic expands Claude safeguards, to block pretraining research",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+     "zaman": "2026-12-19T02:16+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Anthropic expands Claude safeguards on AI research",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+     "zaman": "2026-12-19T04:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "A Day Without Us’: Migrant workers assert their role in France's economy",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Euronews"
+   ],
+   "ilk": "2026-12-19T04:01+00:00",
+   "son": "2026-12-19T04:01+00:00",
+   "hikaye": [
+    "fransa-siyaset"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "A Day Without Us’: Migrant workers assert their role in France's economy",
+     "link": "https://www.euronews.com/2026/12/19/a-day-without-us-migrant-workers-assert-their-role-in-frances-economy",
+     "zaman": "2026-12-19T04:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "'Offered a job, not a war': Southeast Asians duped into Russia's fight",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-19T04:01+00:00",
+   "son": "2026-12-19T04:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "'Offered a job, not a war': Southeast Asians duped into Russia's fight",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5",
+     "zaman": "2026-12-19T04:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "FAA officials privately push for AI to take some air traffic control duties, NYT reports",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-19T04:01+00:00",
+   "son": "2026-12-19T04:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "FAA officials privately push for AI to take some air traffic control duties, NYT reports",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ2o3MkZ4VWVqM3AwSm9qdUl5YUtjM3Y0WmxtbWhJU3dyWUJPU0Fkdm9Qb0pfNU9EVzdzbkNuT25zTHBoMExjMmZ6S19WUk0tblZncTBfODZnZy05NTNHRHQ4eV9kWDJZaUhBNzFvWVhlaU5YdU90ZmxwcHJfWElHckd5b0l2ZjhIQjdNMVY5R1hSa0xyMXlEbnpTeFYwb1ZYbzhLcFBrSnREdVVsc2JyUHV3RlAxQm1hQm1GMGdHWG9nTFc4OUJvQ1VRUmFMQQ?oc=5",
+     "zaman": "2026-12-19T04:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Airjoule Technologies Corp (AIRJ.O) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-19T04:01+00:00",
+   "son": "2026-12-19T04:01+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "2104T.TW%5EB00 - | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYjRINUZlQ2Q2eld4UjZLNU5tVzJLd1hXU0hWamNQMnVYYmg1RU1FNFlDaTd2VUJEWnh5RlpSUEtPeGpFTnZjRmVVYXV4T3RYVnllRzFHQ1JsNUxyMm1PSjljTjMzU1lMaTdNQWxPUmxsLVlDdHpYc3I2alVncmN0X3Vn?oc=5",
+     "zaman": "2026-12-19T04:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Arko Petroleum Corp (APC.OQ) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40TURILURsLWZlOHlGNzktZVdMRk9MM0VJdnRhQ3hTakhDcU5Hb2k3MHJXaVZweE9ucGNfNmlfaTRhZ01SeGhva0pQTHlUVERtakZVMTVHMEtVdWtnTHkyQ1pncjcwbnM?oc=5",
+     "zaman": "2026-12-19T04:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Airjoule Technologies Corp (AIRJ.O) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83Sk1xbmczeGxKa0t6TmZnRzZlNTl3emVkbWI0cE5LVE03OWhBbDFOLTdLTWVVX2ZIejRmRmNJUFNDaHlDMXdEeDV4UzFFM1pSSjBOSDlNUEZuLW9rRlNnMHRBb2hhdXc?oc=5",
+     "zaman": "2026-12-19T04:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Wild beat the Ducks 3-2 to pull even with Oilers in West",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "AP News"
+   ],
+   "ilk": "2026-12-19T04:01+00:00",
+   "son": "2026-12-19T04:01+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Wild beat the Ducks 3-2 to pull even with Oilers in West",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTGNxV3F5WWlkbmUxd1I5c3hVai00bFI0MmVsWEltZ0VDY21fVkJvVG1nQ1ZBTEdnUS0wTVR2WklqYTFYRmpuRVNZRmlUd05wVWtxWmN3dlRjS1BSc1lHVXZKeFZRTUNNZk9kdjhMU2RmZlNpYXotaVVkMk9PR1JQellR?oc=5",
+     "zaman": "2026-12-19T04:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Tech Futures Fall On Micron; Five AI Stocks In Buy Areas",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Investor's Business Daily"
+   ],
+   "ilk": "2026-12-19T04:01+00:00",
+   "son": "2026-12-19T04:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Investor's Business Daily",
+     "baslik": "Tech Futures Fall On Micron; Five AI Stocks In Buy Areas",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcTl1ZTMtcFY4ak90aER5aXpoaWJnMVp3dnVqUV9KOFAzdnotMDZXeEx3R19DcjhtakRSazNETWdSaldiQzVNX1dyWXI5ejA2bjFEckE3OXJSV0lFb1JDWlJhcGdWdkxIcG51Tm5CRTFyNmFNUmdfbzFhdnlMUEszZ0FoSUZiazJ3dDYyT1FoWXZMdjQ2UHIyWEg4aUZKNmUwYlhWNW1ZLU5yejFJbE9UZUtLOXpNQQ?oc=5",
+     "zaman": "2026-12-19T04:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "How France is helping Kazakhstan to kick its fossil fuel addiction for good",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -5595,27 +5801,6 @@
    ]
   },
   {
-   "baslik": "Anthropic expands Claude safeguards, to block pretraining research",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-19T02:16+00:00",
-   "son": "2026-12-19T02:16+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Anthropic expands Claude safeguards, to block pretraining research",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
-     "zaman": "2026-12-19T02:16+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -5743,33 +5928,6 @@
    ]
   },
   {
-   "baslik": "PNHHF.PK%5EG16 - | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-19T01:01+00:00",
-   "son": "2026-12-19T01:45+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Ingress Industrial Thailand PCL (INGRS_n.BK) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fNU5XOVNfdXB2Qk42bEtyVW1LVlJUSjNXM0l2di13MDVQcWE3YU5HSXhmcDAzZ192dHZHTHBUSXktSTJKNjQzajV6OWZqS0RhQ0g5ZU9NTXZneGJUbTMyMVJXZkhlZHdQYW1WclplaWw?oc=5",
-     "zaman": "2026-12-19T01:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "PNHHF.PK%5EG16 - | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTkh0WmhjTDZjWi1rMzFWY3FST1ZEbmVzWTVMa3VuRVFYNXN5WjYzaTBpdUl3ODd5N2ZlZ3ZhdGxtTmZ2NlpPWE1STmN4ZmlfY0lvYnQxU3U3TTc3R3ZpcjlJdGFYVGtBZHZjOTQ3V3BGU3FBNVdkeUdXSDZiSFZaT1E2aldudw?oc=5",
-     "zaman": "2026-12-19T01:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "IRGC says ship-to-ship transfers to face 'decisive measures', two tankers hit mines",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -5871,165 +6029,6 @@
      "baslik": "Anthropic identifies biology hypotheses but needs scientists to do research, experiments",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcUtiWEpaY1pfem9BMXFQb2l2SHh6X1hqdDZSNmVTeUwwRjBsUXBwRDFCckFBcDloTjZONjZvNzVMVEQ4dEtLbE1aQnA5eERtV3hwQTNQVkdsSU1TZHNaODExTy1MemJUVEd1ZTEybG51N2VwUkZaTS1hWjJmbDlVTERDcEdFZHNoeER0RUFRYXd1TWVnTHlVcmQ3REpnYmUtUGYzUWlxT1VTUTVjclhVbFVPblRzM3duRWktM0pGdEJBdG8?oc=5",
      "zaman": "2026-12-19T01:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Iran says US continues to arm insurgents, 500 weapons seized",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Middle East Eye"
-   ],
-   "ilk": "2026-12-19T01:15+00:00",
-   "son": "2026-12-19T01:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Iran says US continues to arm insurgents, 500 weapons seized",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcDUyMU5fdHRJZjZWS3ZlRVh1RlQwbkFSS3o1UDAybXZMTHZoNzR6dVNqNTIwbklzS2sybnktNy1FaFJ1YVBlRk52dTRaaElORldaSkNHbjdMeXR1YmJGRXRLZHpzX1Fuc2tPaGl1ek5FTU9rMVJ1ZmVsQllJVkVDb0pybGZYVWZzNkFVMGVCSHM0aHFHcl9HWGR2LVBQdVBkNjV3UjVKS3JpUlpJUzk2M2NnQQ?oc=5",
-     "zaman": "2026-12-19T01:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Russian attack on Zaporizhzhia kills 1, injures 3, including 5-year-old child",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-19T01:15+00:00",
-   "son": "2026-12-19T01:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Russian attack on Zaporizhzhia kills 1, injures 3, including 5-year-old child",
-     "link": "https://kyivindependent.com/russian-attack-on-zaporizhzhia-kills-1-injures-3-including-5-year-old-child/",
-     "zaman": "2026-12-19T01:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Google’ın önde gelen yapay zeka uzmanı istifa etti: Dünya felakete doğru gidiyor",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "KARAR"
-   ],
-   "ilk": "2026-12-19T01:15+00:00",
-   "son": "2026-12-19T01:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "KARAR",
-     "baslik": "Google’ın önde gelen yapay zeka uzmanı istifa etti: Dünya felakete doğru gidiyor",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUEt3aXB4RktVeXVLU19QYTBXYUZ6S1lfUE9lc3FCWGROUU9pQVFxYkZfSko5YVNtTGxzcFZlQ25mUnJPTk1XVnBpbjRQSjhLU1hzVEgzQ1ZyTGR6X21LZnRfN3dheWt0ems4dmlnVmJqWjh1MDdubmt1cnVBQmFJeUZYeWZaRlM4SllJSzhmR0ZkeE1vbVQwa1EzajlMclBvelozaW4za3VJcVhIRmtpUjBpTC0?oc=5",
-     "zaman": "2026-12-19T01:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "US Stocks Surge for Third Day as Confidence in AI Trade Returns",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg"
-   ],
-   "ilk": "2026-12-19T01:15+00:00",
-   "son": "2026-12-19T01:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "US Stocks Surge for Third Day as Confidence in AI Trade Returns",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjNILVVMTGVRQkRYaV9pcHRlMndjMlEtUEduRlpNMUJwdDd3TlUwQVBkZGhsSEdCcGxhMjZLZjJLUVZEdXItRlRiNHJEY2dZV05hRkhpZ1l2bnZMb0x4a1JVZzBsUnQ0YmxOME5BSHdrRlE2N2R2bmRKQVl6RDQtaTVsZVlrb19RRHc0eU9URGpSOVBGNVRZd3NVUWN1bGxJN05WS3J4ek5Cc3BfSXBkdS13?oc=5",
-     "zaman": "2026-12-19T01:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Investors are having a risky love affair with Nvidia",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "USA Today"
-   ],
-   "ilk": "2026-12-19T01:15+00:00",
-   "son": "2026-12-19T01:15+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "USA Today",
-     "baslik": "Investors are having a risky love affair with Nvidia",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWmRaaWg4NDN1QmRXSXFSNmcydk9lc29TNjhEUGhMMC16RUhqMnVzUDFLN2J2QmxWRkZyVEc5bGpXVHFqbXlaeW1sNHEwanlkZjVneEhveE9fRUVxRHlEWkpfRjZnd2RLVFItUThvWG1SMzdrWjZVbnFoeGhpUWNlVU9pRTRkcGN4M2VETFpRM0cwU0dmSll2VnB0bjNjVVp5N014bnZoQTBXZkdrODIwVklEelRxd3paWE4w?oc=5",
-     "zaman": "2026-12-19T01:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Radient Technologies Inc (RDDTF.PK) | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-18T17:15+00:00",
-   "son": "2026-12-19T01:01+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Northstar Clean Technologies Inc (ROOOF.PK) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTFhrcHV1emVuNWFfbVR2alpIejZDbUdBLThvSkw4MzJlMHVQYy13T1loZ2lOWWZyOUFDODlNSXI1Y281UFM3TlhLNjV5eTAwQ3VvUnJyenZ0RTBTbjJTYXVWUHN2UDNIajlIYWozUzNKT2xpeFRCM25CbFBqQk5kdnNR?oc=5",
-     "zaman": "2026-12-18T17:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Innovative Industrial Properties Inc (IIPR_pa.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RRjZUR293Um9UbmVzSVhTNkxjWUNhTmZBaUFxeDgyaTBjRmI0dG15Zll6RC1fSC1Pb2dLWEp0Y3dIWU9LTUFGd1BrS2Z4Ynh2amtnWjYtXzBnTTdLb1FBcVluRmJkdzBzTV9oZEhscw?oc=5",
-     "zaman": "2026-12-18T17:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Radient Technologies Inc (RDDTF.PK) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SN3hzOHdDOHJ1QVhYVjNHaHIySzdvV082TXIzM0xxQzlXSkxobDhpNnMyUlRnZ2s4WGlCR2Q4ZHlDR0lxRTJLVkg2dDlNMkM1ZzJHY1VVQlJVSEg4eHZYNTFfX05OQ0J0SVFmMGNB?oc=5",
-     "zaman": "2026-12-19T01:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "BBC Business"
-   ],
-   "ilk": "2026-12-19T01:01+00:00",
-   "son": "2026-12-19T01:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "BBC Business",
-     "baslik": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-     "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-19T01:01+00:00"
     }
    ]
   }
