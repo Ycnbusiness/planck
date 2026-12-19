@@ -275,6 +275,46 @@
     "CNBC (akış)"
    ],
    "yonlendirme": "Yok"
+  },
+  {
+   "id": "husi-cizan-uc-santral",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-06-suudi-havalimani": [
+     36,
+     38
+    ],
+    "pb-2026-12-06-thy-suudi": [
+     24,
+     25
+    ]
+   },
+   "lr": "1,1 / 1,06",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.13,
+   "K": 2,
+   "onem": 0.26,
+   "onem_eski_formul": 2,
+   "turkiye_bagi": 1,
+   "event": "Husiler 19.12'de Suudi Arabistan'ın Cizan bölgesindeki üç elektrik santralini vurduklarını açıkladı; Reuters: Suudi doğrulaması yok. Suudi makamları 16–17.12'de Cizan'da bir santrale isabet olduğunu, sınırlı sayıda abonenin elektriğinin kesildiğini açıklamıştı (The National, Sabq, Defense Post).",
+   "rationale": "Haber kapısı 4 (Suudi–Husi cephesinin yeniden ısınması, açık uç). S×K 0,26 → Dosya maddesi. Hedef havalimanı değil; havalimanı sorusu zayıf yukarı. 2031 çatışma endeksi 91 sabit.",
+   "sources": [
+    "Reuters (akış)",
+    "https://www.aa.com.tr/en/middle-east/houthis-claim-attacks-on-3-power-stations-in-southwestern-saudi-arabia/4164681",
+    "Middle East Eye (akış)",
+    "The Times of Israel (akış)",
+    "https://sabq.org/en/article/energy-ministry-attack-on-jazan-power-station-disrupts-service-to-limited-number",
+    "https://www.thenationalnews.com/news/gulf/2026/12/17/houthi-attack-disrupts-power-supplies-in-saudi-arabias-jazan-region/"
+   ],
+   "yonlendirme": "Günün Dosyası 4. madde",
+   "hikaye": "yemen-husi-suudi"
   }
  ],
  "ogle": {
@@ -283,6 +323,15 @@
   "sicil": [
    "nv-3 47→53 (LR 1,25)",
    "on-abdcin-entity-10 35=35 (LR≈1, gerekçe kaydı)"
+  ]
+ },
+ "aksam": {
+  "tarama": "19.12 12:15 → 23:10 TSİ",
+  "not": "WebFetch izin bekletmesi nedeniyle sayfalar okunamadı; olgular akış kümelerinde en az iki yayıncı başlığı + WebSearch ile sınırlı tutuldu. Dosya 4 madde. Zayıf sinyal/ipucu: Fransa'da 70.000 polisle hayat pahalılığı protestoları (AP, Al Jazeera, France 24; haber kapısı 3: Ekim tekrarı, katılım/sonuç belli değil), Hürmüz'ün hava koşulları nedeniyle geçici kapatılması (yalnız AA, tek kaynak), Tayvan'ın kara listedeki şirketleri soruşturması (yalnız Reuters), ABD'nin yeni İran petrol yaptırımları (ToI, MEE; rutin), Husi iddiası: Suudi saldırısında Sana'da 7 ölü (yalnız MEE). Kırmızı çizgi: Mangione, Bangladeş çatışmaları. Önemi ≥12 yeni olay yok.",
+  "sicil": [
+   "pk-2026-12-06-suudi-havalimani 36→38 (LR 1,1)",
+   "pb-2026-12-06-thy-suudi 24→25 (LR 1,06)",
+   "pk-2026-12-19-ukrayna-karadeniz-ateskes 40=40 (Rusya atfı, LR≈1)"
   ]
  }
 }

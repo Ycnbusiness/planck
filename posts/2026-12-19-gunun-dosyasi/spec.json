@@ -1,11 +1,11 @@
 {
  "date": "19 ARALIK 2026",
- "lede": "Romanya açıklarında üç gemi vuruldu, ABD Güney Kore'den asker çekmekle tehdit etti, Washington çip aktarımına karşı 47 kuruluşu kara listeye aldı.",
+ "lede": "Romanya Karadeniz'deki gemi saldırılarını Rusya'ya bağladı, ABD Güney Kore'den asker çekmekle tehdit etti, Washington 47 kuruluşu kara listeye aldı, Husiler Suudi santrallerini vurduklarını açıkladı.",
  "items": [
   {
    "tag": "Karadeniz · Deniz ticareti",
    "title": "Romanya açıklarında üç gemi vuruldu, Türk kaptan kayıp",
-   "text": "Romanya, 18 Aralık'ta Sulina Kanalı açıklarında üç ticari geminin İHA ile vurulduğunu açıkladı. İzmail'e giden bir tanker Romanya karasularında yandı; Türk vatandaşı kaptanı kayıp.",
+   "text": "Romanya, 18 Aralık'ta Sulina Kanalı açıklarında üç ticari geminin İHA ile vurulduğunu açıkladı; Türk vatandaşı bir kaptan kayıp. Romanya Cumhurbaşkanı 19 Aralık'ta saldırıları Rusya'ya bağladı, AB Komisyonu Başkanı da \"Rus İHA saldırılarını\" kınadı.",
    "risk": "Ukrayna 24 Aralık'a kadar tatil ateşkesinin Karadeniz'i kapsadığını resmen kabul eder mi?",
    "from": null,
    "to": 40,
@@ -21,8 +21,13 @@
     "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing",
     "https://www.marinelink.com/news/romania-searches-missing-cargo-ship-545219",
     "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550",
-    "https://www.kyivpost.com/post/93269"
-   ]
+    "https://www.kyivpost.com/post/93269",
+    "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
+    "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664",
+    "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
+    "Reuters, AP (akış kümesi)"
+   ],
+   "aksam": "19.12 akşam: Rusya atfı eklendi (Reuters, AP, Euronews, DW, France 24). Soru 40 sabit (LR≈1: Kiev'in kabulü Rusya'nın koşuluna bağlı, atıf yönü değiştirmiyor)."
   },
   {
    "tag": "ABD · Kore",
@@ -65,6 +70,31 @@
    ],
    "ogle": true,
    "editor": "DÜZELT → uygulandı → YAYINLA (ayrı editör alt çalıştırması, 2 tur): 'yasak' yerine lisans şartı, 22.12 tam metin yönlendirmesi çıkarıldı, 'lojistik' düzeltildi, yanıt cümlesi eklendi; nv-3 (Quant, sessiz) yerine News sorusu on-abdcin-entity-10, 35=35 (LR≈1)."
+  },
+  {
+   "tag": "Körfez · Yemen",
+   "ktag": null,
+   "title": "Husiler Suudi Arabistan'da üç santrali vurduklarını açıkladı",
+   "text": "Husiler 19 Aralık'ta Suudi Arabistan'ın Cizan bölgesindeki üç elektrik santralini vurduklarını açıkladı; Suudi tarafı bunu doğrulamadı. Suudi makamları bu hafta başında aynı bölgede bir santrale isabet olduğunu açıklamıştı.",
+   "risk": "Riyad, Cidde ya da Dammam havalimanında uçuşlar 31 Aralık'a kadar Husi saldırısı gerekçesiyle durdurulur mu?",
+   "from": 36,
+   "to": 38,
+   "deadline": "31.12.2026",
+   "pq": "THY 31 Aralık'a kadar Suudi Arabistan seferlerini güvenlik gerekçesiyle iptal eder mi?",
+   "pp": 25,
+   "pdo": "Saldırılar şimdilik havalimanlarını değil sınırdaki enerji tesislerini hedef alıyor; Suudi Arabistan'a uçacaklar için bakılacak yer THY ve Suudi sivil havacılık kurumunun duyuruları.",
+   "soru": "pk-2026-12-06-suudi-havalimani",
+   "pekibiz": "pb-2026-12-06-thy-suudi",
+   "hikaye": "yemen-husi-suudi",
+   "kaynaklar": [
+    "Reuters (akış kümesi: 'no Saudi confirmation')",
+    "https://www.aa.com.tr/en/middle-east/houthis-claim-attacks-on-3-power-stations-in-southwestern-saudi-arabia/4164681",
+    "Middle East Eye, The Times of Israel (akış kümesi)",
+    "https://sabq.org/en/article/energy-ministry-attack-on-jazan-power-station-disrupts-service-to-limited-number",
+    "https://www.thenationalnews.com/news/gulf/2026/12/17/houthi-attack-disrupts-power-supplies-in-saudi-arabias-jazan-region/",
+    "https://thedefensepost.com/2026/12/17/saudi-arabia-says-houthi-projectile-hit-jazan-power-plant-cutting-electricity/"
+   ],
+   "aksam": true
   }
  ],
  "question": "Bugünün gelişmelerinden hangisi önümüzdeki ay en çok konuşulur?"
