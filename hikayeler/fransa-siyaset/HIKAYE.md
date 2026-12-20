@@ -23,6 +23,8 @@ Fransa'da azınlık hükümeti 2027 bütçesini parlamentodan geçirmeye çalı�
 | 2026-12 | Lecornu hükümeti | 2027 sosyal güvenlik bütçesine 49.3; güvensizlik önergeleri reddedildi | hükümet ayakta | asıl bütçe hâlâ bekliyor | orta | LCP, Toute l'Europe |
 | 14.12.2026 | Lecornu hükümeti / RN | 49.3'le geçen bütçe bölümlerine karşı dört gensoru daha düştü; RN karşı oy vermedi | bütçe lehine | RN için emeklilere vergi muafiyeti tavizi | orta | Euronews, Bloomberg, Reuters |
 | 2026-12-14 | Lecornu hükümeti | 49.3'e karşı gensoruların hepsini atlattı; RN emekli vergi tavizi karşılığı karşı oy vermedi | bütçe geçişi lehine | 2027 bütçesinin yıl sonuna kadar geçme olasılığı 40→57 | orta | Euronews, Bloomberg |
+| 18–19.12 | Lecornu hükümeti | 2027 bütçesi 49.3 ile kabul; 14 gensoru reddedildi | istikrar ↑ | yüksek (bütçe kapandı) | güçlü | Euronews, France 24, Xinhua |
+| 19.12 | Sokak / İçişleri | pahalılık protestoları; şehir merkezi gösteri yasakları, 70 bin polis, yüzlerce gözaltı | gerilim ↑ | düşük | orta | AP, Al Jazeera, France 24, Euronews, CNBC |
 
 ## Denge
 Olumsuz ağır basıyor: azınlık hükümeti her oylamada muhalefete muhtaç, taviz bütçe açığını büyütüyor; ama fesih Cumhurbaşkanı için de yüksek bedelli olduğu için kısa vadede düşük ihtimal.

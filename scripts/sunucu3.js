@@ -38,7 +38,8 @@ function proj(v,t,amp,spin){let [X,Y,Z,Wd]=v;const a=spin,b=t*.23;
  let qx=px*Math.cos(ry)+pz*Math.sin(ry),qz=-px*Math.sin(ry)+pz*Math.cos(ry);let qy=py*Math.cos(rx)-qz*Math.sin(rx),qz2=py*Math.sin(rx)+qz*Math.cos(rx);
  const f=1/(1-.18*qz2),s=(210+amp*28)*f;return [540+qx*s,1040+qy*s,qz2];}
 const grid=[];for(let i=0;i<N;i++){const r=Math.floor(i/10),q=i%10;grid.push([540-4.5*64+q*64,760+r*64]);}
-const two=[];{let a=0,b=0;for(let i=0;i<N;i++){if(i<P){const r=Math.floor(a/3),q=a%3;two.push([200+q*70,760+r*70]);a++;}else{const r=Math.floor(b/9),q=b%9;two.push([560+q*50,700+r*50]);b++;}}}
+const cL=Math.max(3,Math.ceil(P/10)),cR=Math.max(3,Math.ceil((100-P)/10)),XL=140,XR=XL+cL*56+90; // 20.12: yüksek P'de sütun taşmasın
+const two=[];{let a=0,b=0;for(let i=0;i<N;i++){if(i<P){const r=Math.floor(a/cL),q=a%cL;two.push([XL+q*56,760+r*56]);a++;}else{const r=Math.floor(b/cR),q=b%cR;two.push([XR+q*56,760+r*56]);b++;}}}
 // 4. boyut dönüşü: konuşmanın birikimli enerjisiyle hızlanır
 const SPIN=[0];for(let i=1;i<S.envArr.length+200;i++)SPIN.push(SPIN[i-1]+(.012+(S.envArr[i]||0)*.05));
 const lerp2=(a,b,k)=>[L(a[0],b[0],k),L(a[1],b[1],k)];
@@ -85,14 +86,14 @@ function draw(t){const tt=S.t;const fi=Math.min(S.envArr.length-1,Math.floor(t*3
  x.restore();
  // metinler
  const BY=S.baslik?190:0;
- if(S.baslik){const ab=seg(t,HKE-.1,.5)*(1-seg(t,tt.soru-.4,.4));x.save();x.globalAlpha=ab*.5;F(72,700);x.fillStyle=RED+'1)';x.fillText(S.baslik,96-3*(1-lk),330);x.fillStyle=CYN+'1)';x.fillText(S.baslik,96+3*(1-lk),330);x.restore();T(S.baslik,96,330,72,INK,ab,700);T(S.ust||'',96,250,26,BLUE,ab,500,true,4);}
+ if(S.baslik){const ab=seg(t,HKE-.1,.5)*(1-seg(t,tt.soru-.4,.4));F(72,700);const bs=Math.min(72,Math.floor(72*888/x.measureText(S.baslik).width));x.save();x.globalAlpha=ab*.5;F(bs,700);x.fillStyle=RED+'1)';x.fillText(S.baslik,96-3*(1-lk),330);x.fillStyle=CYN+'1)';x.fillText(S.baslik,96+3*(1-lk),330);x.restore();T(S.baslik,96,330,bs,INK,ab,700);T(S.ust||'',96,250,26,BLUE,ab,500,true,4);}
  const a0=seg(t,tt.kayit,.6)*(1-seg(t,(tt.tanis||tt.soru)-.4,.4));T('KAYIT',96,380+BY,28,MUT,a0,500,true,4);T(S.kayit_uzun,96,450+BY,58,INK,a0,700);
  if(tt.tanis){const ai=seg(t,tt.tanis,.6)*(1-seg(t,tt.cevap-.4,.4));if(ai>0){T('SUNUCU',96,380,28,BLUE,ai,500,true,4);T('Claude',96,470,96,INK,ai,700);T("Planck'in sunucusu · yapay zekâ · Anthropic",96,535,30,SUB,ai,400);
   const ak=seg(t,tt.ilke||1e9,.5)*(1-seg(t,tt.cevap-.4,.4));if(ak>0){T('HER SAYI · BİR SON TARİH · BİR HESAP',96,610,24,MUT,ak,500,true,3);}}}
  const a1=seg(t,tt.cevap,.6)*(1-seg(t,tt.soru-.4,.4));T('CEVAP GÜNÜ · BEN ORADAYIM',96+(BY?470:0),380+BY*(BY?1:0)+(BY?0:160),28,BLUE,a1,500,true,4);T(S.cevap_uzun,96+(BY?470:0),450+BY*(BY?1:0)+(BY?0:160),58,INK,a1,700);
  const aq=seg(t,tt.soru,.5)*(1-seg(t,tt.dunya-.2,.4));if(aq>0){T('SORU',96,360,28,BLUE,aq,500,true,4);wrap(S.soru,96,440,54,880,64,INK,aq,700);}
  const an=seg(t,tt.sayi+.6,.5)*(1-seg(t,tt.dunya-.2,.4));if(an>0){T('%'+P,96,1525,170,BLUE,an,500,true,-6);T("100'DE "+P+' · SON TARİH '+S.cevap,420,1500,28,MUT,an,500,true,2);}
- const aw=seg(t,tt.dunya+.6,.5)*(1-seg(t,tt.donus-.2,.4));if(aw>0){T('OLURSA · '+P,165,640,28,BLUE,aw,500,true,3);T('OLMAZSA · '+(100-P),560,640,28,MUT,aw,500,true,3);wrap(S.dunya_not,96,1330,40,880,54,SUB,aw,400);}
+ const aw=seg(t,tt.dunya+.6,.5)*(1-seg(t,tt.donus-.2,.4));if(aw>0){T('OLURSA · '+P,XL-35,680,28,BLUE,aw,500,true,3);T('OLMAZSA · '+(100-P),XR-35,680,28,MUT,aw,500,true,3);wrap(S.dunya_not,96,1330,40,880,54,SUB,aw,400);}
  const ad=seg(t,tt.donus+.8,.6)*(1-out);if(ad>0){T('HANGİSİNE YÜRÜDÜĞÜMÜZÜ',540,420,30,MUT,ad,500,true,3,'center');T(S.cevap_uzun.toLocaleUpperCase('tr'),540,520,72,INK,ad,700,false,0,'center');}
  for(const [a,b,s] of S.altyazi){if(S.baslik&&b<=HKE+.1)continue;const o=seg(t,a,.15)*(1-seg(t,b,.2));if(o>0){x.save();x.globalAlpha=o*.85;x.fillStyle='#000';x.fillRect(80,1600,920,150);x.restore();wrap(s,540,1665,40,860,52,INK,o,700,'center');}}
  const ao=seg(t,tt.son+.4,.6);if(ao>0){const lk2=document.getElementById('lk');x.save();x.globalAlpha=ao;const h=110,w=lk2.naturalWidth/lk2.naturalHeight*h;x.drawImage(lk2,(W-w)/2,780,w,h);x.restore();

@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "sorular": [
   {
    "id": "risk-catisma",
@@ -1221,9 +1221,13 @@
    "motor": 40.0,
    "p": 57,
    "ilk_p": 35,
-   "durum": "acik",
-   "sonuc": null,
-   "kapanis": null,
+   "durum": "kapandi",
+   "sonuc": 1,
+   "kapanis": {
+    "t": "2026-12-20",
+    "kaynak": "https://www.euronews.com/2026/12/19/frances-2027-budget-adopted-after-14-no-confidence-motions-rejected",
+    "not": "2027 devlet bütçesi 18–19.12'de 49.3 ile kabul edildi; Lecornu hükümetine karşı 14 gensoru reddedildi (Euronews 19.12; France 24 18.12 https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes; Xinhua 19.12). Kriter 49.3'ü kapsıyor."
+   },
    "gecmis": [
     {
      "t": "2026-11-10",
@@ -1529,8 +1533,8 @@
     "Sosyoloji: dört haftadır süren protestolar ve 17 Kasım grevi baskıyı artırıyor, yukarı"
    ],
    "on_otopsi": "Yanılırsak en olası sebep: hükümetin 49.3 ile bütçeyi geçirip baharı görmesi ya da güvensizlik sonrası yeni başbakan atanması (fesih yerine).",
-   "motor": 10,
-   "p": 25,
+   "motor": 10.0,
+   "p": 21,
    "ilk_p": 25,
    "durum": "acik",
    "sonuc": null,
@@ -1541,6 +1545,18 @@
      "p": 25,
      "motor": 10,
      "neden": "açılış: geçiş işi, risk-avrupa öncü sorusu"
+    },
+    {
+     "t": "2026-12-20",
+     "p": 20,
+     "motor": 10.0,
+     "neden": "Tarama 20.12: 2027 bütçesi 49.3 ile geçti, 14 gensoru reddedildi (Euronews, France 24); fesihi tetikleyebilecek en yakın kriz kapandı, Nisan 2027 cumhurbaşkanlığı seçimi yaklaşıyor. Sokak protestoları (19.12, 70 bin polis, yüzlerce gözaltı) yukarı yönlü ama bedelsiz. LR 0,75 (zayıf): 25→20."
+    },
+    {
+     "t": "2026-12-20",
+     "p": 21,
+     "motor": 10.0,
+     "neden": "Düzeltme (editör 20.12): LR 0,75 tablo dışıydı; zayıf ters kanıt 1/1,25=0,8 → 25→21. Önceki 20 kaydı yerinde kalır."
     }
    ],
    "bagli": "risk-avrupa"
@@ -4536,8 +4552,8 @@
     "Oyun teorisi: Rusya'nın 'Ukrayna saldırmazsa' koşulu Kiev'e bağlayıcı yük getiriyor; sessiz kalmak daha az bedelli, aşağı"
    ],
    "on_otopsi": "Yanılırsak (evet çıkarsa) en olası sebep: ABD arabulucuların 24 Aralık öncesi deniz maddesini yazılı hâle getirmesi.",
-   "motor": 45,
-   "p": 40,
+   "motor": 65.0,
+   "p": 70,
    "ilk_p": 40,
    "durum": "acik",
    "sonuc": null,
@@ -4548,6 +4564,24 @@
      "p": 40,
      "motor": 45,
      "neden": "açılış: 18.12 Sulina açıklarında üç gemi vuruldu; ateşkesin denizi kapsayıp kapsamayacağı belirsiz"
+    },
+    {
+     "t": "2026-12-20",
+     "p": 70,
+     "motor": 45.0,
+     "neden": "Tarama 20.12: açılışta gözden kaçan olgu — Zelenski 18.12'de 24 ve 31 Aralık ile 6 Ocak tatil ateşkeslerinin Karadeniz'i de kapsayacağını, Kiev'in Rusya'ya aynı şekilde karşılık vereceğini söylemiş (Reuters başlığı via roic.ai 18.12, Interfax-Ukraine, Newsquawk). Açılış gerekçesindeki 'Kiev iki gün yanıt vermedi' yanlıştı. Açıklama 19.12 öncesi olduğu için kriter penceresine girmiyor; 24.12 başlangıcında resmî tekrarı beklenir. LR 3,5 (güçlü): 40→70."
+    },
+    {
+     "t": "2026-12-20",
+     "p": 70,
+     "motor": 65.0,
+     "neden": "Düzeltme (aynı tarama): motor 45→65 olarak işlenir — devlet başkanının ateşkes kapsamını kamuoyu önünde açıklaması, başlangıç günü resmî teyidin olağan olduğu referans sınıfına geçirir; Claude +5 (Kremlin de denizi koşullu kabul etti). p 70 değişmedi."
+    },
+    {
+     "t": "2026-12-20",
+     "p": 70,
+     "motor": 65.0,
+     "neden": "Not (editör 20.12): ilk 20.12 kaydındaki 'LR 3,5' tablo dışı ve geçersizdir. Bu güncelleme yeni kanıt değil, Anayasa §8 kapsamında açılış girdisi düzeltmesidir (18.12 olgusu açılışta mevcuttu ama gözden kaçtı): Motor 65 + Claude +5 = 70. Açılıştaki %40 karnede puanlanır."
     }
    ]
   }

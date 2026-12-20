@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-20",
+ "scan_window": "19.12 07:00 → 20.12 07:00 TSİ",
+ "yontem": "Yöntem v2.2",
+ "hakem": {
+  "vadesi_gelen": [],
+  "kapanan": [
+   {
+    "id": "pb-2026-11-10-fransa-butce",
+    "sonuc": "evet",
+    "son_p": 57,
+    "kaynak": [
+     "https://www.euronews.com/2026/12/19/frances-2027-budget-adopted-after-14-no-confidence-motions-rejected",
+     "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes"
+    ]
+   }
+  ],
+  "not": "sicil.py vadesi boş; Fransa bütçe sorusu tarihinden önce kesinleşti (49.3, 14 gensoru reddi). Dedik/Oldu kartı cuma 18:00 toplu yayına."
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 1,
+  "yesil": 4,
+  "not": "2031 endeksleri değişmedi. OLGU HATASI: 19.12 Karadeniz gönderisi 'Kiev yanıt vermedi' dedi; Zelenski 18.12'de tatil ateşkeslerinin Karadeniz'i kapsayacağını söylemişti (Reuters başlığı, Interfax-Ukraine 'umuyor', Newsquawk). pk-2026-12-19-ukrayna-karadeniz-ateskes 40→70 (§8 açılış girdisi düzeltmesi: Motor 65 + Claude 5; %40 karnede puanlanır). Düzeltme metni posts/2026-12-19-karadeniz-uc-gemi/duzeltme.txt. Ana akış: Karadeniz (konu sınırı: 2. gün, izinli). Pazar (haftalık ritimde boş gün) ama 06.12/13.12 emsaliyle taban içerik üretildi. Kanca deneyi gereği Reel sunucu formatında (sunucu3.js; yüksek P için iki gelecek yerleşimi ve uzun başlık küçültme düzeltildi). Görev metni v1 (pekibiz.js, |Δ|×bağ×etki, 'Bu içerik…' satırı) diyordu; TARAMA.md/Anayasa güncel kuralları (olaycevap2, S×K, yeni künye) uygulandı. WebFetch yine izin hatası verdi; teyit başlık/akış kümeleriyle. Editör: iki içerik DÜZELT→uygulandı. Eksik: Güç Okuma kaydı ve üç bağımsız geçiş (editör notu) yapılmadı."
+ },
+ "events": [
+  {
+   "id": "karadeniz-ateskes-deniz",
+   "class": "SARI",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-19-ukrayna-karadeniz-ateskes": [
+     40,
+     70
+    ]
+   },
+   "lr": "§8 açılış girdisi düzeltmesi (Motor 45→65, Claude −5→+5)",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 1.25,
+   "K": 3,
+   "onem": 3.75,
+   "turkiye_bagi": 2,
+   "event": "Zelenski 18.12: tatil ateşkesleri Karadeniz'i de kapsayacak (Reuters başlığı); Interfax-Ukraine 'umuyor' diye verdi. Kremlin 17.12 koşullu dahil etti. Romanya Cumhurbaşkanı Dan 19.12 Sulina saldırılarını Rusya'ya bağladı. Moskova'nın 19.12 suçlamasına yanıtı iki kaynakla doğrulanamadı (informat.ro: Rus büyükelçiliği reddetti, tarih belirsiz, C katmanı).",
+   "rationale": "S = |logit(.70)−logit(.40)| = 1,25; K=3 (Türk kaptan, Boğazlar–Tuna ticareti) → 3,75 ana akış. Endeks oynamadı (eski formül |Δ|=0).",
+   "sources": [
+    "https://www.roic.ai/news/zelenskiy-says-holiday-ceasefires-to-extend-to-black-sea-we-discussed-full-ceasefire-12-18-2026",
+    "https://en.interfax.com.ua/news/general/1254787.html",
+    "https://www.newsquawk.com/headlines/ukranian-president-zelensky-says-christmas-and-new-year-ceasefires-between-russia-and-ukraine-will-extend-to-the-black-sea",
+    "https://www.latintimes.com/kremlin-black-sea-holiday-truces-ukraine-603014",
+    "https://www.washingtontimes.com/news/2026/dec/19/romanian-president-nicusor-dan-blames-russia-drone-attacks-3-ships/",
+    "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
+    "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+    "Reuters, AP, DW (akış kümesi)"
+   ]
+  },
+  {
+   "id": "fransa-butce-protesto",
+   "class": "YEŞİL",
+   "risk": "avrupa",
+   "delta": 0,
+   "sorular": {
+    "on-avrupa-fransa-fesih": [
+     25,
+     21
+    ],
+    "pb-2026-11-10-fransa-butce": [
+     57,
+     "evet"
+    ]
+   },
+   "lr": "0,8 (zayıf ters)",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.23,
+   "K": 2,
+   "onem": 0.46,
+   "turkiye_bagi": 1,
+   "event": "2027 devlet bütçesi 49.3 ile kabul; bütçe süreci boyunca 14 gensoru reddedildi (18–19.12). 19.12 pahalılık protestoları: şehir merkezi gösteri yasakları, 70 bin polis, yüzlerce gözaltı.",
+   "rationale": "Fesih tetikleyicisi kapandı; Nisan 2027 seçimine yakınlık. Dosya maddesi.",
+   "sources": [
+    "https://www.euronews.com/2026/12/19/frances-2027-budget-adopted-after-14-no-confidence-motions-rejected",
+    "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes",
+    "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests",
+    "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
+    "https://www.nbcnews.com/world/france/small-crowds-france-defy-bans-cost-living-protests-rcna615510"
+   ]
+  },
+  {
+   "id": "hurmuz-iki-tanker-mayin",
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {
+    "on-enerji-hurmuz-gecis": [
+     13,
+     13
+    ]
+   },
+   "lr": "≈1",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 0,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 3,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "IRGC 19.12: iki tanker mayına çarptı, toplam dört tanker yandı; gemiden gemiye aktarmaya sert önlem. Bağımsız doğrulama yok.",
+   "rationale": "Eğilimi doğruluyor; Dosya maddesi. Reuters/AP teyidi aranmalı.",
+   "sources": [
+    "https://www.aa.com.tr/en/middle-east/iran-says-2-oil-tankers-catch-fire-after-hitting-naval-mines-in-strait-of-hormuz/4164434",
+    "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons",
+    "Middle East Eye, Times of Israel, Euronews (akış)"
+   ]
+  },
+  {
+   "id": "van-muradiye-5-7",
+   "class": "YEŞİL",
+   "risk": null,
+   "delta": 0,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "event": "AFAD: 20.12 gece Van Muradiye'de 5,7 deprem; kırsalda hasar bildirildi, can kaybı bildirimi görülmedi (Milliyet, A Haber, TRT, NTV, Hürriyet başlıkları).",
+   "rationale": "Doğal afet; olasılık sorusu kurulmaz. Yayın yok; akşam turu hasar tablosu ağırlaşırsa değerlendirir.",
+   "sources": [
+    "https://www.milliyet.com.tr/gundem/live-son-dakika-afad-duyurdu-vanda-5-7-buyuklugunde-deprem-7725205",
+    "https://www.ahaber.com.tr/gundem/2026/12/20/vanda-57-buyuklugunde-deprem"
+   ]
+  },
+  {
+   "id": "elenenler",
+   "class": "—",
+   "event": "Anthropic 2 trilyon $ (çıkar çatışması), Dune/Çin gösterimi (haber puanı 3), Sırbistan fabrika patlamaları–Rus istihbaratı (NYT tek kaynak + kopyalar), Japonya 7,2 deprem (hasar yok), Şili Anglo American maden (haber puanı 3), Japonya 3,5 mlr $ Ukrayna yardımı (soru oynamıyor)."
+  }
+ ]
+}
