@@ -1,14 +1,18 @@
 {
- "guncelleme": "2026-12-20T10:45+00:00",
+ "guncelleme": "2026-12-20T11:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2053,
+ "kume_sayisi": 2047,
  "hatali_akislar": {
-  "Google News TR": "HTTP Error 429: Too Many Requests",
-  "Google News World": "HTTP Error 429: Too Many Requests",
-  "Google News Business": "HTTP Error 429: Too Many Requests",
-  "GDELT": "HTTP Error 429: Too Many Requests"
+  "Times of Israel": "HTTP Error 503: Service Unavailable",
+  "Middle East Eye": "HTTP Error 503: Service Unavailable",
+  "Google News: Reuters": "HTTP Error 503: Service Unavailable",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 503: Service Unavailable",
+  "Google News TR": "HTTP Error 503: Service Unavailable",
+  "Google News World": "HTTP Error 503: Service Unavailable",
+  "Google News Business": "HTTP Error 503: Service Unavailable"
  },
- "iki_kaynakli": 157,
+ "iki_kaynakli": 159,
  "kumeler": [
   {
    "baslik": "France deploys 70,000 police officers for nationwide protests, amid ban on city centre demonstrations",
@@ -394,6 +398,42 @@
    ]
   },
   {
+   "baslik": "Australia's home affairs department hit by cyberattack",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "BBC World",
+    "DW",
+    "Euronews"
+   ],
+   "ilk": "2026-12-20T05:31+00:00",
+   "son": "2026-12-20T11:01+00:00",
+   "hikaye": [
+    "siber-saldirilar",
+    "abd-tarifeler"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+     "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-20T05:31+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "Australia's Home Affairs department hit in latest cyberattack",
+     "link": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-20T07:13+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Australia's home affairs department hit by cyberattack",
+     "link": "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack",
+     "zaman": "2026-12-20T11:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Small crowds in France defy bans on cost-of-living protests as 70,000 police are deployed",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -731,6 +771,39 @@
    ]
   },
   {
+   "baslik": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-20T01:21+00:00",
+   "son": "2026-12-20T11:01+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "CNBC",
+     "baslik": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUTJRZTBidWtPVTJtV2hwbDUxY0x0amNYdktCMGt2M09VT0daSGplcWdRWDVUckttTU1wZDc2TGRFOHE4ZDM2Z1JPR3A3V3llV0VSaTJCci1BOW1NYURZNVhYMXBGQ2NCbVNCYW9sXzJlREthdHhHd2w0UmU4TGdKSTV1RFFuZFHSAYwBQVVfeXFMTTdrQXBNclNoY0RMbU9zSlk5Mmo4ODBzM2NWZFA3VnYtWFVYS3padzR6VXp6NHMydkxPREJjMXBTR2VRWkwzRHBhd0NrQ1ozWTl1ZEhYc1VwT0VEcWdURlJRWGdLZ1BLdUl3VUk2VHR4SXJSYkFORHhUTVh6SE4xM2RvdGNqTHJuWmxfS3E?oc=5",
+     "zaman": "2026-12-20T01:21+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+     "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+     "zaman": "2026-12-20T11:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+     "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+     "zaman": "2026-12-20T11:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -916,39 +989,6 @@
      "baslik": "Serbia seek help to investigate factory explosion near Belgrade",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lNGlfdjJwYzRMeFFxM1R4c1BoRjdvdEgwcnFyRW5vclBJakJ4a1pMM3lrMVBBTHdMb2xYQmVoNlJXRWlvR1BGWjBIQkJQTXI4QV9xNmZma1BXV1U?oc=5",
      "zaman": "2026-12-20T05:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Somali refugees without permanent resident status face deportation",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "France 24",
-    "Guardian World",
-    "Middle East Eye"
-   ],
-   "ilk": "2026-12-19T16:16+00:00",
-   "son": "2026-12-20T04:45+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Rubio says Somali refugees in US without permanent residence status can be deported",
-     "link": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
-     "zaman": "2026-12-19T16:16+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "US says Somali refugees without permanent residence can be deported",
-     "link": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported",
-     "zaman": "2026-12-19T17:15+00:00"
-    },
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Somali refugees without permanent resident status face deportation",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVUVpbnJtdUp5Tkd3dnd1R0NTN0lzOFQ3Mm1fY1VzVkdDSXZzVnpqWmdsbUxwdmNyanY1Y0gwak8yTzZ0YUpaQnJGYVpycUF6VXlFTmNSdWQ2NVVnQXQzdnBaZFZOZ3h4VkdZVFdPNkRmaWd0YmtIazVxQ25TOHo5M01ScVpxbDhUZFVEVk1TTm1rdFNQTGtfN01zZjhKa3hLWk9QYlp0eEdYckdhWXhEQlU0VlNCaU1qYUEyWm9pWUk?oc=5",
-     "zaman": "2026-12-20T04:45+00:00"
     }
    ]
   },
@@ -1368,35 +1408,6 @@
    ]
   },
   {
-   "baslik": "Australia's Home Affairs department hit in latest cyberattack",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC World",
-    "DW"
-   ],
-   "ilk": "2026-12-20T05:31+00:00",
-   "son": "2026-12-20T07:13+00:00",
-   "hikaye": [
-    "siber-saldirilar",
-    "abd-tarifeler"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-     "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-20T05:31+00:00"
-    },
-    {
-     "kaynak": "DW",
-     "baslik": "Australia's Home Affairs department hit in latest cyberattack",
-     "link": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-20T07:13+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -1478,6 +1489,39 @@
      "baslik": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
      "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
      "zaman": "2026-12-20T06:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Somali refugees without permanent resident status face deportation",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "France 24",
+    "Guardian World",
+    "Middle East Eye"
+   ],
+   "ilk": "2026-12-19T16:16+00:00",
+   "son": "2026-12-20T04:45+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Rubio says Somali refugees in US without permanent residence status can be deported",
+     "link": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
+     "zaman": "2026-12-19T16:16+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "US says Somali refugees without permanent residence can be deported",
+     "link": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported",
+     "zaman": "2026-12-19T17:15+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Somali refugees without permanent resident status face deportation",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVUVpbnJtdUp5Tkd3dnd1R0NTN0lzOFQ3Mm1fY1VzVkdDSXZzVnpqWmdsbUxwdmNyanY1Y0gwak8yTzZ0YUpaQnJGYVpycUF6VXlFTmNSdWQ2NVVnQXQzdnBaZFZOZ3h4VkdZVFdPNkRmaWd0YmtIazVxQ25TOHo5M01ScVpxbDhUZFVEVk1TTm1rdFNQTGtfN01zZjhKa3hLWk9QYlp0eEdYckdhWXhEQlU0VlNCaU1qYUEyWm9pWUk?oc=5",
+     "zaman": "2026-12-20T04:45+00:00"
     }
    ]
   },
@@ -2162,34 +2206,6 @@
    ]
   },
   {
-   "baslik": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-19T15:31+00:00",
-   "son": "2026-12-19T20:31+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Houthis claim attacks on 3 power stations in southwestern Saudi Arabia",
-     "link": "https://www.aa.com.tr/en/middle-east/houthis-claim-attacks-on-3-power-stations-in-southwestern-saudi-arabia/4164681",
-     "zaman": "2026-12-19T15:31+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-     "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-     "zaman": "2026-12-19T20:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2302,34 +2318,6 @@
    ]
   },
   {
-   "baslik": "Ukraine's drone chief Magyar on record Russian losses, isolating Crimea, and the future of war",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Kyiv Independent",
-    "The Kyiv Independent"
-   ],
-   "ilk": "2026-12-19T14:45+00:00",
-   "son": "2026-12-19T19:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Ukraine's drone chief Magyar on record Russian losses, isolating Crimea, and the future of war",
-     "link": "https://kyivindependent.com/ukraines-drone-chief-magyar-on-record-russian-losses-isolating-crimea-and-the-future-of-war/",
-     "zaman": "2026-12-19T14:45+00:00"
-    },
-    {
-     "kaynak": "The Kyiv Independent",
-     "baslik": "Ukraine's drone chief Magyar on record Russian losses, isolating Crimea, and the future of war",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWXh4dG9HSk93SVNXc2hQNU5zTDcwNnM1UHFOY1BRNGU5YlBsc2M1cDBSSjRLdWpzUVFOWjVseTFKNG1CRmN6bllXb0R0bU5wb3otd2o5VnVOT3BXY1NPYXl5X2tuYnVnV0QyQzJqQl9Od1o4a0lMeHhrLXVrLWN6eDFMX3cwQVZtdnNkanhYalBIOWFjOUJKaUFvTUdYby1Oc1lrZkdaMmNXbWt5bFd5aXJtdzZ4eFlxTEtkeQ?oc=5",
-     "zaman": "2026-12-19T19:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Zelenskyy’s Political Rival Quits as UK Envoy in Surprise Move",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2414,14 +2402,14 @@
    ]
   },
   {
-   "baslik": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region",
+   "baslik": "Houthis claim attacks on 3 power stations in southwestern Saudi Arabia",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Reuters",
+    "Anadolu (EN)",
     "The Times of Israel"
    ],
    "ilk": "2026-12-19T14:45+00:00",
-   "son": "2026-12-19T14:45+00:00",
+   "son": "2026-12-19T15:31+00:00",
    "hikaye": [
     "abd-iran-savasi"
    ],
@@ -2434,10 +2422,120 @@
      "zaman": "2026-12-19T14:45+00:00"
     },
     {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Houthis claim attacks on 3 power stations in southwestern Saudi Arabia",
+     "link": "https://www.aa.com.tr/en/middle-east/houthis-claim-attacks-on-3-power-stations-in-southwestern-saudi-arabia/4164681",
+     "zaman": "2026-12-19T15:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top"
+   ],
+   "ilk": "2026-12-19T17:15+00:00",
+   "son": "2026-12-20T11:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CNBC",
+     "baslik": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hNm9ncXNJUWhyZHl0TUEtYTZrU3lhS3ZKSU1EV00zRnpSRFRtVVNqNHFrMnVfWVRueXN1TkU3RVI4em82U0ZTZXNPN2k1eUFYQzJRS19vWnVrbWtjQlUzNFNScHhMdGRlX21TdUtyb3Ayamh6TzNoTG5R0gF_QVVfeXFMUEtHUnZ4bHljUnUxeXlWQ0lieHNFQ055Z1NvN2Voa3VHU2RiVk5YQm9WN1dWa0xhNkJXalB5S2JrZUp1TWJXV2p1RHg0dm1GUmNzaWEyUG9aSkpkVnpvTGlNdlo3WFNMYlBwR0d0am5fZ2VrYncxdHNVUlRPaXpkYw?oc=5",
+     "zaman": "2026-12-19T17:15+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+     "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+     "zaman": "2026-12-20T11:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "JD Vance booed and heckled at conservative conference in Arizona",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-19T22:15+00:00",
+   "son": "2026-12-20T11:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "US vice president heckled repeatedly during conservative conference in Arizona",
+     "link": "https://www.aa.com.tr/en/americas/us-vice-president-heckled-repeatedly-during-conservative-conference-in-arizona/4164843",
+     "zaman": "2026-12-19T22:15+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "JD Vance booed and heckled at conservative conference in Arizona",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
+     "zaman": "2026-12-20T11:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Pakistan and India summon diplomats over border incident",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Reuters"
+   ],
+   "ilk": "2026-12-20T09:16+00:00",
+   "son": "2026-12-20T11:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
      "kaynak": "Reuters",
-     "baslik": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
-     "zaman": "2026-12-19T14:45+00:00"
+     "baslik": "India summons Pakistan diplomat over border incident",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDNlb3g2LWxiMUFYb3RZV0FSdnFPZWdmM0pCem9HYXZEakFodlhOVTRfREZ0WTRhcTQ0MVhVWi0tTWotVk9Ham5ubFN0TFBRYWwySGRxMmZCdWQ5V2xIVTF4RXVsc294b2VodjY4c3o2RW9uakJNYXVydXN5R0V0d0NFTmxzak5lQk1VR0czVjFERGptakNUS2Z6dDl4M0EwWkE?oc=5",
+     "zaman": "2026-12-20T09:16+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "India and Pakistan summon diplomats over border gunfire incident",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDNlb3g2LWxiMUFYb3RZV0FSdnFPZWdmM0pCem9HYXZEakFodlhOVTRfREZ0WTRhcTQ0MVhVWi0tTWotVk9Ham5ubFN0TFBRYWwySGRxMmZCdWQ5V2xIVTF4RXVsc294b2VodjY4c3o2RW9uakJNYXVydXN5R0V0d0NFTmxzak5lQk1VR0czVjFERGptakNUS2Z6dDl4M0EwWkE?oc=5",
+     "zaman": "2026-12-20T10:45+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Pakistan and India summon diplomats over border incident",
+     "link": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
+     "zaman": "2026-12-20T11:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-20T11:01+00:00",
+   "son": "2026-12-20T11:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+     "link": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+     "zaman": "2026-12-20T11:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+     "link": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+     "zaman": "2026-12-20T11:01+00:00"
     }
    ]
   },
@@ -3452,28 +3550,44 @@
    ]
   },
   {
-   "baslik": "US strike on alleged drug boat in Caribbean kills four",
-   "kaynak_sayisi": 2,
+   "baslik": "More than 120 migrants from Myanmar, Bangladesh found on uninhabited Thai island",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Al Jazeera",
-    "Reuters"
+    "© Handout via AFP"
    ],
-   "ilk": "2026-12-20T03:31+00:00",
-   "son": "2026-12-20T04:45+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-20T11:01+00:00",
+   "son": "2026-12-20T11:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Reuters",
-     "baslik": "US strike on alleged drug boat in Caribbean kills four",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWG5Vbko1LVJnRXhmUU5ORjVRblVLMzdtYS12QnVkYjZ3MktHcUEtT09Rc09hZHRRdG03YW5fNTVkZkNKY3dUTEFfR2ROWm10XzlWZzAtdHBWVkU1WnJteC1QeXdSNGZiMU1veEgyaVVxbGJ5NWhJSnBWZDZfc0FTWWllNW9vcnEwdlZGWHBWVkhwNWk1?oc=5",
-     "zaman": "2026-12-20T03:31+00:00"
-    },
+     "kaynak": "© Handout via AFP",
+     "baslik": "More than 120 migrants from Myanmar, Bangladesh found on uninhabited Thai island",
+     "link": "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island",
+     "zaman": "2026-12-20T11:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "'There is no doubt': Romania blames Russia over Black Sea drone strikes",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Euronews"
+   ],
+   "ilk": "2026-12-20T11:01+00:00",
+   "son": "2026-12-20T11:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "US strike on alleged drug boat in Caribbean kills four",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
-     "zaman": "2026-12-20T04:45+00:00"
+     "kaynak": "Euronews",
+     "baslik": "'There is no doubt': Romania blames Russia over Black Sea drone strikes",
+     "link": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
+     "zaman": "2026-12-20T11:01+00:00"
     }
    ]
   },
@@ -5461,126 +5575,6 @@
      "baslik": "Won Hoong Chong, Lion Industries Corp BHD: Profile and Biography",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yTmJpSHozX0Q0TGJoZnkzXzU1MkVyM2dlRXMzT1dhaTBtOWhsV2VUWFkyZnVSeGxVY0g4R1hYSWtYVl8yU2o3UDYzU3M0WDNhYVFlblR4aXlHNUxESGc?oc=5",
      "zaman": "2026-12-20T06:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "How To Stop AI-Enabled Hackers From Stealing Your Money",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Forbes"
-   ],
-   "ilk": "2026-12-20T06:15+00:00",
-   "son": "2026-12-20T06:15+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Forbes",
-     "baslik": "How To Stop AI-Enabled Hackers From Stealing Your Money",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRWhsd1d2RnZMbU9XZEtyNXBtY21BUG9qN21UX3NnLVVoaDBzdVJ0OUI3eERDMmJaSzdkWjg4VFRZcDFreEVub0lrbm04UW9tS3VOVnZWZGpjUDgwMnVjeUk1YzdadTRPQ2NZV2lPcC1ta2JIeENTZXRQOXEzSmp6S3pIZGN0R0hrZ0plSTFqVzhCNGlYbTFZZE1jM3BQT2NqeElEbEdMdw?oc=5",
-     "zaman": "2026-12-20T06:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "7291.CJS - | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-20T01:01+00:00",
-   "son": "2026-12-20T05:45+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Petrolimex Joint Stock Tanker Co (PJT.HM) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sLTZzSzdzajh0WEtkTjd0TS02MUdoVnZHcU9aZFJFbmpXaVZraUtmOGtwUXJic2s3NUIyNXhOc0xkdG5qM2M5c2FKUklHQi1rM2kzbGRpTUxfdXVLWEREOXNkcXZlR2k5czY0?oc=5",
-     "zaman": "2026-12-20T01:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "6091.CJS - | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPekdzblJmOWYwSV9TYnlPbVhlY0haS1l0aWY0bl9lNy0tUDV0WDMwTDh0MlBMNXY5VVZXdl9CYnVsQ1ZnM250Y0hnamJ6czR6ZlhDcmpIYlM2dmFkbUlydGE0WmIwd08yVXhOcWZUbHEwbWx3em9nUm5GMDNNa0pKQURCUUstNFhVWEVUcWtaZlBCdw?oc=5",
-     "zaman": "2026-12-20T02:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "SALFACORP.CE - | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYV9lZ0ZERER2OTh5OFVpZUF1aGpKNVRWcjV3RmRYeHFNM095WWIzdF9LR25mUUF6aTJTRGpIeEhfTVpudEs0dmQ5eHRVRU9qb3ZQcHJSQWp2a3plbGR0Qkt2Ym1SQTRCMlRKd2dwY3NZQjlGTGFxWWU5THlxYUZvWFBVRzJCcmY1ODJnSjdiOA?oc=5",
-     "zaman": "2026-12-20T04:31+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "2418.CJS - | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPS1pPZmJxWHVRQURYel94VEZYZmlhUUEtNThpXzdZQ3luSHVmMTRIRmZnM252NW03YV9HdExZaFlqd3BkTmFsUHZvWDFIWUoyRENSMnYyMFJ6cTFFakZ5ZUNGMEVuUDZnOUZTNFZmR05oTFZvRms0MjRseVhOaXZES0c2Mk5Nclk?oc=5",
-     "zaman": "2026-12-20T04:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "8706.CJS - | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSDhBeHAtYVVQR2hVU2FscDhyRngxM2RVa3N2bS1ubWJ0eHdwbzdJUjlmSGRIQzNIWGZzckZCUXZQNjk5MG8xbmhUNmhVRnJGTnFwRDRRUGhfLXJpZmdYRkZwa041dU1tbktBY3J6N1dPUmNucm5XTEVMeWFPM05CSUsxX05PM2c?oc=5",
-     "zaman": "2026-12-20T05:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "7291.CJS - | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPclVsczZZYWtrSU4tMjEtTEdlMThQbmNZV0dycHN5WWtTc3h2WDhxX2NSbGlyODF6d3hFNDltb0FRdWsxa3VVVW1GY1FfWWNuUUUta0UzRVBrbHNYVmM3aGdsWngtb0dURmN4X0ZxbmI5bmhON0w5TU1LclJkbkdnMWE0T2RKdTQ?oc=5",
-     "zaman": "2026-12-20T05:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "How TSMC is turning Phoenix into nation's microchip capital",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Axios"
-   ],
-   "ilk": "2026-12-20T05:45+00:00",
-   "son": "2026-12-20T05:45+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Axios",
-     "baslik": "How TSMC is turning Phoenix into nation's microchip capital",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zcDNmWTNpZ2ktcHFLMGtYOFFodm5iY0tELWVYQm9QNVNqbmQweTI2RWhEX3o3YmJqYjhCLUt2TmVPSXgtZG5DVEFrRElsaU02VzJOMWh3Ym9EVVowd1BaZndZcjVjZlJZSnpRMm80MGt3Vzl0NWlGdEtqTQ?oc=5",
-     "zaman": "2026-12-20T05:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Karen Potts, Myers Industries Inc: Profile and Biography",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-19T21:31+00:00",
-   "son": "2026-12-20T05:31+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Karen I. Duckett, Duckett Design Group Inc: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhcEtWTnNoUUd3QWkzV1NWZ0x1T1hiclNRMmRXeXIwdUhoWmU5VVdwSm5qNmZQdmJ5Nnk2dDR2UUFhVWhGa3JodlNFTVR0aVRhVlpUMXhDOXRWUi1Dcmc?oc=5",
-     "zaman": "2026-12-19T21:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Karen Potts, Myers Industries Inc: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zN2pUZlVZYnR3dHB6WVlPRklPOVZaZkhXendkTnZhc0hpQTdwNTlidURIck8tMERpS3I2ck8tUWhEeXM4VEZieFNma29XTVlobFBPc0dFVU9uWXlXMlE?oc=5",
-     "zaman": "2026-12-20T05:31+00:00"
     }
    ]
   }
