@@ -1,9 +1,18 @@
 {
- "guncelleme": "2026-12-19T23:45+00:00",
+ "guncelleme": "2026-12-20T00:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2256,
- "hatali_akislar": {},
- "iki_kaynakli": 166,
+ "kume_sayisi": 2260,
+ "hatali_akislar": {
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Middle East Eye": "HTTP Error 429: Too Many Requests",
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News TR": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 165,
  "kumeler": [
   {
    "baslik": "Ukraine charges man over Kyiv car bomb that killed military commander",
@@ -182,7 +191,7 @@
    "hikaye": [
     "yz-ekonomisi"
    ],
-   "puan": 10.5,
+   "puan": 9.5,
    "linkler": [
     {
      "kaynak": "CNN",
@@ -224,7 +233,7 @@
    "hikaye": [
     "rusya-ukrayna"
    ],
-   "puan": 10.5,
+   "puan": 9.5,
    "linkler": [
     {
      "kaynak": "Reuters",
@@ -528,41 +537,6 @@
    ]
   },
   {
-   "baslik": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-19T08:45+00:00",
-   "son": "2026-12-19T17:45+00:00",
-   "hikaye": [
-    "kripto"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC",
-     "baslik": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92cW5rc3ZoWVlGZ2xpVWhDM3Nzbng3aTBnVkstYlE4U1RVeWJmMm9TMnRBZ1c3aVpkeXBqZmd2NktFS05LSk1hTDVmOGRhOWVsZmxWZmZ2ckFPcEowNmJuVkdSakVaVDRwelh2dlNuU1N2aDk0bVZpMElYYWjSAYIBQVVfeXFMUDk5Zk5NWHptdllIZ05nbi11eUhkaFhaTWs5T1ZpcVBnZjlVVlBKbzI5N2pDZmVHc1VGWWFwZTdIMEkxU3RucUtGUl9BYWZwMDRuT1pPSlI4UHlSTXMxTXN1dkN2T0NfbWxwcmdiaXQyNzJtZ1Qxa3NYLV80WHBrYU9hZw?oc=5",
-     "zaman": "2026-12-19T08:45+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-     "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-     "zaman": "2026-12-19T17:45+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-     "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-     "zaman": "2026-12-19T17:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "US says Somali refugees without permanent residence can be deported",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -639,6 +613,41 @@
      "baslik": "Rubio lays groundwork to deport Somali refugees from US",
      "link": "https://www.businessday.co.za/world/americas/2026-12-19-rubio-lays-groundwork-to-deport-somali-refugees-from-us/",
      "zaman": "2026-12-19T08:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-19T08:45+00:00",
+   "son": "2026-12-19T17:45+00:00",
+   "hikaye": [
+    "kripto"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC",
+     "baslik": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92cW5rc3ZoWVlGZ2xpVWhDM3Nzbng3aTBnVkstYlE4U1RVeWJmMm9TMnRBZ1c3aVpkeXBqZmd2NktFS05LSk1hTDVmOGRhOWVsZmxWZmZ2ckFPcEowNmJuVkdSakVaVDRwelh2dlNuU1N2aDk0bVZpMElYYWjSAYIBQVVfeXFMUDk5Zk5NWHptdllIZ05nbi11eUhkaFhaTWs5T1ZpcVBnZjlVVlBKbzI5N2pDZmVHc1VGWWFwZTdIMEkxU3RucUtGUl9BYWZwMDRuT1pPSlI4UHlSTXMxTXN1dkN2T0NfbWxwcmdiaXQyNzJtZ1Qxa3NYLV80WHBrYU9hZw?oc=5",
+     "zaman": "2026-12-19T08:45+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+     "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+     "zaman": "2026-12-19T17:45+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+     "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+     "zaman": "2026-12-19T17:45+00:00"
     }
    ]
   },
@@ -792,6 +801,39 @@
      "baslik": "Iran says 2 oil tankers catch fire after hitting naval mines in Strait of Hormuz",
      "link": "https://www.aa.com.tr/en/middle-east/iran-says-2-oil-tankers-catch-fire-after-hitting-naval-mines-in-strait-of-hormuz/4164434",
      "zaman": "2026-12-19T08:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "AP News",
+    "Al Jazeera",
+    "Reuters"
+   ],
+   "ilk": "2026-12-19T15:01+00:00",
+   "son": "2026-12-20T00:01+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzl1ODhIVTh1cE9aMW5QbmxseWpKM3pMZE4tcU9rUVhHWnkxbDh2ZkhsaWVrcG1semJyQWNpRmo3MF9MOGEtLWR2dFVNN2NXaGF5dURqLUd3SjRDb0htdUV2Sk5FTDJyZnEtX2UzSGhLQnA5RWUyeXQ3S0xPa2ktWTFMVmFJUUJrVHVodEkzQmswd3J0NUNLNEZnQQ?oc=5",
+     "zaman": "2026-12-19T15:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Six killed in Bangladesh as supporters of former PM Hasina clash with security forces",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUNKdElEQjY3djFic25tOWhrblB1cVlGMFpYbDhFYmlyR043SXN0ZTN6VXdKUTcwelpDSnI0TGpHWlFYVGlObEhzTW5EUFVXc211WWxzX1NzdjRyWEpjLUJpVEpDSDVVTVA0ZW4tRUJyZk42cWJuRHJRWVFfM200OUIxZTJYRklESE1aTUNUZzQ4WUwtZmNTeHJ0cEpzd3pGb1hDekI5VnlIV0NZdGtoU1lidmJBdw?oc=5",
+     "zaman": "2026-12-19T17:01+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+     "link": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+     "zaman": "2026-12-20T00:01+00:00"
     }
    ]
   },
@@ -3949,6 +3991,27 @@
    ]
   },
   {
+   "baslik": "Iran claims the US is arming dissidents. Is it true?",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Al Jazeera"
+   ],
+   "ilk": "2026-12-20T00:01+00:00",
+   "son": "2026-12-20T00:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Iran claims the US is arming dissidents. Is it true?",
+     "link": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+     "zaman": "2026-12-20T00:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "McDavid scores in OT to push Oilers past Mammoth 3-2",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -3987,6 +4050,27 @@
      "baslik": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREQ3STdRQTZ4eko5VFUxRzM5V0NmSU1kSDdtZ2YxeEo3M01Kbmhfc0pmMG1xdTRWMElxSkJZRk1LTmU1WEtlRzYyQ3BKNlBZWXl1VEZYR0tLeUxnQjBrWXd1VFRFSXl0ck9SNmlKdTJkeUtkRzJfa2ZtaHh1NTE2em5DeFpCaEpQSzc0Wk5ESGFZV0NzMG90RzVTaUl4YmYtVFo5UGFINkVWb3dWUXNaZjg0SGVwc25zSWY5WVZVa1dVdw?oc=5",
      "zaman": "2026-12-19T23:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Guardian World"
+   ],
+   "ilk": "2026-12-19T23:43+00:00",
+   "son": "2026-12-19T23:43+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+     "link": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+     "zaman": "2026-12-19T23:43+00:00"
     }
    ]
   },
@@ -5496,69 +5580,6 @@
      "kaynak": "Reuters",
      "baslik": "Rareview Dynamic Fixed Income ETF (RDFI.N) | Stock Price & Latest News",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1RVJTMGl4dGtKb1kwUDVGeWJLc1JoSG5Oc0s2TFJNdEJ4UG9PaVdsNjZ6NjBSTXRQX0I4WGc0aC01dHlFU290M1Z6aVVmcTlBU2ZsbG5LWDE?oc=5",
-     "zaman": "2026-12-19T20:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Israel to reconsider toppling Iranian regime, prioritize highly enriched uranium: Eisenkot adviser",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-19T20:15+00:00",
-   "son": "2026-12-19T20:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Israel to reconsider toppling Iranian regime, prioritize highly enriched uranium: Eisenkot adviser",
-     "link": "https://www.aa.com.tr/en/middle-east/israel-to-reconsider-toppling-iranian-regime-prioritize-highly-enriched-uranium-eisenkot-adviser/4164822",
-     "zaman": "2026-12-19T20:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Saudi-led coalition intercepts Houthi cruise missile, drone targeting Riyadh region",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-19T20:15+00:00",
-   "son": "2026-12-19T20:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Saudi-led coalition intercepts Houthi cruise missile, drone targeting Riyadh region",
-     "link": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-cruise-missile-drone-targeting-riyadh-region/4164821",
-     "zaman": "2026-12-19T20:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-19T20:15+00:00",
-   "son": "2026-12-19T20:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
      "zaman": "2026-12-19T20:15+00:00"
     }
    ]
