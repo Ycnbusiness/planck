@@ -277,10 +277,77 @@
    "id": "elenenler",
    "class": "—",
    "event": "Anthropic 2 trilyon $ (çıkar çatışması), Dune/Çin gösterimi (haber puanı 3), Sırbistan fabrika patlamaları–Rus istihbaratı (NYT tek kaynak + kopyalar), Japonya 7,2 deprem (hasar yok), Şili Anglo American maden (haber puanı 3), Japonya 3,5 mlr $ Ukrayna yardımı (soru oynamıyor)."
+  },
+  {
+   "id": "beyrut-hizbullah-eylem-olu",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {},
+   "lr": "soru yok",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Hizbullah destekçileri Beyrut'ta 20 günlük hükümet karşıtı eylemlerin en büyüğünü yaptı; dönüşte açılan ateşte en az 1 ölü (Reuters son başlığı 2), ordu saldırganı gözaltına aldı.",
+   "rationale": "Haber kapısı 4 → haber. Süreç sorusu doğrulanmış ayrıntıyla kurulamadı (hükümetin görevi kırmızı çizgi; silahsızlandırma takvimi teyitsiz). v2.2 §3–4: olasılıksız Dosya maddesi, 'Neden önemli'.",
+   "sources": [
+    "Reuters (başlık)",
+    "AP (başlık)",
+    "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112",
+    "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+    "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
+    "https://www.timesofisrael.com/liveblog_entry/at-least-1-killed-in-shooting-near-hezbollah-rally-in-beirut-shooter-arrested/"
+   ],
+   "yonlendirme": "Dosya",
+   "hikaye": "lubnan-hizbullah"
+  },
+  {
+   "id": "tahran-safadasht-arac-patlamasi",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "on-catisma-abd-iran-anlasma": [
+     20,
+     20
+    ]
+   },
+   "lr": "≈1",
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "Safadasht'ta araç patlaması: bir teknoloji uzmanı ve şoförü öldü (Tasnim/Fars); İran medyası suikast dedi, kimlik ve üstlenme doğrulanmadı.",
+   "rationale": "Haber kapısı 3 → Zayıf Sinyal.",
+   "sources": [
+    "https://www.timesofisrael.com/iranian-technological-specialist-killed-in-allegedly-targeted-car-blast-near-tehran/",
+    "Hürriyet, Sözcü, Milliyet (akış)"
+   ],
+   "yonlendirme": "Zayıf Sinyal",
+   "hikaye": "abd-iran-savasi"
   }
  ],
  "ogle_taramasi": {
   "donem": "20.12 07:00 → 12:30 TSİ",
   "not": "Öğle taraması: 1 Dosya maddesi (Cidde, ÖNEMLİ), 2 zayıf sinyal, 2 kırmızı çizgi kaydı. Ses ve İz kapalı (Anayasa §10.6, 07.12) → aday satırı yazılmadı."
+ },
+ "aksam_taramasi": {
+  "donem": "20.12 12:30 → 20:10 TSİ",
+  "not": "Akşam Dosya: 1 yeni madde (Beyrut), 1 zayıf sinyal (Tahran). Sicil ve risk sayıları oynamadı (Δ=0); sicil.py guncelle, risks.json, history.json değişikliği gerekmedi. Önemi ≥12 yeni olay yok. Elenen: Fransa'da önlenen saldırı (France 24 tek yayıncı), Gazze'de İsrail destekli milisler (Reuters özel haberi, tek kaynak), OpenAI Milenyum problemi iddiası (doğrulanmamış iddia), kabine toplantısı (yarın; olay değil). Yeni Peki Biz? sorusu yok. WebFetch France24/NPR/DW için izin hatası; teyit başlıklar + AFP/ToI metni."
  }
 }
