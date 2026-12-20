@@ -8,3 +8,8 @@ Her satır: yayın tarihi · ne yanlıştı · nasıl fark edildi · düzeltme n
 - Düzeltme: 20.12 Reel (sunucu, "Dün… yanılmışım") ve carousel (2. sayfa + açıklama). 19.12 gönderilerinin açıklamalarına düzeltme notu: Yusuf kararı bekliyor (yayımlanmış içerik değişikliği).
 - Sayı: açılış %40 kayıtta kalır ve karnede puanlanır; 20.12 %70 (Motor 65 + Claude +5).
 - Ders: yeni soru açarken "taraf yanıt vermedi" iddiası, son 72 saatte o tarafın kendi kanalında arama yapılmadan yazılmaz.
+
+## 20.12 · Günün Dosyası (yayın ÖNCESİ yakalandı)
+- Yanlış olacaktı: Lübnan maddesinde "eylemler başladığından beri ilk can kaybı". Al Jazeera 01.12: Hizbullah yanlısı eylemde bir Lübnan askeri ölmüştü.
+- Fark eden: akşam turu doğrulaması. Düzeltme: iddia çıkarıldı, başlık "ateş açıldı" oldu.
+- Ders: "ilk" ve "en büyük" gibi üstünlük iddiaları, eylem dizisinin başından beri taranmadan yazılmaz.

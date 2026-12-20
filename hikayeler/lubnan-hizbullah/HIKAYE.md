@@ -13,6 +13,7 @@ _Doldurulacak._
 | Tarih | Kim | Ne (kendi cümlemizle) | Yön | Bedel | Ağırlık | Kaynak |
 |---|---|---|---|---|---|---|
 | 20.12.2026 | Hizbullah destekçileri | 20. günündeki hükümet karşıtı eylemlerin en büyüğü Beyrut'ta; dönüşte açılan ateşte en az 1 ölü, ordu saldırganı gözaltına aldı | silahsızlandırmaya karşı baskı | bedelli (sokak, can kaybı) | orta | Reuters, AP, DW, NPR, France 24, AFP/Times of Israel |
+| 2026-12-20 | Hizbullah | Beyrut'ta 20 günlük eylemlerin en büyüğü; dönüşte açılan ateşte en az 1 ölü, saldırgan gözaltında (1 Aralık'ta da bir asker ölmüştü) | gerilim | soru yok | orta | Reuters, AP, DW, NPR, Times of Israel |
 
 ## Denge
 _Olumlu / olumsuz hangisi ağır basıyor ve neden._
