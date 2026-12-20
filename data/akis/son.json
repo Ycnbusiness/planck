@@ -1,10 +1,64 @@
 {
- "guncelleme": "2026-12-20T13:31+00:00",
+ "guncelleme": "2026-12-20T13:45+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 1907,
- "hatali_akislar": {},
- "iki_kaynakli": 126,
+ "kume_sayisi": 1904,
+ "hatali_akislar": {
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 129,
  "kumeler": [
+  {
+   "baslik": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Anadolu (EN)",
+    "CNBC Top",
+    "CNBC World",
+    "Reuters"
+   ],
+   "ilk": "2026-12-20T07:15+00:00",
+   "son": "2026-12-20T13:45+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 12.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
+     "zaman": "2026-12-20T07:15+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Houthi drone targets gas facility in Jeddah: Saudi-led coalition",
+     "link": "https://www.aa.com.tr/en/americas/houthi-drone-targets-gas-facility-in-jeddah-saudi-led-coalition/4164957",
+     "zaman": "2026-12-20T08:15+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+     "link": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+     "zaman": "2026-12-20T09:45+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+     "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+     "zaman": "2026-12-20T13:31+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+     "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+     "zaman": "2026-12-20T13:45+00:00"
+    }
+   ]
+  },
   {
    "baslik": "Jordan executes 3 men over deadly church attack, 6 others for separate terror offenses",
    "kaynak_sayisi": 5,
@@ -67,48 +121,6 @@
      "baslik": "Jordan executes 3 men over deadly church attack, 6 others for separate terror offenses",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTzFTcHd6NDlmQTVQbl9tZmFlelBrek5Wa3lEN0trOFd2RWYzOTRlLVNlRFluTmYtY05OU2dkLThYbmhiNThoMmhjdlJXaHNIOFJIQTNqdEpQMUI1X1hVUExPc1IxWE9KTnFtRHhGZFMtOVp2blpOdERkYzVPLUtaR3pmNGVodEFZLWNzWTROOGJ6cnEwQjJfWmJTVkgxemxiYVBB0gGoAUFVX3lxTE9lTERON0phTy14cGktUlhVMjluLV9UQ1k3M0h6eGZKSGZuR0Y0Z0dRdDhXemUwN2F4THRzQXlpZTk3X1lkTTUyWlA2SHpCLUZXMmlHbThkM2hzcXN6clY0dy1YNXdUcUpMWVNtay1nRmxfSzFTM0JENkJKYnFBNXpHdU55V3RHRFhNZ0ludXhHOVl2UUN0NG5ROGZsSlF6czlPM0twckVVTQ?oc=5",
      "zaman": "2026-12-20T08:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)",
-    "CNBC Top",
-    "Reuters"
-   ],
-   "ilk": "2026-12-20T07:15+00:00",
-   "son": "2026-12-20T13:31+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 10.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
-     "zaman": "2026-12-20T07:15+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Houthi drone targets gas facility in Jeddah: Saudi-led coalition",
-     "link": "https://www.aa.com.tr/en/americas/houthi-drone-targets-gas-facility-in-jeddah-saudi-led-coalition/4164957",
-     "zaman": "2026-12-20T08:15+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-     "link": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-     "zaman": "2026-12-20T09:45+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-     "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-     "zaman": "2026-12-20T13:31+00:00"
     }
    ]
   },
@@ -467,46 +479,6 @@
    ]
   },
   {
-   "baslik": "Three people survive strike on drug boat in Pacific, US military says",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "AP News",
-    "Anadolu (EN)",
-    "Bloomberg.com",
-    "Reuters"
-   ],
-   "ilk": "2026-12-19T20:15+00:00",
-   "son": "2026-12-19T22:15+00:00",
-   "hikaye": [],
-   "puan": 8,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "3 survive US military strike on suspected drug-trafficking vessel in Eastern Pacific",
-     "link": "https://www.aa.com.tr/en/americas/3-survive-us-military-strike-on-suspected-drug-trafficking-vessel-in-eastern-pacific/4164816",
-     "zaman": "2026-12-19T20:15+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2RYVU9QMU96TWN3OVB5eUVIMTdmT0FrNEpIS0pBZzMzMVdQWHN6QkVUeml6M3hfSmk0SGFoQVcyNVFncnczaEhkTE16dGczLW5TZ3k3ckJqR1R4YnctTjZvdGgwOVJPMzBTT0lGU201RnRZREE5TTRPUGpWWmt5dzRlM195S2pOY0x0UE5jX3BjRzB4ak95WmNyQzZxcGZrTHZxa2VaZHROelU?oc=5",
-     "zaman": "2026-12-19T20:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Three People Survive US Strike on Suspected Drug-Smuggling Boat",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX0s1NmFGYlRuSzd6RVZoLXkyNzNLTk44VWlVeXo3cUEzM0FWYmt0SE5TVktIelFmVWZMdEsyeTUtUnRwUjhKbUF2THliN3JNZXpKcmhtLTZRb0gwZUZ4a3Jjb3BnN3ZzcXVIMW1WbzkwUjZ4MWhNdnhVSG9TU3FLckVCZ3VlNm1FVGRzSXdod1ZhcGV4Ti1iR2c1ZXJSY2xHV3FYSmZSeHhPLUpmZU96MVc2SFM?oc=5",
-     "zaman": "2026-12-19T21:31+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Three people survive strike on drug boat in Pacific, US military says",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1lETGFGQnNWRWFDTGF4dG9heFd6ckVFS3A4QWFCNzZsTndZM0pXV0NDM2FzXzNfOThoT3NhUHROSERoTW0tSkVMNy1VcS13NGFqNTR2NXVkRnBBdktiVXQxWDdsUF8xN2pHTTh1ak1iZ2U1dkExUFB1YkpEeVY4bHl5WmtPdHVRbmJlZ29oYlZwUEFlcE9LZkNuTHBhbTBrT09nNWpzSkpWNi14QS1KOHA4NGhvQmFVMWRR?oc=5",
-     "zaman": "2026-12-19T22:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Magnitude 7.2 earthquake strikes off northern Japan",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -542,37 +514,68 @@
    ]
   },
   {
-   "baslik": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+   "baslik": "US Vice President JD Vance booed and heckled during his speech",
    "kaynak_sayisi": 3,
    "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "CNBC World"
+    "Al Jazeera",
+    "Anadolu (EN)",
+    "France 24"
    ],
-   "ilk": "2026-12-19T20:15+00:00",
-   "son": "2026-12-19T22:45+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 7.5,
+   "ilk": "2026-12-19T22:15+00:00",
+   "son": "2026-12-20T13:45+00:00",
+   "hikaye": [],
+   "puan": 7,
    "linkler": [
     {
-     "kaynak": "CNBC Top",
-     "baslik": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-     "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-     "zaman": "2026-12-19T20:15+00:00"
+     "kaynak": "Anadolu (EN)",
+     "baslik": "US vice president heckled repeatedly during conservative conference in Arizona",
+     "link": "https://www.aa.com.tr/en/americas/us-vice-president-heckled-repeatedly-during-conservative-conference-in-arizona/4164843",
+     "zaman": "2026-12-19T22:15+00:00"
     },
     {
-     "kaynak": "CNBC World",
-     "baslik": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-     "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-     "zaman": "2026-12-19T20:31+00:00"
+     "kaynak": "Al Jazeera",
+     "baslik": "JD Vance booed and heckled at conservative conference in Arizona",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
+     "zaman": "2026-12-20T11:01+00:00"
     },
     {
-     "kaynak": "CNBC",
-     "baslik": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tWG9oVzVLcnBtT1oyU21QODhCcUZJMHJuek9jQ251ZlBDTDlsbkRRQmVtUGJhV1JRM2dpdW5wRHM2YWlkaU9yb0FzLWNNX3pXeUd2OUwtVmE2d3hXNmk2SmtyY1lTc2hHcXlkaTdqNTAzb2xXVGfSAXtBVV95cUxPbUVteGM0ZWswcXYyWkNmaEVnZENyc2FhT1FaWk85SUZ0QzB6QjhGbjU2SUtFekdGcURVOFoxcWNka0toX2tnZHJaQ2xkRjhCdjhkOWlESWVpUlRWN3ZfOUxlajhXLUJncVdadkFSMlZ2aGVycy1YWms1a1k?oc=5",
-     "zaman": "2026-12-19T22:45+00:00"
+     "kaynak": "France 24",
+     "baslik": "US Vice President JD Vance booed and heckled during his speech",
+     "link": "https://www.france24.com/en/us-vice-president-jd-vance-booed-and-heckled-during-his-speech",
+     "zaman": "2026-12-20T13:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Euronews",
+    "The New York Times"
+   ],
+   "ilk": "2026-12-20T07:01+00:00",
+   "son": "2026-12-20T13:45+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "Fire breaks out near Lebanese government HQ as Hezbollah supporters protest in Beirut",
+     "link": "https://www.euronews.com/video/2026/12/18/fire-breaks-out-near-lebanese-government-hq-as-hezbollah-supporters-protest-in-beirut",
+     "zaman": "2026-12-20T07:01+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Thousands of Hezbollah supporters protest outside government HQ in Beirut",
+     "link": "https://www.aa.com.tr/en/middle-east/thousands-of-hezbollah-supporters-protest-outside-government-hq-in-beirut-/4165153",
+     "zaman": "2026-12-20T13:04+00:00"
+    },
+    {
+     "kaynak": "The New York Times",
+     "baslik": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOajBXWFA4akFmbTJjNEU3ZWppSzV0elV1UW1jdE5fUFFGNkF5RzB4eDhqYUhFRGhGUTJwR1J5dWdFRDhRb1RJLW9tbFBTdWFJaXRmeXBUMU9XUWFXbXBXLUIyT3pfZ0ZzNElLYlV1cnJwbUI5N3pJVXRYaFR5X3BrN2hndk5jY3Y0Y0JJSm9RQ1JlbTVK?oc=5",
+     "zaman": "2026-12-20T13:45+00:00"
     }
    ]
   },
@@ -739,39 +742,6 @@
    ]
   },
   {
-   "baslik": "136-year-old water main break in Brooklyn opens giant sinkhole, shifts building",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CBS News",
-    "Fox News",
-    "NBC News"
-   ],
-   "ilk": "2026-12-19T20:31+00:00",
-   "son": "2026-12-20T11:45+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "NBC News",
-     "baslik": "Huge sinkhole opens up in Brooklyn after water main break; 4 buildings evacuated",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS18xZHBSLV84dDgzXzltS1Axc3ZUMUY0cWZrN3FKR0NTVTRXb1F0SnJ4ZWpBZFYzc3czdDlrZndCbmJKa0swSUI4V1lseXhIMEJ2RmVqTmhHbFdoT3RSWEowS3IyZzM4RXZHb0ptUk5Qc3VrUGxjUjE1aUVuTnlpOXhTUDFVa2lhcUIyX2VfbVVLM3V6THpwdFhCc0tQREU4LVo0djRCbEEtRlZfVXpqVWJKZ2lwZw?oc=5",
-     "zaman": "2026-12-19T20:31+00:00"
-    },
-    {
-     "kaynak": "CBS News",
-     "baslik": "Massive sinkhole opens, building evacuated after water main break in Brooklyn, city officials say",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORlJXX2pzTkVVSm9Fd3NsSFpUVUFSNUFXM2plZkxFakp1NkcwV2JQZVRVeEswVVJJdEJ2MFV4dGFPNU9FdDBSWi1Zdlo4bE1nM2lNcDlzUDVNYk9CVkhIclFpemRHMkJydDQxWWdXcG9McTZTdUJ3WkFZdDFpUVhGNC1tN1d0SmlmZDNGNTJxRHI?oc=5",
-     "zaman": "2026-12-19T22:01+00:00"
-    },
-    {
-     "kaynak": "Fox News",
-     "baslik": "136-year-old water main break in Brooklyn opens giant sinkhole, shifts building",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTml0Y3MyUjhXMnRfNW1DMlMzMGd3dk8tVUN5c01hQ0VxdjNEVkNWVnJlS0NielNQY0J6QUN3enJZTm5hVTByNDRJMmd4R1A1STVrbVhFWU83bDl6dnBJOHZ0NGZVLUJHVzEwdFc3bXNZVlRLeWVjajdkSVl1U3N3T2tYRnlvU21qb1FjMjR4LTJYRHB3NjBIRlNNWExTUVphYklYSNIBqgFBVV95cUxOamVLeVN4ZlBTcG9HXzBaNFBqTFB2c2hNWldEbmNNMnRkc1dGZVh0SWtVanRUdVdtaGxGeUI3WkdRY1VBa19yeGFiOXpRUmZIeTNIVkhZbXBNS2hhU1o3OUU1WXBJYkU3Njh6a0FZdkdhNzNnc2E2LXMzWFcyOUVkUW51UzdLNWxOd3hQQmtaRGVnRmdiZmlmLTRUclJ1dVR4bUpfMV8tVm9CQQ?oc=5",
-     "zaman": "2026-12-20T11:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -873,6 +843,34 @@
      "baslik": "At least 29 police officers injured as Israeli anti-government protests turn violent",
      "link": "https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent",
      "zaman": "2026-12-20T08:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Foiled attack targeted political figures and media outlets, French interior minister Nuñez says",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "France 24",
+    "© Aurelien Morissard, AP"
+   ],
+   "ilk": "2026-12-20T13:45+00:00",
+   "son": "2026-12-20T13:45+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "France 24",
+     "baslik": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
+     "link": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
+     "zaman": "2026-12-20T13:45+00:00"
+    },
+    {
+     "kaynak": "© Aurelien Morissard, AP",
+     "baslik": "Foiled attack targeted political figures and media outlets, French interior minister Nuñez says",
+     "link": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
+     "zaman": "2026-12-20T13:45+00:00"
     }
    ]
   },
@@ -1809,6 +1807,86 @@
    ]
   },
   {
+   "baslik": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-19T20:31+00:00",
+   "son": "2026-12-19T22:45+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+     "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+     "zaman": "2026-12-19T20:31+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tWG9oVzVLcnBtT1oyU21QODhCcUZJMHJuek9jQ251ZlBDTDlsbkRRQmVtUGJhV1JRM2dpdW5wRHM2YWlkaU9yb0FzLWNNX3pXeUd2OUwtVmE2d3hXNmk2SmtyY1lTc2hHcXlkaTdqNTAzb2xXVGfSAXtBVV95cUxPbUVteGM0ZWswcXYyWkNmaEVnZENyc2FhT1FaWk85SUZ0QzB6QjhGbjU2SUtFekdGcURVOFoxcWNka0toX2tnZHJaQ2xkRjhCdjhkOWlESWVpUlRWN3ZfOUxlajhXLUJncVdadkFSMlZ2aGVycy1YWms1a1k?oc=5",
+     "zaman": "2026-12-19T22:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "US Senate confirms more than 100 Trump's executive branch nominees",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "France 24"
+   ],
+   "ilk": "2026-12-20T06:31+00:00",
+   "son": "2026-12-20T13:45+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX2hfNHo0UmFWeFhBRkI5eEN3aGQta090VXhPa2prQWlHNDl5RWVITHgxRVRaekFhS0xNRTltX2p4S21ZMUF3WldCTVZtbzZ0Smc1TjRvRHJsWkRoeHZnUi1PandKd1ZmRXRPdjI4UXdQb0libjhESEVtREJQYzBGNzEtUzB0RXpWcWI5UjdITTBsSVNVM1lUTEZrNjlJbHRET0ZFTk1JVVBEZU5falk1WUlOTF9qb3BRamQ0?oc=5",
+     "zaman": "2026-12-20T06:31+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "US Senate confirms more than 100 Trump's executive branch nominees",
+     "link": "https://www.france24.com/en/us-senate-confirms-more-than-100-trump-s-executive-branch-nominees",
+     "zaman": "2026-12-20T13:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "İsrail'de Netanyahu destekli protestolar: Eisenkot'tan 'teslim olmayacağım' sözü",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC",
+    "BBC Türkçe"
+   ],
+   "ilk": "2026-12-20T10:31+00:00",
+   "son": "2026-12-20T13:45+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "BBC Türkçe",
+     "baslik": "İsrail'de Netanyahu destekli protestolar: Eisenkot'tan 'teslim olmayacağım' sözü",
+     "link": "https://www.bbc.com/turkce/articles/c51kk33klgrjo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-20T10:31+00:00"
+    },
+    {
+     "kaynak": "BBC",
+     "baslik": "İsrail'de Netanyahu destekli protestolar: Eisenkot'tan 'teslim olmayacağım' sözü",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhc2hsd1lhN2FwaW11WGE2c3BVQVlkalk1MmJaX1FqVzZDSEdpSGRFZTVkTjBINWRhRVNWajNENFFUTDZSeE1mRk9iUFdxdXZSR05xM1BJc2NGcWNKRFE?oc=5",
+     "zaman": "2026-12-20T13:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "İsrail'de Eisenkot hükümetine karşı protestoda onlarca yaralı",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -1934,32 +2012,6 @@
      "kaynak": "BBC World",
      "baslik": "Anglo American copper mine in Chile ordered to suspend operations after spill",
      "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-20T13:04+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Thousands of Hezbollah supporters protest outside government HQ in Beirut",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Euronews"
-   ],
-   "ilk": "2026-12-20T07:01+00:00",
-   "son": "2026-12-20T13:04+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Fire breaks out near Lebanese government HQ as Hezbollah supporters protest in Beirut",
-     "link": "https://www.euronews.com/video/2026/12/18/fire-breaks-out-near-lebanese-government-hq-as-hezbollah-supporters-protest-in-beirut",
-     "zaman": "2026-12-20T07:01+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Thousands of Hezbollah supporters protest outside government HQ in Beirut",
-     "link": "https://www.aa.com.tr/en/middle-east/thousands-of-hezbollah-supporters-protest-outside-government-hq-in-beirut-/4165153",
      "zaman": "2026-12-20T13:04+00:00"
     }
    ]
@@ -2179,6 +2231,32 @@
    ]
   },
   {
+   "baslik": "136-year-old water main break in Brooklyn opens giant sinkhole, shifts building",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CBS News",
+    "Fox News"
+   ],
+   "ilk": "2026-12-19T22:01+00:00",
+   "son": "2026-12-20T11:45+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CBS News",
+     "baslik": "Massive sinkhole opens, building evacuated after water main break in Brooklyn, city officials say",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORlJXX2pzTkVVSm9Fd3NsSFpUVUFSNUFXM2plZkxFakp1NkcwV2JQZVRVeEswVVJJdEJ2MFV4dGFPNU9FdDBSWi1Zdlo4bE1nM2lNcDlzUDVNYk9CVkhIclFpemRHMkJydDQxWWdXcG9McTZTdUJ3WkFZdDFpUVhGNC1tN1d0SmlmZDNGNTJxRHI?oc=5",
+     "zaman": "2026-12-19T22:01+00:00"
+    },
+    {
+     "kaynak": "Fox News",
+     "baslik": "136-year-old water main break in Brooklyn opens giant sinkhole, shifts building",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTml0Y3MyUjhXMnRfNW1DMlMzMGd3dk8tVUN5c01hQ0VxdjNEVkNWVnJlS0NielNQY0J6QUN3enJZTm5hVTByNDRJMmd4R1A1STVrbVhFWU83bDl6dnBJOHZ0NGZVLUJHVzEwdFc3bXNZVlRLeWVjajdkSVl1U3N3T2tYRnlvU21qb1FjMjR4LTJYRHB3NjBIRlNNWExTUVphYklYSNIBqgFBVV95cUxOamVLeVN4ZlBTcG9HXzBaNFBqTFB2c2hNWldEbmNNMnRkc1dGZVh0SWtVanRUdVdtaGxGeUI3WkdRY1VBa19yeGFiOXpRUmZIeTNIVkhZbXBNS2hhU1o3OUU1WXBJYkU3Njh6a0FZdkdhNzNnc2E2LXMzWFcyOUVkUW51UzdLNWxOd3hQQmtaRGVnRmdiZmlmLTRUclJ1dVR4bUpfMV8tVm9CQQ?oc=5",
+     "zaman": "2026-12-20T11:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Belarus smuggler balloon hits Ryanair plane in Lithuania airport",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2337,32 +2415,6 @@
      "baslik": "The Mystery of the Ulfberht swords: Who forged the Vikings’ weapons?",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZE1mcjZEenNKY2tndzdpdGdFZlZhdEFVNmRKQ0tFSnpJNlV4VTRuVjVTMFpfLVhIZDRLX1RYZERaWlY3NGhrSGl5eno1QmRJMlozTEt0ZU5DazYxSjF0MEw2cFRfVjNEcU1qbzhWclZDVlpwVkxaaGV5TjN3cW5IaVZOeXlnTDR0V2ZEZGFBUWxNVTJnUTNFNE1VcEVaek5JRUlJdlBVcFhsTWM?oc=5",
      "zaman": "2026-12-20T11:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "JD Vance booed and heckled at conservative conference in Arizona",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-19T22:15+00:00",
-   "son": "2026-12-20T11:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "US vice president heckled repeatedly during conservative conference in Arizona",
-     "link": "https://www.aa.com.tr/en/americas/us-vice-president-heckled-repeatedly-during-conservative-conference-in-arizona/4164843",
-     "zaman": "2026-12-19T22:15+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "JD Vance booed and heckled at conservative conference in Arizona",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
-     "zaman": "2026-12-20T11:01+00:00"
     }
    ]
   },
@@ -2795,6 +2847,90 @@
    ]
   },
   {
+   "baslik": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "CNBC World"
+   ],
+   "ilk": "2026-12-20T13:45+00:00",
+   "son": "2026-12-20T13:45+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+     "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+     "zaman": "2026-12-20T13:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "2 killed in car explosion in Iran’s Tehran Province",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-20T13:45+00:00",
+   "son": "2026-12-20T13:45+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "2 killed in car explosion in Iran’s Tehran Province",
+     "link": "https://www.aa.com.tr/en/middle-east/2-killed-in-car-explosion-in-iran-s-tehran-province/4165122",
+     "zaman": "2026-12-20T13:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Yong-Su Kwon, Polaris AI Corp: Profile and Biography",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg"
+   ],
+   "ilk": "2026-12-20T13:45+00:00",
+   "son": "2026-12-20T13:45+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Yong-Su Kwon, Polaris AI Corp: Profile and Biography",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvaE42X0FDVTRyZENpdjdPekY5d1NyQW1GU0xocHQ2OUMyTmxUWjZmRTY2Q0lxT0FwQW9JazlncVdXd0ZnOGJpR2k2Nkk0anY5ZUlNUzJta1lEc05pOUE?oc=5",
+     "zaman": "2026-12-20T13:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ukraine U-turn as Europe minister Chentsov embraces decoupling EU membership bid from Moldova",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "The Kyiv Independent"
+   ],
+   "ilk": "2026-12-20T13:45+00:00",
+   "son": "2026-12-20T13:45+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "The Kyiv Independent",
+     "baslik": "Ukraine U-turn as Europe minister Chentsov embraces decoupling EU membership bid from Moldova",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS21vSlh0bVBFUzFrS2RlMVBQd21MS211X1pKbDhiZnpUajVhZnhPTzhCeEdHVmxkU19hNjlWNzBNbzhRQ3B2cGpyN2ZKbFVwdDdwcm5udF9EaGV3R203NzlsMExkNEEyTHRMNmc5cUhnOHU1bndUTE56elNMZmFkUFJra05KU092QlNXTTNZRXBHTE5zYWtvNmUtWHdocFZBTElRMkNVQlk3TTlPUFJrUXRyWEd6Vk1xN3JwRlpQUQ?oc=5",
+     "zaman": "2026-12-20T13:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Treasury says Haredi draft exemption plan won't ease reservist burden, risks billions in damage",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -2923,6 +3059,27 @@
      "baslik": "Deadly car explosions near Tehran; unconfirmed report says two scientists killed",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzQlBIV0Q3S3pzLUVobndRaTJ3QlZJYlo2X3dhTndmX2QzLXlLMUdyNnphTlFncjZZVFNDMWI3M2dPUXlLcUhmaWhBNHRFeElKQ0RHYkJB?oc=5",
      "zaman": "2026-12-20T13:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Guardian World"
+   ],
+   "ilk": "2026-12-20T13:30+00:00",
+   "son": "2026-12-20T13:30+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+     "link": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+     "zaman": "2026-12-20T13:30+00:00"
     }
    ]
   },
@@ -5101,153 +5258,6 @@
      "baslik": "$400 for rim damage? Hertz's AI scanners face scrutiny",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRzh3ZGE4TlZjS2pjeURqWlRkN3ZpalJWaFptdTlHcTQyLUhUNnZOa2I3eThkeUxranlYN0E1aE9mcEh4bW1nc05MOUhjRk5qWl9QTEpqRWtPQ3BRcEZFMHZYcGU4eTl1RTdDMi15X0kyQ0M1bjdyZHh0WE13TzhzMW02UlNKeGU5dmJBazB3VG05dGdIQnZ2MU9id292QzkyWEhlUklEcw?oc=5",
      "zaman": "2026-12-20T10:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Türkiye announces world’s 1st hybrid-propulsion missile system",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-20T10:15+00:00",
-   "son": "2026-12-20T10:15+00:00",
-   "hikaye": [
-    "turkiye-ekonomi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Türkiye announces world’s 1st hybrid-propulsion missile system",
-     "link": "https://www.aa.com.tr/en/science-technology/turkiye-announces-world-s-1st-hybrid-propulsion-missile-system/4165039",
-     "zaman": "2026-12-20T10:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Stalin is back in fashion in Russia",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-20T10:15+00:00",
-   "son": "2026-12-20T10:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Stalin is back in fashion in Russia",
-     "link": "https://kyivindependent.com/stalin-is-back-in-fashion-in-russia/",
-     "zaman": "2026-12-20T10:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Japan pledges $3.5 billion World Bank 2027 budget support to Ukraine, Zelensky says",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-20T10:15+00:00",
-   "son": "2026-12-20T10:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Japan pledges $3.5 billion World Bank 2027 budget support to Ukraine, Zelensky says",
-     "link": "https://kyivindependent.com/japan-pledges-3-5-billion-world-bank-2027-budget-support-to-ukraine-zelensky-says/",
-     "zaman": "2026-12-20T10:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "\"I'm not sure if many Europeans understand just how dangerous moment we are in now is\": Kremlin insider explains why Putin sees Europe as party to war – The Guardian",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Euromaidan Press"
-   ],
-   "ilk": "2026-12-20T10:15+00:00",
-   "son": "2026-12-20T10:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Euromaidan Press",
-     "baslik": "\"I'm not sure if many Europeans understand just how dangerous moment we are in now is\": Kremlin insider explains why Putin sees Europe as party to war – The Guardian",
-     "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQWVJyLUlNV0ltcFpJUVUtVkJoczNuQjBuSld5a2xsR3V0bHIzQXF0RUVNZ0k5ZkF3clF1STY0T2g1MHYwTVN0WEEyZjNZSUEtWmhSOE1NYS1fMWJkdi00LV9EdmZJUnJpcEIyQThQOW5NX0RYemVzaURUczBnaUNkS0hIWmVnVVVPelJVeGJRZlU4VkJ6Ym9SSDJfQ3N0X0NjdkgwMExMbzFzU0ZXc0lSZHNXS1JhZVlTVXpTWjhqSlJXU1pPQ09LR29TWXg5VTk3bUd5MW9ZWm4tTTdSeTlUSTQ4UnRJTTNJTFZSWnNCcVNWOXEzdlVyeVFaSkxUNnRZM1FtV0ZDOWpCSWhoXzg2UWQ5bzAyVmQ4VTgxalZacFFDUkdISVE?oc=5",
-     "zaman": "2026-12-20T10:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ukrainian automated turret spots Russian drones 5–6 kilometers away and calculates lead by itself. Once it opens fire, 70% of targets go down, commander says",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Euromaidan Press"
-   ],
-   "ilk": "2026-12-20T10:15+00:00",
-   "son": "2026-12-20T10:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Euromaidan Press",
-     "baslik": "Ukrainian automated turret spots Russian drones 5–6 kilometers away and calculates lead by itself. Once it opens fire, 70% of targets go down, commander says",
-     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQQkxJMEFqZmkzdFdQM3Y1OTBoSmpyT29fUFFwVEZ5NDNQQTRDdHRBb3o1R2ZKSXhlVHV1VWJ4cWswdHJ0YVZCVEJuRmFnVFh2N2w4U0ZZanFMMGo0UzA1ckVmQ1BULUN5Sy1BZkw4M29DUjBUbk5qR18xRnEyQ2ZYcTAxQzJXNXVuaUJEaVlvcGFOUDNCQ2NqNjJvMEdnYlVFTmJGanhUY2FLQ3RvWTMxYU1ZR0R6VkN2MERqMWtZdTREazA2dldwVWtMZ3A0TjNja2tvR3dIZmo0Z04yZkNhT1I3Tm5EVWhxVVhFTmljOUR6bTBmYTY3d0w3MVZHR3ExUHRZWDM3cFdNWXdzZTlKX2V5U1RYb1prTThXWldR?oc=5",
-     "zaman": "2026-12-20T10:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Iran's Factories Lose Power as Gas Shortages Worsen",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Crude Oil Prices Today | OilPrice.com"
-   ],
-   "ilk": "2026-12-20T10:15+00:00",
-   "son": "2026-12-20T10:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Crude Oil Prices Today | OilPrice.com",
-     "baslik": "Iran's Factories Lose Power as Gas Shortages Worsen",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUmpqSDRBRmxUc2cxd1VEdGh4VGZnNEhZeWZpZU93QThBTzZVTWJKQklSYW13WnVsWTZtZWFoNHlHdHJsSXh4UTBWOHVpd0RYTmV3MEhrQUFvODFQYXNob2tBZERQcGRLN1B4WVZLNkVNa09vS2p5ZGRBZTBSNGNpOFIyTmpwX0ZzcEl6bWdwXzVVOS1MejhRcmNhY1VLcXNhVUZpQ0FRRHh1QdIBrwFBVV95cUxPVlJ4aDJSNlc0MmVNTXlIcjVPVWhHYzIzYnFWSGFlcHFhOERnRm1aenNTc3NZMHRIVzdITmJZRFY3Rkx0TE85Y01UcW51bW9SMVFNQ0QtS3BsdEREWllPVGt3RWhVTzRGRlQ2amtqSU9YdXY5cmg4WlhtdTdLOGo5YVFZUjRhR3lrUWtRTHc4cmVkNVpwWVUxRjc0S2I4WlVUano4ZEFUYWs5Z2pLdVdB?oc=5",
-     "zaman": "2026-12-20T10:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "China & Taiwan Update, December 18, 2026",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Institute for the Study of War"
-   ],
-   "ilk": "2026-12-20T10:15+00:00",
-   "son": "2026-12-20T10:15+00:00",
-   "hikaye": [
-    "tayvan-siyaset"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Institute for the Study of War",
-     "baslik": "China & Taiwan Update, December 18, 2026",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQem9nZE9VZk1RcWtkc2VpTGQ3UVZaaGxSUGp0aERGbTRJbE5WVTA2NUN3NmU5RUE1RWIyTGlvMnEwUVVPLWhnRzZBUlI5WUFvakZ3M1BFNGYyT2tMUDhDeWVWRnQ2RDR4OXRZaUhqdHRRR2ZIOUFHN2lVOUg2UjNTZ2NxZ0hxNFJvVk1ZWnN1b1h3dw?oc=5",
-     "zaman": "2026-12-20T10:15+00:00"
     }
    ]
   }
