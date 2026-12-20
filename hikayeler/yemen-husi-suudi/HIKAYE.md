@@ -27,6 +27,7 @@ _Doldurulacak._
 | 14.12.2026 | Suudi liderliğindeki koalisyon | Riyad'da sivil bir simgeye yönelen Husi İHA saldırısını önlediğini açıkladı; AFP Faisaliah Kulesi yakınında patlama ve duman gördü, kayıp bildirilmedi | tırmanma sürüyor | bedelsiz | zayıf | Al Arabiya, AFP, Reuters, Anadolu |
 | 2026-12-16 | bilinmiyor | Suudi bağlantılı Lilac tankeri Cibuti açığında mermiyle vurulup battı, 7 kayıp; koalisyon doğu Suudi'ye atılan 2 Husi füzesini düşürdü | Kızıldeniz'e yayılma | bedelli | orta | UKMTO, The New Arab, Daily Sabah, AP |
 | 19.12.2026 | Husiler | Cizan bölgesinde üç elektrik santralini vurduklarını açıkladı; Suudi doğrulaması yok | tırmanma | bedelli (Suudi karşılığı riski) | orta | Reuters, AA, MEE, Times of Israel |
+| 20.12 | Husiler / Suudi koalisyonu | Koalisyon, Husi İHA'sının Cidde'de Khazeen Gas LPG tesisine isabet ettiğini açıkladı; 19.12 Husiler Cidde ve Kızıldeniz limanlarını hedef ilan etmişti | tırmanma | bedelli (Suudi tarafı isabeti kabul etti) | orta | Reuters, AA, Euronews |
 
 ## Denge
 (09.12, ayrı Güç Okuma) Durdurmama ağır basıyor: karar veren açık kalmaktan kazanıyor. Bunu bozabilecek olan, Husilerin kulelerden havalimanına dönmesi.

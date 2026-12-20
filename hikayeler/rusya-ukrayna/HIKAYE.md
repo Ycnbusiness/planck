@@ -55,6 +55,7 @@ Kasım'da iki hat birlikte ilerledi: masada ABD arabuluculuğunda Abu Dabi gör�
 | 2026-12-19 | Romanya / AB | Romanya Cumhurbaşkanı Sulina açığındaki üç gemi saldırısını Rusya'ya bağladı, AB Komisyonu kınadı; Türk kaptan hâlâ kayıp | tırmanma | karadeniz-ateşkes %40 | orta | Reuters, Euronews, Baird Maritime |
 | 18.12 | Zelenski (Ukrayna) | 24/31 Aralık ve 6 Ocak tatil ateşkeslerinin Karadeniz'i de kapsayacağını, Kiev'in Rusya'ya aynı şekilde karşılık vereceğini söyledi; 8 Ocak sonrasına uzatma önerdi | ateşkes ↑ | orta (kamuoyu taahhüdü) | güçlü | Reuters/roic, Interfax-Ukraine |
 | 19.12 | Romanya Cumhurbaşkanı | 18.12 Sulina saldırılarını Rusya'ya bağladı ('kuşku yok') | gerilim ↑ | düşük-orta | orta | Reuters, AP, BBC, Euronews, DW |
+| 20.12 | Ukrayna | Kırım köprüsüne üçüncü gece saldırı, demiryolu trafiği durdu | tatil ateşkesi öncesi baskı | bedelli | zayıf | Kyiv Post, TASS, IntelliNews |
 
 ## Denge
 Olumsuz ağır basıyor. Bedelli sinyallerin tamamı (büyük saldırılar, altyapı hedefleri, savaşın Baltık ve Akdeniz'e taşması) tırmanma yönünde; olumlu sinyaller (Abu Dabi, Şenzhen) düşük bedelli ve sonuçsuz. Esir takası tek somut adım.
