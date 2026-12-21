@@ -31,7 +31,15 @@
     1.56
    ],
    "claude_notu": "Kasımpaşa'da Kerem Demirbay cezalı, Mouanga, Kamil Ahmet ve Gianniotis sakat; Fenerbahçe'de Asensio ve Mert Hakan yok, Lukaku omuz sakatlığının ardından kadroya dönüyor.",
-   "sonuc": null
+   "sonuc": [
+    0,
+    0
+   ],
+   "brier_motor": 0.8034,
+   "brier_planck": 0.8078,
+   "gerceklesen": "beraberlik",
+   "p_gerceklesen_planck": 27,
+   "p_gerceklesen_motor": 27
   },
   {
    "lig": "Süper Lig",
@@ -59,7 +67,15 @@
     1.32
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    3,
+    0
+   ],
+   "brier_motor": 0.2522,
+   "brier_planck": 0.2522,
+   "gerceklesen": "ev",
+   "p_gerceklesen_planck": 59,
+   "p_gerceklesen_motor": 59
   },
   {
    "lig": "Süper Lig",
@@ -87,7 +103,15 @@
     0.6
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    1,
+    0
+   ],
+   "brier_motor": 0.1718,
+   "brier_planck": 0.1718,
+   "gerceklesen": "ev",
+   "p_gerceklesen_planck": 67,
+   "p_gerceklesen_motor": 67
   },
   {
    "lig": "Süper Lig",
@@ -115,7 +139,15 @@
     0.95
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    1,
+    1
+   ],
+   "brier_motor": 1.0376,
+   "brier_planck": 1.0376,
+   "gerceklesen": "beraberlik",
+   "p_gerceklesen_planck": 22,
+   "p_gerceklesen_motor": 22
   },
   {
    "lig": "Süper Lig",
@@ -143,7 +175,15 @@
     0.85
    ],
    "claude_notu": "Galatasaray'da Osimhen ve Leão sakatlıkları sürüyor; Alanyaspor ligde dokuz maçtır kazanamıyor.",
-   "sonuc": null
+   "sonuc": [
+    1,
+    1
+   ],
+   "brier_motor": 1.2446,
+   "brier_planck": 1.2008,
+   "gerceklesen": "beraberlik",
+   "p_gerceklesen_planck": 18,
+   "p_gerceklesen_motor": 17
   },
   {
    "lig": "Süper Lig",
@@ -171,7 +211,15 @@
     1.45
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    2,
+    1
+   ],
+   "brier_motor": 0.4722,
+   "brier_planck": 0.4722,
+   "gerceklesen": "ev",
+   "p_gerceklesen_planck": 44,
+   "p_gerceklesen_motor": 44
   },
   {
    "lig": "Süper Lig",
@@ -199,7 +247,15 @@
     1.21
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    1,
+    1
+   ],
+   "brier_motor": 0.8502,
+   "brier_planck": 0.8502,
+   "gerceklesen": "beraberlik",
+   "p_gerceklesen_planck": 26,
+   "p_gerceklesen_motor": 26
   },
   {
    "lig": "Süper Lig",
@@ -227,7 +283,15 @@
     1.11
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    3,
+    0
+   ],
+   "brier_motor": 0.1952,
+   "brier_planck": 0.1952,
+   "gerceklesen": "ev",
+   "p_gerceklesen_planck": 64,
+   "p_gerceklesen_motor": 64
   },
   {
    "lig": "Süper Lig",
@@ -283,7 +347,15 @@
     1.09
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    1,
+    1
+   ],
+   "brier_motor": 0.7674,
+   "brier_planck": 0.7674,
+   "gerceklesen": "beraberlik",
+   "p_gerceklesen_planck": 29,
+   "p_gerceklesen_motor": 29
   },
   {
    "lig": "Premier League",
@@ -311,7 +383,15 @@
     0.89
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    2,
+    1
+   ],
+   "brier_motor": 0.4878,
+   "brier_planck": 0.4878,
+   "gerceklesen": "ev",
+   "p_gerceklesen_planck": 43,
+   "p_gerceklesen_motor": 43
   },
   {
    "lig": "Bundesliga",
@@ -339,7 +419,15 @@
     1.59
    ],
    "claude_notu": "Dortmund'da Kobel ve Emre Can sakat, Nmecha cezalı, Svensson ve Sabitzer şüpheli.",
-   "sonuc": null
+   "sonuc": [
+    2,
+    0
+   ],
+   "brier_motor": 0.5096,
+   "brier_planck": 0.4392,
+   "gerceklesen": "ev",
+   "p_gerceklesen_planck": 46,
+   "p_gerceklesen_motor": 42
   },
   {
    "lig": "Serie A",
@@ -367,7 +455,15 @@
     1.03
    ],
    "claude_notu": "Roma'da Mancini, Molina ve Wesley yok; Juventus'ta Kolo Muani cezasını tamamladı, Kenan Yıldız uzun sakatlığın ardından kadroya dönüyor. Büyük maçta beraberlik payı artırıldı.",
-   "sonuc": null
+   "sonuc": [
+    0,
+    3
+   ],
+   "brier_motor": 1.1094,
+   "brier_planck": 1.0386,
+   "gerceklesen": "deplasman",
+   "p_gerceklesen_planck": 19,
+   "p_gerceklesen_motor": 17
   },
   {
    "lig": "Premier League",
@@ -395,7 +491,15 @@
     0.83
    ],
    "claude_notu": "Arsenal'de Saka'nın uyluk sakatlığı ve Zubimendi'nin durumu belirsiz; Manchester United'da Yoro ve Baleba yok, Martínez ve De Ligt şüpheli.",
-   "sonuc": null
+   "sonuc": [
+    3,
+    2
+   ],
+   "brier_motor": 0.1194,
+   "brier_planck": 0.1466,
+   "gerceklesen": "ev",
+   "p_gerceklesen_planck": 69,
+   "p_gerceklesen_motor": 72
   },
   {
    "lig": "La Liga",
@@ -423,7 +527,66 @@
     1.95
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    0,
+    3
+   ],
+   "brier_motor": 0.2648,
+   "brier_planck": 0.2648,
+   "gerceklesen": "deplasman",
+   "p_gerceklesen_planck": 58,
+   "p_gerceklesen_motor": 58
   }
- ]
+ ],
+ "results": {
+  "puanlandi": "2026-12-21",
+  "mac_sayisi": 14,
+  "toplam_mac": 15,
+  "bekleyen": [
+   "Trabzonspor–Kocaelispor"
+  ],
+  "ort_brier_motor": 0.5918,
+  "ort_brier_planck": 0.5809,
+  "superlig": {
+   "mac": 8,
+   "motor": 0.6284,
+   "planck": 0.6235
+  },
+  "avrupa": {
+   "mac": 6,
+   "motor": 0.5431,
+   "planck": 0.5241
+  },
+  "beraberlik": {
+   "mac": 5,
+   "motor": 0.9406,
+   "planck": 0.9328
+  },
+  "claude_ayarli": {
+   "mac": 5,
+   "motor": 0.7573,
+   "planck": 0.7266
+  },
+  "en_isabetli": {
+   "mac": "Arsenal–Manchester United",
+   "skor": [
+    3,
+    2
+   ],
+   "brier_planck": 0.1466
+  },
+  "en_buyuk_surpriz": {
+   "mac": "Galatasaray–Alanyaspor",
+   "skor": [
+    1,
+    1
+   ],
+   "gerceklesen": "beraberlik",
+   "p_planck": 18,
+   "p_motor": 17
+  },
+  "referans": "Her sonuca %33 vermek 0.667; lig ortalaması oranları 0.639–0.660 (sports/EGITIM.md).",
+  "kaynak": "data/sports/sonuclar/2026-12-21-*.json",
+  "kismi": true
+ }
 }

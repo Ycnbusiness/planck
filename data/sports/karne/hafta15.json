@@ -319,7 +319,15 @@
     1.98
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    1,
+    3
+   ],
+   "brier_motor": 0.2534,
+   "brier_planck": 0.2534,
+   "gerceklesen": "deplasman",
+   "p_gerceklesen_planck": 59,
+   "p_gerceklesen_motor": 59
   },
   {
    "lig": "Ligue 1",
@@ -540,17 +548,15 @@
  ],
  "results": {
   "puanlandi": "2026-12-14",
-  "mac_sayisi": 14,
+  "mac_sayisi": 15,
   "toplam_mac": 15,
-  "bekleyen": [
-   "Gaziantep FK–Beşiktaş"
-  ],
-  "ort_brier_motor": 0.5346,
-  "ort_brier_planck": 0.5345,
+  "bekleyen": [],
+  "ort_brier_motor": 0.5158,
+  "ort_brier_planck": 0.5158,
   "superlig": {
-   "mac": 8,
-   "motor": 0.4453,
-   "planck": 0.4492
+   "mac": 9,
+   "motor": 0.424,
+   "planck": 0.4275
   },
   "avrupa": {
    "mac": 6,
@@ -587,6 +593,7 @@
   },
   "referans": "Her sonuca %33 vermek 0.667; lig ortalaması oranları 0.639–0.660 (sports/EGITIM.md).",
   "kaynak": "data/sports/sonuclar/2026-12-14-*.json",
-  "kismi": true
+  "kismi": false,
+  "tamamlandi": "2026-12-21 (Gaziantep FK 1-3 Beşiktaş, 14 Aralık; internethaber.com, haberkenti.com — superlig.json kaynağı)"
  }
 }

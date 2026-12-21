@@ -2,49 +2,63 @@
  "league": "premierleague",
  "name": "Premier League",
  "season": "2026-27",
- "source": "4 Aralık tablosu + data/sports/sonuclar/2026-12-07-premierleague.json (27–30 Kasım turu önceki tabloda iki kez sayılmıştı; 7 Aralık'ta düzeltildi, statmuse.com tablosuyla averaj ve puan uyumlu) | 14 Aralık: data/sports/sonuclar/2026-12-14-premierleague.json eklendi. | 18 Aralık: hafta sonu fikstürü squawka.com (14 Aralık) ve fifplay.com/betfred fikstür listesiyle; saatler TSİ. Tablo 14 Aralık itibarıyla güncel (arada lig maçı yok).",
- "asof": "2026-12-14",
+ "source": "4 Aralık tablosu + data/sports/sonuclar/2026-12-07-premierleague.json (27–30 Kasım turu önceki tabloda iki kez sayılmıştı; 7 Aralık'ta düzeltildi, statmuse.com tablosuyla averaj ve puan uyumlu) | 14 Aralık: data/sports/sonuclar/2026-12-14-premierleague.json eklendi. | 18 Aralık: hafta sonu fikstürü squawka.com (14 Aralık) ve fifplay.com/betfred fikstür listesiyle; saatler TSİ. Tablo 14 Aralık itibarıyla güncel (arada lig maçı yok). | 21 Aralık: data/sports/sonuclar/2026-12-21-premierleague.json eklendi + 14 Aralık bekleyenleri (tablo farkından: Hull City 2-0 Tottenham). Tablo footballwebpages/sportsmole tablosuyla birebir uyumlu. Chelsea–Aston Villa 21 Aralık pazartesi bekliyor.",
+ "asof": "2026-12-21",
  "table": [
   [
    "Arsenal",
-   15,
-   25,
-   12,
-   34
+   16,
+   28,
+   14,
+   37
   ],
   [
    "Manchester City",
-   15,
-   30,
-   20,
-   28
+   16,
+   32,
+   21,
+   31
   ],
   [
    "Brighton",
-   15,
-   28,
+   16,
+   32,
    11,
-   27
+   30
   ],
   [
    "Liverpool",
-   15,
-   21,
-   15,
-   26
-  ],
-  [
-   "Brentford",
-   15,
-   28,
-   13,
-   25
+   16,
+   23,
+   16,
+   29
   ],
   [
    "Leeds United",
-   15,
-   19,
+   16,
+   22,
    12,
+   27
+  ],
+  [
+   "Brentford",
+   16,
+   29,
+   17,
+   25
+  ],
+  [
+   "Newcastle United",
+   16,
+   25,
+   21,
+   25
+  ],
+  [
+   "Hull City",
+   16,
+   22,
+   16,
    24
   ],
   [
@@ -55,6 +69,13 @@
    23
   ],
   [
+   "Bournemouth",
+   16,
+   22,
+   22,
+   23
+  ],
+  [
    "Aston Villa",
    15,
    27,
@@ -62,112 +83,69 @@
    22
   ],
   [
-   "Newcastle United",
-   15,
-   21,
-   20,
-   22
-  ],
-  [
-   "Bournemouth",
-   15,
-   21,
-   21,
-   22
-  ],
-  [
-   "Hull City",
-   14,
-   19,
-   14,
-   21
-  ],
-  [
    "Tottenham",
-   14,
    16,
-   13,
+   17,
+   17,
    20
   ],
   [
-   "Everton",
-   15,
+   "Nottingham Forest",
+   16,
    17,
    21,
    18
   ],
   [
-   "Nottingham Forest",
-   15,
-   15,
-   20,
-   15
+   "Everton",
+   16,
+   18,
+   23,
+   18
   ],
   [
    "Coventry City",
-   15,
    16,
-   33,
-   15
-  ],
-  [
-   "Fulham",
-   15,
-   15,
-   20,
-   13
+   17,
+   34,
+   16
   ],
   [
    "Sunderland",
+   16,
+   14,
+   25,
+   14
+  ],
+  [
+   "Fulham",
+   16,
    15,
-   12,
    23,
    13
   ],
   [
+   "Crystal Palace",
+   16,
+   22,
+   38,
+   12
+  ],
+  [
    "Ipswich Town",
-   15,
+   16,
    18,
-   31,
+   35,
    12
   ],
   [
    "Manchester United",
-   15,
-   19,
-   32,
-   11
-  ],
-  [
-   "Crystal Palace",
-   15,
-   20,
-   36,
+   16,
+   21,
+   35,
    11
   ]
  ],
- "schedule": [
-  [
-   "Liverpool",
-   "Tottenham",
-   "2026-12-19",
-   "20:30"
-  ],
-  [
-   "Arsenal",
-   "Manchester United",
-   "2026-12-20",
-   "19:30"
-  ]
- ],
- "fixtures": [
-  [
-   "Liverpool",
-   "Tottenham"
-  ],
-  [
-   "Arsenal",
-   "Manchester United"
-  ]
- ]
+ "schedule": [],
+ "fixtures": []
 }
