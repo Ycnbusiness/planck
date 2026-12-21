@@ -19,6 +19,7 @@ Barisan Nasional (BN) 21.12.2026'da birlik hükümetinden çekildi, bakan ve bak
 |---|---|---|---|---|---|---|
 | 2026-12-21 | Barisan Nasional | hükümetten çekildi, bakanları istifa edecek, hemen fesih istedi | fesih yönüne | bedelli (8 bakanlık, 5 bakan yardımcılığı bırakılıyor) | orta | Reuters, SCMP |
 | 2026-12-21 | Hükümet | yanıt vermedi; Reuters'a göre ≈126/222 ile salt çoğunlukta | fesih karşıtı yönde | bedelsiz | zayıf | Reuters |
+| 2026-12-21 | Barisan Nasional | Birlik hükümetinden çekildi, bakanları istifa ediyor, erken seçim istedi; hükümet ~126/222 ile çoğunlukta | istikrarsızlık | yeni soru: fesih 20.03.2027'ye kadar %25 | orta | Malay Mail, Reuters, Malaysiakini, SCMP |
 
 ## Denge
 Fesih yönündeki tek bedelli sinyal BN'nin çekilmesi; ama fesih kararını verecek iki aktör (başbakan ve Agong) için beklemenin gerekçesi daha güçlü görünüyor: hükümet salt çoğunlukta, Agong sürekliliği önceleyen bir çizgide. Malezya'da iktidar ortağının desteği çektiği son iki durumda (Şubat 2020, Ağustos 2021) meclis feshedilmedi, hükümet meclis içinde değişti. Denge fesih aleyhine; sayıyı yukarı itecek şey Sabah–Sarawak ortaklarından gelecek yeni çekilme. (Güç Okuma, öğle taraması 21.12)

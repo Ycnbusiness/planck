@@ -42,6 +42,7 @@ Yayın turları (sabah 08:00, akşam 20:40) her çalışmada bu dosyayı okur, o
 - [x] 20.12 · Yayımlanmış hata kaydı açıldı (`ekip/DUZELTMELER.md`): 19.12 Karadeniz "Kiev yanıt vermedi" hatası, düzeltmesi ve ders.
 - [x] 20.12 (akşam) · Dosya'da "ilk can kaybı" hatası yayın öncesi yakalandı ve DUZELTMELER.md'ye işlendi; kanca deneyi 2. gün ölçümü yazıldı.
 - [x] 21.12 · Sunucu ses işleme betiği yazıldı (`scripts/sunucu_ses.py`): ham ses → işlenmiş ses, zarf ve cümle zamanları tek komutta; SUNUCU.md'ye eklendi.
+- [x] 21.12 (akşam) · `kunye_kontrol.py` açığı kapatıldı (dosya yolunda sessiz geçiş) ve sicil + Quant denetimi eklendi; Dosya'daki Quant sayısı yayın öncesi çıkarıldı.
 - [x] 07.12 · Ses ve İz: **bırakıldı** (KARAR §2.6 ölçütüyle). Pilotun 2–3. haftasında (24 Kas–6 Ara) hiç sayı çıkmadı (posts/ ve yayin-log'da Ses ve İz kaydı yok); "dört haftanın ikisinde soru yazılamazsa format biter" koşulu kalan iki haftada tutturulamaz. Perşembe slotu Reels'e (BUYUME §1) döner. Yusuf isterse yeniden açılır. Eski madde: Ses ve İz devam/bırak kararı
 - [x] 14.12 · Pilot raporu v1 yazıldı (ekip/PILOT-RAPORU.md, son bölüm). - [x] 07.12 · Pilot raporu taslak v0 + Anayasa v3 öneri listesi: `ekip/PILOT-RAPORU.md` (Yusuf'a gönderildi; 14.12'de son hafta verisiyle v1). Eski madde: Pilot raporu + Anayasa v3 taslağı → Yusuf
 - [x] 15.12 · Süreç soruları kapısı açıldı: `ekip/SUREC-KAPISI.md` (4 maddelik kapı testi, geçer/geçmez örnekleri, işleyiş). Eski madde: 15 Aralık: süreç soruları kapısı açılır (Anayasa §9)

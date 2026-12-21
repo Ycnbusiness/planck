@@ -13,3 +13,7 @@ Her satır: yayın tarihi · ne yanlıştı · nasıl fark edildi · düzeltme n
 - Yanlış olacaktı: Lübnan maddesinde "eylemler başladığından beri ilk can kaybı". Al Jazeera 01.12: Hizbullah yanlısı eylemde bir Lübnan askeri ölmüştü.
 - Fark eden: akşam turu doğrulaması. Düzeltme: iddia çıkarıldı, başlık "ateş açıldı" oldu.
 - Ders: "ilk" ve "en büyük" gibi üstünlük iddiaları, eylem dizisinin başından beri taranmadan yazılmaz.
+
+## 21.12 · Günün Dosyası (yayın ÖNCESİ yakalandı) + denetim betiği açığı
+- Yanlış olacaktı: çip maddesinde Quant kanalının sorusu (nv-3, %56) News'te yayımlanıyordu; Quant durdurulmuş. Çıkarıldı.
+- Sistem açığı: `kunye_kontrol.py` dosya yolu verilince hiçbir şey denetlemeden sessizce geçiyordu (yalnız klasör kabul ediyordu). Düzeltildi: dosya da kabul edilir, bulunamazsa HATA; ayrıca soru kaydındaki her kimliğin sicilde olduğu ve Quant'a ait olmadığı denetlenir. 19–21.12 açıklamaları yeniden denetlendi: hepsi OK.

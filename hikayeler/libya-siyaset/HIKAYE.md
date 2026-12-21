@@ -13,6 +13,7 @@ _Doldurulacak._
 | Tarih | Kim | Ne (kendi cümlemizle) | Yön | Bedel | Ağırlık | Kaynak |
 |---|---|---|---|---|---|---|
 | 21.12.2026 | Hafter ailesi / doğu Libya | Saddam Hafter babası Halife Hafter'in yerine doğudaki silahlı güçlerin başına geçiyor (milletvekilleri ve yerel basın) | ailenin doğudaki gücü pekişiyor | bedelli (komuta zinciri değişikliği) | orta | Reuters, AP/France24 |
+| 2026-12-21 | Hafter ailesi | Saddam Hafter doğudaki silahlı güçlerin başına geçiyor (Ağustos'tan beri vekil) | konsolidasyon | soru yok | düşük | Reuters, AP/France 24, Agenzia Nova |
 
 ## Denge
 _Olumlu / olumsuz hangisi ağır basıyor ve neden._
