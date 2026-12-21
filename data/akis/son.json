@@ -1,9 +1,16 @@
 {
- "guncelleme": "2026-12-21T15:24+00:00",
+ "guncelleme": "2026-12-21T15:31+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2303,
- "hatali_akislar": {},
- "iki_kaynakli": 175,
+ "kume_sayisi": 2305,
+ "hatali_akislar": {
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "Google News TR": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 174,
  "kumeler": [
   {
    "baslik": "The Four Seasons lead singer Frankie Valli dies at 92",
@@ -144,6 +151,48 @@
    ]
   },
   {
+   "baslik": "US Senate passes export-control legislation amid Nvidia concerns",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Guardian Business",
+    "Guardian World",
+    "Reuters",
+    "The Guardian"
+   ],
+   "ilk": "2026-12-21T00:19+00:00",
+   "son": "2026-12-21T15:24+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "US Senate passes export-control bill amid Nvidia concerns",
+     "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+     "zaman": "2026-12-21T00:19+00:00"
+    },
+    {
+     "kaynak": "Guardian Business",
+     "baslik": "US Senate passes export-control bill amid Nvidia concerns",
+     "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+     "zaman": "2026-12-21T00:19+00:00"
+    },
+    {
+     "kaynak": "The Guardian",
+     "baslik": "US Senate passes export-control bill amid Nvidia concerns",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUt2VEpWMUllLXNPSXFCck5HV1BDWXljMGJmWlNobjZwUDMxODdoSENKc0FtYXo1cUpFOV9taHRUZ1BQdjVmVTVCVGRfN1YxeEYzVkNKTFM1b3U2elhFbl96YnhPYUZWNGhVUDV4NExiTjctLU1iQ3pQU3pkT2hOV1J6TWVvSmxuM1kyamxjU3ZOTjJ6azlGbg?oc=5",
+     "zaman": "2026-12-21T06:46+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "US Senate passes export-control legislation amid Nvidia concerns",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+     "zaman": "2026-12-21T15:24+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -250,46 +299,6 @@
      "baslik": "China threatens ‘measures’ as US Senate passes chip export bill",
      "link": "https://www.aa.com.tr/en/asia-pacific/china-threatens-measures-as-us-senate-passes-chip-export-bill/4166050",
      "zaman": "2026-12-21T13:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "AP News",
-    "Al Jazeera",
-    "Guardian World",
-    "The Guardian"
-   ],
-   "ilk": "2026-12-20T20:45+00:00",
-   "son": "2026-12-21T15:24+00:00",
-   "hikaye": [],
-   "puan": 9,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "A copper mine is still spilling contaminated water into a Chilean river, official says",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaGpEYzNlcEtnM1FXbERCR3lTTlZSbGtIVHl0SzRjV0ZWcmNLdTAzZGRPR0NGbHUya0kyMXJ2akVEckNoRk51Nzg5UEoyQzZSS1VIcnE2ZDI3SmlyQ2lTdzNVb2RtREsxQ01MR0FnTjV2UThjNTBJT0ZmWnFJRm9JcldBRnItZ2MyUlh2MnV1MlR4Tk05NzZz?oc=5",
-     "zaman": "2026-12-20T20:45+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Copper mine in Chile still spilling contaminated water into river",
-     "link": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
-     "zaman": "2026-12-21T03:31+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
-     "link": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-     "zaman": "2026-12-21T04:51+00:00"
-    },
-    {
-     "kaynak": "The Guardian",
-     "baslik": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2VScjd1Zl9iaHIxZjUwSmlJNWM2M1p2SDFpT29jelBxN0tPc283bTVKOGwwQWl0Y3V1Z3dmd1VqWHo3S1Y1WkRIUllxTkZfc0tTLV82VDloTVhobFZNanB6VVFHS1BVZ0JPd2hLNzlMcTlIc3gzZkVZc0FvRWJXUHJBMTFOdXFQTjFmTk1oUFllQ3YwNXNF?oc=5",
-     "zaman": "2026-12-21T15:24+00:00"
     }
    ]
   },
@@ -422,41 +431,6 @@
      "baslik": "Renowned Egyptian singer Mohamed Mounir dies at 72",
      "link": "https://www.aa.com.tr/en/life/renowned-egyptian-singer-mohamed-mounir-dies-at-72/4166007",
      "zaman": "2026-12-21T12:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "US Senate passes export-control legislation amid Nvidia concerns",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Guardian World",
-    "Reuters",
-    "The Guardian"
-   ],
-   "ilk": "2026-12-21T00:19+00:00",
-   "son": "2026-12-21T15:24+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "US Senate passes export-control bill amid Nvidia concerns",
-     "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-     "zaman": "2026-12-21T00:19+00:00"
-    },
-    {
-     "kaynak": "The Guardian",
-     "baslik": "US Senate passes export-control bill amid Nvidia concerns",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUt2VEpWMUllLXNPSXFCck5HV1BDWXljMGJmWlNobjZwUDMxODdoSENKc0FtYXo1cUpFOV9taHRUZ1BQdjVmVTVCVGRfN1YxeEYzVkNKTFM1b3U2elhFbl96YnhPYUZWNGhVUDV4NExiTjctLU1iQ3pQU3pkT2hOV1J6TWVvSmxuM1kyamxjU3ZOTjJ6azlGbg?oc=5",
-     "zaman": "2026-12-21T06:46+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "US Senate passes export-control legislation amid Nvidia concerns",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
-     "zaman": "2026-12-21T15:24+00:00"
     }
    ]
   },
@@ -949,6 +923,72 @@
      "baslik": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSWVZETHFEeVZ1dDJpcVI2RmlTaDNRcW9aQlkzUnJ1LWY1NWhhNGtvSm9xcGVGZWxieDBmODhicWhfdmJkcG9ld2lxVHJQcFJJaHlGWGVMcHJFaEtOOWVKellEVGtKRnRIR3pYQmhJNW5JV2FLSjdqbUVWXzJWQdIBgwFBVV95cUxQemFobVJuam1mNzZaSUF0QnRFUlJlcjFSa1FUcmFkSzRtSVFOT3VvWEtpYUNSSTRreGczS29kUlZPaXBMc1VwYi1iOHFlRko0UnpibVhkTzZyenNOY211RWFFbUFhQW03dndVSE0yVkZETXBZTzgyS0hXbWpKOUhWajRHTQ?oc=5",
      "zaman": "2026-12-21T02:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Guardian World",
+    "Reuters",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-21T02:00+00:00",
+   "son": "2026-12-21T15:31+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+     "link": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+     "zaman": "2026-12-21T02:00+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "2 killed after mass Beirut rally, as Hezbollah chief says protest has ‘no limits’",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORUxTYkJsSi12aWZ2YmFGZkZsUFNTb1RNRGs4eWNMV3loU2lJNTZtcGRROXp3emtCQlprRUhyeUswQjNmbDZVVi1Sak5wOVllMGR6V2EzcS1Zelk5S1UxZm9RQWpaNnEwd2lUazFUc2VtVzF4UTBPQnpGUi1sRVZodnB6WF9fNElNOGtDN3NjM2FTNVh3MEttSFhVOTJTekY1N3FKZXVvUExueEdoQ1J3c0xGY9IBuAFBVV95cUxPRFhwMmVkVXBMb0dzQktwNGNHUjZJVFgtQ0NwT0RhU3dWWDllT2VrdTN6NnZMRklRUmpBeGpWM1ctV0RZYjNKYVBRX2xRaEU2YVlOTTQxMHQ2NzRsd25QbWJJQ0lvazgyYVlFcURLdHUzYlFUTG8xcUJxWkFVeC1hNnpXODBONFQ0cmxqb1o5Y0hkZ0ZnNnFCeHRfcVp2X09uRWE4S2hsc2hORS1zYkRTd2hrLWtseW1E?oc=5",
+     "zaman": "2026-12-21T15:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
+     "zaman": "2026-12-21T15:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Guardian World",
+    "The Guardian"
+   ],
+   "ilk": "2026-12-21T03:31+00:00",
+   "son": "2026-12-21T15:24+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Copper mine in Chile still spilling contaminated water into river",
+     "link": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
+     "zaman": "2026-12-21T03:31+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+     "link": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+     "zaman": "2026-12-21T04:51+00:00"
+    },
+    {
+     "kaynak": "The Guardian",
+     "baslik": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2VScjd1Zl9iaHIxZjUwSmlJNWM2M1p2SDFpT29jelBxN0tPc283bTVKOGwwQWl0Y3V1Z3dmd1VqWHo3S1Y1WkRIUllxTkZfc0tTLV82VDloTVhobFZNanB6VVFHS1BVZ0JPd2hLNzlMcTlIc3gzZkVZc0FvRWJXUHJBMTFOdXFQTjFmTk1oUFllQ3YwNXNF?oc=5",
+     "zaman": "2026-12-21T15:24+00:00"
     }
    ]
   },
@@ -2996,36 +3036,16 @@
      "zaman": "2026-12-21T15:10+00:00"
     },
     {
+     "kaynak": "DW",
+     "baslik": "UK man gets life sentence for drugging, raping his wife",
+     "link": "https://www.dw.com/en/uk-man-gets-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-21T15:10+00:00"
+    },
+    {
      "kaynak": "Guardian World",
      "baslik": "Joanne Young is ‘hero of our times’, judge says, as Philip Young given life sentence for drugging and raping her – latest updates",
      "link": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
      "zaman": "2026-12-21T15:12+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "2 killed after mass Beirut rally, as Hezbollah chief says protest has ‘no limits’",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Guardian World",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-21T02:00+00:00",
-   "son": "2026-12-21T15:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
-     "link": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
-     "zaman": "2026-12-21T02:00+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "2 killed after mass Beirut rally, as Hezbollah chief says protest has ‘no limits’",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORUxTYkJsSi12aWZ2YmFGZkZsUFNTb1RNRGs4eWNMV3loU2lJNTZtcGRROXp3emtCQlprRUhyeUswQjNmbDZVVi1Sak5wOVllMGR6V2EzcS1Zelk5S1UxZm9RQWpaNnEwd2lUazFUc2VtVzF4UTBPQnpGUi1sRVZodnB6WF9fNElNOGtDN3NjM2FTNVh3MEttSFhVOTJTekY1N3FKZXVvUExueEdoQ1J3c0xGY9IBuAFBVV95cUxPRFhwMmVkVXBMb0dzQktwNGNHUjZJVFgtQ0NwT0RhU3dWWDllT2VrdTN6NnZMRklRUmpBeGpWM1ctV0RZYjNKYVBRX2xRaEU2YVlOTTQxMHQ2NzRsd25QbWJJQ0lvazgyYVlFcURLdHUzYlFUTG8xcUJxWkFVeC1hNnpXODBONFQ0cmxqb1o5Y0hkZ0ZnNnFCeHRfcVp2X09uRWE4S2hsc2hORS1zYkRTd2hrLWtseW1E?oc=5",
-     "zaman": "2026-12-21T15:01+00:00"
     }
    ]
   },
@@ -4323,7 +4343,7 @@
    "kaynaklar": [
     "Reuters"
    ],
-   "ilk": "2026-12-20T21:11+00:00",
+   "ilk": "2026-12-20T23:15+00:00",
    "son": "2026-12-21T15:24+00:00",
    "hikaye": [
     "yz-ekonomisi"
@@ -4332,15 +4352,21 @@
    "linkler": [
     {
      "kaynak": "Reuters",
-     "baslik": "Janus Henderson AA-A CLO ETF (JA.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zekhUNTA5ZEZQcmh3blVNdm5vcE1mUEVsSXBzNXJmMS0xcTRBZmMtVzVKblhCMW1TaWk0LVBOYWg0eHNNU1Jrc1R2QzdtaGxfc2IxUWJn?oc=5",
-     "zaman": "2026-12-20T21:11+00:00"
-    },
-    {
-     "kaynak": "Reuters",
      "baslik": "REX AI Growth & Income ETF (AGII.O) | Stock Price & Latest News",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XWHVfMFZqSHNkYy1mczh3SEUzeDBBTmNqWVV4V0Y4cmJ2bGE5WlNxcGxxWWNQenRIMFZLS1dSdlM5LThpanAwRWh3V1JZakpIVVpaSUIxMXhQd3lVcGxRbEVzYw?oc=5",
      "zaman": "2026-12-20T23:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "300094ta.SZ - | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONVVJenhpZUtBc0ROTEY0Ym1OWGtiZUdmaF9Nb2RUNVNqLTB4cUJGenk1WWVXdGZqaGJiczJjTDY4cEM2aU5qY0RWaXh2c05Kb3NyWGNscnRjZ3RvNEpST2ZRb1BwQXp6YkVIUEZVN0JMQzFCTjFPSFhUczJ2bVNSZ2JjLUtFWUR2VjlF?oc=5",
+     "zaman": "2026-12-21T00:25+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "DDRG.F - | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS0t1TDA2TFpWVTdRcTR1WVZBY2VUNk5VSDdibzIwWkp3RzFWQ002blljeWN1YWRiSHhBaUhHbF9WSnZGTFljM0Z6RDllcVo0V0EwSGN0YXo3ZDNlcWs3N1ZTcExZbGhjME1NZUlHaE1LV1ZnVWxJTEh1RjhWNzBPc0QtQWZMQ1R6VHlPTnM2VQ?oc=5",
+     "zaman": "2026-12-21T00:25+00:00"
     },
     {
      "kaynak": "Reuters",
