@@ -1,12 +1,15 @@
 {
- "guncelleme": "2026-12-21T16:01+00:00",
+ "guncelleme": "2026-12-21T16:16+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2301,
+ "kume_sayisi": 2291,
  "hatali_akislar": {
-  "Google News World": "HTTP Error 429: Too Many Requests",
-  "GDELT": "HTTP Error 429: Too Many Requests"
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Middle East Eye": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "Google News TR": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 159,
+ "iki_kaynakli": 154,
  "kumeler": [
   {
    "baslik": "The Four Seasons lead singer Frankie Valli dies at 92",
@@ -308,49 +311,82 @@
    ]
   },
   {
-   "baslik": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
-   "kaynak_sayisi": 5,
+   "baslik": "A copper mine is still spilling contaminated water into a Chilean river, official says",
+   "kaynak_sayisi": 4,
    "kaynaklar": [
-    "CNBC Top",
-    "CNBC World",
-    "Euronews",
-    "Reuters",
-    "Space"
+    "AP News",
+    "Al Jazeera",
+    "Guardian World",
+    "The Guardian"
    ],
-   "ilk": "2026-12-20T22:01+00:00",
-   "son": "2026-12-21T04:45+00:00",
+   "ilk": "2026-12-21T03:31+00:00",
+   "son": "2026-12-21T16:16+00:00",
    "hikaye": [],
-   "puan": 10,
+   "puan": 9,
    "linkler": [
     {
+     "kaynak": "Al Jazeera",
+     "baslik": "Copper mine in Chile still spilling contaminated water into river",
+     "link": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
+     "zaman": "2026-12-21T03:31+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+     "link": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+     "zaman": "2026-12-21T04:51+00:00"
+    },
+    {
+     "kaynak": "The Guardian",
+     "baslik": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2VScjd1Zl9iaHIxZjUwSmlJNWM2M1p2SDFpT29jelBxN0tPc283bTVKOGwwQWl0Y3V1Z3dmd1VqWHo3S1Y1WkRIUllxTkZfc0tTLV82VDloTVhobFZNanB6VVFHS1BVZ0JPd2hLNzlMcTlIc3gzZkVZc0FvRWJXUHJBMTFOdXFQTjFmTk1oUFllQ3YwNXNF?oc=5",
+     "zaman": "2026-12-21T15:24+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "A copper mine is still spilling contaminated water into a Chilean river, official says",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaGpEYzNlcEtnM1FXbERCR3lTTlZSbGtIVHl0SzRjV0ZWcmNLdTAzZGRPR0NGbHUya0kyMXJ2akVEckNoRk51Nzg5UEoyQzZSS1VIcnE2ZDI3SmlyQ2lTdzNVb2RtREsxQ01MR0FnTjV2UThjNTBJT0ZmWnFJRm9JcldBRnItZ2MyUlh2MnV1MlR4Tk05NzZz?oc=5",
+     "zaman": "2026-12-21T16:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Lebanese judge issues indictment in Beirut port blast case",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "France 24",
+    "Reuters",
+    "© Hassan Ammar, AP archives"
+   ],
+   "ilk": "2026-12-21T15:16+00:00",
+   "son": "2026-12-21T16:16+00:00",
+   "hikaye": [],
+   "puan": 9,
+   "linkler": [
+    {
+     "kaynak": "France 24",
+     "baslik": "🔴 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
+     "link": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
+     "zaman": "2026-12-21T15:16+00:00"
+    },
+    {
+     "kaynak": "© Hassan Ammar, AP archives",
+     "baslik": "Lebanon's ex-president Aoun among officials targeted in 2020 Beirut port blast indictment",
+     "link": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
+     "zaman": "2026-12-21T15:16+00:00"
+    },
+    {
      "kaynak": "Reuters",
-     "baslik": "SpaceX postpones Starship test flight over launchpad glitch",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3p1b3ZZb1hDWXRLODNTU2g5dlpPYmlJS09CcFowWEVYU20wb2JJU3BReWRjMmVGNGlIVmw1YTRPUWNFTnI0c0dNbGR1UmhSTkRJdUowYktzTXozV2pVNUszcnpOM2RCSUZLdTc2bGhXSmFOOEk5R09LWl9Da0p4NVR3X3ExeDVBM0pzS25KTFBjam5UVFVVSk9FLUZlWWcwOG9LMEp1SWtKU3ozaTJ2eG16OFVyLU84?oc=5",
-     "zaman": "2026-12-20T22:01+00:00"
+     "baslik": "Lebanese judge issues long-awaited indictment over 2020 port blast",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0lkVmJpcjJpckRhZERVa2Z1QnZjVVFVVWJUSHlXcEZPZ2F4VXFWcnhWeUFyRmZtcGhKUmpxVWpETnU0eklhOXdWdjhabm16QlZ1aTVkM3lTNi0tWXpaek01bTJfWEZUYkprNWhtM0ZSVkc2YTJGQTFPUFlmeFlIMjhPMnpldUFxZVIyU1FWQUNaM082bmlRV2d0dFJCM3AwT0hiWmFJV0I4TDViRF9ZNklfSTRPalM3NkJIQ3p1TFN4VEJoU3d4VUtyMVlYQQ?oc=5",
+     "zaman": "2026-12-21T15:24+00:00"
     },
     {
-     "kaynak": "Euronews",
-     "baslik": "SpaceX postpones Starship launch after leak derails latest test flight",
-     "link": "https://www.euronews.com/2026/12/20/spacex-postpones-starship-launch-after-leak-derails-latest-test-flight",
-     "zaman": "2026-12-20T22:16+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "SpaceX aborts Starship test flight due to fuel leak",
-     "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-     "zaman": "2026-12-20T23:01+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "SpaceX aborts Starship test flight due to fuel leak",
-     "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-     "zaman": "2026-12-20T23:01+00:00"
-    },
-    {
-     "kaynak": "Space",
-     "baslik": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZkVQX1NSc1k4ZkpaWnZLd2lyLTVhSjV1eTh5WTNpR3hxenlwS2V2a1J2UmlNd0JyQUxpY3BzQTRUQkVxODUyRWZKekFOeGoyMUVsZDIyQlBnem45X0xOd0VDMU1yaU50dmJ1Um9Da2FUbHpjdXdIR2tpQVh1LTVGTGdlZlIzZ1huWEw1Q2llakdfT215M05SNm8zVERaYlF6dk0wZGFvODZzeTh5anVsdmVXd1NRdWo1MWJhdDhxcDF4UzBy?oc=5",
-     "zaman": "2026-12-21T04:45+00:00"
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Lebanese judge issues indictment in Beirut port blast case",
+     "link": "https://www.aa.com.tr/en/middle-east/lebanese-judge-issues-indictment-in-beirut-port-blast-case/4166266",
+     "zaman": "2026-12-21T16:16+00:00"
     }
    ]
   },
@@ -701,42 +737,6 @@
    ]
   },
   {
-   "baslik": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Al Jazeera",
-    "France 24",
-    "Yahoo Finance"
-   ],
-   "ilk": "2026-12-20T23:45+00:00",
-   "son": "2026-12-21T10:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV29pd1JSUmxXUHhtUThoTWVqVnZVMXJpSEdMRDRKTFlvSnY3cGtjSkp1V3NreTMxYy1iekRlb3lxcVJYaWlMMTNIVndkb21tbWpUblRTMkI5VGp2dWUxOFV0VjJ0azN2TFg5b2RpSWtEZlR2Z3NNWEpVN0liamNsUkxaTm9MRXRJWnZiOUhPWVhFVkU4THc?oc=5",
-     "zaman": "2026-12-20T23:45+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "US Senate passes chip export controls amid Nvidia scandal",
-     "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
-     "zaman": "2026-12-21T02:15+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
-     "link": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
-     "zaman": "2026-12-21T10:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Key partner in Malaysia’s coalition government pulls support for Premier Anwar",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -777,6 +777,82 @@
    ]
   },
   {
+   "baslik": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World",
+    "Euronews",
+    "Space"
+   ],
+   "ilk": "2026-12-20T22:16+00:00",
+   "son": "2026-12-21T04:45+00:00",
+   "hikaye": [],
+   "puan": 8,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "SpaceX postpones Starship launch after leak derails latest test flight",
+     "link": "https://www.euronews.com/2026/12/20/spacex-postpones-starship-launch-after-leak-derails-latest-test-flight",
+     "zaman": "2026-12-20T22:16+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "SpaceX aborts Starship test flight due to fuel leak",
+     "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+     "zaman": "2026-12-20T23:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "SpaceX aborts Starship test flight due to fuel leak",
+     "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+     "zaman": "2026-12-20T23:01+00:00"
+    },
+    {
+     "kaynak": "Space",
+     "baslik": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZkVQX1NSc1k4ZkpaWnZLd2lyLTVhSjV1eTh5WTNpR3hxenlwS2V2a1J2UmlNd0JyQUxpY3BzQTRUQkVxODUyRWZKekFOeGoyMUVsZDIyQlBnem45X0xOd0VDMU1yaU50dmJ1Um9Da2FUbHpjdXdIR2tpQVh1LTVGTGdlZlIzZ1huWEw1Q2llakdfT215M05SNm8zVERaYlF6dk0wZGFvODZzeTh5anVsdmVXd1NRdWo1MWJhdDhxcDF4UzBy?oc=5",
+     "zaman": "2026-12-21T04:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Al Jazeera",
+    "France 24",
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-20T23:45+00:00",
+   "son": "2026-12-21T10:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV29pd1JSUmxXUHhtUThoTWVqVnZVMXJpSEdMRDRKTFlvSnY3cGtjSkp1V3NreTMxYy1iekRlb3lxcVJYaWlMMTNIVndkb21tbWpUblRTMkI5VGp2dWUxOFV0VjJ0azN2TFg5b2RpSWtEZlR2Z3NNWEpVN0liamNsUkxaTm9MRXRJWnZiOUhPWVhFVkU4THc?oc=5",
+     "zaman": "2026-12-20T23:45+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "US Senate passes chip export controls amid Nvidia scandal",
+     "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+     "zaman": "2026-12-21T02:15+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
+     "link": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
+     "zaman": "2026-12-21T10:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Yılın son kabine toplantısı bugün: Asgari ücret ve emekli maaşları masada",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -809,41 +885,6 @@
      "baslik": "Yılın son kabine toplantısı bugün: Asgari ücret ve emekli maaşları masada",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPelpsSHJNU2dsTzJOWHRYNzRhdFVJQVEweE9udHdPaWhpUVk1Nkg2VlRwa3BpbUx1TEFjOGZZamFOLU5uQXowb05yaTFIN1hJYmFKd09FUWh2RU1UV3NuU2pjanNCVm5BaDZMYkpoaHoxOWVybHZKdm4ybUJNVVl4VmhXM1ByUVI3Q3NnVHdGazlSZU9oUms5SnI4OWI2ZHo1bm13emk3VmJuV0NaRnZyN043LTZ3QWItRmc?oc=5",
      "zaman": "2026-12-21T07:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "FAA Head Reportedly Pushing for More AI Air Traffic Control",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Gizmodo",
-    "Mediaite",
-    "One Mile at a Time"
-   ],
-   "ilk": "2026-12-20T22:01+00:00",
-   "son": "2026-12-21T04:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "Mediaite",
-     "baslik": "FAA Is Reportedly Pushing for Bigger AI Role in Air Traffic Control",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQXpvNUVaZGw1SV9ZN0xYeXJzZGNlaE9hUF9YNk5hcXUzZWc3UkVKRGQwZ0NCUVBzWDNXNk5CUW5GakJTS1ZJTVdWb1M2Y19JY0Rhb0x5b3Q3Q2dORUZIamViYnNLVERBeU5UTUF1bDY2TTNOdmZhY0cwNnhzbFlQbk1jelItTlZmbjMwWkJ6LUFQVFhlTHhDMmhFV1JwMzJGUW8wQ29Jdw?oc=5",
-     "zaman": "2026-12-20T22:01+00:00"
-    },
-    {
-     "kaynak": "One Mile at a Time",
-     "baslik": "FAA Officials Quietly Pushing For AI To Take Over Air Traffic Control Duties",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORUp6TEhhcEtpMGhLVEU3N3dDbE5wU1EtU3A1VzRQSHo2UDA3QURpY19UeXZicW9ETXg4YlpmdjczYm5jMzJWZURBZkF1MVJzaFVwdmNsQnZzMXVwM3EtcHRna19iV3RkU0RIR1hTdWVCMW9BSVZCc0l3LTIxZmY2bTY0V25MSjBhYlNvbmRNQlJkNVQwdEdqVFp3?oc=5",
-     "zaman": "2026-12-20T23:31+00:00"
-    },
-    {
-     "kaynak": "Gizmodo",
-     "baslik": "FAA Head Reportedly Pushing for More AI Air Traffic Control",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObFNMbFFrTlY3Wmx0cWUwSHJkMFFTTTF6WkVoQzNQc2J6eEl4WTFmTmVfTzBibzlTOVk3NEdfaXo5djBuQThIVWlrSmN4TTNGaUtjU2VubW5VTkIyRmJ3c1FBOTQwOWRQVHFvakJKLXBQanhhV2FweDdScExZZ0VLZXpOLWUtQWpTX0FZWkhJQ05hT18xaEVLMldYbW1WN3dXeEdqWUREQzhIeHZUdG8zOWJlVzYtaHVYUnQ0?oc=5",
-     "zaman": "2026-12-21T04:15+00:00"
     }
    ]
   },
@@ -961,39 +1002,6 @@
    ]
   },
   {
-   "baslik": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Guardian World",
-    "The Guardian"
-   ],
-   "ilk": "2026-12-21T03:31+00:00",
-   "son": "2026-12-21T15:24+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Copper mine in Chile still spilling contaminated water into river",
-     "link": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
-     "zaman": "2026-12-21T03:31+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
-     "link": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-     "zaman": "2026-12-21T04:51+00:00"
-    },
-    {
-     "kaynak": "The Guardian",
-     "baslik": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2VScjd1Zl9iaHIxZjUwSmlJNWM2M1p2SDFpT29jelBxN0tPc283bTVKOGwwQWl0Y3V1Z3dmd1VqWHo3S1Y1WkRIUllxTkZfc0tTLV82VDloTVhobFZNanB6VVFHS1BVZ0JPd2hLNzlMcTlIc3gzZkVZc0FvRWJXUHJBMTFOdXFQTjFmTk1oUFllQ3YwNXNF?oc=5",
-     "zaman": "2026-12-21T15:24+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Jordan executes nine people convicted of terrorism offences",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1022,39 +1030,6 @@
      "kaynak": "Euronews.com",
      "baslik": "Jordan executes nine people convicted of terrorism offences",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbFJtVzI4aExXZDExU3I2bWdGbVg2ZDRhaW12WEFOYXA4WFRfbWpLQWprNDVTYVlNdVlMUkllRXNra04xaTlSVEFIMHp2WFNhU1pDZElwellqeXJ0UzR4bG0yZXVsMXlOclpuaHpsQ3JYaVMwVTROWkZ5LXZldi10MDNRLWUyYmp0VkotbnlId2NvQ3VQWEFRRWx3OA?oc=5",
-     "zaman": "2026-12-21T15:24+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Lebanese judge issues long-awaited indictment over 2020 port blast",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "France 24",
-    "Reuters",
-    "© Hassan Ammar, AP archives"
-   ],
-   "ilk": "2026-12-21T15:16+00:00",
-   "son": "2026-12-21T15:24+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "France 24",
-     "baslik": "🔴 Ex-president Aoun among senior officials targeted as Lebanese judge issues indictment over 2020 Beirut port blast",
-     "link": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
-     "zaman": "2026-12-21T15:16+00:00"
-    },
-    {
-     "kaynak": "© Hassan Ammar, AP archives",
-     "baslik": "Lebanon's ex-president Aoun among officials targeted in 2020 Beirut port blast indictment",
-     "link": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
-     "zaman": "2026-12-21T15:16+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Lebanese judge issues long-awaited indictment over 2020 port blast",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0lkVmJpcjJpckRhZERVa2Z1QnZjVVFVVWJUSHlXcEZPZ2F4VXFWcnhWeUFyRmZtcGhKUmpxVWpETnU0eklhOXdWdjhabm16QlZ1aTVkM3lTNi0tWXpaek01bTJfWEZUYkprNWhtM0ZSVkc2YTJGQTFPUFlmeFlIMjhPMnpldUFxZVIyU1FWQUNaM082bmlRV2d0dFJCM3AwT0hiWmFJV0I4TDViRF9ZNklfSTRPalM3NkJIQ3p1TFN4VEJoU3d4VUtyMVlYQQ?oc=5",
      "zaman": "2026-12-21T15:24+00:00"
     }
    ]
@@ -1383,40 +1358,6 @@
      "baslik": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5",
      "zaman": "2026-12-21T14:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Rahul Laad, Adroit Industries India Ltd: Profile and Biography",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-20T22:01+00:00",
-   "son": "2026-12-21T14:15+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Deepak Saxena, Coal India Ltd: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RdmhGTFZVOXRLZlZkNnhtRlZJanVaMkpZY242VThkWXZSTS1xMDlzTTQwQ1NkU1E3N0NpODJZZkhWckM0RF85Q1Z3LUZ1M1hhYWtpU0JlTmtza1B0MFE?oc=5",
-     "zaman": "2026-12-20T22:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Milan Jade, Adroit Industries India Ltd: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wNmpIdTZPR3o1akZhdktUckFZc0lIMnpYRDhmcFJrdFZTVHJpVDEwbU9QRkJxSFFnWE1Gal9JdDk3Q2s1UUM4ODlwa0c3bEZzSFBrSURWSWdKV2lid2c?oc=5",
-     "zaman": "2026-12-21T13:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Rahul Laad, Adroit Industries India Ltd: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kY05aTDBIY0YwQkNqUUhlNFpMc3dFM216dUFiUzNzUzF6S0VjRjJBcFhVV0s3XzVObmN5MkJ0Z3VBcXhVelllQkFtcjZHa3RtYzJvZmFkUzNhaUdhMEE?oc=5",
-     "zaman": "2026-12-21T14:15+00:00"
     }
    ]
   },
@@ -2376,34 +2317,6 @@
    ]
   },
   {
-   "baslik": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Kyiv Independent",
-    "The Kyiv Independent"
-   ],
-   "ilk": "2026-12-20T21:50+00:00",
-   "son": "2026-12-21T05:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says",
-     "link": "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/",
-     "zaman": "2026-12-20T21:50+00:00"
-    },
-    {
-     "kaynak": "The Kyiv Independent",
-     "baslik": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORFQzelJjV3FlLXRpbFVGdXNaQlItdmQ5YkF4ZmFhNmF0TEY1eXdpbUtqeWtlNjVENV9jeUFIbGczd0l6Q2o1eWU4SUU3LXZTZFRULVlwVHpaclpCTGx5TjBVa0l5TWsyMEJmTmUyN1JlbmE0cjRydXg0SG9JU2Y2UHVUQ0l0RFNJOENMLUxXYmtXQ2lHaWdSM2J1V2VvbEMydWlxTTlybGpnUWoyaGx3?oc=5",
-     "zaman": "2026-12-21T05:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "US believes Russia was behind deadly blast at Serbia explosives factory — NYT",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2490,6 +2403,34 @@
      "baslik": "OpenAI says it cut off an experimental AI model which prioritised self-selected goals over assignments",
      "link": "https://www.euronews.com/2026/12/21/openai-says-it-cut-off-an-experimental-ai-model-which-prioritised-self-selected-goals-over",
      "zaman": "2026-12-21T05:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "FAA Head Reportedly Pushing for More AI Air Traffic Control",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Gizmodo",
+    "One Mile at a Time"
+   ],
+   "ilk": "2026-12-20T23:31+00:00",
+   "son": "2026-12-21T04:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "One Mile at a Time",
+     "baslik": "FAA Officials Quietly Pushing For AI To Take Over Air Traffic Control Duties",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORUp6TEhhcEtpMGhLVEU3N3dDbE5wU1EtU3A1VzRQSHo2UDA3QURpY19UeXZicW9ETXg4YlpmdjczYm5jMzJWZURBZkF1MVJzaFVwdmNsQnZzMXVwM3EtcHRna19iV3RkU0RIR1hTdWVCMW9BSVZCc0l3LTIxZmY2bTY0V25MSjBhYlNvbmRNQlJkNVQwdEdqVFp3?oc=5",
+     "zaman": "2026-12-20T23:31+00:00"
+    },
+    {
+     "kaynak": "Gizmodo",
+     "baslik": "FAA Head Reportedly Pushing for More AI Air Traffic Control",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObFNMbFFrTlY3Wmx0cWUwSHJkMFFTTTF6WkVoQzNQc2J6eEl4WTFmTmVfTzBibzlTOVk3NEdfaXo5djBuQThIVWlrSmN4TTNGaUtjU2VubW5VTkIyRmJ3c1FBOTQwOWRQVHFvakJKLXBQanhhV2FweDdScExZZ0VLZXpOLWUtQWpTX0FZWkhJQ05hT18xaEVLMldYbW1WN3dXeEdqWUREQzhIeHZUdG8zOWJlVzYtaHVYUnQ0?oc=5",
+     "zaman": "2026-12-21T04:15+00:00"
     }
    ]
   },
@@ -2636,83 +2577,14 @@
    ]
   },
   {
-   "baslik": "SpaceX Delays Starship Flight, Senate Passes Chip Export Curbs, More",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-20T22:16+00:00",
-   "son": "2026-12-20T23:15+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Starship Flight Delayed, Senate Passes Chip Export Controls, More",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYkNWSkJYUUthQ1RucFFaNThYWDVrQkxEazlRenNKMElVTjlpY0w3cGdfQkxVMGV2dzBmUEo4c20teHZIVVhyQ1ctcnJmeF96RGZicmJicDRHM3FUUWlBbzI5TU1uZG9WaV9lOUJLZ3FRSFBuZ2VjSFNJZEw5M2U0bGlDckZWYjlIS1NjWDZhLWk4UG9NVnlZZEVkVnVGcDdBdGM2a09hdVV1dw?oc=5",
-     "zaman": "2026-12-20T22:16+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Starship Flight Delayed, Senate Passes Chip Export Controls, More",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYkNWSkJYUUthQ1RucFFaNThYWDVrQkxEazlRenNKMElVTjlpY0w3cGdfQkxVMGV2dzBmUEo4c20teHZIVVhyQ1ctcnJmeF96RGZicmJicDRHM3FUUWlBbzI5TU1uZG9WaV9lOUJLZ3FRSFBuZ2VjSFNJZEw5M2U0bGlDckZWYjlIS1NjWDZhLWk4UG9NVnlZZEVkVnVGcDdBdGM2a09hdVV1dw?oc=5",
-     "zaman": "2026-12-20T23:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "SpaceX Scrubs Starship Launch, Senate Passes Chip Export Controls, More",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc0pfbWU2SG5NOEtTeTByVmc1czBHdlAtaEFIMTZjOEYyRWVoc3NpaVNuNV8xTXpMWnZhWUwyUGFEVlFuWWQzUnpkMG1lSkVLS1BsNjhvanlzM0NoRERPNkVJVTBGN09LUFBUNVJmQ3dVaHJOYlJJU09WaC16UEZ5cU9BSkc4VFlfZHBvT2VPZlYybE9oZlhWSk9hNjdIdlF1bFlaMHFTTkd5cG5ZXy1R?oc=5",
-     "zaman": "2026-12-20T23:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "SpaceX Delays Starship Flight, Senate Passes Chip Export Curbs, More",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWGhXWlNYYzBLbG9Ed3NFN0ZyV3dOMFNFV0hVN3FzMmJaMmpRNDZRcWQwVlNOcHg4czVlMkdsbVRGWVplUGxLSE5rUEJPNV9wUTJwRXQ5T1FjZERqMWhUVnNyaFJTcjdMNURlQS1uakctYmZOZ2lNYzAzRDJkb2txY3pSUVFGUVRQeXh4VkpwVVJlSm9WdExKRkYtTDMwc0daQTBJVUhlRjRrQXA5bFE?oc=5",
-     "zaman": "2026-12-20T23:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Australia’s Cyber Hackers Don’t Take Weekends Off",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-20T22:01+00:00",
-   "son": "2026-12-20T23:01+00:00",
-   "hikaye": [
-    "siber-saldirilar",
-    "abd-tarifeler"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Australia’s Cyber Hackers Don’t Take Weekends Off",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ1R6RE5FV0haZGhNX3ZiOHBpWTBwUHFXdG91QjJhamFLU0FfVkc4SklaaE1VVTM2Y3U4RW5HLXp2ZllDcFNzUmdvVm1sdjdqcUpheUstQ181ZnBpVGl3WlVnU2tEd1h0c3RnU3owV244T191VlYwTGQ1d0lhaGVnZFFuU0NIM0ZTNkIySGllbi0tNlBnWVE?oc=5",
-     "zaman": "2026-12-20T22:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Australia’s Cyber Hackers Don’t Take Weekends Off",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ1R6RE5FV0haZGhNX3ZiOHBpWTBwUHFXdG91QjJhamFLU0FfVkc4SklaaE1VVTM2Y3U4RW5HLXp2ZllDcFNzUmdvVm1sdjdqcUpheUstQ181ZnBpVGl3WlVnU2tEd1h0c3RnU3owV244T191VlYwTGQ1d0lhaGVnZFFuU0NIM0ZTNkIySGllbi0tNlBnWVE?oc=5",
-     "zaman": "2026-12-20T23:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Thousands without power in northwest US as winter storm snarls travel before Christmas",
+   "baslik": "Thousands without power in northwest US as winter storm threatens Christmas travel",
    "kaynak_sayisi": 2,
    "kaynaklar": [
     "AP News",
     "BBC World"
    ],
    "ilk": "2026-12-21T14:15+00:00",
-   "son": "2026-12-21T16:01+00:00",
+   "son": "2026-12-21T16:16+00:00",
    "hikaye": [],
    "puan": 5,
    "linkler": [
@@ -2727,6 +2599,38 @@
      "baslik": "Thousands without power in northwest US as winter storm snarls travel before Christmas",
      "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-21T16:01+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+     "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-21T16:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "UK man Philip Young jailed for life for drugging and raping wife Joanne",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Euronews",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-21T15:27+00:00",
+   "son": "2026-12-21T16:16+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Philip Young jailed for life after drugging and raping ex-wife Joanne Young",
+     "link": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young",
+     "zaman": "2026-12-21T15:27+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "UK man Philip Young jailed for life for drugging and raping wife Joanne",
+     "link": "https://www.euronews.com/video/2026/12/21/uk-man-philip-young-jailed-for-life-for-drugging-and-raping-wife-joanne",
+     "zaman": "2026-12-21T16:16+00:00"
     }
    ]
   },
@@ -4121,54 +4025,86 @@
    ]
   },
   {
-   "baslik": "China reports 3 MERS coronavirus cases, including 1 death: WHO",
-   "kaynak_sayisi": 2,
+   "baslik": "OpenAI launches Voyager program for early access to advanced AI",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Al Jazeera",
     "Anadolu (EN)"
    ],
-   "ilk": "2026-12-21T08:15+00:00",
-   "son": "2026-12-21T10:01+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-21T16:16+00:00",
+   "son": "2026-12-21T16:16+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "China confirms three MERS cases to WHO",
-     "link": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
-     "zaman": "2026-12-21T08:15+00:00"
-    },
-    {
      "kaynak": "Anadolu (EN)",
-     "baslik": "China reports 3 MERS coronavirus cases, including 1 death: WHO",
-     "link": "https://www.aa.com.tr/en/asia-pacific/china-reports-3-mers-coronavirus-cases-including-1-death-who/4165786",
-     "zaman": "2026-12-21T10:01+00:00"
+     "baslik": "OpenAI launches Voyager program for early access to advanced AI",
+     "link": "https://www.aa.com.tr/en/world/openai-launches-voyager-program-for-early-access-to-advanced-ai/4166259",
+     "zaman": "2026-12-21T16:16+00:00"
     }
    ]
   },
   {
-   "baslik": "Saudi Arabia says one killed, two wounded in attack on Jazan port",
-   "kaynak_sayisi": 2,
+   "baslik": "Nearly 4,000 unaccompanied minors stranded in Spain's Ceuta, government says",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Anadolu (EN)",
     "Reuters"
    ],
-   "ilk": "2026-12-21T09:01+00:00",
-   "son": "2026-12-21T10:01+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-21T16:16+00:00",
+   "son": "2026-12-21T16:16+00:00",
+   "hikaye": [
+    "ispanya-siyaset"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "1 killed, 2 injured as projectile hits port in Saudi Arabia’s Jazan province",
-     "link": "https://www.aa.com.tr/en/middle-east/1-killed-2-injured-as-projectile-hits-port-in-saudi-arabia-s-jazan-province/4165726",
-     "zaman": "2026-12-21T09:01+00:00"
-    },
+     "kaynak": "Reuters",
+     "baslik": "Nearly 4,000 unaccompanied minors stranded in Spain's Ceuta, government says",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakE2NzZidzJnOGN4T1FVeWd5SFZaZnM3WDVTbnZleFVpQy1UUFhyMzRqUDhhemtOM1NQMVo5OU5pbjVDZlhPRjhDTmh6MExlUjZsUXRPODFSa3ByOHNBdDBTYUcyOFI2eEh4YWpGTS0tVkZXY3otSGJPbzhwaU5BcnBKNUJqM1NkVDZramNIQjBucE9oU2xEcURHMXVZZU9uS2NOQlNhU01KVjRPQUpIZ3I5SG94dHFTcW1F?oc=5",
+     "zaman": "2026-12-21T16:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ukraine military on guard",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-21T16:16+00:00",
+   "son": "2026-12-21T16:16+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
     {
      "kaynak": "Reuters",
-     "baslik": "Saudi Arabia says one killed, two wounded in attack on Jazan port",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT0Q3Y2cwcGo5cmhMdm1CazBlQ0NWLWFOQkhmUjhWd21wMW04UXFfQkJlWi1QdGtSZ0lZeTdJZG4xNnZLSXVoVFF1SnJzemNaZVNBN1R4ODU5Z0l3SHFuUkhOeUVWX3Z1RHhRTEFUTFpwYW9kLUxSTVljOU5lUUdmS1RqRWJKYWNrMkxCZlA2ZmpuUUpLSGw5N1E4U3h2S1Y2eFE?oc=5",
-     "zaman": "2026-12-21T10:01+00:00"
+     "baslik": "Ukraine military on guard",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPazkzZUlSbjVORFdpdXdWdWhSU0FYeTI5TkJhUUl0UlVOTFZOZm1JZnBoMHMyNUI4ZkhvbTBISGNmLUxEVTFuNUNHWWhBc25PSGlyNU00RWZ2dkJfUFEwWUlMajZ5V2RSdkhjRmQyaTkwbGctY01pdUdPSENieFFuUVVB?oc=5",
+     "zaman": "2026-12-21T16:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Carnegie Mellon University dealing with suspected AI-powered cyberattack, email shows",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "WPXI"
+   ],
+   "ilk": "2026-12-21T16:16+00:00",
+   "son": "2026-12-21T16:16+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "WPXI",
+     "baslik": "Carnegie Mellon University dealing with suspected AI-powered cyberattack, email shows",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVHE3ZXFJSE84WXN5VzFyWnNZU0pCcllYN0E2V3VXWldJX2JMQkJZbHNJempSUzRHVEZGTlo2RTJpQ1dLVldsWEdyOUY3TDBhZWszODJfVHNuU01BV0t5RlgwTzlCcWxWTFFWN25MekdETGw4U3pxaXd2RGJxMEhyWjI5TjJXNzFJOExnVk9WSllELVZ3SmxrNnZ1eFdfR2NGdVJoU01vUzNsdlo2WUZwVUZ0TXk5ZTMyOG5pT2duZWdqNmo2SnFCR2pzX0YxRWVjMkFZXzRVSTRJWFZl0gHwAUFVX3lxTE02NVh4SDBjOGp0eG1acVNxWkZSUkx2STdZTWU3MXc5Z2VuY0FJck4wdDBONGlWdEY3bWd5SkFHV0IzM3lIcHFiWDBwUVU5c2lSbEtLRHRjOXMwaXdrdV9fdGctMHZ2WDNITWc5Q080TDhEYnRWd0dQVEVfeFlqdzIxX3ZXYUcyLXBQQVZwQ25ZUWQ5dG9vQUVBTE1zMmhKa3RyMTNCbjJXQWIyQVN0RGhEV3psMlp0N09rX29BemtvTFRvQlZMUlZvSWlMY0NWdjBmanJ1XzEtbXVzeWg4M0tib0lNelAzQ3p6YWdjYzVRRA?oc=5",
+     "zaman": "2026-12-21T16:16+00:00"
     }
    ]
   },
@@ -5506,7 +5442,7 @@
    "kaynaklar": [
     "Bloomberg.com"
    ],
-   "ilk": "2026-12-21T14:15+00:00",
+   "ilk": "2026-12-21T00:25+00:00",
    "son": "2026-12-21T14:46+00:00",
    "hikaye": [
     "abd-tarifeler"
@@ -5515,9 +5451,9 @@
    "linkler": [
     {
      "kaynak": "Bloomberg.com",
-     "baslik": "Rajshree V Chimbaikar, Parle Industries Ltd: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94RUxSbnowbVR6VUtsb2RQeDRkdndDcnE1RW9GZmdqZENCcFZDT1REYk5hN1JhbXMtN1Z4LXpxWXlVMVVKWWhObEJ2N3RnWWhtSXV0UzdhdkJCTGhnTmc?oc=5",
-     "zaman": "2026-12-21T14:15+00:00"
+     "baslik": "Harish Gupta, Bgr Energy Systems Ltd: Profile and Biography",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MbmN5VjVBV21fNTROT2lzY0VfdHZuNmUzRFJBTWxUSmpZbFdKaW5NWTF1MzFmMmd1bDl1bGJTX3NEdkhmc3diMlozQmNZQ09hRHhQczZqREI2UmtGTmc?oc=5",
+     "zaman": "2026-12-21T00:25+00:00"
     },
     {
      "kaynak": "Bloomberg.com",
@@ -5677,6 +5613,27 @@
      "kaynak": "Reuters",
      "baslik": "Spain's PP to lead both houses of parliament after agreement with far-right Vox",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRkxPOHBoTWFPOEZ5a21MUmFvSGtwdHBoTllJQ1plTG80YzhBMnpHbzV2cVYyeGN2OC1uVHZHR1c3c3dqUnBoSkFoUW9zMFlOaTVvQmJoYnJOUFdYRlhJVkJHM09WVGctUWtSaEs4T1I4eGltX1BWbDh6X0lCR0Y5WklhMWJPUGxWZ094OXBZWlEycTlYT0hYT1hjU1ZMLUFJdWsxQU51WV9OS2d5eXFMamdoaXg?oc=5",
+     "zaman": "2026-12-21T14:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Umniya Abdel Razek Talat, Ajwa for Food Industries Co: Profile and Biography",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-21T14:46+00:00",
+   "son": "2026-12-21T14:46+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Umniya Abdel Razek Talat, Ajwa for Food Industries Co: Profile and Biography",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iZW9kYW9wVldta3F2UnlkUm9hU1hYbWJMYU0zMnpMV0N2Tkk1T05NdHd6bUhqdFJHbUNHNWxTVy1zTmF2b004Q1Z2ZjNxUUVtX1prVVhyRzl2Zk1qTnc?oc=5",
      "zaman": "2026-12-21T14:46+00:00"
     }
    ]
