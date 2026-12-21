@@ -1,0 +1,79 @@
+{
+ "range": "14–21 ARALIK 2026",
+ "title": "Brent Sorusu %32'den %42'ye Çıktı",
+ "lede": "Brent 110 dolar sorusu 10 puan, altın 4.500 dolar sorusu 6 puan yükseldi. Diğer altı tahmin yerinde; Dolar/TL, TÜFE, resesyon ve Nasdaq girdileri bu hafta güncellenemedi.",
+ "baseLabel": "14 Aralık 2026 kaydına göre",
+ "order": [
+  [
+   "tcmb-aralik",
+   "tr-tufe-30",
+   "usdtry-60",
+   "fed-artirim"
+  ],
+  [
+   "abd-resesyon",
+   "brent-110",
+   "altin-4500",
+   "nasdaq-25"
+  ]
+ ],
+ "groups": [
+  "Türkiye ve Fed",
+  "Küresel Riskler ve Piyasalar"
+ ],
+ "tableNote": "Δ: 14 Aralık kaydına göre, puan",
+ "changedTitle": "Brent ve Altın Soruları Yükseldi.",
+ "changed": [
+  {
+   "id": "brent-110",
+   "text": "Motor %40 → %50 (+10), Claude −8 sabit. Brent 17 Aralık kapanışında 88,69 dolar (11 Aralık: 84,24); oynaklık girdisi son 17 günün gerçekleşen değeri, %45,5."
+  },
+  {
+   "id": "altin-4500",
+   "text": "Motor %50 → %56 (+6), Claude −12 sabit. Ons altın 17 Aralık'ta 3.669 dolara geriledi; motoru yükselten fiyat değil, gerçekleşen oynaklığın %28,6'dan %34,7'ye çıkması."
+  }
+ ],
+ "note": "Girdiler 17 Aralık kapanışı; 18 Aralık kapanışı kaynaklı bulunamadı. Oynaklık girdisi kısa örneklem.",
+ "quiet": [
+  "Fed Ocak toplantısında 25 bp artırım fiyatı Kalshi'de %76'dan %85'e çıktı (15–21 Aralık). Fed 12 ay sorusu zaten EVET kapandı.",
+  "BIST 100 17 Aralık'ta %1,72 artışla 10.891,46'da kapandı (11 Aralık: 10.775,95).",
+  "Piyasa kuru Dolar/TL 51,21'den 51,31'e çıktı (17 Aralık); soru %62'de yerinde.",
+  "TÜFE, resesyon ve Nasdaq sorularının girdileri güncel değil (Aralık aylık TÜFE beklentisi, Sahm ve faiz verileri, Nasdaq/VIX bulunamadı); %46, %33 ve %45 değişmedi."
+ ],
+ "cal": [
+  [
+   "4 Ocak",
+   "Quant Karnesi (Fed ve TCMB soruları)",
+   ""
+  ],
+  [
+   "Ocak başı",
+   "TÜİK Aralık TÜFE",
+   "Tarih doğrulanamadı"
+  ],
+  [
+   "21 Ocak",
+   "TCMB PPK kararı",
+   "14:00"
+  ],
+  [
+   "27 Ocak",
+   "Fed FOMC karar günü",
+   "Kalshi"
+  ]
+ ],
+ "calNote": "21–28 Aralık için ABD TÜFE, istihdam, PCE ve OPEC+ tarihleri kaynaklı doğrulanamadı",
+ "closingTitle": "Altı Tahmin Açık, İkisi Kapandı.",
+ "closingText": "Fed sorusu EVET, TCMB sorusu HAYIR sonuçlandı; Brier puanları 4 Ocak Quant Karnesi'nde yayımlanır. Açık altı tahminden ikisi bu hafta oynadı, dördü yerinde kaldı.",
+ "method": [
+  [
+   "Motor",
+   "Veriden kurallı hesap: piyasa fiyatlaması, anketler, oynaklık ve eşikler. Aynı veriyle aynı sonuç."
+  ],
+  [
+   "Claude ayarı",
+   "Motorun göremediği bağlam; puan olarak yazılır ve gerekçesi verilir. Sınır ±15 puan."
+  ]
+ ],
+ "closing": "Sizce Brent 6 ayda 110 doları görür mü?"
+}
