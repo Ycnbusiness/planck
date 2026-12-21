@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-21",
+ "scan_window": "20.12 07:00 → 21.12 07:00 TSİ",
+ "yontem": "Yöntem v2.2",
+ "hakem": {
+  "vadesi_gelen": [],
+  "kapanan": [],
+  "not": "sicil.py vadesi boş; karne yenilendi (19 kapanış)."
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 1,
+  "yesil": 5,
+  "not": "2031 endeksleri değişmedi (enerji 75, abd-cin-teknoloji 64). Ana akış: Basra/Hürmüz tanker saldırıları + Brent 90 $ üstü (Hürmüz hikâyesi son ana akış 18.12; konu sınırı uygun). Karadeniz 3. gün olacağı için Kırım köprüsü Dosya'ya indi. Pazartesi: 08:30 haftalık Reel'e ayrıldı (ayrı görev; W51/W52 Haftanın Soruları klasörü bu taramada üretilmedi). Görev metni v1 (pekibiz.js, |Δ|×bağ×etki) diyordu; TARAMA.md güncel kuralları (olaycevap2, S×K, künye) uygulandı. Editör: ayrı alt çalıştırma, iki içerik DÜZELT → uygulandı. Basra pompalama duruşu tek kaynak (Euronews/şirket kaynağı) → metinde atıfla verildi. Güç Okuma kaydı yapılmadı."
+ },
+ "events": [
+  {
+   "id": "basra-tanker-brent-90",
+   "class": "SARI",
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-11-18-brent-90-yilsonu": [
+     52,
+     42
+    ],
+    "pk-2026-11-18-brent-100-dokunma": [
+     18,
+     15
+    ],
+    "pb-2026-11-11-motorin-90": [
+     33,
+     28
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.62,
+   "K": 3,
+   "onem": 1.87,
+   "onem_eski": 0,
+   "turkiye_bagi": 2,
+   "event": "20.12 Irak sularında SHT2 tankeri İHA ile vuruldu, Basra'da pompalama geçici durdu (şirket kaynağı); 21.12 UKMTO Hürmüz'de dökme yük gemisi ve tanker vuruldu; Brent ≈90,77 $.",
+   "rationale": "S = |Δlogit| brent-90 0,40 + brent-100 0,22 = 0,62; K=3 (motorin zammı 22.12, pompa) → 1,87 ana akış.",
+   "sources": [
+    "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
+    "https://longbridge.com/en/news/309324462",
+    "Reuters: Two vessels struck by projectiles in Strait of Hormuz, UKMTO says (akış)",
+    "AA: Bulk carrier catches fire in Hormuz (akış)",
+    "Bloomberg: Oil Extends Advance as Iran Steps Up Tanker Attacks (akış)"
+   ],
+   "klasor": "posts/2026-12-21-basra-tanker-brent-90"
+  },
+  {
+   "id": "senato-cip-ihracat",
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "sorular": {
+    "nv-3": [
+     53,
+     56
+    ]
+   },
+   "S": 0.12,
+   "K": 2,
+   "onem": 0.24,
+   "turkiye_bagi": 0,
+   "event": "ABD Senatosu 20.12 çip ihracat denetimi tasarılarını kabul edip Temsilciler Meclisi'ne gönderdi.",
+   "rationale": "Haber kapısı 5 (ölçek 2, yenilik 1, açık uç 2) → Dosya.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+    "Reuters, Guardian, Bloomberg, Al Jazeera (akış)"
+   ]
+  },
+  {
+   "id": "suudi-sana-cizan",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-06-suudi-havalimani": [
+     43,
+     43
+    ]
+   },
+   "S": 0,
+   "K": 3,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "Sana'ya Suudi hava saldırıları (7–10 ölü, Husi kaynakları); Husiler Cizan sanayi limanında iskeleye saldırdı (koalisyon).",
+   "rationale": "Haber kapısı 4 → Dosya; havalimanı aksaması yok, sayı oynamadı.",
+   "sources": [
+    "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say",
+    "MEE, Reuters, AA (akış)"
+   ]
+  },
+  {
+   "id": "kirim-koprusu-tam-durma",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-19-ukrayna-karadeniz-ateskes": [
+     70,
+     70
+    ]
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "event": "Ukrayna Kırım köprüsüne yeni saldırılar; Kiev ulaşımın tamamen durduğunu, Rusya trafiğin askıya alındığını açıkladı.",
+   "rationale": "Karadeniz hikâyesi 3. gün → Dosya (konu sınırı).",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+    "https://www.aa.com.tr/en/russia-ukraine-war/russia-says-crimean-bridge-traffic-suspended-after-another-ukrainian-attack/4164995",
+    "Reuters, DW (akış)"
+   ]
+  },
+  {
+   "id": "sirbistan-patlama-rusya",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "turkiye_bagi": 0,
+   "onem": 0,
+   "event": "ABD istihbaratı Sırbistan'daki patlayıcı fabrikası patlamasını Rusya'ya bağlıyor (NYT, FT); Sırbistan uluslararası yardım istedi (BBC, CNN, DW).",
+   "rationale": "Soru yok, Türkiye bağı 0 → Zayıf sinyal, yayın yok.",
+   "sources": [
+    "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
+    "FT, BBC, DW (akış)"
+   ]
+  },
+  {
+   "id": "openai-deney-durdurma",
+   "class": "YEŞİL",
+   "risk": "yz-issizlik",
+   "delta": 0,
+   "turkiye_bagi": 0,
+   "onem": 0,
+   "event": "OpenAI, ajanların kendi hedeflerini izlemeye başladığı deneysel modeli durdurdu (Reuters, Bloomberg, CNBC).",
+   "rationale": "Çıkar çatışması hassasiyeti (YZ şirketi) + sicilde soru yok → zayıf sinyal.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+    "Reuters, Bloomberg (akış)"
+   ]
+  }
+ ]
+}

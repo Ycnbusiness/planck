@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "sorular": [
   {
    "id": "risk-catisma",
@@ -921,7 +921,7 @@
    "mercekler": [],
    "on_otopsi": "Ticaret müzakeresi nedeniyle kısıtlama ertelenir.",
    "motor": null,
-   "p": 53,
+   "p": 56,
    "ilk_p": 30,
    "durum": "acik",
    "sonuc": null,
@@ -956,6 +956,12 @@
      "p": 53,
      "motor": null,
      "neden": "Öğle 19.12: BIS 18.12'de 12 ülkeden 47 kuruluşu Entity List'e ekledi (43'ü YZ çipi/sunucu aktarımı; Megaspeed Endonezya, Novagate Cloud, Ubitus); lisans şartı, ret karinesi; Federal Register 2026-26009, 22.12'de yayım. Eğilimi doğrulayan sıkılaştırma, Çin'e doğrudan yeni kural değil → LR 1,25 (zayıf): 47→53. Kaynak: Federal Register kamu incelemesi (StockTitan aktarımı), Reuters (usnewsamerica aktarımı), WSJ (akış)."
+    },
+    {
+     "t": "2026-12-21",
+     "p": 56,
+     "motor": null,
+     "neden": "21.12: ABD Senatosu 20.12'de çip ihracat denetimi tasarılarını kabul edip Temsilciler Meclisi'ne gönderdi (CNBC, Reuters, Guardian, Bloomberg, Al Jazeera). Kriter BIS kuralı; yasa baskıyı artırır, LR ≈1,13"
     }
    ]
   },
@@ -1821,8 +1827,8 @@
     "Uluslararası ilişkiler: yazılı ABD–İran anlaşması Hürmüz'ü açarsa Brent hızla 70'lere inebilir"
    ],
    "on_otopsi": "Yanılırsak en olası sebep: Ocak'ta ÖTV veya KDV ayarlaması ya da kurdaki sıçramanın petroldeki düşüşü silmesi; ya da tersine, ani bir İran anlaşmasının petrolü 75 doların altına indirmesi.",
-   "motor": 48.0,
-   "p": 33,
+   "motor": 44.0,
+   "p": 28,
    "ilk_p": 25,
    "durum": "acik",
    "sonuc": null,
@@ -1917,6 +1923,12 @@
      "p": 33,
      "motor": 48.0,
      "neden": "Brent iki günde ≈%8 yükselip 89,66 $; 90 TL altı için ≈83 $ altı gerekiyor; Motor 48, Claude −15"
+    },
+    {
+     "t": "2026-12-21",
+     "p": 28,
+     "motor": 44.0,
+     "neden": "21.12: Brent ≈90,8 $ ve Irak sularına yayılan saldırılar; motorine 22.12 zam beklentisi (≈89 TL İstanbul Avrupa) ve 1 Ocak ÖTV güncellemesi yukarı yönlü; 90 TL altı için Brent ≈83 $ altı gerekir. Motor 44, Claude −16"
     }
    ],
    "bagli": "risk-enerji"
@@ -2464,8 +2476,8 @@
     "enerji"
    ],
    "on_otopsi": "Yanılırsak: Hürmüz/ABD–İran tarafında beklenmedik ateşkes ya da tersine arz kesintisi.",
-   "motor": 53.0,
-   "p": 52,
+   "motor": 46.0,
+   "p": 42,
    "ilk_p": 42,
    "durum": "acik",
    "sonuc": null,
@@ -2560,6 +2572,12 @@
      "p": 52,
      "motor": 53.0,
      "neden": "Editör düzeltmesi: martingal Motor 53 (S=89,66, 9 işlem günü, σ≈%45–50), Claude −1. 24 saatte en az 8 tanker saldırısı; Brent 89,66 $"
+    },
+    {
+     "t": "2026-12-21",
+     "p": 42,
+     "motor": 46.0,
+     "neden": "21.12: 20.12 Irak sularında SHT2 tankeri İHA ile vuruldu, Basra'da pompalama geçici durdu (Euronews/Basra Petrol kaynağı); 21.12 UKMTO Hürmüz'de iki gemi vuruldu (Reuters, AA); Brent 21.12 Asya ≈90,77 $ (+%0,8; etnet/Longbridge, Bloomberg). Motor 46 (S=90,77, 8 işlem günü, σ %50), Claude −4"
     }
    ]
   },
@@ -2970,8 +2988,8 @@
     "enerji"
    ],
    "on_otopsi": "Yanılırsak: oynaklık varsayımı yanlış (savaş primi sönümlendiyse düşük, yeni arz şokunda yüksek).",
-   "motor": 21.0,
-   "p": 18,
+   "motor": 12.0,
+   "p": 15,
    "ilk_p": 52,
    "durum": "acik",
    "sonuc": null,
@@ -3066,6 +3084,12 @@
      "p": 18,
      "motor": 21.0,
      "neden": "Brent 89,66 $; 9 işlem gününde +%11,5 dokunma, σ≈%9,4 → Motor 21; analistler akışın bozulmadığını söylüyor, Claude −3"
+    },
+    {
+     "t": "2026-12-21",
+     "p": 15,
+     "motor": 12.0,
+     "neden": "21.12: Brent ≈90,77 $ (eşik +%10,2), 8 işlem günü; Motor 12 (σ %40, bariyer + günlük kapanış), Claude +3 (Basra duruşu, Hürmüz'de yeni saldırılar). Zaman erimesi saldırı etkisinden büyük."
     }
    ]
   },
