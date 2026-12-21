@@ -4626,6 +4626,42 @@
      "neden": "Not (editör 20.12): ilk 20.12 kaydındaki 'LR 3,5' tablo dışı ve geçersizdir. Bu güncelleme yeni kanıt değil, Anayasa §8 kapsamında açılış girdisi düzeltmesidir (18.12 olgusu açılışta mevcuttu ama gözden kaçtı): Motor 65 + Claude +5 = 70. Açılıştaki %40 karnede puanlanır."
     }
    ]
+  },
+  {
+   "id": "pk-2026-12-21-malezya-fesih",
+   "kanal": "news",
+   "tur": "surec",
+   "q": "Malezya'da Dewan Rakyat (federal meclis) 20 Mart 2027'ye kadar resmen feshedilir mi?",
+   "acilis": "2026-12-21",
+   "deadline": "2027-03-20",
+   "kriter": "20.03.2027 23:59 (Kuala Lumpur) öncesinde Yang di-Pertuan Agong'un Dewan Rakyat'ı feshettiği Istana Negara ya da Federal Gazette ilanıyla duyurulursa EVET. Fesih tavsiyesi, açıklanan niyet ya da tek bir eyalet meclisinin feshi sayılmaz.",
+   "kaynak_cozum": "Istana Negara / Federal Gazette resmî ilanı + Reuters ya da AP",
+   "taban": "Geçmiş örnek: Malezya'da iktidar ortağının desteği çektiği son iki durumda (Şubat 2020, Ağustos 2021) meclis feshedilmedi, hükümet meclis içinde değişti (0/2; küçük örnek). Motor (yapısal): %25 — 21.12'de Barisan Nasional hükümetten çekildi ve hemen fesih istedi, ama Reuters'a göre hükümet 222 sandalyenin ≈126'sıyla salt çoğunluğu (112) koruyor; fesih tavsiyesi hükümetin elinde, Agong takdir yetkisine sahip. Seçim en geç Şubat 2028. Claude 0. Tek geçiş (Dosya düzeyi). Güç Okuma: hikayeler/malezya-siyaset/HIKAYE.md.",
+   "mercekler": [
+    "Siyaset bilimi (koalisyon teorisi): çoğunluğu koruyan hükümetin ortak kaybettiği anda erken seçime gitme güdüsü zayıf; dönemin son yılında kalan süreyi kullanmayı tercih eder, aşağı",
+    "Siyaset bilimi (Malezya meclis sistemi): yeni çekilmeler ya da güvenoyu baskısı çoğunluğu 112'nin altına iterse fesih ya da hükümet değişikliği hızlanır; para biriminin bir yılın en düşüğüne inmesi istikrar baskısı yaratıyor, yukarı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: hükümetin ortak kaybı sonrası çoğunluğu daha da aşınmadan erken seçimi kendisinin seçmesi.",
+   "motor": 25.0,
+   "p": 25,
+   "ilk_p": 25,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-12-21",
+     "p": 25,
+     "motor": 25.0,
+     "neden": "açılış"
+    },
+    {
+     "t": "2026-12-21",
+     "p": 25,
+     "motor": 25.0,
+     "neden": "Düzeltme kaydı (editör DÜZELT, öğle 21.12): taban alanına 2020 ve 2021 emsalleri (0/2) eklendi, Güç Okuma kaydı yazıldı; sayı değişmedi."
+    }
+   ]
   }
  ]
 }

@@ -149,6 +149,146 @@
     "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
     "Reuters, Bloomberg (akış)"
    ]
+  },
+  {
+   "id": "malezya-bn-cekilme",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "jeopolitik",
+   "sorular": {
+    "pk-2026-12-21-malezya-fesih": [
+     null,
+     25
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.69,
+   "K": 1,
+   "onem": 0.69,
+   "turkiye_bagi": 0,
+   "event": "21.12 sabah (MYT) Barisan Nasional birlik hükümetinden çekildi, bakanları görevi bırakacak, derhal fesih istedi; hükümet ≈126/222 ile çoğunlukta (Reuters), üçte iki çoğunluk kaybedildi; ringgit 4,194/$ ile bir yılı aşkın sürenin en düşüğü.",
+   "rationale": "Haber kapısı 5; soru yoktu → yeni süreç sorusu açıldı (kişi/parti adı yok), S 0,69 × K 1 = 0,69 → Dosya. Editör: DÜZELT → YAYINLA.",
+   "sources": [
+    "https://www.yahoo.com/news/world/articles/malaysias-barisan-nasional-coalition-withdraws-013613545.html",
+    "https://www.scmp.com/week-asia/politics/article/3378790/malaysias-barisan-nasional-quits-pm-anwars-government",
+    "https://www.thevibes.com/articles/news/131005/bn-pulls-out-of-unity-government-zahid-says-all-party-ministers-to-resign"
+   ],
+   "yonlendirme": "Dosya (posts/2026-12-21-gunun-dosyasi, 4. madde)"
+  },
+  {
+   "id": "kabine-asgari-emekli",
+   "ogle": true,
+   "class": "İZLEME",
+   "sorular": {
+    "pk-2026-11-18-asgari-ucret-25": [
+     52,
+     52
+    ],
+    "pk-2026-11-18-emekli-zam-105": [
+     47,
+     47
+    ]
+   },
+   "S": 0,
+   "K": 3,
+   "onem": 0,
+   "event": "Yılın son kabine toplantısı 21.12 öğleden sonra Beştepe'de; gündemde asgari ücret ve emekli aylıkları. Saat ve karar henüz açıklanmadı.",
+   "rationale": "Beklenen adım, karar yok → sayı oynamadı. Akşam turu toplantı sonrası açıklamaya bakar.",
+   "sources": [
+    "https://www.sabah.com.tr/yasam/kabine-toplantisi-ne-zaman-saat-kacta-21-aralik-2026-bestepe-kabine-gundemi-ve-kararlari-7726341",
+    "https://www.ahaber.com.tr/gundem/2026/12/21/kabinede-kritik-gundem-emekli-maaslarina-ve-asgari-ucrete-gelecek-zam-masada-gozler-baskan-erdoganin-yapacagi-aciklamada"
+   ]
+  },
+  {
+   "id": "husi-dogu-bati-boru-iddiasi",
+   "ogle": true,
+   "class": "İZLEME",
+   "sorular": {
+    "pk-2026-12-06-suudi-havalimani": [
+     43,
+     43
+    ]
+   },
+   "S": 0,
+   "onem": 0,
+   "event": "Husiler 20.12'de Cidde'de GASCO/limanı, Cizan limanını ve Riyad bölgesinde Doğu-Batı petrol boru hattı pompa istasyonunu vurduklarını iddia etti. Koalisyon yalnız Cidde'deki Khazeen LPG tesisine İHA saldırısını doğruladı (hasar belirtilmedi); boru hattı ve diğer hedefler doğrulanmadı.",
+   "rationale": "Sabah penceresinde (20.12) olup sabahki Cizan maddesiyle kısmen işlendi; boru hattı iddiası tek taraflı → izleme.json.",
+   "sources": [
+    "https://www.geo.tv/latest/695886-houthis-widen-attacks-on-saudi-arabia-target-jeddah-gas-facility-and-oil-pipeline",
+    "https://english.news.cn/20261221/44351a554ca2465a8d3f497409e3dc0a/c.html"
+   ]
+  },
+  {
+   "id": "ndaa-basarisiz",
+   "ogle": true,
+   "class": "YEŞİL",
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "event": "ABD Senatosu 20.12'de yıllık savunma yetki yasasını (NDAA) geçiremedi; 65 yıllık seri kırıldı (CNBC, Washington Examiner).",
+   "rationale": "Sabah penceresinde olmuş, sabah taramasında yok; öğle kapsamı dışı (sabah sonrası olay değil) → zayıf sinyal, akşam Dosya görevi isterse madde yapabilir.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html",
+    "https://washingtonexaminer.com/policy/defense/4840874/ndaa-annual-defense-bill-fails-senate"
+   ]
+  },
+  {
+   "id": "fransa-db-gazze",
+   "ogle": true,
+   "class": "YEŞİL",
+   "S": 0,
+   "onem": 0,
+   "event": "Fransa Dışişleri Bakanı 2023'ten beri ilk kez kısa süreliğine Gazze'ye girdi (akış: 3 kaynak).",
+   "rationale": "Haber kapısı 3 → zayıf sinyal.",
+   "sources": [
+    "akış kümesi (3 yayıncı)"
+   ]
+  },
+  {
+   "id": "tr-guven-kapasite-aralik",
+   "ogle": true,
+   "class": "YEŞİL",
+   "S": 0,
+   "onem": 0,
+   "event": "Türkiye'de Aralık tüketici güveni ve kapasite kullanım oranı geriledi (AA, takvimli veri).",
+   "rationale": "Takvimli veri, sicilde doğrudan soru yok → zayıf sinyal.",
+   "sources": [
+    "AA (akış)"
+   ]
+  },
+  {
+   "id": "siber-avrupa-dizisi",
+   "ogle": true,
+   "class": "YEŞİL",
+   "S": 0,
+   "onem": 0,
+   "sorular": {
+    "pk-2026-12-10-yardim-portali-siber": [
+     30,
+     30
+    ]
+   },
+   "event": "Belçika maliye bakanlığından 600 bin kişinin verisi çalındı (FPS Finance 18.12, AA); Eurostar 20.12'de müşterilere tedarikçi yazılımında 17.12 olayı bildirdi; Hong Kong'da bir aracı kurum siber olay nedeniyle işlemleri durdurdu (21.12, tek kaynak).",
+   "rationale": "Belçika portal kapanması kriteri (≥24 saat) karşılanmıyor, Eurostar havayolu değil → sayılar oynamadı; zayıf sinyal (tema: Avrupa'da kamu/ulaşım veri sızıntıları).",
+   "sources": [
+    "https://www.aa.com.tr/en/europe/data-of-600-000-belgians-stolen-in-cyberattack-on-federal-finance-department/4164125",
+    "https://deeparrival.com/news/eurostar-cyberattack-customer-data-december-2026/"
+   ]
   }
- ]
+ ],
+ "ogle": {
+  "tarama": "21.12 04:00 → 12:30 TSİ",
+  "not": "Öğle taraması: ana akış adayı yok. Tek Dosya maddesi Malezya. Kabine bugün öğleden sonra toplanıyor; asgari ücret/emekli kararı henüz yok, akşam turuna bırakıldı. Açık soru sayısı 78 (tavan 70) — Yusuf'a not."
+ }
 }
