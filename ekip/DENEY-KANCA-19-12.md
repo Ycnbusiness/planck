@@ -28,3 +28,5 @@
 - 20.12 21:00 ölçüm: 20.12 sunucu Reel'i (55,7 sn) ~10 sa'te 107; 19.12 olay v2 Reel'i 148'e çıktı (taban bandı). Sunucu uzun sürüm bu kez tabanın altında; izleme eğrisi gerekli.
 | 21.12 | Petrol yıl sonunda 90 doların altına iner mi? (%42) | SUNUCU v3.1 | 43,9 sn |
 - 21.12 not: Pazartesi Haftanın Soruları W52 Reel'i deney süresince üretilmedi (günde tek Reel kuralı). W51 de atlanmıştı.
+- 21.12 Yusuf ekranı (20.12 sunucu Reel'i, ~21 sa): 136 görüntüleme, 118 kişi, ortalama izlenme 4 sn (55,7 sn'lik videoda), geçme oranı %77,3 (18.12 olay Reel'i %66,7 idi → sunucu daha kötü), etkileşim 0, takipçi olmayan %95,6; yaş 25–34 %51,5, 35–44 %24,3. Görüntülemeler 2 saatte değil 14 saatte doldu (tipikten yavaş).
+- Ara okuma: kapak çalışıyor ama ilk saniyeler tutmuyor; 55 sn çok uzun. Sonraki sunucu Reel'leri ~30–40 sn hedeflenmeli; başlık sorusunun sesi 0. saniyede başlamalı (lead 0,6 → 0).
