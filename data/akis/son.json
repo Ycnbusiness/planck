@@ -1,9 +1,11 @@
 {
- "guncelleme": "2026-12-21T12:46+00:00",
+ "guncelleme": "2026-12-21T13:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2300,
+ "kume_sayisi": 2290,
  "hatali_akislar": {
-  "Google News World": "HTTP Error 429: Too Many Requests",
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
  "iki_kaynakli": 185,
@@ -147,29 +149,24 @@
    ]
   },
   {
-   "baslik": "US Senate passes bills to tighten chip exports after Nvidia scandal",
-   "kaynak_sayisi": 5,
+   "baslik": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
+   "kaynak_sayisi": 6,
    "kaynaklar": [
     "CNBC",
     "CNBC Top",
     "CNBC World",
     "Euronews",
+    "France 24",
     "Yahoo Finance"
    ],
    "ilk": "2026-12-20T17:45+00:00",
-   "son": "2026-12-20T21:45+00:00",
+   "son": "2026-12-21T10:01+00:00",
    "hikaye": [
     "abd-cin-teknoloji",
     "yz-ekonomisi"
    ],
-   "puan": 11.5,
+   "puan": 14.5,
    "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
-     "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-     "zaman": "2026-12-20T17:45+00:00"
-    },
     {
      "kaynak": "CNBC World",
      "baslik": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
@@ -211,6 +208,12 @@
      "baslik": "US Senate passes bills to tighten chip exports after Nvidia scandal",
      "link": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
      "zaman": "2026-12-20T21:45+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
+     "link": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
+     "zaman": "2026-12-21T10:01+00:00"
     }
    ]
   },
@@ -306,20 +309,20 @@
    "kaynak_sayisi": 4,
    "kaynaklar": [
     "AP News",
-    "DW",
+    "BBC World",
     "NPR",
     "NPR World"
    ],
-   "ilk": "2026-12-20T15:40+00:00",
+   "ilk": "2026-12-20T17:31+00:00",
    "son": "2026-12-21T11:45+00:00",
    "hikaye": [],
    "puan": 9,
    "linkler": [
     {
-     "kaynak": "DW",
-     "baslik": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
-     "link": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-20T15:40+00:00"
+     "kaynak": "BBC World",
+     "baslik": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+     "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-20T17:31+00:00"
     },
     {
      "kaynak": "NPR",
@@ -382,6 +385,47 @@
    ]
   },
   {
+   "baslik": "French president arrives in Lebanon for talks with top officials",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "© Raghed Waked, Reuters",
+    "© Teresa Suarez, AP"
+   ],
+   "ilk": "2026-12-20T19:45+00:00",
+   "son": "2026-12-21T13:01+00:00",
+   "hikaye": [
+    "fransa-siyaset"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "French President Macron to visit Lebanon for talks with top officials",
+     "link": "https://www.aa.com.tr/en/europe/french-president-macron-to-visit-lebanon-for-talks-with-top-officials/4165397",
+     "zaman": "2026-12-20T19:45+00:00"
+    },
+    {
+     "kaynak": "© Raghed Waked, Reuters",
+     "baslik": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
+     "link": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday",
+     "zaman": "2026-12-20T20:31+00:00"
+    },
+    {
+     "kaynak": "© Teresa Suarez, AP",
+     "baslik": "Live: Macron to visit French peacekeepers in Lebanon as tensions rise",
+     "link": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
+     "zaman": "2026-12-21T03:31+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "French president arrives in Lebanon for talks with top officials",
+     "link": "https://www.aa.com.tr/en/europe/french-president-arrives-in-lebanon-for-talks-with-top-officials/4166057",
+     "zaman": "2026-12-21T13:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Anthropic to block Claude from being used to pretrain new AI models",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -420,11 +464,11 @@
    "baslik": "AI trade in focus as Senate passes bill to tighten chip export controls",
    "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Anadolu (EN)",
     "Bloomberg",
+    "Bloomberg.com",
     "CNBC World"
    ],
-   "ilk": "2026-12-20T18:15+00:00",
+   "ilk": "2026-12-20T21:45+00:00",
    "son": "2026-12-21T12:31+00:00",
    "hikaye": [
     "abd-cin-teknoloji",
@@ -433,22 +477,40 @@
    "puan": 8.5,
    "linkler": [
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "US Senate passes bill to tighten chip export controls amid claims of diversion to China",
-     "link": "https://www.aa.com.tr/en/americas/us-senate-passes-bill-to-tighten-chip-export-controls-amid-claims-of-diversion-to-china/4165357",
-     "zaman": "2026-12-20T18:15+00:00"
+     "kaynak": "Bloomberg",
+     "baslik": "Chip Export Controls Aimed at China Pass US Senate",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU1czejBKRXAzTFM3aVhQNngzT1BzekowNTFYbHZfY0hJeVpWUDZzOTloMFhhMEtfZHRvNEI1OUp4NTVfeVc3TERZMjVCZTZNcG16UXVpT2duMXl4MVVjT3BBSExXeTlZVzdRSXJnbGI3SmZXX1R0ZmdGNDZaeERiZm83TnZqN3l5N0d3SFQyR2pNZjdMcTZ6Smd5a3BoVEZreWo0OVM5bw?oc=5",
+     "zaman": "2026-12-20T21:45+00:00"
     },
     {
-     "kaynak": "Bloomberg",
-     "baslik": "Senate Passes Chip Export Controls, Trump to Host New Israeli PM",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1FaTjNWRUd6Q2R5dHhTM3ZQV0lzMVJUTWRSQUZMaEQzZkNYN2N3OS1FQlRmUlJ3dVprVGR0VDdOZjRHZzJWOEtaX09ha3NLaTJQS2tLVklnMDA5T3NaNG56U09SYkNndjRPVWZDb3NFOEZKYTJZcnhnQndCTHI2WHhncl94WkxOdTM2QUU3MVVwRXFqWWxyQno2NDI2aFZLY1lLbFBaSmxpS2loTVlWSw?oc=5",
-     "zaman": "2026-12-20T18:15+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Chip Export Controls Aimed at China Pass US Senate",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU1czejBKRXAzTFM3aVhQNngzT1BzekowNTFYbHZfY0hJeVpWUDZzOTloMFhhMEtfZHRvNEI1OUp4NTVfeVc3TERZMjVCZTZNcG16UXVpT2duMXl4MVVjT3BBSExXeTlZVzdRSXJnbGI3SmZXX1R0ZmdGNDZaeERiZm83TnZqN3l5N0d3SFQyR2pNZjdMcTZ6Smd5a3BoVEZreWo0OVM5bw?oc=5",
+     "zaman": "2026-12-20T23:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch New AI Chip Export Controls Pass US Senate",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUGEzVlprRm1jUUg2LXRTOXVUU2hIaklmYmpVUFdkZ05FbnZ1Ul9qZWgtQnU2a0xMVTJUOVJXaUlOc2NrdDRmMTh0NFl3ZGw4Y1hVRUZjeWY3eldhdDZib2p2YlBFN2ZsSzhrWGtPR0psQnNSZE9LM3VZOEQ4aWtLZllyeEoyZjZxS2ZvdjhubVBQdUFvcURlRndqZ2pLdw?oc=5",
+     "zaman": "2026-12-21T01:16+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch US Senate Passes AI Chip Controls Aimed at China",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZTNtNElBSTBUWXpZamxZcnJSTDk4Q0RpR3pMWFFaVVAxQzJxWWotWVo5VFV0TEE5OEJ5Yi1KNVppcW9rcmc4dGtVMnpJa1AyMURPSzVZa1QzSU02ZzdYZnFjcGVIbjRGdnNJZGYxQTY0S28zQ3lMNGF6NzJMVi1aZ2JyMk1INDQ?oc=5",
+     "zaman": "2026-12-21T07:15+00:00"
     },
     {
      "kaynak": "CNBC World",
      "baslik": "AI trade in focus as Senate passes pill to tighten chip export controls",
      "link": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
      "zaman": "2026-12-21T11:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "US Senate Passes Chip Export Controls Aimed at China",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRDhlU2tjU1lwQkUwcF92MWVycmpLWUhsM2c1RGtZZ2xqSnJEZm5UbnJJSmRycTQtdXRCQ19jQVp1Q2IzMW1VZ29keXNoWUp5cmc0bVU4MU1kOWtXZlFHT3ZMaF81NW1mMGNoLTlTOGlXNVhIanotLVVwUF9iNjlWaFRvVFRIdllUazZnc0VqUEx4cTY0TkEwTWlqTFR4cTNRbGQyUDNnX1JWUQ?oc=5",
+     "zaman": "2026-12-21T11:45+00:00"
     },
     {
      "kaynak": "CNBC World",
@@ -490,54 +552,6 @@
      "baslik": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
      "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
      "zaman": "2026-12-21T12:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "US Senate Passes Chip Export Controls Aimed at China",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Bloomberg.com",
-    "France 24"
-   ],
-   "ilk": "2026-12-21T01:16+00:00",
-   "son": "2026-12-21T11:45+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch New AI Chip Export Controls Pass US Senate",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUGEzVlprRm1jUUg2LXRTOXVUU2hIaklmYmpVUFdkZ05FbnZ1Ul9qZWgtQnU2a0xMVTJUOVJXaUlOc2NrdDRmMTh0NFl3ZGw4Y1hVRUZjeWY3eldhdDZib2p2YlBFN2ZsSzhrWGtPR0psQnNSZE9LM3VZOEQ4aWtLZllyeEoyZjZxS2ZvdjhubVBQdUFvcURlRndqZ2pLdw?oc=5",
-     "zaman": "2026-12-21T01:16+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "US Senate passes chip export controls amid Nvidia scandal",
-     "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
-     "zaman": "2026-12-21T02:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch US Senate Passes AI Chip Controls Aimed at China",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZTNtNElBSTBUWXpZamxZcnJSTDk4Q0RpR3pMWFFaVVAxQzJxWWotWVo5VFV0TEE5OEJ5Yi1KNVppcW9rcmc4dGtVMnpJa1AyMURPSzVZa1QzSU02ZzdYZnFjcGVIbjRGdnNJZGYxQTY0S28zQ3lMNGF6NzJMVi1aZ2JyMk1INDQ?oc=5",
-     "zaman": "2026-12-21T07:15+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
-     "link": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
-     "zaman": "2026-12-21T10:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "US Senate Passes Chip Export Controls Aimed at China",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRDhlU2tjU1lwQkUwcF92MWVycmpLWUhsM2c1RGtZZ2xqSnJEZm5UbnJJSmRycTQtdXRCQ19jQVp1Q2IzMW1VZ29keXNoWUp5cmc0bVU4MU1kOWtXZlFHT3ZMaF81NW1mMGNoLTlTOGlXNVhIanotLVVwUF9iNjlWaFRvVFRIdllUazZnc0VqUEx4cTY0TkEwTWlqTFR4cTNRbGQyUDNnX1JWUQ?oc=5",
-     "zaman": "2026-12-21T11:45+00:00"
     }
    ]
   },
@@ -771,41 +785,6 @@
    ]
   },
   {
-   "baslik": "US Senate passes export-control bill amid Nvidia concerns",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Guardian World",
-    "Reuters",
-    "The Guardian"
-   ],
-   "ilk": "2026-12-20T20:15+00:00",
-   "son": "2026-12-21T06:46+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "US Senate passes export-control legislation amid Nvidia concerns",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
-     "zaman": "2026-12-20T20:15+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "US Senate passes export-control bill amid Nvidia concerns",
-     "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-     "zaman": "2026-12-21T00:19+00:00"
-    },
-    {
-     "kaynak": "The Guardian",
-     "baslik": "US Senate passes export-control bill amid Nvidia concerns",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUt2VEpWMUllLXNPSXFCck5HV1BDWXljMGJmWlNobjZwUDMxODdoSENKc0FtYXo1cUpFOV9taHRUZ1BQdjVmVTVCVGRfN1YxeEYzVkNKTFM1b3U2elhFbl96YnhPYUZWNGhVUDV4NExiTjctLU1iQ3pQU3pkT2hOV1J6TWVvSmxuM1kyamxjU3ZOTjJ6azlGbg?oc=5",
-     "zaman": "2026-12-21T06:46+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -842,6 +821,41 @@
      "baslik": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZkVQX1NSc1k4ZkpaWnZLd2lyLTVhSjV1eTh5WTNpR3hxenlwS2V2a1J2UmlNd0JyQUxpY3BzQTRUQkVxODUyRWZKekFOeGoyMUVsZDIyQlBnem45X0xOd0VDMU1yaU50dmJ1Um9Da2FUbHpjdXdIR2tpQVh1LTVGTGdlZlIzZ1huWEw1Q2llakdfT215M05SNm8zVERaYlF6dk0wZGFvODZzeTh5anVsdmVXd1NRdWo1MWJhdDhxcDF4UzBy?oc=5",
      "zaman": "2026-12-21T04:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "US Senate passes export-control bill amid Nvidia concerns",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Guardian World",
+    "Reuters",
+    "The Guardian"
+   ],
+   "ilk": "2026-12-20T20:15+00:00",
+   "son": "2026-12-21T06:46+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "US Senate passes export-control legislation amid Nvidia concerns",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+     "zaman": "2026-12-20T20:15+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "US Senate passes export-control bill amid Nvidia concerns",
+     "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+     "zaman": "2026-12-21T00:19+00:00"
+    },
+    {
+     "kaynak": "The Guardian",
+     "baslik": "US Senate passes export-control bill amid Nvidia concerns",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUt2VEpWMUllLXNPSXFCck5HV1BDWXljMGJmWlNobjZwUDMxODdoSENKc0FtYXo1cUpFOV9taHRUZ1BQdjVmVTVCVGRfN1YxeEYzVkNKTFM1b3U2elhFbl96YnhPYUZWNGhVUDV4NExiTjctLU1iQ3pQU3pkT2hOV1J6TWVvSmxuM1kyamxjU3ZOTjJ6azlGbg?oc=5",
+     "zaman": "2026-12-21T06:46+00:00"
     }
    ]
   },
@@ -912,41 +926,6 @@
      "baslik": "FAA Head Reportedly Pushing for More AI Air Traffic Control",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObFNMbFFrTlY3Wmx0cWUwSHJkMFFTTTF6WkVoQzNQc2J6eEl4WTFmTmVfTzBibzlTOVk3NEdfaXo5djBuQThIVWlrSmN4TTNGaUtjU2VubW5VTkIyRmJ3c1FBOTQwOWRQVHFvakJKLXBQanhhV2FweDdScExZZ0VLZXpOLWUtQWpTX0FZWkhJQ05hT18xaEVLMldYbW1WN3dXeEdqWUREQzhIeHZUdG8zOWJlVzYtaHVYUnQ0?oc=5",
      "zaman": "2026-12-21T04:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Live: Macron to visit French peacekeepers in Lebanon as tensions rise",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "© Raghed Waked, Reuters",
-    "© Teresa Suarez, AP"
-   ],
-   "ilk": "2026-12-20T19:45+00:00",
-   "son": "2026-12-21T03:31+00:00",
-   "hikaye": [
-    "fransa-siyaset"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "French President Macron to visit Lebanon for talks with top officials",
-     "link": "https://www.aa.com.tr/en/europe/french-president-macron-to-visit-lebanon-for-talks-with-top-officials/4165397",
-     "zaman": "2026-12-20T19:45+00:00"
-    },
-    {
-     "kaynak": "© Raghed Waked, Reuters",
-     "baslik": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
-     "link": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday",
-     "zaman": "2026-12-20T20:31+00:00"
-    },
-    {
-     "kaynak": "© Teresa Suarez, AP",
-     "baslik": "Live: Macron to visit French peacekeepers in Lebanon as tensions rise",
-     "link": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
-     "zaman": "2026-12-21T03:31+00:00"
     }
    ]
   },
@@ -1031,35 +1010,35 @@
    ]
   },
   {
-   "baslik": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+   "baslik": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
    "kaynak_sayisi": 3,
    "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "CNBC World"
+    "AP News",
+    "BBC World",
+    "The Washington Post"
    ],
-   "ilk": "2026-12-20T16:01+00:00",
-   "son": "2026-12-21T11:45+00:00",
+   "ilk": "2026-12-20T17:15+00:00",
+   "son": "2026-12-21T12:31+00:00",
    "hikaye": [],
    "puan": 7,
    "linkler": [
     {
-     "kaynak": "CNBC",
-     "baslik": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fbExObm9ZT29nam80elJ0NmF0T3NNWHhkWDYyNEotOTZHVUlsWGhibWRBNksta0hSX1djLVM0Ry1IRVlrd20tdzg3dVNVbGdsNUNaenNOSUFYajBiOE1jNDE5UEtxNC1hUGstZ2FaMmxqRU5w0gF6QVVfeXFMTy1aVzREcFIzQkRZRC1HU2lqSTN3Y0FSQV9DczJ5MHpnRDFuYWd4LUtTUWR2ZnRBRFg2UWV2c1hERUI1RG9JUUVHVEpPaDJmV3hIN0Rkb0xSUzZGU2g0MExoamJlSWxWNUo0UFA3em1vY19jYTh6QU93b1E?oc=5",
-     "zaman": "2026-12-20T16:01+00:00"
+     "kaynak": "AP News",
+     "baslik": "Tensions rise at mass anti-government demonstration by Hezbollah supporters in Beirut",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdlo0dzVPaGJKMGx6WVE2M3BXQWl1OW0zRzhjTTlaSzlzUHNuVEFGbGRsM0tnYU1qaW1oTXVHUHVnd1gwM1c4TFU3NlI3bWt5cWJ0MXhENEsxUmRDVWlMaHRHU21tYXpFRXVXS2ljdVJCZEpVSThCNUFocDQ0czUtSEF1ZTNmcjZBU1I0ejl1ZHQwUHlhWndlaWtnR3lHNUE3SG5QQ2U3ak9BTzdFelY3SFFkOW9FU0Z1bEdJWHlXNWNGVVplOFh6bWI4VkdNT2xKX3NOMkJKMnZRNzA?oc=5",
+     "zaman": "2026-12-20T17:15+00:00"
     },
     {
-     "kaynak": "CNBC Top",
-     "baslik": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-     "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
-     "zaman": "2026-12-21T11:01+00:00"
+     "kaynak": "The Washington Post",
+     "baslik": "Hezbollah supporters hold mass protest in Beirut",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWZqX3QyMTlQT19NWnVaVl9vMUpQNF9jVlZLNnA0Tkw1NlNySnZxaHBmeWtnMy0tX2RlRWpWc2xZWkFnVC1XbXY1cWVUcy1GaEtiRHByTXNZaGhnbDl0TkJxazBUSWhOMTd1ajJqeVNBM3VLTkxwWWdMZVludDlvZF9BUGh2Z0J1Ty1BSzZwV2o5LTF4d25uMmRjeUhjN3pJaXFsdTUxU1RoS2c?oc=5",
+     "zaman": "2026-12-20T20:45+00:00"
     },
     {
-     "kaynak": "CNBC World",
-     "baslik": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-     "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
-     "zaman": "2026-12-21T11:45+00:00"
+     "kaynak": "BBC World",
+     "baslik": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+     "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-21T12:31+00:00"
     }
    ]
   },
@@ -1270,6 +1249,96 @@
      "baslik": "2027 yılı bütçesi, TBMM Genel Kurulu'nda kabul edildi",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPemVGNlEwRVNuTXpraFNDRFY0NTU5ak1tS09IeWZhLVhJdnVIeFlnd0xwaDVibzdXQ2UtVGhVZkpvR0dHWEdqRlNuMHFoOEgxcW5nX0lSMkhhNkxJdjFuZ3RHV0NTUUh0SldKV2lPT1pJdGNPejduU09QcThoRW1FYW45bjhucl81WTUwYnBzUUpZaXNRaThnZXFBTkFUZ1BSem8w?oc=5",
      "zaman": "2026-12-21T07:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "China threatens ‘measures’ as US Senate passes chip export bill",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Bloomberg"
+   ],
+   "ilk": "2026-12-20T18:15+00:00",
+   "son": "2026-12-21T13:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "US Senate passes bill to tighten chip export controls amid claims of diversion to China",
+     "link": "https://www.aa.com.tr/en/americas/us-senate-passes-bill-to-tighten-chip-export-controls-amid-claims-of-diversion-to-china/4165357",
+     "zaman": "2026-12-20T18:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Senate Passes Chip Export Controls, Trump to Host New Israeli PM",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1FaTjNWRUd6Q2R5dHhTM3ZQV0lzMVJUTWRSQUZMaEQzZkNYN2N3OS1FQlRmUlJ3dVprVGR0VDdOZjRHZzJWOEtaX09ha3NLaTJQS2tLVklnMDA5T3NaNG56U09SYkNndjRPVWZDb3NFOEZKYTJZcnhnQndCTHI2WHhncl94WkxOdTM2QUU3MVVwRXFqWWxyQno2NDI2aFZLY1lLbFBaSmxpS2loTVlWSw?oc=5",
+     "zaman": "2026-12-20T18:15+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "China threatens ‘measures’ as US Senate passes chip export bill",
+     "link": "https://www.aa.com.tr/en/asia-pacific/china-threatens-measures-as-us-senate-passes-chip-export-bill/4166050",
+     "zaman": "2026-12-21T13:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Milan Jade, Adroit Industries India Ltd: Profile and Biography",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-20T22:01+00:00",
+   "son": "2026-12-21T13:01+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Deepak Saxena, Coal India Ltd: Profile and Biography",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RdmhGTFZVOXRLZlZkNnhtRlZJanVaMkpZY242VThkWXZSTS1xMDlzTTQwQ1NkU1E3N0NpODJZZkhWckM0RF85Q1Z3LUZ1M1hhYWtpU0JlTmtza1B0MFE?oc=5",
+     "zaman": "2026-12-20T22:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Milan Jade, Adroit Industries India Ltd: Profile and Biography",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wNmpIdTZPR3o1akZhdktUckFZc0lIMnpYRDhmcFJrdFZTVHJpVDEwbU9QRkJxSFFnWE1Gal9JdDk3Q2s1UUM4ODlwa0c3bEZzSFBrSURWSWdKV2lid2c?oc=5",
+     "zaman": "2026-12-21T13:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Polish authorities arrest four for alleged sabotage on behalf of Russia",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Euronews",
+    "© Matthias Schrader, AP (archives)"
+   ],
+   "ilk": "2026-12-21T11:15+00:00",
+   "son": "2026-12-21T13:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "Four Polish nationals arrested for alleged sabotage on behalf of Russia, officials say",
+     "link": "https://www.euronews.com/2026/12/21/four-polish-nationals-arrested-for-alleged-sabotage-on-behalf-of-russia-officials-say",
+     "zaman": "2026-12-21T11:15+00:00"
+    },
+    {
+     "kaynak": "© Matthias Schrader, AP (archives)",
+     "baslik": "Polish authorities arrest four for alleged sabotage on behalf of Russia",
+     "link": "https://www.france24.com/en/europe/20261221-polish-authorities-arrest-four-for-alleged-sabotage-on-behalf-of-russia",
+     "zaman": "2026-12-21T13:01+00:00"
     }
    ]
   },
@@ -1640,34 +1709,6 @@
    ]
   },
   {
-   "baslik": "'We need to hope for the best' — As Russian troops approach, Sloviansk residents cling to Christmas celebrations",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Kyiv Independent",
-    "The Kyiv Independent"
-   ],
-   "ilk": "2026-12-20T15:45+00:00",
-   "son": "2026-12-21T09:31+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "The Kyiv Independent",
-     "baslik": "'We need to hope for the best' — As Russian troops approach, Sloviansk residents cling to Christmas celebrations",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZHN6WXkzTElKOERvTmFlekVMTFh5NUpGNWEzX0hnRkxNVkF0alFQWk9fTkVJMHg3UmtMU0N2akF5dE84bzA4cng5NjBPcXJ0OHFMU05kVFlxbHU1NDlSdXkxSjVMUkRNUFVvYjk2TXBJQ2k4OHRBUFNjaEVyX043dFVpeXpjR2VyUE1oV3JXVzVWeE5PMmhTSXh5dU54VmlMTzI0M2NmaGZJNHI1cTJLY1JoX3YtSURxNEF3YkVqWF9raXl5ODYyaXFCTXpQQWJuMnc?oc=5",
-     "zaman": "2026-12-20T15:45+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "'We need to hope for the best' — As Russian troops approach, Sloviansk residents cling to Christmas celebrations",
-     "link": "https://kyivindependent.com/we-need-to-hope-for-the-best-as-russian-troops-approach-sloviansk-residents-cling-to-christmas-celebrations/",
-     "zaman": "2026-12-21T09:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Could David Lisnard derail Le Pen's path to power — and preserve French support for Ukraine?",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2002,78 +2043,6 @@
      "baslik": "SpaceX Delays Starship Flight Due to Weather, Launchpad Glitches",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYVdWY0U1enBFXzFiTUFWbDdmbFI0NmNPeHgyR3ZnTUxST3R4LUZnbmVfNVBJUDNFTmx1bWhTbmtUMFNJTGliX25ieUhDbk8zeXVkVVNGU3lyY3ctZVVBTU9tcHdJeTdsbDZxSWk4elB0UGV2Mlp2eU1GU0tBZVlpNXlQMUx0eGxJYjVQcFBLX3B0eG9EVnRuVUdyOHF5Zi1ITVpSeUszaUE2R2c4N0FXMDdNT0Y?oc=5",
      "zaman": "2026-12-20T23:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Israeli protests turn violent as Netanyahu vows to bring down Eisenkot’s government",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "BBC World",
-    "Middle East Eye",
-    "The New York Times"
-   ],
-   "ilk": "2026-12-20T15:45+00:00",
-   "son": "2026-12-20T18:15+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "The New York Times",
-     "baslik": "Eisenkot Vows No ‘Surrender’ as Israeli Protests Turn Violent Again",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQczRaS3lOTzNNUVFISHhaOXl3T2pPV3pDdENaZW9COTRvRGZMWHdqQUs3MU1wem8ydTd6TzF1a0tRVzRtN0ZFVm45Mjg1UXlJemg4a05Mc2twRUtrdTZISnhfcEZ5VjFWNFB4SzVUNjBqRTJDa2JPcGhSMVA4U21Fc1NkNEJGNkc4Tm01VU1taEdhaHNNNnFN?oc=5",
-     "zaman": "2026-12-20T15:45+00:00"
-    },
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Israeli far-right protests turn violent as Netanyahu vows to bring down Eisenkot’s government",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVElEZFljRkk2LTRCdjRreExNSWkybG9kZnVEckVwemVlSjZNU0NUOEhlb19ndlpVUVR1SktReG1la2I2cFFJakFTTWliWHN3dTRoUzU1R1h1X3RMMFc5eDRhTUlyVGdwM2w2UjNVcGtIMEZXd2MwcmROREE5S0J4dFJlcmFHM0c2VHdhYmpUSHNpM0NvYWtpaWYtNVBiNFIxaGRlQWZQQUZTWmYyTWZNcFdlb3Y0VGx6RDFDaENB?oc=5",
-     "zaman": "2026-12-20T17:31+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-     "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-20T17:45+00:00"
-    },
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Israeli protests turn violent as Netanyahu vows to bring down Eisenkot’s government",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUpONUZsNTVlVUNDdEtkRGFpbUpCdGlBYmozNE5STU44cXVUWVE5SE45eXNtSlFmR2J4Q1JUZWpGWWt5R1ZuQmpNTkt2akFSXzRZcFNQWE85bnZJNmRHbnBlN3FWUjJFaVBXUXIxMVJlRXNJakJLeTgtQnRrbGU4ZndkV0RHWUpsTGpzTDVaUVVoZFkzTXF5XzVWZXdGMHU0ZGdHS2t1TXVUak5KeXpNak9tc21sQ2VvRUNWN1h0UQ?oc=5",
-     "zaman": "2026-12-20T18:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "England thumps South Africa by 218 runs inside four days in first cricket test",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "Al Jazeera",
-    "Reuters"
-   ],
-   "ilk": "2026-12-20T15:45+00:00",
-   "son": "2026-12-20T17:15+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
-     "link": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
-     "zaman": "2026-12-20T15:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "England beat South Africa by 218 runs to claim first test",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPakR0RjV1cHVMM00wd2g1OVJwSFJibkNUbVQ1aVllVGRVMG16UGZyajhaVUFFZHFNbFdaSi1Lb2ZlS3FYcG9nTUNrOENURVRnUFc3bkVHVzZ6blFrbmJhMkpMNExwdGc1ZEFsanllS0lsY0pLWFBPa2wwU2FJc1lobnF3eFFfa2Jwc1dMYXJKblFfcGlSVWtqbGdiNFVWSmQ0WXYzM2FTeGVaYU1iaHQtSA?oc=5",
-     "zaman": "2026-12-20T16:01+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "England thumps South Africa by 218 runs inside four days in first cricket test",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcWN3Z0c3THZnMTBUemxmWXBhX0hZXzhVRHZ5V2pOMV9QemFrNnIwV3dBd2FnZWw4M0VhNXUtUnppemhEdXBFZDA5blBLaXVvb244RUhud2RhZmIxQlBCbVU5MjBSQzhHSmQzTGdOY3VXUmJyaFF0QVZWLW5wR3FPQUV1eEtMZzU1RktCNUV2a2JDaU1CWnc?oc=5",
-     "zaman": "2026-12-20T17:15+00:00"
     }
    ]
   },
@@ -2421,6 +2390,35 @@
    ]
   },
   {
+   "baslik": "US Senate passes chip export controls amid Nvidia scandal",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-20T23:45+00:00",
+   "son": "2026-12-21T02:15+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV29pd1JSUmxXUHhtUThoTWVqVnZVMXJpSEdMRDRKTFlvSnY3cGtjSkp1V3NreTMxYy1iekRlb3lxcVJYaWlMMTNIVndkb21tbWpUblRTMkI5VGp2dWUxOFV0VjJ0azN2TFg5b2RpSWtEZlR2Z3NNWEpVN0liamNsUkxaTm9MRXRJWnZiOUhPWVhFVkU4THc?oc=5",
+     "zaman": "2026-12-20T23:45+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "US Senate passes chip export controls amid Nvidia scandal",
+     "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+     "zaman": "2026-12-21T02:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Nvidia customer Megaspeed could face further action in Singapore",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2661,13 +2659,20 @@
     "Bloomberg",
     "Bloomberg.com"
    ],
-   "ilk": "2026-12-20T21:31+00:00",
+   "ilk": "2026-12-20T19:31+00:00",
    "son": "2026-12-20T23:15+00:00",
    "hikaye": [
-    "abd-cin-teknoloji"
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
    ],
    "puan": 5.5,
    "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "AI Chip Export Controls Pass Senate, Eisenkot-Trump Visit, More",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOGtvV0VoSTlfYzhkXzhFODVUUWVxMnItd2QzWU51aXR3bktsQVdOVmhoWV9vRFd5WlhpRms3aUxBTkE1ZFcwSVEtZlhSOC1MZ2JoODlDNjRnWGVMRVhVOUNRS1VvZ2RYbGFNYU82dnMzb3dKNmVBdzZJSEhINklTZWRsYWUzSm9qQ0c0a1hSVElpUUkzOEVRbmxiNUF0LTZIY054U3dwa09VUjFQU0E?oc=5",
+     "zaman": "2026-12-20T19:31+00:00"
+    },
     {
      "kaynak": "Bloomberg",
      "baslik": "SpaceX Scrubs Starship Launch, Senate Passes Chip Export Controls, More",
@@ -2697,47 +2702,6 @@
      "baslik": "SpaceX Delays Starship Flight, Senate Passes Chip Export Curbs, More",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWGhXWlNYYzBLbG9Ed3NFN0ZyV3dOMFNFV0hVN3FzMmJaMmpRNDZRcWQwVlNOcHg4czVlMkdsbVRGWVplUGxLSE5rUEJPNV9wUTJwRXQ5T1FjZERqMWhUVnNyaFJTcjdMNURlQS1uakctYmZOZ2lNYzAzRDJkb2txY3pSUVFGUVRQeXh4VkpwVVJlSm9WdExKRkYtTDMwc0daQTBJVUhlRjRrQXA5bFE?oc=5",
      "zaman": "2026-12-20T23:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Chip Export Controls Aimed at China Pass US Senate",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-20T15:45+00:00",
-   "son": "2026-12-20T23:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Chip Export Controls Pass Senate, Vance Booed During Speech",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa3JGM3hsX1RaNmR1WWR2LVNxZ3pyalNRMmdJWDFxZmNDb0FTNFlVWF9SX3Z6dy00NjNUMW0zYkFPN0RxMHJCY0ZqOHB5LXFENmk4MFNmSHpPYW14Vk54VV9GVWhKUE12MlZtOVF3aTdDWllwaXJFaWY3U2lfMmpweDR3R015LVZJUklUSGphVTBaazZhdzB2QmNjNFRwNHZrVUZjYUJmZFVTdw?oc=5",
-     "zaman": "2026-12-20T15:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "AI Chip Export Controls Pass Senate, Eisenkot-Trump Visit, More",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOGtvV0VoSTlfYzhkXzhFODVUUWVxMnItd2QzWU51aXR3bktsQVdOVmhoWV9vRFd5WlhpRms3aUxBTkE1ZFcwSVEtZlhSOC1MZ2JoODlDNjRnWGVMRVhVOUNRS1VvZ2RYbGFNYU82dnMzb3dKNmVBdzZJSEhINklTZWRsYWUzSm9qQ0c0a1hSVElpUUkzOEVRbmxiNUF0LTZIY054U3dwa09VUjFQU0E?oc=5",
-     "zaman": "2026-12-20T19:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Chip Export Controls Aimed at China Pass US Senate",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU1czejBKRXAzTFM3aVhQNngzT1BzekowNTFYbHZfY0hJeVpWUDZzOTloMFhhMEtfZHRvNEI1OUp4NTVfeVc3TERZMjVCZTZNcG16UXVpT2duMXl4MVVjT3BBSExXeTlZVzdRSXJnbGI3SmZXX1R0ZmdGNDZaeERiZm83TnZqN3l5N0d3SFQyR2pNZjdMcTZ6Smd5a3BoVEZreWo0OVM5bw?oc=5",
-     "zaman": "2026-12-20T21:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Chip Export Controls Aimed at China Pass US Senate",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU1czejBKRXAzTFM3aVhQNngzT1BzekowNTFYbHZfY0hJeVpWUDZzOTloMFhhMEtfZHRvNEI1OUp4NTVfeVc3TERZMjVCZTZNcG16UXVpT2duMXl4MVVjT3BBSExXeTlZVzdRSXJnbGI3SmZXX1R0ZmdGNDZaeERiZm83TnZqN3l5N0d3SFQyR2pNZjdMcTZ6Smd5a3BoVEZreWo0OVM5bw?oc=5",
-     "zaman": "2026-12-20T23:01+00:00"
     }
    ]
   },
@@ -2884,30 +2848,80 @@
    ]
   },
   {
-   "baslik": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
+   "baslik": "Scores hurt and 7 killed as Bangladesh security forces clash with supporters of ex-leader Hasina",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "© - / Satellite image ©2026 Vantor/AFP",
-    "© Satellite image ©2026 Vantor via AFP"
+    "AP News",
+    "Reuters"
    ],
-   "ilk": "2026-12-20T15:45+00:00",
-   "son": "2026-12-20T16:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
+   "ilk": "2026-12-20T16:45+00:00",
+   "son": "2026-12-21T13:01+00:00",
+   "hikaye": [],
+   "puan": 5,
    "linkler": [
     {
-     "kaynak": "© - / Satellite image ©2026 Vantor/AFP",
-     "baslik": "Ukraine stages new attack on Crimea bridge",
-     "link": "https://www.france24.com/en/live-news/20261220-ukraine-stages-new-attack-on-crimea-bridge-russia",
-     "zaman": "2026-12-20T15:45+00:00"
+     "kaynak": "Reuters",
+     "baslik": "Six killed in Bangladesh as supporters of former PM Hasina clash with security forces",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUNKdElEQjY3djFic25tOWhrblB1cVlGMFpYbDhFYmlyR043SXN0ZTN6VXdKUTcwelpDSnI0TGpHWlFYVGlObEhzTW5EUFVXc211WWxzX1NzdjRyWEpjLUJpVEpDSDVVTVA0ZW4tRUJyZk42cWJuRHJRWVFfM200OUIxZTJYRklESE1aTUNUZzQ4WUwtZmNTeHJ0cEpzd3pGb1hDekI5VnlIV0NZdGtoU1lidmJBdw?oc=5",
+     "zaman": "2026-12-20T16:45+00:00"
     },
     {
-     "kaynak": "© Satellite image ©2026 Vantor via AFP",
-     "baslik": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
-     "link": "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
-     "zaman": "2026-12-20T16:01+00:00"
+     "kaynak": "AP News",
+     "baslik": "Scores hurt and 7 killed as Bangladesh security forces clash with supporters of ex-leader Hasina",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzl1ODhIVTh1cE9aMW5QbmxseWpKM3pMZE4tcU9rUVhHWnkxbDh2ZkhsaWVrcG1semJyQWNpRmo3MF9MOGEtLWR2dFVNN2NXaGF5dURqLUd3SjRDb0htdUV2Sk5FTDJyZnEtX2UzSGhLQnA5RWUyeXQ3S0xPa2ktWTFMVmFJUUJrVHVodEkzQmswd3J0NUNLNEZnQQ?oc=5",
+     "zaman": "2026-12-21T13:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "France 24",
+    "© Maxar technologies via Reuters"
+   ],
+   "ilk": "2026-12-20T18:01+00:00",
+   "son": "2026-12-21T13:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "© Maxar technologies via Reuters",
+     "baslik": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+     "link": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
+     "zaman": "2026-12-20T18:01+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMFFSd1NWeG5fU0ZOUHNuVE5QMjRwTVllOGNTRVVTTmNveG54S3BUMTgyOTVxYThDb3NYRF9XcmczVlpLbzY5WEpycXkwd1V1bFVPelN0b3NtWXA4R0NQYi1rRUxtd3pKUHdEU1ZZems2ZEV4cUlyNGZULTdxQ0ppWVVpUzVWUjRjZk1EdXlCN1BuS2lyTUdvMXNjd3g1TTByeE42WjlGZw?oc=5",
+     "zaman": "2026-12-21T13:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Israel names first-ever ambassador to Morocco, reciprocating kingdom's move",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "France 24",
+    "© AP - Evelyn Hockstein"
+   ],
+   "ilk": "2026-12-21T13:01+00:00",
+   "son": "2026-12-21T13:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "France 24",
+     "baslik": "🔴 Israel names Meir Cohen as first ambassador to Morocco, reciprocating kingdom's move",
+     "link": "https://www.france24.com/en/middle-east/20261221-israel-names-meir-cohen-as-first-ambassador-to-morocco-reciprocating-kingdom-s-move",
+     "zaman": "2026-12-21T13:01+00:00"
+    },
+    {
+     "kaynak": "© AP - Evelyn Hockstein",
+     "baslik": "Israel names first-ever ambassador to Morocco, reciprocating kingdom's move",
+     "link": "https://www.france24.com/en/middle-east/20261221-israel-names-meir-cohen-as-first-ambassador-to-morocco-reciprocating-kingdom-s-move",
+     "zaman": "2026-12-21T13:01+00:00"
     }
    ]
   },
@@ -2990,34 +3004,28 @@
    ]
   },
   {
-   "baslik": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "baslik": "EU investigators visit Serbia to review blasts at explosives factory",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "BBC World",
-    "The Washington Post"
+    "AP News",
+    "DW"
    ],
-   "ilk": "2026-12-20T17:31+00:00",
-   "son": "2026-12-21T12:31+00:00",
+   "ilk": "2026-12-21T10:31+00:00",
+   "son": "2026-12-21T12:45+00:00",
    "hikaye": [],
    "puan": 5,
    "linkler": [
     {
-     "kaynak": "BBC World",
-     "baslik": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-     "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-20T17:31+00:00"
+     "kaynak": "AP News",
+     "baslik": "European investigators visit Serbia after explosives factory blasts kill 16 people",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaUttS2J6YzNFTXJNWUpZUkx6YWg2Mnc5c0l1a2NfN1lRS2JmSDlHM2F6WllORE5jT3hBd1FCNzRzeW1SVWZFSTNudGJHUnJJOE9IY29uVmdOazVwZ00talA2d0pjaWtfUTVnSzg5b1ZJMGJWNlVRajNRM0RRZG1MeVFBLXIxak1JNHBZYVkwODFhMC1SQUF1alpKaw?oc=5",
+     "zaman": "2026-12-21T10:31+00:00"
     },
     {
-     "kaynak": "The Washington Post",
-     "baslik": "Hezbollah supporters hold mass protest in Beirut",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWZqX3QyMTlQT19NWnVaVl9vMUpQNF9jVlZLNnA0Tkw1NlNySnZxaHBmeWtnMy0tX2RlRWpWc2xZWkFnVC1XbXY1cWVUcy1GaEtiRHByTXNZaGhnbDl0TkJxazBUSWhOMTd1ajJqeVNBM3VLTkxwWWdMZVludDlvZF9BUGh2Z0J1Ty1BSzZwV2o5LTF4d25uMmRjeUhjN3pJaXFsdTUxU1RoS2c?oc=5",
-     "zaman": "2026-12-20T20:45+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-     "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-21T12:31+00:00"
+     "kaynak": "DW",
+     "baslik": "EU investigators visit Serbia to review blasts at explosives factory",
+     "link": "https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-21T12:45+00:00"
     }
    ]
   },
@@ -3229,6 +3237,32 @@
      "kaynak": "Reuters",
      "baslik": "Anglo American wins appeal ruling in Zambia lead poisoning lawsuit",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZFh0S3dGR2hTaW93dS16ZWFzQ2ZFSmJnMVRJMjRPRUEwSHVKWXFJZ0NRMUx6eHdEYkJ6bEdsdVZhZXliMFlHdF9vWXJySDQzbDNwSDlsc2J3ckY0SDNtLXhwbXk3V1JVWWFYY0sycWFRcUpIdWZJN205Zmh2VFpiZWV1Rk5oZmNVOTBTSHlEYklaZjllYkZOUkJwc3ZON2trUVlVZnl0TnhIOGlwRkNhRUlB?oc=5",
+     "zaman": "2026-12-21T11:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-21T11:01+00:00",
+   "son": "2026-12-21T11:45+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+     "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+     "zaman": "2026-12-21T11:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+     "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
      "zaman": "2026-12-21T11:45+00:00"
     }
    ]
@@ -4028,80 +4062,197 @@
    ]
   },
   {
-   "baslik": "Apple’s $250 million Siri settlement deadline is Monday",
-   "kaynak_sayisi": 2,
+   "baslik": "Dollar falls as market awaits inflation data, minutes later this week",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "9to5Mac",
-    "LiveNOW from FOX"
+    "Reuters"
    ],
-   "ilk": "2026-12-20T15:45+00:00",
-   "son": "2026-12-21T07:01+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-21T10:45+00:00",
+   "son": "2026-12-21T13:01+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "LiveNOW from FOX",
-     "baslik": "Apple iPhone settlement deadline Monday: Claim up to $95 now",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWV9kbFpIZzlqRDVDQm9ONzFzdTZHczVyMHZxYmpiV0NqV3J2elFuRklQRjRFWm9kd3lsNE50TGl0dFZNUGI2bXJCb2RHTEhVSTVUclZ1Ti16STVqTlFSQ2MyaW9jX2d2clhrbnRjYUZrY1JJSU5hZHhIRlRrNVpYVnhPQklsWUxsTjZhUm1fLUXSAZYBQVVfeXFMTWt3YkJjVTBVRnRNUGltVVZBNFo0M2pRNXU0WTJnQk9DRTR1S2lOTWI3X0FZcVdvOTNxbGJwU3pfZVR4aFdLX1c1RG8xNS1fMU1SSVUzV1c5a2c0UEdGNkk5VE11cVhwRlp0a29oVW9nYkQtQVBSMmdCR3otWlhnemZEOTJUNjVYQUxLZjQxZzRPNEctTDZn?oc=5",
-     "zaman": "2026-12-20T15:45+00:00"
+     "kaynak": "Reuters",
+     "baslik": "Dollar nudges down as market awaits inflation data, minutes later this week",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5",
+     "zaman": "2026-12-21T10:45+00:00"
     },
     {
-     "kaynak": "9to5Mac",
-     "baslik": "Apple’s $250 million Siri settlement deadline is Monday",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lOWFhRnRONHNyaHpWNDdFWWszWWRIRkVub1pieE9WR3R3UnJaeWJGTElMNnhJZWpYRXlSalZoOHFzS3R3TXZGNFJVbm9QSTh5VU50dUNwSXZ0NFVMYnl4S21qeUtpUDZfYlNDUUJOaHlzNFdDRTFV?oc=5",
-     "zaman": "2026-12-21T07:01+00:00"
+     "kaynak": "Reuters",
+     "baslik": "Dollar falls as market awaits inflation data, minutes later this week",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5",
+     "zaman": "2026-12-21T13:01+00:00"
     }
    ]
   },
   {
-   "baslik": "Watch Israel Gives Hamas Three Months to Disarm or Face Action",
-   "kaynak_sayisi": 2,
+   "baslik": "Ermenistan Başbakanı Paşinyan sosyal medyada nasıl fenomen oldu?",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Bloomberg",
+    "BBC Türkçe"
+   ],
+   "ilk": "2026-12-21T13:01+00:00",
+   "son": "2026-12-21T13:01+00:00",
+   "hikaye": [
+    "kafkasya-abd"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "BBC Türkçe",
+     "baslik": "Ermenistan Başbakanı Paşinyan sosyal medyada nasıl fenomen oldu?",
+     "link": "https://www.bbc.com/turkce/articles/cm366n2157zdo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-21T13:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Live: Macron lands in Lebanon to spend Christmas with French peacekeepers",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "© Hassan Ammar, AP (archives)"
+   ],
+   "ilk": "2026-12-21T13:01+00:00",
+   "son": "2026-12-21T13:01+00:00",
+   "hikaye": [
+    "fransa-siyaset"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "© Hassan Ammar, AP (archives)",
+     "baslik": "Live: Macron lands in Lebanon to spend Christmas with French peacekeepers",
+     "link": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
+     "zaman": "2026-12-21T13:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Artificial Intelligence (AI): Latest Coverage From Bloomberg - Bloomberg",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
     "Bloomberg.com"
    ],
-   "ilk": "2026-12-20T21:11+00:00",
-   "son": "2026-12-21T06:46+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-21T13:01+00:00",
+   "son": "2026-12-21T13:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Bloomberg",
-     "baslik": "Israel Gives Hamas Three Months to Disarm or Face Action",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTlNwSFJnTGk1Mm9GRlY4V1BUVW9ZUHJyb2VuSUx2a1YxWVNDZ0hJc3Vfc1Y2UkNnSFAxVXVKRzZCaFBTZzFwR3d0dENZd1lxR0M0ajJfRXUxZkp2LUFpbndlUmdoMkRzOTRsNWhPLUVUYnJrQU9XLWs3TEhBRDQzbkRPWkxaQ3VWVzM4T3UtU0F5WDg0QTdidDNZVlg4QUhWbDhGQmlycDM0LXc?oc=5",
-     "zaman": "2026-12-20T21:11+00:00"
-    },
-    {
      "kaynak": "Bloomberg.com",
-     "baslik": "Watch Israel Gives Hamas Three Months to Disarm or Face Action",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeGFXRXBJY19GeGY0OEVWWFdVOWhrVVVmUExsVGdsM3dRblliS181TGJlSi1fMFUwTnVEUXJTcDlrUU5pRnFBbEE1M25vd0dncE1sUEtMTW56dTNSTEVzRE56NjlmM3o4RkVMWnRHU1RVTkxUU25Kcmx5eG1jazQwbWlMd2NOa3JvOFltYmZfMmZNN09laUFvOFVaV3ZNdTllemhUVHFOZV9vcE1PVTg2RA?oc=5",
-     "zaman": "2026-12-21T06:46+00:00"
+     "baslik": "Artificial Intelligence (AI): Latest Coverage From Bloomberg - Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pTDZlVUVPZGVHb0dCWEw5amtWSFZtamxQcDdTdVZPNEwwR0plNE90eWNxWHRONGdNQXhBM1JSaXp4M1h6Z2JnUVBQZTBvSDFv?oc=5",
+     "zaman": "2026-12-21T13:01+00:00"
     }
    ]
   },
   {
-   "baslik": "Devrim Muhafızları komutanı ABD'ye meydan okurken elektrikler kesildi",
-   "kaynak_sayisi": 2,
+   "baslik": "Ziraat Türkiye Kupası'nda 5. eleme turu başlıyor",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Haberler",
-    "Son Dakika"
+    "Cumhuriyet"
    ],
-   "ilk": "2026-12-21T05:01+00:00",
-   "son": "2026-12-21T06:46+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-21T13:01+00:00",
+   "son": "2026-12-21T13:01+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Son Dakika",
-     "baslik": "Devrim Muhafızları komutanı ABD'ye meydan okurken elektrikler kesildi",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdWlTYVBkbnhsZ3JTUUFtT2g3LTlWZXc1VEtWTWhLMTNuMDRpWWdobmQzZ3NlZm9RemNPLUJvWWM0MnlmaGZpSG5MSURoc25yZ2t1MGZTRjBXWGFURThxc2dYdFpHdDRGdW9HUkN6YzFnQ2puNnhtUm1mY0xhLVFCZFZtc241d2t1VndOOXR0N0VNSS1PV3dqVmJ3R03SAZoBQVVfeXFMT1RmeEVyWDBSUTgxY3RtQm52eUdqcnd4WUtpQlJSYWZkUVBBZDR5VTdJcU5pakN1cWg4eXFlaUhwc2xURjFMRmFENWNDOU05LTRIaHR5Z0dZLTlCUWFOU2M1bkxlMHRBVlllNFFnUFY3X3FGc21SZGYyQnluSTg2enpZdjVGUXhfNkIySThJUFNON1NFcnB3TWdSdw?oc=5",
-     "zaman": "2026-12-21T05:01+00:00"
-    },
+     "kaynak": "Cumhuriyet",
+     "baslik": "Ziraat Türkiye Kupası'nda 5. eleme turu başlıyor",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaGxpU0ZHbGlGTUFhdHlhZ3FjTGE5RFo1d0RXRzI1amNuR05SM1JoR0FHRmpPQk1ZRkUtRF9kdmp4S2lLVEtKMWMzZ0xfSkVNLWpjWV9JNlpDZUhvU2VRTHlpcFFhdHJBVDJDNGpzNlBVeDlRaThGX1ZOaTNSaFU0MUpQS0NMZ3hUOG9ZZEV4b1BHQndq?oc=5",
+     "zaman": "2026-12-21T13:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Richarlison, Trabzonspor'da! İmza için Türkiye'ye geliyor, işte bonservis bedeli",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Hürriyet"
+   ],
+   "ilk": "2026-12-21T13:01+00:00",
+   "son": "2026-12-21T13:01+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
+   "linkler": [
     {
-     "kaynak": "Haberler",
-     "baslik": "Devrim Muhafızları komutanı ABD'ye meydan okurken elektrikler kesildi",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSHJwX1dtWEY0RTFpejhXQ0E0NDBST0psenQwZzVxdk92QXFGUXhzOWFBVmdZV2lmaXI0V3IwWkdELVl3bllXT1Q4QUc1eUlubFN0YWdFUVR1N2ZFWXNOUFJKbmVZUDh2WWgyUlRJWEU2YmlWZDZLNzlqeEllTGZKaEZRWDNwMTN1RDNBS2tJUDlDLXpNZWY5bXFWRHhCNjlC0gGaAUFVX3lxTFBuTWJnVEwtY09oLWpzZEpqM0hUMWtuTlJjcTNSZGJUa1pjZEJUbzFRSUFIcWVRR1hDaTlpYUtXQ0JiT3YtLXV1X09PSHhxMHZTbVNfVzNTZk03Z1N3TFdsNGZRZ1pQSmpiNC1YdEVHSUtVTW1mYUlmamswRE1jTmF2SXdUSHJ6OGdiS1BSQmZNWktlVTdjSG0xNUE?oc=5",
-     "zaman": "2026-12-21T06:46+00:00"
+     "kaynak": "Hürriyet",
+     "baslik": "Richarlison, Trabzonspor'da! İmza için Türkiye'ye geliyor, işte bonservis bedeli",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSzVQOUVKS2M4cnJwcjI4Y2RNRnI0cWtiYkJGczAta0ZtZnNRMUJTR0t6eG5uOXl6VjJzWXlWV1pNQldpTmdSRGktRkZhR1BDclpyazFVS3VSYUQ4RVFma09Tc3Z5NGZHWDJKQ29vTE8yeHNVV0poamNaRTZQQm1zNUFCMmxPLURDVXBaSDlubkh6aS15Rjl4MHUtWGRLMTZjRUtlNU0xdU5LUndxLXA3enQ0U0kyMXoxX2p2elNJUlVNX2FNbmR5ZA?oc=5",
+     "zaman": "2026-12-21T13:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Two killed in vehicle explosion near Iran's capital",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-21T13:01+00:00",
+   "son": "2026-12-21T13:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Two killed in vehicle explosion near Iran's capital",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemptMHBQTGRmbUQ2VUU0SE1Kb3lkbEtlTGJIUzlFRDNGVTJ5TWRXMTFYSlpKVTJtM0stb3RrUjFmV0RMRHBZaWJDSnNrV1Q5ejZyZ0l3UlVacTd1bjdmandBNU1tdUhGVlc4WW5vZjJvdFNnZ1B0bGhZeTNhdTQ2OWJ6QnlPU0JQXzAxUExkamE2bW9DWEEwalpOWVBPQ1RyTGFF?oc=5",
+     "zaman": "2026-12-21T13:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Putin’s G20 ‘Appearance’ Can’t Hide Russia’s Energy Transition Problem",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Forbes"
+   ],
+   "ilk": "2026-12-21T13:01+00:00",
+   "son": "2026-12-21T13:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Forbes",
+     "baslik": "Putin’s G20 ‘Appearance’ Can’t Hide Russia’s Energy Transition Problem",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbzVPSV9kZmN4MGZ3Skh4WVdKbDFfMlhpdGR3ZEZBMEdFZFdBT3hzSF94V2UwWGRSVzl6WDNRaXJFSVdacWZ6M0ktS0R6M3RQU2dzTFRweERPMmxBZUtVblhkVFRhOTFwLV85TEFFZmtQZGJHLXBrLWdJeEN5RUNGN1Ezc1BjZkxXekVwa1JTaDI0M2NCeEZ1OXBTZ01DRTZRM29ZY2Y5V0ctcUNPUGpwUjhSQzVrQVF3THdDMkh3?oc=5",
+     "zaman": "2026-12-21T13:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Over 400 Russian Soldiers Killed or Missing After Returning from Captivity",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Мілітарний"
+   ],
+   "ilk": "2026-12-21T13:01+00:00",
+   "son": "2026-12-21T13:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Мілітарний",
+     "baslik": "Over 400 Russian Soldiers Killed or Missing After Returning from Captivity",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa1RLa3FqUWVJVks2NHRiVHZFMTRmRHN2akpPc1lZR3djZ25GNm1hM0VRNVhhUV9yX3FBQjJ4emJJaXMzV2MyZVZsV3kxeFBWa21adjVJLVo2NlNUZ3ZHY1RsSDNpMFdoTHJkaDZnNDhDekdFaklURVAzZ2JOX1dDVm02RzNzM0lzcV9DaGRkZktZMFJlWWlfUVpoaERoNFQxV1A3UFNoa2ZUdw?oc=5",
+     "zaman": "2026-12-21T13:01+00:00"
     }
    ]
   },
@@ -5306,27 +5457,6 @@
    ]
   },
   {
-   "baslik": "Four Polish nationals arrested for alleged sabotage on behalf of Russia, officials say",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Euronews"
-   ],
-   "ilk": "2026-12-21T11:15+00:00",
-   "son": "2026-12-21T11:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Four Polish nationals arrested for alleged sabotage on behalf of Russia, officials say",
-     "link": "https://www.euronews.com/2026/12/21/four-polish-nationals-arrested-for-alleged-sabotage-on-behalf-of-russia-officials-say",
-     "zaman": "2026-12-21T11:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "S&P, Fitch project lower Turkish inflation, interest rates in 2027",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -5490,153 +5620,6 @@
      "kaynak": "Reuters",
      "baslik": "Wall St futures edge up as chips, megacaps fuel year-end rally hopes",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5",
-     "zaman": "2026-12-21T11:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Nvidia's troubles spur shareholder push for boardroom changes",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-21T11:15+00:00",
-   "son": "2026-12-21T11:15+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Nvidia's troubles spur shareholder push for boardroom changes",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1h0ZnhZZE9jOEFOZ0duR3FmNWY1UW1wVlB0WGJ1cGw1TVRMSk1JcERrcXNqdjAzTVVLMC1idFhBVWllNml6VmZlZXRyZFRDWlg1T2NCeFVfaXlLdDFwTUV1MHRoSURDRE9wTlVIdTR3V2JTNFIyRW1HU2pPbFVtOXU3VjNvV0xVRUdXeUJFODVZaGROSy1kcWY2a1JoVFFmSjZ0WHZrRUdETDM2clE?oc=5",
-     "zaman": "2026-12-21T11:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Spain's outgoing government pardons former prosecutor, souring transition",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-21T11:15+00:00",
-   "son": "2026-12-21T11:15+00:00",
-   "hikaye": [
-    "ispanya-siyaset"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Spain's outgoing government pardons former prosecutor, souring transition",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmR2WWpRM0NHNjRkZ1lUVVVjR0x5TGY0c0dYY1FCTGNVbzV2ODJoX2l4RXoyeW13bHZiUHhPdlJGOGoyZC1qQ0lYRGFEVENFZkRpandIVU5BeFljbmplWVpoY0ZRaHRVU1ZwSmE3WEkwWk9PS2x4eEdKVVdqclh2OWpwcEMxaG03OXl1NTg5ajVEQ25OSWp6WmwyQXFyVmVrekVtaWYxSXdHNThvR240WDVmSQ?oc=5",
-     "zaman": "2026-12-21T11:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "French prosecutor says 2 arrested over a foiled attack plot; targets included politicians",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "AP News"
-   ],
-   "ilk": "2026-12-21T11:15+00:00",
-   "son": "2026-12-21T11:15+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "French prosecutor says 2 arrested over a foiled attack plot; targets included politicians",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNWl6RGp2TWEyd1B5a2l6SlNob0NJQ0ZsQWFEdmJwRjFQQm92aUV4UllodHUtaHdZYTVRQ2JMWFEwYi1rRnFiLUhFN0dMSUwzd2FDX0ZHWi1mZ3lkbi0zT1NaUlFjYlM3eHh0ZEFHMzJKczBiTHhIYWR1SzlLNkxqMlRNREJ2ZGd6M2VydTJKVUtyM3JBaGY1c3RpaG9Jbm1mN0ZnaURDU3BHTW05RWNCUXBGWWJsZw?oc=5",
-     "zaman": "2026-12-21T11:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Bond Buyers Fear a Hangover as Sweetened Deals Spread Beyond AI",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-21T11:15+00:00",
-   "son": "2026-12-21T11:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Bond Buyers Fear a Hangover as Sweetened Deals Spread Beyond AI",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQV80UWFpZ3ZOaGF3X3BoQ1JhZDRDZXlBbi0xNExIT2pmYXVROEp5RV9ycVlDdjhIWlRkTkdReDlYb0wxamVOQ0JBMU1CTF9XOVN3enFrZGNOTDNqWGptdGNzMEE1SkJGN0tib04yUmlNYlUzRTBXTEpPTFBkVDRUX2NVa2szSEhGV3ZWS0NrYlNEN2Y1NTlGMzRTbmFfQ3FmdjRMUC1hd1dyOGRjNUhaTHZwR20?oc=5",
-     "zaman": "2026-12-21T11:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Watch France Aims to Reach EU Budget Agreement in January, Haddad Says",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-21T11:15+00:00",
-   "son": "2026-12-21T11:15+00:00",
-   "hikaye": [
-    "fransa-siyaset"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch France Aims to Reach EU Budget Agreement in January, Haddad Says",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaGFNZmJ1Wkp6d0plZU9TUjFvSDJHMDU2Mk9wSGw5R0JHa3RKc3ZGaGEwbWRBdzlHNnRvYTAtTG51SFZfM3VqNzBXZmcycTVGWnZ2eENoVW9ETVhmWHhpakhhWHJlc3hUWnF1V2I4VkVvWk1KZGd5MVlqNUlteDJjZEpQUVdJVm51S0VGVVprWkRiTWp0c1FFeUtNcnVtWVpUTERxVHFzQjhhX1ZLekE?oc=5",
-     "zaman": "2026-12-21T11:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "EU Carbon Tariff Broadens to Goods: Analyst Reaction",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-21T11:15+00:00",
-   "son": "2026-12-21T11:15+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "EU Carbon Tariff Broadens to Goods: Analyst Reaction",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaFAyWGRoU3hhRGNaX2lvUmhMVWJhQ1lLbExFZmI5dXdiTDhfaHJWVFZtM25FZThaMFNqRWZPdVBUU1EzdEZ1cmFxWjF5X3dHb2d2TEhNUG9GRk5LMWlCbVc1UWpiMzAzRUd4b055Rk5aWHVYakxtM1FtRWJDMGswTTlNSzhxalNIUHpESmtCNlFzeFhOOWZhODRhdW9mWmhQbkdMSnpUV1lNZGc?oc=5",
-     "zaman": "2026-12-21T11:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-21T11:15+00:00",
-   "son": "2026-12-21T11:15+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOTVJYjcyZU1NT0p0Sk1mb2tmd3E1TlZSeEFhUEd6X2VSZmlMcnlmakJSRS1VdzVFbTBlLW5aTFZrRHFVUmNtYno0QXIxMmJhRFFWQ01PRGVJVXEzQ2IzU2xsZGJsQ2lOOFlocEU2ZHdldTFJS05ldmppYlNhUlBQSGlaZUVTSi1IV2RKSmVSWThSc1pTSUlsSExaRXY2Tmt2WWRFbXJXUGpQdnVTQlhmM2hLeDk0RFdxMDFlYVNFSU4?oc=5",
      "zaman": "2026-12-21T11:15+00:00"
     }
    ]
