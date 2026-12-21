@@ -1,9 +1,17 @@
 {
- "guncelleme": "2026-12-21T12:15+00:00",
+ "guncelleme": "2026-12-21T12:31+00:00",
  "haber_sayisi": 3000,
  "kume_sayisi": 2285,
- "hatali_akislar": {},
- "iki_kaynakli": 187,
+ "hatali_akislar": {
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Middle East Eye": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "Google News TR": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 185,
  "kumeler": [
   {
    "baslik": "The Four Seasons lead singer Frankie Valli dies at 92",
@@ -254,6 +262,46 @@
    ]
   },
   {
+   "baslik": "Renowned Egyptian singer Mohamed Mounir dies at 72",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "AP News",
+    "Anadolu (EN)",
+    "DW",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-21T11:31+00:00",
+   "son": "2026-12-21T12:31+00:00",
+   "hikaye": [],
+   "puan": 9,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "King of Egyptian pop Mohamed Mounir dies aged 72",
+     "link": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+     "zaman": "2026-12-21T11:31+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Renowned Egyptian singer Mohamed Mounir dies at 72",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTW02M3FobVQyV0xsakRNQVhTdmJEMXM5a012WEprcWYzcUZSOVRDcDN0Q0laQkE4dE55N01yV3dCeDBQM3BrMXFGNnNab0ZXMWNuc0dCU1QxZXlfSUZWQk02V3l2TWFoSEc5MlRndzNITnRjNzVJUFFEamRuU3BualFTd1ROd0dWSE9iMUxEdGdrRjF0aWY0?oc=5",
+     "zaman": "2026-12-21T11:45+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "Mohamed Mounir, star Egyptian singer, dies at 72",
+     "link": "https://www.dw.com/en/mohamed-mounir-star-egyptian-singer-dies-at-72/a-80269566?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-21T12:19+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Renowned Egyptian singer Mohamed Mounir dies at 72",
+     "link": "https://www.aa.com.tr/en/life/renowned-egyptian-singer-mohamed-mounir-dies-at-72/4166007",
+     "zaman": "2026-12-21T12:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Hezbollah supporters stream into Beirut for anti-government protest",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -330,6 +378,48 @@
      "baslik": "Key partner in Malaysia’s coalition government pulls support for Premier Anwar",
      "link": "https://www.aa.com.tr/en/asia-pacific/key-partner-in-malaysia-s-coalition-government-pulls-support-for-premier-anwar/4165622",
      "zaman": "2026-12-21T08:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "AI trade in focus as Senate passes bill to tighten chip export controls",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Bloomberg",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-20T18:15+00:00",
+   "son": "2026-12-21T12:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "US Senate passes bill to tighten chip export controls amid claims of diversion to China",
+     "link": "https://www.aa.com.tr/en/americas/us-senate-passes-bill-to-tighten-chip-export-controls-amid-claims-of-diversion-to-china/4165357",
+     "zaman": "2026-12-20T18:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Senate Passes Chip Export Controls, Trump to Host New Israeli PM",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1FaTjNWRUd6Q2R5dHhTM3ZQV0lzMVJUTWRSQUZMaEQzZkNYN2N3OS1FQlRmUlJ3dVprVGR0VDdOZjRHZzJWOEtaX09ha3NLaTJQS2tLVklnMDA5T3NaNG56U09SYkNndjRPVWZDb3NFOEZKYTJZcnhnQndCTHI2WHhncl94WkxOdTM2QUU3MVVwRXFqWWxyQno2NDI2aFZLY1lLbFBaSmxpS2loTVlWSw?oc=5",
+     "zaman": "2026-12-20T18:15+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "AI trade in focus as Senate passes pill to tighten chip export controls",
+     "link": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
+     "zaman": "2026-12-21T11:15+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "AI trade in focus as Senate passes bill to tighten chip export controls",
+     "link": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
+     "zaman": "2026-12-21T12:31+00:00"
     }
    ]
   },
@@ -436,42 +526,6 @@
      "baslik": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOXI3SzNoanBqdXBSem5vR0Rtb0ZJaHdyOWtIcmZxNmFCV21mWVNEUTFnaFItejBQX1hjOHhVTnFlbWlfODNKWW9Zd29DcUJGd0xWWTZGZS01VkN1N0hCalhUWi1memRsZVlQYVdiUFpCZThENmdweDFBYWZMSjkxTWNGZ0xFenNzd3Z30gGQAUFVX3lxTE9ZNFpqc0d0UVI1YmtpZ3c0V0k0TFQxVGpYNE4yQy1MRDE2YVI2OGF6YWFHeWtKeXp1U3hRaVdZM19LMDEzcE5QdWVLS2RQLWRQRnU1a056Z2xxYkN2Q1U0bmZ4SG9UX2lSX28zMzRaYlFzNjZteUdRNjJxY09KdUNDb0FLY01aZFdNVllBejd0eg?oc=5",
      "zaman": "2026-12-21T11:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "AI trade in focus as Senate passes pill to tighten chip export controls",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Bloomberg",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-20T18:15+00:00",
-   "son": "2026-12-21T11:15+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "US Senate passes bill to tighten chip export controls amid claims of diversion to China",
-     "link": "https://www.aa.com.tr/en/americas/us-senate-passes-bill-to-tighten-chip-export-controls-amid-claims-of-diversion-to-china/4165357",
-     "zaman": "2026-12-20T18:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Senate Passes Chip Export Controls, Trump to Host New Israeli PM",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1FaTjNWRUd6Q2R5dHhTM3ZQV0lzMVJUTWRSQUZMaEQzZkNYN2N3OS1FQlRmUlJ3dVprVGR0VDdOZjRHZzJWOEtaX09ha3NLaTJQS2tLVklnMDA5T3NaNG56U09SYkNndjRPVWZDb3NFOEZKYTJZcnhnQndCTHI2WHhncl94WkxOdTM2QUU3MVVwRXFqWWxyQno2NDI2aFZLY1lLbFBaSmxpS2loTVlWSw?oc=5",
-     "zaman": "2026-12-20T18:15+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "AI trade in focus as Senate passes pill to tighten chip export controls",
-     "link": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
-     "zaman": "2026-12-21T11:15+00:00"
     }
    ]
   },
@@ -989,39 +1043,6 @@
      "baslik": "What is MERS? China confirms three cases of the virus for the first time since 2015",
      "link": "https://www.euronews.com/2026/12/21/what-is-mers-china-confirms-three-cases-of-the-virus-for-the-first-time-since-2015",
      "zaman": "2026-12-21T11:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "3 people survive U.S. strike on boat in Eastern Pacific",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "Anadolu (EN)",
-    "NPR World"
-   ],
-   "ilk": "2026-12-20T15:15+00:00",
-   "son": "2026-12-21T10:01+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2RYVU9QMU96TWN3OVB5eUVIMTdmT0FrNEpIS0pBZzMzMVdQWHN6QkVUeml6M3hfSmk0SGFoQVcyNVFncnczaEhkTE16dGczLW5TZ3k3ckJqR1R4YnctTjZvdGgwOVJPMzBTT0lGU201RnRZREE5TTRPUGpWWmt5dzRlM195S2pOY0x0UE5jX3BjRzB4ak95WmNyQzZxcGZrTHZxa2VaZHROelU?oc=5",
-     "zaman": "2026-12-20T15:15+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "US military strike kills 4 alleged drug traffickers in Caribbean",
-     "link": "https://www.aa.com.tr/en/americas/us-military-strike-kills-4-alleged-drug-traffickers-in-caribbean/4165293",
-     "zaman": "2026-12-20T16:31+00:00"
-    },
-    {
-     "kaynak": "NPR World",
-     "baslik": "3 people survive U.S. strike on boat in Eastern Pacific",
-     "link": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
-     "zaman": "2026-12-21T10:01+00:00"
     }
    ]
   },
@@ -1817,62 +1838,6 @@
    ]
   },
   {
-   "baslik": "Suriye'nin kuzeyinde Türk lirası dönemi kapanıyor",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Haberler",
-    "Son Dakika"
-   ],
-   "ilk": "2026-12-21T05:31+00:00",
-   "son": "2026-12-21T06:15+00:00",
-   "hikaye": [
-    "turkiye-ekonomi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Son Dakika",
-     "baslik": "Suriye'nin kuzeyinde Türk lirası dönemi kapanıyor",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd3c1TnJOeUlBTkd5ZTQwZF9PX1BGdi1vMnlibmNlNEdWZzdPNmNXMjFvMlNnTTNzbjU1R1NEd3BaTTZ4TUJmd3RkVHdudG5sQUkyS21mQndPY0tEaktzZ0tsMHFGZy1kTlRxb04wMlFNdV81OGZ4Z0FWdzBRR2xYUloyT0tod3F5c296WmVpWENzX1oyclRqbWpUTlPSAZoBQVVfeXFMT193dGtnV093bFNVU3hSY3FOc2FCQXBnUXRmYlpGZEhJMEZxcTVGVzI5NEc0YUE5MHJsOW5iVk1EZFhnXzJsRnZXRWZRREItbFU4SFkwTHlkbzlNQVFycGZLSUJQSkJjckNWWmpnNzlQc2tuU210bnVvb0RsakdQaXZZcFYyN1lIbFdiWUl4OE1BR1Y0bnZVXzFOUQ?oc=5",
-     "zaman": "2026-12-21T05:31+00:00"
-    },
-    {
-     "kaynak": "Haberler",
-     "baslik": "Suriye'nin kuzeyinde Türk lirası dönemi kapanıyor",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRVZ2eFFOel84elFuaUMyUXJGSE9TaTBWajljY1ZjcGJNS0E5Q0FkcHhwbEVva0RtdnZHNGpGSnc2RlN4UkpPNWZ4OUJ5Q2x6M3RVT2RTaGNOX3RXR29lelF3V20zNXMyczNYRGlXLXhobTdsbWh2QjVvaTNZWldMd3g3NVh0Z25vNUZDYVBRbGhUN25vU2VBdGlWRzVhMFRM0gGaAUFVX3lxTFBLQndHN1NKamRyU1VfOEtHR053aVI2dEkyQVA0aUlWMkpiMEJkbUVOcmpGS0cyT1JIazRJU0lGMk9BekZkWDV0ekViM1BXcWpVSlI1aFFSc01UdXVmbEpiYlFheWtyMlZZZGRCeUVEYWRvVFluRzZpYi1kbUZRczRhcGtrZDdNdUhJME5ZY3pfejllSE96VmJUa3c?oc=5",
-     "zaman": "2026-12-21T06:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Nscale’s $45bn data centre suffered partial collapse days before work halt",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Financial Times",
-    "Reuters"
-   ],
-   "ilk": "2026-12-21T06:03+00:00",
-   "son": "2026-12-21T06:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQczhSY3hya1A5c1o5V2ZNR3RKWDhIbmF1UTZHWkMwVEVpMG9SQVcydXQ1aWxEeWs1bkVGUFlkd1VBdWVPcHh5MWVsSWZaSEpqVkFKNGVrS01GVkVsVHE0VVlTTXE4RUphVTVNVEFXbEE5SXdZb0g2bk9DdE01aGZYWnFDcmo3aUhobHg4VlJUV1FnT09GYzhLY3FKa09OUWJvUnkxbW9CNklIMHFRNnF0RlR0dHdORW9Ya0FBS3p2OFJLdVg2RVE?oc=5",
-     "zaman": "2026-12-21T06:03+00:00"
-    },
-    {
-     "kaynak": "Financial Times",
-     "baslik": "Nscale’s $45bn data centre suffered partial collapse days before work halt",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbmlObVdiOFhQVVV6bUF1Sk11STg0cllzdDlzWmxrWVlqOXZCdGRpSWM0cmM4a2lnT0VXZnhXcWlHWUdsX3IyQno1d3V2UzJnMlRja1dRaFd6ZWVod1R4MGJxNXplWEhCNGw0eVh6THdNVmlYQkJzbnMwYThCWDN4MTdDTHQ?oc=5",
-     "zaman": "2026-12-21T06:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2052,6 +2017,62 @@
      "baslik": "England thumps South Africa by 218 runs inside four days in first cricket test",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcWN3Z0c3THZnMTBUemxmWXBhX0hZXzhVRHZ5V2pOMV9QemFrNnIwV3dBd2FnZWw4M0VhNXUtUnppemhEdXBFZDA5blBLaXVvb244RUhud2RhZmIxQlBCbVU5MjBSQzhHSmQzTGdOY3VXUmJyaFF0QVZWLW5wR3FPQUV1eEtMZzU1RktCNUV2a2JDaU1CWnc?oc=5",
      "zaman": "2026-12-20T17:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Suriye'nin kuzeyinde Türk lirası dönemi kapanıyor",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Haberler",
+    "Son Dakika"
+   ],
+   "ilk": "2026-12-21T05:31+00:00",
+   "son": "2026-12-21T06:15+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Son Dakika",
+     "baslik": "Suriye'nin kuzeyinde Türk lirası dönemi kapanıyor",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd3c1TnJOeUlBTkd5ZTQwZF9PX1BGdi1vMnlibmNlNEdWZzdPNmNXMjFvMlNnTTNzbjU1R1NEd3BaTTZ4TUJmd3RkVHdudG5sQUkyS21mQndPY0tEaktzZ0tsMHFGZy1kTlRxb04wMlFNdV81OGZ4Z0FWdzBRR2xYUloyT0tod3F5c296WmVpWENzX1oyclRqbWpUTlPSAZoBQVVfeXFMT193dGtnV093bFNVU3hSY3FOc2FCQXBnUXRmYlpGZEhJMEZxcTVGVzI5NEc0YUE5MHJsOW5iVk1EZFhnXzJsRnZXRWZRREItbFU4SFkwTHlkbzlNQVFycGZLSUJQSkJjckNWWmpnNzlQc2tuU210bnVvb0RsakdQaXZZcFYyN1lIbFdiWUl4OE1BR1Y0bnZVXzFOUQ?oc=5",
+     "zaman": "2026-12-21T05:31+00:00"
+    },
+    {
+     "kaynak": "Haberler",
+     "baslik": "Suriye'nin kuzeyinde Türk lirası dönemi kapanıyor",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRVZ2eFFOel84elFuaUMyUXJGSE9TaTBWajljY1ZjcGJNS0E5Q0FkcHhwbEVva0RtdnZHNGpGSnc2RlN4UkpPNWZ4OUJ5Q2x6M3RVT2RTaGNOX3RXR29lelF3V20zNXMyczNYRGlXLXhobTdsbWh2QjVvaTNZWldMd3g3NVh0Z25vNUZDYVBRbGhUN25vU2VBdGlWRzVhMFRM0gGaAUFVX3lxTFBLQndHN1NKamRyU1VfOEtHR053aVI2dEkyQVA0aUlWMkpiMEJkbUVOcmpGS0cyT1JIazRJU0lGMk9BekZkWDV0ekViM1BXcWpVSlI1aFFSc01UdXVmbEpiYlFheWtyMlZZZGRCeUVEYWRvVFluRzZpYi1kbUZRczRhcGtrZDdNdUhJME5ZY3pfejllSE96VmJUa3c?oc=5",
+     "zaman": "2026-12-21T06:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Nscale’s $45bn data centre suffered partial collapse days before work halt",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Financial Times",
+    "Reuters"
+   ],
+   "ilk": "2026-12-21T06:03+00:00",
+   "son": "2026-12-21T06:15+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQczhSY3hya1A5c1o5V2ZNR3RKWDhIbmF1UTZHWkMwVEVpMG9SQVcydXQ1aWxEeWs1bkVGUFlkd1VBdWVPcHh5MWVsSWZaSEpqVkFKNGVrS01GVkVsVHE0VVlTTXE4RUphVTVNVEFXbEE5SXdZb0g2bk9DdE01aGZYWnFDcmo3aUhobHg4VlJUV1FnT09GYzhLY3FKa09OUWJvUnkxbW9CNklIMHFRNnF0RlR0dHdORW9Ya0FBS3p2OFJLdVg2RVE?oc=5",
+     "zaman": "2026-12-21T06:03+00:00"
+    },
+    {
+     "kaynak": "Financial Times",
+     "baslik": "Nscale’s $45bn data centre suffered partial collapse days before work halt",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbmlObVdiOFhQVVV6bUF1Sk11STg0cllzdDlzWmxrWVlqOXZCdGRpSWM0cmM4a2lnT0VXZnhXcWlHWUdsX3IyQno1d3V2UzJnMlRja1dRaFd6ZWVod1R4MGJxNXplWEhCNGw0eVh6THdNVmlYQkJzbnMwYThCWDN4MTdDTHQ?oc=5",
+     "zaman": "2026-12-21T06:15+00:00"
     }
    ]
   },
@@ -2850,6 +2871,38 @@
    ]
   },
   {
+   "baslik": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC World",
+    "The Washington Post"
+   ],
+   "ilk": "2026-12-20T17:31+00:00",
+   "son": "2026-12-21T12:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+     "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-20T17:31+00:00"
+    },
+    {
+     "kaynak": "The Washington Post",
+     "baslik": "Hezbollah supporters hold mass protest in Beirut",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWZqX3QyMTlQT19NWnVaVl9vMUpQNF9jVlZLNnA0Tkw1NlNySnZxaHBmeWtnMy0tX2RlRWpWc2xZWkFnVC1XbXY1cWVUcy1GaEtiRHByTXNZaGhnbDl0TkJxazBUSWhOMTd1ajJqeVNBM3VLTkxwWWdMZVludDlvZF9BUGh2Z0J1Ty1BSzZwV2o5LTF4d25uMmRjeUhjN3pJaXFsdTUxU1RoS2c?oc=5",
+     "zaman": "2026-12-20T20:45+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+     "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-21T12:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3109,32 +3162,6 @@
      "kaynak": "Reuters",
      "baslik": "Anglo American wins appeal ruling in Zambia lead poisoning lawsuit",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZFh0S3dGR2hTaW93dS16ZWFzQ2ZFSmJnMVRJMjRPRUEwSHVKWXFJZ0NRMUx6eHdEYkJ6bEdsdVZhZXliMFlHdF9vWXJySDQzbDNwSDlsc2J3ckY0SDNtLXhwbXk3V1JVWWFYY0sycWFRcUpIdWZJN205Zmh2VFpiZWV1Rk5oZmNVOTBTSHlEYklaZjllYkZOUkJwc3ZON2trUVlVZnl0TnhIOGlwRkNhRUlB?oc=5",
-     "zaman": "2026-12-21T11:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Renowned Egyptian singer Mohamed Mounir dies at 72",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Guardian World"
-   ],
-   "ilk": "2026-12-21T11:31+00:00",
-   "son": "2026-12-21T11:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "King of Egyptian pop Mohamed Mounir dies aged 72",
-     "link": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-     "zaman": "2026-12-21T11:31+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Renowned Egyptian singer Mohamed Mounir dies at 72",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTW02M3FobVQyV0xsakRNQVhTdmJEMXM5a012WEprcWYzcUZSOVRDcDN0Q0laQkE4dE55N01yV3dCeDBQM3BrMXFGNnNab0ZXMWNuc0dCU1QxZXlfSUZWQk02V3l2TWFoSEc5MlRndzNITnRjNzVJUFFEamRuU3BualFTd1ROd0dWSE9iMUxEdGdrRjF0aWY0?oc=5",
      "zaman": "2026-12-21T11:45+00:00"
     }
    ]
@@ -4064,28 +4091,107 @@
    ]
   },
   {
-   "baslik": "China holds benchmark lending rates steady for 19th straight month",
-   "kaynak_sayisi": 2,
+   "baslik": "Tops and flops: Which AI predictions came true in 2026?",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Anadolu (EN)",
+    "France 24"
+   ],
+   "ilk": "2026-12-21T12:31+00:00",
+   "son": "2026-12-21T12:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "France 24",
+     "baslik": "Tops and flops: Which AI predictions came true in 2026?",
+     "link": "https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026",
+     "zaman": "2026-12-21T12:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "EU 'deeply concerned' by reports of Russian involvement in Serbia munitions plant blast",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Euronews"
+   ],
+   "ilk": "2026-12-21T12:31+00:00",
+   "son": "2026-12-21T12:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "EU 'deeply concerned' by reports of Russian involvement in Serbia munitions plant blast",
+     "link": "https://www.euronews.com/2026/12/21/eurojust-team-to-assist-serbia-with-probe-into-munitions-plant-blast-that-killed-16",
+     "zaman": "2026-12-21T12:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ukraine wants to build business ties in Africa. It's proving harder than expected",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Kyiv Independent"
+   ],
+   "ilk": "2026-12-21T12:31+00:00",
+   "son": "2026-12-21T12:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "Ukraine wants to build business ties in Africa. It's proving harder than expected",
+     "link": "https://kyivindependent.com/ukraine-wants-to-build-business-ties-in-africa-its-proving-harder-than-expected/",
+     "zaman": "2026-12-21T12:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Poland works to secure NATO's border with Russian exclave",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
     "Reuters"
    ],
-   "ilk": "2026-12-21T01:31+00:00",
-   "son": "2026-12-21T06:15+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-21T12:31+00:00",
+   "son": "2026-12-21T12:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
      "kaynak": "Reuters",
-     "baslik": "China holds lending benchmarks in December for 19th successive month",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnBMeGNoMV9vMTNUYXNqWU1TQjZNSk5xYlZ5Ym1Pc3I1Z0pHTk94UldjSU1EYjAtMHAtTGw5OVY4N1FsWjBRMFJ6bW9scTNKendIclB6TXJOTGh1NVZLZ2lBUUIzMGhEUkdxVWxCNXFYaU16dzMzVFRjLUQ4V0w4cUpfdVlRMTU2azFkdjM5ZVZnVE45RmMtaXpsLTlSNXR0bjBvSXY0emstWmhmY2dF?oc=5",
-     "zaman": "2026-12-21T01:31+00:00"
-    },
+     "baslik": "Poland works to secure NATO's border with Russian exclave",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWDB3cVdQSG9NcWIxMjJnSG1uU1FVWWxNVEV3Vm5jOHktRlBVX2JOMHJVcEY1QkUtWktHTUFXaXZPMzFXS1FJdFl2X2w4RFdEbWNHZzhBMWVVcWxQVEk3WGF0aE1JNUZKR0hWS1F5MV9fRDBrcFFxVjd4NW8tMGR4N1Exc0VqVmRVeFR0UDJrcG9KSEpGYmxaNE55YTFBem14dGc4cENHaVpYeVNlZDZnNUhyZmdxYmM?oc=5",
+     "zaman": "2026-12-21T12:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Meet Dorothy, Karen and Travis: The AI agents we sent to catch scammers",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "AP News"
+   ],
+   "ilk": "2026-12-21T12:31+00:00",
+   "son": "2026-12-21T12:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "China holds benchmark lending rates steady for 19th straight month",
-     "link": "https://www.aa.com.tr/en/economy/china-holds-benchmark-lending-rates-steady-for-19th-straight-month/4165506",
-     "zaman": "2026-12-21T06:15+00:00"
+     "kaynak": "AP News",
+     "baslik": "Meet Dorothy, Karen and Travis: The AI agents we sent to catch scammers",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRlV3WnR3Z0ttaUQ2ajRfaGEwb3BKR0NxXzFqSFprZUo4NUM2RG9UNlFpN3gwdDhDQk5JNmk2ZVpRZ2NOdzFMdzVBbVZ4TUwxNW9uV2pINWk3cVFyZzI1ZXdPZElnendRNXA1ai1ZdlpDWGVCaGlSRFlFMDdpc29xSXdXTXNFOEMtWE4zM0hzcW5kWUt1Y3lBQkRZS0puVkZZdmU4bmo5Z3ZWNHJt?oc=5",
+     "zaman": "2026-12-21T12:31+00:00"
     }
    ]
   },
@@ -5521,92 +5627,6 @@
      "kaynak": "Al Jazeera",
      "baslik": "Iran pitch invader, 13, hailed by women’s rights activist Narges Mohammadi",
      "link": "https://www.aljazeera.com/sports/2026/12/21/iran-pitch-invader-13-hailed-by-womens-rights-activist-narges-mohammadi?traffic_source=rss",
-     "zaman": "2026-12-21T10:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Data centers are booming in Brazil. A climate fight is brewing",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "NPR World"
-   ],
-   "ilk": "2026-12-21T10:45+00:00",
-   "son": "2026-12-21T10:45+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "NPR World",
-     "baslik": "Data centers are booming in Brazil. A climate fight is brewing",
-     "link": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
-     "zaman": "2026-12-21T10:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Poland foils alleged Russian sabotage plot targeting supplies for Ukrainian army",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-21T10:45+00:00",
-   "son": "2026-12-21T10:45+00:00",
-   "hikaye": [
-    "petrol-akaryakit",
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Poland foils alleged Russian sabotage plot targeting supplies for Ukrainian army",
-     "link": "https://www.aa.com.tr/en/europe/poland-foils-alleged-russian-sabotage-plot-targeting-supplies-for-ukrainian-army/4165839",
-     "zaman": "2026-12-21T10:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "France foils suspected terror plot targeting left-wing political figures",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-21T10:45+00:00",
-   "son": "2026-12-21T10:45+00:00",
-   "hikaye": [
-    "petrol-akaryakit",
-    "fransa-siyaset"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "France foils suspected terror plot targeting left-wing political figures",
-     "link": "https://www.aa.com.tr/en/europe/france-foils-suspected-terror-plot-targeting-left-wing-political-figures/4165833",
-     "zaman": "2026-12-21T10:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Dollar nudges down as market awaits inflation data, minutes later this week",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-21T10:45+00:00",
-   "son": "2026-12-21T10:45+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Dollar nudges down as market awaits inflation data, minutes later this week",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5",
      "zaman": "2026-12-21T10:45+00:00"
     }
    ]
