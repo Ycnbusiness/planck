@@ -1,0 +1,197 @@
+{
+ "tarih": "2026-12-21",
+ "referans_seans": "17.12.2026 kapanışı (BloombergHT 18:30 bülteni). 18.12 (Cuma) kapanışı kaynaklı bulunamadı; yalnız 18.12 13:26 gün ortası Capital verisi var (kapanış değil).",
+ "fiyatlar": {
+  "usdtry_tcmb": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "TCMB gösterge kuru okunmadı"
+  },
+  "usdtry_piyasa": {
+   "deger": 51.3092,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-17-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798129",
+   "saat": "17.12.2026 18:29:44",
+   "not": "serbest satış; alış 51,3051. 18.12 13:00 gün ortası 51,4185 (https://www.capital.com.tr/haberler/tum-haberler/piyasalarda-gun-ortasi-borsa-doviz-ve-altinda-son-durum-ne-18-aralik-2026)"
+  },
+  "eurtry_piyasa": {
+   "deger": 55.0234,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-17-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798129",
+   "saat": "17.12.2026 18:29:44",
+   "not": "satış; alış 55,0086. 18.12 13:00 gün ortası 55,1982"
+  },
+  "bist100_kapanis": {
+   "deger": 10891.46,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-17-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798129",
+   "saat": "17.12.2026 18:30",
+   "not": "%+1,72; 16.12: 10.707,79 (https://www.bloomberght.com/piyasa-ozeti-16-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797939). 18.12 13:00 gün ortası 10.976,29 (kapanış değil, https://www.capital.com.tr/haberler/tum-haberler/piyasalarda-gun-ortasi-borsa-doviz-ve-altinda-son-durum-ne-18-aralik-2026)"
+  },
+  "gram_altin_tl": {
+   "deger": 6059.9,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-17-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798129",
+   "saat": "17.12.2026 18:30",
+   "not": "Kapalı Çarşı %+0,47"
+  },
+  "ons_altin_usd": {
+   "deger": 3668.82,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-17-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798129",
+   "saat": "17.12.2026 18:29",
+   "not": "tablo satış; alış 3.668,13; metin 3.672 (çelişki, tablo esas). 18.12 13:00 gün ortası 3.652 (-%1,4)"
+  },
+  "brent_usd": {
+   "deger": 88.69,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-17-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798129",
+   "saat": "17.12.2026 18:30",
+   "not": "18.12 gün ortası 89,1 Şubat vadeli (spot değil)"
+  },
+  "bitcoin_usd": {
+   "deger": 45344,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-17-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798129",
+   "saat": "17.12.2026 18:30"
+  },
+  "abd_2y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "kaynaklı değer bulunamadı"
+  },
+  "abd_10y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "17-18.12 için kaynaklı değer bulunamadı (son bilinen 4,84, 15.12)"
+  },
+  "tr_2y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "kaynaklı değer bulunamadı"
+  },
+  "tr_10y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "kaynaklı değer bulunamadı; Capital'deki tek tahvil 15.03.2028 vadeli gösterge, basit %38,01, 18.12 13:00; 2y/10y değil"
+  }
+ },
+ "piyasa_fiyatlamasi": {
+  "fed_ocak_2027_kalshi": {
+   "deger": {
+    "artirim_25bp": 85,
+    "sabit": 16,
+    "artirim_25bp_ustu": 2
+   },
+   "kaynak": "https://kalshi.com/markets/kxfeddecision/fed-decision-in-jan-2027/kxfeddecision-27jan",
+   "saat": "zaman damgası yok (21.12 okuma)",
+   "not": "Yes fiyatları toplamı 103"
+  },
+  "fed_ocak_2027_public": {
+   "deger": {
+    "artirim_25bp": 84,
+    "sabit": 16,
+    "artirim_25bp_ustu": 2,
+    "indirim_25bp": 1,
+    "indirim_25bp_ustu": 1
+   },
+   "kaynak": "https://public.com/prediction-markets/fed-decision-in-jan-2027-ai8kiz3",
+   "saat": "20.12.2026 07:17 UTC (saklı kopya)",
+   "not": "toplam 104, fiyat/spread kaynaklı"
+  },
+  "fed_mart_2027_kalshi": {
+   "deger": {
+    "artirim_25bp": 58,
+    "sabit": 38,
+    "indirim_25bp": 6
+   },
+   "kaynak": "https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-27mar",
+   "saat": "15.12.2026 10:49 UTC (saklı kopya, eski)"
+  },
+  "son_fomc": {
+   "deger": "09.12.2026: +25bp, aralık %4,00-4,25, oybirliği; dot plot 2027 medyan %4,6",
+   "kaynak": "https://unusualwhales.com/news/fed-january-hold-odds-fall-kalshi-2026-12-12",
+   "saat": "12.12.2026"
+  },
+  "fedwatch_ocak_mart_2027": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "CME FedWatch sayfası okunamadı (erişim engeli)"
+  },
+  "tcmb_sonraki_ppk": {
+   "deger": {
+    "tarih": "2027-01-21 14:00",
+    "beklenti": null
+   },
+   "kaynak": "https://www.endeks24.com/veri-gunu/2027-01-21-ppk",
+   "saat": "önceki kayıt",
+   "neden": "2027 için anket/swap beklentisi bulunamadı (bulunan CNBC-e anketi Ocak 2026'ya ait, kullanılmadı)"
+  },
+  "polymarket_resesyon": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "bulunamadı"
+  },
+  "polymarket_kalshi_brent_esik": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "bulunamadı"
+  }
+ },
+ "oynaklik": {
+  "altin_gvz": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "ima edilen oynaklık bulunamadı"
+  },
+  "brent_ovx": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "ima edilen oynaklık bulunamadı"
+  },
+  "bist100_gerceklesen": {
+   "deger": 34.3,
+   "kaynak": "data/quant/gunluk/*.json + BloombergHT 16-17.12",
+   "saat": "17.12.2026",
+   "not": "GERÇEKLEŞEN, yıllıklandırılmış √252, n=16 getiri, ardışık olmayan günler var"
+  },
+  "brent_gerceklesen": {
+   "deger": 45.5,
+   "kaynak": "aynı",
+   "saat": "17.12.2026",
+   "not": "GERÇEKLEŞEN, n=17; BloombergHT 18:30 fiyatları"
+  },
+  "altin_gerceklesen": {
+   "deger": 34.7,
+   "kaynak": "aynı",
+   "saat": "17.12.2026",
+   "not": "GERÇEKLEŞEN, n=17; karışık alış/satış"
+  },
+  "usdtry_gerceklesen": {
+   "deger": 1.9,
+   "kaynak": "aynı",
+   "saat": "17.12.2026",
+   "not": "GERÇEKLEŞEN, n=13; yönetilen kur, bariyer için güvenilir değil"
+  }
+ },
+ "takvim_7gun": {
+  "olaylar": [
+   {
+    "tarih": "2027-01-21",
+    "saat_tsi": "14:00",
+    "olay": "TCMB PPK (pencere dışı)",
+    "kaynak": "https://www.endeks24.com/veri-gunu/2027-01-21-ppk"
+   },
+   {
+    "tarih": "2027-01-27",
+    "olay": "FOMC karar günü (pencere dışı)",
+    "kaynak": "https://kalshi.com/markets/kxfeddecision/fed-decision-in-jan-2027/kxfeddecision-27jan"
+   }
+  ],
+  "bulunamayan": "21-28 Aralık için ABD TÜFE/istihdam/PCE, TÜİK Aralık TÜFE ve OPEC+ tarihleri kaynaklı doğrulanamadı (BLS, fedratecalc sayfaları okunamadı)."
+ },
+ "gozlem": "18.12 kapanışı yok; tam seans 17.12. Fed Ocak artırım: Kalshi 85+2, Public 84+2. TCMB kuru, TR/ABD getirileri, FedWatch, Polymarket, OVX/GVZ, takvim yok."
+}
