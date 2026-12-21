@@ -27,3 +27,6 @@ Veri (18.12 Made in EU olay Reel'i): izleyicinin ~%50'si 2. saniyede gidiyor, %9
 - Etkileşim dilenen çağrı ("yorumla", "kaydet") YOK — Yusuf istemedi.
 - Süre konuya göre; sabit sınır yok.
 - Olay Reel'i (scripts/olayreel.js v2) aynı kuralla: 0. karede etiket + başlık + yüzde + soru; bölüm süreleri metin uzunluğundan hesaplanır. "baslik" verilmezse kanca title'ı kullanır ve olay bölümü yalnız metni gösterir.
+
+## Üretim betiği (21.12)
+`python3 scripts/sunucu_ses.py KLASÖR 0.6` → ham.mp3'ten ses.wav (v3b zinciri + giriş sinyali), env.json (30 fps zarf) ve zaman.json (ham seste konuşma parçaları; işleme süreyi değiştirmez). Parçaları metindeki cümlelere elle eşle (bir cümle birden çok parça olabilir), sunucu-spec.json'un `t` ve `altyazi` alanlarını yaz, `node scripts/sunucu3.js KLASÖR/sunucu-spec.json KLASÖR/reel.mp4`. Rakamları seste yazıyla yaz ("yüzde kırk iki"), altyazıda rakamla.
