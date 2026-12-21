@@ -32,6 +32,7 @@ ABD, Kasım'da Çin'e uzaktan hesaplama erişimini kısıtlayan yeni bir çip ku
 | 2026-12-18 | ABD Ticaret Bakanlığı (BIS) | 12 ülkeden 47 kuruluş Entity List'e; 43'ü YZ çipi aktarımı, yalnız 3'ü Hong Kong | ABD sıkılaştırma, aracılara | bedelli (lisans ret karinesi, şirketlere ticari kayıp) | orta | Federal Register 2026-26009; Reuters; WSJ |
 | 2026-12-18 | ABD Ticaret Bakanlığı | 12 ülkeden 47 kuruluş çip aktarımı gerekçesiyle kara listede (Megaspeed Endonezya, Ubitus); yalnız 3'ü Hong Kong adresli | sıkılaşma, aracılara yönelik | entity-10 %35 sabit | orta | CNBC, Digitimes, Federal Register |
 | 2026-12-20 | ABD Senatosu | Nvidia skandalı sonrası çip ihracat denetimi tasarıları kabul, Temsilciler Meclisi'ne gönderildi | ayrışma ↑ | bedelli (yasama) | orta | CNBC, Reuters, Guardian, Bloomberg |
+| 21.12.2026 | Çin | Senato'nun çip ihracat yasalarına karşı önlem alacağını açıkladı | gerilim artışı | bedelsiz (henüz somut önlem yok) | zayıf | BBC, AA, CNBC |
 
 ## Denge
 Kısıtlama yönü güçleniyor (bedelli kural + kaçakçılık bulgusu), ama Başkan'ın ticaret ateşkesine verdiği önem genel yasağı frenliyor: H200 askıya alma %29.

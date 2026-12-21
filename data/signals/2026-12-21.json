@@ -285,10 +285,98 @@
     "https://www.aa.com.tr/en/europe/data-of-600-000-belgians-stolen-in-cyberattack-on-federal-finance-department/4164125",
     "https://deeparrival.com/news/eurostar-cyberattack-customer-data-december-2026/"
    ]
+  },
+  {
+   "id": "libya-saddam-hafter-komuta",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "jeopolitik",
+   "delta": 0,
+   "turkiye_bagi": 1,
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "event": "Saddam Hafter, babası Halife Hafter'in yerine doğu Libya silahlı güçlerinin başına geçiyor (Reuters: milletvekilleri ve yerel basın; AP/France24).",
+   "yonlendirme": "Dosya maddesi, soru açılmadı (açık soru tavanı)",
+   "kaynaklar": [
+    "Reuters (akış)",
+    "https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military"
+   ]
+  },
+  {
+   "id": "cin-cip-karsi-onlem",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "sorular": {
+    "nv-3": [
+     56,
+     56
+    ]
+   },
+   "delta": 0,
+   "S": 0,
+   "onem": 0,
+   "event": "Çin, Senato'nun çip ihracat yasalarına karşı önlem alacağını açıkladı; somut önlem yok.",
+   "yonlendirme": "Dosya 1. maddeye eklendi",
+   "kaynaklar": [
+    "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+    "https://www.aa.com.tr/en/asia-pacific/china-threatens-measures-as-us-senate-passes-chip-export-bill/4166050"
+   ]
+  },
+  {
+   "id": "kabine-sonrasi-ek-zam-yok",
+   "aksam": true,
+   "class": "İZLEME",
+   "sorular": {
+    "pk-2026-11-18-asgari-ucret-25": [
+     52,
+     52
+    ],
+    "pk-2026-11-18-emekli-zam-105": [
+     47,
+     47
+    ]
+   },
+   "delta": 0,
+   "S": 0,
+   "onem": 0,
+   "event": "Kabine sonrası açıklamada asgari ücret tutarı ve emekliye refah payı açıklanmadı (T24, isinolsa). Emekli sorusu TÜFE'ye bağlı; asgari ücret Komisyon kararıyla kapanır. Sayı oynamadı."
+  },
+  {
+   "id": "iran-kamu-kapanis",
+   "aksam": true,
+   "class": "ZAYIF",
+   "delta": 0,
+   "S": 0,
+   "onem": 0,
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "event": "İran enerji tasarrufu için Salı günü kamu dairelerini ülke genelinde kapatıyor (AA, Iran International). Tekrarlayan önlem; haber kapısı geçmedi. pk-2026-11-27-iran-gaz-resmi değişmedi."
+  },
+  {
+   "id": "elenen-aksam",
+   "aksam": true,
+   "class": "ZAYIF",
+   "event": "Elenenler: Bangladeş'te Hasina destekçileriyle çatışma (6–7 ölü; kapı 3), Van 5,4 deprem (hasar bildirimi yok; kapı 2), ABD 10 yıllık faizi %5 (tek yayıncı CNBC; Quant alanı), Beyrut limanı iddianamesi (dava çizgisi)."
   }
  ],
  "ogle": {
   "tarama": "21.12 04:00 → 12:30 TSİ",
   "not": "Öğle taraması: ana akış adayı yok. Tek Dosya maddesi Malezya. Kabine bugün öğleden sonra toplanıyor; asgari ücret/emekli kararı henüz yok, akşam turuna bırakıldı. Açık soru sayısı 78 (tavan 70) — Yusuf'a not."
+ },
+ "aksam": {
+  "tarama": "21.12 12:30 → 20:30 TSİ",
+  "not": "Akşam Dosya görevi: 1 yeni madde (Libya), 1 güncelleme (Çin tepkisi). Δ yok; sicil, risks.json, history.json değişmedi. Yeni Peki Biz? sorusu yok (açık soru 87 > tavan 70). Web sayfa okumaları izin hatasıyla engellendi; olgular akış kümelerindeki iki bağımsız yayıncı başlığına ve arama sonuçlarına dayanıyor. Olay ve Cevap eşiğinde (≥12) yeni olay yok."
  }
 }

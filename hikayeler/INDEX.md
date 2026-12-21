@@ -21,6 +21,7 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 | [İsrail'de hükümet kurulması](israil-siyaset/HIKAYE.md) | jeopolitik | 1 açık / 2 | 4 | 2026-12-11 |
 | [ABD–Azerbaycan ve Güney Kafkasya](kafkasya-abd/HIKAYE.md) | jeopolitik | 1 açık / 1 | 1 | 2026-12-02 |
 | [Kore Yarımadası: Kuzey Kore, Çin ve ABD diplomasisi](kore-yarimadasi/HIKAYE.md) | jeopolitik | 2 açık / 3 | 2 | 2026-12-19 |
+| [Libya: doğu–batı bölünmesi ve Hafter ailesi](libya-siyaset/HIKAYE.md) | jeopolitik | 0 açık / 0 | 1 | 2026-12-21 |
 | [Lübnan: Hizbullah ve silahsızlandırma](lubnan-hizbullah/HIKAYE.md) | jeopolitik | 0 açık / 0 | 1 | 2026-12-20 |
 | [Malezya'da birlik hükümeti ve erken seçim](malezya-siyaset/HIKAYE.md) | jeopolitik ve çatışma | 1 açık / 1 | 1 | 2026-12-21 |
 | [Mekke Ortak Savunma Anlaşması: Türkiye, Pakistan, Suudi Arabistan](mekke-savunma-pakti/HIKAYE.md) | jeopolitik | 1 açık / 1 | 1 | 2026-12-03 |
