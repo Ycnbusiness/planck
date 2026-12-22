@@ -172,6 +172,75 @@
    "class": "ZAYIF",
    "event": "Zayıf sinyal: Polonya'da Rusya adına sabotaj iddiasıyla 4 gözaltı (Euronews, AP); İspanya trafik idaresine siber saldırı (Reuters, Al Jazeera); IKEA tedarikçi kaynaklı veri sızıntısı (Euronews, AA); Romanya'nın Rusya'yı gemi saldırılarıyla suçlaması ve F-16'nın İHA düşürmesi (yalnız CBS, tek kaynak); ABD 10 yıllık faizi %5 (Quant alanı); Kongre savaş/terör tahmin piyasası yasağı; DNI seçim raporu (kurumlar, tek açıklama, doğrulama yok); Commerzbank yönetim değişikliği.",
    "rationale": "Haber kapısı <4 ya da tek kaynak ya da soru/Türkiye bağı yok."
+  },
+  {
+   "id": "cip-yasasi-tepki",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Çin Dışişleri 21.12'de karşı önlem alacağını açıkladı; AB Konseyi Başkanı Costa ve Hollanda Başbakanı Jetten MATCH Act'e itiraz etti (AP, 22.12). FT'nin Çin'in CXMT/YMTC'yi çağırdığı haberi tek kaynak (Reuters doğrulayamadı) → kullanılmadı.",
+   "rationale": "Nadir toprak sorularına (pb-2026-11-10-nadir-toprak, dosya-2026-11-10-cin-nadir-toprak) dokunan somut önlem yok → LR işlenmedi. Dosya 1. maddeyi zenginleştirdi. Editör: DÜZELT → YAYINLA.",
+   "sources": [
+    "https://www.news4jax.com/business/2026/12/22/european-union-and-the-netherlands-push-back-on-new-us-chip-restrictions-in-latest-trade-dispute/",
+    "https://finance.yahoo.com/markets/article/china-accuses-us-of-abusing-export-controls-in-response-to-new-chip-restrictions-220146618.html"
+   ],
+   "yonlendirme": "Dosya 1. madde (güncelleme)"
+  },
+  {
+   "id": "ecb-acil-nakit",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "siber",
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 3,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "ECB denetim kurulu üyesi Tuominen (Handelsblatt söyleşisi, ECB 21.12'de yayımladı): bankaların bildirdiği siber olay 45→90; evde sınırlı acil durum nakdi önerisi.",
+   "rationale": "Haber kapısı 4, soru yok (tavan) → olasılıksız Dosya maddesi; euro bölgesindeki okura düşük bedelli eylem var. Sabah taramasında yoktu. Çıkar beyanı: söyleşi Anthropic'in Claude Mythos modelini anıyor, metinde açıkça yazıldı. Editör: DÜZELT → YAYINLA.",
+   "sources": [
+    "https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html",
+    "https://www.arabnews.com/world/keep-cash-at-home-ecb-warns-as-cyberattacks-double-3017307"
+   ],
+   "yonlendirme": "Dosya 4. madde"
+  },
+  {
+   "id": "kushner-ukrayna-garanti",
+   "ogle": true,
+   "class": "İZLEME",
+   "event": "Kushner: ABD'nin Ukrayna'ya güvenlik garantisi Avrupa–Rusya güvenlik düzenlemesine bağlı (Politico, 21.12).",
+   "rationale": "Tek kaynak (diğerleri Politico aktarıyor) → data/izleme.json, bitiş 24.12.",
+   "sources": [
+    "https://en.apa.az/america/kushner-outlines-condition-for-us-security-guarantees-to-ukraine-543607",
+    "https://en.protothema.gr/2026/12/22/us-ultimatum-to-europe-strike-a-security-deal-with-russia-or-we-will-not-protect-ukraine/"
+   ]
+  },
+  {
+   "id": "zayif-ogle-22-12",
+   "ogle": true,
+   "class": "ZAYIF",
+   "event": "Motorin zammı (beklenen, İst. Avrupa 89,20 TL); Basra tanker/Irak takip olayları; HMRC 8,5 milyon kişilik veri sızıntısı; 2027 bütçesi TBMM'de kabul; ABD kış fırtınası elektrik kesintileri; OpenAI deneysel model; ASML hisse düşüşü.",
+   "rationale": "Beklenen gelişme, tek kaynak ya da haber kapısı <4 → data/zayif-sinyal.json."
   }
- ]
+ ],
+ "ogle": {
+  "tarama": "22.12 07:00 → 12:30 TSİ (sabah penceresinde kaçan 21.12 akşamı haberleri dahil)",
+  "ana_akis": "yok",
+  "not": "Ana akış adayı çıkmadı (S×K ≥1,4 olay yok); sabahki Kuveyt/Irak Olay ve Cevap'ı kuyrukta. Yeni soru açılmadı (açık soru tavanı aşılı). Sicilde güncelleme yok. Ses ve İz formatı 07.12'de kapandığı için aday satırı eklenmedi (Anayasa §10.6)."
+ }
 }

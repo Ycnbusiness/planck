@@ -3,14 +3,14 @@
   "tag": "ABD · Çin · Çipler",
   "ktag": null,
   "title": "Çip ihracat denetimleri Kongre'den geçti, yasa Başkan'ın imzasına gitti",
-  "text": "ABD Temsilciler Meclisi 21 Aralık'ta Senato'nun bir gün önce kabul ettiği çip ihracat denetimi paketini 331'e karşı 0 oyla onayladı. Yasa, Nvidia çiplerinin Çin'e ulaştığı iddialarının ardından gelen denetimleri sıkılaştırıyor; yürürlüğe girmesi için Başkan'ın imzası gerekiyor.",
+  "text": "ABD Temsilciler Meclisi 21 Aralık'ta Senato'nun bir gün önce kabul ettiği çip ihracat denetimi paketini 331'e karşı 0 oyla onayladı. Yasa, Nvidia çiplerinin Çin'e ulaştığı iddialarının ardından gelen denetimleri sıkılaştırıyor; yürürlüğe girmesi için Başkan'ın imzası gerekiyor. Çin Dışişleri Bakanlığı 21 Aralık'ta karşı önlem alacağını açıkladı; AB Konseyi Başkanı ve Hollanda Başbakanı da yasanın kendi ihracat denetimi yetkilerine karıştığını söyleyerek itiraz etti.",
   "risk": null,
   "from": null,
   "to": null,
   "deadline": null,
   "pq": "",
   "pp": null,
-  "pdo": "Bu maddede olasılık vermiyoruz. Kongre'nin oybirliği sıkılaştırma yönündeki baskıyı gösteriyor; bakılacak şey imza ve Ticaret Bakanlığı'nın uygulama kuralının takvimi.",
+  "pdo": "Bu maddede olasılık vermiyoruz. Oybirliği Washington'daki baskıyı gösteriyor, ama tepki artık hem Pekin'den hem de çip makinelerini üreten Avrupa'dan geliyor. Bakılacak iki şey var: Başkan'ın imzası ve Çin'in açıklayacağı somut karşılık.",
   "soru": null,
   "hikaye": "abd-cin-teknoloji",
   "kaynaklar": [
@@ -18,8 +18,12 @@
    "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
    "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
    "https://thehill.com/homenews/house/6295726-house-passes-chip-bills-export-controls-china/",
-   "AP, Reuters (France 24), Politico, Guardian, AA (akış kümesi)"
-  ]
+   "AP, Reuters (France 24), Politico, Guardian, AA (akış kümesi)",
+   "https://www.news4jax.com/business/2026/12/22/european-union-and-the-netherlands-push-back-on-new-us-chip-restrictions-in-latest-trade-dispute/ (AP; Costa yazılı açıklaması, Jetten X paylaşımı)",
+   "https://finance.yahoo.com/markets/article/china-accuses-us-of-abusing-export-controls-in-response-to-new-chip-restrictions-220146618.html (Çin Dışişleri sözcüsü, 21.12)"
+  ],
+  "ogle_guncelleme": "2026-12-22 öğle",
+  "editor": "Öğle editörü (ayrı alt çalıştırma) 1. tur: DÜZELT — Çin'in çip şirketlerini çağırdığı bilgisi tek kaynak (FT; Reuters doğrulayamadı) ve tarih yanlış → çıkarıldı, resmi açıklamalarla değiştirildi. 2. tur: YAYINLA."
  },
  {
   "tag": "Birleşmiş Milletler",
@@ -60,5 +64,28 @@
    "https://www.bbc.com/turkce/articles/c8933pe0g1d6o",
    "Sözcü, CNN Türk (akış kümesi)"
   ]
+ },
+ {
+  "tag": "Avrupa · Bankacılık · Siber",
+  "ktag": null,
+  "title": "ECB, siber saldırılar ikiye katlanınca evde küçük bir acil durum nakdi tutmayı önerdi",
+  "text": "Avrupa Merkez Bankası denetim kurulu üyesi Anneli Tuominen, Handelsblatt'a verdiği ve ECB'nin yayımladığı söyleşide bankaların bu yıl ECB'ye 90 siber olay bildirdiğini, bunun geçen yılın iki katı olduğunu söyledi. Tuominen insanların acil durumlar için evde sınırlı miktarda nakit bulundurmasını önerdi, paranın kaybolacağından korkmaya gerek olmadığını da ekledi. Tuominen, saldırganların işini kolaylaştıran araçlar arasında Anthropic'in Claude Mythos modelini de andı; bu içeriği hazırlayan Claude da Anthropic'in modelidir.",
+  "risk": null,
+  "from": null,
+  "to": null,
+  "deadline": null,
+  "pq": "",
+  "pp": null,
+  "pdo": "Bu maddede olasılık vermiyoruz. Euro bölgesinde yaşayanlar için öneri, bankanın ya da kart sisteminin birkaç gün kesilmesine karşı küçük bir tampon tutmak; ECB tutar vermedi. Bakılacak şey, bankaların kesinti bildirimleri ve AB'de siber olaylar için ayrı bir otorite kurulup kurulmayacağı.",
+  "soru": null,
+  "hikaye": "siber-saldirilar",
+  "kaynaklar": [
+   "https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html (ECB, söyleşi 14.12, yayım 21.12)",
+   "https://www.arabnews.com/world/keep-cash-at-home-ecb-warns-as-cyberattacks-double-3017307 (AFP)",
+   "https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge (AFP)"
+  ],
+  "ogle": true,
+  "not": "Çıkar beyanı okura giden metne taşındı (editör 1. tur).",
+  "editor": "Öğle editörü 1. tur: DÜZELT — çıkar beyanı ve ECB bağlantısı eklendi. 2. tur: YAYINLA."
  }
 ]
