@@ -1,26 +1,18 @@
 {
- "guncelleme": "2026-12-22T10:16+00:00",
+ "guncelleme": "2026-12-22T10:31+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2048,
+ "kume_sayisi": 2056,
  "hatali_akislar": {
-  "France 24": "HTTP Error 403: Forbidden",
-  "Times of Israel": "HTTP Error 503: Service Unavailable",
-  "Middle East Eye": "HTTP Error 503: Service Unavailable",
-  "Google News: Reuters": "HTTP Error 503: Service Unavailable",
-  "Google News: AP": "HTTP Error 503: Service Unavailable",
-  "Google News: Bloomberg": "HTTP Error 503: Service Unavailable",
-  "Google News TR": "HTTP Error 503: Service Unavailable",
-  "Google News World": "HTTP Error 503: Service Unavailable",
-  "Google News Business": "HTTP Error 503: Service Unavailable",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
  "iki_kaynakli": 151,
  "kumeler": [
   {
    "baslik": "SpaceX Starship blasts off on test flight redo aiming for  double catch",
-   "kaynak_sayisi": 20,
+   "kaynak_sayisi": 19,
    "kaynaklar": [
-    "AP News",
     "basingstokegazette.co.uk",
     "bournemouthecho.co.uk",
     "burytimes.co.uk",
@@ -31,12 +23,13 @@
     "impartialreporter.com",
     "ipswichstar.co.uk",
     "irvinetimes.com",
-    "leighjournal.co.uk"
+    "leighjournal.co.uk",
+    "nbcchicago.com"
    ],
-   "ilk": "2026-12-21T21:46+00:00",
+   "ilk": "2026-12-21T23:30+00:00",
    "son": "2026-12-22T01:15+00:00",
    "hikaye": [],
-   "puan": 40,
+   "puan": 38,
    "linkler": [
     {
      "kaynak": "ipswichstar.co.uk",
@@ -233,75 +226,6 @@
    ]
   },
   {
-   "baslik": "Security Council taps senior UN official Catherine Pollard as caretaker secretary-general",
-   "kaynak_sayisi": 9,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)",
-    "Euronews",
-    "France 24",
-    "The Times of Israel",
-    "UN News",
-    "freemalaysiatoday.com",
-    "yalibnan.com",
-    "© Bebeto Matthews, AP"
-   ],
-   "ilk": "2026-12-21T21:46+00:00",
-   "son": "2026-12-22T04:31+00:00",
-   "hikaye": [],
-   "puan": 19,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
-     "link": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
-     "zaman": "2026-12-21T22:15+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "Security Council picks top official Pollard as interim UN chief",
-     "link": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
-     "zaman": "2026-12-21T23:01+00:00"
-    },
-    {
-     "kaynak": "UN News",
-     "baslik": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YMEUtS1oxNU9CNDM0YVczN2g3V00zNFdWYm9kTUQ5bmRZM1l0YzBkZmk5d3BxZVg3VnFlVTVZT3Zlc2pfVEtoMUcwZ05mNFRmQXVFZGVqNA?oc=5",
-     "zaman": "2026-12-21T23:46+00:00"
-    },
-    {
-     "kaynak": "freemalaysiatoday.com",
-     "baslik": "Security Council picks top official Pollard as interim UN chief",
-     "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/22/security-council-picks-top-official-pollard-as-interim-un-chief",
-     "zaman": "2026-12-22T01:15+00:00"
-    },
-    {
-     "kaynak": "yalibnan.com",
-     "baslik": "UN Security Council picks top official Catherine Pollard as interim UN chief – Ya Libnan",
-     "link": "https://yalibnan.com/2026/12/22/un-security-council-picks-top-official-catherine-pollard-as-interim-un-chief/",
-     "zaman": "2026-12-22T01:15+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "UN Security Council recommends Catherine Pollard as caretaker secretary-general",
-     "link": "https://www.aa.com.tr/en/world/un-security-council-recommends-catherine-pollard-as-caretaker-secretary-general/4166670",
-     "zaman": "2026-12-22T01:16+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "UN Security Council recommends Catherine Pollard as interim chief",
-     "link": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
-     "zaman": "2026-12-22T03:31+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Security Council taps senior UN official Catherine Pollard as caretaker secretary-general",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSWlfYm51MXo3UG1ESVBNSG9ldkhpOE8wbWxRQkgtN0Jnc2YxSUF5aFhoNXk3UzhlRFQxZ3Y3MmlLM1J3eUJzNW1IWS1hbHZLUmdYMWE3QkM4SXVnVlNPQzJVZTUwOUY4a09DSW5tSlBQT082akI3WG55cEFWOTBfdzJ6UEt4cU5FNl9NMjhwMF9rMGUzbldJT1RPSFJROE1uQmNwTE9LcF9wcERoVElfQndKWjg0c25iMDlYMXV2dVEwQzJtV1FEcnlaZ1VrSjF5MDhB?oc=5",
-     "zaman": "2026-12-22T04:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "U . S . stock markets kick off new week with moderate gains",
    "kaynak_sayisi": 8,
    "kaynaklar": [
@@ -371,14 +295,13 @@
   },
   {
    "baslik": "Congress Passes AI Chip Export Restrictions | NewsTalk 600 KCOL",
-   "kaynak_sayisi": 7,
+   "kaynak_sayisi": 6,
    "kaynaklar": [
     "600kcol.iheart.com",
     "945wpti.iheart.com",
     "newsradio1470.iheart.com",
     "wdov.iheart.com",
     "wjdx.iheart.com",
-    "wmeq.iheart.com",
     "wmmbam.iheart.com"
    ],
    "ilk": "2026-12-21T23:30+00:00",
@@ -387,14 +310,8 @@
     "abd-cin-teknoloji",
     "yz-ekonomisi"
    ],
-   "puan": 15.5,
+   "puan": 13.5,
    "linkler": [
-    {
-     "kaynak": "wmeq.iheart.com",
-     "baslik": "Congress Passes AI Chip Export Restrictions | NewsTalk WMEQ",
-     "link": "https://wmeq.iheart.com/content/2026-12-21-congress-passes-ai-chip-export-restrictions/",
-     "zaman": "2026-12-21T23:30+00:00"
-    },
     {
      "kaynak": "wdov.iheart.com",
      "baslik": "Congress Passes AI Chip Export Restrictions | News Radio 1410 WDOV",
@@ -430,76 +347,6 @@
      "baslik": "Congress Passes AI Chip Export Restrictions | NewsTalk 600 KCOL",
      "link": "https://600kcol.iheart.com/content/2026-12-21-congress-passes-ai-chip-export-restrictions/",
      "zaman": "2026-12-22T01:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal – Ghanamma . com",
-   "kaynak_sayisi": 7,
-   "kaynaklar": [
-    "BBC",
-    "BBC Business",
-    "BBC World",
-    "CNBC Top",
-    "CNBC World",
-    "NBC News",
-    "ghanamma.com"
-   ],
-   "ilk": "2026-12-21T21:46+00:00",
-   "son": "2026-12-21T23:30+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 15.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-     "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-     "zaman": "2026-12-21T21:46+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-     "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-     "zaman": "2026-12-21T21:46+00:00"
-    },
-    {
-     "kaynak": "BBC Business",
-     "baslik": "US Congress passes AI chip export control legislation in wake of Nvidia scandal",
-     "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-21T22:01+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-     "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-21T22:15+00:00"
-    },
-    {
-     "kaynak": "BBC Business",
-     "baslik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-     "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-21T22:15+00:00"
-    },
-    {
-     "kaynak": "NBC News",
-     "baslik": "House passes AI chip export restrictions, sending bill to Trump’s desk",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaUdKSDZTZUhNdTBzblNSbkdlYkxySklnWDNGX1lqNldWUEFfNFZwcFczWFJONWF2dFNPQlVPem1HX0FBVWNiN3NIMmdfRkQ5eG9IU1kyTE5wRHcxQlAyNGl4b2s2WFlKNl9RWExseU5qUTRIcldYZTFTRDg4LVRaT2tFT1hhSlFCaWN4ZExjeXNHR0RZU3pfYVRsb3pyY19S?oc=5",
-     "zaman": "2026-12-21T22:31+00:00"
-    },
-    {
-     "kaynak": "BBC",
-     "baslik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa2JOa2JxVnlWRlU2eDF3R1VkOC01LUJ5em1xWF8xeENjOUp1a1NDZnJfeHFDM0lLYnNjNVBPWmsxOGZ3SjhGb3dsOW5GTXpiaEpiSzM0ZkZsNGs?oc=5",
-     "zaman": "2026-12-21T23:15+00:00"
-    },
-    {
-     "kaynak": "ghanamma.com",
-     "baslik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal – Ghanamma . com",
-     "link": "https://www.ghanamma.com/2026/12/21/us-congress-passes-ai-chip-export-restrictions-in-wake-of-nvidia-scandal-3/",
-     "zaman": "2026-12-21T23:30+00:00"
     }
    ]
   },
@@ -560,84 +407,130 @@
    ]
   },
   {
-   "baslik": "US House passes bill 331-0 to tighten AI export controls in aftermath of Nvidia hearings",
+   "baslik": "UN Security Council picks top official Catherine Pollard as interim UN chief – Ya Libnan",
    "kaynak_sayisi": 6,
    "kaynaklar": [
-    "AP News",
-    "Guardian World",
-    "The Times of Israel",
-    "goskagit.com",
-    "republicanherald.com",
-    "wmur.com"
+    "Euronews",
+    "France 24",
+    "UN News",
+    "freemalaysiatoday.com",
+    "jamaica-gleaner.com",
+    "yalibnan.com"
    ],
-   "ilk": "2026-12-21T21:44+00:00",
-   "son": "2026-12-22T00:31+00:00",
+   "ilk": "2026-12-21T22:15+00:00",
+   "son": "2026-12-22T01:15+00:00",
+   "hikaye": [],
+   "puan": 12,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
+     "link": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+     "zaman": "2026-12-21T22:15+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "Security Council picks top official Pollard as interim UN chief",
+     "link": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+     "zaman": "2026-12-21T23:01+00:00"
+    },
+    {
+     "kaynak": "UN News",
+     "baslik": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YMEUtS1oxNU9CNDM0YVczN2g3V00zNFdWYm9kTUQ5bmRZM1l0YzBkZmk5d3BxZVg3VnFlVTVZT3Zlc2pfVEtoMUcwZ05mNFRmQXVFZGVqNA?oc=5",
+     "zaman": "2026-12-21T23:46+00:00"
+    },
+    {
+     "kaynak": "jamaica-gleaner.com",
+     "baslik": "UN Security Council recommends Guyana Catherine Pollard as caretaker secretary - general | World News",
+     "link": "https://jamaica-gleaner.com/article/world-news/20261221/un-security-council-recommends-guyanas-catherine-pollard-caretaker",
+     "zaman": "2026-12-22T01:15+00:00"
+    },
+    {
+     "kaynak": "freemalaysiatoday.com",
+     "baslik": "Security Council picks top official Pollard as interim UN chief",
+     "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/22/security-council-picks-top-official-pollard-as-interim-un-chief",
+     "zaman": "2026-12-22T01:15+00:00"
+    },
+    {
+     "kaynak": "yalibnan.com",
+     "baslik": "UN Security Council picks top official Catherine Pollard as interim UN chief – Ya Libnan",
+     "link": "https://yalibnan.com/2026/12/22/un-security-council-picks-top-official-catherine-pollard-as-interim-un-chief/",
+     "zaman": "2026-12-22T01:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal – Ghanamma . com",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "BBC",
+    "BBC Business",
+    "BBC World",
+    "ghanamma.com",
+    "wmeq.iheart.com"
+   ],
+   "ilk": "2026-12-21T22:01+00:00",
+   "son": "2026-12-21T23:30+00:00",
    "hikaye": [
     "abd-cin-teknoloji",
     "yz-ekonomisi"
    ],
-   "puan": 13.5,
+   "puan": 11.5,
    "linkler": [
     {
-     "kaynak": "Guardian World",
-     "baslik": "House unanimously passes bill to tighten export controls on advanced AI chips amid Nvidia scandal – live",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-     "zaman": "2026-12-21T21:44+00:00"
+     "kaynak": "BBC Business",
+     "baslik": "US Congress passes AI chip export control legislation in wake of Nvidia scandal",
+     "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-21T22:01+00:00"
     },
     {
-     "kaynak": "AP News",
-     "baslik": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3pydVU1bkN3RUhxZDBBUGRWcHAxc1I2endldUlhZDBxczhwdXRGbkdpMmQwdDhFVDZPa2Q3OWpST2xfcEI0T2llWjk1aDR5aHkwZTdaMUFPY0JiYUYtQWNrRnRyaF91VDRhVEhueXd2OHJqcUxYS0h5MDZidHhQemJtMmpGSFluVzlvN1VMX28xVGd1M2cwM2Nn?oc=5",
-     "zaman": "2026-12-21T21:46+00:00"
+     "kaynak": "BBC World",
+     "baslik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+     "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-21T22:15+00:00"
     },
     {
-     "kaynak": "republicanherald.com",
-     "baslik": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
-     "link": "https://www.republicanherald.com/2026/12/21/congress-export-controls/",
+     "kaynak": "BBC Business",
+     "baslik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+     "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-21T22:15+00:00"
+    },
+    {
+     "kaynak": "BBC",
+     "baslik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa2JOa2JxVnlWRlU2eDF3R1VkOC01LUJ5em1xWF8xeENjOUp1a1NDZnJfeHFDM0lLYnNjNVBPWmsxOGZ3SjhGb3dsOW5GTXpiaEpiSzM0ZkZsNGs?oc=5",
+     "zaman": "2026-12-21T23:15+00:00"
+    },
+    {
+     "kaynak": "wmeq.iheart.com",
+     "baslik": "Congress Passes AI Chip Export Restrictions | NewsTalk WMEQ",
+     "link": "https://wmeq.iheart.com/content/2026-12-21-congress-passes-ai-chip-export-restrictions/",
      "zaman": "2026-12-21T23:30+00:00"
     },
     {
-     "kaynak": "wmur.com",
-     "baslik": "House passes AI export control bill in aftermath of Nvidia hearings",
-     "link": "https://www.wmur.com/article/house-passes-ai-export-control-bill-nvidia/74764046",
+     "kaynak": "ghanamma.com",
+     "baslik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal – Ghanamma . com",
+     "link": "https://www.ghanamma.com/2026/12/21/us-congress-passes-ai-chip-export-restrictions-in-wake-of-nvidia-scandal-3/",
      "zaman": "2026-12-21T23:30+00:00"
-    },
-    {
-     "kaynak": "goskagit.com",
-     "baslik": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
-     "link": "http://www.goskagit.com/news/ap_business/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/article_9293d05c-9508-5ecb-bd88-f8b35d0b5c71.html",
-     "zaman": "2026-12-21T23:30+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "US House passes bill 331-0 to tighten AI export controls in aftermath of Nvidia hearings",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM18tTmFCbHBkTjJKMnZfVnVLaWlkeEppRGU4Zkc2clBNRFVJUjhBbUNuRzFZY1B1VkdRRlFRZHdLUjlLNjcwanFwNWxGb2lULUFYc2M5T204dS1VTC11cXNHWldneE04aWpmUGdIQThEdm5COFNveUFYUWVCYmFqSGtSeVNKcHJwaHJ5YnRFXzlXQ2MzSHNveDg2SG11ekRxMjVGMG1SbUZ1Tnpqc0gyaUZtLTRoWE9uUUppU2QxNXZpdW1RMXVxRmpHaW1SLWM?oc=5",
-     "zaman": "2026-12-22T00:31+00:00"
     }
    ]
   },
   {
    "baslik": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-   "kaynak_sayisi": 6,
+   "kaynak_sayisi": 5,
    "kaynaklar": [
     "AP News",
     "BBC",
     "BBC Business",
-    "Guardian World",
     "The Guardian",
     "The New York Times"
    ],
-   "ilk": "2026-12-21T21:34+00:00",
+   "ilk": "2026-12-21T22:42+00:00",
    "son": "2026-12-22T10:01+00:00",
    "hikaye": [],
-   "puan": 13,
+   "puan": 11,
    "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
-     "link": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
-     "zaman": "2026-12-21T21:34+00:00"
-    },
     {
      "kaynak": "AP News",
      "baslik": "2 SpaceX shares arrive in millions of Trump Accounts for children",
@@ -671,60 +564,6 @@
    ]
   },
   {
-   "baslik": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
-   "kaynak_sayisi": 6,
-   "kaynaklar": [
-    "AP News",
-    "Anadolu (EN)",
-    "Bloomberg.com",
-    "abc7.com",
-    "abc7news.com",
-    "whdh.com"
-   ],
-   "ilk": "2026-12-21T21:46+00:00",
-   "son": "2026-12-22T01:01+00:00",
-   "hikaye": [],
-   "puan": 12,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "SpaceX Catches Starship Booster",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMmczUkFoSDJKVDZTNWhFOWNfRXZEOVJlcm5rUnRoQUduOGFDQ09CWmxUckUxNFllbmZkTmxTemVnb1daOVlsby1xTVJlakpRNWk0NnJ1VGdaMC1mUUk3WWtTNjlCTDZQNnRrWElxZUhZbjFzRXpQbmZEejZkcVNYdjVrOXVYQQ?oc=5",
-     "zaman": "2026-12-21T21:46+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "SpaceX catches Starship booster in 16th test launch",
-     "link": "https://www.aa.com.tr/en/world/spacex-catches-starship-booster-in-16th-test-launch/4166618",
-     "zaman": "2026-12-21T22:15+00:00"
-    },
-    {
-     "kaynak": "abc7.com",
-     "baslik": "SpaceX launch today : Starship blasts off on 16th test flight , booster returns to pad this time | LIVE",
-     "link": "https://abc7.com/post/spacex-launch-today-starship-blasts-off-16th-test-flight-aiming-double-catch-back-pad-live/20185719/",
-     "zaman": "2026-12-21T23:30+00:00"
-    },
-    {
-     "kaynak": "abc7news.com",
-     "baslik": "SpaceX launch today : Starship blasts off on 16th test flight , booster returns to pad this time | LIVE",
-     "link": "https://abc7news.com/post/spacex-launch-today-starship-blasts-off-16th-test-flight-aiming-double-catch-back-pad-live/20185719/",
-     "zaman": "2026-12-21T23:30+00:00"
-    },
-    {
-     "kaynak": "whdh.com",
-     "baslik": "SpaceX Starship blasts off on a test flight redo , booster returns to pad this time - Boston News , Weather , Sports",
-     "link": "https://whdh.com/news/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship/",
-     "zaman": "2026-12-21T23:30+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ1pCd2ZSOFc5UUlqM24wb093WkoxT0llUWRrcUtsQzFwNGpaclZ6Yklod2hTZzJVcGhWQXdic05jUnR4akEzMXZxTi1kVHh2VFFyUU5tbGY0ZXJkWENsUWpsM3hzNURpc3JrcjhqZnM1U1lELTJwaTJYZFpJeWJMbjNuTTZuLVZkMm5CY0xkeGx6YUZnU2Vr?oc=5",
-     "zaman": "2026-12-22T01:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "US passes bill to ban prediction market bets on death and war",
    "kaynak_sayisi": 5,
    "kaynaklar": [
@@ -734,17 +573,11 @@
     "jpost.com",
     "marinecorpstimes.com"
    ],
-   "ilk": "2026-12-21T21:31+00:00",
+   "ilk": "2026-12-21T23:30+00:00",
    "son": "2026-12-22T08:01+00:00",
    "hikaye": [],
    "puan": 11,
    "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
-     "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-     "zaman": "2026-12-21T21:31+00:00"
-    },
     {
      "kaynak": "jpost.com",
      "baslik": "US House adopts bill to ban prediction market betting on war , terrorism",
@@ -826,6 +659,53 @@
    ]
   },
   {
+   "baslik": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "AP News",
+    "Anadolu (EN)",
+    "abc7.com",
+    "abc7news.com",
+    "whdh.com"
+   ],
+   "ilk": "2026-12-21T22:15+00:00",
+   "son": "2026-12-22T01:01+00:00",
+   "hikaye": [],
+   "puan": 10,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "SpaceX catches Starship booster in 16th test launch",
+     "link": "https://www.aa.com.tr/en/world/spacex-catches-starship-booster-in-16th-test-launch/4166618",
+     "zaman": "2026-12-21T22:15+00:00"
+    },
+    {
+     "kaynak": "abc7.com",
+     "baslik": "SpaceX launch today : Starship blasts off on 16th test flight , booster returns to pad this time | LIVE",
+     "link": "https://abc7.com/post/spacex-launch-today-starship-blasts-off-16th-test-flight-aiming-double-catch-back-pad-live/20185719/",
+     "zaman": "2026-12-21T23:30+00:00"
+    },
+    {
+     "kaynak": "abc7news.com",
+     "baslik": "SpaceX launch today : Starship blasts off on 16th test flight , booster returns to pad this time | LIVE",
+     "link": "https://abc7news.com/post/spacex-launch-today-starship-blasts-off-16th-test-flight-aiming-double-catch-back-pad-live/20185719/",
+     "zaman": "2026-12-21T23:30+00:00"
+    },
+    {
+     "kaynak": "whdh.com",
+     "baslik": "SpaceX Starship blasts off on a test flight redo , booster returns to pad this time - Boston News , Weather , Sports",
+     "link": "https://whdh.com/news/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship/",
+     "zaman": "2026-12-21T23:30+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ1pCd2ZSOFc5UUlqM24wb093WkoxT0llUWRrcUtsQzFwNGpaclZ6Yklod2hTZzJVcGhWQXdic05jUnR4akEzMXZxTi1kVHh2VFFyUU5tbGY0ZXJkWENsUWpsM3hzNURpc3JrcjhqZnM1U1lELTJwaTJYZFpJeWJMbjNuTTZuLVZkMm5CY0xkeGx6YUZnU2Vr?oc=5",
+     "zaman": "2026-12-22T01:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "France's Barrot steps into Gaza to deliver aid in first for a foreign minister since war",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -874,6 +754,49 @@
    ]
   },
   {
+   "baslik": "US House passes bill 331-0 to tighten AI export controls in aftermath of Nvidia hearings",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "The Times of Israel",
+    "goskagit.com",
+    "republicanherald.com",
+    "wmur.com"
+   ],
+   "ilk": "2026-12-21T23:30+00:00",
+   "son": "2026-12-22T00:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 9.5,
+   "linkler": [
+    {
+     "kaynak": "republicanherald.com",
+     "baslik": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+     "link": "https://www.republicanherald.com/2026/12/21/congress-export-controls/",
+     "zaman": "2026-12-21T23:30+00:00"
+    },
+    {
+     "kaynak": "wmur.com",
+     "baslik": "House passes AI export control bill in aftermath of Nvidia hearings",
+     "link": "https://www.wmur.com/article/house-passes-ai-export-control-bill-nvidia/74764046",
+     "zaman": "2026-12-21T23:30+00:00"
+    },
+    {
+     "kaynak": "goskagit.com",
+     "baslik": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+     "link": "http://www.goskagit.com/news/ap_business/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/article_9293d05c-9508-5ecb-bd88-f8b35d0b5c71.html",
+     "zaman": "2026-12-21T23:30+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "US House passes bill 331-0 to tighten AI export controls in aftermath of Nvidia hearings",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM18tTmFCbHBkTjJKMnZfVnVLaWlkeEppRGU4Zkc2clBNRFVJUjhBbUNuRzFZY1B1VkdRRlFRZHdLUjlLNjcwanFwNWxGb2lULUFYc2M5T204dS1VTC11cXNHWldneE04aWpmUGdIQThEdm5COFNveUFYUWVCYmFqSGtSeVNKcHJwaHJ5YnRFXzlXQ2MzSHNveDg2SG11ekRxMjVGMG1SbUZ1Tnpqc0gyaUZtLTRoWE9uUUppU2QxNXZpdW1RMXVxRmpHaW1SLWM?oc=5",
+     "zaman": "2026-12-22T00:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Congress moves to close loopholes allowing advanced US chips to reach China",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -916,6 +839,46 @@
    ]
   },
   {
+   "baslik": "Capital One makes a $993 million bet it can change how Americans buy cars",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "AP News",
+    "CNBC",
+    "CNBC Top",
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-22T03:45+00:00",
+   "son": "2026-12-22T10:31+00:00",
+   "hikaye": [],
+   "puan": 9,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Capital One to buy Cars.com for about $993 million",
+     "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+     "zaman": "2026-12-22T03:45+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Capital One to acquire Cars.com as Americans borrow more and for longer to buy vehicles",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd1JVZlhzQ0JaVlZXelhWNUhDdXlsbjRVN0NMa1lMX2l6UzR3RWkxUEFCUnlTMFNHajU5RzFfV1RHVTEza2JxbEJFT1oxM3JLbldaWlNSVzJmTzhrVTdVZ1RnRzJaTXRfNm1FVk1ITUxTWVpyTFljTWU1QTZnX25YNWZxbnJjR0R3TXdmUzlUdHJQUQ?oc=5",
+     "zaman": "2026-12-22T09:46+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "Capital One to buy Cars.com for about $993 million",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xbjNoQXhSNF9TT3d6bUFxQlNuZ1hEN1ZFOUM0REE5M2tIQUt6Q1R3Z2FUVENQdDV0SFd1Q1NabTJrdnVnR0dJOEY1RUl5R2ZwNEN0SGxzaWNIc2hFRW5lSjJTZS01cXRaUC1uVE1GWHkySEd4eVZpMlpHUm1uQdIBgwFBVV95cUxOdjRvZzh1dlNBaFAxVkszSlBPdGVTSlVxYk9SRC02UTc1R3BUOFp2NS1rZktQcGYzTVFoVmtZWHU3XzQ3cnRzZFVyTWFxTjFjM0I2c3haZGRXcE85VWR1d3k2VGw1T1BWcl8wSTVMcGNrTHRlQnFqV3hmU0lQSUl1ZElMUQ?oc=5",
+     "zaman": "2026-12-22T10:01+00:00"
+    },
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Capital One makes a $993 million bet it can change how Americans buy cars",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVk5KWVFSd0lkZ0tmeW1scHpNUmhmbi1tXzdXZHFLNkllaE1XVmFKLXl3aFBQUVVuUEJUa09MUUo1NjhYR3hVaTlsRnlDNExjUVo1SDh6MUdDVGJTbFRoMGNZVXB2aWpGRmhaR0pXcmFkZXhZamJPeUpqem1XZktrWGxhQWI4ZGFHaV9wZS1GVGhRVmhGTktTQ0tKQTRteDIxWnR6QlRtWWo3STRDMWY1RFB5QUp0djg5aVBLNXhvRXRVdW92WjByYTc4YmtJNnpWWkE?oc=5",
+     "zaman": "2026-12-22T10:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -952,46 +915,6 @@
      "baslik": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
      "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
      "zaman": "2026-12-22T10:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "AP News",
-    "Anadolu (EN)",
-    "BBC World",
-    "Reuters"
-   ],
-   "ilk": "2026-12-21T21:46+00:00",
-   "son": "2026-12-22T09:46+00:00",
-   "hikaye": [],
-   "puan": 9,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Nigeria closes border crossings with Niger after an influx of Arab nomads",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcVpmeWN0Y3k5NHlraDlEc01NamZsTklaWW5MQzd2Mk5HTS1rX2tMTklPb1VReEljU1BIYXNnNldpNkF3Z3pIaVh0ZWtzQjJuQmNVQ21lVVdGMW1MZkRpcllodWY4VWdqWW9MOHpCZlZZV2lqR3UyTDlKclY5b3hvLVJkUlQtMjlWQ3NOUDJhZ0d4UUE5RkpPRmIxYTY4SjQtdjRGYnJZV3dSeVZkTkpJ?oc=5",
-     "zaman": "2026-12-21T21:46+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Nigeria closes Niger border crossings amid migrant influx, security fears",
-     "link": "https://www.aa.com.tr/en/africa/nigeria-closes-niger-border-crossings-amid-migrant-influx-security-fears/4166696",
-     "zaman": "2026-12-22T05:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Nigeria shuts some Niger border crossings over refugee influx",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSXZ2Qjk5eWxaSlFUN2VnakZERGpNelM1aVYyRGdFaVU4ekQ0MzBBRW5yRFBwOHEtbE9ObjJ0VW5DYlBNVzV2SnFYTWhlaE1XVjBBZ0dQaVBWckEyTW9lM0xPNEUzYUVPeVFmZExhZEIwcDhIc19HUlU0MkdSa3NvSG9HWHU5QTBTZFJkbGpsSlVSUzVTNWo1dUhFLXNUV3VTbVhsNzhMTnNETmNjdDBR?oc=5",
-     "zaman": "2026-12-22T08:16+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-     "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-22T09:46+00:00"
     }
    ]
   },
@@ -1038,6 +961,81 @@
      "baslik": "Konya'da güçlendirilen binada çökme: Bir kişi hayatını kaybetti",
      "link": "https://www.bbc.com/turkce/articles/cqd00518dprjo?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-22T09:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Security Council taps senior UN official Catherine Pollard as caretaker secretary-general",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Anadolu (EN)",
+    "Reuters",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-21T22:15+00:00",
+   "son": "2026-12-22T04:31+00:00",
+   "hikaye": [],
+   "puan": 9,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "UN Security Council recommends insider for caretaker leader after deadlock",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaTBELUZON29EajlKdjlrMkxwY3AtVkstOGZ0dWRuMWZfaFkwQWkyejMySndVVGxLSDJZc3FNYXpIb093M3JBUGYwU1BzTVJzdk90ZjFYMHhIUlRYQ09qZDFhbExiYVRZNFExcWFwR1U5R3hZWEU2LVdhLUpzNFhFZThlSUZ6U0dLdTFmVG5Jd1AtZGdZUmJ1M3ZEbjA0Uzc2RUpGMWxvbDRFMF9PR1Y0WHVTTVVydU15Y0E?oc=5",
+     "zaman": "2026-12-21T22:15+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "UN Security Council recommends Catherine Pollard as caretaker secretary-general",
+     "link": "https://www.aa.com.tr/en/world/un-security-council-recommends-catherine-pollard-as-caretaker-secretary-general/4166670",
+     "zaman": "2026-12-22T01:16+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "UN Security Council recommends Catherine Pollard as interim chief",
+     "link": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
+     "zaman": "2026-12-22T03:31+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Security Council taps senior UN official Catherine Pollard as caretaker secretary-general",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSWlfYm51MXo3UG1ESVBNSG9ldkhpOE8wbWxRQkgtN0Jnc2YxSUF5aFhoNXk3UzhlRFQxZ3Y3MmlLM1J3eUJzNW1IWS1hbHZLUmdYMWE3QkM4SXVnVlNPQzJVZTUwOUY4a09DSW5tSlBQT082akI3WG55cEFWOTBfdzJ6UEt4cU5FNl9NMjhwMF9rMGUzbldJT1RPSFJROE1uQmNwTE9LcF9wcERoVElfQndKWjg0c25iMDlYMXV2dVEwQzJtV1FEcnlaZ1VrSjF5MDhB?oc=5",
+     "zaman": "2026-12-22T04:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-22T08:16+00:00",
+   "son": "2026-12-22T10:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+     "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+     "zaman": "2026-12-22T08:16+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+     "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+     "zaman": "2026-12-22T08:45+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYnlLWDROWmNlTEVmQWxiUVVUZl9sT1E1TlFEc002VzRrOGl5NmlvUlYtTXZmYVV0THBYenJIb3p1VjBKdmVFTE1fZEhQZ081b3N0b2ZWb3NlcUN6TlNjSk5oMWdGZzNpQWt5U3Nsekg5b2xSX25BVEZBS2owbTdTVks0by1tMnFkWkhBd1A3cVNEVlM0clHSAZsBQVVfeXFMTXBnVTM5WW1Sbk8wS2JEb083bGsyRXBzWE4yM2VRMkhTZWZ6ODdpbkg2NUxhU3BDVVY0MWpYd3RmeGJoVGxBNHNpR2FIX01wNFZ6N1Y3Q2I5ZFBDY2VZWWlweFhLRUdKVTBJUTdROHd0Z0FjVlIxWXpRY20xblo4VFNoWHpuNGtEVlB5Sy0zdHJXUnotVTZyRUx5Skk?oc=5",
+     "zaman": "2026-12-22T10:31+00:00"
     }
    ]
   },
@@ -1664,35 +1662,35 @@
    ]
   },
   {
-   "baslik": "Capital One to buy Cars.com for about $993 million",
+   "baslik": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
    "kaynak_sayisi": 3,
    "kaynaklar": [
-    "AP News",
-    "CNBC",
-    "CNBC Top"
+    "Anadolu (EN)",
+    "BBC World",
+    "Reuters"
    ],
-   "ilk": "2026-12-22T03:45+00:00",
-   "son": "2026-12-22T10:01+00:00",
+   "ilk": "2026-12-22T05:01+00:00",
+   "son": "2026-12-22T09:46+00:00",
    "hikaye": [],
    "puan": 7,
    "linkler": [
     {
-     "kaynak": "CNBC Top",
-     "baslik": "Capital One to buy Cars.com for about $993 million",
-     "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-     "zaman": "2026-12-22T03:45+00:00"
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Nigeria closes Niger border crossings amid migrant influx, security fears",
+     "link": "https://www.aa.com.tr/en/africa/nigeria-closes-niger-border-crossings-amid-migrant-influx-security-fears/4166696",
+     "zaman": "2026-12-22T05:01+00:00"
     },
     {
-     "kaynak": "AP News",
-     "baslik": "Capital One to acquire Cars.com as Americans borrow more and for longer to buy vehicles",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd1JVZlhzQ0JaVlZXelhWNUhDdXlsbjRVN0NMa1lMX2l6UzR3RWkxUEFCUnlTMFNHajU5RzFfV1RHVTEza2JxbEJFT1oxM3JLbldaWlNSVzJmTzhrVTdVZ1RnRzJaTXRfNm1FVk1ITUxTWVpyTFljTWU1QTZnX25YNWZxbnJjR0R3TXdmUzlUdHJQUQ?oc=5",
+     "kaynak": "Reuters",
+     "baslik": "Nigeria shuts some Niger border crossings over refugee influx",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSXZ2Qjk5eWxaSlFUN2VnakZERGpNelM1aVYyRGdFaVU4ekQ0MzBBRW5yRFBwOHEtbE9ObjJ0VW5DYlBNVzV2SnFYTWhlaE1XVjBBZ0dQaVBWckEyTW9lM0xPNEUzYUVPeVFmZExhZEIwcDhIc19HUlU0MkdSa3NvSG9HWHU5QTBTZFJkbGpsSlVSUzVTNWo1dUhFLXNUV3VTbVhsNzhMTnNETmNjdDBR?oc=5",
+     "zaman": "2026-12-22T08:16+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+     "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-22T09:46+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "Capital One to buy Cars.com for about $993 million",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xbjNoQXhSNF9TT3d6bUFxQlNuZ1hEN1ZFOUM0REE5M2tIQUt6Q1R3Z2FUVENQdDV0SFd1Q1NabTJrdnVnR0dJOEY1RUl5R2ZwNEN0SGxzaWNIc2hFRW5lSjJTZS01cXRaUC1uVE1GWHkySEd4eVZpMlpHUm1uQdIBgwFBVV95cUxOdjRvZzh1dlNBaFAxVkszSlBPdGVTSlVxYk9SRC02UTc1R3BUOFp2NS1rZktQcGYzTVFoVmtZWHU3XzQ3cnRzZFVyTWFxTjFjM0I2c3haZGRXcE85VWR1d3k2VGw1T1BWcl8wSTVMcGNrTHRlQnFqV3hmU0lQSUl1ZElMUQ?oc=5",
-     "zaman": "2026-12-22T10:01+00:00"
     }
    ]
   },
@@ -1759,6 +1757,34 @@
      "baslik": "US okays possible sale to Saudi Arabia of missile warning, satellite comms system for $12 billion",
      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbEhaM0tYSlFHekx5THNJWFMtZmxSX29yMWVqd2pJVy1EYS1vczJUamVrdnNEcFYyZXhhWklXZWNPM2RwSG5pX3I1ZVF2S19RRms0cmhzQVBsZEJsVnEzbmQ4NWdfVVI4NjFxbTY0NzNEdnFIVzd4bU51NjBydFRyR2xieUVELXlQMTRrMEZhUmRHYnI1SldhZTF6ZFdMTExjWFRmRzZldHBpRnRQWHdrcGpGY3ByVnUxS18xNlp0NjB5b3V3U0RWbXJhTVN1cVRKT0pNZ2xtbGY?oc=5",
      "zaman": "2026-12-22T07:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Middle East Eye"
+   ],
+   "ilk": "2026-12-21T22:01+00:00",
+   "son": "2026-12-22T10:31+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Iran will refer UAE to UN Security Council over role in US war",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTUFMSWM5aTNSMGFjbDlZMVB2Y1hCNXg1eXBycWltdWZrTFpKS0kzZngyRl9pbWczVWN4VnI1eUJQLXNZTkMzM3RfVTFCc2VvYVNpdkNUZy1XOV9GeW9YLTNKME03YnlSZUExQ2REdUQtZXRXT1BfaTU0ZXdERHh0dTB6bWplNmRkd1RRaFNzV2hybmU2emlTZkRsaWxaOHRoUzR1VmxpazdYRkZ6?oc=5",
+     "zaman": "2026-12-21T22:01+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
+     "link": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+     "zaman": "2026-12-22T10:31+00:00"
     }
    ]
   },
@@ -2079,34 +2105,6 @@
      "kaynak": "Euronews",
      "baslik": "Iraq car attack kills Kata'ib Hezbollah commander: report",
      "link": "https://www.euronews.com/2026/12/21/iraq-car-attack-kills-kataib-hezbollah-commander-report",
-     "zaman": "2026-12-22T08:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-22T08:16+00:00",
-   "son": "2026-12-22T08:45+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-     "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-     "zaman": "2026-12-22T08:16+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-     "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
      "zaman": "2026-12-22T08:45+00:00"
     }
    ]
@@ -2849,34 +2847,6 @@
    ]
   },
   {
-   "baslik": "Drone strike in Iraq kills Kataeb Hezbollah commander , 3 Iranians",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "DW",
-    "freemalaysiatoday.com"
-   ],
-   "ilk": "2026-12-21T21:39+00:00",
-   "son": "2026-12-22T01:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "DW",
-     "baslik": "Iraq: Kataib Hezbollah commander killed in drone strike — reports",
-     "link": "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-21T21:39+00:00"
-    },
-    {
-     "kaynak": "freemalaysiatoday.com",
-     "baslik": "Drone strike in Iraq kills Kataeb Hezbollah commander , 3 Iranians",
-     "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/22/drone-strike-in-iraq-kills-kataeb-hezbollah-commander-3-iranians",
-     "zaman": "2026-12-22T01:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Macron calls for new force , Israeli withdrawal from Lebanon during UN peacekeeper visit – Ya Libnan",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3109,19 +3079,13 @@
     "Reuters",
     "wiky.com"
    ],
-   "ilk": "2026-12-21T21:46+00:00",
+   "ilk": "2026-12-21T22:15+00:00",
    "son": "2026-12-21T23:31+00:00",
    "hikaye": [
     "abd-cin-teknoloji"
    ],
    "puan": 5.5,
    "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "US House of Representatives approves chips export-control legislation",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT0NzREpFaEZwZHB1c0RDZ0s2aDRyS1RGVUpld3Z4UmRYZDVSM2RyT0o5WWlmV050NHF6SE9LRTBHM1RtRXVUWXRnUGtwbmFBdHRhT0tWekROMDJoOEtHSXVfYkxlSVJ2X2VtOFhpWms5YW10ZUFVSDZJcDBZOHJwLThHNGZhZDFKTGtMLXpFckpIRnRodkROcnJIZDlweXAzNnR6ZnJPajlIUUxR?oc=5",
-     "zaman": "2026-12-21T21:46+00:00"
-    },
     {
      "kaynak": "Reuters",
      "baslik": "US House approves chips export-control legislation, sends to Trump",
@@ -3223,6 +3187,58 @@
      "baslik": "Anthropic Addition to the NASDAQ - 100 Marred by a Stunning Fall From Grace . What Gives ?",
      "link": "https://www.fool.com/investing/2026/12/21/anthropic-s-addition-to-the-nasdaq-100-marred-by-a-stunning-fall-from-grace-what-gives/?source=iedfolrf0000001",
      "zaman": "2026-12-21T23:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Report: Eisenkot to ask Trump to extend US military aid for up to a decade",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-22T02:31+00:00",
+   "son": "2026-12-22T10:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Israeli prime minister to urge Trump to extend US military aid through 2028: Report",
+     "link": "https://www.aa.com.tr/en/americas/israeli-prime-minister-to-urge-trump-to-extend-us-military-aid-through-2028-report/4166684",
+     "zaman": "2026-12-22T02:31+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Report: Eisenkot to ask Trump to extend US military aid for up to a decade",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQklEUERkYWg0TklYQnBXdjEzVlpReDZKazhQZ3drcTlieGdTX2dCbHltRUVidm8wc0Y1Vjh5TVRmME5hMVFlX1lwM2laWTVDb2xfQmJka1F5VENRMHBBVTJjVXg2VWItZlNwektFVXp6eHBfZmJyc25MQ0Y3dGV4N0hfNzk1S0NqR0NXd2FFTGFFRy1WaEZlakVkT0JQWjE5YlkzUmVZMkhkdUFIcVBnem91bXVjYVdzMlFJ?oc=5",
+     "zaman": "2026-12-22T10:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Reuters"
+   ],
+   "ilk": "2026-12-22T09:16+00:00",
+   "son": "2026-12-22T10:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Argentine court to deliver verdict in Maradona homicide trial",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdXByLWtRc251cWFkSnQydHVTOU1nYU1zb096Nml3M2tXMXdpbERKM3d2dkFyZF9nTDl3S2xFczJIZEo4aWNsaVRrUmMyYUFxYzhiLTEyN3U4Y0VzR09tcDNmNlBKTmFRQjRtVml0UTBwdW1JejFmSEhMUVduNXl1NUxybERoVDBWZld1bjI5WTJkQlVES2FpeFVUTXhsalBhRFNmNjdhdnA?oc=5",
+     "zaman": "2026-12-22T09:16+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
+     "link": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
+     "zaman": "2026-12-22T10:31+00:00"
     }
    ]
   },
@@ -3967,32 +3983,6 @@
    ]
   },
   {
-   "baslik": "UN Security Council backs caretaker secretary general after deadlock to pick new leader",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC",
-    "Reuters"
-   ],
-   "ilk": "2026-12-21T22:15+00:00",
-   "son": "2026-12-22T06:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "UN Security Council recommends insider for caretaker leader after deadlock",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaTBELUZON29EajlKdjlrMkxwY3AtVkstOGZ0dWRuMWZfaFkwQWkyejMySndVVGxLSDJZc3FNYXpIb093M3JBUGYwU1BzTVJzdk90ZjFYMHhIUlRYQ09qZDFhbExiYVRZNFExcWFwR1U5R3hZWEU2LVdhLUpzNFhFZThlSUZ6U0dLdTFmVG5Jd1AtZGdZUmJ1M3ZEbjA0Uzc2RUpGMWxvbDRFMF9PR1Y0WHVTTVVydU15Y0E?oc=5",
-     "zaman": "2026-12-21T22:15+00:00"
-    },
-    {
-     "kaynak": "BBC",
-     "baslik": "UN Security Council backs caretaker secretary general after deadlock to pick new leader",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82X1c1cml6NWtWZTRHcVNseEIxLXVSS2pJaUxLNWxyUlFGRjBZNUZtZWFNaWtXOXlGZVJfWFE1ZF9PR1J2M0haSlNlNlBGZElBWWZtal95Y3ZxNk0?oc=5",
-     "zaman": "2026-12-22T06:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "SpaceX Starship catches booster mid-air in Texas test, aims for double recovery",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4213,28 +4203,403 @@
    ]
   },
   {
-   "baslik": "French foreign minister briefly enters Gaza to help deliver aid",
-   "kaynak_sayisi": 2,
+   "baslik": "Asian shares weaken as US chip curb sours AI mood",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Euronews",
-    "France 24"
+    "Reuters"
    ],
-   "ilk": "2026-12-22T02:15+00:00",
-   "son": "2026-12-22T04:16+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-22T01:45+00:00",
+   "son": "2026-12-22T10:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "France 24",
-     "baslik": "French foreign minister Barrot briefly enters Gaza",
-     "link": "https://www.france24.com/en/french-foreign-minister-barrot-briefly-enters-gaza",
-     "zaman": "2026-12-22T02:15+00:00"
+     "kaynak": "Reuters",
+     "baslik": "Asian shares drift as US chip curb sours AI mood",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
+     "zaman": "2026-12-22T01:45+00:00"
     },
     {
-     "kaynak": "Euronews",
-     "baslik": "French foreign minister briefly enters Gaza to help deliver aid",
-     "link": "https://www.euronews.com/2026/12/21/french-foreign-minister-briefly-enters-gaza-to-help-deliver-aid",
-     "zaman": "2026-12-22T04:16+00:00"
+     "kaynak": "Reuters",
+     "baslik": "Asian shares weaken as US chip curb sours AI mood",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
+     "zaman": "2026-12-22T10:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Global shares are mixed after US approves chip exports controls on China",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "AP News"
+   ],
+   "ilk": "2026-12-22T04:31+00:00",
+   "son": "2026-12-22T10:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Asian shares mostly fall after US approves chip exports controls on China",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZVlBd2dPOFhqWXZGVWtla3JZOHlhbDdxVlphdzYzWEZWZVc2YjFYOWxuVUhXbXRGSnliajNYR0R3R2kyLW81Y0RhWEdpbjBWalY3M1IzZ25UeHBrTF8wTDllRUxDYWdpaVJDNHpyVkVWamZiWk9GLWg1eS1QbndFczNjUUQ0UnNVSUZvT0JIZ25hTHhDbVp2cFF1MA?oc=5",
+     "zaman": "2026-12-22T04:31+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Global shares are mixed after US approves chip exports controls on China",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZVlBd2dPOFhqWXZGVWtla3JZOHlhbDdxVlphdzYzWEZWZVc2YjFYOWxuVUhXbXRGSnliajNYR0R3R2kyLW81Y0RhWEdpbjBWalY3M1IzZ25UeHBrTF8wTDllRUxDYWdpaVJDNHpyVkVWamZiWk9GLWg1eS1QbndFczNjUUQ0UnNVSUZvT0JIZ25hTHhDbVp2cFF1MA?oc=5",
+     "zaman": "2026-12-22T10:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "General Datacomm Industries Inc (GNRD.PK) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-22T09:46+00:00",
+   "son": "2026-12-22T10:31+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Cambria Gold Mines Inc (CAMB.V) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pd1lLYklzcm1pRGtWV3lmUlZtQ2xEaGxGTFU0bnJ5bjhHY3ZqRDA3VjNLbmliSUQ2ZmJOM2otTG5ic01wYmllVjd5SjFybmxOSlhlWHphVHVFOHllbGRDbWJpNmwzRG1nYllnRjJB?oc=5",
+     "zaman": "2026-12-22T09:46+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "General Datacomm Industries Inc (GNRD.PK) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90M3dYNXd0eDY1VThvbmhWb2pJVUVVSHdRYW81U2NxRXg2THY1Um5STGJrRHJ4YnQwdG5iaXdMUWFzR205RGN2VS1scWhvamZxWUx6NVJTZTNmNG10OFhidC1LUnJEa0oxOXZkRzJaOA?oc=5",
+     "zaman": "2026-12-22T10:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "INTERVIEW – Houthi siege of Yemen’s Taiz threatens lives of 1.5 million civilians, rights advocate warns",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-22T10:31+00:00",
+   "son": "2026-12-22T10:31+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "INTERVIEW – Houthi siege of Yemen’s Taiz threatens lives of 1.5 million civilians, rights advocate warns",
+     "link": "https://www.aa.com.tr/en/middle-east/interview-houthi-siege-of-yemen-s-taiz-threatens-lives-of-15-million-civilians-rights-advocate-warns/4167128",
+     "zaman": "2026-12-22T10:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Türkiye condemns Houthi attacks targeting children, civilians in Saudi Arabia, Yemen",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-22T10:31+00:00",
+   "son": "2026-12-22T10:31+00:00",
+   "hikaye": [
+    "abd-iran-savasi",
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Türkiye condemns Houthi attacks targeting children, civilians in Saudi Arabia, Yemen",
+     "link": "https://www.aa.com.tr/en/turkiye/turkiye-condemns-houthi-attacks-targeting-children-civilians-in-saudi-arabia-yemen/4167125",
+     "zaman": "2026-12-22T10:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Belgian education technology provider hit by cyberattack",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-22T10:31+00:00",
+   "son": "2026-12-22T10:31+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Belgian education technology provider hit by cyberattack",
+     "link": "https://www.aa.com.tr/en/europe/belgian-education-technology-provider-hit-by-cyberattack/4167117",
+     "zaman": "2026-12-22T10:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "At least three Iranians killed in Iraq drone strike Baghdad calls 'flagrant violation'",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Middle East Eye"
+   ],
+   "ilk": "2026-12-22T10:31+00:00",
+   "son": "2026-12-22T10:31+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "At least three Iranians killed in Iraq drone strike Baghdad calls 'flagrant violation'",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYUdPdGZFSmhQcWgteXlnVWVneFFwVngzSDBjT2VTbzFEMTBMRl9ETThGenAyc1dNeUNlckloMnFrT241Yk5mM215YmRmbWRDSUtuYWkwNDFBUWJTM253WnIwTmtkSnlWR2pQU1VDU29UZnRJclFBVHRoUC1NZkJVa081TUs5Q2NmLUE4MWkzb1J3T0QxOEc1QVJicWF2NFNrbGJiT1d1WVJQZGhWYjNYN3o4Q1hYcGJIRzM4ZE5Obw?oc=5",
+     "zaman": "2026-12-22T10:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Zelensky nominates Norway envoy as next US ambassador",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Kyiv Independent"
+   ],
+   "ilk": "2026-12-22T10:31+00:00",
+   "son": "2026-12-22T10:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "Zelensky nominates Norway envoy as next US ambassador",
+     "link": "https://kyivindependent.com/zelensky-announces-new-us-envoy-after-months-of-uncertainty/",
+     "zaman": "2026-12-22T10:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Gold extends losses on rate-hike bets; key US inflation in focus",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-22T10:31+00:00",
+   "son": "2026-12-22T10:31+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Gold extends losses on rate-hike bets; key US inflation in focus",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+     "zaman": "2026-12-22T10:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Euro finds small relief ahead of this week's US inflation print",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-22T10:31+00:00",
+   "son": "2026-12-22T10:31+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Euro finds small relief ahead of this week's US inflation print",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
+     "zaman": "2026-12-22T10:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Iran condemns 'US attack' in Iraq that killed three Iranians",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-22T10:31+00:00",
+   "son": "2026-12-22T10:31+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Iran condemns 'US attack' in Iraq that killed three Iranians",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
+     "zaman": "2026-12-22T10:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Netanyahu move to strike Iran in last days in office failed, Army Radio reports",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-22T10:31+00:00",
+   "son": "2026-12-22T10:31+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Netanyahu move to strike Iran in last days in office failed, Army Radio reports",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSDl5NHFLLVVXOWhSclRDTWVPM1ZJdVJKSjQ3dlE3eG9HUy1HOWs4V1dMa2FQbXFIOGprb0pGeEFlVXhfSW9fT0JDQUJoVXJSdFpoRzFxaW9WZXZKdlRldmdlYjk5M3d2N3hjNV9JYVR4MGlhNjVjVm5JT0pSR1NJUG5pU3p0S01zeWNhNjBvMEdZM2R1S2ZoQnBmaDVPRGYyVmdHSFBhRFo2eHZMYTFRc3VUd1huTG9EcnFLSXJrV2dZWXRRZUJTejE2Qm0?oc=5",
+     "zaman": "2026-12-22T10:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "S&P 500, Nasdaq futures slip as chip export-control bill rekindles AI jitters",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-22T10:31+00:00",
+   "son": "2026-12-22T10:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "S&P 500, Nasdaq futures slip as chip export-control bill rekindles AI jitters",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+     "zaman": "2026-12-22T10:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Fencing World Cup in Paris canceled over Russian athletes’ participation",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "AP News"
+   ],
+   "ilk": "2026-12-22T10:31+00:00",
+   "son": "2026-12-22T10:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Fencing World Cup in Paris canceled over Russian athletes’ participation",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR2pWU1h3NjVRY1M5NDN4NkJkMUs3SnNxRlNhTldRVElKbGlnbXBRbVg1NE03OXJCTS1yRDhaYjdOT3FBMFo2NkVKMEtyOTY1a0FRd1JTNHl0RkRuUHgtbUV0MGlCSG5UbHY2OG9DSllrSEVsMDdLUXZfRlIyV3BLVWZLOVZuTXk4b3N2Q3dRZEpPbjVySmFFa0ozVlZQdlJKY2ZmRktB?oc=5",
+     "zaman": "2026-12-22T10:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Rescue underway after six-story building partially collapses in central Turkey",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "AP News"
+   ],
+   "ilk": "2026-12-22T10:31+00:00",
+   "son": "2026-12-22T10:31+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Rescue underway after six-story building partially collapses in central Turkey",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORmljaEhvU0VQb2dhV0stQldWUFFjQmpGdDBRM3Y2YnU3N3RtYVI2VWZCTUNEbElQN2N5SGg3Mk1Vb1BnS1ZGUXRySUFUMTA3V3J1LWhsNW1fMUtGcndqY1l2VlpCb0NTRU4tSUZiLTJKRzhZMHVOMmoyQUNRelRzWUpVV0xXMnJOZTNHZmV6d1pRY29pQVJjQlVLUVV4UW9NRHhqRUtEajB3ODlNOFRfSy1tLVo3elEwS3dEX3RuRHQzSU1VQXlJMlJjaDBIS1UwUWc?oc=5",
+     "zaman": "2026-12-22T10:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Bakan Şimşek: 2027'de enflasyondaki düşüşün hız kazanmasını bekliyoruz!",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Haber 7"
+   ],
+   "ilk": "2026-12-22T10:31+00:00",
+   "son": "2026-12-22T10:31+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Haber 7",
+     "baslik": "Bakan Şimşek: 2027'de enflasyondaki düşüşün hız kazanmasını bekliyoruz!",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV3RFcHVTendoZEFaYms4TjNsWEx1OVNkQ0RQN1BjQVFjQllZaENmLXc3MG82aE5CVXRXTVZvSWlWaVo1TW5ENXlKMVBGNTlydmJJSTRleVZQRUxHV2M3RmRPLVpuT29EQXVUX3ZFNGRJQVpDc0lXd21taVY3UWdhWUh0bGd4SDZNbnRqNVZNdF9kV21BSnVjXzJBYm5iSXlVSTJhSnNpM3JlenBxUi1JddIBuwFBVV95cUxOQ2otNTdmek1pZFNUYjRSbzBBbHVLYlg2RWdfRnBmY2ZaQ2RncC16ZUZTcWJKcVVBWDJpRW1GY09Xc2tWNjFNeFNEMU9SQzJHTnVXRkFKTjZkRW04b0RwYXZFc1o1eEZSbnE2N1NTLWNfc3hRVi1nUTRUTTBvbHdIeFRRdmVQck1MODNPMTVTVEdQWHZVTmF4NGl4TkxKeE1rWUF1TnZTNGZ4RFAtZGpCUnRXeUNyWUIya3lV?oc=5",
+     "zaman": "2026-12-22T10:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Why Did Nvidia Bring Back Jensen Huang? Its Board Just Told Congress",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "24/7 Wall St."
+   ],
+   "ilk": "2026-12-22T10:31+00:00",
+   "son": "2026-12-22T10:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "24/7 Wall St.",
+     "baslik": "Why Did Nvidia Bring Back Jensen Huang? Its Board Just Told Congress",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYTBPV2ZjNzNuVlcwc2RsVWJ0b1VCRERYLU0wY28zUXJSN2FoMEZGRXZ2TFdZM0lrZW9sVXBpdGdOeHJIeWVVbV85a2pkdDBnVUF2eWRDUGx4WGtWNkd0czVkaXRWbURQRWg4MVl4Wk83QzBqRVZ0N1ZYbXBUMGRXX1ptLXVWZ3RlNDBZZER4YV94WlhBSjdsOWFZQ0oxdU1GTzRHbjAwSDNPLWhVQUI1UQ?oc=5",
+     "zaman": "2026-12-22T10:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "While lawmakers focus on Nvidia chip smuggling, loophole lets Chinese firms access AI chips on U.S. soil",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "CBS News"
+   ],
+   "ilk": "2026-12-22T10:31+00:00",
+   "son": "2026-12-22T10:31+00:00",
+   "hikaye": [
+    "petrol-akaryakit",
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "CBS News",
+     "baslik": "While lawmakers focus on Nvidia chip smuggling, loophole lets Chinese firms access AI chips on U.S. soil",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mS19uNC0zTTl4OWp1eDVnMGJ3ZHRwbDdzSXNnOXZfYjNSRVhkQ1lvb1V4UHMwLXVBS1pIei05NUFQeXMwMnNiV3NoYjNzcmpBN191X2pldnVNbUxqQXMxZE5EVjJ4b3JJWHBURTJ0Wkh4ci1aeWdz?oc=5",
+     "zaman": "2026-12-22T10:31+00:00"
     }
    ]
   },
@@ -4409,6 +4774,45 @@
      "baslik": "Türkiye ile İngiltere'den elektrikli araç anlaşması",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVEE0a3dfdExSRUl1dTduVXRlSDlmNjVOaWE1WjdyeGdSazhHcURIdHdSSy1SOVZJOEViLVpTTERJMVIyUFhWcWU1aDM5SGF1Y2VqQ1FMS0VUV1ZfSXdDb3dwalJndml3MEVUNUpubGNCakN2SWZGcWU5WGF1Mzc1QUtpZVRROFZUOWZjMGtnWmFxeTNad2ZOdg?oc=5",
      "zaman": "2026-12-22T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "FT Vest Growth Strength And Target Income ETF (FGSI.O) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-22T05:16+00:00",
+   "son": "2026-12-22T09:46+00:00",
+   "hikaye": [
+    "kripto"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "FT Vest NVDA & Target Income ETF (XVNV.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kU053eVhTMlVkTDFTS1ZBNjh0Y0tEN0RYakZkbW5SbFdjNy0zQXpMYlMxa05JU3ppNjZXVkFJZG1TOHkzbjF0a0gxUi01bUNqTjZ5aUxJRjE?oc=5",
+     "zaman": "2026-12-22T05:16+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "AdvisorShares Pure US Cannabis ETF (MSOS.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuRGVPQUlMeW8tNFc5cnI3dTNMQk9NVmdUU1lSTXNBMmF1TGRfZFdvdUc1MG1BbnRaN2FMQV9JXy04NmF0c1JPdjF2UG9nU29jSElJQ1ZKRmc?oc=5",
+     "zaman": "2026-12-22T05:16+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "FT Vest Bitcoin Strategy & Target Income ETF (DFII.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fQ0pnWVZaSUV3VndoX1N5QjJzMlpabnF1MEFTUC1tNGtCdTdqYTVJMW1ocUY1LXlia1BGMF9vczZRVzVWV2NwelY3TDBlSi1xQlFDaVFiZ04?oc=5",
+     "zaman": "2026-12-22T08:16+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "FT Vest Growth Strength And Target Income ETF (FGSI.O) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1COGlHakdpUFdDVUxmTmxnVG8tVDhBVXRuaU5lMERabXU1NENORVE4SzlLbVRPM2RERmgzNl9BQlhBN1gtWmhqUHJYbjZKQWFZTnJtbnVaSzQ?oc=5",
+     "zaman": "2026-12-22T09:46+00:00"
     }
    ]
   },
@@ -4811,54 +5215,18 @@
    "kaynaklar": [
     "Reuters"
    ],
-   "ilk": "2026-12-22T02:15+00:00",
+   "ilk": "2026-12-22T08:31+00:00",
    "son": "2026-12-22T09:31+00:00",
    "hikaye": [
-    "yz-ekonomisi"
+    "abd-tarifeler"
    ],
    "puan": 4.5,
    "linkler": [
     {
      "kaynak": "Reuters",
-     "baslik": "Leverage Shares 2X Long MP Daily ETF (MPG.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CMGJndnJVUjhFZ216TVlsZWlweFRuM3F5Zm11X2szb0FCdUlYVmxRUlAxbnktVFlxZzhtZmlLSnI4Mm9MUm9uMmdiRU1IRVBsWXlQMk1uaWJ1VklOUFFFVDJTZHJSMDFkN2xz?oc=5",
-     "zaman": "2026-12-22T02:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Leverage Shares 2X Long On Daily ETF (ONG.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1venlKT3F6UE1QR0l0enpENHJKUEJjNnNkWFBFWDZuaURzbVhOcHdxOGhobVd1aXhZZjEyOWlOX0s0c1BXTTB4TzJMOHJSUnRiOHVDMW9EZw?oc=5",
-     "zaman": "2026-12-22T03:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Defiance Daily Target 2X Short QBTS ETF (QBTZ.O) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Ed0dGcHF0VTRtbUhWT1RmNXdIYnhHZ2NzSDE1NjE0R3NSdmJQZEY3Q1RrYmJibXlZcHFjVlpzZjZ5MUZiVTg3YnY0OEpjTFpjY1piX3UwU2M?oc=5",
-     "zaman": "2026-12-22T03:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Defiance Daily Target 2X Long IREN ETF (IRE) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pN0YxRW5qSDJFNmJuMTdEbUlyaXkzX19rVWxaamI2eGs4VWxaUkxzVmdIb3ppWUdKa05qel9QeFFGd3BvU3I4dEZmbmxCMXp4R1NFUw?oc=5",
-     "zaman": "2026-12-22T04:31+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Leverage Shares 2X Long Anthropic Daily ETF (ANUU.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zNGczdUo4QktpZVowSUp2U3MwejlQRkVlOFZaNVcyNjlNbUF6d1hCNlpSMmRlVjhiRldrT3BidHMtdFZ3OElkdWF2Y2lLYmpZak1jdVdyZVQ?oc=5",
-     "zaman": "2026-12-22T06:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Leverage Shares 2X Long DUOL Daily ETF (DUOG.O) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45c09pZkhHaUR6cnJUaDJjdjhKQ2tjbVVSbnV2aTRvM0hjeUNMd3RxbG0wUkwwbXJKMkk0S1lyRy1vRmF4Y3dlczh4RThlNUE5aGNUYkI3Ymo?oc=5",
-     "zaman": "2026-12-22T06:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Defiance Daily Target 2X Short SMCI ETF (SMCZ.O) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2OFVMVTZ1RC1GUjl3WWNfT29mRzFobnJrY2tiY05SSHNacmhIMlItTlBIVXZ2MXJNbXhvRVFQTjB4SzZWYnQ4SkVjMzd3cWlmdE5yZzl0OTU?oc=5",
-     "zaman": "2026-12-22T09:16+00:00"
+     "baslik": "Direxion Daily Uranium Industry Bull 2X ETF (URAA.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKUEpKdEdRenk1THpuZGx6TGEzTzFEUWJCY1BIbmFlNWZZZE0wQlZ1dEtaN2RZZ01QTkFiTll6QTN2RDkzb3NUYk5lOUltMFc5UXdJU0xoN0E?oc=5",
+     "zaman": "2026-12-22T08:31+00:00"
     },
     {
      "kaynak": "Reuters",
@@ -5058,20 +5426,53 @@
     },
     {
      "kaynak": "Reuters",
-     "baslik": "LifeX 2028 Income Bucket ETF (LIFT.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02U18wSVRxWldTTmQxMVdsZWQ1SFh0UmpvTURFNWZiYnhqOTNzRW5VWkVLTWk3ZUFwSEN5Wi1sRGs1aVFZWkVGaGpWZVRmWUtfWjNlTERMSEY?oc=5",
+     "baslik": "Innovator Premium Income 30 Barrier ETF - October (OCTJ.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBoODRla3VaQUJwUXFGZWN0cVljdjBhQW5Gc3FGNURISzItQUxOVmJzczQwbFc1TS1CdDA5VklxYzNVOEVYSU9fYUZfMmUzYlpIeXV3Z3JaMkQ?oc=5",
      "zaman": "2026-12-22T00:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Principal Equity Premium Income ETF (PCOV.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wVmNKNFdIeW5tMVNxdmpwaHFNUmQtUFdSSG5COFFTeDRIdGRLaW4xbkJqcE1Sck9fc1dndFk4RnpoYTdOSTRhY0o0N0xMV3hIRkh1eE5OMXc?oc=5",
-     "zaman": "2026-12-22T09:16+00:00"
     },
     {
      "kaynak": "Reuters",
      "baslik": "REX Crypto Equity Premium Income ETF (CEPI.O) | Stock Price & Latest News",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93U0EyXzZ3X1BSb3I2c09ybGhSaHJoLWRYcjFveGFFcC1WOXlPMm5NME9hd3BwcnJpUTJlRjkxU24xdkMxTEpYRGtIV1ZNWGpVaFdiUXBPcUo?oc=5",
+     "zaman": "2026-12-22T09:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Delixy Holdings Ltd (DLXY.OQ) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-22T06:15+00:00",
+   "son": "2026-12-22T09:16+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "CLP Holdings Limited (0002.F) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VSjhpc09NSktSbGlFY1JZMGZiZEpCeGxQTkItVG1NTldMTmFHOERmcXdua0laWXA3UElXQlI4a004d1lBNDhVRVpiT2VnSDQ0TmpfTkJ6bk9lZ1dBNzJ2X2Y2Z2Q5bGNWZVhycVdqRnZ1Zw?oc=5",
+     "zaman": "2026-12-22T06:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Lontrue Co Ltd (300175.SZ) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0U194SUhFSFRZZUhZSUtoNnRmVkJ6RDg5enpKT2JtS0ZPbnNOeTI3dWlkVVJMMUp4blV0dHY4N0VBb2xoNDI5a0xqVW15SnU2VEk5emlVSEV2NXZVVjBuZkM1aHBXa1ExeXQ4UE9DcEhQZw?oc=5",
+     "zaman": "2026-12-22T06:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Huatai Securities Co., Ltd. (206H.F) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE45VmtYU2p2WmNPcklJU2NIMUhqckh4VHFTODlGaHdTQ1Zwak1jeExXaG91dFJvdWszMGdfNm5pLXRyckhoOWZaNGpObXcyeUVibzJ0bXl6a0V1b3dialNrRjQ5U3VSeVRyWml4SUo0Q0hBdw?oc=5",
+     "zaman": "2026-12-22T06:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Delixy Holdings Ltd (DLXY.OQ) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaR3B1cHEyazhQVVBrVFBQRm9GNE45MG4xbGduLWV6YlNmRlQ4bTMwdExncW1KS0Fzd3B1VndjZmdrSW1WcG13czRpWjY3S0JySThzMkkySW9vR0plVFluVmlVOGNMSlhYVXlQXw?oc=5",
      "zaman": "2026-12-22T09:16+00:00"
     }
    ]
@@ -5091,8 +5492,8 @@
    "linkler": [
     {
      "kaynak": "Reuters",
-     "baslik": "Angel Oak Total Return ETF (TRBF.O) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LSnJ3eEJGMXRudG1IYmZibGdCMEdzaFJuV0pjaW9zMkhvWVl1d2stTW03RzJVY29kZjZ3ZWM5bGE4MVZQcUZpM1NDNFgzUFZsMlFtTHllREo?oc=5",
+     "baslik": "AllianzIM Growth-100 Buffer15 ETF (QBQF.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DUFVXcjR6Z1dtbk1jRGRfV0xPcDNKSFRNNjRVaGtVRG5rRHlwdUxUUlZsSG01ZE5YbGhRYkhzdVBFaDBvNXdMcFdEOVhHQXlOcTVtSDRGUkE?oc=5",
      "zaman": "2026-12-22T06:45+00:00"
     },
     {
@@ -5105,6 +5506,45 @@
      "kaynak": "Reuters",
      "baslik": "Vanguard Total World Bond ETF (BNDW.O) | Stock Price & Latest News",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82S0U3TldHcF9aaGZMWHFIYm12aEpCbXZyd29VTTlVdjhVWGNhcVZzcXZoc1N2dDh0cmM1cVQ2TG5Dd1dyR1RMVmpVMkZfdlV5SFY1WWpuNXpVUElKZnRNc0ducEd5WHVfM0lN?oc=5",
+     "zaman": "2026-12-22T09:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Mahachai Hospital PCL (M-CHAI_f.BK) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-22T08:16+00:00",
+   "son": "2026-12-22T09:16+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Triple i Logistics PCL (III_n.BK) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yb1kxazBvaFBzNkNjMWxlc05uYi1ibHcwZVVRb3dzR1J2MS1SVGE0UXhHcDE0dEtONEpsNW5jZlVsY2Z4XzgySVRfaTEtZEVqcmFHUGVkTUgwV3I2OXBvRmc2RWZrZllYUmtMTks1Z04?oc=5",
+     "zaman": "2026-12-22T08:16+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "HBM.P - | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIQWJ2TVdoLWljMmd3dDZyWTZSQURrTjBlU3B2cTBUSmwzTVhCS2FOSXdrWUxfWHkxbWxWcVNDdFNZTExkV01CYV9HUXk5QjlTUlJKY2Nka0V6OTMtZmdKMG1KbHNPNUdUUTRLYUdsNEtBRnVOd3c?oc=5",
+     "zaman": "2026-12-22T08:31+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "CTM.V - | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcHRPemVwY1FFZ29SQUduMS1XdGFZSUtvS1BlZjR1RFNtSS1nN2FNRzBzMXczaTJfT0RBQzlNLVA1SlRjVUxkOUpjdkNOd2VLRjNJV29BTllfR1hmMmRhc05uWGJobHZWOHQ4Z2FoNEdWYWtwREp1dEJubjE0dGVNY0duTQ?oc=5",
+     "zaman": "2026-12-22T08:31+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Mahachai Hospital PCL (M-CHAI_f.BK) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wZHlzWHN6SXRJR2s2NUhKNFZPbWxaeTVGbUVJOUVvTFc4ZTBoLWdNOUZ0TkV0a0x5NU5wd281Q0VvX2Nrckw4MkEtNldINk9RTHE3bjZYYTVjMkNadUI5SmdiYnpRTTdadHJhWnowdVpsdw?oc=5",
      "zaman": "2026-12-22T09:16+00:00"
     }
    ]
@@ -5290,33 +5730,6 @@
    ]
   },
   {
-   "baslik": "145A.JSD - | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-22T09:16+00:00",
-   "son": "2026-12-22T09:16+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Mahachai Hospital PCL (M-CHAI_f.BK) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wZHlzWHN6SXRJR2s2NUhKNFZPbWxaeTVGbUVJOUVvTFc4ZTBoLWdNOUZ0TkV0a0x5NU5wd281Q0VvX2Nrckw4MkEtNldINk9RTHE3bjZYYTVjMkNadUI5SmdiYnpRTTdadHJhWnowdVpsdw?oc=5",
-     "zaman": "2026-12-22T09:16+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "145A.JSD - | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOZjNoTGd0d3ZvZlNVNW1PanhiRUtMQi1ua294SWNmMDJ0Z1FHUTVVRHRoaGZ0Sk00VVdUb1k4REw5Uy1NbGwyTTdkeTZRQ0dUTERVcHcwa0JWZXlXSGp0bUl6NEFMT3MyczlJY0RkZllOenNhZFFfUUV3?oc=5",
-     "zaman": "2026-12-22T09:16+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Vaibhav Global Ltd (VAIB.BO) | Stock Price & Latest News",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -5487,465 +5900,6 @@
      "baslik": "Kuzey Kore nükleer cephaneliğini büyütüyor: Elinde ne var?",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQzYzaHZVdnI1dWxVb1hKZ0xybHJnejlBZVJXM3VZWnY2N3BhbzVObjlScEh4MFc1VEQzTVpMWUVTaDIycTVsa1FvMFo0dXlxRUtRUURFYTZKa3hYSGdTNkZYRmNDcVNCMFJMZERqaVhRZnFnVjQ4MHJFX0N6QkJsRW1rbXExQjU5U1E?oc=5",
      "zaman": "2026-12-22T09:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ukraine unnerves backers by aiding al-Qaeda-linked rebels to target Russians",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "The Washington Post"
-   ],
-   "ilk": "2026-12-22T09:16+00:00",
-   "son": "2026-12-22T09:16+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "The Washington Post",
-     "baslik": "Ukraine unnerves backers by aiding al-Qaeda-linked rebels to target Russians",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWUU3OWVUSXFaVHppdXJjQ0Z1V3VmREF5NnViQUpKLWJXUzd6UkowcWZ4dkpMSThJcHNqcThqTHVrRHpGemNoRkF4YlZFVXE5Zk5wNUwxRU5TTVJPdm5tSS1iUzFiVUh5cDdiVEhtRng2UzZLald3NFZsNjJYS1o1LWlZeUJkTk1XanRkdGxUYWtWSDJDSENna0JKVFk?oc=5",
-     "zaman": "2026-12-22T09:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "AI advances heighten cybersecurity risks for digital banking",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "DW"
-   ],
-   "ilk": "2026-12-22T09:04+00:00",
-   "son": "2026-12-22T09:04+00:00",
-   "hikaye": [
-    "yz-ekonomisi",
-    "siber-saldirilar"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "DW",
-     "baslik": "AI advances heighten cybersecurity risks for digital banking",
-     "link": "https://www.dw.com/en/ai-advances-heighten-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-22T09:04+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Watch Eisenkot To Meet Trump on Iran, US Congress Passes China Chip Curbs",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-22T06:45+00:00",
-   "son": "2026-12-22T09:01+00:00",
-   "hikaye": [
-    "abd-iran-savasi",
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Congress Passes AI Chip Curbs, Eisenkot Set To Meet Trump, More",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMXBvN2J6Ti02UmxRNGtEbXJXaHhOaFlLNW40ZFpGUVAwWTQ1d1BuUURMcThNcHZLRW1Wejhia1JGRXgwc3JiMm9yVWJ3dUljUENiUWFCMW05TUJoSGp4X2NtdkF2M1BwSTZqV2FpUWgzaGJ0OEhiOGZyc29CTUV5bUZsdkxMSk90Mi1YSDlRMk5YQjQzdnNnQ3RuT0Q0M0NjUmVsQTFHN1A1TGtNakE?oc=5",
-     "zaman": "2026-12-22T06:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Eisenkot To Meet Trump on Iran, US Congress Passes China Chip Curbs",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd2cxUTFKcU4za3RqaTNuMDFCXzRNb1V6ZHplOG1iZG0xYWdtQXZ1cTkyVHRWcWc4dV9Id3VKV1VjN2NKMm5CdVl6REpTRTVRVWR6SnhHbUM5OU5IbHFwSWV6SUdUdEpsdklSMEJVNjRaOWF3RDFQcVlRVFh3QVFwai1zOWFqT3pHYkxHc2NxaGc2ejRjakhWSA?oc=5",
-     "zaman": "2026-12-22T09:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "BBC Business"
-   ],
-   "ilk": "2026-12-22T09:01+00:00",
-   "son": "2026-12-22T09:01+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "BBC Business",
-     "baslik": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-     "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-22T09:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Saudi-led coalition intercepts Houthi drone heading toward kingdom’s west",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-22T09:01+00:00",
-   "son": "2026-12-22T09:01+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Saudi-led coalition intercepts Houthi drone heading toward kingdom’s west",
-     "link": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-drone-heading-toward-kingdom-s-west/4167013",
-     "zaman": "2026-12-22T09:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Iran condemns deadly ‘US attack’ on its nationals in Iraq",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-22T09:01+00:00",
-   "son": "2026-12-22T09:01+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Iran condemns deadly ‘US attack’ on its nationals in Iraq",
-     "link": "https://www.aa.com.tr/en/middle-east/iran-condemns-deadly-us-attack-on-its-nationals-in-iraq/4167003",
-     "zaman": "2026-12-22T09:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "EXPLAINER - Why US data center spending has surged nearly 11-fold in 5 years",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-22T09:01+00:00",
-   "son": "2026-12-22T09:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "EXPLAINER - Why US data center spending has surged nearly 11-fold in 5 years",
-     "link": "https://www.aa.com.tr/en/economy/explainer-why-us-data-center-spending-has-surged-nearly-11-fold-in-5-years/4166976",
-     "zaman": "2026-12-22T09:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ukraine reportedly strikes bridge linking Crimea to Russian-occupied part of Kherson Oblast",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-22T09:01+00:00",
-   "son": "2026-12-22T09:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Ukraine reportedly strikes bridge linking Crimea to Russian-occupied part of Kherson Oblast",
-     "link": "https://kyivindependent.com/ukraine-reportedly-strikes-bridge-linking-crimea-to-russian-occupied-part-of-kherson-oblast/",
-     "zaman": "2026-12-22T09:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Taiwan's diplomatic scene bustles despite international exclusion",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Nikkei Asia"
-   ],
-   "ilk": "2026-12-22T09:01+00:00",
-   "son": "2026-12-22T09:01+00:00",
-   "hikaye": [
-    "tayvan-siyaset"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Nikkei Asia",
-     "baslik": "Taiwan's diplomatic scene bustles despite international exclusion",
-     "link": "https://asia.nikkei.com/politics/international-relations/taiwan-s-diplomatic-scene-bustles-despite-international-exclusion",
-     "zaman": "2026-12-22T09:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "AP News"
-   ],
-   "ilk": "2026-12-22T09:01+00:00",
-   "son": "2026-12-22T09:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcTk2UWtlMWJnUUR2RlRlMXY4dnFLWGVkYVlEUzNMRkdDUks1cUtwellYU1ZheXc4aFNKWGJqNHpKMkd1Mk5jc1Z6Z1VPSUdnR3l6RFJOTnF6RVFrblJfWThOVmNKLUVWaWU4SkNxUWc4TS1WTmJQX1ZRRWpiZXZXR01abDVDYXhwSnRZaXVDNUxLQ2FYT3lTRnpPWFpCcFhhYlFuREQ1NmxDamc?oc=5",
-     "zaman": "2026-12-22T09:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "AI Chip Curbs Backlash, Australia Cyber Attacks, More",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-22T09:01+00:00",
-   "son": "2026-12-22T09:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi",
-    "siber-saldirilar",
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "AI Chip Curbs Backlash, Australia Cyber Attacks, More",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVHJRT0pya2tWTjNKcjdyN2VqLXhhX195cWFvU0ZsTWxLS3AxZnI2bWpPcFlOUERIUlhia2ZlVDQ2U1B4T08tNXd2akVyeDRhbnJob2o1LWNudjJJX3VtbERFWjRxR28tQ2cxSEZETmp1aGFHTDJoUkg1WkxaZkVwdU93Q0MxT0NiWXZCeExYQUVGYzJLb1luZ3M3OElkZkZW?oc=5",
-     "zaman": "2026-12-22T09:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Bitcoin Heads for Worst Quarter Since the 2022 Crypto Winter",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-22T09:01+00:00",
-   "son": "2026-12-22T09:01+00:00",
-   "hikaye": [
-    "kripto"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Bitcoin Heads for Worst Quarter Since the 2022 Crypto Winter",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRUM0SEc1MjhpTGU3Z2hNSHhQYjVLOExyV2JIYTdva1Q0eVNqbFM0NWtJU3dPc2NDUkhsX1RWZDdVckRQWlA2MHVpbENjU1E3MS1rYTFUWlB6TUVFYl9kbnlLOFhSMEt1T2dYc2pKNVpqckx0bnk2WmhkLUR6QzZyMXJTMUZnMHJxVjcyVHhHbXZNd2Y5eDEycWdXSDIwR2lqR3Ffc1RIUGdCeWc3al9oMA?oc=5",
-     "zaman": "2026-12-22T09:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ultra-Rich Thai Dynasty Loses $3 Billion Suit Against Nestle",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-22T09:01+00:00",
-   "son": "2026-12-22T09:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Ultra-Rich Thai Dynasty Loses $3 Billion Suit Against Nestle",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUGFhaV9mWGFYNENvdGY4S2Z2NUJQdzBoM2d3b1A5RVZwOEJPdGRHcVVnRkJMdkJVbUZPX3pGY1d1MnBjczI3azIyVVRjeEJ2OUNwU2d3WWlUNk9IclZJX3RaOWEwdmMyNlIxenpTamhudENSVHBxTkM3ZDVfV21WVFlUOU1vU0UyU2gxcDN1WDZIRzg5OWNoRXhIcjlOMEQ1NVpOeGRNT0VmeGZIc3hV?oc=5",
-     "zaman": "2026-12-22T09:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Motorine zam geldi: İşte 7 ilde güncel akaryakıt fiyatları",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Doviz.com"
-   ],
-   "ilk": "2026-12-22T09:01+00:00",
-   "son": "2026-12-22T09:01+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Doviz.com",
-     "baslik": "Motorine zam geldi: İşte 7 ilde güncel akaryakıt fiyatları",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZlI1eVNfV1NCbTYzX1doZ19Ec05YRTNUWjlIV0hCeW84RVV2WmFOTXZCalNxcTg2WjFIYjRNVERFaFJBQVdhY2wySkJDV0VDTEI2UWk4bUJoc2ZjYXFoREFkMTJLVXdiZ2g4Yzc1S0FfTk9JR1NLQkF3WkhlQVRzbHBIMTFnVkRZNnpYNjBCZXFwV1hNdlJiNS1IYngwUzB1Xy1sY2RVb1nSAbABQVVfeXFMT2liMFhhTU5BSUt6ZThGOThtVmJnWm5mZnZWTnRSUXZqdUM3QmdjTzdHb0tHVV96cUpXNF93RGktWTdEQllqUUljeDRyaE1wX0IxQ0NGbnlnN2hrNjZlcHJDT29taFAyMGZPYUhId2Q1WWNWaFlPM2FBMUFoZ0ZNRUQzcDdkSTZQYTBoZm9rQ2lvWldWbFZucGlzamZnWVJhTHhvTDNKc0JXeE91bFdNOFY?oc=5",
-     "zaman": "2026-12-22T09:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "The New York Times"
-   ],
-   "ilk": "2026-12-22T09:01+00:00",
-   "son": "2026-12-22T09:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "The New York Times",
-     "baslik": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMDVtTml3Rm42WVpQMFVGUVpaRmY4R3ZsU19mMzJqU1ZjTGhKN1QwZW5jRDJUTzhiYi1Wa2NWREZkYk5qTm5ERHRYMkVvdl9HZnBKVzM5NWg4SE52WVVhZEtTaFEzZ19EcEYxemNVN3RvYmV1OHZBVTlBWENtMnZsY1NESzFCZkVTSjdXZTkxYTR4b2NOeW5oRFdKREs?oc=5",
-     "zaman": "2026-12-22T09:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Today Is the Last Day to Claim Your Share of Apple's Siri AI Settlement",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "MacRumors"
-   ],
-   "ilk": "2026-12-22T09:01+00:00",
-   "son": "2026-12-22T09:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "MacRumors",
-     "baslik": "Today Is the Last Day to Claim Your Share of Apple's Siri AI Settlement",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9MQWRtVk9WSXpxWEhHQURGSVB1TWMtT2tRVHNuS0RydUxRZDZneW5NOEw0MDNfbDdjbW9IZlI5WHFCeWVRYmoxbmpmV0UxUmw4emt2T1k1Q05uX0toYXhkQWFLM0N5Z2NWSTBXb2FwN3dCbnBxbXRZdlM1SkRIdw?oc=5",
-     "zaman": "2026-12-22T09:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Eisenkot: Netanyahu didn’t inform me during handover of plan to attack Iran",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-22T07:01+00:00",
-   "son": "2026-12-22T08:45+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Eisenkot: Netanyahu didn’t inform me of Iran attack plans during handover",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRGFldHpPOVVTVFFGV24yZ2laSnBvWVBRbVRENjdiTWthMmNVVktNSl9TQ1BuX0Z1VkQ3QWdUZmZRczE0UXFQcS1PZElWZ1J3cmZBclVOVWRRR3FMcGhYM1BzVFR5R2pyYk9pUjdMbEYzQXVCQ1hqLWszQzlYZW9pOU93OFBROUhNQkc3RVliV3pKaHo2WXh5dktWT0NCcGVXVUNwSFFUQlFTaC1OQlZnMUctSmxJcXNt?oc=5",
-     "zaman": "2026-12-22T07:01+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Eisenkot: Netanyahu didn’t inform me during handover of plan to attack Iran",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRGFldHpPOVVTVFFGV24yZ2laSnBvWVBRbVRENjdiTWthMmNVVktNSl9TQ1BuX0Z1VkQ3QWdUZmZRczE0UXFQcS1PZElWZ1J3cmZBclVOVWRRR3FMcGhYM1BzVFR5R2pyYk9pUjdMbEYzQXVCQ1hqLWszQzlYZW9pOU93OFBROUhNQkc3RVliV3pKaHo2WXh5dktWT0NCcGVXVUNwSFFUQlFTaC1OQlZnMUctSmxJcXNt?oc=5",
-     "zaman": "2026-12-22T08:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "BBC World"
-   ],
-   "ilk": "2026-12-22T08:45+00:00",
-   "son": "2026-12-22T08:45+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-     "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-22T08:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "CNBC Top"
-   ],
-   "ilk": "2026-12-22T08:45+00:00",
-   "son": "2026-12-22T08:45+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
-     "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
-     "zaman": "2026-12-22T08:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Kuwait warns continued Iranian attacks threaten regional security, violate international law",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-22T08:45+00:00",
-   "son": "2026-12-22T08:45+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Kuwait warns continued Iranian attacks threaten regional security, violate international law",
-     "link": "https://www.aa.com.tr/en/middle-east/kuwait-warns-continued-iranian-attacks-threaten-regional-security-violate-international-law/4166971",
-     "zaman": "2026-12-22T08:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ukraine war latest: Ukraine's veterans affairs minister announces decision to join military amid calls for his resignation",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-22T08:45+00:00",
-   "son": "2026-12-22T08:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Ukraine war latest: Ukraine's veterans affairs minister announces decision to join military amid calls for his resignation",
-     "link": "https://kyivindependent.com/ukraine-war-latest-ukraines-veterans-affairs-minister-announces-decision-to-join-military-amid-calls-for-his-resignation/",
-     "zaman": "2026-12-22T08:45+00:00"
     }
    ]
   }
