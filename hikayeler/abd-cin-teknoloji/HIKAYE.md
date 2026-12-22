@@ -35,6 +35,7 @@ ABD, Kasım'da Çin'e uzaktan hesaplama erişimini kısıtlayan yeni bir çip ku
 | 21.12.2026 | Çin | Senato'nun çip ihracat yasalarına karşı önlem alacağını açıkladı | gerilim artışı | bedelsiz (henüz somut önlem yok) | zayıf | BBC, AA, CNBC |
 | 2026-12-20 | ABD Senatosu | Çip ihracat denetimlerini sıkılaştıran tasarılar kabul edildi, Temsilciler Meclisi'ne gitti; Çin karşı önlem sözü verdi | sıkılaşma | News sorusu yok (Quant nv-3 durduruldu) | orta | CNBC, Bloomberg Government, AA, BBC |
 | 22.12.2026 | ABD Temsilciler Meclisi | çip ihracat denetimi paketini 331-0 kabul edip Başkan'a gönderdi | ayrışma | bedelli (yasama oyu) | güçlü | AP, Reuters, Axios, NBC |
+| 2026-12-21 | ABD Temsilciler Meclisi; Çin Dışişleri; AB Konseyi, Hollanda | Çip ihracat denetimi paketi 331-0 ile geçti, imzaya gitti; Çin karşı önlem, AB ve Hollanda yetki itirazı açıkladı | − | yüksek (yasa) / düşük (açıklamalar) | ağır | Axios, NBC, AP |
 
 ## Denge
 Kısıtlama yönü güçleniyor (bedelli kural + kaçakçılık bulgusu), ama Başkan'ın ticaret ateşkesine verdiği önem genel yasağı frenliyor: H200 askıya alma %29.
