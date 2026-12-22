@@ -30,3 +30,6 @@ Veri (18.12 Made in EU olay Reel'i): izleyicinin ~%50'si 2. saniyede gidiyor, %9
 
 ## Üretim betiği (21.12)
 `python3 scripts/sunucu_ses.py KLASÖR 0.6` → ham.mp3'ten ses.wav (v3b zinciri + giriş sinyali), env.json (30 fps zarf) ve zaman.json (ham seste konuşma parçaları; işleme süreyi değiştirmez). Parçaları metindeki cümlelere elle eşle (bir cümle birden çok parça olabilir), sunucu-spec.json'un `t` ve `altyazi` alanlarını yaz, `node scripts/sunucu3.js KLASÖR/sunucu-spec.json KLASÖR/reel.mp4`. Rakamları seste yazıyla yaz ("yüzde kırk iki"), altyazıda rakamla.
+
+## Açılış (22.12, kanca deneyi)
+`python3 scripts/sunucu_ses.py KLASÖR 0` ve spec'te `"lead": 0`: giriş sinyali eklenmez, soru sesi 0. saniyede başlar (ffmpeg'de `d=0` "sonsuz" demek olduğu için betik lead 0'da giriş zincirini hiç kurmaz). sunucu3.js, `baslik` varken kapak süresi (0–2,8 sn) boyunca hiçbir altyazıyı çizmez.

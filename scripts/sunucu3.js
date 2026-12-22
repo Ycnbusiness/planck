@@ -95,7 +95,7 @@ function draw(t){const tt=S.t;const fi=Math.min(S.envArr.length-1,Math.floor(t*3
  const an=seg(t,tt.sayi+.6,.5)*(1-seg(t,tt.dunya-.2,.4));if(an>0){T('%'+P,96,1525,170,BLUE,an,500,true,-6);T("100'DE "+P+' · SON TARİH '+S.cevap,420,1500,28,MUT,an,500,true,2);}
  const aw=seg(t,tt.dunya+.6,.5)*(1-seg(t,tt.donus-.2,.4));if(aw>0){T('OLURSA · '+P,XL-35,680,28,BLUE,aw,500,true,3);T('OLMAZSA · '+(100-P),XR-35,680,28,MUT,aw,500,true,3);wrap(S.dunya_not,96,1330,40,880,54,SUB,aw,400);}
  const ad=seg(t,tt.donus+.8,.6)*(1-out);if(ad>0){T('HANGİSİNE YÜRÜDÜĞÜMÜZÜ',540,420,30,MUT,ad,500,true,3,'center');T(S.cevap_uzun.toLocaleUpperCase('tr'),540,520,72,INK,ad,700,false,0,'center');}
- for(const [a,b,s] of S.altyazi){if(S.baslik&&b<=HKE+.1)continue;const o=seg(t,a,.15)*(1-seg(t,b,.2));if(o>0){x.save();x.globalAlpha=o*.85;x.fillStyle='#000';x.fillRect(80,1600,920,150);x.restore();wrap(s,540,1665,40,860,52,INK,o,700,'center');}}
+ for(const [a,b,s] of S.altyazi){if(S.baslik&&(b<=HKE+.1||t<HKE))continue;const o=seg(t,a,.15)*(1-seg(t,b,.2));if(o>0){x.save();x.globalAlpha=o*.85;x.fillStyle='#000';x.fillRect(80,1600,920,150);x.restore();wrap(s,540,1665,40,860,52,INK,o,700,'center');}}
  const ao=seg(t,tt.son+.4,.6);if(ao>0){const lk2=document.getElementById('lk');x.save();x.globalAlpha=ao;const h=110,w=lk2.naturalWidth/lk2.naturalHeight*h;x.drawImage(lk2,(W-w)/2,780,w,h);x.restore();
   T('Bilginin bittiği yerde tahmin başlar.',W/2,1000,40,INK,ao,400,false,0,'center');
   T('Sunucu ve hesap: Claude (Anthropic\\'in yapay zekâ modeli).',W/2,1120,28,MUT,ao*seg(t,tt.son+.8,.5),400,false,0,'center');
