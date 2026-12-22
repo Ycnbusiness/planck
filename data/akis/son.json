@@ -1,13 +1,20 @@
 {
- "guncelleme": "2026-12-22T10:01+00:00",
+ "guncelleme": "2026-12-22T10:16+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2049,
+ "kume_sayisi": 2048,
  "hatali_akislar": {
-  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
-  "Google News World": "HTTP Error 429: Too Many Requests",
+  "France 24": "HTTP Error 403: Forbidden",
+  "Times of Israel": "HTTP Error 503: Service Unavailable",
+  "Middle East Eye": "HTTP Error 503: Service Unavailable",
+  "Google News: Reuters": "HTTP Error 503: Service Unavailable",
+  "Google News: AP": "HTTP Error 503: Service Unavailable",
+  "Google News: Bloomberg": "HTTP Error 503: Service Unavailable",
+  "Google News TR": "HTTP Error 503: Service Unavailable",
+  "Google News World": "HTTP Error 503: Service Unavailable",
+  "Google News Business": "HTTP Error 503: Service Unavailable",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 149,
+ "iki_kaynakli": 151,
  "kumeler": [
   {
    "baslik": "SpaceX Starship blasts off on test flight redo aiming for  double catch",
@@ -909,6 +916,46 @@
    ]
   },
   {
+   "baslik": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "CNBC Top",
+    "CNBC World",
+    "Forbes"
+   ],
+   "ilk": "2026-12-21T23:46+00:00",
+   "son": "2026-12-22T10:16+00:00",
+   "hikaye": [],
+   "puan": 9,
+   "linkler": [
+    {
+     "kaynak": "Forbes",
+     "baslik": "SpaceX Shares Hit Trump Accounts",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMmFQUi1nNzQxdXd1QWE0VGx0R1B2NzJhNHltcGtra09hTEpqUkE1UDFCbEd5ZVBJdVVrcjBvOVg4NkhjR1l3QUllTEZwNER3bEhyelZTSWdfR1M1aF9nX2JWOGdXQjZhRUZhSjdqY09IdzdwOFBxUmlyYmtYSmc4emEzNFRYU1hmT1E?oc=5",
+     "zaman": "2026-12-21T23:46+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Musk, SpaceX donate shares to more than 9 million children's Trump Accounts",
+     "link": "https://www.aa.com.tr/en/americas/musk-spacex-donate-shares-to-more-than-9-million-childrens-trump-accounts/4166687",
+     "zaman": "2026-12-22T03:15+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+     "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+     "zaman": "2026-12-22T06:31+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+     "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+     "zaman": "2026-12-22T10:16+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -1716,35 +1763,64 @@
    ]
   },
   {
-   "baslik": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-   "kaynak_sayisi": 3,
+   "baslik": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Anadolu (EN)",
-    "CNBC Top",
-    "Forbes"
+    "CNBC",
+    "CNBC Top"
    ],
-   "ilk": "2026-12-21T23:46+00:00",
-   "son": "2026-12-22T06:31+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "ilk": "2026-12-21T22:31+00:00",
+   "son": "2026-12-22T10:16+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "Forbes",
-     "baslik": "SpaceX Shares Hit Trump Accounts",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMmFQUi1nNzQxdXd1QWE0VGx0R1B2NzJhNHltcGtra09hTEpqUkE1UDFCbEd5ZVBJdVVrcjBvOVg4NkhjR1l3QUllTEZwNER3bEhyelZTSWdfR1M1aF9nX2JWOGdXQjZhRUZhSjdqY09IdzdwOFBxUmlyYmtYSmc4emEzNFRYU1hmT1E?oc=5",
-     "zaman": "2026-12-21T23:46+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Musk, SpaceX donate shares to more than 9 million children's Trump Accounts",
-     "link": "https://www.aa.com.tr/en/americas/musk-spacex-donate-shares-to-more-than-9-million-childrens-trump-accounts/4166687",
-     "zaman": "2026-12-22T03:15+00:00"
+     "kaynak": "CNBC",
+     "baslik": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdGJjVm5GcTlEbmxfZ3NLU3Y1LTdhX2xUZFJXZk85SGFaUWlibFdGWl9CcGxqYWMzX3FHX19McjZfNUpPallmb2tNUHotQlBtb0x5VUFRRGozN3Nvc0FxbDByVWxILVA5Q09HR3dBMERfeXNFamlRTDhaRDh1VWd3Um5LRHA5RTY0VWdpQlpURlfSAZYBQVVfeXFMT0xXYkstTWJTdlZ5U3A5MTU0MXVrYkZJYnVyNWdrSjRFQmE0eEVVZUVPdDJMd3R3SDAyQVBaUEZwREQ0WFFIUGhvSEc1eW05aE51N05QQjlwQTNXeTNkOWNPeFNHZjhaclM4QkVtbVZpTWVPYm82eFVWbnhCS2pZODhVbXVUVWJjLXAtWFlhSGdmTHpWOThR?oc=5",
+     "zaman": "2026-12-21T22:31+00:00"
     },
     {
      "kaynak": "CNBC Top",
-     "baslik": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-     "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-     "zaman": "2026-12-22T06:31+00:00"
+     "baslik": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+     "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+     "zaman": "2026-12-22T10:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Macron calls for 'new multinational mission' in southern Lebanon as he visits French troops",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Euronews",
+    "France 24"
+   ],
+   "ilk": "2026-12-22T07:16+00:00",
+   "son": "2026-12-22T10:16+00:00",
+   "hikaye": [
+    "fransa-siyaset"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "France 24",
+     "baslik": "Lebanon: Macron visits French peacekeepers",
+     "link": "https://www.france24.com/en/video/20261221-lebanon-macron-visits-french-peacekeepers",
+     "zaman": "2026-12-22T07:16+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "Emmanuel Macron visits French troops in Lebanon",
+     "link": "https://www.france24.com/en/emmanuel-macron-visits-french-troops-in-lebanon",
+     "zaman": "2026-12-22T10:01+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Macron calls for 'new multinational mission' in southern Lebanon as he visits French troops",
+     "link": "https://www.euronews.com/2026/12/21/macron-calls-for-new-multinational-mission-in-southern-lebanon-as-he-visits-french-troops",
+     "zaman": "2026-12-22T10:16+00:00"
     }
    ]
   },
@@ -3151,6 +3227,32 @@
    ]
   },
   {
+   "baslik": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-22T04:16+00:00",
+   "son": "2026-12-22T10:16+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+     "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
+     "zaman": "2026-12-22T04:16+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+     "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
+     "zaman": "2026-12-22T10:16+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Archaeologists in Egypt unearth new burial shaft linked to King Ramses II’s son",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4137,29 +4239,92 @@
    ]
   },
   {
-   "baslik": "Emmanuel Macron visits French troops in Lebanon",
+   "baslik": "Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says",
    "kaynak_sayisi": 1,
    "kaynaklar": [
-    "France 24"
+    "Kyiv Independent"
    ],
-   "ilk": "2026-12-22T07:16+00:00",
-   "son": "2026-12-22T10:01+00:00",
+   "ilk": "2026-12-22T09:16+00:00",
+   "son": "2026-12-22T10:16+00:00",
    "hikaye": [
-    "fransa-siyaset"
+    "rusya-ukrayna"
    ],
    "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "France 24",
-     "baslik": "Lebanon: Macron visits French peacekeepers",
-     "link": "https://www.france24.com/en/video/20261221-lebanon-macron-visits-french-peacekeepers",
-     "zaman": "2026-12-22T07:16+00:00"
+     "kaynak": "Kyiv Independent",
+     "baslik": "Ukraine successfully uses domestically produced ballistic missile against Russia for 1st time, Zelensky says",
+     "link": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
+     "zaman": "2026-12-22T09:16+00:00"
     },
     {
-     "kaynak": "France 24",
-     "baslik": "Emmanuel Macron visits French troops in Lebanon",
-     "link": "https://www.france24.com/en/emmanuel-macron-visits-french-troops-in-lebanon",
-     "zaman": "2026-12-22T10:01+00:00"
+     "kaynak": "Kyiv Independent",
+     "baslik": "Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says",
+     "link": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
+     "zaman": "2026-12-22T10:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "BBC Business"
+   ],
+   "ilk": "2026-12-22T10:16+00:00",
+   "son": "2026-12-22T10:16+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "BBC Business",
+     "baslik": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+     "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-22T10:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Anthropic and OpenAI announce new models as safety debate intensifies",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "CNBC Top"
+   ],
+   "ilk": "2026-12-22T10:16+00:00",
+   "son": "2026-12-22T10:16+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Anthropic and OpenAI announce new models as safety debate intensifies",
+     "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+     "zaman": "2026-12-22T10:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "AI agents seek jobs, reach out to philosophers about machine consciousness",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-22T10:16+00:00",
+   "son": "2026-12-22T10:16+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "AI agents seek jobs, reach out to philosophers about machine consciousness",
+     "link": "https://www.aa.com.tr/en/artificial-intelligence/ai-agents-seek-jobs-reach-out-to-philosophers-about-machine-consciousness/4167110",
+     "zaman": "2026-12-22T10:16+00:00"
     }
    ]
   },
@@ -4244,45 +4409,6 @@
      "baslik": "Türkiye ile İngiltere'den elektrikli araç anlaşması",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVEE0a3dfdExSRUl1dTduVXRlSDlmNjVOaWE1WjdyeGdSazhHcURIdHdSSy1SOVZJOEViLVpTTERJMVIyUFhWcWU1aDM5SGF1Y2VqQ1FMS0VUV1ZfSXdDb3dwalJndml3MEVUNUpubGNCakN2SWZGcWU5WGF1Mzc1QUtpZVRROFZUOWZjMGtnWmFxeTNad2ZOdg?oc=5",
      "zaman": "2026-12-22T10:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "FT Vest Growth Strength And Target Income ETF (FGSI.O) | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-22T05:16+00:00",
-   "son": "2026-12-22T09:46+00:00",
-   "hikaye": [
-    "kripto"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "FT Vest NVDA & Target Income ETF (XVNV.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kU053eVhTMlVkTDFTS1ZBNjh0Y0tEN0RYakZkbW5SbFdjNy0zQXpMYlMxa05JU3ppNjZXVkFJZG1TOHkzbjF0a0gxUi01bUNqTjZ5aUxJRjE?oc=5",
-     "zaman": "2026-12-22T05:16+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Davidson Intermediate Taxable ETF (DFIT.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvaUxBbzdBV1dXZ0psa1ZZZEpnRXlqM01fMTYyZHRuOG11bXkxRWtZd3lGOEk0Y0tFMTQtaG01LUtBeDVoNzYxSUlqTWNZcWxTQWRqcmctU2I?oc=5",
-     "zaman": "2026-12-22T05:16+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "FT Vest Bitcoin Strategy & Target Income ETF (DFII.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fQ0pnWVZaSUV3VndoX1N5QjJzMlpabnF1MEFTUC1tNGtCdTdqYTVJMW1ocUY1LXlia1BGMF9vczZRVzVWV2NwelY3TDBlSi1xQlFDaVFiZ04?oc=5",
-     "zaman": "2026-12-22T08:16+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "FT Vest Growth Strength And Target Income ETF (FGSI.O) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1COGlHakdpUFdDVUxmTmxnVG8tVDhBVXRuaU5lMERabXU1NENORVE4SzlLbVRPM2RERmgzNl9BQlhBN1gtWmhqUHJYbjZKQWFZTnJtbnVaSzQ?oc=5",
-     "zaman": "2026-12-22T09:46+00:00"
     }
    ]
   },
@@ -4680,6 +4806,69 @@
    ]
   },
   {
+   "baslik": "Leverage Shares 2X Long USAR Daily ETF (USGG.OQ) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-22T02:15+00:00",
+   "son": "2026-12-22T09:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Leverage Shares 2X Long MP Daily ETF (MPG.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CMGJndnJVUjhFZ216TVlsZWlweFRuM3F5Zm11X2szb0FCdUlYVmxRUlAxbnktVFlxZzhtZmlLSnI4Mm9MUm9uMmdiRU1IRVBsWXlQMk1uaWJ1VklOUFFFVDJTZHJSMDFkN2xz?oc=5",
+     "zaman": "2026-12-22T02:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Leverage Shares 2X Long On Daily ETF (ONG.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1venlKT3F6UE1QR0l0enpENHJKUEJjNnNkWFBFWDZuaURzbVhOcHdxOGhobVd1aXhZZjEyOWlOX0s0c1BXTTB4TzJMOHJSUnRiOHVDMW9EZw?oc=5",
+     "zaman": "2026-12-22T03:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Defiance Daily Target 2X Short QBTS ETF (QBTZ.O) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Ed0dGcHF0VTRtbUhWT1RmNXdIYnhHZ2NzSDE1NjE0R3NSdmJQZEY3Q1RrYmJibXlZcHFjVlpzZjZ5MUZiVTg3YnY0OEpjTFpjY1piX3UwU2M?oc=5",
+     "zaman": "2026-12-22T03:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Defiance Daily Target 2X Long IREN ETF (IRE) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pN0YxRW5qSDJFNmJuMTdEbUlyaXkzX19rVWxaamI2eGs4VWxaUkxzVmdIb3ppWUdKa05qel9QeFFGd3BvU3I4dEZmbmxCMXp4R1NFUw?oc=5",
+     "zaman": "2026-12-22T04:31+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Leverage Shares 2X Long Anthropic Daily ETF (ANUU.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zNGczdUo4QktpZVowSUp2U3MwejlQRkVlOFZaNVcyNjlNbUF6d1hCNlpSMmRlVjhiRldrT3BidHMtdFZ3OElkdWF2Y2lLYmpZak1jdVdyZVQ?oc=5",
+     "zaman": "2026-12-22T06:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Leverage Shares 2X Long DUOL Daily ETF (DUOG.O) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45c09pZkhHaUR6cnJUaDJjdjhKQ2tjbVVSbnV2aTRvM0hjeUNMd3RxbG0wUkwwbXJKMkk0S1lyRy1vRmF4Y3dlczh4RThlNUE5aGNUYkI3Ymo?oc=5",
+     "zaman": "2026-12-22T06:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Defiance Daily Target 2X Short SMCI ETF (SMCZ.O) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2OFVMVTZ1RC1GUjl3WWNfT29mRzFobnJrY2tiY05SSHNacmhIMlItTlBIVXZ2MXJNbXhvRVFQTjB4SzZWYnQ4SkVjMzd3cWlmdE5yZzl0OTU?oc=5",
+     "zaman": "2026-12-22T09:16+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Leverage Shares 2X Long USAR Daily ETF (USGG.OQ) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rdE8xT1hNT1RPWkVOallmUDcyUUR3UU12QW5TU3UxZGpHbEdHc2NySjZGODZjcFFVeXpJRkdGaUlqWW9mY05rd1Zod2hRU2JxazZBdzU4N3I0Zw?oc=5",
+     "zaman": "2026-12-22T09:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "I asked an AI bot to make my phone calls. Here's what happened",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -4863,15 +5052,21 @@
    "linkler": [
     {
      "kaynak": "Reuters",
-     "baslik": "Franklin Pennsylvania Municipal Income ETF (FTPA.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuRy1yR1dJSjB0Q1hhVGxVZkU5cFEzUWRzYWd2aFdDRHdOTy1BY0hkMG9tU2RhQW9tNndpZVJqX0FnTW9BNkkzN2QzTGxzcjBjMkdyYkx1LWs?oc=5",
+     "baslik": "Rex Tech Innovation Premium Income UCITS ETF USD D (ASWK.DE) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90amU1VG01RkN6QUZRdzNfd2d3LVdhdG12VVhmdG5LRjA5V2lmS2tXVmY0eGR2SVBCMjRxUGdLUkdPN1JheGJYU184cVlEZFNiUkxnb19OclB4QQ?oc=5",
      "zaman": "2026-12-22T00:01+00:00"
     },
     {
      "kaynak": "Reuters",
-     "baslik": "Rex Tech Innovation Premium Income UCITS ETF USD D (ASWK.DE) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90amU1VG01RkN6QUZRdzNfd2d3LVdhdG12VVhmdG5LRjA5V2lmS2tXVmY0eGR2SVBCMjRxUGdLUkdPN1JheGJYU184cVlEZFNiUkxnb19OclB4QQ?oc=5",
+     "baslik": "LifeX 2028 Income Bucket ETF (LIFT.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02U18wSVRxWldTTmQxMVdsZWQ1SFh0UmpvTURFNWZiYnhqOTNzRW5VWkVLTWk3ZUFwSEN5Wi1sRGs1aVFZWkVGaGpWZVRmWUtfWjNlTERMSEY?oc=5",
      "zaman": "2026-12-22T00:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Principal Equity Premium Income ETF (PCOV.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wVmNKNFdIeW5tMVNxdmpwaHFNUmQtUFdSSG5COFFTeDRIdGRLaW4xbkJqcE1Sck9fc1dndFk4RnpoYTdOSTRhY0o0N0xMV3hIRkh1eE5OMXc?oc=5",
+     "zaman": "2026-12-22T09:16+00:00"
     },
     {
      "kaynak": "Reuters",
@@ -4896,8 +5091,8 @@
    "linkler": [
     {
      "kaynak": "Reuters",
-     "baslik": "AllianzIM Growth-100 Buffer15 ETF (QBQF.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DUFVXcjR6Z1dtbk1jRGRfV0xPcDNKSFRNNjRVaGtVRG5rRHlwdUxUUlZsSG01ZE5YbGhRYkhzdVBFaDBvNXdMcFdEOVhHQXlOcTVtSDRGUkE?oc=5",
+     "baslik": "Angel Oak Total Return ETF (TRBF.O) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LSnJ3eEJGMXRudG1IYmZibGdCMEdzaFJuV0pjaW9zMkhvWVl1d2stTW03RzJVY29kZjZ3ZWM5bGE4MVZQcUZpM1NDNFgzUFZsMlFtTHllREo?oc=5",
      "zaman": "2026-12-22T06:45+00:00"
     },
     {
@@ -5048,27 +5243,6 @@
      "kaynak": "Middle East Eye",
      "baslik": "Houthi weapons network runs through Djibouti, Red Sea country with US naval base: Report",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTXcwMjZpUUdOdGFxQVVlLWNBTElBcjlqdkM0VnRrS0FHMGRTUEFDX0hNVjdDb2tPcXZOWjY0Q1hxMnVXSWJueWZ4S2N5eERvZlAtc3dYOG5VMU5KNFp5b0NSYlRfRzNfQkwyNmFweHNFOXMyaXFDSmpYeFpNQlpqUlI1ekVpclhwRlJfOVhnQWxZc05aRUZnLU01U1FiY0Fib1FLenl4bTFhMlI3TWpHSzFnazJCRjRy?oc=5",
-     "zaman": "2026-12-22T09:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ukraine successfully uses domestically produced ballistic missile against Russia for 1st time, Zelensky says",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-22T09:16+00:00",
-   "son": "2026-12-22T09:16+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Ukraine successfully uses domestically produced ballistic missile against Russia for 1st time, Zelensky says",
-     "link": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
      "zaman": "2026-12-22T09:16+00:00"
     }
    ]
@@ -5772,130 +5946,6 @@
      "baslik": "Ukraine war latest: Ukraine's veterans affairs minister announces decision to join military amid calls for his resignation",
      "link": "https://kyivindependent.com/ukraine-war-latest-ukraines-veterans-affairs-minister-announces-decision-to-join-military-amid-calls-for-his-resignation/",
      "zaman": "2026-12-22T08:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Lawmakers want a big boost for Kyiv’s air force",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Politico"
-   ],
-   "ilk": "2026-12-22T08:45+00:00",
-   "son": "2026-12-22T08:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Politico",
-     "baslik": "Lawmakers want a big boost for Kyiv’s air force",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWWpnMG1jLUl4REVQWlRReTFpenBmMGZaT0tacDM1R2NleXB2OVREdUs4bjBrN3gyLW90djktb1hoUlNMOENiWW4wMmlBMzc2aEtuV19OLXVaam1RQmFFZnVJcHBLQkZpcDBCbjJzcnVhMzYwZTkxekVGcndSOG5Hc1FuZ2xvWDZfc0NoVThzTWpjUW1QT1RjRzE0YU5wNXJNNTAzZ0hRbi1HWW1aYTc0WWNQQTR3dUhzTzdzM29SYUt1QklrRmc?oc=5",
-     "zaman": "2026-12-22T08:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-22T08:45+00:00",
-   "son": "2026-12-22T08:45+00:00",
-   "hikaye": [
-    "abd-iran-savasi",
-    "tayvan-siyaset"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5",
-     "zaman": "2026-12-22T08:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Australian Opposition wants ministers out of 'CCP controlled' Chinese EVs",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Politico"
-   ],
-   "ilk": "2026-12-22T08:45+00:00",
-   "son": "2026-12-22T08:45+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Politico",
-     "baslik": "Australian Opposition wants ministers out of 'CCP controlled' Chinese EVs",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNm1laXZyQzZBNlBpOUhmakxOa1Y2cWdjdW9FQjRTU3BkSkQ3ZTVuNzVZbGpENlU5eFVDeG0xa0JUanc2SmxsendxNWZhM0pfQmZkdmlXZl9jWVdKVHUxRXBmSlhSb29QTHRfU2R4MkFFM0JTVmxYMGVsY0Jia3JRWTEwcU95WFlCQjJyNEoxOFY?oc=5",
-     "zaman": "2026-12-22T08:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Guardian World"
-   ],
-   "ilk": "2026-12-22T08:35+00:00",
-   "son": "2026-12-22T08:35+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
-     "link": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
-     "zaman": "2026-12-22T08:35+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Direxion Daily Uranium Industry Bull 2X ETF (URAA.N) | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-21T22:01+00:00",
-   "son": "2026-12-22T08:31+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Direxion Daily CSCO Bear 1X ETF (CSCS.O) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KWTRvMmRtUzhpdFVIX0lycDJmcXB4RHZWd2ZIX3ZlaUdUXzR1UWdOTE9tcjdtYUV2OUhGU2JKVGprVnpGV3lneFJndDN0eFFGTHJaTEZYM3I?oc=5",
-     "zaman": "2026-12-21T22:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Alpha Architect US Equity 2 ETF (AAEQ.OQ) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1adE1XWFNzaFVJZ05tRV9QbkpkYnF2LTBhYkVsQl9CcEFRV3BnUFJJUEVHRG5WNnN1YlNkbXJkYURzdGUyMXRrV1JkZlhmcGZ3YllsOVhuRk8wQQ?oc=5",
-     "zaman": "2026-12-21T22:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Direxion Daily S&P 500 Bear 3X ETF (SPXS.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFT0drcE9ZR3ExdFBWZGN1Mm56MDZfVEt1a1F6a3IwSlZDeGRCalNiaWt3TGxVMlJZb05KQURtaGxWUGp5NFYtWUlpdFhieXBfUHA3MFUxWmU?oc=5",
-     "zaman": "2026-12-21T23:31+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Direxion Daily Uranium Industry Bull 2X ETF (URAA.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKUEpKdEdRenk1THpuZGx6TGEzTzFEUWJCY1BIbmFlNWZZZE0wQlZ1dEtaN2RZZ01QTkFiTll6QTN2RDkzb3NUYk5lOUltMFc5UXdJU0xoN0E?oc=5",
-     "zaman": "2026-12-22T08:31+00:00"
     }
    ]
   }
