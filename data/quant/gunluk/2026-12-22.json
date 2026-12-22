@@ -1,0 +1,208 @@
+{
+ "tarih": "2026-12-22",
+ "referans_seans": "21.12.2026 (Pazartesi) kapanışı; ABD getirileri 18.12 kapanışı",
+ "fiyatlar": {
+  "usdtry_tcmb": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "TCMB gösterge kuru okunmadı"
+  },
+  "usdtry_piyasa": {
+   "deger": 51.4433,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-21-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798421",
+   "saat": "21.12.2026 18:28:53 TSİ",
+   "not": "serbest satış; alış 51,4406. Aposto 51,4362 (https://aposto.com/piyasalar/kapanis/2026-12-21)"
+  },
+  "eurtry_piyasa": {
+   "deger": 55.1171,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-21-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798421",
+   "saat": "21.12.2026 18:28:54 TSİ",
+   "not": "satış; alış 55,1073. Aposto 55,0592 (tek değer, farklı kaynak)"
+  },
+  "bist100_kapanis": {
+   "deger": 11098.0,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-21-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798421",
+   "saat": "21.12.2026 18:30 TSİ",
+   "not": "%+0,80; Aposto da 11.098,00 (seans kapanışı 18:15); gün aralığı 11.049,02–11.165,13"
+  },
+  "gram_altin_tl": {
+   "deger": 5989.0,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-21-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798421",
+   "saat": "21.12.2026 18:14 TSİ",
+   "not": "Kapalı Çarşı %-0,68; Aposto 6.018 (ons×kurdan türetilmiş, esas değil)"
+  },
+  "ons_altin_usd": {
+   "deger": 3648.08,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-21-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798421",
+   "saat": "21.12.2026 18:29 TSİ",
+   "not": "tablo satış (alış 3.647,49), %-1,08; ÇELİŞKİ: aynı sayfa metni 3.618 diyor, tablo esas; Aposto 3.638,80. 18.12 İş Yatırım Şub27 vadeli 3.667,40 (https://arastirma.isyatirim.com.tr/wp-content/uploads/2026/12/Kapanis_Raporu_18-12-2026.pdf)"
+  },
+  "brent_usd": {
+   "deger": 90.91,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-21-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798421",
+   "saat": "21.12.2026 18:30 TSİ",
+   "not": "ÇELİŞKİ: Aposto 88,12 (%-2,11; 18.12 vadeli 90,02 ile tutarlı, https://arastirma.isyatirim.com.tr/wp-content/uploads/2026/12/Kapanis_Raporu_18-12-2026.pdf). BloombergHT serisiyle süreklilik için 90,91 yazıldı; kontrat belirsiz; motor duyarlılığı için 88,12 ile de hesaplandı"
+  },
+  "bitcoin_usd": {
+   "deger": 45101,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-21-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798421",
+   "saat": "21.12.2026 ~18:30 TSİ",
+   "not": "Aposto 44.946 (%-3,15)"
+  },
+  "abd_2y": {
+   "deger": 4.81,
+   "kaynak": "https://www.advisorperspectives.com/dshort/updates/2026/12/18/treasury-yields-snapshot-december-18-2026",
+   "saat": "18.12.2026 kapanış",
+   "not": "21.12 için kaynaklı 2y değer bulunamadı"
+  },
+  "abd_10y": {
+   "deger": 4.98,
+   "kaynak": "https://www.advisorperspectives.com/dshort/updates/2026/12/18/treasury-yields-snapshot-december-18-2026",
+   "saat": "18.12.2026 kapanış",
+   "not": "Trading Economics akışı 21.12 için ~4,98–5,00 diyor (https://tradingeconomics.com/united-states/government-bond-yield/news/512273); kesin kapanış yok"
+  },
+  "tr_2y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "kaynaklı değer bulunamadı (BloombergHT/Aposto sayfalarında yok)"
+  },
+  "tr_10y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "kaynaklı değer bulunamadı (BloombergHT/Aposto sayfalarında yok)"
+  }
+ },
+ "piyasa_fiyatlamasi": {
+  "fed_ocak_2027_public": {
+   "deger": {
+    "artirim_25bp": 85,
+    "sabit": 16,
+    "artirim_25bp_ustu": 2,
+    "indirim_25bp": 1,
+    "indirim_25bp_ustu": 1
+   },
+   "kaynak": "https://public.com/prediction-markets/fed-decision-in-jan-2027-ai8kiz3",
+   "saat": "21.12.2026 11:50 UTC (saklı kopya)",
+   "not": "Yes fiyatları, toplam >100"
+  },
+  "fed_ocak_2027_kalshi": {
+   "deger": {
+    "artirim_25bp": 79,
+    "sabit": 20,
+    "artirim_25bp_ustu": 2
+   },
+   "kaynak": "https://kalshi.com/markets/kxfeddecision/fed-decision-in-jan-2027/kxfeddecision-27jan",
+   "saat": "15.12.2026 07:27 UTC (saklı kopya, eski)",
+   "not": "yalnız kayıt; motorda Public kullanıldı"
+  },
+  "fed_mart_2027_kalshi": {
+   "deger": {
+    "artirim_25bp": 58,
+    "sabit": 38,
+    "indirim_25bp": 6
+   },
+   "kaynak": "https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-27mar",
+   "saat": "15.12.2026 10:49 UTC (saklı kopya, eski)"
+  },
+  "fed_beklenti_notu": {
+   "deger": "Goldman sıradaki Fed artırımını Mart'tan Ocak'a çekti",
+   "kaynak": "https://arastirma.isyatirim.com.tr/wp-content/uploads/2026/12/Kapanis_Raporu_18-12-2026.pdf",
+   "saat": "18.12.2026"
+  },
+  "fedwatch_ocak_mart_2027": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "CME FedWatch sayfası okunamadı (erişim engeli)"
+  },
+  "tcmb_sonraki_ppk": {
+   "deger": {
+    "tarih": "2027-01-21 14:00",
+    "beklenti": null
+   },
+   "kaynak": "https://www.endeks24.com/veri-gunu/2027-01-21-ppk",
+   "saat": "önceki kayıt",
+   "neden": "anket/swap beklentisi bulunamadı"
+  },
+  "polymarket_resesyon": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "bulunamadı"
+  },
+  "polymarket_kalshi_brent_esik": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "Kalshi günlük Brent pazarı var (kxbrentd) ama eşik olasılıkları okunmadı"
+  }
+ },
+ "oynaklik": {
+  "altin_gvz": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "ima edilen oynaklık bulunamadı"
+  },
+  "brent_ovx": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "ima edilen oynaklık bulunamadı"
+  },
+  "bist100_gerceklesen": {
+   "deger": 22.0,
+   "kaynak": "data/quant/gunluk/*.json + https://www.bloomberght.com/piyasalarda-gunun-ozeti-21-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798421",
+   "saat": "21.12.2026",
+   "not": "GERÇEKLEŞEN, yıllıklandırılmış √252, n=16 getiri (iş günü aralığına göre ölçekli), 21.12 dahil"
+  },
+  "brent_gerceklesen": {
+   "deger": 39.4,
+   "kaynak": "aynı",
+   "saat": "21.12.2026",
+   "not": "GERÇEKLEŞEN, yıllıklandırılmış √252, n=17 getiri (iş günü aralığına göre ölçekli), 21.12 dahil; 90,91 ile"
+  },
+  "altin_gerceklesen": {
+   "deger": 25.0,
+   "kaynak": "aynı",
+   "saat": "21.12.2026",
+   "not": "GERÇEKLEŞEN, yıllıklandırılmış √252, n=17 getiri (iş günü aralığına göre ölçekli), 21.12 dahil"
+  },
+  "usdtry_gerceklesen": {
+   "deger": 1.1,
+   "kaynak": "aynı",
+   "saat": "21.12.2026",
+   "not": "GERÇEKLEŞEN, yıllıklandırılmış √252, n=13 getiri (iş günü aralığına göre ölçekli), 21.12 dahil; yönetilen kur, bariyer için güvenilir değil"
+  }
+ },
+ "takvim_7gun": {
+  "olaylar": [
+   {
+    "tarih": "2026-12-23",
+    "olay": "ABD Kasım kişisel gelir/harcama (PCE; çekirdek beklenti %+0,2 aylık, %3,3 yıllık) ve 3. Çeyrek GDP 3. tahmin",
+    "kaynak": "https://arastirma.isyatirim.com.tr/wp-content/uploads/2026/12/Kapanis_Raporu_18-12-2026.pdf"
+   },
+   {
+    "tarih": "2026-12-28 (Pazartesi, tarihi metinde yok)",
+    "olay": "Nasdaq-100 endeks değişikliği yürürlüğe giriyor",
+    "kaynak": "https://arastirma.isyatirim.com.tr/wp-content/uploads/2026/12/Kapanis_Raporu_18-12-2026.pdf"
+   },
+   {
+    "tarih": "2027-01-21",
+    "saat_tsi": "14:00",
+    "olay": "TCMB PPK (pencere dışı)",
+    "kaynak": "https://www.endeks24.com/veri-gunu/2027-01-21-ppk"
+   },
+   {
+    "tarih": "2027-01-27",
+    "olay": "FOMC karar günü (pencere dışı)",
+    "kaynak": "https://public.com/prediction-markets/fed-decision-in-jan-2027-ai8kiz3"
+   }
+  ],
+  "bulunamayan": "22-29 Aralık için TÜİK Aralık TÜFE, ABD istihdam, OPEC+ tarihleri kaynaklı doğrulanamadı. Nasdaq-100 değişikliğinin kesin tarihi ve ABD-Çin ticaret ateşkesi bitiş tarihi metinde yok."
+ },
+ "gozlem": "21.12 TR kapanışı BloombergHT+Aposto'dan. Çelişkiler (Brent, ons) notlarda. TCMB kuru, TR getirileri, FedWatch, Polymarket, OVX/GVZ yok. YÖNTEM NOTU: gerçekleşen oynaklık bugünden itibaren iş günü aralığına göre ölçekli hesaplanıyor (önceki günlerde ardışık olmayan günler ham sayılıyordu, bu yüzden dünkü %45,5/%34,7 ile doğrudan kıyaslanmaz)."
+}
