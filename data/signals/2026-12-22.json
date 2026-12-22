@@ -236,11 +236,87 @@
    "class": "ZAYIF",
    "event": "Motorin zammı (beklenen, İst. Avrupa 89,20 TL); Basra tanker/Irak takip olayları; HMRC 8,5 milyon kişilik veri sızıntısı; 2027 bütçesi TBMM'de kabul; ABD kış fırtınası elektrik kesintileri; OpenAI deneysel model; ASML hisse düşüşü.",
    "rationale": "Beklenen gelişme, tek kaynak ya da haber kapısı <4 → data/zayif-sinyal.json."
+  },
+  {
+   "id": "iran-irak-intikam-petrol",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-11-11-motorin-90": [
+     28,
+     24
+    ],
+    "pk-2026-11-18-abd-iran-ateskes": [
+     6,
+     6
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.22,
+   "K": 3,
+   "onem": 0.66,
+   "turkiye_bagi": 2,
+   "event": "İran, Irak'ta 3 İranlı ve 1 Iraklının öldüğü İHA saldırısından ABD'yi sorumlu tuttu, karşılık sözü verdi; Irak Başbakanı aracın İHA ile vurulduğunu doğruladı; İran BAE'yi BMGK'ye taşıyacağını açıkladı; petrol %3+ yükseldi, Brent 90 $ üstü.",
+   "rationale": "Karşılık sözü bedelsiz sinyal → ateşkes sorusu oynamadı. Petrol yükselişi + 22.12 motorin zammı → motorin-90 LR 0,8 (28→24). S×K 0,66 → Story/Dosya; Story yapılmadı → Dosya 5. madde. Hikâye zaten bugünkü ana akış konusu.",
+   "sources": [
+    "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872",
+    "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+    "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes",
+    "https://www.aa.com.tr/en/economy/oil-prices-jump-over-3-as-middle-east-tensions-threaten-supplies/4167461",
+    "Reuters, Bloomberg, Yahoo Finance (akış kümesi 22.12 17:01 UTC)",
+    "https://qz.com/brent-crude-above-90-iran-tanker-attacks-122226"
+   ],
+   "yonlendirme": "Dosya 5. madde"
+  },
+  {
+   "id": "sirbistan-olu-20",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Sırbistan patlayıcı fabrikası patlamalarında (13.12) ölü sayısı 20; Rusya müdahaleyi reddediyor.",
+   "rationale": "Haber kapısı 4, soru yok (tavan) → olasılıksız Dosya 6. madde; Peki Biz? yok, Neden Önemli.",
+   "sources": [
+    "https://www.euronews.com/2026/12/22/death-toll-from-serbian-explosives-factory-blasts-climbs-to-20-interior-minister-says",
+    "https://www.aa.com.tr/en/europe/death-toll-from-factory-explosions-in-serbia-rises-to-20/4167210",
+    "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement",
+    "AP, BBC, Reuters (akış kümesi)"
+   ],
+   "yonlendirme": "Dosya 6. madde"
+  },
+  {
+   "id": "zayif-aksam-22-12",
+   "aksam": true,
+   "class": "ZAYIF",
+   "event": "Ukrayna FP-7 'ilk başarılı' vuruş açıklaması (ilk muharebe kullanımı Ekim'de duyurulmuştu, yenilik düşük); Kim'in 2027 nükleer genişleme çağrısı (beklenen); Eisenkot–Trump görüşmesi (sonuç henüz yok); Hegseth'in Kongre'ye çağrılması; ABD antrasit kömürüne %100 gümrük; Suudi Arabistan'a 12 mlr $ erken uyarı sistemi satışı; Maradona doktorlarına hapis (dava); OpenAI deneysel model kapatma (çıkar çatışması alanı).",
+   "rationale": "Haber kapısı <4, beklenen adım ya da sonuç henüz yok."
   }
  ],
  "ogle": {
   "tarama": "22.12 07:00 → 12:30 TSİ (sabah penceresinde kaçan 21.12 akşamı haberleri dahil)",
   "ana_akis": "yok",
   "not": "Ana akış adayı çıkmadı (S×K ≥1,4 olay yok); sabahki Kuveyt/Irak Olay ve Cevap'ı kuyrukta. Yeni soru açılmadı (açık soru tavanı aşılı). Sicilde güncelleme yok. Ses ve İz formatı 07.12'de kapandığı için aday satırı eklenmedi (Anayasa §10.6)."
+ },
+ "aksam": {
+  "tarama": "22.12 12:30 → 20:30 TSİ",
+  "olay_ve_cevap_12+": "yok",
+  "not": "Önem ≥12 (ya da S×K ≥1,4) yeni olay çıkmadı. Sayfa gövdeleri okunamadı (WebFetch izni yanıtsız); olgular ≥2 bağımsız yayıncılı akış başlıkları ve arama sonuçlarına dayanıyor. 2031 endeksleri değişmedi (risks.json/history.json'a dokunulmadı). Sicil: motorin-90 28→24."
  }
 }

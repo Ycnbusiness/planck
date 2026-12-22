@@ -1,6 +1,6 @@
 {
  "date": "22 ARALIK 2026",
- "lede": "Çip denetimleri Kongre'den geçti, Çin ve Avrupa'dan tepki; BM geçici genel sekreter; 'Made in EU' ertelendi; ECB'den acil durum nakdi önerisi.",
+ "lede": "Çip denetimleri Kongre'den geçti, Çin ve Avrupa'dan tepki; BM geçici genel sekreter; 'Made in EU' ertelendi; ECB'den nakit önerisi; İran'dan karşılık sözü ve petrolde yükseliş; Sırbistan'da ölü sayısı 20.",
  "items": [
   {
    "tag": "ABD · Çin · Çipler",
@@ -26,7 +26,7 @@
     "https://finance.yahoo.com/markets/article/china-accuses-us-of-abusing-export-controls-in-response-to-new-chip-restrictions-220146618.html (Çin Dışişleri sözcüsü, 21.12)"
    ],
    "ogle_guncelleme": "2026-12-22 öğle",
-   "editor": "Öğle editörü (ayrı alt çalıştırma) 1. tur: DÜZELT — Çin'in çip şirketlerini çağırdığı bilgisi tek kaynak (FT; Reuters doğrulayamadı) ve tarih yanlış → çıkarıldı, resmi açıklamalarla değiştirildi."
+   "editor": "Öğle editörü (ayrı alt çalıştırma) 1. tur: DÜZELT — Çin'in çip şirketlerini çağırdığı bilgisi tek kaynak (FT; Reuters doğrulayamadı) ve tarih yanlış → çıkarıldı, resmi açıklamalarla değiştirildi. 2. tur: YAYINLA."
   },
   {
    "tag": "Birleşmiş Milletler",
@@ -89,7 +89,56 @@
    ],
    "ogle": true,
    "not": "Çıkar beyanı okura giden metne taşındı (editör 1. tur).",
-   "editor": "Öğle editörü 1. tur: DÜZELT — çıkar beyanı ve ECB bağlantısı eklendi."
+   "editor": "Öğle editörü 1. tur: DÜZELT — çıkar beyanı ve ECB bağlantısı eklendi. 2. tur: YAYINLA."
+  },
+  {
+   "tag": "İran · Irak · Petrol",
+   "ktag": null,
+   "title": "İran, Irak'taki ölümcül saldırı için ABD'yi suçladı ve karşılık sözü verdi",
+   "text": "Irak'ta bir aracın İHA ile vurulduğu saldırıda üç İranlı ve bir Iraklı öldü; İran saldırıdan ABD'yi sorumlu tuttu ve karşılıksız kalmayacağını açıkladı. Bölgedeki saldırılar yayılırken petrol fiyatları gün içinde %3'ten fazla yükseldi.",
+   "risk": "ABD ile İran, 15 Şubat 2027'ye kadar resmî bir ateşkes ilan eder mi?",
+   "from": 6,
+   "to": 6,
+   "deadline": "15.02.2027",
+   "pq": "İstanbul'da motorin litre fiyatı 31 Ocak 2027'de 90 TL'nin altında olur mu?",
+   "pp": 24,
+   "pdo": "22 Aralık zammıyla motorin İstanbul'da 90 TL sınırına dayandı; 1 Ocak ÖTV güncellemesi ve yükselen petrolle sayımızı %28'den %24'e indirdik.",
+   "soru": "pb-2026-11-11-motorin-90",
+   "hikaye": "hurmuz-iran",
+   "kaynaklar": [
+    "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872",
+    "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+    "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike",
+    "Bloomberg, AA, Reuters (Iraq PM; akış kümesi)",
+    "https://www.aa.com.tr/en/economy/oil-prices-jump-over-3-as-middle-east-tensions-threaten-supplies/4167461",
+    "Reuters, Yahoo Finance (petrol %3+, akış kümesi)",
+    "https://qz.com/brent-crude-above-90-iran-tanker-attacks-122226"
+   ],
+   "aksam": true,
+   "not": "Sayfa gövdeleri okunamadı (fetch izni); olgular ≥2 bağımsız yayıncılı akış başlıklarına dayanıyor. ABD saldırıyı resmen üstlenmedi, metinde iddia olarak İran'a atfedildi."
+  },
+  {
+   "tag": "Sırbistan · Avrupa güvenliği",
+   "ktag": "Sırbistan",
+   "title": "Sırbistan'daki patlayıcı fabrikası patlamalarında ölü sayısı 20'ye çıktı",
+   "text": "Sırbistan İçişleri Bakanı, 13 Aralık'ta bir patlayıcı fabrikasında yaşanan patlamalarda ölenlerin sayısının 20'ye çıktığını açıkladı. Olayın arkasında Rusya'nın olduğu yönündeki ABD istihbaratı kaynaklı haberleri Moskova reddediyor.",
+   "risk": null,
+   "from": null,
+   "to": null,
+   "deadline": null,
+   "pq": "",
+   "pp": null,
+   "pdo": "Sorumlu doğrulanırsa Avrupa'daki savunma sanayisi tesislerinin güvenliği yeniden gündeme gelir; bakılacak şey Sırbistan'ın istediği uluslararası soruşturmanın bulguları.",
+   "soru": null,
+   "hikaye": null,
+   "kaynaklar": [
+    "https://www.euronews.com/2026/12/22/death-toll-from-serbian-explosives-factory-blasts-climbs-to-20-interior-minister-says",
+    "https://www.aa.com.tr/en/europe/death-toll-from-factory-explosions-in-serbia-rises-to-20/4167210",
+    "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement",
+    "AP, BBC, Reuters (akış kümesi)",
+    "https://www.dailymaverick.co.za/article/2026-12-13-corrected-update-6-death-toll-from-serbian-blasts-rises-to-13-government-seeks-cause.md (Reuters, 13.12 tarihi)"
+   ],
+   "aksam": true
   }
  ],
  "question": "Sizce Türkiye 'Made in EU' otomotiv kapsamına 2027'de girebilir mi?"
