@@ -34,6 +34,7 @@ ABD, Kasım'da Çin'e uzaktan hesaplama erişimini kısıtlayan yeni bir çip ku
 | 2026-12-20 | ABD Senatosu | Nvidia skandalı sonrası çip ihracat denetimi tasarıları kabul, Temsilciler Meclisi'ne gönderildi | ayrışma ↑ | bedelli (yasama) | orta | CNBC, Reuters, Guardian, Bloomberg |
 | 21.12.2026 | Çin | Senato'nun çip ihracat yasalarına karşı önlem alacağını açıkladı | gerilim artışı | bedelsiz (henüz somut önlem yok) | zayıf | BBC, AA, CNBC |
 | 2026-12-20 | ABD Senatosu | Çip ihracat denetimlerini sıkılaştıran tasarılar kabul edildi, Temsilciler Meclisi'ne gitti; Çin karşı önlem sözü verdi | sıkılaşma | News sorusu yok (Quant nv-3 durduruldu) | orta | CNBC, Bloomberg Government, AA, BBC |
+| 22.12.2026 | ABD Temsilciler Meclisi | çip ihracat denetimi paketini 331-0 kabul edip Başkan'a gönderdi | ayrışma | bedelli (yasama oyu) | güçlü | AP, Reuters, Axios, NBC |
 
 ## Denge
 Kısıtlama yönü güçleniyor (bedelli kural + kaçakçılık bulgusu), ama Başkan'ın ticaret ateşkesine verdiği önem genel yasağı frenliyor: H200 askıya alma %29.

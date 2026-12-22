@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "sorular": [
   {
    "id": "risk-catisma",
@@ -921,7 +921,7 @@
    "mercekler": [],
    "on_otopsi": "Ticaret müzakeresi nedeniyle kısıtlama ertelenir.",
    "motor": null,
-   "p": 56,
+   "p": 61,
    "ilk_p": 30,
    "durum": "acik",
    "sonuc": null,
@@ -962,6 +962,12 @@
      "p": 56,
      "motor": null,
      "neden": "21.12: ABD Senatosu 20.12'de çip ihracat denetimi tasarılarını kabul edip Temsilciler Meclisi'ne gönderdi (CNBC, Reuters, Guardian, Bloomberg, Al Jazeera). Kriter BIS kuralı; yasa baskıyı artırır, LR ≈1,13"
+    },
+    {
+     "t": "2026-12-22",
+     "p": 61,
+     "motor": null,
+     "neden": "22.12: Temsilciler Meclisi 21 Aralık'ta çip ihracat denetimi paketini 331-0 kabul etti; Senato'dan geçmişti, Başkan'ın imzasına gitti (AP, Reuters, Axios, NBC, CBS, The Hill). Yasa BIS'e uygulama kuralı yükler; imza ve kuralın 31 Mart'a yetişmesi belirsiz. LR 1,25."
     }
    ]
   },
@@ -1345,7 +1351,7 @@
    ],
    "on_otopsi": "Yanılırsak en olası sebep: İran'ın zenginleştirilmiş uranyum konusunda taviz vermemesi ve anlaşmanın yazılı metne dönüşmeden 'statüko' olarak sürmesi.",
    "motor": 30,
-   "p": 20,
+   "p": 17,
    "ilk_p": 40,
    "durum": "acik",
    "sonuc": null,
@@ -1410,6 +1416,12 @@
      "p": 20,
      "motor": 30,
      "neden": "02.12: ABD Başkanı anlaşma aramadığını, savaşı beklemeye hazır olduğunu söyledi (CBS, WSAZ/Gray, INN). LR 0,8."
+    },
+    {
+     "t": "2026-12-22",
+     "p": 17,
+     "motor": 30,
+     "neden": "22.12: Rubio savaşın bitmesine yaklaşılmadığını söyledi; Kuveyt ve Irak'ta karşılıklı saldırılar. LR 0,8."
     }
    ],
    "bagli": "risk-catisma"
@@ -2657,7 +2669,7 @@
    ],
    "on_otopsi": "Yanılırsak: Şenzen zirvesi sonrası Çin aracılığı hızlandırdıysa.",
    "motor": 20.0,
-   "p": 7,
+   "p": 6,
    "ilk_p": 18,
    "durum": "acik",
    "sonuc": null,
@@ -2698,6 +2710,12 @@
      "p": 7,
      "motor": 20.0,
      "neden": "14.12 öğle: ABD'nin 13.12 gecesi Hengam adasındaki iletişim kulesini vurmasının ardından İran Devrim Muhafızları 14.12 sabahı Kuveyt'teki Ali Al Salem üssüne İHA saldırısı düzenlediğini açıkladı; Kuveyt Dışişleri 'tehlikeli tırmanma' ve egemenlik ihlali dedi (AP, Reuters, Al Jazeera, Euronews). Karşılıklı saldırı, ateşkes yönünde zayıf olumsuz: LR 0,8."
+    },
+    {
+     "t": "2026-12-22",
+     "p": 6,
+     "motor": 20.0,
+     "neden": "22.12: İran 21 Aralık gecesi Kuveyt'teki ABD hava üssünü füze ve İHA'larla hedef aldığını açıkladı, Kuveyt ordusu hava savunmasının devrede olduğunu bildirdi (Reuters, AA, Fox); Axios'a göre ABD Irak'ta İranlı hedefleri vurdu (Reuters, MEE); Rubio savaşın bitmesine yaklaşılmadığını söyledi (CNBC, Military.com, Asharq Al-Awsat). LR 0,8 (zayıf)."
     }
    ],
    "bagli": "on-catisma-abd-iran-anlasma"
@@ -2830,7 +2848,7 @@
    ],
    "on_otopsi": "Yanılırsak: ateşkes sorusunu da birlikte ıskalamışızdır; ya da İran ekonomik baskıyla tek taraflı açılışa gittiyse.",
    "motor": 18,
-   "p": 9,
+   "p": 7,
    "ilk_p": 18,
    "durum": "acik",
    "sonuc": null,
@@ -2865,6 +2883,12 @@
      "p": 9,
      "motor": 18,
      "neden": "17.12: IRGC 'yeni yönetim dönemi' ile kurallara uymayan gemilere boğazdan çıktıktan sonra da işlem yapılabileceğini duyurdu (Reuters/MarineLink, TASS, Iran International) — şartsız açılışın tersi yönde; LR 0,8."
+    },
+    {
+     "t": "2026-12-22",
+     "p": 7,
+     "motor": 18,
+     "neden": "22.12: Hürmüz'de gemi saldırıları sürüyor, Rubio çözüme yaklaşılmadığını söyledi; Kuveyt'teki ABD üssüne İran saldırısı. LR 0,8."
     }
    ],
    "bagli": "pk-2026-11-18-abd-iran-ateskes"
@@ -3292,9 +3316,13 @@
    "motor": 70,
    "p": 65,
    "ilk_p": 65,
-   "durum": "acik",
-   "sonuc": null,
-   "kapanis": null,
+   "durum": "kapandi",
+   "sonuc": 1,
+   "kapanis": {
+    "t": "2026-12-22",
+    "kaynak": "https://www.aa.com.tr/en/world/spacex-catches-starship-booster-in-16th-test-launch/4166618",
+    "not": "Starship Flight 16 21.12.2026'da kalktı (AP, AA, Space.com, Bloomberg; akış kümesi 20 yayıncı). Gövde metinleri bu çalıştırmada okunamadı (fetch izni); başlık düzeyinde teyit."
+   },
    "gecmis": [
     {
      "t": "2026-11-22",

@@ -12,6 +12,7 @@ _Doldurulacak._
 ## Rüzgâr kaydı (her yeni haber bir satır; bedelli sinyal ağır)
 | Tarih | Kim | Ne (kendi cümlemizle) | Yön | Bedel | Ağırlık | Kaynak |
 |---|---|---|---|---|---|---|
+| 22.12.2026 | SpaceX | Starship 16. test uçuşu kalktı, ilk kademe kuleye döndü | ilerleme | bedelli | orta | AP, AA, Space.com |
 
 ## Denge
 _Olumlu / olumsuz hangisi ağır basıyor ve neden._

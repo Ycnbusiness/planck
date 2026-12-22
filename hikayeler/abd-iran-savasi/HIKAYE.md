@@ -70,6 +70,8 @@ ABD ile İran arasındaki savaş Nisan 2026 ateşkesine rağmen düşük yoğunl
 | 20.12.2026 | bilinmiyor | Tahran'ın batısında Safadasht'ta araç patlaması: bir teknoloji uzmanı ve şoförü öldü; İran medyası suikast dedi, üstlenen yok | gizli operasyon iddiası | bedelli | zayıf | Tasnim/Fars via Times of Israel; Hürriyet, Sözcü, Milliyet |
 | 2026-12-20 | Bilinmeyen (İHA) | Irak sularında SHT2 tankeri vuruldu, enkaz Ophelia 1'e isabet; Basra'da pompalama geçici durdu | tırmanma (Irak sularına yayılma) | bedelli (ihracat kesintisi) | yüksek | Euronews, Reuters/etnet |
 | 2026-12-21 | Bilinmeyen | UKMTO: Hürmüz'de bir dökme yük gemisi ve bir tanker cisimlerle vurulup yandı, kayıp yok | tırmanma | bedelli | orta | Reuters, AA, etnet |
+| 22.12.2026 | İran | Kuveyt'teki ABD hava üssünü füze ve İHA ile hedef aldığını açıkladı; Kuveyt hava savunması devrede | tırmanma | bedelli (askerî eylem) | orta | Reuters, AA, Fox |
+| 22.12.2026 | ABD Dışişleri Bakanı | savaşın bitmesine yaklaşılmadığını söyledi | çözümden uzak | bedelsiz (beyan) | orta | CNBC, Military.com, Asharq Al-Awsat |
 
 ## Denge
 Olumsuz sinyaller ağır basıyor: iki taraf da sahada bedelli adımlar atıyor (saldırılar), olumlu sinyaller yalnız sözlü (10 Kasım 'savaş bitti' beyanı). Ateşkes sorusu 18→10'a indi (03.12); iki taraf da sahada bedelli adımlar atıyor, arabuluculukta yeni tarih yok. Bu yön, arabulucudan tarih gelene kadar değişmez görünüyor.

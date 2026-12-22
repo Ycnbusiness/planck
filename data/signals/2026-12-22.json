@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-22",
+ "scan_window": "21.12 07:00 → 22.12 07:00 TSİ",
+ "yontem": "Yöntem v2.2",
+ "hakem": {
+  "vadesi_gelen": [],
+  "kapanan": [
+   "pk-2026-11-22-starship-16 (evet)"
+  ],
+  "not": "Karne yenilendi (20 kapanış)."
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 1,
+  "yesil": 4,
+  "not": "2031 endeksleri değişmedi. Ana akış: Kuveyt/Irak saldırıları + Rubio açıklaması (S×K 1,98). Görev metni v1 (pekibiz.js, |Δ|×bağ×etki ≥12) diyordu; dün olduğu gibi TARAMA.md güncel kuralları (olaycevap2, S×K) uygulandı; eski formülle bütün olaylar 0 (2031 Δ yok). Web sayfa gövdeleri okunamadı (fetch izni); olgular ≥2 bağımsız yayıncılı akış kümeleri ve arama sonuçlarına dayanıyor. Editör (ayrı alt çalıştırma): üçü de DÜZELT → uygulandı; çip Story'si iptal (nv-3 Quant sorusu). Yeni soru açılmadı (açık 86 > tavan 70)."
+ },
+ "events": [
+  {
+   "id": "korfez-kuveyt-ateskes",
+   "class": "SARI",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-11-18-abd-iran-ateskes": [
+     7,
+     6
+    ],
+    "pk-2026-11-18-hurmuz-acilis": [
+     9,
+     7
+    ],
+    "on-catisma-abd-iran-anlasma": [
+     20,
+     17
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.66,
+   "K": 3,
+   "onem": 1.98,
+   "onem_eski": 0,
+   "turkiye_bagi": 2,
+   "etki": 3,
+   "event": "21.12 gecesi Kuveyt hava savunması füze/İHA tehditlerine karşılık verdi; İran ABD hava üssünü hedef aldığını öne sürdü. Axios: ABD Irak'ta İranlı hedefleri vurdu; Irak'ta Ketaib Hizbullah komutanı öldü. Rubio: savaşı bitirmeye yaklaşılmadı.",
+   "rationale": "Üç kısa vadeli soruda LR 0,8 (zayıf) → S 0,66; K=3 (akaryakıt, Körfez seyahati) → 1,98 ana akış. 2031 endeksi oynamadı (catisma 91). Eski formül |Δ|×bağ×etki = 0 (2031 Δ yok). Hürmüz/İran hikâyesi 2. gün üst üste (konu sınırı uygun).",
+   "sources": [
+    "https://www.usnews.com/news/world/articles/2026-12-21/kuwaits-army-says-it-is-responding-to-hostile-drone-and-missile-threats",
+    "https://www.aa.com.tr/en/middle-east/kuwait-says-air-defenses-responding-to-hostile-missile-drone-attacks/4166632",
+    "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
+    "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+    "https://english.aawsat.com/world/5355107-rubio-us-no-closer-ending-conflict-iran",
+    "https://www.military.com/rubio-says-us-is-not-closer-to-ending-iran-war-as-strait-of-hormuz-tanker-attacks-continue",
+    "Reuters + MEE: US struck Iranian targets in Iraq, Axios reports (akış kümesi (data/akis/son.json 22.12 03:33 UTC))",
+    "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048"
+   ],
+   "klasor": "posts/2026-12-22-korfez-kuveyt-ateskes"
+  },
+  {
+   "id": "kongre-cip-yasasi",
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "sorular": {
+    "nv-3": [
+     56,
+     61
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.22,
+   "K": 2,
+   "onem": 0.44,
+   "onem_eski": 0,
+   "turkiye_bagi": 0,
+   "event": "ABD Temsilciler Meclisi 21.12'de çip ihracat denetimi paketini 331-0 kabul etti; Senato'dan geçmişti, Başkan'ın imzasına gitti.",
+   "rationale": "nv-3 LR 1,25 (sicilde güncellendi). Story adayıydı; editör: nv-3 kanal quant, Quant yayını kapalı → sayısız Dosya maddesi, Story iptal.",
+   "sources": [
+    "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
+    "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
+    "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
+    "https://thehill.com/homenews/house/6295726-house-passes-chip-bills-export-controls-china/",
+    "AP, Guardian, Politico, AA, France 24/Reuters (akış kümesi (data/akis/son.json 22.12 03:33 UTC))"
+   ],
+   "yonlendirme": "Dosya 1. madde"
+  },
+  {
+   "id": "bm-gecici-genel-sekreter",
+   "class": "YEŞİL",
+   "risk": null,
+   "delta": 0,
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 6
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "BM Güvenlik Konseyi 21.12'de Catherine Pollard'ı geçici genel sekreter olarak önerdi.",
+   "rationale": "Haber kapısı 6; soru açılmadı (açık soru 86 > tavan 70) → olasılıksız Dosya maddesi.",
+   "sources": [
+    "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
+    "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+    "https://www.aa.com.tr/en/world/un-security-council-recommends-catherine-pollard-as-caretaker-secretary-general/4166670"
+   ],
+   "yonlendirme": "Dosya 2. madde"
+  },
+  {
+   "id": "made-in-eu-erteleme",
+   "class": "YEŞİL",
+   "risk": "avrupa",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-17-made-in-eu-turkiye": [
+     20,
+     20
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 3,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "event": "AB ülkeleri 'Made in EU' (Sanayi Hızlandırıcı Yasası) ortak tutumunda yine anlaşamadı; görüşmeler 2027'ye kaldı.",
+   "rationale": "Konsey tutumu ertelendi, Türkiye kapsamı açık; sayı değişmedi → Dosya.",
+   "sources": [
+    "https://www.bbc.com/turkce/articles/c8933pe0g1d6o",
+    "Sözcü, CNN Türk (akış kümesi (data/akis/son.json 22.12 03:33 UTC))"
+   ],
+   "yonlendirme": "Dosya 3. madde"
+  },
+  {
+   "id": "starship-16",
+   "class": "YEŞİL",
+   "risk": null,
+   "sorular": {
+    "pk-2026-11-22-starship-16": [
+     65,
+     "kapandı: evet"
+    ]
+   },
+   "S": 0,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Starship 16. test uçuşu 21.12'de kalktı; ilk kademe kuleye döndü.",
+   "rationale": "Hakem: soru kriteri (kalkış) karşılandı → kapatıldı EVET (Dedik %65 · Oldu). Taslak posts/2026-12-22-kapandi-pk-2026-11-22-starship-16.",
+   "sources": [
+    "https://www.aa.com.tr/en/world/spacex-catches-starship-booster-in-16th-test-launch/4166618",
+    "AP, Space.com, Bloomberg (akış kümesi (data/akis/son.json 22.12 03:33 UTC))"
+   ]
+  },
+  {
+   "id": "zayif-22-12",
+   "class": "ZAYIF",
+   "event": "Zayıf sinyal: Polonya'da Rusya adına sabotaj iddiasıyla 4 gözaltı (Euronews, AP); İspanya trafik idaresine siber saldırı (Reuters, Al Jazeera); IKEA tedarikçi kaynaklı veri sızıntısı (Euronews, AA); Romanya'nın Rusya'yı gemi saldırılarıyla suçlaması ve F-16'nın İHA düşürmesi (yalnız CBS, tek kaynak); ABD 10 yıllık faizi %5 (Quant alanı); Kongre savaş/terör tahmin piyasası yasağı; DNI seçim raporu (kurumlar, tek açıklama, doğrulama yok); Commerzbank yönetim değişikliği.",
+   "rationale": "Haber kapısı <4 ya da tek kaynak ya da soru/Türkiye bağı yok."
+  }
+ ]
+}
