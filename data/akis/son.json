@@ -1,26 +1,79 @@
 {
- "guncelleme": "2026-12-22T16:31+00:00",
+ "guncelleme": "2026-12-22T16:46+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2028,
+ "kume_sayisi": 2027,
  "hatali_akislar": {
-  "Times of Israel": "HTTP Error 503: Service Unavailable",
-  "Middle East Eye": "HTTP Error 503: Service Unavailable",
-  "Google News: Reuters": "HTTP Error 503: Service Unavailable",
-  "Google News: AP": "HTTP Error 503: Service Unavailable",
-  "Google News: Bloomberg": "HTTP Error 503: Service Unavailable",
-  "Google News TR": "HTTP Error 503: Service Unavailable",
-  "Google News World": "HTTP Error 503: Service Unavailable",
-  "Google News Business": "HTTP Error 503: Service Unavailable",
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 125,
+ "iki_kaynakli": 122,
  "kumeler": [
+  {
+   "baslik": "Security Council taps senior UN official Catherine Pollard as caretaker secretary-general",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "AP News",
+    "Euronews",
+    "France 24",
+    "The Times of Israel",
+    "© Bebeto Matthews, AP"
+   ],
+   "ilk": "2026-12-22T10:01+00:00",
+   "son": "2026-12-22T16:46+00:00",
+   "hikaye": [],
+   "puan": 11,
+   "linkler": [
+    {
+     "kaynak": "France 24",
+     "baslik": "UN Security Council picks interim chief",
+     "link": "https://www.france24.com/en/un-security-council-picks-interim-chief",
+     "zaman": "2026-12-22T10:01+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
+     "link": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
+     "zaman": "2026-12-22T10:46+00:00"
+    },
+    {
+     "kaynak": "© Bebeto Matthews, AP",
+     "baslik": "Security Council picks top official Catherine Pollard as interim UN chief",
+     "link": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
+     "zaman": "2026-12-22T10:46+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Security Council recommends senior UN official Catherine Pollard as caretaker secretary-general",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYzRqUTZMNWRDcGViNVBYS0xhMDhuc3RKYWJyTTFYNHdBTVBsMHItb2RDZGFMelJZZ2FwNENFMDRxZHhZdmx6RW9KdGVVYWdOUGNGWWV6a1lyd21FVGdaLWtNLW05N0xyMndYOVUzZkxVNHNQSWgzNjFCRFZQbUZKdl9HTzdxYzA3UUs4Z3FicEJPd2ZzdXc2aUk1di1IcE5ZdkdVaWRnUFVQSVBFenRVQ1I4dG1JWGpn?oc=5",
+     "zaman": "2026-12-22T10:46+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
+     "link": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+     "zaman": "2026-12-22T11:01+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "Security Council picks top official Pollard as interim UN chief",
+     "link": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+     "zaman": "2026-12-22T11:46+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Security Council taps senior UN official Catherine Pollard as caretaker secretary-general",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSWlfYm51MXo3UG1ESVBNSG9ldkhpOE8wbWxRQkgtN0Jnc2YxSUF5aFhoNXk3UzhlRFQxZ3Y3MmlLM1J3eUJzNW1IWS1hbHZLUmdYMWE3QkM4SXVnVlNPQzJVZTUwOUY4a09DSW5tSlBQT082akI3WG55cEFWOTBfdzJ6UEt4cU5FNl9NMjhwMF9rMGUzbldJT1RPSFJROE1uQmNwTE9LcF9wcERoVElfQndKWjg0c25iMDlYMXV2dVEwQzJtV1FEcnlaZ1VrSjF5MDhB?oc=5",
+     "zaman": "2026-12-22T16:46+00:00"
+    }
+   ]
+  },
   {
    "baslik": "Eisenkot to meet Trump for first time as PM, with Iran and Gaza topping agenda",
    "kaynak_sayisi": 4,
    "kaynaklar": [
     "BBC World",
-    "Guardian World",
+    "Euronews",
     "Middle East Eye",
     "Reuters"
    ],
@@ -38,10 +91,10 @@
      "zaman": "2026-12-22T06:15+00:00"
     },
     {
-     "kaynak": "Guardian World",
-     "baslik": "New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tuesday",
-     "link": "https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting",
-     "zaman": "2026-12-22T09:00+00:00"
+     "kaynak": "Euronews",
+     "baslik": "Trump and Eisenkot to discuss Iran, Gaza and Syria in first face-to-face talks",
+     "link": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks",
+     "zaman": "2026-12-22T07:01+00:00"
     },
     {
      "kaynak": "Reuters",
@@ -194,58 +247,6 @@
      "baslik": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOFBSOTdfUHRuZnVpamtLaXlaTFNEQXFBa3B3LXEzcXgwSi1ENFJtMnowUUljUHpIRTRpUDk0aXl0QnB1d0ZWeGlfdldvNG9qZWNZYXRuTnF2dEVrcXk0WDVqS19KRkVlZVZHUTRzR3pGS0VEa0dIUVlaZ3Z6NElqV0FBUHAyR0xYVEY0SktBSXFKOFE2ZHhDdmo5WnlGQTlGUjJKLTJOWWx1UWlrVU54d2FER2NQY3Mxd0hzY3BwZnhyUQ?oc=5",
      "zaman": "2026-12-22T12:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Security Council picks top official Pollard as interim UN chief",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "AP News",
-    "Euronews",
-    "France 24",
-    "© Bebeto Matthews, AP"
-   ],
-   "ilk": "2026-12-22T10:01+00:00",
-   "son": "2026-12-22T11:46+00:00",
-   "hikaye": [],
-   "puan": 9,
-   "linkler": [
-    {
-     "kaynak": "France 24",
-     "baslik": "UN Security Council picks interim chief",
-     "link": "https://www.france24.com/en/un-security-council-picks-interim-chief",
-     "zaman": "2026-12-22T10:01+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
-     "link": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
-     "zaman": "2026-12-22T10:46+00:00"
-    },
-    {
-     "kaynak": "© Bebeto Matthews, AP",
-     "baslik": "Security Council picks top official Catherine Pollard as interim UN chief",
-     "link": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
-     "zaman": "2026-12-22T10:46+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Security Council recommends senior UN official Catherine Pollard as caretaker secretary-general",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYzRqUTZMNWRDcGViNVBYS0xhMDhuc3RKYWJyTTFYNHdBTVBsMHItb2RDZGFMelJZZ2FwNENFMDRxZHhZdmx6RW9KdGVVYWdOUGNGWWV6a1lyd21FVGdaLWtNLW05N0xyMndYOVUzZkxVNHNQSWgzNjFCRFZQbUZKdl9HTzdxYzA3UUs4Z3FicEJPd2ZzdXc2aUk1di1IcE5ZdkdVaWRnUFVQSVBFenRVQ1I4dG1JWGpn?oc=5",
-     "zaman": "2026-12-22T10:46+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
-     "link": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
-     "zaman": "2026-12-22T11:01+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "Security Council picks top official Pollard as interim UN chief",
-     "link": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
-     "zaman": "2026-12-22T11:46+00:00"
     }
    ]
   },
@@ -538,7 +539,7 @@
    "hikaye": [
     "yz-ekonomisi"
    ],
-   "puan": 8.5,
+   "puan": 7.5,
    "linkler": [
     {
      "kaynak": "CNBC Top",
@@ -621,7 +622,7 @@
    ]
   },
   {
-   "baslik": "Nike terminates lifetime partnership with NBA star Kevin Durant",
+   "baslik": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
    "kaynak_sayisi": 3,
    "kaynaklar": [
     "Anadolu (EN)",
@@ -629,7 +630,7 @@
     "CNBC World"
    ],
    "ilk": "2026-12-22T15:31+00:00",
-   "son": "2026-12-22T16:01+00:00",
+   "son": "2026-12-22T16:46+00:00",
    "hikaye": [],
    "puan": 7,
    "linkler": [
@@ -650,6 +651,12 @@
      "baslik": "Nike terminates lifetime partnership with NBA star Kevin Durant",
      "link": "https://www.aa.com.tr/en/sports/nike-terminates-lifetime-partnership-with-nba-star-kevin-durant/4167598",
      "zaman": "2026-12-22T16:01+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
+     "link": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
+     "zaman": "2026-12-22T16:46+00:00"
     }
    ]
   },
@@ -753,47 +760,35 @@
    ]
   },
   {
-   "baslik": "Son dakika... Konya'da 6 katlı binanın çöktüğü anlar kamerada! Enkazda 2 kişi hayatını kaybetti",
+   "baslik": "Trump and Eisenkot to meet in Florida amid far-right violence in Israel | First Thing",
    "kaynak_sayisi": 3,
    "kaynaklar": [
-    "BBC Türkçe",
-    "Hürriyet",
-    "TRT Haber"
+    "Al Jazeera",
+    "Bloomberg.com",
+    "Guardian World"
    ],
-   "ilk": "2026-12-22T04:46+00:00",
-   "son": "2026-12-22T12:31+00:00",
+   "ilk": "2026-12-22T05:31+00:00",
+   "son": "2026-12-22T11:41+00:00",
    "hikaye": [],
    "puan": 7,
    "linkler": [
     {
-     "kaynak": "BBC Türkçe",
-     "baslik": "Konya'da altı katlı binada çökme: Bir kişi hayatını kaybetti",
-     "link": "https://www.bbc.com/turkce/articles/cqd00518dprjo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-22T04:46+00:00"
+     "kaynak": "Al Jazeera",
+     "baslik": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+     "link": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+     "zaman": "2026-12-22T05:31+00:00"
     },
     {
-     "kaynak": "Hürriyet",
-     "baslik": "Son dakika... Konya'da 6 katlı bina çöktü! Bir kişi hayatını kaybetti",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU1FZZW0wTWIwNTdfUWhjdkV3eGNmc0FxX3IweHBmeERnaDIybDkwQmJXSnBxd0dZMmRiaG40RlhwOWNMdUVPUmhEcmpZSTQzMXpSYi1FaUtCUEJySEpzRXR1b2RHOF9IVFE4MUtSSkxDM2ZzZ2ZSQ2RvTFBkbEZJOXJSVXpOajFW?oc=5",
-     "zaman": "2026-12-22T05:16+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch Israel's Eisenkot to Meet Trump at Mar-a-Lago: What to Expect",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTlpvRHVRRWJodjhyaE5PR1REWm5FOWR6NmN3WXU4dzhzSW9zd2QwNmxXYm53V29DZHBCSUVzNFNGZ1FhSF9BLWhTOEFiYTY2ME5ObGNubmhORmdnbHRPQzJ1NTlSRGY3WTZEMWV3OGxqamJqX2RZMGxnVkdqUWItWUhZM19kdmJRb0Y2WFlvWm1HYkJqMWxIcDhZVFlZaC0wYUE?oc=5",
+     "zaman": "2026-12-22T07:01+00:00"
     },
     {
-     "kaynak": "TRT Haber",
-     "baslik": "Konya'da bina çöktü: 1 kişi hayatını kaybetti",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlktX2cwSjItTEdPZlZVVk90cGszN2tKRWQ5LXd2VUpKLUpUTDQzSFJ3MGw2dWgtYXNmVU1OZzM0U0tGdlpocjRQa251TUhLMkRlMF9jREotZUI2UGhwVXEwa1JqejdkWW53Q2NyZnpBWndFN0VkWnZUbEpLQ0ZyYkRfdUJma3JwV2VrNzFvTjhkdFY0T3lRaHV3?oc=5",
-     "zaman": "2026-12-22T05:46+00:00"
-    },
-    {
-     "kaynak": "BBC Türkçe",
-     "baslik": "Konya'da güçlendirilen binada çökme: Bir kişi hayatını kaybetti",
-     "link": "https://www.bbc.com/turkce/articles/cqd00518dprjo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-22T09:16+00:00"
-    },
-    {
-     "kaynak": "Hürriyet",
-     "baslik": "Son dakika... Konya'da 6 katlı binanın çöktüğü anlar kamerada! Enkazda 2 kişi hayatını kaybetti",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcExQdEVNQzZlRm9FbDk0b3NwbkJIYi10ZUlmOGFMc25pV0doVy1rT0w4TGhyVXpLOENFUzNPcWlFZC1mM0RJY1RBaXN0Z0oxcGcxQUU4MXBVd2NORHdUSWVWTF9OUGRVRnNRN25rRkRQMkhYN080VFQtdTZfdlJxS3pyVE5lS0hrQ0V2VU93TQ?oc=5",
-     "zaman": "2026-12-22T12:31+00:00"
+     "kaynak": "Guardian World",
+     "baslik": "Trump and Eisenkot to meet in Florida amid far-right violence in Israel | First Thing",
+     "link": "https://www.theguardian.com/us-news/2026/dec/22/first-thing-trump-eisenkot-meet-florida-far-right-violence-israel",
+     "zaman": "2026-12-22T11:41+00:00"
     }
    ]
   },
@@ -827,6 +822,34 @@
      "baslik": "2 SpaceX shares arrive in millions of Trump Accounts for children",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zQXNST2lzenF6bXJOd09JR3BacDZVYVI1ZU9RWE5Ra3RQbXdta3NwN2t5ZzE4cjVtdG1ubm1DWDRSOXFoX0VZVmItRllhbFd1YUp4WTBCcDdSYXRZN3JNcE1YNjNFVm5hQkliRVd0RmVDcHQxUUE?oc=5",
      "zaman": "2026-12-22T10:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Zelenskyy Says US Air Defenses to Arrive in Ukraine Soon After Trump Call",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-22T16:46+00:00",
+   "son": "2026-12-22T16:46+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Ukraine expects new air defense interceptors after Trump call: Zelenskyy",
+     "link": "https://www.aa.com.tr/en/europe/ukraine-expects-new-air-defense-interceptors-after-trump-call-zelenskyy/4167630",
+     "zaman": "2026-12-22T16:46+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Zelenskyy Says US Air Defenses to Arrive in Ukraine Soon After Trump Call",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdTVRZW1USVFrWUQ0cGdyUUJRYTVseFFxUmlCMmhfVVpsUjNjVy0yTVRnZHlINDc5Z0UzRnpFdGpJcUxrZzczOFNnMHdNT0ZSanl0c3BzLTFNMlBqQUdRN2h2MUc1U1ZXTTVNNDNfY1VvdFFoTFg0OEVVbWN1QUREZUhrMGpHbE1lWXNUaFdZaTU3TG1VRE5ubnI1WFpDcnlTR2dDZzk5N3pBalptenFZaEFvVQ?oc=5",
+     "zaman": "2026-12-22T16:46+00:00"
     }
    ]
   },
@@ -889,40 +912,6 @@
      "baslik": "Assassinated Iranian scientist led country’s chemical weapons program – report",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcklIT3lVcHJRRHdjNG1vVEF5LVI5MVJ2Vkx4QkU1akRjMHR0ZXlEZzl4NGJ6OFZySUtIVmxnTHNQeHhLVmN5UWxGcm0yYzQyQ3hhT2Jsci1SYl9UWGtWd1FmdDE0N2JhcXBueHVpZ0dHYWQ0SmRIaGMzanVmX1UzSTJzZmluQW5SQTBDWTMzWEFhQ0w3bDI1aWpLeTktdGlDdTdIWDJVYklhQdIBrwFBVV95cUxOdjE2NWFGdXNzZl9kcG9LbERWcmU2aXRDNzhjRFkyMnVDTU9jcFF0cG0tMkMxbUR5SkVZWDY5eE52Ti1jbGFLZlgzNVJGNVMyODNoZ3F6c1BVZkMxZkNWWm5uLXdrR1gyZnZsR2I1ZHI1cGFFck5ZY0Ryb1BnVy1fRjVFajB2ZVJzOWZEWm5wSmtiTmV0V0tDWHdXTVQ2RW5pUFpLRWY1OTVMdXRnS2xr?oc=5",
      "zaman": "2026-12-22T16:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "El Niño: Trending News, Latest Updates, Analysis",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "Reuters"
-   ],
-   "ilk": "2026-12-22T05:01+00:00",
-   "son": "2026-12-22T15:45+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Iran War: Latest Breaking News, Updates & Analysis",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDQl9maHF3TGc5aDRLUTZvYnItQng0VFlfR0FGMTJjSjdTOUJNdk5OalhBWWRzMGJjd19EWDVBczRfLVIxVC1MOFBIZw?oc=5",
-     "zaman": "2026-12-22T05:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Middle East Crisis: Trending News, Latest Updates, Analysis",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OZVFKb2hjVVl2eWx3dkk4dnFfWndTR0g3SGE4X0JIQ045U1hIcjFYTHZ3ajM0b0oxMWtOcmFZNWxXT3M1VHZoYmNJMjBWM1dIVDlKMkkwOVhfYXM?oc=5",
-     "zaman": "2026-12-22T08:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "El Niño: Trending News, Latest Updates, Analysis",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yZmVvWHkxYVUwMGVyWU9XUTlKZU9kV0FDaTRLWVJzQUFBeWFnVWNXNHlxZzJJZ19taUw3ZzRvdXk0bG02Qi1KejdBSkM?oc=5",
-     "zaman": "2026-12-22T15:45+00:00"
     }
    ]
   },
@@ -1864,10 +1853,10 @@
    "baslik": "North Korea adopts new measures to bolster nuclear forces, Kim says",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Anadolu (EN)",
+    "Euronews",
     "Reuters"
    ],
-   "ilk": "2026-12-22T04:46+00:00",
+   "ilk": "2026-12-22T08:31+00:00",
    "son": "2026-12-22T11:31+00:00",
    "hikaye": [
     "kore-yarimadasi"
@@ -1875,10 +1864,10 @@
    "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "North Korea has taken ‘additional decisive measures’ to bolster its nuclear posture: Kim",
-     "link": "https://www.aa.com.tr/en/asia-pacific/north-korea-has-taken-additional-decisive-measures-to-bolster-its-nuclear-posture-kim/4166695",
-     "zaman": "2026-12-22T04:46+00:00"
+     "kaynak": "Euronews",
+     "baslik": "North Korea's leader Kim vows to bolster nuclear forces at year-end party meeting",
+     "link": "https://www.euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting",
+     "zaman": "2026-12-22T08:31+00:00"
     },
     {
      "kaynak": "Reuters",
@@ -1997,72 +1986,6 @@
      "baslik": "Iran vows revenge over 'assassinations' in Iraq",
      "link": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf",
      "zaman": "2026-12-22T10:48+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Gadi Eisenkot to meet with Trump in Florida",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Bloomberg.com",
-    "France 24"
-   ],
-   "ilk": "2026-12-22T05:31+00:00",
-   "son": "2026-12-22T10:01+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
-     "link": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
-     "zaman": "2026-12-22T05:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Israel's Eisenkot to Meet Trump at Mar-a-Lago: What to Expect",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTlpvRHVRRWJodjhyaE5PR1REWm5FOWR6NmN3WXU4dzhzSW9zd2QwNmxXYm53V29DZHBCSUVzNFNGZ1FhSF9BLWhTOEFiYTY2ME5ObGNubmhORmdnbHRPQzJ1NTlSRGY3WTZEMWV3OGxqamJqX2RZMGxnVkdqUWItWUhZM19kdmJRb0Y2WFlvWm1HYkJqMWxIcDhZVFlZaC0wYUE?oc=5",
-     "zaman": "2026-12-22T07:01+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "Gadi Eisenkot to meet with Trump in Florida",
-     "link": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida",
-     "zaman": "2026-12-22T10:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "BBC World",
-    "Reuters"
-   ],
-   "ilk": "2026-12-22T05:01+00:00",
-   "son": "2026-12-22T09:46+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Nigeria closes Niger border crossings amid migrant influx, security fears",
-     "link": "https://www.aa.com.tr/en/africa/nigeria-closes-niger-border-crossings-amid-migrant-influx-security-fears/4166696",
-     "zaman": "2026-12-22T05:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Nigeria shuts some Niger border crossings over refugee influx",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSXZ2Qjk5eWxaSlFUN2VnakZERGpNelM1aVYyRGdFaVU4ekQ0MzBBRW5yRFBwOHEtbE9ObjJ0VW5DYlBNVzV2SnFYTWhlaE1XVjBBZ0dQaVBWckEyTW9lM0xPNEUzYUVPeVFmZExhZEIwcDhIc19HUlU0MkdSa3NvSG9HWHU5QTBTZFJkbGpsSlVSUzVTNWo1dUhFLXNUV3VTbVhsNzhMTnNETmNjdDBR?oc=5",
-     "zaman": "2026-12-22T08:16+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-     "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-22T09:46+00:00"
     }
    ]
   },
@@ -2276,34 +2199,6 @@
    ]
   },
   {
-   "baslik": "Trump and Eisenkot to discuss Iran, Gaza and Syria in first face-to-face talks",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Euronews"
-   ],
-   "ilk": "2026-12-22T05:16+00:00",
-   "son": "2026-12-22T07:01+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
-     "zaman": "2026-12-22T05:16+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Trump and Eisenkot to discuss Iran, Gaza and Syria in first face-to-face talks",
-     "link": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks",
-     "zaman": "2026-12-22T07:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "China summons chipmakers, weighs response to new US export restrictions",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2356,6 +2251,58 @@
      "baslik": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPalBHV2FaRWxiZjVReHJ1Ml9lODhwRmJSZHhRUmRVNlpCSkFnelNXMHZHZ09RbzFQY1FXN2lVaVRhZjNaY25pc3hfLUdsN1ZTalNSN3U4RWNRMWVIRVppdEthWm5KVlprMHBzTW53akM5RjJCZWNwZkhGdXJ0MC1RMzVsTEc0bndOTW1YbUk2eFNVM3VpUVNWRk5EQUw0RERSbVE?oc=5",
      "zaman": "2026-12-22T06:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "US military is carrying out exercises in the Caribbean Sea near Cuba",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-22T09:01+00:00",
+   "son": "2026-12-22T16:46+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "US military conducts training exercises near Cuba: Report",
+     "link": "https://www.aa.com.tr/en/americas/us-military-conducts-training-exercises-near-cuba-report/4167018",
+     "zaman": "2026-12-22T09:01+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "US military is carrying out exercises in the Caribbean Sea near Cuba",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFpKSHBOV3RBdV9TMG10dk5tR28weFphZllZTjNPWHlCS3VyU0lTSUdZbWswVXdLU1pYdHJJV19zeGZ5cnFLV3l6ZWl6RmtUdEpEdkVQdlozT3VtWkpqU2lNa2xHS1AyTmdyX0RIQ0owbjRTUV96bXgxNDFDOFJ4dlM0d0hIbmx2ZjBRNmstam1hdlRTOFNmdmc5Rm5qbXZKMnJqcQ?oc=5",
+     "zaman": "2026-12-22T16:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "A man is found guilty of threatening former Prince Andrew near his home",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-22T15:23+00:00",
+   "son": "2026-12-22T16:46+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Man found guilty of threatening Andrew Mountbatten-Windsor",
+     "link": "https://www.theguardian.com/uk-news/2026/dec/22/man-guilty-threatening-andrew-mountbatten-windsor-alex-jenkinson",
+     "zaman": "2026-12-22T15:23+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "A man is found guilty of threatening former Prince Andrew near his home",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZDdsV3dHdmpUaTJMNU95c1IzTlhfN3dNczdKeGc2VTh6UmxVZzd0WFhwZ2N6MFR6TUQ3dGE0aHB5eTg2RzBzQTFyR0lLQmh0RHFGQTkyODk4cnc0OUlRVDM1ZzM2WlhxS2h5U0R0SlRidE9SNFpJeEJiNEtmcXR1M2ZYNlpnYnNsaFd3b3FHY2UyUQ?oc=5",
+     "zaman": "2026-12-22T16:46+00:00"
     }
    ]
   },
@@ -2736,38 +2683,6 @@
    ]
   },
   {
-   "baslik": "Judge orders release of woman arrested by ICE on jet bridge at Seattle’s airport",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Guardian World"
-   ],
-   "ilk": "2026-12-22T04:46+00:00",
-   "son": "2026-12-22T14:00+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle’s airport",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaFdtSFctR2hhWlR4N3o0b0lsUEJxc2tKZ2l4TG5UaFd1VW5KZWJNOVVvNm85clljdlBraVdpRXk3bUFGbEFQUWk0Sk5pLWw1S0FnVTZXZ0J2Z3lhV2xmUUtzMTdpOWpJWnM4WXIzcnpVRVZlYlA0ak5KUDJYMnNqOURycHE2dmRSY1dGR09BS1d2ejBFMHlQblMzNll2ZjRQQU8wUmx3?oc=5",
-     "zaman": "2026-12-22T04:46+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle’s airport",
-     "link": "https://www.theguardian.com/us-news/2026/dec/22/ice-detention-seatac-airport-release",
-     "zaman": "2026-12-22T14:00+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Judge orders release of woman arrested by ICE on jet bridge at Seattle’s airport",
-     "link": "https://www.theguardian.com/us-news/2026/dec/22/ice-detention-seatac-airport-release",
-     "zaman": "2026-12-22T14:00+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "U.K. man gets life sentence for drugging, raping wife and advertising her for sex with others",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3008,32 +2923,6 @@
    ]
   },
   {
-   "baslik": "Al-Hilal’s Watkins dismisses Premier League return amid Man United link",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Reuters"
-   ],
-   "ilk": "2026-12-22T05:16+00:00",
-   "son": "2026-12-22T13:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Al-Hilal's Watkins dismisses reports of Premier League return",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUmdtUFNETzNPR0lNb18zOUN0UTdxMllwY0JJVXpGOXZFcTl2cVRzbXg4QjBDMWRpTkV5VkNnc1F4NzhyQkppYTY0all3UThMWnBBYVdWODFqNU1OaXVzUEhMSi16NS1MN0ZCZ2hCaDRJQkhscUd1eHg4OUxGYmdxZFY1TFA5WU5UTlJVZUZQUm9nWnJqaGVkQmFNYmNYTTFlaUlkZ1h6aHMtM0U?oc=5",
-     "zaman": "2026-12-22T05:16+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Al-Hilal’s Watkins dismisses Premier League return amid Man United link",
-     "link": "https://www.aljazeera.com/sports/2026/12/22/al-hilals-watkins-dismisses-premier-league-return-amid-man-united-link?traffic_source=rss",
-     "zaman": "2026-12-22T13:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Italy’s opposition parties agree to joint platform to challenge Meloni in 2027 election",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3222,28 +3111,398 @@
    ]
   },
   {
-   "baslik": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
-   "kaynak_sayisi": 2,
+   "baslik": "State Street Industrial Select Sector SPDR ETF (XLI.P) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Al Jazeera",
     "Reuters"
    ],
-   "ilk": "2026-12-22T09:16+00:00",
-   "son": "2026-12-22T10:31+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-22T12:46+00:00",
+   "son": "2026-12-22T16:46+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
      "kaynak": "Reuters",
-     "baslik": "Argentine court to deliver verdict in Maradona homicide trial",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdXByLWtRc251cWFkSnQydHVTOU1nYU1zb096Nml3M2tXMXdpbERKM3d2dkFyZF9nTDl3S2xFczJIZEo4aWNsaVRrUmMyYUFxYzhiLTEyN3U4Y0VzR09tcDNmNlBKTmFRQjRtVml0UTBwdW1JejFmSEhMUVduNXl1NUxybERoVDBWZld1bjI5WTJkQlVES2FpeFVUTXhsalBhRFNmNjdhdnA?oc=5",
-     "zaman": "2026-12-22T09:16+00:00"
+     "baslik": "State Street SPDR S&P Pan Asia Dividend Aristocrats UCITS ETF (ZPRA.F) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pdlV4UHI0YnFkZ0ZPdHdGQjhfN3lVanNMalZndU5WUHF6X2g5NXdScjM4XzhiY2p6QkctYmpLcVRNS0ktcmJKSlpJclZDZVg1VV9vS296YWM2UlhULUZvSkhjam1LQ0JoaldV?oc=5",
+     "zaman": "2026-12-22T12:46+00:00"
     },
     {
+     "kaynak": "Reuters",
+     "baslik": "Global X Asia Pacific High Dividend Yield ETF (3116.HK) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11Q2Z5UmF2azIxeTh1SFB3U3pnVFBwRFhJR00yVjA2VS03amg1TmJDT2t2SVpST2hENzFNVEpZSG93clZxWDVaOGFNWkJnRVZ2aXYwaDYwSEVZOVVwOXdzdzVYWDVfRjRDSmVOZA?oc=5",
+     "zaman": "2026-12-22T13:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "State Street Industrial Select Sector SPDR ETF (XLI.P) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzSzZOWmxBMEFqdmRVTWs3R0tNNUMzbGF3M2lKcjVDbmJiOWNieU9MMkZOcGpmRThlLUs1OXh4ZmhYX3dXZkJWWE9IcXJMRFRVUHRWMElHTWc5cEhNSlVZM3g5bndMZ0RfZXlB?oc=5",
+     "zaman": "2026-12-22T16:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Nurul Ilham Binti Anwar, Unioleo Holdings Bhd: Profile and Biography",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-22T12:46+00:00",
+   "son": "2026-12-22T16:46+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Kai Choon Mok, Unioleo Holdings Bhd: Profile and Biography",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tX0M3dlVSM0VHdlRwLTBCakpyaldUMHRscXgzb0ZkOVdvWU1mX1VrUnJiTThSbEwzX1JHRS1jX3BvUVlSTUFVX0YwZU1pTk14Ry1WQi15RnRKWE1Xb0E?oc=5",
+     "zaman": "2026-12-22T12:46+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Unioleo Holdings Bhd",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12d2VNTU5UV3pzWlFHYlJuWWd2RWQwSFNQbHU0RUM2UkhzOEo2WG9CdHdQTEhSNFdSdU5GT0pabTdDelJtb1MzN01uQzRlVm9JdjFBYk00X2txT2pmNkpKMTln?oc=5",
+     "zaman": "2026-12-22T13:46+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Nurul Ilham Binti Anwar, Unioleo Holdings Bhd: Profile and Biography",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fd25xZl9RS2Vlc185TEJ3S2dTRnptZ2VrNVg3Y25sd1Z6dHY4cG5rQUdRSUZ6WmkwMUtLWmxTZFM2TElxRGtrSjFHWlVOZmJXazZwZ3k1Q2xuUmNleEE?oc=5",
+     "zaman": "2026-12-22T16:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Kasımpaşa-Malatya Yeşilyurt SK maçı CANLI İZLE | Ziraat Türkiye Kupası 5. tur",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "A Spor"
+   ],
+   "ilk": "2026-12-22T13:46+00:00",
+   "son": "2026-12-22T16:46+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "A Spor",
+     "baslik": "TÜMOSAN Konyaspor-Eminevim Ümraniyespor maçı CANLI İZLE | Ziraat Türkiye Kupası 5. tur",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcEFhVkJCR1hJSkVqN1h6aDc5eU1xZlBSNDVVRUI5X3VHZnJvVVh2THBvR3hHM2RWSS1KYThyaXNkRXlKSmlYSlVDSUZZeFlEMlVWRk9BYmpNRW9TR3dGZGR4NUw3LWZxWXREc0kwRFNEV3VzOUFfd0xhd2FmM0FSOHR6a2gyTmV3M19sa050ZlNUbzc4b2hwWG44YUN2NUlJNmpfZnRoZHB1YzFxODlsTW1xS2dZc3VGM3lkUGVVcnFQZ1NFdWhwMFo2ZkptUkE?oc=5",
+     "zaman": "2026-12-22T13:46+00:00"
+    },
+    {
+     "kaynak": "A Spor",
+     "baslik": "Kasımpaşa-Malatya Yeşilyurt SK maçı CANLI İZLE | Ziraat Türkiye Kupası 5. tur",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZTdXNzJhRjRXaUlzeVZiYVU5SHhsbE1JXzFjOTB6cHBXamt3MDdsaHltNzYtTFZmWkhuaEVXbkF4d0tfcVB1NW9QY0VNWlNNVjhpX1JnM0M4MDgwQ2JUR3JRdW9PdmlKSnZyQ1hla1l0S1Jwa2lURXk2ZFdZU3doYVYzWjRDQTNmQmF4dy1KOFlTWHNJTWs5SGVlZk1SZFBHZ2I4eWVOVENHU21NbFNDM3l0MlluYUN0Vnk4eXBLZVpPTjQ?oc=5",
+     "zaman": "2026-12-22T16:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Global X AI Semiconductor & Quantum ETF (CHPX.OQ) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-22T15:31+00:00",
+   "son": "2026-12-22T16:46+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi",
+    "abd-ekonomi-fed"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Global X US 710 Year Treasury Bnd Idx ETF Class A (HTB.TO) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ycGFNYjBEVmN3ekhvSkJqcTNCRGwxZjV0dWdZbE9wdHB3ZE9UVHlZcDhPMjlYOWJZQTNWM280bFBneTNHMHo4VVgtRlJwNFFGY1kzVDR6YWVKMk01X0NtNGhjSV9LbHRZeVdr?oc=5",
+     "zaman": "2026-12-22T15:31+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Global X AI Semiconductor & Quantum ETF (CHPX.OQ) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KQWpiWmk1QUxSMVIzRlFiUVF0SlFuMTgzMGtYVFg2Z0ktdU1jYkdDeHA3OWN4czBCZFo0S0tHWUdSWmMzM1czeDBSYkw4cjhsU2h0dXF2dDdxTVlLd3gw?oc=5",
+     "zaman": "2026-12-22T16:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Al Jazeera"
+   ],
+   "ilk": "2026-12-22T16:46+00:00",
+   "son": "2026-12-22T16:46+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
      "kaynak": "Al Jazeera",
-     "baslik": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
-     "link": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
-     "zaman": "2026-12-22T10:31+00:00"
+     "baslik": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+     "link": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
+     "zaman": "2026-12-22T16:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Iran’s IRGC says it struck US Patriot missile defense system at Kuwait airbase",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-22T16:46+00:00",
+   "son": "2026-12-22T16:46+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Iran’s IRGC says it struck US Patriot missile defense system at Kuwait airbase",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdHhNbGxJTHk1N0VyWUo4WDMtRUZQa1pUcjI5X3VxSG5ZTG42LTFZR0ZlUFl4WGdHeWhmV2UxN2E2b2Ridy1YS2VYUGExMGlxQldZbGwtREM2b1FZWEJkeWQ5UzZfUk5Od2N4M1lMZWkxS0puVllnTTZQMUczOU9NSlE1OHI5czdsT1FSZlJJUFZtN0J5RHdCX1g0Mlh3VnoxaExJN2ZiVkpWYU1H0gGyAUFVX3lxTE1ublFKVUxnblpVVGxnXzVkTDJQUVhwQXdFR2hjRXJVV2xfQnVKUHZaSGZyT0l4UHZVcHFybHE3ZkpiYndya1d1ZjVDSk9SdjIzX1oybmtRVWJ4TTBuMmZkR1NSV2UtOTJRY3dmNnFyRkVUdEk4NjNMc1ZCNXA1ZnBfY0M4MDlwMGlCbWRwdlQxTFpaNG1RSl9ya2Ria0JHZjdYb281Wk9YUEhQRXJqM3VtR0E?oc=5",
+     "zaman": "2026-12-22T16:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Wall St falls as chip export curbs jolt AI trade",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-22T16:46+00:00",
+   "son": "2026-12-22T16:46+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Wall St falls as chip export curbs jolt AI trade",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+     "zaman": "2026-12-22T16:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "FIE relocates events from EU countries amid Russia, Belarus eligibility dispute",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-22T16:46+00:00",
+   "son": "2026-12-22T16:46+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "FIE relocates events from EU countries amid Russia, Belarus eligibility dispute",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNmR0QXlvRElwMTljb0tKLUtORm1IUmdCeGhSZG0zZTY2MjR5elRueThLZVdPTWNmVzRMb3RRYTdLUnB2bzY3d3E2Y3oyXzJCZDk4ckJIZUdnVU10NmRaTzdkeWM3dk5KQldBZUlnbWFGOFlEdmNjZjRzUl8tX3JCdDZjRW1LNW0yTmVvUUdjTlFtanRNTi1WMmVrdF9vNTI0bjlYSFZ2MzhWZHdQR2g1V2JKc2FCM1U?oc=5",
+     "zaman": "2026-12-22T16:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Canadian dollar hits 11-day high as Middle East attacks boost oil prices",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-22T16:46+00:00",
+   "son": "2026-12-22T16:46+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Canadian dollar hits 11-day high as Middle East attacks boost oil prices",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbGxZN0xkNHdKVGNjNlQ0cWE1MThsYXB2OUxrWm8tckZTVVRMUUZjRFF4Q2w1NmtxUlF0MGFMZFJwLXJpcmhZNTVhTk9oYkNpbmdPNEh4MDV5d0NCMnU2TVY0UDR1QkF2YllQaF8zNkt0WE9TWnNMbzlSX0JwMUU1WTBTTFZxNHRsbXV5YmtocS1PWTBvbmdKZGs0Q2FmY01xZENaN013VG1CRzViY2dmd25wYW83SEU?oc=5",
+     "zaman": "2026-12-22T16:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Employee training crucial for workplace AI success, says consultant leader",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-22T16:46+00:00",
+   "son": "2026-12-22T16:46+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Employee training crucial for workplace AI success, says consultant leader",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKbHdIeEJkODhNRkEwUFJfb1NEbm9IR2VCN3o2cDg4WWpYYXlEdFBhQ1NzRnVsMUxpMWlLTTV1YUFiWHBPc1V1MExrUktzSnp0bm9mT2xZTW10MFlqVWt3eEJHRWNnQQ?oc=5",
+     "zaman": "2026-12-22T16:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Court dismisses $3 billion lawsuit against Nestle brought by former Thai partners",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-22T16:46+00:00",
+   "son": "2026-12-22T16:46+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Court dismisses $3 billion lawsuit against Nestle brought by former Thai partners",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYVB3VFFsaGpWWGR2ZkpSUkNBUXljdWNrNU41V0FfZ29ySmtOSFBWV0NtM3l3dmhycnk2alFMNEloQ1dEaHNPRVVYVlJOclRFaXJqcTNweUk3am5PWkx3dEVNZW9lVG9wNGFpaDEybThhRDRjU3hkbm5GRDFDdjloWVE5a0p4U2dUcU1SOW5xMkdSVWY0NDYxRzh2dV9XajZTRFZrV1lFYVVLSXVidnBPSEdPYlFxbm9NM1BSQ1VILUF3NjBpZ0ZsMnl6TENTdw?oc=5",
+     "zaman": "2026-12-22T16:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Fencing events moved from Europe after sanctions clash with Russian athletes’ participation",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "AP News"
+   ],
+   "ilk": "2026-12-22T16:46+00:00",
+   "son": "2026-12-22T16:46+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Fencing events moved from Europe after sanctions clash with Russian athletes’ participation",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR2pWU1h3NjVRY1M5NDN4NkJkMUs3SnNxRlNhTldRVElKbGlnbXBRbVg1NE03OXJCTS1yRDhaYjdOT3FBMFo2NkVKMEtyOTY1a0FRd1JTNHl0RkRuUHgtbUV0MGlCSG5UbHY2OG9DSllrSEVsMDdLUXZfRlIyV3BLVWZLOVZuTXk4b3N2Q3dRZEpPbjVySmFFa0ozVlZQdlJKY2ZmRktB?oc=5",
+     "zaman": "2026-12-22T16:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Drops for Nvidia and other chip stocks threaten Wall Street’s 4-day winning streak",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "AP News"
+   ],
+   "ilk": "2026-12-22T16:46+00:00",
+   "son": "2026-12-22T16:46+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Drops for Nvidia and other chip stocks threaten Wall Street’s 4-day winning streak",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZVlBd2dPOFhqWXZGVWtla3JZOHlhbDdxVlphdzYzWEZWZVc2YjFYOWxuVUhXbXRGSnliajNYR0R3R2kyLW81Y0RhWEdpbjBWalY3M1IzZ25UeHBrTF8wTDllRUxDYWdpaVJDNHpyVkVWamZiWk9GLWg1eS1QbndFczNjUUQ0UnNVSUZvT0JIZ25hTHhDbVp2cFF1MA?oc=5",
+     "zaman": "2026-12-22T16:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Chip Selloff on Export Rules, Nvidia's Succession Plan, More",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-22T16:46+00:00",
+   "son": "2026-12-22T16:46+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Chip Selloff on Export Rules, Nvidia's Succession Plan, More",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUDJZb0ZxNzRXNmc3WFZEZGxyTDgtU0NzYXZBVTA4d2tidVJIRi1SWDRwVlBHRnRGMTluSFBMQjBQTkgyZkxDTGMtY0JZems0UEk2NmQ5dnZuY2hSb3hsbXFCSnF3b3FOVm9wTFBTeVQzUlA5MDNTQ2FaQUlKaFJZSmxiSEQ0QUxVdnRmTUtKdjZ2bF9wUzZXQ0lieTNVb21UaWZpTkR0TFF5UQ?oc=5",
+     "zaman": "2026-12-22T16:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ukraine Unveils $100 Million Plan With US Fund for Real Estate",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-22T16:46+00:00",
+   "son": "2026-12-22T16:46+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Ukraine Unveils $100 Million Plan With US Fund for Real Estate",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUHhQU1AtalhkVXJxQ2szTWlxbjg1aDlNU0FTNFdIUjVfa0lYNWpzYlp6TmE3eGY5eXFNaVJzTkJoTlB3c1dBSS03S3l4M3dWbjNpakRONzdfTWYxNHhQWlJCSklGaUdHdU9ldFotb0h5dHZXN0FSNlJ1RnRGTlBUTDg2dXZQTFQ5d1NHZ3pfOUE5Slh5Zy1WajFLcTJUMnpzbkxrT3ZzYnRJS2Y3ejg0WjF3?oc=5",
+     "zaman": "2026-12-22T16:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Kılıçdaroğlu'ndan Cumhurbaşkanı Erdoğan'a destek: \"Doğru buluyoruz\"",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "İnternet Haber"
+   ],
+   "ilk": "2026-12-22T16:46+00:00",
+   "son": "2026-12-22T16:46+00:00",
+   "hikaye": [
+    "turkiye-abd-savunma"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "İnternet Haber",
+     "baslik": "Kılıçdaroğlu'ndan Cumhurbaşkanı Erdoğan'a destek: \"Doğru buluyoruz\"",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ1hKaVR4Z2tTZ1FiUU1zVHFHM292bU1CS2RTamY5MEFkb3dQRktTZ2YybG9zbFBXNGV0cG5oUXFxbjVla1lpWGRFZEp3NW5UWmlrT3BHallESUtuUEg5X3RLYWRSUFo0ZHZac3pPUDVjMGhzczI2ZWdZN3dnUTltMVM5dE5PX2Y3eVNPLVJXV1NGNTY3ckFPY3A1ZE1GSk5Rc1Z5ZVhvZXg?oc=5",
+     "zaman": "2026-12-22T16:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Altın fiyatı petrol kıskacında",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberght"
+   ],
+   "ilk": "2026-12-22T16:46+00:00",
+   "son": "2026-12-22T16:46+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberght",
+     "baslik": "Altın fiyatı petrol kıskacında",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuVzVtVDhFNmNLbzVJSjBlOTRiOVJBY2NXcnVkRGlxeXBGMnFrWGpNbmhUYk9IaFpsOXdUSmJoX1JwZG9OMDJmbDF1V05WY3lPYjg3U1hGUDM5eFhoNzdWNVNzelNjZ2F6T2JPc0REaVRWVmFV?oc=5",
+     "zaman": "2026-12-22T16:46+00:00"
     }
    ]
   },
@@ -3370,147 +3629,6 @@
    "kaynaklar": [
     "Reuters"
    ],
-   "ilk": "2026-12-22T06:15+00:00",
-   "son": "2026-12-22T16:16+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Leverage Shares 2X Long Anthropic Daily ETF (ANUU.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zNGczdUo4QktpZVowSUp2U3MwejlQRkVlOFZaNVcyNjlNbUF6d1hCNlpSMmRlVjhiRldrT3BidHMtdFZ3OElkdWF2Y2lLYmpZak1jdVdyZVQ?oc=5",
-     "zaman": "2026-12-22T06:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Leverage Shares 2X Long DUOL Daily ETF (DUOG.O) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45c09pZkhHaUR6cnJUaDJjdjhKQ2tjbVVSbnV2aTRvM0hjeUNMd3RxbG0wUkwwbXJKMkk0S1lyRy1vRmF4Y3dlczh4RThlNUE5aGNUYkI3Ymo?oc=5",
-     "zaman": "2026-12-22T06:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Corgi UCTT 2x Daily ETF (UCTX.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vNzdxelRqc3dHY3BDWnNrWEJNQ3pDZEd6Szk4WnRWUmRmR3ZKRXpTZEtUSTFHT1RKWGpRdmhHYVBtUmlxRHZKeUJlMXlMNEp1cWF5R2xjVkw?oc=5",
-     "zaman": "2026-12-22T06:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Corgi ACLS 2x Daily ETF (ACLZ.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsb0FtMzRydWpXSXJBR3dzZE9sT0JKbFdyS1dSbGhwU2tUa0RzVUgwb2FsVWZEYnVCM1BfQ3JsZmRKWHBtM0dUVjhMT20zanJDQVF6blZtVDE?oc=5",
-     "zaman": "2026-12-22T06:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Leverage Shares 2X Long USAR Daily ETF (USGG.OQ) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rdE8xT1hNT1RPWkVOallmUDcyUUR3UU12QW5TU3UxZGpHbEdHc2NySjZGODZjcFFVeXpJRkdGaUlqWW9mY05rd1Zod2hRU2JxazZBdzU4N3I0Zw?oc=5",
-     "zaman": "2026-12-22T09:31+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Leverage Shares 2X Long GLW Daily ETF (GLWG.O) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80dE1DY3otemc3alhNd3J5aGVKZmV2bm44Q284bHlTTE9YTUVfYWh0bEJjNVJLb19UckhVVGdyZU5KSk1SbjE2VExydXdhTkY2dWtHZWtNVlI?oc=5",
-     "zaman": "2026-12-22T12:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Leverage Shares 2X Long UNH Daily ETF (UNHG.OQ) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JU0lKbzVQWG5uem5rdFlxSEdyU292dnFWMFVlM2FtV2x4aHQyV3NpVVFJNjc1NzYwbzNtam9xSmlzTEpnTl9qYmJBdV9yYWNDcm1rem5KY2hfYXYzUWpzMDlxeENoaFlWS3l6cw?oc=5",
-     "zaman": "2026-12-22T16:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Leverage Shares 2X Long COHR Daily ETF (COHH.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FeVF0MURlUllXTjVRUHhpNnhMdlVzS1BUZGI2T3RmcEM3aXBlRVJZU2ZWbDdiWGJGdjdNTmZoTVpzU0EzUDUtS0VfV0M5UVd1dVBVMm8zWjk?oc=5",
-     "zaman": "2026-12-22T16:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "JD Health International Inc (8ZN.H) | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-22T06:45+00:00",
-   "son": "2026-12-22T16:16+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Medican Enterprises Inc (MDCN.PK) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuWlVXZC1sNmQzYlBPaXJmbWlDQVRtRE1PeDFIdURSS19XNEVGN0k0RG9nal9UZHVFR2hpeG9JN3lwSkVZLXlKYWlsX21sTnhpcVpqUXM5ekExY29kclBqOWk5SnROX0pOWHY3VA?oc=5",
-     "zaman": "2026-12-22T06:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Reading International Inc (RDIB.B) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSX1Y3WE5zRF9nRG8xT0hoeGxfdEhIcmNZSVdVMG9JN181U2t2VG9sczBZLWJMMjZqZkZwSUF2bnNEVmttUXdNNTF2dWZPN3ZTNDlQaU1iQWU4LWlmRjlBTlV4dmtOeEp4c2p0QS1jd3R2UQ?oc=5",
-     "zaman": "2026-12-22T06:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "STAG Industrial, Inc. (SW6.F) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTeHJjTWYzUW1xSHFmaXdxeF93TkxzLTEwX2NpNlFNaHVHRjZleGdSUTVrdWZQSml1TFdkcVdZWXRWUGFvZy0yZ044UHpWYUhHSm56UENVa0ZNM3hIY1RxWV9HbnQzSk5KZGc?oc=5",
-     "zaman": "2026-12-22T06:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "JD Health International Inc (8ZN.H) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XYjhHY0hQd2lNTXFuQWZGWkdfMlVWaDctYy1uSy1PR09sT1prNW5sUlVHemdtd3pwcFBSbWUzeHB3TW1yQ2JMa1Iwb1E4c2F2bHVOXzBWZGxBQ1Q2?oc=5",
-     "zaman": "2026-12-22T16:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Medlive Technology Co Ltd (MDLVY.PK) | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-22T13:31+00:00",
-   "son": "2026-12-22T16:16+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Bozhon Precision Industry Technology Co Ltd (688097.SS) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpT0dnWWZ3YUEyUVZIZmZGMUo0Z1M3Y3EwalpsVE5ndk54S2V1TXM2YlU5TFk5dWtKTmx1ZDljOHpNdll5RGtKUkt4TlE3MUdDMURBVzhYeEFDUjFLTndfbllLX0pXaGFmTDNhZkROQQ?oc=5",
-     "zaman": "2026-12-22T13:31+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Alien Metals Ltd (UFO.L) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MTzBTZ29FX0pLMU8xQmt1bF9uRjdWRUVEZVYyVEFIUXE1LUJ4TmZyZnlIMTNIZmJwRFpvNldNdVZPeUtrTTl4M21YQ05Ia1dsOUFIb3BrV3hNV01jc19DQ2tQYmVoVFNhdXc?oc=5",
-     "zaman": "2026-12-22T13:31+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Enterprise Metals Ltd (ENT.AX) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EZFNoelRPbFBVVFVUZnd3WEt2VHBRdHlIUnM3Tmd6X2d4SDBINHg2Q2w0VWxsQlJHZTNGNnNzV3hubUtIZEtONEp2RjFOenA1anlHdXpKMV9KM2hiOVh3aFpXWUI2MElFVVk4?oc=5",
-     "zaman": "2026-12-22T14:16+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Medlive Technology Co Ltd (MDLVY.PK) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81WmlMeVp2bWhTQXFHeE9tdHp2bEVoRDBubkhsNnJRZ29RSDBmSmVJQXZUUExWUGNoV0QtaWE3SXdsUkRIckprMlBNUkF3UDVubU5TWC1KNlczTnhXalJhcQ?oc=5",
-     "zaman": "2026-12-22T16:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Tradr 2X Long Ceg Daily ETF (CEGX.N) | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
    "ilk": "2026-12-22T15:16+00:00",
    "son": "2026-12-22T16:16+00:00",
    "hikaye": [
@@ -3526,14 +3644,20 @@
     },
     {
      "kaynak": "Reuters",
-     "baslik": "iShares US Telecommunications ETF (IYZ) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3U09fMVFxTDdjVnl5am9DZWp0bVZuWHJmN0hsMFRFTzhKX2xEWG9McFNuUEtWLWNUUFdlSlNBUmRkdWdJeVJlVjJKMkROUTVoOG12Vm5zWjRIM0V0NFdLUXhrcGhpZnM?oc=5",
+     "baslik": "2533.J3 - | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM0NmSzhveWdmeWdVcGE3VE9BXzZpM0Z3QTNQWndQSGZ5UlhvWU5kaDBNYUpXRjJMa1VoaWd5VHVpS0NOcXdWdWQ3NkEyRjZpV05sNXM1a1RhQmVrS0RCM09hblc0a1p1MDdnS3FyRC1FVE45QW5ZWTliejZuZ3B4enJyQ3NtWF9V?oc=5",
      "zaman": "2026-12-22T15:31+00:00"
     },
     {
      "kaynak": "Reuters",
      "baslik": "Tradr 2X Long Ceg Daily ETF (CEGX.N) | Stock Price & Latest News",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XU2d1Y0U5bWZsRmNSalR2WXh2dnNHT3FlY1hqSmZqbS1Vb1lvdHoybzN0OEN1bkxmeUk4WkRsNXVIUDI4djFUV3k2emtHQVBnOEFkQXUzUHhIbXd5NE5NandrZlRJcGVkb2dz?oc=5",
+     "zaman": "2026-12-22T16:16+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Leverage Shares 2X Long COHR Daily ETF (COHH.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FeVF0MURlUllXTjVRUHhpNnhMdlVzS1BUZGI2T3RmcEM3aXBlRVJZU2ZWbDdiWGJGdjdNTmZoTVpzU0EzUDUtS0VfV0M5UVd1dVBVMm8zWjk?oc=5",
      "zaman": "2026-12-22T16:16+00:00"
     }
    ]
@@ -3661,6 +3785,63 @@
      "baslik": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcVcxUmhjb0JkMUFQNXIzdm5KLThjNkdSZmEtYjIwZXJveEdtRlZoRXpVSTgwTnZFbkk3cGFYX3VsWG83WVh3NnBRa0ZDTUxrM0NPeWhoZjFBc09DU0xMNldodlJYOWliQU1mZklJSm5BS1NYbFp0Qm1tREd4QVNvNHVDVk1IOGI3bmZYV1NtaW1sWWlmTTM1TnF0dFJod2NGXzRDNGZyR3FSMzFtRFBqOXhEOA?oc=5",
      "zaman": "2026-12-22T16:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Leverage Shares 2X Long UNH Daily ETF (UNHG.OQ) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-22T06:15+00:00",
+   "son": "2026-12-22T16:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Leverage Shares 2X Long Anthropic Daily ETF (ANUU.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zNGczdUo4QktpZVowSUp2U3MwejlQRkVlOFZaNVcyNjlNbUF6d1hCNlpSMmRlVjhiRldrT3BidHMtdFZ3OElkdWF2Y2lLYmpZak1jdVdyZVQ?oc=5",
+     "zaman": "2026-12-22T06:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Leverage Shares 2X Long DUOL Daily ETF (DUOG.O) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45c09pZkhHaUR6cnJUaDJjdjhKQ2tjbVVSbnV2aTRvM0hjeUNMd3RxbG0wUkwwbXJKMkk0S1lyRy1vRmF4Y3dlczh4RThlNUE5aGNUYkI3Ymo?oc=5",
+     "zaman": "2026-12-22T06:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Corgi UCTT 2x Daily ETF (UCTX.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vNzdxelRqc3dHY3BDWnNrWEJNQ3pDZEd6Szk4WnRWUmRmR3ZKRXpTZEtUSTFHT1RKWGpRdmhHYVBtUmlxRHZKeUJlMXlMNEp1cWF5R2xjVkw?oc=5",
+     "zaman": "2026-12-22T06:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Corgi ACLS 2x Daily ETF (ACLZ.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsb0FtMzRydWpXSXJBR3dzZE9sT0JKbFdyS1dSbGhwU2tUa0RzVUgwb2FsVWZEYnVCM1BfQ3JsZmRKWHBtM0dUVjhMT20zanJDQVF6blZtVDE?oc=5",
+     "zaman": "2026-12-22T06:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Leverage Shares 2X Long USAR Daily ETF (USGG.OQ) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rdE8xT1hNT1RPWkVOallmUDcyUUR3UU12QW5TU3UxZGpHbEdHc2NySjZGODZjcFFVeXpJRkdGaUlqWW9mY05rd1Zod2hRU2JxazZBdzU4N3I0Zw?oc=5",
+     "zaman": "2026-12-22T09:31+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Leverage Shares 2X Long GLW Daily ETF (GLWG.O) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80dE1DY3otemc3alhNd3J5aGVKZmV2bm44Q284bHlTTE9YTUVfYWh0bEJjNVJLb19UckhVVGdyZU5KSk1SbjE2VExydXdhTkY2dWtHZWtNVlI?oc=5",
+     "zaman": "2026-12-22T12:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Leverage Shares 2X Long UNH Daily ETF (UNHG.OQ) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JU0lKbzVQWG5uem5rdFlxSEdyU292dnFWMFVlM2FtV2x4aHQyV3NpVVFJNjc1NzYwbzNtam9xSmlzTEpnTl9qYmJBdV9yYWNDcm1rem5KY2hfYXYzUWpzMDlxeENoaFlWS3l6cw?oc=5",
+     "zaman": "2026-12-22T16:01+00:00"
     }
    ]
   },
@@ -3916,6 +4097,46 @@
      "kaynak": "CNBC",
      "baslik": "Stocks making the biggest moves Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize & more",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd1hhX3dNMWtfTV96Y2ZJZGsxQUhzVXVsLWJENWRmOGNGVXJPdE1hSnRTOHVqbmEzdENCTEhPNjg3R3pJVTFPV2tZSGtMQkZ2TjZKNEZQTlpVR2h2TXQ5WTd3U2w2YVUyNjRiMHdqZlFqMFFLQ0QtZGcxZGNKcjFyeEgwOWoxS2Zic0NtNGRudl9yNVJ0VzhxYWxiN3JnUUw0czR4U3MxbDJJeWFxQXRMRm9EOWl5RnMw?oc=5",
+     "zaman": "2026-12-22T15:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Vitura Health Ltd (1CE0.F) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-22T15:01+00:00",
+   "son": "2026-12-22T15:45+00:00",
+   "hikaye": [
+    "yz-ekonomisi",
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Friedrich Vorwerk Group SE (VH2.DE) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxSFVBN0U4Nlg2OXltMU0xREUzWno2SU9KX3lPMFZuVG50R2Z2Wnh5Z2FpWDhucFU3LTdvSU54YzBMZHdIU1Z2WTI0WWFXRWE5dm5FTGVDNzM5R0lKNTBMZEZ2LS03eTQ?oc=5",
+     "zaman": "2026-12-22T15:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "WORXX.AX - | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBULXBTTHkzTEIyVXdWa0FXYnNJeURmMUhxc3ZrYkVRajVLb1FiMzRwd3V3Y2Y1UDEwVHBCSGVTUkNzdGpMaHhON3N4b19lX2xSSzBzeUxDWTBmaTRqQXU0dFZFNEczNzY3YTNyLU5BeTVUWThSSnBPeVNB?oc=5",
+     "zaman": "2026-12-22T15:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Sanai Health Industry Group Co Ltd (WUP0.SG) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXZ0Y1ZGTl9KMnR6MW55Z1ZZMlF4Q1gyamQxRG1YdHotX3ZSSkM0QmI2YTFHWjRhQlRUd28xT3dzaWJ5NzFyZFB6WXJCcVQ0SXdLYnJwRXVwRENMTW5FQlN1cXoyLWZOVUduZzM3dTE2OWlDeGROX0VvbFdyR2JvOQ?oc=5",
+     "zaman": "2026-12-22T15:16+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Vitura Health Ltd (1CE0.F) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zY2QxSVB4a0FJSjF6MHlYRnJfSTM5WnJaZnZfZVMwSm1GYm5Sa3pmNlRtTEtUcGVvVTAwdVByLVdCQl9MMTZiVGVkMF9wRERrQmFMT3ZONkpEX2g0X1E?oc=5",
      "zaman": "2026-12-22T15:45+00:00"
     }
    ]
@@ -4286,27 +4507,6 @@
    ]
   },
   {
-   "baslik": "Global X US 710 Year Treasury Bnd Idx ETF Class A (HTB.TO) | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-22T15:31+00:00",
-   "son": "2026-12-22T15:31+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Global X US 710 Year Treasury Bnd Idx ETF Class A (HTB.TO) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ycGFNYjBEVmN3ekhvSkJqcTNCRGwxZjV0dWdZbE9wdHB3ZE9UVHlZcDhPMjlYOWJZQTNWM280bFBneTNHMHo4VVgtRlJwNFFGY1kzVDR6YWVKMk01X0NtNGhjSV9LbHRZeVdr?oc=5",
-     "zaman": "2026-12-22T15:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "U.S. consumer confidence slumps this month as anxiety over inflation, job market persist",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -4346,6 +4546,45 @@
      "baslik": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5",
      "zaman": "2026-12-22T15:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "2922.JAX - | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-22T05:46+00:00",
+   "son": "2026-12-22T15:16+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Anthropic, PBC (ANT.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3cjQxUTJERUFDSmdLZlFneHF4bUFXQ19LblJ6b3pTaU1rZkdwRWtudUtwb3ppQnVqOE1jLTlCY01JZUpueEkyTlF3amNTcXVCZzZkeEZMeHlmQjBlbWxKOW9MR2hPUk9LTHAtMQ?oc=5",
+     "zaman": "2026-12-22T05:46+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "35221.KS%5EA96 - | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRUoydmctYy1mTDNFZ2ttYjV1M1R4WnhWTVNzYW9YWlNiMFU0bmc1QktTZkRBa0tfNVlIakVXZjFFS3ZHTTVYT093YUYwZUxkWmw3eWdYalJiMmI3bVVuY1FUU2oxTEVmbWp0NEFuUTI0ZFlMelkyQkNYZ3JGaTlJTmI0RQ?oc=5",
+     "zaman": "2026-12-22T05:46+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "2281.JAX - | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeXI5eHZxMlpEWmkyNzBVVlhZUlV2c2N4VExGYVNEZXdjNkc3Tzd5SzlZZENrVkxsRlVFTUw4X01QNWNkTXVQZVNUZk40YlRueHlkUGp3a3BxaFl6RUVhak1Pc0tfRHRRTkZFSGZJN09sMzNxU1BJUzEydjRyQ3FPclE5dkFVbndQcWc?oc=5",
+     "zaman": "2026-12-22T05:46+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "2922.JAX - | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YVnJzTGt1MzZVR3NORk5HS21MMkF2VWR6XzJRNl96eHFWd095TzB6MFMxbExkTXNKN1hmMHZ3aVpka0ZZdzgyUjF3UGEwYmZ6bDA2NDdrU3JvbjRtd25US2pQV3JoQlcxX2FKX2FLc3ExQm50WndmZTdzaw?oc=5",
+     "zaman": "2026-12-22T15:16+00:00"
     }
    ]
   },
@@ -4390,40 +4629,6 @@
      "kaynak": "Reuters",
      "baslik": "T-Rex 2X Inverse CRCL Daily Target ETF (CRCD.N) | Stock Price & Latest News",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZbUNPZmRtUml0MEhadEJXaklqbzdFcGo2bDFvQUY4MWhxR3ZRcTdQbjJPTGdOeWRLQUpqSGo4ZW5IYkhRSmdINFNsakIwQjF3TjZHOG1WbThMTDdraDVzVVF4MXB3ZGpxYnFj?oc=5",
-     "zaman": "2026-12-22T15:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Sanai Health Industry Group Co Ltd (WUP0.SG) | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-22T15:01+00:00",
-   "son": "2026-12-22T15:16+00:00",
-   "hikaye": [
-    "yz-ekonomisi",
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Greentown Service Group Co Ltd (GR1.F) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SWUc4SU9RTkd6TEE0ci1oV2N0NlpvQk4xNDB6TjJFSUszUWpjd0pab3Nqa2sxUURrRzBSdDFzZC1uT0NTbW5RNVowRURqSTlYR1UyWjBvVFdUQ1dtRVBpRTlMbWpPQQ?oc=5",
-     "zaman": "2026-12-22T15:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Scandium Canada Ltd (SCDCF.PK) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hVTVvY1ZNTy01ckNXM2RVMXZDSk1HRGducFBKN0d6RUYxT2g3WTRDRXVSeDRWdmM0WVhwUmVVSTNzMzUxME9KWjgyRk9vTTg3b0tEUGFrRkk2Z0puWURreWhVYjFWdXZEMWtvX3A4R3U?oc=5",
-     "zaman": "2026-12-22T15:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Sanai Health Industry Group Co Ltd (WUP0.SG) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXZ0Y1ZGTl9KMnR6MW55Z1ZZMlF4Q1gyamQxRG1YdHotX3ZSSkM0QmI2YTFHWjRhQlRUd28xT3dzaWJ5NzFyZFB6WXJCcVQ0SXdLYnJwRXVwRENMTW5FQlN1cXoyLWZOVUduZzM3dTE2OWlDeGROX0VvbFdyR2JvOQ?oc=5",
      "zaman": "2026-12-22T15:16+00:00"
     }
    ]
@@ -5167,45 +5372,6 @@
    ]
   },
   {
-   "baslik": "343A.JAX - | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-22T05:46+00:00",
-   "son": "2026-12-22T14:46+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Anthropic, PBC (ANT.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3cjQxUTJERUFDSmdLZlFneHF4bUFXQ19LblJ6b3pTaU1rZkdwRWtudUtwb3ppQnVqOE1jLTlCY01JZUpueEkyTlF3amNTcXVCZzZkeEZMeHlmQjBlbWxKOW9MR2hPUk9LTHAtMQ?oc=5",
-     "zaman": "2026-12-22T05:46+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "35221.KS%5EA96 - | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRUoydmctYy1mTDNFZ2ttYjV1M1R4WnhWTVNzYW9YWlNiMFU0bmc1QktTZkRBa0tfNVlIakVXZjFFS3ZHTTVYT093YUYwZUxkWmw3eWdYalJiMmI3bVVuY1FUU2oxTEVmbWp0NEFuUTI0ZFlMelkyQkNYZ3JGaTlJTmI0RQ?oc=5",
-     "zaman": "2026-12-22T05:46+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "2281.JAX - | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeXI5eHZxMlpEWmkyNzBVVlhZUlV2c2N4VExGYVNEZXdjNkc3Tzd5SzlZZENrVkxsRlVFTUw4X01QNWNkTXVQZVNUZk40YlRueHlkUGp3a3BxaFl6RUVhak1Pc0tfRHRRTkZFSGZJN09sMzNxU1BJUzEydjRyQ3FPclE5dkFVbndQcWc?oc=5",
-     "zaman": "2026-12-22T05:46+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "343A.JAX - | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlV2xveTQyTy1iZlhRTWd1amtWQzc3bWZsSEJGSlN3MHM1Nl9ma3RKM2JBSFRhb1pHMmVROE05ckF5dko0ZzdjZk5OTnpHNG52RzdINnc4SWRScENET0xxLWU0cHloeFF4ZU9KYThBR0Y3dmVtR0ZIUHQ4OWVDZw?oc=5",
-     "zaman": "2026-12-22T14:46+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Barnwell Industries Inc (BRN.A) | Stock Price & Latest News",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -5238,9 +5404,9 @@
     },
     {
      "kaynak": "Reuters",
-     "baslik": "Nike Inc (NKEm.BA) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RNWlvQ2NuM3liem16cWNaeG9uTWhaakNIQ1hkYkJZWnVwOTEwa2x6d19teU42VjlpcEllUUpjMFVjZkl4NFAxTGd0UkRKX0xaYjNWYVJadG9WczBvSFZfNS1pTjBWa0J2OV9Ua2ZPVE92WGM?oc=5",
-     "zaman": "2026-12-22T12:01+00:00"
+     "baslik": "373A.JNX - | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYy13VXowVkNfeWNmaXFYMTBKS2VMRUs1OW90U0hYWnB4U2NaTEVueDAyMnpEWTY5MmJCYTJyTlN0S2VBZkg4UlBXNmFEOG9QUzNwdG9lT1hnNTRsZXRnSmZnZG5LNkJuVWFVSVdMSTdzamQ1VGdhdTJRclJIVUl2eEFjblp4S2ZTRXc?oc=5",
+     "zaman": "2026-12-22T12:46+00:00"
     },
     {
      "kaynak": "Reuters",
@@ -5296,218 +5462,6 @@
      "baslik": "Eisenkot's office: There was no attack planned against Iran, we hope Netanyahu doesn't sabotage US visit",
      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNY2t0RDFPSWpwNEF6cnF2eWozeGZ6ZFdtSWRPYlU2dlVzRHpHZUwzNWlaS2h1bkVjam42RG1CV0lkYmdwbU8wTm0zbkJoZTMwbjQ3Nk8xVmxKdWt0X3RSTWZHelFqbGktNFRKcUQwU19DYko5Q3E1N01rYkV6T1lNVlVLOTJ1b0xsX3JTZWlXVHpLb1N6RGJpX2Y0WnRhdkNOS0dlUTltWXhISDJDaEg4cDBsRHNGUTdWRkpCbUljZGpKMnNJeU04UzE5eVBVb0ZfblNOTTQxc3A2bDdYejZv?oc=5",
      "zaman": "2026-12-22T14:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "France investigates Jewish schools over reports students volunteered at IDF bases",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-22T14:46+00:00",
-   "son": "2026-12-22T14:46+00:00",
-   "hikaye": [
-    "fransa-siyaset"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "France investigates Jewish schools over reports students volunteered at IDF bases",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVU5URkV4RWFsUjVfSmtRUm9YQVJlRFh2blA3aG83QWZDVVg2VTRLc2daOTZNVHNsdXZ1a1lmVGRYbW5PZmJjb0NpU3hmODJQNHJlZ3NicEp5aEh0MWVZT3BGRjFSMXVZS1RYcW50NUNMTFd3ZmREUG1CVExmcDgzRU5CLUVUQUU1WXhjZUVHUnpDYm9HNnM3Y2dNazU3bDIzVUFueG9IMTFERkpGZmxRYmtR0gG3AUFVX3lxTE9jNkV0bTRSRC1xa2xnWFNnTW4ydU5kY3RNczI4N08wRkFiUi0wOUN5bXo0QTJpNjBQSTRoSXVhbmQwM2dsRW9HSHcwem5SWUMwTVQ0d01QYUlackVhVnp6cVBScVltMkpHNmtxRmlPSVpHTDE2cEtwVExLWkxGelVCbGVxbm02THU5RWxYNGN0SmtMZnJ1Rm91Ty1ocGlyN1FSdndzbmN3UVpQS3oyelJGVXROM1pqdw?oc=5",
-     "zaman": "2026-12-22T14:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "US lawmakers urge selling 100 F-16s to Ukraine by 2030",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-22T14:46+00:00",
-   "son": "2026-12-22T14:46+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "US lawmakers urge selling 100 F-16s to Ukraine by 2030",
-     "link": "https://kyivindependent.com/us-lawmakers-urge-selling-100-f-16s-to-ukraine-by-2030/",
-     "zaman": "2026-12-22T14:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Kartlarda tarihi geri dönüş: Türkiye ilk kez açık verdi",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Odatv"
-   ],
-   "ilk": "2026-12-22T14:46+00:00",
-   "son": "2026-12-22T14:46+00:00",
-   "hikaye": [
-    "turkiye-ekonomi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Odatv",
-     "baslik": "Kartlarda tarihi geri dönüş: Türkiye ilk kez açık verdi",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbWdBUXhWMk9MSDJLek11Nm5xYmtXTzBpeG9oT1dvbmprdEdHWlpjd3I1WkQ5Zm9pb2ROcVUzRXNRcEZuVkJaN0lkNDBGNXNXLUhfTUhTQm9aZk9pZTJrQllOLUoyQ0h0Nmtya0RTQjhDNWRHMkZrSm1Dc1hjTjFEZ3F1bXRTMnJtSlJ0RVVuZUpBc2VN?oc=5",
-     "zaman": "2026-12-22T14:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Poland detains four suspected of Russia-linked arson plots",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Al Jazeera"
-   ],
-   "ilk": "2026-12-22T14:46+00:00",
-   "son": "2026-12-22T14:46+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Poland detains four suspected of Russia-linked arson plots",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeVZ3VjJNakMxMFlRaVAyN0EyVjRFenVQSEJiYkt3WU5udE85N0JwQW9QUTRZZ1drNnJlRjEzR1JMWnRUN0pwbWpPM2pkanA5OWdlS0dBbTZfbUZhOWJ4YkNlNktSWGRpLUljdVJqVHcta053d1lmcmRDRnFqWHIzZzZucTZ5YVV1eWp0MlIwWUR3S3FfdFpoMFNVeDhMNkpJbkHSAacBQVVfeXFMUFhnMUNPQ1pVOENTZFNRME0xWUVlOWo1QVZNVHBidjF2RlAtOEc4WlM0cW5ZS0owX3dKTFJiMWlnemNRTW4yeEtCWGNFZ1owdnhReUFvc0Y4RmhIVkVmQWdrRDctTmdSSHNuUWE2cENlS2tYX3Bpdm1rNm8zNmRROXMwN0NmMnBnSnlBNFFiY0FScTVmR0xsRi04dnBNWUY2a0Z4Q0NDVm8?oc=5",
-     "zaman": "2026-12-22T14:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Merz tells Lavrov Russia is not fighting Nazis in Ukraine, Moscow says yes it is and can prove it",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Yahoo"
-   ],
-   "ilk": "2026-12-22T14:46+00:00",
-   "son": "2026-12-22T14:46+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Yahoo",
-     "baslik": "Merz tells Lavrov Russia is not fighting Nazis in Ukraine, Moscow says yes it is and can prove it",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQei0zSTJqX3RpdUJ1WHdhZ0RVQ3VyRGxoNDEzVnBMQUZjQUFxQThRYU1YVUtEWnYxdEVXUWs2S0xyRFRmcFl2aWZHdllSMDVIYUdzYk9sUWFjVlJRSTZZblJiem5jMWpyZ1AtRERxb2FYMjd0UFFhbWkyeUNoQTJOaFVadG9WdThadnhJaFFoTTQtUQ?oc=5",
-     "zaman": "2026-12-22T14:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "JPMorgan Names Top 7 Semiconductor Stocks for 2027",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Yahoo Finance"
-   ],
-   "ilk": "2026-12-22T14:46+00:00",
-   "son": "2026-12-22T14:46+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "JPMorgan Names Top 7 Semiconductor Stocks for 2027",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMUN3MklBQjlwWWtrcVo0RE1keWtIaDJZSi01R3ZCQWJEU0hZdzhUSzJtY1Zhd3hUVExMcGNyeFd0NWs4RzA0alNTcEhTUXItZUpUaWVaUXQtN09Kem5CRzRTc0x1NDRhWWd2LWIxTVkzN25VMTJOTkF1UW5BSEllQlZjc0swaDRMcnN5MkVJUDNERm42TUxpLVdzYw?oc=5",
-     "zaman": "2026-12-22T14:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Michael Burry Exits Nvidia Completely In Less Than A Week, Re-Shorts Palantir Over ‘Laughable’ Valuation",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Yahoo Finance"
-   ],
-   "ilk": "2026-12-22T14:46+00:00",
-   "son": "2026-12-22T14:46+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "Michael Burry Exits Nvidia Completely In Less Than A Week, Re-Shorts Palantir Over ‘Laughable’ Valuation",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT1JmU2tqenpBMUE2c09VSFZLdnRtaFljald0T0hlWlNZa3EtVm1vNHhkdGFEdGJTeExBdElmU0FYMUtXTVp2ZjJfXzJHODd0MFo3NGVOWTRDNHRiS01vYjY0RngzbEROVVBwZ1AtWHl1dndJU2xueUdqT3pxcUx5MkJ2TFg4UHV5aktYUldfeWIwaGFhcnpJRnplVjlkTWxld19Hbg?oc=5",
-     "zaman": "2026-12-22T14:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Skydance’s Makan Delrahim Sets Legal Leadership Team, Says a ‘Top Priority’ Will Be ‘Incorporating AI Into Our Work’",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Variety"
-   ],
-   "ilk": "2026-12-22T14:46+00:00",
-   "son": "2026-12-22T14:46+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Variety",
-     "baslik": "Skydance’s Makan Delrahim Sets Legal Leadership Team, Says a ‘Top Priority’ Will Be ‘Incorporating AI Into Our Work’",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZnc3WmpWUzg0eGhvakI0SVpiZWRXczZyampwNm02U0J0bGtJeEtCOHlJQzZZcDBMVUZ2aE5QYS1tRmRFclJxa3piaE9IR0o5NWMwWm8zUkZEN1h6S1VUbk5ielZ5Sm5OYXI5Vi1xdy1ycmR4NkJ4RnJaLUxYTnZ1a19KTG9hVFQ5cTFWRVcwVnBUenMxS09JZw?oc=5",
-     "zaman": "2026-12-22T14:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "OpenAI Has Been Secretly Selling Access to Frontier Models for Hundreds of Millions of Dollars",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Futurism"
-   ],
-   "ilk": "2026-12-22T14:46+00:00",
-   "son": "2026-12-22T14:46+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Futurism",
-     "baslik": "OpenAI Has Been Secretly Selling Access to Frontier Models for Hundreds of Millions of Dollars",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVzBES3R5UFpOLV9rWjJVTjRLX2VMel9KZnBwY1hFNlpfZlg0LWtFbXE1SDhnT0RjdEI2OXRKcE5OY3EtZUduVzJDS2VQcUxYcC05c2dudUhmdDdfejBrVFdnZjBKcG9fLXRNUkRhV2dxSlV5OTc1ZTZuR1Fwb2RVbS05Wlh5Z3lqLVFDamlZR1MwT0dNNFVkdlFYWkdsRzJm?oc=5",
-     "zaman": "2026-12-22T14:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Can West fend off North Korea's cryptocurrency hackers?",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "DW"
-   ],
-   "ilk": "2026-12-22T14:39+00:00",
-   "son": "2026-12-22T14:39+00:00",
-   "hikaye": [
-    "kore-yarimadasi",
-    "siber-saldirilar",
-    "kripto"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "DW",
-     "baslik": "Can West fend off North Korea's cryptocurrency hackers?",
-     "link": "https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-22T14:39+00:00"
     }
    ]
   }
