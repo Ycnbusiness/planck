@@ -1,9 +1,12 @@
 {
- "guncelleme": "2026-12-22T12:16+00:00",
+ "guncelleme": "2026-12-22T12:31+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2069,
+ "kume_sayisi": 2087,
  "hatali_akislar": {
-  "Middle East Eye": "HTTP Error 429: Too Many Requests",
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
  "iki_kaynakli": 138,
@@ -1199,6 +1202,40 @@
    ]
   },
   {
+   "baslik": "Bodies of Iranians killed in drone strike arrive in Iran",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Al Jazeera"
+   ],
+   "ilk": "2026-12-22T09:46+00:00",
+   "son": "2026-12-22T12:31+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Iran blames US for a rare drone strike in Iraq killing 3 Iranians and an Iraqi",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObXQtSEpBYkt2M2djQ1BIWnVvWEFHQUtHNXNBdnZqVU1HdXJtb0k2RlRCeUZVSVVraUp5M1ZWMHVkbEtYbTlNVWdMampDWFd0c3V2bmRvS29aRloyQ2h5VTdlMmxyaTBUUHp3eTJMVWtLemNNck02eDhDZ2lZWl8xQVZlcXdRaGttT1hrTnlKVWpMYW9kRmFoZzVXai1jTksxd3pmM3ln?oc=5",
+     "zaman": "2026-12-22T09:46+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+     "link": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
+     "zaman": "2026-12-22T11:16+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Bodies of Iranians killed in drone strike arrive in Iran",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
+     "zaman": "2026-12-22T12:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -1404,34 +1441,6 @@
      "baslik": "North Korea adopts new measures to bolster nuclear forces, Kim says",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0JNZHhTai1Yd2EtNUxRNTdaaGE2UXdwbHYtdGx6a01fSnlGTmN3dUVSYnN6VEY3MFA2TzZXMGlCUHo3SzU1UURWOVpWRDJ6RE9tS3k0VkQ2aGtwRzdoVUFfRnFoM3dOZDJjTWUzYWhXelFYVHBWb0puZ0ZWQk9UN2hmWU0tbVdZX1Q1dXBkSGJKbG81cHhhUkFGckdaSG5yNEgtU3kzTGp3ZWh5T3RkYXVKaVItZFVSRFE?oc=5",
      "zaman": "2026-12-22T11:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Al Jazeera"
-   ],
-   "ilk": "2026-12-22T09:46+00:00",
-   "son": "2026-12-22T11:16+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Iran blames US for a rare drone strike in Iraq killing 3 Iranians and an Iraqi",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObXQtSEpBYkt2M2djQ1BIWnVvWEFHQUtHNXNBdnZqVU1HdXJtb0k2RlRCeUZVSVVraUp5M1ZWMHVkbEtYbTlNVWdMampDWFd0c3V2bmRvS29aRloyQ2h5VTdlMmxyaTBUUHp3eTJMVWtLemNNck02eDhDZ2lZWl8xQVZlcXdRaGttT1hrTnlKVWpMYW9kRmFoZzVXai1jTksxd3pmM3ln?oc=5",
-     "zaman": "2026-12-22T09:46+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-     "link": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
-     "zaman": "2026-12-22T11:16+00:00"
     }
    ]
   },
@@ -3498,35 +3507,171 @@
    ]
   },
   {
-   "baslik": "VanEck Solana ETF (VSOL.OQ) | Stock Price & Latest News",
+   "baslik": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
    "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Reuters"
+    "BBC World"
    ],
-   "ilk": "2026-12-22T08:16+00:00",
-   "son": "2026-12-22T12:16+00:00",
+   "ilk": "2026-12-22T12:31+00:00",
+   "son": "2026-12-22T12:31+00:00",
    "hikaye": [
-    "abd-tarifeler"
+    "rusya-ukrayna"
    ],
    "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Reuters",
-     "baslik": "VanEck Industrials TruSector ETF (TRUI.OQ) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uZ29VNi11Y01PRUFwVHZFRUx5NnJNcXA3RTlZTUdaT2tnNFFZMlczbDVCRGg0ZmU5QUN4T3pQYVZEdlZSM3Zyb0pGZzhLamxPUFgxOVhrelFEZw?oc=5",
-     "zaman": "2026-12-22T08:16+00:00"
-    },
+     "kaynak": "BBC World",
+     "baslik": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+     "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-22T12:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Migrant recounts ordeal at traffickers’ detention camp on Thai island",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Al Jazeera"
+   ],
+   "ilk": "2026-12-22T12:31+00:00",
+   "son": "2026-12-22T12:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
     {
-     "kaynak": "Reuters",
-     "baslik": "iShares Morningstar Mid-Cap Growth ETF (IMCG.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HRVJUcnRWMlJ0MTRwY1doQXdEbUFaeDFYLXlzQWI4VG1JaDZNU0lJcGhIX2hJYWlZamFVckltTnZmUUpRY2wwWXFKOXE3cEFZNllYUkl3NEM?oc=5",
-     "zaman": "2026-12-22T08:31+00:00"
-    },
+     "kaynak": "Al Jazeera",
+     "baslik": "Migrant recounts ordeal at traffickers’ detention camp on Thai island",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island?traffic_source=rss",
+     "zaman": "2026-12-22T12:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Yemen's Houthis say 13 killed in Saudi strike on Sanaa outskirts",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Middle East Eye"
+   ],
+   "ilk": "2026-12-22T12:31+00:00",
+   "son": "2026-12-22T12:31+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
     {
-     "kaynak": "Reuters",
-     "baslik": "VanEck Solana ETF (VSOL.OQ) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MdjJRUVljVWJnYjRzMml4RlYyclQ3OGl2b0hhYWhmQ1MwMWNtenJFOVZveGRWWU9HbV8zOXZsZlRyQlZ0S19lM0QtWUI1V3RXQVRKWGhNenJxdw?oc=5",
-     "zaman": "2026-12-22T12:16+00:00"
+     "kaynak": "Middle East Eye",
+     "baslik": "Yemen's Houthis say 13 killed in Saudi strike on Sanaa outskirts",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQenRsZ0Q4Y3pGY1NaUWNyMUFGQ3NwclFPRnU5ZUg3S3V6NkM1cl9wS190R1B4QVhwX0gzaks1dkxNTUxackFTd29nUVRsemVwVFF2M1h3Z2RfTTRkWkZLZ3JlMGJlZFh3bnMxV2FIeTlDSjlmQzYwVy12WFgxWFMxZUc1blczTHNoVU5GRTJBYklTMWQ1eHZsV2tPbkRPanI3YjVORjRNakNtLVByRHl1dTlsUHo?oc=5",
+     "zaman": "2026-12-22T12:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Yapay zeka ajanları hayatta kalmak için iş aramaya başladı",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Milliyet"
+   ],
+   "ilk": "2026-12-22T12:31+00:00",
+   "son": "2026-12-22T12:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Milliyet",
+     "baslik": "Yapay zeka ajanları hayatta kalmak için iş aramaya başladı",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZVpWMWxMdFE2LWgwSWk1NzFuMGhWNmVQT2lTN3hPWlRfWUlNNVJRc3FtdUx2VndVNkdOVks0VmthSHFidGJ1eXRqM1ZLVXUwRjBhNDZtbUtFV2FuZm0tdTFCUG80aDZkbmk0a3IxSUxNVWMwNEFwb0VDemFHcXJMdmNXLUJ2UzFad0Rfd2FiLTRIeUFWR1N0NFVwWUd6SGJTaGFWNE95UQ?oc=5",
+     "zaman": "2026-12-22T12:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Nasdaq futures fall for the first time in 5 days, led by chip stocks on new AI chip restriction bill: Live updates",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "CNBC"
+   ],
+   "ilk": "2026-12-22T12:31+00:00",
+   "son": "2026-12-22T12:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC",
+     "baslik": "Nasdaq futures fall for the first time in 5 days, led by chip stocks on new AI chip restriction bill: Live updates",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05TTNZMEhxUm44N0dSWHZDd2dpb1FlSmpnMUhwb3VESHdDNGpzTTFOdWxna3dOaWJSdWNpSWRyYUtEV29NNWtYUFNoZGZtN3B3OFZmbFRZS2dMVWVDbUI0dkh4TEVYV1p6OWVBS0dVSkxKdnF2OWVz0gF8QVVfeXFMTWNIZGk3NnU4blRySTdmMzBTUTJ5VzNNNlZEbVUybmtUMzJ0SHJ6cHJmWndBWGxGN21sS1VVTGVyZEdMTFJWcmZCU2IzODk3Zkx6Q0V4N2I3T25ZazVsYzBzamxJZF9xQkRsbzhrQmw5d0E5cGxVU0FjSXVaSw?oc=5",
+     "zaman": "2026-12-22T12:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-22T12:31+00:00",
+   "son": "2026-12-22T12:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHlxLUFnT3hNYTNsbXZ4STMzaHVvZzBEcjB5YVNlMUJKV2p1ckpPcjFLZUF0VlpOM09yamF6YkdUVWZNd0REOEdLcGhtNWlqb3h6TkZULWgwb3UtTkxCOHRhNW1WU0pIUVBiVjZvYnRFMGU2MC1UT25vZktqaS1CY1Q0OHFFSDJwQWtxQXFCMFpHaUFfb3hGblZTaHNsaGE5WGgyUUtibWFLMmZkSEpsWE15NkxaQmlCMkdHMk0zOUhxMzd1SzByNUkzZHZFdzNBakZfMHQybFB6YmJ6RjE1UA?oc=5",
+     "zaman": "2026-12-22T12:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Amazon’s deal with AI agent Instinct is a power move against Meta’s Muse",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-22T12:31+00:00",
+   "son": "2026-12-22T12:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Amazon’s deal with AI agent Instinct is a power move against Meta’s Muse",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZnVjTWJndjNtUURlajFvMnhsWjBxMkhUQ2dmQkpYZ2ZtUVFaTDgxdm1OSk9YSGt1NWg5dy1mTkpwYUNwQ0laaGdLMFRfVnN3cThUMGc0VFpsd1k5ZWZFNnBVaE51NkZaRDFVS2NOZko0ZEdhejlRRkFNX1lUZF9sUEVQbzRkOWVTMVNBMGxWVS1tVnlTX01veQ?oc=5",
+     "zaman": "2026-12-22T12:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Another AI employee leaves Google over frontier pacing concerns",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "TechCrunch"
+   ],
+   "ilk": "2026-12-22T12:31+00:00",
+   "son": "2026-12-22T12:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "TechCrunch",
+     "baslik": "Another AI employee leaves Google over frontier pacing concerns",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTGFxYXpnQjZEdXVXMmVCQ0ZHbFR1MlV6WGVYLUc2aXZWa2VkcnpyZmNMMVpKUy1hM0FZWEY5QVZRZWdNQmFFUy1qaDBZRFE4SEs3NFJPc0lUVFpUc29jMk90Nm1LdHRaUU9ER25NbmFicEZVbXNnSUF3a1E1U1Y0MzI4RVlkaEdBZERaMVQyQW12VFFfaUtITEFnQlB6Q0U?oc=5",
+     "zaman": "2026-12-22T12:31+00:00"
     }
    ]
   },
@@ -3834,114 +3979,6 @@
    ]
   },
   {
-   "baslik": "Leverage Shares 2X Long GLW Daily ETF (GLWG.O) | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-22T02:15+00:00",
-   "son": "2026-12-22T12:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Graniteshares Autocallable SMCI ETF (SCA.OQ) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92dEdxejczUFpNU1VmUlk4a1VxRkl0N0dwUXREMHJjcDEzOVA5bU1kZnNNam5XcnA2TUR5Vks3dVRuSzlMWG4zNkMyUGh1dlNTeUxPRF9FUUNVbnl3TFc3bGJFXzQ2NFZ0ZTNUYw?oc=5",
-     "zaman": "2026-12-22T02:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Leverage Shares 2X Long MP Daily ETF (MPG.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CMGJndnJVUjhFZ216TVlsZWlweFRuM3F5Zm11X2szb0FCdUlYVmxRUlAxbnktVFlxZzhtZmlLSnI4Mm9MUm9uMmdiRU1IRVBsWXlQMk1uaWJ1VklOUFFFVDJTZHJSMDFkN2xz?oc=5",
-     "zaman": "2026-12-22T02:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Leverage Shares 2X Long On Daily ETF (ONG.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1venlKT3F6UE1QR0l0enpENHJKUEJjNnNkWFBFWDZuaURzbVhOcHdxOGhobVd1aXhZZjEyOWlOX0s0c1BXTTB4TzJMOHJSUnRiOHVDMW9EZw?oc=5",
-     "zaman": "2026-12-22T03:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Leverage Shares 2X Long Anthropic Daily ETF (ANUU.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zNGczdUo4QktpZVowSUp2U3MwejlQRkVlOFZaNVcyNjlNbUF6d1hCNlpSMmRlVjhiRldrT3BidHMtdFZ3OElkdWF2Y2lLYmpZak1jdVdyZVQ?oc=5",
-     "zaman": "2026-12-22T06:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Leverage Shares 2X Long DUOL Daily ETF (DUOG.O) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45c09pZkhHaUR6cnJUaDJjdjhKQ2tjbVVSbnV2aTRvM0hjeUNMd3RxbG0wUkwwbXJKMkk0S1lyRy1vRmF4Y3dlczh4RThlNUE5aGNUYkI3Ymo?oc=5",
-     "zaman": "2026-12-22T06:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "GraniteShares 2x Long PLTR Daily ETF (PTIR.OQ) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sZGJoZ0JWbE9IQTdJUm1JT3R4anhoQnlwM1l0TzlBNWp6ZzFZejFxR3NMYkpEYnkwTlVRcmN4N3RpMmxiU1JyUjh4aTl2U0c1YnlScEp2c0xsRUtudXMxX254TGdkYkNXMlVXTA?oc=5",
-     "zaman": "2026-12-22T06:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Leverage Shares 2X Long USAR Daily ETF (USGG.OQ) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rdE8xT1hNT1RPWkVOallmUDcyUUR3UU12QW5TU3UxZGpHbEdHc2NySjZGODZjcFFVeXpJRkdGaUlqWW9mY05rd1Zod2hRU2JxazZBdzU4N3I0Zw?oc=5",
-     "zaman": "2026-12-22T09:31+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Leverage Shares 2X Long GLW Daily ETF (GLWG.O) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80dE1DY3otemc3alhNd3J5aGVKZmV2bm44Q284bHlTTE9YTUVfYWh0bEJjNVJLb19UckhVVGdyZU5KSk1SbjE2VExydXdhTkY2dWtHZWtNVlI?oc=5",
-     "zaman": "2026-12-22T12:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "FT Vest TSLA & Target Income ETF (XVTS.N) | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-22T05:16+00:00",
-   "son": "2026-12-22T12:01+00:00",
-   "hikaye": [
-    "kripto"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "FT Vest NVDA & Target Income ETF (XVNV.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kU053eVhTMlVkTDFTS1ZBNjh0Y0tEN0RYakZkbW5SbFdjNy0zQXpMYlMxa05JU3ppNjZXVkFJZG1TOHkzbjF0a0gxUi01bUNqTjZ5aUxJRjE?oc=5",
-     "zaman": "2026-12-22T05:16+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "AdvisorShares Pure US Cannabis ETF (MSOS.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuRGVPQUlMeW8tNFc5cnI3dTNMQk9NVmdUU1lSTXNBMmF1TGRfZFdvdUc1MG1BbnRaN2FMQV9JXy04NmF0c1JPdjF2UG9nU29jSElJQ1ZKRmc?oc=5",
-     "zaman": "2026-12-22T05:16+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "FT Vest Bitcoin Strategy & Target Income ETF (DFII.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fQ0pnWVZaSUV3VndoX1N5QjJzMlpabnF1MEFTUC1tNGtCdTdqYTVJMW1ocUY1LXlia1BGMF9vczZRVzVWV2NwelY3TDBlSi1xQlFDaVFiZ04?oc=5",
-     "zaman": "2026-12-22T08:16+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "FT Vest Growth Strength And Target Income ETF (FGSI.O) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1COGlHakdpUFdDVUxmTmxnVG8tVDhBVXRuaU5lMERabXU1NENORVE4SzlLbVRPM2RERmgzNl9BQlhBN1gtWmhqUHJYbjZKQWFZTnJtbnVaSzQ?oc=5",
-     "zaman": "2026-12-22T09:46+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "FT Vest TSLA & Target Income ETF (XVTS.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOekljTGdyaktqXzRVVHRLdDdLQVNqOEJmNmtZS1dtVWVLVGduYldQVWZBcG5ZMUllSFFZRWVVX2RYa05vWVIzU0k4b0FuR2o5YW1xdGZSMzI?oc=5",
-     "zaman": "2026-12-22T12:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Explainer: How a new US bill aims to limit chip access for China's AI giants",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -3970,7 +4007,7 @@
    ]
   },
   {
-   "baslik": "Direxion Daily S&P 500 Bull 2X ETF (SPUU.N) | Stock Price & Latest News",
+   "baslik": "Leverage Shares 2X Long GLW Daily ETF (GLWG.O) | Stock Price & Latest News",
    "kaynak_sayisi": 1,
    "kaynaklar": [
     "Reuters"
@@ -3990,14 +4027,20 @@
     },
     {
      "kaynak": "Reuters",
-     "baslik": "T-Rex 2x Inverse Tesla Daily Target ETF (TSLZ.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05UHlBeTFoTUhGRlJTWWtIV2FJbjNpSXRVcnNQWFFYNk9HbnBhSWJCQkpQMFAycWZjY1B6VXJvRzNHRkNZVlN3YXptQXc1NUVNOXlqa01BeHg?oc=5",
-     "zaman": "2026-12-22T10:46+00:00"
+     "baslik": "Leverage Shares 2X Long USAR Daily ETF (USGG.OQ) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rdE8xT1hNT1RPWkVOallmUDcyUUR3UU12QW5TU3UxZGpHbEdHc2NySjZGODZjcFFVeXpJRkdGaUlqWW9mY05rd1Zod2hRU2JxazZBdzU4N3I0Zw?oc=5",
+     "zaman": "2026-12-22T09:31+00:00"
     },
     {
      "kaynak": "Reuters",
      "baslik": "Direxion Daily S&P 500 Bull 2X ETF (SPUU.N) | Stock Price & Latest News",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnUkZQZHROZjZXUU1wQm5tUnoxa2UyNVFOb0IxYnFCNHI4ZFY3Q1h3eVhOMzFYT1pEdDM2SUo4aWowVEtvQlkxLTU1Q1FtYW5Malk2eVR6MFppOUsyOVZFRkNya3ZUdE1NcG44?oc=5",
+     "zaman": "2026-12-22T12:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Leverage Shares 2X Long GLW Daily ETF (GLWG.O) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80dE1DY3otemc3alhNd3J5aGVKZmV2bm44Q284bHlTTE9YTUVfYWh0bEJjNVJLb19UckhVVGdyZU5KSk1SbjE2VExydXdhTkY2dWtHZWtNVlI?oc=5",
      "zaman": "2026-12-22T12:01+00:00"
     }
    ]
@@ -5416,118 +5459,6 @@
      "baslik": "Turkish Finance Chief Says Disinflation Hinges on Oil Prices",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVHg5NjhSOTdzaWxkYVd6SDFsVjRtcGc4ZC1yaWs3LW5sWEdXdmw3QXo0ODItaTVXTF82UkxDcURLWFVjX1hjellJaHVhcFV4azhDdzJIUDRhbUpuMTA3dXQyVGo1d3NLM05Pb1pEM2dsa0FULUNKQXZSamVzQjJRS05LcHB1VklwbzhSVmtSZi1PTWpPRFJCZzFQVjNKeHNNTXh2cHJJTDliLTBrS0ZTdQ?oc=5",
      "zaman": "2026-12-22T11:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Oil Prices Rise as Houthis Target Saudi Refineries Again",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Crude Oil Prices Today | OilPrice.com"
-   ],
-   "ilk": "2026-12-22T11:01+00:00",
-   "son": "2026-12-22T11:01+00:00",
-   "hikaye": [
-    "abd-iran-savasi",
-    "petrol-akaryakit"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Crude Oil Prices Today | OilPrice.com",
-     "baslik": "Oil Prices Rise as Houthis Target Saudi Refineries Again",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNExkMkZGMTYxTzhPYnE0S3ZMTDFzbGlBaTRJNjk2MkhOZG9JVWxBQnNJajNVejhqbUVGZk1nazVKTm5RdGZTamR1X29fOXpIRUpaUkgyNS12SjBaelRUaW5ucm43STAwQ3k0MjZOZnJJcXh6MTUzMlFZZG5oYXNscUtKamZ3TFpRMHNPLW55ektsOURuYXF5VnRWSE4yekFFNUhQQVdUTWowd00zTDk4M2RB0gG3AUFVX3lxTE11aUQ0ZWxtTkhoVmk3czh5aXc2anQ2Ym9UYjdGeTR0S1hDYlc2RUQ1aUdpblFna2VKRC1CZ0Z6OFF5XzRQaDVVMnNXLWVQZERzQmdPaW13S0E4THdDYkZMUHpHQ1Z1ZXlLRjBpTWJkVXBGTHNBdzhQNmdnZ3RFVlUyNHQ3MnM4bXdGUDI3RENJUzlxSTV3NThfeUp0ZkpFOHNxMFBmMDhSRzBUOFNKLWd5RTVNRTFkSQ?oc=5",
-     "zaman": "2026-12-22T11:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "‘Our mission was to hold on as long as we could’: 320 days in a bunker on Ukraine’s frontline",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Guardian World"
-   ],
-   "ilk": "2026-12-22T10:56+00:00",
-   "son": "2026-12-22T10:56+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "‘Our mission was to hold on as long as we could’: 320 days in a bunker on Ukraine’s frontline",
-     "link": "https://www.theguardian.com/world/2026/dec/22/320-days-in-bunker-ukraine-frontline",
-     "zaman": "2026-12-22T10:56+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "James F Newman, LeBus Oil Field Service Co: Profile and Biography",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-22T10:46+00:00",
-   "son": "2026-12-22T10:49+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "David S Schorlemer, LeBus Oil Field Service Co: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44QUtyYlJZOVF2UEs4Qlg5alk1X2FrRGs5c0xIVXg1TjBBSGl4MVQ4S1UwZ0plY1FRSUpFSUowTEhhX0R5N2kzaW4wOXdxYmlwdDFOZ1EtOFRqdndZM200eUpFeV8yNXg1VEE3OWxGUjlmN0RwaXZ2Mw?oc=5",
-     "zaman": "2026-12-22T10:46+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "James F Newman, LeBus Oil Field Service Co: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pa3M0RERtY0pEYlNfZ0FUVHNEM2tSdGJra29mVGRRU3RwenJVbVRlRkdFOXZSeDNKRjJQQ1ZYbVZiYzBPeEotTDBHcmcycTk4WGdlRU9IYnBpYktaMXV6Y1RQeGJyV0NVamlOQ1d5VlA5NzA?oc=5",
-     "zaman": "2026-12-22T10:49+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Baghdad condemns 'assassination' of Iranian citizens in Iraq",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Middle East Eye"
-   ],
-   "ilk": "2026-12-22T10:49+00:00",
-   "son": "2026-12-22T10:49+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Baghdad condemns 'assassination' of Iranian citizens in Iraq",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcG1NLTBPX0lWNEM1Znc1UUZjdXFXNlpUV0RNMXZUdGFyZ251cV9MQlpkMGw5dmhIUDdMMlZ3ZFp4aVI2SU1ScHFxUVhKV0c2QU1aWE1KTkhValBCbl9fTUxvLXQ1Ty1faUxaSmtrbjZ4VHdXVGFBazF6MjREdVFqV3hEb1pGMEl6V2MyRjgxYTExVDJ3cFRGSWhYU3VxWGs3X0xNd1RB?oc=5",
-     "zaman": "2026-12-22T10:49+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Shanghai ride-hailing clampdown puts gig economy in spotlight",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Nikkei Asia"
-   ],
-   "ilk": "2026-12-22T10:49+00:00",
-   "son": "2026-12-22T10:49+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Nikkei Asia",
-     "baslik": "Shanghai ride-hailing clampdown puts gig economy in spotlight",
-     "link": "https://asia.nikkei.com/business/transportation/shanghai-ride-hailing-clampdown-puts-gig-economy-in-spotlight",
-     "zaman": "2026-12-22T10:49+00:00"
     }
    ]
   }
