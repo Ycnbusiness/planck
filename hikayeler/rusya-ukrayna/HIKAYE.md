@@ -57,6 +57,7 @@ Kasım'da iki hat birlikte ilerledi: masada ABD arabuluculuğunda Abu Dabi gör�
 | 19.12 | Romanya Cumhurbaşkanı | 18.12 Sulina saldırılarını Rusya'ya bağladı ('kuşku yok') | gerilim ↑ | düşük-orta | orta | Reuters, AP, BBC, Euronews, DW |
 | 20.12 | Ukrayna | Kırım köprüsüne üçüncü gece saldırı, demiryolu trafiği durdu | tatil ateşkesi öncesi baskı | bedelli | zayıf | Kyiv Post, TASS, IntelliNews |
 | 2026-12-20 | Ukrayna | Kırım köprüsüne yeni saldırılar; Kiev ulaşımın tamamen durduğunu, Rusya trafiğin askıya alındığını açıkladı; 24.12 tatil ateşkesi takvimi değişmedi | tırmanma (ateşkes öncesi) | bedelli | orta | Reuters, BBC, AA, Euronews, DW |
+| 22.12.2026 | Rusya, Ukrayna | Ateşkes öncesi köprülere saldırılar; Ukrayna FP-7 ilk vuruş iddiası | ateşkes kırılganlığı↑ | bedelli (sahada) | orta | Al Jazeera, BBC, DW |
 
 ## Denge
 Olumsuz ağır basıyor. Bedelli sinyallerin tamamı (büyük saldırılar, altyapı hedefleri, savaşın Baltık ve Akdeniz'e taşması) tırmanma yönünde; olumlu sinyaller (Abu Dabi, Şenzhen) düşük bedelli ve sonuçsuz. Esir takası tek somut adım.

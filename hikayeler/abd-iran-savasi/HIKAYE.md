@@ -73,6 +73,7 @@ ABD ile İran arasındaki savaş Nisan 2026 ateşkesine rağmen düşük yoğunl
 | 22.12.2026 | İran | Kuveyt'teki ABD hava üssünü füze ve İHA ile hedef aldığını açıkladı; Kuveyt hava savunması devrede | tırmanma | bedelli (askerî eylem) | orta | Reuters, AA, Fox |
 | 22.12.2026 | ABD Dışişleri Bakanı | savaşın bitmesine yaklaşılmadığını söyledi | çözümden uzak | bedelsiz (beyan) | orta | CNBC, Military.com, Asharq Al-Awsat |
 | 2026-12-21 | Kuveyt ordusu; İran; ABD (Axios); İran Dışişleri | Kuveyt hava savunması füze ve İHA'lara karşılık verdi; ABD Irak'ta İranlı hedefleri vurdu, 3 İranlı öldü; İran karşılık sözü verdi | − | yüksek (çatışma) | ağır | AA, Reuters, Guardian, DW |
+| 22.12.2026 | BM / ABD Başkanı | Hürmüz mekanizmasında 'açık ilerleme'; İran'a 'yakın askerî plan yok' | gerilim↓ | bedelsiz (beyan) | hafif | AA, ToI, AP, Reuters |
 
 ## Denge
 Olumsuz sinyaller ağır basıyor: iki taraf da sahada bedelli adımlar atıyor (saldırılar), olumlu sinyaller yalnız sözlü (10 Kasım 'savaş bitti' beyanı). Ateşkes sorusu 18→10'a indi (03.12); iki taraf da sahada bedelli adımlar atıyor, arabuluculukta yeni tarih yok. Bu yön, arabulucudan tarih gelene kadar değişmez görünüyor.

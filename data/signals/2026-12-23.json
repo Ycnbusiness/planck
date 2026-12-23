@@ -1,0 +1,218 @@
+{
+ "date": "2026-12-23",
+ "scan_window": "22.12 07:00 → 23.12 07:00 TSİ",
+ "yontem": "Yöntem v2.2",
+ "hakem": {
+  "vadesi_gelen": [],
+  "kapanan": [
+   "pk-2026-11-18-asgari-ucret-25 (evet; Dedik %52)"
+  ],
+  "not": "Karne yenilendi (21 kapanış, 85 açık). Kapanış kartı taslağı posts/2026-12-23-kapandi-pk-2026-11-18-asgari-ucret-25 (cuma 18:00)."
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 1,
+  "yesil": 5,
+  "not": "2031 endeksleri değişmedi. Ana akış: 2027 asgari ücreti (sicil sorusunu belirleyici biçimde kapattı; S×K 6,9). Hürmüz/İran 3. gün → konu sınırı gereği Dosya. Görev metni v1 (pekibiz.js, |Δ|×bağ×etki) diyordu; önceki günler gibi TARAMA.md güncel kuralları (olaycevap2, S×K) uygulandı; eski formülle bütün olaylar 0 (2031 Δ yok). Web sayfa gövdeleri okunamadı (fetch izni yok); olgular ≥2 bağımsız yayıncılı akış kümeleri ve arama sonuçlarına dayanıyor. Yeni soru açılmadı (açık 85 > tavan 70). Künye denetimi eski 'Bu içerik…' satırını reddettiği için o satır yazılmadı."
+ },
+ "events": [
+  {
+   "id": "asgari-ucret-2027",
+   "class": "SARI",
+   "risk": null,
+   "delta": 0,
+   "sorular": {
+    "pk-2026-11-18-asgari-ucret-25": [
+     52,
+     "kapandı: evet"
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 2,
+    "puan": 3
+   },
+   "S": 2.3,
+   "K": 3,
+   "onem": 6.9,
+   "onem_eski": 0,
+   "turkiye_bagi": 2,
+   "etki": 3,
+   "event": "22.12: Çalışma Bakanı 2027 net asgari ücreti 36.521 TL açıkladı (2026: 28.075,50 TL; ≈%30). 1 Ocak'tan geçerli.",
+   "rationale": "Sicil sorusunu belirleyici biçimde çözdü (LR belirleyici, S 2,30) × K 3 (doğrudan gelir) → 6,9 ana akış. Haber kapısı 3 (beklenen yıllık adım), ancak sicildeki soruyu kapattığı ve günün en yüksek S×K olayı olduğu için ana akış. Olay ve Cevap 'neolur' modunda (takvimli veri; senaryo ağırlığı sicilde karşılığı olmadığı için kurulmadı).",
+   "sources": [
+    "https://www.haberturk.com/ekonomi/son-dakika-2027-yili-asgari-ucreti-aciklandi-3936992",
+    "https://www.bbc.com/turkce/articles/cqlykj3lmlv2o",
+    "https://ankahaber.net/haber/bakan-isikhan-2027-yili-asgari-ucreti-yuzde-30-artisla-36-bin-521-lira-olmustur-bf17bc27",
+    "https://finans.mynet.com/haber/detay/ekonomi/2027-asgari-ucret-36521-tl-oldu-bakan-isikhan-duyurdu/587233/",
+    "TRT Haber, CNBC-e (akış kümesi)",
+    "https://csgb.gov.tr/cgm/haberler/23122025/ (2026 net 28.075,50 TL)"
+   ],
+   "klasor": "posts/2026-12-23-asgari-ucret-2027"
+  },
+  {
+   "id": "hurmuz-bm-mekanizma",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-11-18-hurmuz-acilis": [
+     7,
+     9
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.22,
+   "K": 3,
+   "onem": 0.66,
+   "onem_eski": 0,
+   "turkiye_bagi": 2,
+   "event": "BM, Tahran görüşmeleri sonrası Hürmüz geçiş mekanizmasında 'açık ilerleme' bildirdi; ABD Başkanı İsrail Başbakanı Eisenkot ile görüşmede İran'a yakın askerî plan olmadığını söyledi. Petrol 22.12'de %3+ yükseldi, açıklama sonrası hafif geriledi.",
+   "rationale": "LR 1,25 (zayıf) 7→9. Konu sınırı: abd-iran-savasi 21 ve 22.12 ana akış → Dosya 1.",
+   "sources": [
+    "https://www.aa.com.tr/en/middle-east/un-reports-clear-progress-in-talks-with-iran-on-strait-of-hormuz-mechanism/4167750",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/un-reports-clear-progress-hormuz-mechanism-after-tehran-talks",
+    "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+    "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+    "https://www.aa.com.tr/en/americas/trump-says-there-is-no-immediate-plan-for-iran/4167948",
+    "AP, Reuters, CNBC (akış kümesi)"
+   ],
+   "yonlendirme": "Dosya 1. madde"
+  },
+  {
+   "id": "rusya-ukrayna-noel-ateskes",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-19-ukrayna-karadeniz-ateskes": [
+     70,
+     70
+    ],
+    "on-catisma-rusya-ateskes": [
+     14,
+     14
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "24.12'de başlayacak ilk tatil ateşkesi öncesi köprü saldırıları yoğunlaştı; Ukrayna FP-7 balistik füzesiyle ilk başarılı vuruş iddiası.",
+   "rationale": "Sayılar değişmedi; Karadeniz sorusu 24.12'de kapanacak. Dosya 2.",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+    "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
+    "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489",
+    "https://www.euronews.com/2026/12/22/zelenskyy-claims-first-strike-on-russian-target-using-domestically-produced-missile"
+   ],
+   "yonlendirme": "Dosya 2. madde"
+  },
+  {
+   "id": "cip-yasasi-imza",
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "sorular": {
+    "nv-3": [
+     61,
+     61
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 0,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Başkan çip yasasını imzalayıp imzalamayacağını söylemedi; Çin karşı önlem uyarısını yineledi.",
+   "rationale": "nv-3 Quant (yayın kapalı) → olasılıksız Dosya 3.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+    "https://www.bostonherald.com/2026/12/22/china-countermeasures-ai-export-controls/",
+    "ABC, Reuters, AP, NPR (akış kümesi)"
+   ],
+   "yonlendirme": "Dosya 3. madde"
+  },
+  {
+   "id": "abd-tuketici-guveni",
+   "class": "YEŞİL",
+   "risk": null,
+   "delta": 0,
+   "sorular": {
+    "q-abd-resesyon": [
+     37,
+     37
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 0,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Conference Board Aralık tüketici güveni beklentinin altına geriledi.",
+   "rationale": "Quant sorusu; olasılıksız Dosya 4.",
+   "sources": [
+    "https://www.bostonherald.com/2026/12/22/us-consumer-confidence-inflaction-jobs/",
+    "https://investinglive.com/news/us-december-consumer-confidence-vs-102-0-expected/",
+    "Axios (akış kümesi)"
+   ],
+   "yonlendirme": "Dosya 4. madde"
+  },
+  {
+   "id": "kuzey-kore-nukleer-2027",
+   "class": "YEŞİL",
+   "risk": null,
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-01-trump-kim-gorusme": [
+     20,
+     20
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 0,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Kim, 2027'de nükleer güçlerin daha da genişletilmesini istedi.",
+   "rationale": "Mevcut çizginin tekrarı; Dosya 5.",
+   "sources": [
+    "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+    "AP (akış kümesi)"
+   ],
+   "yonlendirme": "Dosya 5. madde"
+  }
+ ],
+ "zayif_sinyal": [
+  "Kaiser hemşirelerinin yapay zekâ grevi (Kaliforniya, AP+LAT)",
+  "Polonya'nın Kaliningrad sınırını mayınlama hazırlığı (Reuters+Newsweek)",
+  "ABD'de ölüm/savaş üzerine tahmin piyasası bahsini yasaklayan yasa (BBC+CNBC)"
+ ]
+}
