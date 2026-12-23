@@ -1,12 +1,13 @@
 {
- "guncelleme": "2026-12-23T18:01+00:00",
+ "guncelleme": "2026-12-23T18:16+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2245,
+ "kume_sayisi": 2247,
  "hatali_akislar": {
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
   "Google News Business": "HTTP Error 429: Too Many Requests",
-  "GDELT": "HTTP Error 429: Too Many Requests"
+  "GDELT": "<urlopen error timed out>"
  },
- "iki_kaynakli": 238,
+ "iki_kaynakli": 237,
  "kumeler": [
   {
    "baslik": "Clint Eastwood: Oscar-winning director and actor dies at 96",
@@ -530,6 +531,54 @@
    ]
   },
   {
+   "baslik": "Iran says 2 more oil tankers hit mines in Strait of Hormuz",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Anadolu (EN)",
+    "Euronews"
+   ],
+   "ilk": "2026-12-23T08:46+00:00",
+   "son": "2026-12-23T18:16+00:00",
+   "hikaye": [
+    "abd-iran-savasi",
+    "petrol-akaryakit"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+     "zaman": "2026-12-23T08:46+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Iran says 2 oil tankers exploded after hitting sea mines in Strait of Hormuz",
+     "link": "https://www.aa.com.tr/en/middle-east/iran-says-2-oil-tankers-exploded-after-hitting-sea-mines-in-strait-of-hormuz/4168193",
+     "zaman": "2026-12-23T08:46+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "IRGC says three tankers exploded after hitting mines in Hormuz",
+     "link": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz",
+     "zaman": "2026-12-23T12:16+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Iran says 3 more oil tankers catch fire after striking sea mines near Strait of Hormuz",
+     "link": "https://www.aa.com.tr/en/middle-east/iran-says-3-more-oil-tankers-catch-fire-after-striking-sea-mines-near-strait-of-hormuz/4168617",
+     "zaman": "2026-12-23T12:31+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Iran says 2 more oil tankers hit mines in Strait of Hormuz",
+     "link": "https://www.aa.com.tr/en/middle-east/iran-says-2-more-oil-tankers-hit-mines-in-strait-of-hormuz/4169071",
+     "zaman": "2026-12-23T18:16+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -984,48 +1033,6 @@
    ]
   },
   {
-   "baslik": "Iran says 3 more oil tankers catch fire after striking sea mines near Strait of Hormuz",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)",
-    "Euronews"
-   ],
-   "ilk": "2026-12-23T08:46+00:00",
-   "son": "2026-12-23T12:31+00:00",
-   "hikaye": [
-    "abd-iran-savasi",
-    "petrol-akaryakit"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Iran war live: IRGC says 2 tankers on fire after hitting mines in Hormuz",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-     "zaman": "2026-12-23T08:46+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Iran says 2 oil tankers exploded after hitting sea mines in Strait of Hormuz",
-     "link": "https://www.aa.com.tr/en/middle-east/iran-says-2-oil-tankers-exploded-after-hitting-sea-mines-in-strait-of-hormuz/4168193",
-     "zaman": "2026-12-23T08:46+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "IRGC says three tankers exploded after hitting mines in Hormuz",
-     "link": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz",
-     "zaman": "2026-12-23T12:16+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Iran says 3 more oil tankers catch fire after striking sea mines near Strait of Hormuz",
-     "link": "https://www.aa.com.tr/en/middle-east/iran-says-3-more-oil-tankers-catch-fire-after-striking-sea-mines-near-strait-of-hormuz/4168617",
-     "zaman": "2026-12-23T12:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Iran warns attack on its nationals and interests in Iraq will not go unanswered",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1063,47 +1070,6 @@
      "baslik": "Iran warns attack on its nationals and interests in Iraq will not go unanswered",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWlVqT2ZLUzNOemQwNU42d0ltUkw5LTZnajV1cVdISUd3X1dJanRyR1RET0s4cGhEdzVLLWphdVliWWNRTTFhY0RibFRpTnNtVzhyelpiSkIycmF0Xy12QjdKV3ZhdVVJdkplVEJ2WGF1bURKUHpQRFBoZS1iMnVJZkVHc1NCQk5MSUxDeTlvVUUtdEtLeXVkOUItbGF2d0owZXNjdFNrMkt2aDBsVnN5bUlvbnk2VFJwZHowbFVvZEpiSW8?oc=5",
      "zaman": "2026-12-23T12:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com",
-    "Reuters"
-   ],
-   "ilk": "2026-12-23T08:46+00:00",
-   "son": "2026-12-23T12:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
-     "zaman": "2026-12-23T08:46+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "China Weighs Rare Earth Curbs Over US Chip Bill, Reuters Says",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdWs2LWlHcXU4N19OVUp4MjZJWC1IYlQ1Q2VKcWxOTC1WYVEyNDJTN1gtLWV4bmg3ZVkxLWVDZjVkTElNZVRZTmkzblQ0TDVpY3VWS2paeFZkYlJCOVI4a3U2UFE2aVRNOWQxUm9OSHk0US1FaERjM2FrdmM3eU5KQTEtbjFQbHJGSHJvYTYwTEVZRk9ULWxkR0RnWXJxOG1WbHVna0FLVDhBTjRuUXNoag?oc=5",
-     "zaman": "2026-12-23T09:16+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdWs2LWlHcXU4N19OVUp4MjZJWC1IYlQ1Q2VKcWxOTC1WYVEyNDJTN1gtLWV4bmg3ZVkxLWVDZjVkTElNZVRZTmkzblQ0TDVpY3VWS2paeFZkYlJCOVI4a3U2UFE2aVRNOWQxUm9OSHk0US1FaERjM2FrdmM3eU5KQTEtbjFQbHJGSHJvYTYwTEVZRk9ULWxkR0RnWXJxOG1WbHVna0FLVDhBTjRuUXNoag?oc=5",
-     "zaman": "2026-12-23T09:46+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdWs2LWlHcXU4N19OVUp4MjZJWC1IYlQ1Q2VKcWxOTC1WYVEyNDJTN1gtLWV4bmg3ZVkxLWVDZjVkTElNZVRZTmkzblQ0TDVpY3VWS2paeFZkYlJCOVI4a3U2UFE2aVRNOWQxUm9OSHk0US1FaERjM2FrdmM3eU5KQTEtbjFQbHJGSHJvYTYwTEVZRk9ULWxkR0RnWXJxOG1WbHVna0FLVDhBTjRuUXNoag?oc=5",
-     "zaman": "2026-12-23T12:01+00:00"
     }
    ]
   },
@@ -1190,6 +1156,47 @@
      "baslik": "Philippine Congress Approves Sotto as New Vice President After Duterte Ouster",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX2habnZRSVhTTHFFVnIxNHdlSFhoaG9nYWxlTnc0bUZKbjhmcldQem5OVGk0ZVRPcTJ0RUc1eThMMUJMTWpvcGV4X0taTllsZjB0N1l5NGctbTRWVVl0QUhKZHgycXNBbV9MbUd0cW1JaFlPNWE0WVRuNmlrRXQ1QTF2UmlhNk1mTWJ1MlBZNE9HcC1Scm56WmhXenhTWmx3NnVhRnpQSmRkVE4tYkVOWlhKU09wQ0hqdDkzUndraFV6b1Y4bDJJ?oc=5",
      "zaman": "2026-12-23T08:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com",
+    "Reuters"
+   ],
+   "ilk": "2026-12-23T08:46+00:00",
+   "son": "2026-12-23T12:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
+     "zaman": "2026-12-23T08:46+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "China Weighs Rare Earth Curbs Over US Chip Bill, Reuters Says",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdWs2LWlHcXU4N19OVUp4MjZJWC1IYlQ1Q2VKcWxOTC1WYVEyNDJTN1gtLWV4bmg3ZVkxLWVDZjVkTElNZVRZTmkzblQ0TDVpY3VWS2paeFZkYlJCOVI4a3U2UFE2aVRNOWQxUm9OSHk0US1FaERjM2FrdmM3eU5KQTEtbjFQbHJGSHJvYTYwTEVZRk9ULWxkR0RnWXJxOG1WbHVna0FLVDhBTjRuUXNoag?oc=5",
+     "zaman": "2026-12-23T09:16+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdWs2LWlHcXU4N19OVUp4MjZJWC1IYlQ1Q2VKcWxOTC1WYVEyNDJTN1gtLWV4bmg3ZVkxLWVDZjVkTElNZVRZTmkzblQ0TDVpY3VWS2paeFZkYlJCOVI4a3U2UFE2aVRNOWQxUm9OSHk0US1FaERjM2FrdmM3eU5KQTEtbjFQbHJGSHJvYTYwTEVZRk9ULWxkR0RnWXJxOG1WbHVna0FLVDhBTjRuUXNoag?oc=5",
+     "zaman": "2026-12-23T09:46+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdWs2LWlHcXU4N19OVUp4MjZJWC1IYlQ1Q2VKcWxOTC1WYVEyNDJTN1gtLWV4bmg3ZVkxLWVDZjVkTElNZVRZTmkzblQ0TDVpY3VWS2paeFZkYlJCOVI4a3U2UFE2aVRNOWQxUm9OSHk0US1FaERjM2FrdmM3eU5KQTEtbjFQbHJGSHJvYTYwTEVZRk9ULWxkR0RnWXJxOG1WbHVna0FLVDhBTjRuUXNoag?oc=5",
+     "zaman": "2026-12-23T12:01+00:00"
     }
    ]
   },
@@ -1448,41 +1455,6 @@
      "baslik": "How China Can Hit Back at US Over New AI Chip Restrictions",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONmZxSzNUQWFrY0t3dzg5cFlJTUJ1MlpYNUFXeGFqVHQ3R3psUmxOZVAzSUJBZDE5Qm44dTQxQmVSSm5kOEc0QS1QVTB4b1gyVmQxNlZ3Y29Fa2F0Z1RJdXpmSjF2NklxQmJ6ZjFPcHhXcklTbVRfeFQwUFp4di14dXk4NWpyWnJhWmJ2ODdPc3BVUHh1X3hSNGZSZUFBdVRkRTdFMnp1WkliSTJiTW5qSVE4cmU?oc=5",
      "zaman": "2026-12-23T08:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ukraine: IMF approves $1.6 billion fund, warns debt remains 'unsustainable'",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "DW",
-    "Reuters",
-    "dw.com"
-   ],
-   "ilk": "2026-12-23T01:45+00:00",
-   "son": "2026-12-23T08:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcXpsMVctUmc1Y1JEVlJZUEJsdHR2VXc1a2NkdUI2WFJnRThCTF9WOWthOEs3RFZtRFJlZ2R6MDA1QW9QTklsYlFUVmhQRElWYmZVc1E5MVBubUJyMXNOTlMzQ1dSSjFHRW5hd1hmdHcxcGhNbVBKa2FUNzVaRnF0aWRJaFpEaXhPZHFfOVV5QjREQk5ORFJsZkhBdU9pY1hxbkU0TWkxcW01Y1B1VlpxQw?oc=5",
-     "zaman": "2026-12-23T01:45+00:00"
-    },
-    {
-     "kaynak": "DW",
-     "baslik": "Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'",
-     "link": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-23T04:04+00:00"
-    },
-    {
-     "kaynak": "dw.com",
-     "baslik": "Ukraine: IMF approves $1.6 billion fund, warns debt remains 'unsustainable'",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObzYyWkd2eHRBMFAyNFQ1dzUzYWtJa19CMXBnVml2UVdLTnhxakV5WGI2QjZjdWpILTFUX1VRWXhCbmtHRnU2bkdmTGhBUF85aFlJUFZDekRGYnpMazdyLTVmUEpqcTNMM01kYzdwTlR4U3FlcTZYY01nUTNsV0VOd0tvUHdkWHVaNDlSRkxPQUp6a1hYNDd4NWFWUkhjZ9IBngFBVV95cUxNcXJ5N1RGZldlWkIzZzNrSEFpUjJnVFpqcnp3dUs4emNPR19NTFVWOHNfdjJRLWZ6V2JpNUpXcV9LcmZIc1VfMUNCWllld0traUF3RERUSVUtT3h0a1hDanJGeUEyNFI4dHlxelhJNmV0MUlmTFlqX1pxYUFwMkhXVWo4Ny1OTnl4NTBaU0pQMUQ3MmYzU2NsaEZhT0syZw?oc=5",
-     "zaman": "2026-12-23T08:01+00:00"
     }
    ]
   },
@@ -2097,6 +2069,34 @@
      "baslik": "Israeli strikes kill five people in Gaza, health ministry says",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSkNiTVB6bUF0bjRXUVp2aXluREZqR2NpQ243Mk5ZRzl4aGxxOXZyWWZIQnRDV1pnQWsxZlJRTFItRFJUSzZnSHVudE9ZTFpSSWpXb1NkdV94eTBGZEgyTWZhZmFKMG4xNVdyOUVVdU1ja3M5V3FhY0tOUi1FVTV2cFo4dm5GYVVDa09vWnUxY0tSTVdTSVR3X2l0UXh3ckczeUREZHRKVlI5YWNLdFRBeHhR?oc=5",
      "zaman": "2026-12-23T12:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "France changes 2027 presidential election dates",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Euronews",
+    "POLITICO.eu"
+   ],
+   "ilk": "2026-12-23T16:01+00:00",
+   "son": "2026-12-23T18:16+00:00",
+   "hikaye": [
+    "fransa-siyaset"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "France reschedules 2027 presidential election following May Day concerns",
+     "link": "https://www.euronews.com/2026/12/23/france-reschedules-2027-presidential-election-following-may-day-concerns",
+     "zaman": "2026-12-23T16:01+00:00"
+    },
+    {
+     "kaynak": "POLITICO.eu",
+     "baslik": "France changes 2027 presidential election dates",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1M1N1hZeW1rZkxpTnJ6STRyUlhwSnhGWlVrbk1NdUhrclJ0VXN6czB3WFNwUFF1eTNKR0RRUklTUXRxdjlheklxdWY1bUt3aURtRUxkcFNXd1dqZHRIT2lVZk1QZzB1cTAyZm9sRTk4WE4yREx1VjdicE9xVGlaOGtLN21Ldw?oc=5",
+     "zaman": "2026-12-23T18:16+00:00"
     }
    ]
   },
@@ -3245,189 +3245,6 @@
    ]
   },
   {
-   "baslik": "Industrial Metals Fall as Risk Appetite Sags in Wider Markets",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-23T04:01+00:00",
-   "son": "2026-12-23T12:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "abd-tarifeler"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Industrial Metals Fall as Chip Export Concerns Sap Risk Appetite",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNm1CbTFEYzNzbElFdF80eEtZc2JxeW44MWNiTmNkc1V5VFRZUE9ZVWdQVmxMdXdDWENGaHdMLTNvaGtoeHVIYmZKMDlHQlhRTTYyVjdpVnAzUzJscm9ZMzZkNDlDSVJfVThHTzZXNTNjVTB6anF5N2F2SkpMbTJRSWh6SVVmYlVmRHBIdFF4XzVGcDdoWDdhbFg4WjBGUGdsbGlYUDQ1T0ZKTTBTS2w0WDBCMmNBUQ?oc=5",
-     "zaman": "2026-12-23T04:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Industrial Metals Fall as Chip Export Concerns Sap Risk Appetite",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNm1CbTFEYzNzbElFdF80eEtZc2JxeW44MWNiTmNkc1V5VFRZUE9ZVWdQVmxMdXdDWENGaHdMLTNvaGtoeHVIYmZKMDlHQlhRTTYyVjdpVnAzUzJscm9ZMzZkNDlDSVJfVThHTzZXNTNjVTB6anF5N2F2SkpMbTJRSWh6SVVmYlVmRHBIdFF4XzVGcDdoWDdhbFg4WjBGUGdsbGlYUDQ1T0ZKTTBTS2w0WDBCMmNBUQ?oc=5",
-     "zaman": "2026-12-23T08:16+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Industrial Metals Fall as Risk Appetite Sags in Wider Markets",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNm1CbTFEYzNzbElFdF80eEtZc2JxeW44MWNiTmNkc1V5VFRZUE9ZVWdQVmxMdXdDWENGaHdMLTNvaGtoeHVIYmZKMDlHQlhRTTYyVjdpVnAzUzJscm9ZMzZkNDlDSVJfVThHTzZXNTNjVTB6anF5N2F2SkpMbTJRSWh6SVVmYlVmRHBIdFF4XzVGcDdoWDdhbFg4WjBGUGdsbGlYUDQ1T0ZKTTBTS2w0WDBCMmNBUQ?oc=5",
-     "zaman": "2026-12-23T08:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Industrial Metals Fall as Risk Appetite Sags in Wider Markets",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNm1CbTFEYzNzbElFdF80eEtZc2JxeW44MWNiTmNkc1V5VFRZUE9ZVWdQVmxMdXdDWENGaHdMLTNvaGtoeHVIYmZKMDlHQlhRTTYyVjdpVnAzUzJscm9ZMzZkNDlDSVJfVThHTzZXNTNjVTB6anF5N2F2SkpMbTJRSWh6SVVmYlVmRHBIdFF4XzVGcDdoWDdhbFg4WjBGUGdsbGlYUDQ1T0ZKTTBTS2w0WDBCMmNBUQ?oc=5",
-     "zaman": "2026-12-23T12:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "European Stocks Rise for a Fifth Day With Boost From Lower Oil",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-23T08:31+00:00",
-   "son": "2026-12-23T12:01+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "European Stocks Rise for a Fifth Day With Boost From Lower Oil",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMEh3TUVWS2hCUGEzVHBtY25UTDVKX2RnOGcxZUlUOHpfX3hHTmxVUk51dG9acjdRVlF4empETHVIbnhrRW5oODgzaXh6M01kR1U2OVpMOG1PQUdULV9od3Z4azdCY2h2UTNURmI1X0E5U2I1LWsyYy0xMmFyanc4MlVNWm5laDAyZ1plT3NRQlE2ZHBjWVgwZkVWV21ieDZjUGhDc0RNajRWRnVCeHVQWkJfWQ?oc=5",
-     "zaman": "2026-12-23T08:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "European Stocks Rise for a Fifth Day With Boost From Lower Oil",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMEh3TUVWS2hCUGEzVHBtY25UTDVKX2RnOGcxZUlUOHpfX3hHTmxVUk51dG9acjdRVlF4empETHVIbnhrRW5oODgzaXh6M01kR1U2OVpMOG1PQUdULV9od3Z4azdCY2h2UTNURmI1X0E5U2I1LWsyYy0xMmFyanc4MlVNWm5laDAyZ1plT3NRQlE2ZHBjWVgwZkVWV21ieDZjUGhDc0RNajRWRnVCeHVQWkJfWQ?oc=5",
-     "zaman": "2026-12-23T12:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Bloomberg Daybreak: Trump Says No Iran Strike Planned",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-23T11:01+00:00",
-   "son": "2026-12-23T12:01+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Bloomberg Daybreak: Trump Says No Iran Strike Planned",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaHMzZTh1dTBNamhTemtOeDhWMXRkUGJzRTM3dVVyQUlwSEtqaDFDMnZMNHBWUF9QYnpRVHBnV0J0ejZUU1FiejFQRzFPcGJkOXVyWTNGSEozeHFOVms0Y2VVN1NiYk1GMTdYdTNuRXNmbEY2NnV0UmdCZlNUbEN4a1BWX1U1Z2xzRFBsX0ZaVkVKZGpwZWduYTVIQnZsRzhWUkt4Y0RtVjVFRnc1?oc=5",
-     "zaman": "2026-12-23T11:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Bloomberg Daybreak: Trump Says No Iran Strike Planned",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaHMzZTh1dTBNamhTemtOeDhWMXRkUGJzRTM3dVVyQUlwSEtqaDFDMnZMNHBWUF9QYnpRVHBnV0J0ejZUU1FiejFQRzFPcGJkOXVyWTNGSEozeHFOVms0Y2VVN1NiYk1GMTdYdTNuRXNmbEY2NnV0UmdCZlNUbEN4a1BWX1U1Z2xzRFBsX0ZaVkVKZGpwZWduYTVIQnZsRzhWUkt4Y0RtVjVFRnc1?oc=5",
-     "zaman": "2026-12-23T12:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Putin’s War in Ukraine Shows No Sign of Ending Despite Holiday Halts",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-23T11:01+00:00",
-   "son": "2026-12-23T12:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Putin’s War in Ukraine Shows No Sign of Ending Despite Holiday Halts",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbDFPeU1sZzY4RkR4ak5zbThQWk5KMXpaYzAtNG9ieWZMWDdmNjM4cEVuNGFWTXI1V3g0VXVveVZkQkxRVEhKWTVRNFNpMGtEQ2FQaElubnlBVW9kQmx1TVloWVRjVTB5QUlmSWs3R3RqbFZ0X3R3Z1ZUWW50RDBxaU1YVlg0cGFwakh3U2xZS0laV2lTdENQNUtOVE1TNDl2SzE0RkEzdUgzcnFwd2JpdjlfX2E5d1N6N0t0a0UzZkVjRFBwMHc?oc=5",
-     "zaman": "2026-12-23T11:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Putin’s War in Ukraine Shows No Sign of Ending Despite Holiday Halts",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbDFPeU1sZzY4RkR4ak5zbThQWk5KMXpaYzAtNG9ieWZMWDdmNjM4cEVuNGFWTXI1V3g0VXVveVZkQkxRVEhKWTVRNFNpMGtEQ2FQaElubnlBVW9kQmx1TVloWVRjVTB5QUlmSWs3R3RqbFZ0X3R3Z1ZUWW50RDBxaU1YVlg0cGFwakh3U2xZS0laV2lTdENQNUtOVE1TNDl2SzE0RkEzdUgzcnFwd2JpdjlfX2E5d1N6N0t0a0UzZkVjRFBwMHc?oc=5",
-     "zaman": "2026-12-23T12:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Affirm Founder Max Levchin Says ‘Buy Now, Pay Later’ Can Survive Inflation",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-23T11:16+00:00",
-   "son": "2026-12-23T12:01+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Affirm Founder Max Levchin Says ‘Buy Now, Pay Later’ Can Survive Inflation",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcThxdGRqczZDeFNPUWtneHE0RnI5Z19nWnk1Y1N2QmxZdlNUaUpEYTRfLXNDY0JnNGtPQzFmc29RVWZEdnpodThGYzV2clMyeVhOeXd4Vm5QN04yV2ZqdUpVX1FVT1U5U0Fhd0E4WkY3UnNDbWpSVkJMVmx0Mno4c2JCQW04cjNDejRxdEtCN2lLS1ZqdldqZEt5cTlXTUFsSUtsSk56NklDTGY3M29wdVdya1NuZEIzOTVtOW1Yaw?oc=5",
-     "zaman": "2026-12-23T11:16+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Affirm Founder Max Levchin Says ‘Buy Now, Pay Later’ Can Survive Inflation",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcThxdGRqczZDeFNPUWtneHE0RnI5Z19nWnk1Y1N2QmxZdlNUaUpEYTRfLXNDY0JnNGtPQzFmc29RVWZEdnpodThGYzV2clMyeVhOeXd4Vm5QN04yV2ZqdUpVX1FVT1U5U0Fhd0E4WkY3UnNDbWpSVkJMVmx0Mno4c2JCQW04cjNDejRxdEtCN2lLS1ZqdldqZEt5cTlXTUFsSUtsSk56NklDTGY3M29wdVdya1NuZEIzOTVtOW1Yaw?oc=5",
-     "zaman": "2026-12-23T12:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "New AI Chip Curbs Expose the Strategic Folly of Trump’s Tariffs",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-23T11:16+00:00",
-   "son": "2026-12-23T12:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi",
-    "abd-tarifeler"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "New AI Chip Curbs Expose the Strategic Folly of Trump’s Tariffs",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWjVkRjJBcmVSTVFydHJUa2tCcFZoUFpSNG1JTWNqa1hGT0NSa1dJZW5WSlgzQTVpRm1XSHR1RmxuOEpoZkVSZzBSWDUxV1RtMFlZdmdLOUJtQTJkN0tuazRmNVJ1TVpCQi1Qa1l0d3FuZ015MWNxMnFKZ2tyaXBPN2RyREJjbjN3bFo5aTdqaFB0SmwzblFkTW44SUhUSTV2cjFWSUt2c2VybE5vMTd4Yl8yOExtdw?oc=5",
-     "zaman": "2026-12-23T11:16+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "New AI Chip Curbs Expose the Strategic Folly of Trump’s Tariffs",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWjVkRjJBcmVSTVFydHJUa2tCcFZoUFpSNG1JTWNqa1hGT0NSa1dJZW5WSlgzQTVpRm1XSHR1RmxuOEpoZkVSZzBSWDUxV1RtMFlZdmdLOUJtQTJkN0tuazRmNVJ1TVpCQi1Qa1l0d3FuZ015MWNxMnFKZ2tyaXBPN2RyREJjbjN3bFo5aTdqaFB0SmwzblFkTW44SUhUSTV2cjFWSUt2c2VybE5vMTd4Yl8yOExtdw?oc=5",
-     "zaman": "2026-12-23T12:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "China fines two Japanese firms over gallium exports",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3529,6 +3346,189 @@
      "baslik": "Lebanon: Hezbollah supporters block roads, light fires",
      "link": "https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740?maca=en-rss-en-all-1573-rdf",
      "zaman": "2026-12-23T10:02+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Industrial Metals Fall as Risk Appetite Sags in Wider Markets",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-23T04:01+00:00",
+   "son": "2026-12-23T12:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "abd-tarifeler"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Industrial Metals Fall as Chip Export Concerns Sap Risk Appetite",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNm1CbTFEYzNzbElFdF80eEtZc2JxeW44MWNiTmNkc1V5VFRZUE9ZVWdQVmxMdXdDWENGaHdMLTNvaGtoeHVIYmZKMDlHQlhRTTYyVjdpVnAzUzJscm9ZMzZkNDlDSVJfVThHTzZXNTNjVTB6anF5N2F2SkpMbTJRSWh6SVVmYlVmRHBIdFF4XzVGcDdoWDdhbFg4WjBGUGdsbGlYUDQ1T0ZKTTBTS2w0WDBCMmNBUQ?oc=5",
+     "zaman": "2026-12-23T04:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Industrial Metals Fall as Chip Export Concerns Sap Risk Appetite",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNm1CbTFEYzNzbElFdF80eEtZc2JxeW44MWNiTmNkc1V5VFRZUE9ZVWdQVmxMdXdDWENGaHdMLTNvaGtoeHVIYmZKMDlHQlhRTTYyVjdpVnAzUzJscm9ZMzZkNDlDSVJfVThHTzZXNTNjVTB6anF5N2F2SkpMbTJRSWh6SVVmYlVmRHBIdFF4XzVGcDdoWDdhbFg4WjBGUGdsbGlYUDQ1T0ZKTTBTS2w0WDBCMmNBUQ?oc=5",
+     "zaman": "2026-12-23T08:16+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Industrial Metals Fall as Risk Appetite Sags in Wider Markets",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNm1CbTFEYzNzbElFdF80eEtZc2JxeW44MWNiTmNkc1V5VFRZUE9ZVWdQVmxMdXdDWENGaHdMLTNvaGtoeHVIYmZKMDlHQlhRTTYyVjdpVnAzUzJscm9ZMzZkNDlDSVJfVThHTzZXNTNjVTB6anF5N2F2SkpMbTJRSWh6SVVmYlVmRHBIdFF4XzVGcDdoWDdhbFg4WjBGUGdsbGlYUDQ1T0ZKTTBTS2w0WDBCMmNBUQ?oc=5",
+     "zaman": "2026-12-23T08:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Industrial Metals Fall as Risk Appetite Sags in Wider Markets",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNm1CbTFEYzNzbElFdF80eEtZc2JxeW44MWNiTmNkc1V5VFRZUE9ZVWdQVmxMdXdDWENGaHdMLTNvaGtoeHVIYmZKMDlHQlhRTTYyVjdpVnAzUzJscm9ZMzZkNDlDSVJfVThHTzZXNTNjVTB6anF5N2F2SkpMbTJRSWh6SVVmYlVmRHBIdFF4XzVGcDdoWDdhbFg4WjBGUGdsbGlYUDQ1T0ZKTTBTS2w0WDBCMmNBUQ?oc=5",
+     "zaman": "2026-12-23T12:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "European Stocks Rise for a Fifth Day With Boost From Lower Oil",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-23T08:31+00:00",
+   "son": "2026-12-23T12:01+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "European Stocks Rise for a Fifth Day With Boost From Lower Oil",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMEh3TUVWS2hCUGEzVHBtY25UTDVKX2RnOGcxZUlUOHpfX3hHTmxVUk51dG9acjdRVlF4empETHVIbnhrRW5oODgzaXh6M01kR1U2OVpMOG1PQUdULV9od3Z4azdCY2h2UTNURmI1X0E5U2I1LWsyYy0xMmFyanc4MlVNWm5laDAyZ1plT3NRQlE2ZHBjWVgwZkVWV21ieDZjUGhDc0RNajRWRnVCeHVQWkJfWQ?oc=5",
+     "zaman": "2026-12-23T08:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "European Stocks Rise for a Fifth Day With Boost From Lower Oil",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMEh3TUVWS2hCUGEzVHBtY25UTDVKX2RnOGcxZUlUOHpfX3hHTmxVUk51dG9acjdRVlF4empETHVIbnhrRW5oODgzaXh6M01kR1U2OVpMOG1PQUdULV9od3Z4azdCY2h2UTNURmI1X0E5U2I1LWsyYy0xMmFyanc4MlVNWm5laDAyZ1plT3NRQlE2ZHBjWVgwZkVWV21ieDZjUGhDc0RNajRWRnVCeHVQWkJfWQ?oc=5",
+     "zaman": "2026-12-23T12:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Bloomberg Daybreak: Trump Says No Iran Strike Planned",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-23T11:01+00:00",
+   "son": "2026-12-23T12:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Bloomberg Daybreak: Trump Says No Iran Strike Planned",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaHMzZTh1dTBNamhTemtOeDhWMXRkUGJzRTM3dVVyQUlwSEtqaDFDMnZMNHBWUF9QYnpRVHBnV0J0ejZUU1FiejFQRzFPcGJkOXVyWTNGSEozeHFOVms0Y2VVN1NiYk1GMTdYdTNuRXNmbEY2NnV0UmdCZlNUbEN4a1BWX1U1Z2xzRFBsX0ZaVkVKZGpwZWduYTVIQnZsRzhWUkt4Y0RtVjVFRnc1?oc=5",
+     "zaman": "2026-12-23T11:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Bloomberg Daybreak: Trump Says No Iran Strike Planned",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaHMzZTh1dTBNamhTemtOeDhWMXRkUGJzRTM3dVVyQUlwSEtqaDFDMnZMNHBWUF9QYnpRVHBnV0J0ejZUU1FiejFQRzFPcGJkOXVyWTNGSEozeHFOVms0Y2VVN1NiYk1GMTdYdTNuRXNmbEY2NnV0UmdCZlNUbEN4a1BWX1U1Z2xzRFBsX0ZaVkVKZGpwZWduYTVIQnZsRzhWUkt4Y0RtVjVFRnc1?oc=5",
+     "zaman": "2026-12-23T12:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Putin’s War in Ukraine Shows No Sign of Ending Despite Holiday Halts",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-23T11:01+00:00",
+   "son": "2026-12-23T12:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Putin’s War in Ukraine Shows No Sign of Ending Despite Holiday Halts",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbDFPeU1sZzY4RkR4ak5zbThQWk5KMXpaYzAtNG9ieWZMWDdmNjM4cEVuNGFWTXI1V3g0VXVveVZkQkxRVEhKWTVRNFNpMGtEQ2FQaElubnlBVW9kQmx1TVloWVRjVTB5QUlmSWs3R3RqbFZ0X3R3Z1ZUWW50RDBxaU1YVlg0cGFwakh3U2xZS0laV2lTdENQNUtOVE1TNDl2SzE0RkEzdUgzcnFwd2JpdjlfX2E5d1N6N0t0a0UzZkVjRFBwMHc?oc=5",
+     "zaman": "2026-12-23T11:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Putin’s War in Ukraine Shows No Sign of Ending Despite Holiday Halts",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbDFPeU1sZzY4RkR4ak5zbThQWk5KMXpaYzAtNG9ieWZMWDdmNjM4cEVuNGFWTXI1V3g0VXVveVZkQkxRVEhKWTVRNFNpMGtEQ2FQaElubnlBVW9kQmx1TVloWVRjVTB5QUlmSWs3R3RqbFZ0X3R3Z1ZUWW50RDBxaU1YVlg0cGFwakh3U2xZS0laV2lTdENQNUtOVE1TNDl2SzE0RkEzdUgzcnFwd2JpdjlfX2E5d1N6N0t0a0UzZkVjRFBwMHc?oc=5",
+     "zaman": "2026-12-23T12:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Affirm Founder Max Levchin Says ‘Buy Now, Pay Later’ Can Survive Inflation",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-23T11:16+00:00",
+   "son": "2026-12-23T12:01+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Affirm Founder Max Levchin Says ‘Buy Now, Pay Later’ Can Survive Inflation",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcThxdGRqczZDeFNPUWtneHE0RnI5Z19nWnk1Y1N2QmxZdlNUaUpEYTRfLXNDY0JnNGtPQzFmc29RVWZEdnpodThGYzV2clMyeVhOeXd4Vm5QN04yV2ZqdUpVX1FVT1U5U0Fhd0E4WkY3UnNDbWpSVkJMVmx0Mno4c2JCQW04cjNDejRxdEtCN2lLS1ZqdldqZEt5cTlXTUFsSUtsSk56NklDTGY3M29wdVdya1NuZEIzOTVtOW1Yaw?oc=5",
+     "zaman": "2026-12-23T11:16+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Affirm Founder Max Levchin Says ‘Buy Now, Pay Later’ Can Survive Inflation",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcThxdGRqczZDeFNPUWtneHE0RnI5Z19nWnk1Y1N2QmxZdlNUaUpEYTRfLXNDY0JnNGtPQzFmc29RVWZEdnpodThGYzV2clMyeVhOeXd4Vm5QN04yV2ZqdUpVX1FVT1U5U0Fhd0E4WkY3UnNDbWpSVkJMVmx0Mno4c2JCQW04cjNDejRxdEtCN2lLS1ZqdldqZEt5cTlXTUFsSUtsSk56NklDTGY3M29wdVdya1NuZEIzOTVtOW1Yaw?oc=5",
+     "zaman": "2026-12-23T12:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "New AI Chip Curbs Expose the Strategic Folly of Trump’s Tariffs",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-23T11:16+00:00",
+   "son": "2026-12-23T12:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi",
+    "abd-tarifeler"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "New AI Chip Curbs Expose the Strategic Folly of Trump’s Tariffs",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWjVkRjJBcmVSTVFydHJUa2tCcFZoUFpSNG1JTWNqa1hGT0NSa1dJZW5WSlgzQTVpRm1XSHR1RmxuOEpoZkVSZzBSWDUxV1RtMFlZdmdLOUJtQTJkN0tuazRmNVJ1TVpCQi1Qa1l0d3FuZ015MWNxMnFKZ2tyaXBPN2RyREJjbjN3bFo5aTdqaFB0SmwzblFkTW44SUhUSTV2cjFWSUt2c2VybE5vMTd4Yl8yOExtdw?oc=5",
+     "zaman": "2026-12-23T11:16+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "New AI Chip Curbs Expose the Strategic Folly of Trump’s Tariffs",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWjVkRjJBcmVSTVFydHJUa2tCcFZoUFpSNG1JTWNqa1hGT0NSa1dJZW5WSlgzQTVpRm1XSHR1RmxuOEpoZkVSZzBSWDUxV1RtMFlZdmdLOUJtQTJkN0tuazRmNVJ1TVpCQi1Qa1l0d3FuZ015MWNxMnFKZ2tyaXBPN2RyREJjbjN3bFo5aTdqaFB0SmwzblFkTW44SUhUSTV2cjFWSUt2c2VybE5vMTd4Yl8yOExtdw?oc=5",
+     "zaman": "2026-12-23T12:01+00:00"
     }
    ]
   },
@@ -4211,6 +4211,34 @@
    ]
   },
   {
+   "baslik": "Ukraine: IMF approves $1.6 billion fund, warns debt remains 'unsustainable'",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "DW",
+    "dw.com"
+   ],
+   "ilk": "2026-12-23T04:04+00:00",
+   "son": "2026-12-23T08:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "DW",
+     "baslik": "Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'",
+     "link": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-23T04:04+00:00"
+    },
+    {
+     "kaynak": "dw.com",
+     "baslik": "Ukraine: IMF approves $1.6 billion fund, warns debt remains 'unsustainable'",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObzYyWkd2eHRBMFAyNFQ1dzUzYWtJa19CMXBnVml2UVdLTnhxakV5WGI2QjZjdWpILTFUX1VRWXhCbmtHRnU2bkdmTGhBUF85aFlJUFZDekRGYnpMazdyLTVmUEpqcTNMM01kYzdwTlR4U3FlcTZYY01nUTNsV0VOd0tvUHdkWHVaNDlSRkxPQUp6a1hYNDd4NWFWUkhjZ9IBngFBVV95cUxNcXJ5N1RGZldlWkIzZzNrSEFpUjJnVFpqcnp3dUs4emNPR19NTFVWOHNfdjJRLWZ6V2JpNUpXcV9LcmZIc1VfMUNCWllld0traUF3RERUSVUtT3h0a1hDanJGeUEyNFI4dHlxelhJNmV0MUlmTFlqX1pxYUFwMkhXVWo4Ny1OTnl4NTBaU0pQMUQ3MmYzU2NsaEZhT0syZw?oc=5",
+     "zaman": "2026-12-23T08:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "US-made Nvidia chips found in Iranian drones that attacked American forces: Report",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4349,40 +4377,6 @@
      "baslik": "Jensen Huang breaks silence, addresses succession plan",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tT2NhZDNaQmNWRXQ4QUxhREVZM3h3dUNXVnc5RVhXZUxhMmI0ekZZUkk5N1hlcjAtV0x5YUQ5WVNHMTliMXZjZFJjSElmYzktM0hBOXUzWUd2WWh5OURpWXliNzNhV2R4cl9ORElVcFVaM0FKS2RfTTlDM3RkSzA?oc=5",
      "zaman": "2026-12-23T04:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trump Says He’s ‘Looking At’ Bill Curbing Chip Exports",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-23T01:45+00:00",
-   "son": "2026-12-23T04:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Trump weighs bill to tighten advanced chip exports to China",
-     "link": "https://www.aa.com.tr/en/americas/trump-weighs-bill-to-tighten-advanced-chip-exports-to-china/4167952",
-     "zaman": "2026-12-23T01:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Trump Says He’s ‘Looking At’ Bill Curbing Chip Exports",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdUlnRDNwcjZKVlJRWDRrU2cxWnpIa1MtZ1hueXdRS0hLMG5rLWg3aTR1Mzh0WkdPN0F6WHdzdDFhNFZiRl83MGxJcW4zOWNrYldFbFRlWUp2a3V1RUQ3MnVhdkNOd1oyQ0J1QjJXYUlZOXBuQmV5YjhaeVJmbDR6R2ZxRHhFOVFDaTNuVmpGSG5lTVR4ay1HTDJYbjZqbGk3VS13dm1oZ2R3MVE?oc=5",
-     "zaman": "2026-12-23T02:16+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump Says He’s ‘Looking At’ Bill Curbing Chip Exports",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa3R4bVhQNmY1dlo2NzlyUDdyUnQ5RkhYeGlfRWVCa2RvYWtXd01LeDdRRDFHWDRWMVh3Z2RaTlJxbkNfa1A3bU5QMzEzNS1fTzZfMjh5ZU9pRlpOdXFBckYwZW90MnVVQW1IWG9wWGlobldFZjVPR3JMOGMybFNXUV94ellFWVdXT0ZSZW1Qb1BtQ25ESWhHT1ZfalJwMnpUVlRMb1pwY3hvMVNLaXc?oc=5",
-     "zaman": "2026-12-23T04:01+00:00"
     }
    ]
   },
@@ -5499,268 +5493,107 @@
    ]
   },
   {
-   "baslik": "Sam Altman ‘building doomsday bunker’ at his California estate",
-   "kaynak_sayisi": 2,
+   "baslik": "Energy futures tumble as Trump downplays prospects of renewed strikes on Iran",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Futurism",
-    "The Times"
+    "Anadolu (EN)"
    ],
-   "ilk": "2026-12-23T06:01+00:00",
-   "son": "2026-12-23T12:01+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-23T18:16+00:00",
+   "son": "2026-12-23T18:16+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Futurism",
-     "baslik": "Sam Altman Quietly Building Giant Doomsday Compound",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQXRFRGlzT0JtNk5zWUJLbEN2bFVCUzN0VGQwMHFYRkpwNThZTG4weG9mb0pJZ2dBVlExeC1pRjVnTTV6WFJwY0NUSnF4dUk1aXVOa0RVSkhPTXJJbEtBMm1ieEhycjAwV1hwTzZqU1ZXUS1rWjU5dzEyNlljSmZnRExB?oc=5",
-     "zaman": "2026-12-23T06:01+00:00"
-    },
-    {
-     "kaynak": "The Times",
-     "baslik": "Sam Altman ‘building doomsday bunker’ at his California estate",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOFp0Mm1XTzJaRjVxcE1HVnZhVGp4dVRVSzNIcDk0WVA2MkR4bnpadW5NRFJSTkhBUmZZZUpTYjEtNDNNMXV3WS1fTFBibzM1WVQ5N2tNVnp1Y0RmS2ZCQkwwdGxTaU9vYzZJQUlyWkJWeUhHQm5hTkxRaWI0cVJSUHEwdDFlbHh4bjRvZkV0Uy1JRHlGTE9F?oc=5",
-     "zaman": "2026-12-23T12:01+00:00"
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Energy futures tumble as Trump downplays prospects of renewed strikes on Iran",
+     "link": "https://www.aa.com.tr/en/economy/energy-futures-tumble-as-trump-downplays-prospects-of-renewed-strikes-on-iran/4169069",
+     "zaman": "2026-12-23T18:16+00:00"
     }
    ]
   },
   {
-   "baslik": "Israel launches strikes on Lebanon amid Hezbollah protests",
-   "kaynak_sayisi": 2,
+   "baslik": "Israel’s New Government and the Iran Clock",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Middle East Eye",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-23T18:16+00:00",
+   "son": "2026-12-23T18:16+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Israel’s New Government and the Iran Clock",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MbTdpZlh3RlpGeWd3Qll1OVpCY1JkRzZYTXZ3RGVhWW1GTVhndENKR25PZFdPOW9iZFhndkJ5eXhacGpDdmNKQ19FV0lHc3ZzcEVUZmx6c1RlY0ZobjB3ei1WVHotSUprbTBBX252SzFNb0hhcFpXei1BVTFSTzQ?oc=5",
+     "zaman": "2026-12-23T18:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ukraine claims first successful FP-7 ballistic missile strike",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
     "Reuters"
    ],
-   "ilk": "2026-12-23T07:01+00:00",
-   "son": "2026-12-23T12:01+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-23T18:16+00:00",
+   "son": "2026-12-23T18:16+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
      "kaynak": "Reuters",
-     "baslik": "Hezbollah steps up anti-government protests in Lebanon",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjAwMTE2MlNheDJJYmc1U0hvdU1xc2V3aHlCcURDLWJ1WXY0VGFrMkV0UjFKZFZvS2R2QTNQMEw3MlRzQ2pfR2R5cy1SdndSNUhzZU9saHRRQ3YweFAzaW1DZjVyU0IxelktNWZHeVliS2w2SkRmYVFhVE9LZ3FuNHF6d1JuX0lpYkYtVUdoSV9nM1pHZ3NGc2oxZWhmZEl4dFJKZ3JRb3I?oc=5",
-     "zaman": "2026-12-23T07:01+00:00"
-    },
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Israel launches strikes on Lebanon amid Hezbollah protests",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHotOVhOcXl6SUdzcklfU0FsTHNhVkFLcnVQeHJPMEdrdHlzcUJpOVRZWXhzbk01bXVqMVV3U0xNUy1mVEh3R1NnRTQwR2dndzYtVUQyYnRKZjIzbDhrMXVERVpGOU5TZTNMRXRYRnB1ZjdUTDRSNXBrNEtFR0x2YTR3SGlObGVnUENzendxWU84X0lPYW1WUFFtU0V5dHR5V3ptVXN5UlZVdDl1NVpqaXRR?oc=5",
-     "zaman": "2026-12-23T12:01+00:00"
+     "baslik": "Ukraine claims first successful FP-7 ballistic missile strike",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5",
+     "zaman": "2026-12-23T18:16+00:00"
     }
    ]
   },
   {
-   "baslik": "From Tata’s Nano to Jindal’s EVs, Singur Eyes a Comeback",
-   "kaynak_sayisi": 2,
+   "baslik": "Brussels completes €45B payout to cash-strapped Ukraine",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
+    "POLITICO.eu"
    ],
-   "ilk": "2026-12-23T09:46+00:00",
-   "son": "2026-12-23T12:01+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-23T18:16+00:00",
+   "son": "2026-12-23T18:16+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Bloomberg",
-     "baslik": "From Tata’s Nano to Jindal’s EVs, Singur Eyes a Comeback",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOTFaVlpLVUlyN0VCdjNiWFoxQy1Da1FMR3BwQjlWVVMzendrRGpuRFdKR21EVDNfaUI2cWRrWmJKWEJ0azFxMjk4N3l6OERGUFU5bi1jdFFTdFV5NnpUUDRMVWYzWVBTbkNvakNHQ1FpOVZzOXp5aFdpRGV6bFNUa3R3eGlyczVIejJ4WmRoUFdiMFJVWmpOS0I1VVdrMFNudHdGV24xdFFXM3VvWjFRdXhfRmJVeHc?oc=5",
-     "zaman": "2026-12-23T09:46+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "From Tata’s Nano to Jindal’s EVs, Singur Eyes a Comeback",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOTFaVlpLVUlyN0VCdjNiWFoxQy1Da1FMR3BwQjlWVVMzendrRGpuRFdKR21EVDNfaUI2cWRrWmJKWEJ0azFxMjk4N3l6OERGUFU5bi1jdFFTdFV5NnpUUDRMVWYzWVBTbkNvakNHQ1FpOVZzOXp5aFdpRGV6bFNUa3R3eGlyczVIejJ4WmRoUFdiMFJVWmpOS0I1VVdrMFNudHdGV24xdFFXM3VvWjFRdXhfRmJVeHc?oc=5",
-     "zaman": "2026-12-23T12:01+00:00"
+     "kaynak": "POLITICO.eu",
+     "baslik": "Brussels completes €45B payout to cash-strapped Ukraine",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSE1vc2FnQzhXbk9JVUh6dUM2YUxhZVRxMzBJMnZDWEFxOFFDWlVZVXA0c3JiOTRmSDRoRVVYb2pRZXBSemlnSWhKVFhWSWtoV1U0UllYWlhmMWZtOEtsVmJCdDBpTTltSUdkSEVLbEtJbFVlN2NnVU1QTnk3ZTgxdnJ6MElPY2ROcHlWbUN3MU9DZw?oc=5",
+     "zaman": "2026-12-23T18:16+00:00"
     }
    ]
   },
   {
-   "baslik": "Stock Movers: Freenet, Eurazeo, Alstom",
-   "kaynak_sayisi": 2,
+   "baslik": "Assassinated scientist led Iran's chemical weapons effort, sources say",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
+    "Axios"
    ],
-   "ilk": "2026-12-23T09:46+00:00",
-   "son": "2026-12-23T12:01+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-23T18:16+00:00",
+   "son": "2026-12-23T18:16+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Bloomberg",
-     "baslik": "Stock Movers: Freenet, Prosus, Alstom",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaldHTTZZQmdhSkczeFVyWnNOYURmc3FGbkpWYTRlYU9ydDhGQVlUWnpaVEVtREJGSUk1YlRNZElYZ25qZmNScUVfVlRvd216YkNNTmRQMndENDlWR0NZYllHa0RWS3czY2t0ak1rNVV6aElwY0xnRzVrcER0WWYtZURaVk10UE5KclptMVdId2FXYjA3?oc=5",
-     "zaman": "2026-12-23T09:46+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Stock Movers: Freenet, Eurazeo, Alstom",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWhsUHJzMHVaRWMyektQRC05T1RuaWk1cmNsWjE1S1RTVUpBSDB1NXFJNjFrdjhYWE9uWWllZER3OERvclc0U0dxTUQtYlIzWWtnZlVuOWJxM2xnZmJ2UHZSeDdXYmZiZWE4Q3R2aHQ4bm9WallnSUc1S3Bzd0xla1NUQWdXdjFfTTl2eFF4U3JiNmJvZ1E?oc=5",
-     "zaman": "2026-12-23T10:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Stock Movers: Freenet, Eurazeo, Alstom",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWhsUHJzMHVaRWMyektQRC05T1RuaWk1cmNsWjE1S1RTVUpBSDB1NXFJNjFrdjhYWE9uWWllZER3OERvclc0U0dxTUQtYlIzWWtnZlVuOWJxM2xnZmJ2UHZSeDdXYmZiZWE4Q3R2aHQ4bm9WallnSUc1S3Bzd0xla1NUQWdXdjFfTTl2eFF4U3JiNmJvZ1E?oc=5",
-     "zaman": "2026-12-23T12:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Weakest Borrowers Face a $2.1 Trillion Debt Wall They Can’t Escape",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-23T10:46+00:00",
-   "son": "2026-12-23T12:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Weakest Borrowers Face a $2.1 Trillion Debt Wall They Can’t Escape",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSFV6MVZzYXRtY0hjSmlKMkRxQXVmbnoxTmRNSnF6MjlEeEFESTM3ZXpmNHd6YmpkdWQzdEktMGlwWDVpSmhubGs5cDlyRkhCN3NnU0VLSmhScUEtUUNMRjBOWk1pcXUxYnpQeW4zbU5oSURfc3lnc2VOZldTWU01QkUwdHZRaXJpQzMxcDVJTGlxdW1fSFB0U2xjSmdvdzk3T2VORmN5YnlNTEZnQkRubmlMOTZWWTNpeFJJ?oc=5",
-     "zaman": "2026-12-23T10:46+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Weakest Borrowers Face a $2.1 Trillion Debt Wall They Can’t Escape",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSFV6MVZzYXRtY0hjSmlKMkRxQXVmbnoxTmRNSnF6MjlEeEFESTM3ZXpmNHd6YmpkdWQzdEktMGlwWDVpSmhubGs5cDlyRkhCN3NnU0VLSmhScUEtUUNMRjBOWk1pcXUxYnpQeW4zbU5oSURfc3lnc2VOZldTWU01QkUwdHZRaXJpQzMxcDVJTGlxdW1fSFB0U2xjSmdvdzk3T2VORmN5YnlNTEZnQkRubmlMOTZWWTNpeFJJ?oc=5",
-     "zaman": "2026-12-23T12:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "China Orders Property Tycoon to Pay Taxes on Her Offshore Wealth",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-23T11:01+00:00",
-   "son": "2026-12-23T12:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "China Orders Property Tycoon to Pay Taxes on Her Offshore Wealth",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdkhlSE4weGhHSGNOT0Y2dFFvUG5aaEFiZlM1S1ZWUVFyTklLRDdaeEtoMm90bE9LNk1vaDhXNnVpdWpwa0xHMUdQeXJCXzdITENVeHBCcTMteEFmVlc1dW9HandRYklvSXNRSFZsc3RNQ2JvUncwMW5kVkptQkI3Q0JhWDZUZ2xTQkdQdzN3NmViOW91UTdRc2NBUUwzU3QyeWlWQ2k0M3F5RGZ5Z3M4WG5VUUpodw?oc=5",
-     "zaman": "2026-12-23T11:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "China Orders Property Tycoon to Pay Taxes on Her Offshore Wealth",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdkhlSE4weGhHSGNOT0Y2dFFvUG5aaEFiZlM1S1ZWUVFyTklLRDdaeEtoMm90bE9LNk1vaDhXNnVpdWpwa0xHMUdQeXJCXzdITENVeHBCcTMteEFmVlc1dW9HandRYklvSXNRSFZsc3RNQ2JvUncwMW5kVkptQkI3Q0JhWDZUZ2xTQkdQdzN3NmViOW91UTdRc2NBUUwzU3QyeWlWQ2k0M3F5RGZ5Z3M4WG5VUUpodw?oc=5",
-     "zaman": "2026-12-23T12:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Hedge Fund LIM Eyes Management Change at Nomura’s Warehouse Firm",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-23T11:01+00:00",
-   "son": "2026-12-23T12:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Hedge Fund LIM Eyes Management Change at Nomura’s Warehouse Firm",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRThQUHMzQmZpdm8zdmp2bC1YU185N1FlQ0Vwc0FGdGJSbEYzc0xYYXljYUZQaXg1YlJLRnFmSmRTUThxZW9NQ1dLQWpyM19jU2JJbTdPUzZmSTJJV0xhUlUzVDlQeDAxV2c1SzRxZE8wdHZiWjFvSnRXS2RMazlOZjY1R0JCZ2laUjVrRHFOSjF6azV2TkVWbm9KOEVVS2xaQUM2dm92eHBVTVRJdVBjMzFCc19WUQ?oc=5",
-     "zaman": "2026-12-23T11:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Hedge Fund LIM Eyes Management Change at Nomura’s Warehouse Firm",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRThQUHMzQmZpdm8zdmp2bC1YU185N1FlQ0Vwc0FGdGJSbEYzc0xYYXljYUZQaXg1YlJLRnFmSmRTUThxZW9NQ1dLQWpyM19jU2JJbTdPUzZmSTJJV0xhUlUzVDlQeDAxV2c1SzRxZE8wdHZiWjFvSnRXS2RMazlOZjY1R0JCZ2laUjVrRHFOSjF6azV2TkVWbm9KOEVVS2xaQUM2dm92eHBVTVRJdVBjMzFCc19WUQ?oc=5",
-     "zaman": "2026-12-23T12:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "State of Distressed: Judge Drain on Bankruptcy's Balancing Act",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-23T11:01+00:00",
-   "son": "2026-12-23T12:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "State of Distressed: Judge Drain on Bankruptcy's Balancing Act",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYUZwN1hnemJidm43aUtCQXFrZUQ2NERiQkxZLU14dGpMVm9jdFRMb09kVXFzX1VyNThUT09OT0k2b3c5aGduVUFybjZTRDl4YWdlRDZ4S1lsT0J1dHh3R3BjNmFVM3kzd2hpRVJvSS02U3VWdS1WVFFVQ29OaGR4cjlHRGVjZU9KcEkxS3JOTTJTN3dZZEFGMzFXSWYxNnZNNmhQMDFsbEZPUWlzelE?oc=5",
-     "zaman": "2026-12-23T11:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "State of Distressed: Judge Drain on Bankruptcy's Balancing Act",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYUZwN1hnemJidm43aUtCQXFrZUQ2NERiQkxZLU14dGpMVm9jdFRMb09kVXFzX1VyNThUT09OT0k2b3c5aGduVUFybjZTRDl4YWdlRDZ4S1lsT0J1dHh3R3BjNmFVM3kzd2hpRVJvSS02U3VWdS1WVFFVQ29OaGR4cjlHRGVjZU9KcEkxS3JOTTJTN3dZZEFGMzFXSWYxNnZNNmhQMDFsbEZPUWlzelE?oc=5",
-     "zaman": "2026-12-23T12:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Kalshi Touted Hedges That Business Owners Say They Never Made",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-23T11:16+00:00",
-   "son": "2026-12-23T12:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Kalshi Touted Hedges That Business Owners Say They Never Made",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMlpnY0k0M2dGdEh0Snl1dmdoQzhHYU5JVGN2akRLdUpaQ0tHMlNlejl5UW1mSnRzQm54MzItV2VyNUdlV0I3Z0VFS3NXUC1HeUJ2c1NydEo1c0JWTXNaMVphWlBRTXNHZERsbGJvMGlZRDZqUGUyU0NiaWxIVnQzV0ZYdU1ySnduVGdOUHNUZ2lCdHhvOHM1aGtEblpIS1pTY3pNbzFsa0V5VzV1bkw2VnNqM09OZi15YzJNckpaNTI?oc=5",
-     "zaman": "2026-12-23T11:16+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Kalshi Touted Hedges That Business Owners Say They Never Made",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMlpnY0k0M2dGdEh0Snl1dmdoQzhHYU5JVGN2akRLdUpaQ0tHMlNlejl5UW1mSnRzQm54MzItV2VyNUdlV0I3Z0VFS3NXUC1HeUJ2c1NydEo1c0JWTXNaMVphWlBRTXNHZERsbGJvMGlZRDZqUGUyU0NiaWxIVnQzV0ZYdU1ySnduVGdOUHNUZ2lCdHhvOHM1aGtEblpIS1pTY3pNbzFsa0V5VzV1bkw2VnNqM09OZi15YzJNckpaNTI?oc=5",
-     "zaman": "2026-12-23T12:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "EU, Israel Agree on Road Map to Mend Ties After Netanyahu’s Exit",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-23T11:16+00:00",
-   "son": "2026-12-23T12:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "EU, Israel Agree on Road Map to Mend Ties After Netanyahu’s Exit",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYmd6TG1PbDZnUFpxSmJsNFhvdEdFaFRaZk1vNW5keVhLclpSQVRLTDF6aFYxV2ZUVkRIY21tRG5jbzFmX2xwbnZmZi01aVZ4SzZNNXJmZVhkYktzdHh0Vm12RUg4RWdRZGxiLUhLbENPQ29DVnU5dnpUZ0JnUmR3NDlWMUNQWnh2MU1XV3ZGY25ETlBkN2hDOFdKNHNnZDNSRERhbXpycFBKUng3WWVzeS1Da3A?oc=5",
-     "zaman": "2026-12-23T11:16+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "EU, Israel Agree on Road Map to Mend Ties After Netanyahu’s Exit",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYmd6TG1PbDZnUFpxSmJsNFhvdEdFaFRaZk1vNW5keVhLclpSQVRLTDF6aFYxV2ZUVkRIY21tRG5jbzFmX2xwbnZmZi01aVZ4SzZNNXJmZVhkYktzdHh0Vm12RUg4RWdRZGxiLUhLbENPQ29DVnU5dnpUZ0JnUmR3NDlWMUNQWnh2MU1XV3ZGY25ETlBkN2hDOFdKNHNnZDNSRERhbXpycFBKUng3WWVzeS1Da3A?oc=5",
-     "zaman": "2026-12-23T12:01+00:00"
+     "kaynak": "Axios",
+     "baslik": "Assassinated scientist led Iran's chemical weapons effort, sources say",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFZBeUdKNkNWUUJXcld3bE9ITkdNVHVtUjdxNTdNTHdFblJud19qOFNwdFpyWkZhdTFRRVB6bVZ0TTg3eUswRW5jUTdJNzdoS0RVS3VDOVJpODZIS1JwOXQxYnFiaF9hVHJfdGlXTXZIWVVMWWtacFBpaGdJNk9BZGNnTQ?oc=5",
+     "zaman": "2026-12-23T18:16+00:00"
     }
    ]
   },
@@ -6237,6 +6070,118 @@
      "baslik": "Group chat reveals cyberattack, widespread disruptions at Orlando Health",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS1Y4cFdEQVZPRVNmc0R0b0FxbXhRNXloamlDNXl0YzZjelNVS0EyTS1nMkdPeHc2U05uazVhQmhYVEFTa1MyWC1qUjBPRTQxeVRONEJtM2lrbGd5bzdfNEJjSTV4cUtodjJPZ3FTc09uNkRsNE1XYXJrT0QtdTVRbEZIOGoweGZNdDRvV2NkMEpFUi1EbkN5Z1VCX1E1djBTTTEycE1BanlDUkVDcWNCdlFNd1JYaXFpZ0EzcmQ2UWZlRXNoNVRJ0gHbAUFVX3lxTE83X3FpVHVHY3Qta0FPMENXS2tyenNxMmw5N01fckJlZGtPYUl4R1N0eGVNdFlTVTVMdFlTdGR0V211M2JiRlhZSGVPX2FJLTVlUTdKQzFwME9vT3hxMFBxZWRSRnZMaVZMWDVnZlFIcjR1RVl0Y3ZGbFoyeFJGQzNCbjVqVF8wd2FacjRoUE11aW5uc2dkVUFoUXRuVkV5QVl4cWpCMkNVWkJnU3F2OGZobVh2a05qdUJacXp1ZWFqZzZnLVVSZTZrMnhCR0gxOVNQNXlSMTBxNWl2aw?oc=5",
      "zaman": "2026-12-23T17:18+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russia pummels Ukraine on eve of Christmas truce, killing at least 17 and wounding dozens",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Euronews"
+   ],
+   "ilk": "2026-12-23T15:16+00:00",
+   "son": "2026-12-23T17:16+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "Russia pummels Ukraine on eve of Christmas truce, killing 16 and wounding dozens",
+     "link": "https://www.euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say",
+     "zaman": "2026-12-23T15:16+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Russia pummels Ukraine on eve of Christmas truce, killing at least 17 and wounding dozens",
+     "link": "https://www.euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say",
+     "zaman": "2026-12-23T17:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Finland says unmanned object shot down after crossing eastern border with Russia",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "BBC World"
+   ],
+   "ilk": "2026-12-23T17:16+00:00",
+   "son": "2026-12-23T17:16+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "Finland says unmanned object shot down after crossing eastern border with Russia",
+     "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-23T17:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "NPR World"
+   ],
+   "ilk": "2026-12-23T17:16+00:00",
+   "son": "2026-12-23T17:16+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "tayvan-siyaset"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "NPR World",
+     "baslik": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+     "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+     "zaman": "2026-12-23T17:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russian-ordered drone attack likely cause of deadly Serbia factory blast — NYT",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-23T17:16+00:00",
+   "son": "2026-12-23T17:16+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Russian-ordered drone attack likely cause of deadly Serbia factory blast — NYT",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWFlhdEtqaWpXYXFOeVNrVjlJNExlTjQ0ZlhMbHN1QUM1WWczMndHU3NyY3pmX2RQbU9NQkEzUG9Zdk15azFuOXItT0xKclFhMF9WZ0F0ckNZY0pacWVZaFRWRktmSWlHU0xCSFY4ZERHR0JFX0MwT21fNkdPa2p1QTAxUXdxY1F5MG9BNkIzZkFIZmZOcnhqSGlEaklvZ1RDazEyZHZpWEQwSEXSAbABQVVfeXFMT084M0pjNTNMeG91V3hFaEZPZW5nVWhOWERXZ2p0RXJnZmxDUUVzVmlSTDFXNmpaVUVjQS1OMkdFMFN3blQ0V2tpZWNQUnFVQkJYby1pbnE2MlhUQXE5MTFkMDVyT2RJdzMtQjJKZ1czZFUwbGdWU2Jacl9PdkNzRnJsWTgxQnA4elNNRW5lUzhUdkNqMkk1dmVoSzRoS3RuYTNkSlJEa1Y2Uzg4TXdOUFQ?oc=5",
+     "zaman": "2026-12-23T17:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Thailand energy major Banpu aims to meet solar demand from industrial parks",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Nikkei Asia"
+   ],
+   "ilk": "2026-12-23T17:16+00:00",
+   "son": "2026-12-23T17:16+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Nikkei Asia",
+     "baslik": "Thailand energy major Banpu aims to meet solar demand from industrial parks",
+     "link": "https://asia.nikkei.com/business/energy/thailand-energy-major-banpu-aims-to-meet-solar-demand-from-industrial-parks",
+     "zaman": "2026-12-23T17:16+00:00"
     }
    ]
   }
