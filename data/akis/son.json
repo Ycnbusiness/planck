@@ -1,8 +1,15 @@
 {
- "guncelleme": "2026-12-23T04:46+00:00",
+ "guncelleme": "2026-12-23T05:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2109,
- "hatali_akislar": {},
+ "kume_sayisi": 2113,
+ "hatali_akislar": {
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Middle East Eye": "HTTP Error 429: Too Many Requests",
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
  "iki_kaynakli": 153,
  "kumeler": [
   {
@@ -615,48 +622,6 @@
      "baslik": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
      "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
      "zaman": "2026-12-22T23:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Spain’s Supreme Court upholds Rubiales' conviction for non-consensual kiss on Hermoso at World Cup",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "AP News",
-    "BBC World",
-    "Euronews",
-    "Reuters"
-   ],
-   "ilk": "2026-12-22T17:16+00:00",
-   "son": "2026-12-22T19:15+00:00",
-   "hikaye": [
-    "ispanya-siyaset"
-   ],
-   "puan": 9.5,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-     "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-22T17:16+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Spain's Supreme Court upholds ex-football chief's sexual assault conviction",
-     "link": "https://www.euronews.com/2026/12/22/spains-supreme-court-upholds-ex-football-chiefs-sexual-assault-conviction",
-     "zaman": "2026-12-22T17:16+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Spain's Supreme Court upholds conviction of ex-soccer chief Rubiales over Hermoso kiss",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUVVOeGFQVEVtUDR5VWZDZEYzTHdnUGtNNV9jQnV6d2JuS3FXQS1USGlHUXRBT0NpN3EweXM3dFlicXhDcjJYSTMtam93RHlWR3RwbG5mYW96Zm1FTjFhcmNyMHUtSHFWQXZVTl90UXhCZk44MnVxTXpDTmlYMS1IVnNkYkFteVRIUWpuNWZmZjlIUzkxNEVsLWtYaElkdGNLSko1RG9JS0tMZGN6UE9UalFQNS1IZzZZREkwbHk1cG9uYktJWEE?oc=5",
-     "zaman": "2026-12-22T18:31+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Spain’s Supreme Court upholds Rubiales' conviction for non-consensual kiss on Hermoso at World Cup",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaXhQcnlUelNNaVVHOV9iTzU2NDg3dlJacEVDOWFXbGpNUlpKTUE2SlpLY0dDQlBCcHRJMGgwQmg2c2s0Q1BvQ0k0cldndWotakMyN21tUWlJV1dWOVdJZTMxSkpmS3dvcXBBbmtxdnZ1Y29xOUt4ckxoMGRsRXA5VGxneldTWWxfMXdIRVoxOU9TN2tkMmIyM0tUQm84akh4MkE?oc=5",
-     "zaman": "2026-12-22T19:15+00:00"
     }
    ]
   },
@@ -1456,6 +1421,34 @@
    ]
   },
   {
+   "baslik": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-23T05:01+00:00",
+   "son": "2026-12-23T05:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+     "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+     "zaman": "2026-12-23T05:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+     "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+     "zaman": "2026-12-23T05:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Gold extends losses as dollar firms ahead of US inflation data",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2037,39 +2030,6 @@
    ]
   },
   {
-   "baslik": "Diego Maradona’s medical team convicted over 2020 death of Argentine soccer icon",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Reuters",
-    "The Guardian",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-22T17:31+00:00",
-   "son": "2026-12-22T22:31+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "The Guardian",
-     "baslik": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQW4tOGlfRVgyeGpjRDNYRnl2M08yN2wxSWFpVVAyRDY2OWpueFo5ZWYxdTBuTTJlWE5MMElHdHliVlRLNzE0UHN5UFFoZzI5VXNfSjFLNVdheEtuTTRmSnJiZUI2NDBmRU1uQjlQUmtKOEpWRF9LaXZJV0Q5Y0dHWVZVdEo1SkxjbUk1LVNkX0s1M1BhMU1xZ19JTHRVbE1CUmtieldWdw?oc=5",
-     "zaman": "2026-12-22T17:31+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Maradona fans celebrate as medical team convicted in athlete's death",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRF9rTXVleTVSV2ZucFFXbllvU2lNTmlZV25JaFpDYVhBbHYzWHRBY19Ya2k2b0kxYWNiQkRMakc4RWlqWVpZVTZ4NTdaNDk4YkRMVUZaUTQ0SDcwSlB3OXp6NlhWOXlDR2pGUGRodHYwSHd4ZF9CRE1kR0dKSlB2Z0k4aGNWMmFWdUF3Ym16ZnZ3VjQ?oc=5",
-     "zaman": "2026-12-22T20:31+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Diego Maradona’s medical team convicted over 2020 death of Argentine soccer icon",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcEg5aE85LW1keUlVUG4ydFZQTFJhODFqOGxJWEVzLU1SNzBjLUpjdWNpVEd6S0FGVXZldVVUWmtBUUdOMmZjdXJJVjM0dWZ2WnhrNEdELTlMX19fb2lIeWt4d2lJMmx2bHY0NEVUTFp4TEZMdEpiTm5aMG9LVV83OW5GcTJYSmlwZ0NmOVZTZW9SR1YzWXNSdmJDOXdGQjdiUXZ1c1dhTHRRa1FwWExR0gG0AUFVX3lxTFB2dm1mSnpjMFB1LVQ3d05ydWc0VnBvemxPUXptTFVzWkFlQzY2X1VRX05LUVNnNlptVVRtbVlwcnYwdDdJaVlBSFVLUERzV3hoQjRUOGNKb2lXQXEwcFk5dVZ0RmZKM1NLYTRDNDVTZHZaSFUzZldOaHNKTnhXMlFvdHJOY3pvVGQwMjJwdWNCa3ZFZVY3TkZGYS11R3pYRFNudWFyVUVGSFhaa2J3Z0c2TFJkZg?oc=5",
-     "zaman": "2026-12-22T22:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Beirut blast indictment accuses former PM Diab, over 50 officials of murder",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2630,6 +2590,34 @@
    ]
   },
   {
+   "baslik": "Spain’s Supreme Court upholds Rubiales' conviction for non-consensual kiss on Hermoso at World Cup",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Reuters"
+   ],
+   "ilk": "2026-12-22T18:31+00:00",
+   "son": "2026-12-22T19:15+00:00",
+   "hikaye": [
+    "ispanya-siyaset"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Spain's Supreme Court upholds conviction of ex-soccer chief Rubiales over Hermoso kiss",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUVVOeGFQVEVtUDR5VWZDZEYzTHdnUGtNNV9jQnV6d2JuS3FXQS1USGlHUXRBT0NpN3EweXM3dFlicXhDcjJYSTMtam93RHlWR3RwbG5mYW96Zm1FTjFhcmNyMHUtSHFWQXZVTl90UXhCZk44MnVxTXpDTmlYMS1IVnNkYkFteVRIUWpuNWZmZjlIUzkxNEVsLWtYaElkdGNLSko1RG9JS0tMZGN6UE9UalFQNS1IZzZZREkwbHk1cG9uYktJWEE?oc=5",
+     "zaman": "2026-12-22T18:31+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Spain’s Supreme Court upholds Rubiales' conviction for non-consensual kiss on Hermoso at World Cup",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaXhQcnlUelNNaVVHOV9iTzU2NDg3dlJacEVDOWFXbGpNUlpKTUE2SlpLY0dDQlBCcHRJMGgwQmg2c2s0Q1BvQ0k0cldndWotakMyN21tUWlJV1dWOVdJZTMxSkpmS3dvcXBBbmtxdnZ1Y29xOUt4ckxoMGRsRXA5VGxneldTWWxfMXdIRVoxOU9TN2tkMmIyM0tUQm84akh4MkE?oc=5",
+     "zaman": "2026-12-22T19:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2960,17 +2948,11 @@
     "Al Jazeera",
     "© Ariel OCHOA / AFP"
    ],
-   "ilk": "2026-12-22T17:16+00:00",
+   "ilk": "2026-12-22T17:45+00:00",
    "son": "2026-12-23T03:16+00:00",
    "hikaye": [],
    "puan": 5,
    "linkler": [
-    {
-     "kaynak": "© Ariel OCHOA / AFP",
-     "baslik": "El Nino to peak in January, then stay strong: UN",
-     "link": "https://www.france24.com/en/live-news/20261222-el-nino-to-peak-in-january-then-stay-strong-un",
-     "zaman": "2026-12-22T17:16+00:00"
-    },
     {
      "kaynak": "© Ariel OCHOA / AFP",
      "baslik": "El Nino to peak in January, then stay strong for three months",
@@ -3796,54 +3778,50 @@
    ]
   },
   {
-   "baslik": "Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words",
-   "kaynak_sayisi": 2,
+   "baslik": "Harry Cherniak, Rocket Doctor AI Inc: Profile and Biography",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Guardian World",
-    "The New York Times"
+    "Bloomberg.com"
    ],
-   "ilk": "2026-12-22T22:16+00:00",
-   "son": "2026-12-22T22:55+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-22T17:52+00:00",
+   "son": "2026-12-23T05:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "The New York Times",
-     "baslik": "Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRTdWNGhJYjFkZnRHUm9LUldfY2Q3QlZMajlkUmZoRnNudHJJWGI1eEt1QUZXOTdOMzFsVHZ3ZTcyVmlub3BHS05UcGxvczZwNVlGc09LQi1jT0JaaTI5ejZfS2RfUWd2NzJYVEQtRktBckhuZEI2SW5yUVFSLTdBbmttamRNUnhC?oc=5",
-     "zaman": "2026-12-22T22:16+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Harry N Herbert, Bio-Medical Devices Inc: Profile and Biography",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HSi1LNUhZaTczSTc5eWRkeUZlaTY5MlNpblNMa2xOUmpnY1A5bU1VZE9UZHZSa1NndGlZblFYc1Z3ZnM0a3UydE9WelFzTDBjb0VKMjVyLWJrVWd6MEE?oc=5",
+     "zaman": "2026-12-22T17:52+00:00"
     },
     {
-     "kaynak": "Guardian World",
-     "baslik": "Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words",
-     "link": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
-     "zaman": "2026-12-22T22:55+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Harry Cherniak, Rocket Doctor AI Inc: Profile and Biography",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00TjZFTFlrRURraGh1NWQzVmE0dUItNEVPTFdDSy11S1ZhaHAzaWVoa3d6OVpUajRLSGtNTGNoRlhXYXF1TGhTRjlKMkluV1VMcEYyVVk2ZkpWeFg3b3c?oc=5",
+     "zaman": "2026-12-23T05:01+00:00"
     }
    ]
   },
   {
-   "baslik": "Roblox sued for 'empty promises' over child safety",
-   "kaynak_sayisi": 2,
+   "baslik": "Australia Sees Nuclear Sub Spending Surging Over $46 Billion",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "BBC Business",
-    "BBC World"
+    "Bloomberg.com"
    ],
-   "ilk": "2026-12-22T22:31+00:00",
-   "son": "2026-12-22T22:48+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-23T05:01+00:00",
+   "son": "2026-12-23T05:01+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "BBC World",
-     "baslik": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-     "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-22T22:31+00:00"
-    },
-    {
-     "kaynak": "BBC Business",
-     "baslik": "Roblox sued for 'empty promises' over child safety",
-     "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-22T22:48+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Australia Sees Nuclear Sub Spending Surging Over $46 Billion",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZXVFVzFZOXJMUEt6VnFoaUVMVHB6UEQ5a2UyVXFPNnNyZjNSUFNPdVJkdzhTVFhtQkVOR1VKeHJKQ1MzSjhteDFxZUNrTkY4YThqTUZUZE1WYW9PVjZsa1FVQzlqOHY1R3Fxc1NRQjlvOHhuS2VrUF9HWkViVHRacGplOFA3ZDF3NDBYOFZveDJncWJxd1dYYktWaEJRd3U4UVM3cUN0WmNmV0pwbXgw?oc=5",
+     "zaman": "2026-12-23T05:01+00:00"
     }
    ]
   },
