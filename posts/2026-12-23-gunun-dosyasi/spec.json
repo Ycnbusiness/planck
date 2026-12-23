@@ -1,6 +1,6 @@
 {
  "date": "23 ARALIK 2026",
- "lede": "Hürmüz'de BM'den ilerleme, ABD'den yakın bir askerî plan olmadığı açıklaması; Noel ateşkesi öncesi köprülere saldırılar; çip yasası imza bekliyor; ABD'de tüketici güveni geriledi; Kim'den nükleer genişleme çağrısı; S&P'den Nvidia'ya not indirimi.",
+ "lede": "Hürmüz'de BM'den ilerleme ve İran'dan mayın iddiası; Noel ateşkesi öncesi saldırılar; çip yasası imza bekliyor; ABD'de güven geriledi, enflasyon yüksek kaldı; Kim'den nükleer çağrı; Nvidia'ya not indirimi.",
  "items": [
   {
    "tag": "Hürmüz · ABD–İran",
@@ -27,6 +27,27 @@
     "AP, Reuters (akış kümesi)"
    ],
    "not": "Hürmüz/İran hikâyesi 21 ve 22.12'de ana akıştaydı; konu sınırı gereği 3. gün Dosya'ya indi."
+  },
+  {
+   "tag": "Hürmüz · Tankerler",
+   "ktag": null,
+   "title": "İran, Hürmüz'de üç tankerin mayına çarptığını iddia etti",
+   "text": "İran Devrim Muhafızları, bugün sabahtan bu yana Hürmüz'de en az üç tankerin mayına çarpıp yandığını, ikisinin ABD savaş uçaklarının eskortunda olduğunu açıkladı. ABD Merkez Kuvvetler Komutanlığı ve İngiltere'nin deniz ticaret merkezi UKMTO iddiaya yorum yapmadı.",
+   "risk": "Hürmüz'den günlük tanker geçişi 31 Mart 2027'ye kadar savaş öncesi ortalamanın yarısına döner mi?",
+   "from": 13,
+   "to": 11,
+   "deadline": "31.03.2027",
+   "pq": "Brent petrol 31 Aralık 2026'da varil başına 90 doların altında kapanır mı?",
+   "pp": 42,
+   "pdo": "İddia doğrulanmadı; doğrulanırsa geçişlerin toparlanması gecikir ve bu akaryakıta yansır. Brent'in yılı 90 doların altında kapatması için sayımız değişmedi.",
+   "soru": "on-enerji-hurmuz-gecis",
+   "hikaye": "abd-iran-savasi",
+   "kaynaklar": [
+    "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz",
+    "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
+    "https://aa.com.tr/en/middle-east/iran-says-3-more-oil-tankers-catch-fire-after-striking-sea-mines-near-strait-of-hormuz/4168617"
+   ],
+   "not": "Akşam taraması 23.12 ekledi. Sayı farkı: Euronews 3, Al Jazeera 4 tanker (ikisi de İran kaynaklı); metinde 'en az üç'."
   },
   {
    "tag": "Rusya · Ukrayna · Karadeniz",
@@ -134,6 +155,27 @@
    ],
    "karne": "BU MADDEDE OLASILIK YOK",
    "not": "Öğle taraması 23.12 ekledi (S&P kararı ABD saatiyle 22.12 akşamı; sabah taramasına girmemişti)."
+  },
+  {
+   "tag": "ABD · Fed",
+   "ktag": null,
+   "title": "Fed'in izlediği enflasyon Kasım'da %3,8'de kaldı",
+   "text": "ABD'de Fed'in tercih ettiği PCE fiyat endeksi Kasım'da yıllık %3,8 arttı ve beklentinin üstünde kaldı. Aylık artış ise beklendiği gibi yavaşladı.",
+   "risk": "Fed 31 Ocak 2027'ye kadar faizi yeniden artırır mı?",
+   "from": 33,
+   "to": 38,
+   "deadline": "31.01.2027",
+   "pq": "",
+   "pp": null,
+   "pdo": "Ocak'ta yeni bir artırım, dolar ve borçlanma maliyeti üzerinden Türkiye gibi gelişmekte olan ülkelere de yansır; bakılacak şey Ocak toplantısı öncesi Fed üyelerinin açıklamaları.",
+   "soru": "pk-2026-12-05-fed-ocak-artirim",
+   "hikaye": "abd-ekonomi-fed",
+   "kaynaklar": [
+    "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+    "Anadolu (EN): US Fed's preferred inflation gauge holds at 3.8% in November, above expectations (akış kümesi)",
+    "Reuters: Monthly US PCE inflation slows in November (akış kümesi)"
+   ],
+   "not": "Akşam taraması 23.12 ekledi."
   }
  ],
  "question": "Sizce Noel ateşkesi Karadeniz'de de tutar mı?"
