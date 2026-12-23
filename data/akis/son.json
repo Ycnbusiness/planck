@@ -1,9 +1,12 @@
 {
- "guncelleme": "2026-12-23T02:31+00:00",
+ "guncelleme": "2026-12-23T02:46+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2046,
- "hatali_akislar": {},
- "iki_kaynakli": 165,
+ "kume_sayisi": 2064,
+ "hatali_akislar": {
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 162,
  "kumeler": [
   {
    "baslik": "Charity shops report rising DVD and CD sales as nostalgia drives demand",
@@ -840,41 +843,6 @@
    ]
   },
   {
-   "baslik": "US Congress passes sweeping controls on chip exports to China",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Nikkei Asia",
-    "katv.com",
-    "wset.com"
-   ],
-   "ilk": "2026-12-22T18:15+00:00",
-   "son": "2026-12-22T20:31+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "wset.com",
-     "baslik": "Congress passes legislation to increase restrictions on exports to China",
-     "link": "https://wset.com/news/nation-world/congress-passes-legislation-to-increase-restrictions-on-exports-to-china-ai-senate-banking-committee-chuck-schumer-chinese-communist-party-donald-trump-rrt",
-     "zaman": "2026-12-22T18:15+00:00"
-    },
-    {
-     "kaynak": "katv.com",
-     "baslik": "Congress passes legislation to increase restrictions on exports to China",
-     "link": "https://katv.com/news/nation-world/congress-passes-legislation-to-increase-restrictions-on-exports-to-china-ai-senate-banking-committee-chuck-schumer-chinese-communist-party-donald-trump-rrt",
-     "zaman": "2026-12-22T18:15+00:00"
-    },
-    {
-     "kaynak": "Nikkei Asia",
-     "baslik": "US Congress passes sweeping controls on chip exports to China",
-     "link": "https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china",
-     "zaman": "2026-12-22T20:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Trump eyes historic Red Cross headquarters for White House expansion",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -917,6 +885,41 @@
      "baslik": "Trump eyes historic Red Cross headquarters for White House expansion",
      "link": "https://www.euronews.com/2026/12/22/trump-eyes-historic-red-cross-headquarters-for-white-house-expansion",
      "zaman": "2026-12-22T18:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "US Congress passes sweeping controls on chip exports to China",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Nikkei Asia",
+    "katv.com",
+    "wset.com"
+   ],
+   "ilk": "2026-12-22T18:15+00:00",
+   "son": "2026-12-22T20:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "wset.com",
+     "baslik": "Congress passes legislation to increase restrictions on exports to China",
+     "link": "https://wset.com/news/nation-world/congress-passes-legislation-to-increase-restrictions-on-exports-to-china-ai-senate-banking-committee-chuck-schumer-chinese-communist-party-donald-trump-rrt",
+     "zaman": "2026-12-22T18:15+00:00"
+    },
+    {
+     "kaynak": "katv.com",
+     "baslik": "Congress passes legislation to increase restrictions on exports to China",
+     "link": "https://katv.com/news/nation-world/congress-passes-legislation-to-increase-restrictions-on-exports-to-china-ai-senate-banking-committee-chuck-schumer-chinese-communist-party-donald-trump-rrt",
+     "zaman": "2026-12-22T18:15+00:00"
+    },
+    {
+     "kaynak": "Nikkei Asia",
+     "baslik": "US Congress passes sweeping controls on chip exports to China",
+     "link": "https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china",
+     "zaman": "2026-12-22T20:31+00:00"
     }
    ]
   },
@@ -1431,6 +1434,34 @@
      "baslik": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5",
      "zaman": "2026-12-22T21:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "BBC World"
+   ],
+   "ilk": "2026-12-23T00:46+00:00",
+   "son": "2026-12-23T02:46+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+     "link": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+     "zaman": "2026-12-23T00:46+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+     "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-23T02:46+00:00"
     }
    ]
   },
@@ -2106,35 +2137,6 @@
    ]
   },
   {
-   "baslik": "US House approves chip export controls",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC World",
-    "France 24"
-   ],
-   "ilk": "2026-12-22T16:01+00:00",
-   "son": "2026-12-22T21:31+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-     "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-     "zaman": "2026-12-22T16:01+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "US House approves chip export controls",
-     "link": "https://www.france24.com/en/us-house-approves-chip-export-controls",
-     "zaman": "2026-12-22T21:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Oil prices up more than 3% on escalating Middle East attacks",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2316,96 +2318,6 @@
    ]
   },
   {
-   "baslik": "US investment fund launches $100 million real estate initiative in Ukraine",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-22T16:46+00:00",
-   "son": "2026-12-22T20:31+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Ukraine Unveils $100 Million Plan With US Fund for Real Estate",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUHhQU1AtalhkVXJxQ2szTWlxbjg1aDlNU0FTNFdIUjVfa0lYNWpzYlp6TmE3eGY5eXFNaVJzTkJoTlB3c1dBSS03S3l4M3dWbjNpakRONzdfTWYxNHhQWlJCSklGaUdHdU9ldFotb0h5dHZXN0FSNlJ1RnRGTlBUTDg2dXZQTFQ5d1NHZ3pfOUE5Slh5Zy1WajFLcTJUMnpzbkxrT3ZzYnRJS2Y3ejg0WjF3?oc=5",
-     "zaman": "2026-12-22T16:46+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "US investment fund launches $100 million real estate initiative in Ukraine",
-     "link": "https://kyivindependent.com/us-investment-fund-launches-100-million-real-estate-initiative-in-ukraine/",
-     "zaman": "2026-12-22T20:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Dollar slips ahead of PCE inflation data",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Reuters",
-    "marketscreener.com"
-   ],
-   "ilk": "2026-12-22T17:16+00:00",
-   "son": "2026-12-22T20:31+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Dollar slips ahead of inflation data",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
-     "zaman": "2026-12-22T17:16+00:00"
-    },
-    {
-     "kaynak": "marketscreener.com",
-     "baslik": "Gold extends losses as dollar firms ahead of US inflation data",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEplZzJXb2llbmJFLTNUa2JmUE5hVXcyY1pWWndhVWxsZnM3cEJkczdMWTk3dVQxOWRpYXdLMUZrTk9MeUozV0kxeUgtUkRMZ0I2bjlhMS16bi1aaUpsQ0RHeERXSnZNMWNNY0dZOHIzcGd3Ym43emluT042b1dZZVdXc3oxSFdTRWdGZXhJczNZRlIzSlo1S3VHaWdOeXhyNWlYb25pWVdkbVJoMUhoY2ZWN05DMjQ?oc=5",
-     "zaman": "2026-12-22T17:16+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Dollar slips ahead of PCE inflation data",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
-     "zaman": "2026-12-22T20:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-22T20:16+00:00",
-   "son": "2026-12-22T20:31+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-     "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-     "zaman": "2026-12-22T20:16+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-     "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-     "zaman": "2026-12-22T20:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2501,6 +2413,96 @@
      "baslik": "CBUAE participates in Third Finance and Central Bank Deputies Meeting of BRICS",
      "link": "http://www.brazilsun.com/news/279519043/cbuae-participates-in-third-finance-and-central-bank-deputies-meeting-of-brics",
      "zaman": "2026-12-22T18:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "US investment fund launches $100 million real estate initiative in Ukraine",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg.com",
+    "Kyiv Independent"
+   ],
+   "ilk": "2026-12-22T16:46+00:00",
+   "son": "2026-12-22T20:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Ukraine Unveils $100 Million Plan With US Fund for Real Estate",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUHhQU1AtalhkVXJxQ2szTWlxbjg1aDlNU0FTNFdIUjVfa0lYNWpzYlp6TmE3eGY5eXFNaVJzTkJoTlB3c1dBSS03S3l4M3dWbjNpakRONzdfTWYxNHhQWlJCSklGaUdHdU9ldFotb0h5dHZXN0FSNlJ1RnRGTlBUTDg2dXZQTFQ5d1NHZ3pfOUE5Slh5Zy1WajFLcTJUMnpzbkxrT3ZzYnRJS2Y3ejg0WjF3?oc=5",
+     "zaman": "2026-12-22T16:46+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "US investment fund launches $100 million real estate initiative in Ukraine",
+     "link": "https://kyivindependent.com/us-investment-fund-launches-100-million-real-estate-initiative-in-ukraine/",
+     "zaman": "2026-12-22T20:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Dollar slips ahead of PCE inflation data",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Reuters",
+    "marketscreener.com"
+   ],
+   "ilk": "2026-12-22T17:16+00:00",
+   "son": "2026-12-22T20:31+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Dollar slips ahead of inflation data",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
+     "zaman": "2026-12-22T17:16+00:00"
+    },
+    {
+     "kaynak": "marketscreener.com",
+     "baslik": "Gold extends losses as dollar firms ahead of US inflation data",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEplZzJXb2llbmJFLTNUa2JmUE5hVXcyY1pWWndhVWxsZnM3cEJkczdMWTk3dVQxOWRpYXdLMUZrTk9MeUozV0kxeUgtUkRMZ0I2bjlhMS16bi1aaUpsQ0RHeERXSnZNMWNNY0dZOHIzcGd3Ym43emluT042b1dZZVdXc3oxSFdTRWdGZXhJczNZRlIzSlo1S3VHaWdOeXhyNWlYb25pWVdkbVJoMUhoY2ZWN05DMjQ?oc=5",
+     "zaman": "2026-12-22T17:16+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Dollar slips ahead of PCE inflation data",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
+     "zaman": "2026-12-22T20:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-22T20:16+00:00",
+   "son": "2026-12-22T20:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+     "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+     "zaman": "2026-12-22T20:16+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+     "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+     "zaman": "2026-12-22T20:31+00:00"
     }
    ]
   },
@@ -2877,6 +2879,32 @@
      "baslik": "CANLI | Başakşehir - Bursaspor maçı (Ziraat Türkiye Kupası)",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNblVTWHFCaVdPMXhLSzU4cEZGcEV1a0FhQnpZV2tmMVBUQkJXdUdVRVV5aDl1TExYVmFkN2l3ejVYUFJoTGNrd3VYdllLclRHYVJidHFGSDgxbDRNTFZaelZCM1FMX01OeEhKZXRhTWdrMUdORVpNRGtzcWhMcDdKNnU2Y081OGdxZndCS3lVUGNENnpQMFBIbzhWMA?oc=5",
      "zaman": "2026-12-22T18:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC World",
+    "NPR World"
+   ],
+   "ilk": "2026-12-22T23:46+00:00",
+   "son": "2026-12-23T02:46+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "NPR World",
+     "baslik": "Hezbollah supporters stream into Beirut for anti-government protest",
+     "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+     "zaman": "2026-12-22T23:46+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+     "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-23T02:46+00:00"
     }
    ]
   },
@@ -4215,28 +4243,266 @@
    ]
   },
   {
-   "baslik": "Nike mulls cutting ties with LeBron James, Bloomberg News reports",
-   "kaynak_sayisi": 2,
+   "baslik": "LG, SK vie to lead South Korea's sovereign AI effort",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Bloomberg.com",
-    "Reuters"
+    "Nikkei Asia"
    ],
-   "ilk": "2026-12-22T20:01+00:00",
-   "son": "2026-12-22T20:31+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-22T22:01+00:00",
+   "son": "2026-12-23T02:46+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Nikkei Asia",
+     "baslik": "LG, SK vie to lead South Korea's homegrown AI effort",
+     "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/lg-sk-vie-to-lead-south-korea-s-homegrown-ai-effort",
+     "zaman": "2026-12-22T22:01+00:00"
+    },
+    {
+     "kaynak": "Nikkei Asia",
+     "baslik": "LG, SK vie to lead South Korea's sovereign AI effort",
+     "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/lg-sk-vie-to-lead-south-korea-s-sovereign-ai-effort",
+     "zaman": "2026-12-23T02:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Prashi Jain, Gorani Industries Ltd: Profile and Biography",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-22T22:16+00:00",
+   "son": "2026-12-23T02:46+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
      "kaynak": "Bloomberg.com",
-     "baslik": "Nike Weighed Cutting Ties With LeBron James Over Rival Youth Basketball League",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFBJNzRZeDJWNWd4ODNNSUVUMHI1bFI3X0xZMnRPQVF2ajJwbGxQb0hJSVl6LUNBSDBjTUxvYXNmdkhkeThKVUVBcllQSVRXVGRDcG5reFdCaWZhYXNSTkNCWWR2OFN3R09hMjhjdEUzY0h0MWxaSzBJeVJZTV85YlhPQkZMNXRsNG52ZHBUeHIzU1J6dEp6c2pNbUZkbFFaZ3pCMGZTN0hsMmMwOEx2eE85dDVqMUl0OUZub3paVDdVWE0?oc=5",
-     "zaman": "2026-12-22T20:01+00:00"
+     "baslik": "Anirudha Arya, Adroit Industries India Ltd: Profile and Biography",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhMFhEOE5RLXp0WnNpRzM1X0Y2RnI1dDZXRkVsWm9CSkFRYURiZ3FydlZZR0N1TEplV21OanJKNTNVWDQzY0hCTnU3aW9pc3pmb19OYlp2MkpqTUZ5Rmc?oc=5",
+     "zaman": "2026-12-22T22:16+00:00"
     },
     {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Prashi Jain, Gorani Industries Ltd: Profile and Biography",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UR1V5SDlPYTRRVTRWeS1TMTRwdm1jN2lYczVMZjlVcWlVR2pGX2JnZ0NRbXE0bVQ4YWNIZVZ2MFV3NTNfbG9hQUphTFZnNmQtN3gtSDhMVi1EQVhnZHc?oc=5",
+     "zaman": "2026-12-23T02:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "BM genel sekreterliği seçiminde çıkmaz: Türkiye'nin adayına destek ne düzeyde?",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "BBC Türkçe"
+   ],
+   "ilk": "2026-12-23T02:46+00:00",
+   "son": "2026-12-23T02:46+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "BBC Türkçe",
+     "baslik": "BM genel sekreterliği seçiminde çıkmaz: Türkiye'nin adayına destek ne düzeyde?",
+     "link": "https://www.bbc.com/turkce/articles/cw62pp2rge67o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-23T02:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "ABD Kongresi'nin onayladığı Doğu Akdeniz Yasası'nda Türkiye'ye yer verilmedi",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "BBC Türkçe"
+   ],
+   "ilk": "2026-12-23T02:46+00:00",
+   "son": "2026-12-23T02:46+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "BBC Türkçe",
+     "baslik": "ABD Kongresi'nin onayladığı Doğu Akdeniz Yasası'nda Türkiye'ye yer verilmedi",
+     "link": "https://www.bbc.com/turkce/articles/ckzddp70m5vgo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-23T02:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Tehran says US behind ‘terrorist’ attack that killed 3 Iranians in Iraq",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-23T02:46+00:00",
+   "son": "2026-12-23T02:46+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Tehran says US behind ‘terrorist’ attack that killed 3 Iranians in Iraq",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcjlzaTU0cmRBdjJpNXFyQnhKc3B0bkc5WnFNc3ZFeUpfb29CUmVBYWI2ZG1LZmtteG5UYWV4YVRWR0gtRGsyWTFQUXdRdjZYU1EwS19lREhGanRjZVpnUjFjMmNJSkZybTN6b0FvLXZfMXJQTUFXWERLSkFfSlJwUENqMFE3dUZJYlU3TWZUSjNfbDBmSkZrY2ZCTFIyOFVoYXVSYmhYd0JwZ0FIRllrTC05WXA3Zw?oc=5",
+     "zaman": "2026-12-23T02:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Knesset defense panel chair says he'll hold a hearing on Netanyahu's alleged Iran strike order, urges end to public comments",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-23T02:46+00:00",
+   "son": "2026-12-23T02:46+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Knesset defense panel chair says he'll hold a hearing on Netanyahu's alleged Iran strike order, urges end to public comments",
+     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPd2FIcmJTLW5pTmltcy1WS2NHZHprT3BtbGROYmczOUFWVkM3ZTF0aUZaWEdIcm41VFJXckxVZ1NHTEM5REtLRXJXakwwVDlQdHdxNEhqck9zVUk3S3N0RHlsOS1ieG5wME1OcDJPN3Ztdm4tSWowRXpVTGplWmtkaV9oMC11aFNFWHRuRWVCd1NCMVZDdkdCQU00MjYzU21VcWpfUVRvRTVBMHFxcEdTUlVTckpZTWJkVG5fa1ZDYVNUdjdWalRLTko4QzBoQ1ZKTjFEbl9KSW1RdXVNb1gyY2JnV0k5TWJtN2UxMERfZjQ3Y1diM1JiY18zQQ?oc=5",
+     "zaman": "2026-12-23T02:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "SB Energy offers Ohio neighbors payments for silence on giant data center",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Nikkei Asia"
+   ],
+   "ilk": "2026-12-23T02:46+00:00",
+   "son": "2026-12-23T02:46+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Nikkei Asia",
+     "baslik": "SB Energy offers Ohio neighbors payments for silence on giant data center",
+     "link": "https://asia.nikkei.com/business/softbank/sb-energy-offers-ohio-neighbors-payments-for-silence-on-giant-data-center",
+     "zaman": "2026-12-23T02:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Indian shares seen opening flat; oil surge dents sentiment",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-23T02:46+00:00",
+   "son": "2026-12-23T02:46+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
      "kaynak": "Reuters",
-     "baslik": "Nike mulls cutting ties with LeBron James, Bloomberg News reports",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOXI3ZFpSOE1CaEJUUllrWVpyam1EY2NVektFaHJsWVVZODVCSmQ4RHItTFdCWGFaeXBtbUNpcE9sODhHLUNVNmx2dWI5OVp1Sy1mUUdOVERZTHJmWWxOQkNmbDNIWXlHcWY1SlNkOF9scE84TGw3bFNNaVlKUHhoOUdzSUhtQmloQjA4bHpYOWQzWXQzZzRhVWZ6WGZ0Y2hMS1dPTTU0VGdaN0U?oc=5",
-     "zaman": "2026-12-22T20:31+00:00"
+     "baslik": "Indian shares seen opening flat; oil surge dents sentiment",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc1Z0YVNNTGZkbXhHR3ZiYm1jNjdsSEJyNHB3eV93VjFyMlpvSlVuZnhZcXZpTnhMYTBlN0gzVmoteDRYUTQyY195X3ZFSURGWUtlOERkWWNTRXQwb3dJWHdRSDVPZGQ0LU1qLVpzeVVFZHJ2NjFUNHcxQkk5V0M2QjZfWV9NSWFHRzhHTHNvaEYybXpEUWl6ZVI2R3FJV1Bkdl81QXI2MTU?oc=5",
+     "zaman": "2026-12-23T02:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "India Rupee Extends Slide as Oil Rebounds, Inflows Slow",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-23T02:46+00:00",
+   "son": "2026-12-23T02:46+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "India Rupee Extends Slide as Oil Rebounds, Inflows Slow",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSkxOdV9MQnVxYWE1cVRuRFF0U0tmOGF6UEtlZXM0bkJyQ3haZGVfdUNDRU9TRkNsUnBVSzJ0bUNYR1Rkb2NtUE9MZWdENmtMUGRndHRORC02SWFRSnRyX2tjS2x3N3dTc3ZRckI1MExyUXIxd3pNN3dETDd6LVlzRkJLYU85TnVhQ0VleGF0WjVfVHhXSElSaHRTZ2tUUVNEVVo5S1pxeHhtZVpD?oc=5",
+     "zaman": "2026-12-23T02:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Hürmüz’de Türk gemisi vuruldu",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Haber Denizde"
+   ],
+   "ilk": "2026-12-23T02:46+00:00",
+   "son": "2026-12-23T02:46+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Haber Denizde",
+     "baslik": "Hürmüz’de Türk gemisi vuruldu",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vYmxpTVhJWHVraFBYeVlPa0VYSTdLa2MzcEZxWHRkUFpMaFUtVE5hYjVRYm9DWVVBMFlfelB3eE1yb3NfVzNVLTVxZ3E0bEQ0Q3JPYWp1NUoyOFAySnpiQ0xtSmxCVno0VGd2SHlid2NhLVRaTzFucFRCUE5tdw?oc=5",
+     "zaman": "2026-12-23T02:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Skydance Reorganizes Legal Department, Puts AI Adoption on Agenda",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "The Hollywood Reporter"
+   ],
+   "ilk": "2026-12-23T02:46+00:00",
+   "son": "2026-12-23T02:46+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "The Hollywood Reporter",
+     "baslik": "Skydance Reorganizes Legal Department, Puts AI Adoption on Agenda",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObzlwbWVjblotVGZzVUlwT2t3MWFPQUc2cXM4SXFSd0d1YnFjQzlOcHExSkI0NlhhZDRNVW1TOXlKQ0VzVUw1SlQ4WGNyaWlGYlFxckFYSFBNbmxPYVM1TG9paHZkaF9MUjNBcHEwSHhxNjBsSzNCbmdFSDlPdHRsb0lzNC1KYVEwMUVWb3hfbHNfempIMDhJUTRaVWNoX2p0MTBDSjFWbzNISGtHajFiWHJSN05kNVZ3SEhvVEZTR3Z3RW8?oc=5",
+     "zaman": "2026-12-23T02:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Jensen Huang Says Nvidia Created Succession Plan for Emergencies",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-23T02:46+00:00",
+   "son": "2026-12-23T02:46+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Jensen Huang Says Nvidia Created Succession Plan for Emergencies",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX3hxTXY1U2ZBN2tTOUtYZ0lCTHV4RWZpVDNhZ3pXNDBaeVFDV2ZrU3BBS1Q3al9uUDU5eHhsN0FoWlUyZ2JrS00yYjhadnpIMFk5TDlEcWJEYldCS0FWVkh1N09oOHBVR1pycGlJbmF4Rld3WFdCWDdlYUdHaGh1dlY0VjNYc0JERnR5aVowLW9CT1p6TFE1ejRRY19EbkpsZjhqS0RUWlNZYnJVWjE3a2JjeTVfZw?oc=5",
+     "zaman": "2026-12-23T02:46+00:00"
     }
    ]
   },
@@ -5231,33 +5497,6 @@
    ]
   },
   {
-   "baslik": "New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-22T16:01+00:00",
-   "son": "2026-12-23T01:16+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Consumer Confidence Drops, Chip Curbs Undercut Trade Truce, More",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRVdfcnMyQ2VvaDhBRHFoMGN2RWNXbFNrX0NSN1JPMmhKY0xvMUxzbE83aGNLUkpIUDV5amgyY0VpY21OMXd0Q3JrMGFyeE8tWklMZmFURGk3cDk1eV93SmlkckxnY1lhUlRmOXBNNlFfOGlxa1hZSmtvWEhBdk8xOXp2UWR0bXU2NXZRS0hKZHRIVnFjWHllN0J1UzRQRDdrWE01d1hzcEpWUk5WOGpz?oc=5",
-     "zaman": "2026-12-22T16:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVR2eXhCeGx4WnNGdVh5dTVPSmVMaVUzck9TM3lsRjFCcWdMSTNIOEdIUlkyY0xnS19UR2FYbmxTZHg3TlFMbUR1Z2FjcE8wUDQ5eHBDQW9QOWdBd1FjNXZIaGRvMm1uaWZKZDY2OTdpbmREOHItWG1ySzFiYmVfaUdabG1odFAxN1ZESjFQTnNNanhfQ2k0ZG00U3BwOTJqRXIyTGZ6S0lHUTNLVXd6emJwN3o?oc=5",
-     "zaman": "2026-12-23T01:16+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Rights groups accuse Houthis of carrying out summary executions in Yemen’s Taiz province",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -5295,6 +5534,27 @@
      "kaynak": "Reuters",
      "baslik": "South Korea to move central bank outside Seoul in relocation drive",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSU5pdmk5OFMzbWxmTjR0OGpkLUI0dUptTXhNTERlQkl0c3dqSzFIbTdCTlBDc3k0QTZvX01GRV9sTDc3QnNBTS1rU2xjVUJFMXZ1bFB3TmI1X2VxbTZJcHV2TERRb05RWXZPcUQyNnh0c3VveUpyQTF4dWNyXzFqNVU3Q042UWNDU3NfNjE4MjdqaFhWOFU5aUVWVmJIUVMweTRmZ0dad2JYYi0wd1E?oc=5",
+     "zaman": "2026-12-23T01:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-23T01:16+00:00",
+   "son": "2026-12-23T01:16+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVR2eXhCeGx4WnNGdVh5dTVPSmVMaVUzck9TM3lsRjFCcWdMSTNIOEdIUlkyY0xnS19UR2FYbmxTZHg3TlFMbUR1Z2FjcE8wUDQ5eHBDQW9QOWdBd1FjNXZIaGRvMm1uaWZKZDY2OTdpbmREOHItWG1ySzFiYmVfaUdabG1odFAxN1ZESjFQTnNNanhfQ2k0ZG00U3BwOTJqRXIyTGZ6S0lHUTNLVXd6emJwN3o?oc=5",
      "zaman": "2026-12-23T01:16+00:00"
     }
    ]
@@ -5453,272 +5713,6 @@
      "baslik": "Iran’s security chief promises revenge for ‘hasty assassinations’",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYl8tYnJ1ZzlqVkhjUFh1YzRLXzExdWNKVnprSnE5MFBTZkJHRGVsTTlfa3ZlRWJlU2M0RkxzYWlNUWI5bzVXR2xYenMzb3pfNUVTd3pyOUk1WFptZDZBTlR4ZkZHRXBmMVdTd2ZBc3Rvems3aGgxRzJlSDJiQVhESFZHdVlwNVg5MlpFdEFRODBKeC12Qi16QjBqUWZxVXdWOTYybmc5V1VoT1pP?oc=5",
      "zaman": "2026-12-23T01:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "76ers, Rockets want to right ship amid frustrating stretches",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-23T01:01+00:00",
-   "son": "2026-12-23T01:01+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "76ers, Rockets want to right ship amid frustrating stretches",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb1Z3eWdPeUk2dURFY2M1aFRsSFd0WWNRbFBmNm9jZE9xTzdySnk2WUVXdUNPRnpWTVZnb2UxdUxRcUlXSUtKeDJtVV9McEY5UGN4cDdrSXRjQWNnWDBsMkptNjZDY1ktLV9qRFpCb1ctWXhuOUhncm1SdE9uYWE3cDRMVUQxZ290U2Y4MHNpVTZLVVUxb25vSEUyVVRvUzZvTmQ3Nno0dFREam04V291VWdKekppdw?oc=5",
-     "zaman": "2026-12-23T01:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Executives at OpenAI and Meta Have Reportedly Been Hiring Witches for Business Guidance and Magical Services",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Futurism"
-   ],
-   "ilk": "2026-12-23T01:01+00:00",
-   "son": "2026-12-23T01:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Futurism",
-     "baslik": "Executives at OpenAI and Meta Have Reportedly Been Hiring Witches for Business Guidance and Magical Services",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRGp5TTNvMmstenRMWWJEZnFPQ05lZEJQYkUzTHBFS25BVnh0SnBWZWl3SVk4UVFmcURIdkRZbnVuaEJWQ2c3SUpVMHl3dzU3eFk2SDhuZG1odkhpeTdBMG9oTG9VeHhheVZaVUVhTldTaExMejdwUG1SZGxGVy1FU2YwZl84WEZXYnc?oc=5",
-     "zaman": "2026-12-23T01:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Skydance’s Makan Delrahim Sets Legal Leadership Team, Says a ‘Top Priority’ Will Be ‘Incorporating AI Into Our Work’",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Variety"
-   ],
-   "ilk": "2026-12-23T01:01+00:00",
-   "son": "2026-12-23T01:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Variety",
-     "baslik": "Skydance’s Makan Delrahim Sets Legal Leadership Team, Says a ‘Top Priority’ Will Be ‘Incorporating AI Into Our Work’",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZnc3WmpWUzg0eGhvakI0SVpiZWRXczZyampwNm02U0J0bGtJeEtCOHlJQzZZcDBMVUZ2aE5QYS1tRmRFclJxa3piaE9IR0o5NWMwWm8zUkZEN1h6S1VUbk5ielZ5Sm5OYXI5Vi1xdy1ycmR4NkJ4RnJaLUxYTnZ1a19KTG9hVFQ5cTFWRVcwVnBUenMxS09JZw?oc=5",
-     "zaman": "2026-12-23T01:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Lingliang Kong, Zhuhai Port Co Ltd: Profile and Biography",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-22T18:01+00:00",
-   "son": "2026-12-23T00:46+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Dezhuang Kong, Quzhou Xin'an Development Co Ltd: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43ckwtSkRmaklwR2w0SXJ2OFNHWHEwNUlmTEpvQy1PenphbjVMaS1XNmpYR1JyNFREdDdQOWhTQklzVktHMng5dWN1XzJQUHd0blVwOWlheTc3b0xfakE?oc=5",
-     "zaman": "2026-12-22T18:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Lingliang Kong, Zhuhai Port Co Ltd: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42bGhtZUJYUUV1aEFIOXJ6NVB3YllENVFWcWY5bXNMWTluUU13TXFuWEFiaTBWcHdEZzl0TE9HbmtHbFFyR2JfdXhKTEVUQ3BJTDVaTnB6VXhUOUx2eEE?oc=5",
-     "zaman": "2026-12-23T00:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Watch More Australians Selling Homes at Loss",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-22T23:16+00:00",
-   "son": "2026-12-23T00:46+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "More Australians Selling Homes at Loss as Property Prices Tumble",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcmsyQTFSRXUxUnkxcEJzR0dFSm9jQ1NtbkR3QjZPTGFWdVVITE5TcjRYWEVSdWU3ZkozdGxISHB1bXJMamFCam81dDhCX25MR3hlNlBXbjk0T3ZqeFJKQWk1Wjl3QmFMU3BZUzBhZm1pNmN4djBaU1lwVVFuV09PR3EwczdyLTFDUjAyaWdIYkJBYlA0cW9ySElvRGlNSjk0QnlzTmJDOTlTMHFQZEtYQTQ3bUdGQQ?oc=5",
-     "zaman": "2026-12-22T23:16+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch More Australians Selling Homes at Loss",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcUk1RnBHSmpiX2FPQXZMbkxHejc2bHVYQWRYWFc0b2puZWVKYW1YMUNSQnUydzFPODNDcS1Ya2lzU1JOUFhCbHhfdVFYbXBmdndrWVd4a292MnhTbzNwdHhZODJhR0JLLWIyaGM3UjZ5aWdsWEJiRDYwZXJDMnl0NDNTelJPTHRLRHNGZ0xDNmNWMVhoN21qUw?oc=5",
-     "zaman": "2026-12-23T00:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Al Jazeera"
-   ],
-   "ilk": "2026-12-23T00:46+00:00",
-   "son": "2026-12-23T00:46+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-     "link": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-     "zaman": "2026-12-23T00:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "NPR World"
-   ],
-   "ilk": "2026-12-23T00:46+00:00",
-   "son": "2026-12-23T00:46+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "tayvan-siyaset"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "NPR World",
-     "baslik": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-     "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-     "zaman": "2026-12-23T00:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "NPR World"
-   ],
-   "ilk": "2026-12-23T00:46+00:00",
-   "son": "2026-12-23T00:46+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "NPR World",
-     "baslik": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-     "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-     "zaman": "2026-12-23T00:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Thailand energy major Banpu aims to meet solar demand from industrial parks",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Nikkei Asia"
-   ],
-   "ilk": "2026-12-23T00:46+00:00",
-   "son": "2026-12-23T00:46+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Nikkei Asia",
-     "baslik": "Thailand energy major Banpu aims to meet solar demand from industrial parks",
-     "link": "https://asia.nikkei.com/business/energy/thailand-energy-major-banpu-aims-to-meet-solar-demand-from-industrial-parks",
-     "zaman": "2026-12-23T00:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Rytu Skirstomieji Tinklai",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-23T00:46+00:00",
-   "son": "2026-12-23T00:46+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Rytu Skirstomieji Tinklai",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03VThCNWFJRVNhZXctTzJlTHpUOWNIYVBKbXpuVjFsYmlybHcydW9hTVgyQUJKck12bUhxZkN1LWxwVGUxcUNiUGRWUjA0U0VlcTVYeWxOY3FfSlJQbFdn?oc=5",
-     "zaman": "2026-12-23T00:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "The Guardian"
-   ],
-   "ilk": "2026-12-23T00:46+00:00",
-   "son": "2026-12-23T00:46+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "The Guardian",
-     "baslik": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdXA2cXJ0LUFHWWRaM2diRWJ6d0w5czNQVHpMaWd1NGFDc0ltNzNfSV9VMVN0d01zS3hIempyNjVNYkwyU1l6T1JFVi1xemM2U29mQTJ5T215cUdGZmVEU2szd0VpODZuQ0FZdmhVSnNMRTNFXzhyNFB4YWNKX1FNcjB3SXl4dEx5OVcyUER2QQ?oc=5",
-     "zaman": "2026-12-23T00:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Poland detains four suspected of Russia-linked arson plots",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Al Jazeera"
-   ],
-   "ilk": "2026-12-23T00:46+00:00",
-   "son": "2026-12-23T00:46+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Poland detains four suspected of Russia-linked arson plots",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeVZ3VjJNakMxMFlRaVAyN0EyVjRFenVQSEJiYkt3WU5udE85N0JwQW9QUTRZZ1drNnJlRjEzR1JMWnRUN0pwbWpPM2pkanA5OWdlS0dBbTZfbUZhOWJ4YkNlNktSWGRpLUljdVJqVHcta053d1lmcmRDRnFqWHIzZzZucTZ5YVV1eWp0MlIwWUR3S3FfdFpoMFNVeDhMNkpJbkHSAacBQVVfeXFMUFhnMUNPQ1pVOENTZFNRME0xWUVlOWo1QVZNVHBidjF2RlAtOEc4WlM0cW5ZS0owX3dKTFJiMWlnemNRTW4yeEtCWGNFZ1owdnhReUFvc0Y4RmhIVkVmQWdrRDctTmdSSHNuUWE2cENlS2tYX3Bpdm1rNm8zNmRROXMwN0NmMnBnSnlBNFFiY0FScTVmR0xsRi04dnBNWUY2a0Z4Q0NDVm8?oc=5",
-     "zaman": "2026-12-23T00:46+00:00"
     }
    ]
   }
