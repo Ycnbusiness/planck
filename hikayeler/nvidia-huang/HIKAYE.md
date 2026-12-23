@@ -38,6 +38,8 @@ Jensen Huang 12 Kasım'da, ABD yetkililerinin Çin istihbaratıyla bağlantılı
 | 10.12.2026 | Nvidia | gecikmeli 10-Q: üç maddi zayıflık, Tayvan'daki kontrollü çip sevkiyatları inceleniyor, ceza olasılığı | baskı artar | bedelli | orta | hwbusters, letsdatascience, AP |
 | 2026-12-15 | Piyasa / ABD Başkanı | Nvidia hissesi 19 ayın en düşüğünde, Huang dönüşündeki kazancı sildi; Başkan Xi ile Huang hakkındaki iddiaları konuştuğunu söyledi | baskı ↑ | bedelli (fiyat) | zayıf | CNBC, AA, Reuters |
 | 2026-12-17 | ABD Senatosu | Ticaret Bakanı Lutnick, Nvidia çiplerinin Çin'e ulaşması konusunda iki partili sorgulamayla karşılaştı | denetim sertleşiyor | bedelsiz (söz) | orta | Guardian, France 24, Reuters |
+| 2026-12-22 | S&P Global | Uzun vadeli kredi notunu AA'dan AA-'ya indirdi, görünüm negatif; gerekçe yönetim denetimi aksaklıkları ve süren ihracat incelemeleri (ihlal tespiti yok) | Washington güveni ↓ | bedelli (resmî not kararı) | orta | Reuters (Korea Times), AA |
+| 2026-11-26 | S&P Global | Nvidia'nın AA notunu olası indirim için izlemeye aldı (CreditWatch negatif); 22.12 indirimi bunun sonucu | Washington güveni ↓ | bedelli (resmî not kararı) | orta | Reuters, The National (geriye dönük kayıt, 23.12 öğle) |
 
 ## Denge
 17 Kasım'dan sonra olumlu sinyaller ağır bastı: engeli kaldırabilecek tek merci (ABD hükümeti) açıkça dönüşten yanaydı, karar vericinin çıkarı (hisse) aynı yöndeydi, kurulun "niyet yok" açıklaması bedelsizdi. Biz %15 dedik; bu okumayla 20 Kasım'da en az %45–55 olmalıydı (Neden Yanıldık #2).

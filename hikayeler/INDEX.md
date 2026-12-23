@@ -20,18 +20,18 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 | [İspanya: 29 Kasım erken seçimi ve hükümet kurma](ispanya-siyaset/HIKAYE.md) | avrupa | 2 açık / 2 | 2 | 2026-11-30 |
 | [İsrail'de hükümet kurulması](israil-siyaset/HIKAYE.md) | jeopolitik | 1 açık / 2 | 4 | 2026-12-11 |
 | [ABD–Azerbaycan ve Güney Kafkasya](kafkasya-abd/HIKAYE.md) | jeopolitik | 1 açık / 1 | 1 | 2026-12-02 |
-| [Kore Yarımadası: Kuzey Kore, Çin ve ABD diplomasisi](kore-yarimadasi/HIKAYE.md) | jeopolitik | 2 açık / 3 | 2 | 2026-12-19 |
+| [Kore Yarımadası: Kuzey Kore, Çin ve ABD diplomasisi](kore-yarimadasi/HIKAYE.md) | jeopolitik | 2 açık / 3 | 2 | 2026-12-23 |
 | [Libya: doğu–batı bölünmesi ve Hafter ailesi](libya-siyaset/HIKAYE.md) | jeopolitik | 0 açık / 0 | 1 | 2026-12-21 |
 | [Lübnan: Hizbullah ve silahsızlandırma](lubnan-hizbullah/HIKAYE.md) | jeopolitik | 0 açık / 0 | 1 | 2026-12-20 |
 | [Malezya'da birlik hükümeti ve erken seçim](malezya-siyaset/HIKAYE.md) | jeopolitik ve çatışma | 1 açık / 1 | 1 | 2026-12-21 |
 | [Mekke Ortak Savunma Anlaşması: Türkiye, Pakistan, Suudi Arabistan](mekke-savunma-pakti/HIKAYE.md) | jeopolitik | 1 açık / 1 | 1 | 2026-12-03 |
-| [Nvidia: Huang'ın ayrılışı ve dönüşü](nvidia-huang/HIKAYE.md) | şirketler | 3 açık / 8 | 5 | 2026-12-18 |
+| [Nvidia: Huang'ın ayrılışı ve dönüşü](nvidia-huang/HIKAYE.md) | şirketler | 3 açık / 8 | 5 | 2026-12-23 |
 | [Otonom silahlar için uluslararası kural süreci](otonom-silahlar/HIKAYE.md) | teknoloji | 0 açık / 0 | 1 | 2026-11-23 |
 | [Petrol fiyatı ve Türkiye'de akaryakıt](petrol-akaryakit/HIKAYE.md) | enerji | 7 açık / 9 | 12 | 2026-12-22 |
 | [Rusya–NATO deniz ve hava sınırı gerilimi (Baltık, Polonya, Akdeniz)](rusya-nato-deniz/HIKAYE.md) | jeopolitik | 1 açık / 1 | 3 | 2026-12-05 |
 | [Rusya–Ukrayna savaşı ve ateşkes arayışı](rusya-ukrayna/HIKAYE.md) | jeopolitik | 5 açık / 5 | 10 | 2026-12-23 |
 | [Salgınlar ve küresel sağlık (kızamık, kuş gribi, DSÖ)](salgin-saglik/HIKAYE.md) | sağlık | 1 açık / 1 | 0 | 2026-11-23 |
-| [Kritik altyapıya siber saldırılar ve devlet atıfları](siber-saldirilar/HIKAYE.md) | teknoloji | 8 açık / 9 | 8 | 2026-12-22 |
+| [Kritik altyapıya siber saldırılar ve devlet atıfları](siber-saldirilar/HIKAYE.md) | teknoloji | 8 açık / 9 | 8 | 2026-12-23 |
 | [Tayvan iç siyaseti ve Çin baskısı](tayvan-siyaset/HIKAYE.md) | siyaset | 0 açık / 0 | 0 | 2026-11-28 |
 | [Türkiye–ABD savunma: S-400 ve F-35](turkiye-abd-savunma/HIKAYE.md) | jeopolitik | 2 açık / 2 | 3 | 2026-12-16 |
 | [Türkiye ekonomisi: enflasyon, faiz, ücret, enerji tarifeleri](turkiye-ekonomi/HIKAYE.md) | türkiye ekonomisi | 8 açık / 12 | 4 | 2026-12-23 |

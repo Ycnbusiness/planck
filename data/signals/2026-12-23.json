@@ -208,11 +208,92 @@
     "AP (akış kümesi)"
    ],
    "yonlendirme": "Dosya 5. madde"
+  },
+  {
+   "id": "nvidia-sp-not-indirimi",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "teknoloji",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "S&P Global, Kasım sonunda izlemeye aldığı Nvidia'nın uzun vadeli notunu AA'dan AA-'ya indirdi (görünüm negatif); gerekçe yönetim denetimi aksaklıkları ve süren ihracat incelemeleri (ihlal tespiti yok). ABD saatiyle 22.12 akşamı; sabah taramasına girmemişti.",
+   "rationale": "Haber kapısı 4 → haber. Açık hiçbir soruyu oynatmıyor (ihracat sorusu nv-3 ve Çin satışı sorusu not kararıyla değişmez); açık soru 85 > tavan 70 olduğu için yeni soru açılmadı. v2.2 md.4: olasılıksız Dosya maddesi. Editör (ayrı alt çalıştırma): DÜZELT → uygulandı.",
+   "sources": [
+    "https://www.koreatimes.co.kr/world/20261223/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny",
+    "https://www.thenationalnews.com/future/technology/2026/12/22/nvidia-stock-sp-rating-aa-/",
+    "https://www.aa.com.tr/en/world/morning-briefing-dec-23-2026/4167999"
+   ],
+   "yonlendirme": "Dosya 6. madde"
+  },
+  {
+   "id": "paribu-guvenlik-olayi",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "siber",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 3,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "event": "Türk kripto borsası Paribu, sıcak cüzdanlarındaki güvenlik olayı sonrası TL ve kripto yatırma-çekmeyi önlem olarak durdurdu (23.12 ≈02:30 TSİ); alım satım sürdü, CEO kullanıcı varlıklarının güvende ve çoğunun soğuk cüzdanda olduğunu söyledi. 13–15 milyon dolar çıkış iddiası doğrulanmadı; yeniden açılış haberleri çelişkili.",
+   "rationale": "Sabah taramasının penceresindeydi ama işlenmemişti. Haber kapısı 3 (<4): benzer Türk borsası olayları emsalsiz değil, ölçek ülke düzeyinde. Sicilde oynattığı soru yok (pb-2026-W46-1 market/hastane/enerji kapsıyor, kripto borsası değil). Zayıf Sinyal Defteri. Akşam turu için not: yatırma-çekme 24.12'de hâlâ kapalıysa ya da çıkış rakamı resmîleşirse yeniden tartılmalı.",
+   "sources": [
+    "https://www.bloomberght.com/paribu-da-para-cekme-ve-yatirma-islemleri-durduruldu-3798556",
+    "https://www.cnbce.com/kripto/paribuda-para-yatirma-ve-cekme-islemleri-durduruldu-15-milyon-dolarlik-cikis-iddiasi-h44638",
+    "https://www.milligazete.com.tr/paribuda-milyon-dolarlik-supheli-islem-iddiasi-sirketten-pes-pese-aciklamalar-geldi"
+   ],
+   "yonlendirme": "Zayıf sinyal"
+  },
+  {
+   "id": "ogle-zayif-23-12",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "cesitli",
+   "delta": 0,
+   "sorular": {},
+   "S": 0,
+   "onem": 0,
+   "event": "Nakilat'ın ortak sahibi olduğu LNG gemisi Al Shamal Körfez'de tanımlanamayan bir cisimle vuruldu (22.12 akşamı; QNA, AA) · Kuzey Kore'nin Japonya'yı askerî yığınak gerekçesiyle hedef alma tehdidi (KCNA; Guardian, Euronews) · Taliban'ın Pakistan hava saldırısında 12 ölü iddiası (AA, Al Jazeera) · TCMB Aralık sektörel beklentileri: piyasa katılımcılarının 12 ay sonrası enflasyon beklentisi %24,04→%24,41, hanelerin %43,24→%43,37 (10:00, TCMB/BloombergHT) · Singapur'un bankaları siber alarma alması (Bloomberg, tek yayıncı) · Clint Eastwood'un ölümü (risk konusu değil) · Filipinler'de Sotto'nun yardımcı başkan onayı (kişi/görev, olasılık yok).",
+   "rationale": "Hepsi mevcut eğilimi sürdürüyor ya da LR<1,2; Hürmüz hikâyesi konu sınırında (3. gün, sabah Dosya 1. madde). Zayıf Sinyal Defteri.",
+   "yonlendirme": "Zayıf sinyal"
+  },
+  {
+   "id": "ogle-izleme-23-12",
+   "ogle": true,
+   "class": "İZLEME",
+   "delta": 0,
+   "sorular": {},
+   "S": 0,
+   "onem": 0,
+   "event": "Sırbistan'daki 12.12 mühimmat fabrikası patlamasının Rusya'nın talimatıyla fırlatılan dronlardan kaynaklandığı raporu (Euronews, tek yayıncı) · Çin'in maden ihracatı gerekçesiyle Japon firmalarına rekor ceza (Bloomberg, tek yayıncı).",
+   "rationale": "İkinci bağımsız kaynak yok → data/izleme.json. Sırbistan atfı resmîleşirse emsal (19a) adayı; Çin cezası nadir toprak sorularına (pb-2026-11-10-nadir-toprak, dosya-2026-11-10-cin-nadir-toprak) dokunabilir.",
+   "yonlendirme": "İzleme"
   }
  ],
  "zayif_sinyal": [
   "Kaiser hemşirelerinin yapay zekâ grevi (Kaliforniya, AP+LAT)",
   "Polonya'nın Kaliningrad sınırını mayınlama hazırlığı (Reuters+Newsweek)",
   "ABD'de ölüm/savaş üzerine tahmin piyasası bahsini yasaklayan yasa (BBC+CNBC)"
- ]
+ ],
+ "ogle": {
+  "tarama": "23.12 04:00 → 12:40 TSİ",
+  "not": "Ana akış adayı yok. 1 Dosya maddesi (Nvidia), 2 zayıf sinyal kaydı, 2 izleme. Sicil güncellemesi yok. Sayfa okuma kısmen engellendi (Euronews, Guardian, Al Jazeera fetch izni yanıtsız); bu kümeler akış başlıklarına dayanıyor."
+ }
 }

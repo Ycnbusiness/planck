@@ -40,6 +40,7 @@ Kasım'da Batı'da kamu ve ticari altyapıya peş peşe siber olaylar yaşandı:
 | 2026-12-12 | APEXX (Londra merkezli ödeme işlemcisi) | Ryanair, Wizz Air ve Jet2 müşterilerinin verileri tedarikçi üzerinden çalındı (575 binden fazla yolcu) | tedarikçi zinciri riski yukarı | bedelli (veri koruma bildirimleri, APEXX Ryanair ödemelerinden çekildi) | orta | Reuters/CP24, BBC/Gulf News |
 | 14.12.2026 | Birleşik Krallık hükümeti | Haziran 2026 enerji sektörü siber saldırısını 'neredeyse kesin' değerlendirmesiyle Rusya FSB'sine (Centre 16) resmen atfetti, birime yaptırım açıkladı; Başbakan G20'de Putin'e sorunu açacağını söyledi | devlet atfı / caydırma | bedelli (yaptırım) | güçlü | Reuters, AP, DW, Guardian, Bloomberg, AA |
 | 2026-12-21 | ECB denetim kurulu (Tuominen) | Bankaların bu yıl ECB'ye 90 siber olay bildirdiği, geçen yılın iki katı olduğu açıklandı; evde sınırlı acil nakit önerildi | − | düşük (söyleşi) | orta | ECB, AFP |
+| 2026-12-23 | Paribu | Sıcak cüzdanlarda güvenlik olayı; TL ve kripto yatırma-çekme önlem olarak durduruldu, alım satım sürdü; 13–15 milyon dolar çıkış iddiası doğrulanmadı | Türkiye'de finansal siber olay ↑ | bedelli (hizmet durdu) | zayıf | BloombergHT, CNBC-e, Milli Gazete |
 
 ## Denge
 Atıf yönüne hafif eğilim: olay sıklığı artıyor ve gemi hack soruşturması İran'ı adıyla gündeme getirdi; ama resmî atıf süreçleri haftalar-aylar sürüyor ve son üç olayın hiçbirinde atıf yok.
