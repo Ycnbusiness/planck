@@ -33,3 +33,6 @@ Veri (18.12 Made in EU olay Reel'i): izleyicinin ~%50'si 2. saniyede gidiyor, %9
 
 ## Açılış (22.12, kanca deneyi)
 `python3 scripts/sunucu_ses.py KLASÖR 0` ve spec'te `"lead": 0`: giriş sinyali eklenmez, soru sesi 0. saniyede başlar (ffmpeg'de `d=0` "sonsuz" demek olduğu için betik lead 0'da giriş zincirini hiç kurmaz). sunucu3.js, `baslik` varken kapak süresi (0–2,8 sn) boyunca hiçbir altyazıyı çizmez.
+
+## Kapanan soru köprüsü (23.12)
+Sorusu kapanmış bir olay sunucuya kalırsa format bozulmasın diye: Reel kapanan soruyu değil, aynı hikâyedeki **açık** soruyu taşır (baslik, p, cevap tarihi, iki gelecek). Kapanan sonuç 2–3 cümlelik geçiş olarak okunur: "Kasım'da bu soruya 100'de X demiştim; soru evet/hayır kapandı. Sıra …". Böylece OLURSA/OLMAZSA ekranı geçmiş bir soruya uygulanmaz. İlk örnek: 23.12 asgari ücret → emekli zammı.

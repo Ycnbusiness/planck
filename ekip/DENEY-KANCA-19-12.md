@@ -28,6 +28,7 @@
 - 20.12 21:00 ölçüm: 20.12 sunucu Reel'i (55,7 sn) ~10 sa'te 107; 19.12 olay v2 Reel'i 148'e çıktı (taban bandı). Sunucu uzun sürüm bu kez tabanın altında; izleme eğrisi gerekli.
 | 21.12 | Petrol yıl sonunda 90 doların altına iner mi? (%42) | SUNUCU v3.1 | 43,9 sn |
 | 22.12 | ABD ile İran şubattan önce ateşkes ilan eder mi? (%6) | SUNUCU v3.1, lead 0 (soru sesi 0. sn) | 46,9 sn |
+| 23.12 | Emekli zammı yüzde 10,50'yi aşar mı? (%47) — açılışta asgari ücret sonucu (%52 dedik, oldu) | SUNUCU v3.1, lead 0 | 43,3 sn |
 - 21.12 not: Pazartesi Haftanın Soruları W52 Reel'i deney süresince üretilmedi (günde tek Reel kuralı). W51 de atlanmıştı.
 - 21.12 Yusuf ekranı (20.12 sunucu Reel'i, ~21 sa): 136 görüntüleme, 118 kişi, ortalama izlenme 4 sn (55,7 sn'lik videoda), geçme oranı %77,3 (18.12 olay Reel'i %66,7 idi → sunucu daha kötü), etkileşim 0, takipçi olmayan %95,6; yaş 25–34 %51,5, 35–44 %24,3. Görüntülemeler 2 saatte değil 14 saatte doldu (tipikten yavaş).
 - Ara okuma (Yusuf 21.12 itirazıyla düzeltildi): 4 sn ortalama, izleyicinin videonun sonuna değil ilk saniyelerine bile kalmadığını gösterir; uzunluk hakkında hüküm vermez. Sorun ilk 2–4 sn. Süre kuralı değişmedi (konuya göre). Denenecek tek değişken: açılış (lead 0,6 → 0, soru sesi 0. saniyede).
