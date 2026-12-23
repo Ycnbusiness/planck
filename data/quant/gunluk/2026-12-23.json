@@ -1,0 +1,183 @@
+{
+ "tarih": "2026-12-23",
+ "referans_seans": "22.12.2026 (Salı) kapanışı; ABD getirileri yalnız haber metninden (nokta)",
+ "fiyatlar": {
+  "usdtry_tcmb": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "TCMB XML sayfası okunamadı: izin isteği yanıtlanmadı (PROVENANCE_REQUIRED)"
+  },
+  "usdtry_piyasa": {
+   "deger": 51.47,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-22-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798516",
+   "saat": "22.12.2026 18:29:36 TSİ"
+  },
+  "eurtry_piyasa": {
+   "deger": 55.1498,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-22-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798516",
+   "saat": "22.12.2026 18:29:12 TSİ"
+  },
+  "bist100_kapanis": {
+   "deger": 10929.59,
+   "kaynak": "https://aposto.com/piyasalar/kapanis/2026-12-22",
+   "saat": "22.12.2026 18:15 kapanış (güncelleme 18:41)"
+  },
+  "gram_altin_tl": {
+   "deger": 5967.63,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-22-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798516",
+   "saat": "22.12.2026 18:30 TSİ"
+  },
+  "ons_altin_usd": {
+   "deger": 3589.45,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-22-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798516",
+   "saat": "22.12.2026 18:29 TSİ"
+  },
+  "brent_usd": {
+   "deger": 93.07,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-22-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798516",
+   "saat": "22.12.2026 18:30 TSİ"
+  },
+  "bitcoin_usd": {
+   "deger": 45339,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-22-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798516",
+   "saat": "22.12.2026 18:30 TSİ"
+  },
+  "abd_2y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "22.12 için kaynaklı değer yok; son kaynaklı değer 4,81 (18.12, dünkü dosya)"
+  },
+  "abd_10y": {
+   "deger": null,
+   "kaynak": "https://tradingeconomics.com/united-states/government-bond-yield/news/611633",
+   "saat": "22.12.2026",
+   "neden": "haber akışı yalnız 'yaklaşık %5,0'in hemen üstünde' diyor, sayısal değer yok; sayfa bu oturumda doğrudan okunamadı (izin), ikinci el aktarım"
+  },
+  "tr_2y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "kaynaklı değer bulunamadı (BloombergHT/Aposto sayfalarında yok)"
+  },
+  "tr_10y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "kaynaklı değer bulunamadı (BloombergHT/Aposto sayfalarında yok)"
+  }
+ },
+ "piyasa_fiyatlamasi": {
+  "fed_ocak_2027_public": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "Public/Kalshi sayfaları okunamadı: izin isteği yanıtlanmadı; son kaynaklı değer 21.12 dosyasında (25bp artırım %85)"
+  },
+  "fed_ocak_2027_kalshi": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "okunamadı (aynı neden)"
+  },
+  "fed_mart_2027_kalshi": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "okunamadı (aynı neden)"
+  },
+  "fed_beklenti_notu": {
+   "deger": "Trading Economics haber akışı: piyasa Ocak artırımı için yaklaşık %85 fiyatlıyor",
+   "kaynak": "https://tradingeconomics.com/united-states/government-bond-yield/news/512273",
+   "saat": "22.12.2026 (ikinci el aktarım)"
+  },
+  "fedwatch_ocak_mart_2027": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "CME FedWatch sayfası okunamadı (erişim engeli)"
+  },
+  "tcmb_sonraki_ppk": {
+   "deger": {
+    "tarih": "2027-01-21 14:00",
+    "beklenti": null
+   },
+   "kaynak": "https://www.endeks24.com/veri-gunu/2027-01-21-ppk",
+   "saat": "önceki kayıt",
+   "neden": "anket/swap beklentisi bulunamadı (arama yalnız 2026 Ocak sonuçları döndürdü)"
+  },
+  "tcmb_faiz_not": {
+   "deger": "Fitch ve S&P: politika faizi (şu an %36) 2027 sonunda %29'a inecek; tarihsiz, takvim olayı değil",
+   "kaynak": "https://aposto.com/piyasalar/kapanis/2026-12-22",
+   "saat": "22.12.2026"
+  },
+  "polymarket_resesyon": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "bulunamadı / okunamadı"
+  },
+  "polymarket_kalshi_brent_esik": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "okunamadı"
+  }
+ },
+ "oynaklik": {
+  "altin_gvz": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "ima edilen oynaklık bulunamadı"
+  },
+  "brent_ovx": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "ima edilen oynaklık bulunamadı"
+  },
+  "bist100_gerceklesen": {
+   "deger": 21.1,
+   "kaynak": "data/quant/gunluk/*.json + https://aposto.com/piyasalar/kapanis/2026-12-22",
+   "saat": "22.12.2026"
+  },
+  "brent_gerceklesen": {
+   "deger": 47.8,
+   "kaynak": "aynı",
+   "saat": "22.12.2026"
+  },
+  "altin_gerceklesen": {
+   "deger": 25.6,
+   "kaynak": "aynı",
+   "saat": "22.12.2026"
+  },
+  "usdtry_gerceklesen": {
+   "deger": 2.0,
+   "kaynak": "aynı",
+   "saat": "22.12.2026"
+  }
+ },
+ "takvim_7gun": {
+  "olaylar": [
+   {
+    "tarih": "2026-12-23",
+    "olay": "ABD Kasım PCE (çekirdek beklenti aylık %0,2 / yıllık %3,3-3,4) ve 3. Çeyrek GDP 3. tahmin",
+    "kaynak": "https://arastirma.isyatirim.com.tr/wp-content/uploads/2026/12/Kapanis_Raporu_18-12-2026.pdf"
+   },
+   {
+    "tarih": "2026-12-28 (Pazartesi, tarihi metinde yok)",
+    "olay": "Nasdaq-100 endeks değişikliği yürürlüğe giriyor",
+    "kaynak": "https://arastirma.isyatirim.com.tr/wp-content/uploads/2026/12/Kapanis_Raporu_18-12-2026.pdf"
+   },
+   {
+    "tarih": "2026-12-30",
+    "olay": "FOMC tutanakları (otomatik rapordan, doğrulanmadı)",
+    "kaynak": "https://stockmarketwatch.com/bonds/reports/december-2026"
+   }
+  ],
+  "bulunamayan": "TÜİK Aralık TÜFE, ABD istihdam, OPEC+ tarihleri kaynaklı doğrulanamadı. TCMB PPK 21.01.2027 ve FOMC 27.01.2027 pencere dışı."
+ },
+ "gozlem": "22.12 TR kapanışı Aposto+BloombergHT. Brent, ons, gram altın, BTC için iki kaynak çelişiyor (notlarda). TCMB kuru, TR getirileri, ABD 2y/10y sayısı, FedWatch, Kalshi/Public, Polymarket, OVX/GVZ yok: alt ajan okumaları izin isteği yanıtlanmadığı için reddedildi, geçici yöntem aranmadı."
+}

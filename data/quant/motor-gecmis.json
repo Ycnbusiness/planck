@@ -1328,5 +1328,54 @@
   "motor": null,
   "kaynak_turu": null,
   "not": "hesaplanmadı: Nasdaq/VIX 21.12 kaynaklı değer yok"
+ },
+ {
+  "tarih": "2026-12-23",
+  "soru": "q-brent-110",
+  "motor": 62,
+  "kaynak_turu": "oynaklik",
+  "not": "S=93,07 (BloombergHT 22.12), K=110, σ=gerçekleşen %47.8 (OVX yok), μ=0, T=0,5; duyarlılık: S=91,20 (Aposto) → %58"
+ },
+ {
+  "tarih": "2026-12-23",
+  "soru": "q-altin-4500",
+  "motor": 38,
+  "kaynak_turu": "oynaklik",
+  "not": "S=3589,45 (BloombergHT tablo 22.12), K=4500, σ=gerçekleşen %25.6 (GVZ yok), μ=0, T=1; duyarlılık: S=3627 (Aposto) → %40"
+ },
+ {
+  "tarih": "2026-12-23",
+  "soru": "pk-2026-12-05-fed-ocak-artirim",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: Public/Kalshi sayfaları bugün okunamadı (izin); son kayıt 22.12: %87"
+ },
+ {
+  "tarih": "2026-12-23",
+  "soru": "q-usdtry-60",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: güvenilir oynaklık yok (yönetilen kur, gerçekleşen %2)"
+ },
+ {
+  "tarih": "2026-12-23",
+  "soru": "q-tr-tufe-30",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: Aralık aylık TÜFE beklentisi yok"
+ },
+ {
+  "tarih": "2026-12-23",
+  "soru": "q-abd-resesyon",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: 3a faiz ve Sahm girdileri güncel değil"
+ },
+ {
+  "tarih": "2026-12-23",
+  "soru": "q-nasdaq-25",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: VIX kaynaklı değer yok (Nasdaq 24.717,20 Aposto 22.12)"
  }
 ]
