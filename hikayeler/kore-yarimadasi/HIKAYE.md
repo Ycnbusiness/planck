@@ -23,6 +23,7 @@ Kuzey Kore lideri Kim Jong Un 30 Kasım'da Çin'e devlet ziyaretine çıktı; 19
 | 2026-12-18 | ABD | Mar-a-Lago zirvesinde ticaret açığı kapanmazsa Kore'den asker çekme tehdidi; Kim ile görüşme gelecek yıl | − (ittifak) / + (görüşme) | düşük (sözlü) | orta | AP, Reuters, Bloomberg, SBS |
 | 2026-12-18 | ABD Başkanı | Mar-a-Lago'da Lee ile görüşmede ticaret anlaşması olmazsa ~28.500 askerin ayrılacağını söyledi; Kim ile 2027'de görüşme | baskı | abd-kore-asker %18, Kim görüşmesi 18→20 | orta | AP, Reuters, Al Jazeera |
 | 2026-12-23 | Kuzey Kore (KCNA) | Japonya'nın askerî yığınağını 'pervasız' diye niteleyip hedef alabileceği tehdidinde bulundu | gerilim söylemi ↑ | bedelsiz (söz) | zayıf | Guardian, Euronews |
+| 2026-12-22 | Kuzey Kore lideri | 2027'de nükleer güçlerin daha da genişletilmesini istedi | − | düşük (söylem) | orta | NPR, AP |
 
 ## Denge
 Bedelli sinyaller Pekin–Pyongyang yakınlaşmasını gösteriyor (en üst protokol, önceden duyuru, Haziran'daki karşılıklı ziyaret). ABD tarafındaki sinyaller sözlü (görüşme isteği); Kuzey Kore tarafı görüşmeyi zorunluluk saymıyor. Fırlatma sıklığı 2026 boyunca yüksek; diplomatik takvimin frenleyici etkisi geçmiş örneklerde zayıf kaldı. Füze sorusu %55, Trump–Kim görüşmesi %18.

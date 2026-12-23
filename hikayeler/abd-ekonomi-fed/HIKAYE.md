@@ -38,6 +38,7 @@ Fed, enflasyon yeniden hızlanırken faiz artırımına yöneliyor. Ekim tutanak
 | 2026-12-17 | AMB ve İngiltere MB | AMB faizi yılın üçüncü artışıyla 25 bp yükseltti; İngiltere MB sürpriz biçimde %4'te tuttu | küresel sıkılaştırma | Fed Ocak artırım sorusu %33 değişmedi | orta | CNBC, AP |
 | 2026-12-18 | NY Fed (Williams) | YZ kaynaklı enflasyon nedeniyle faizin muhtemelen yükselmesi gerektiğini söyledi | şahin | düşük | orta | CNBC, Bloomberg |
 | 23.12 | ABD Ticaret Bakanlığı | Kasım PCE yıllık %3,8, beklentinin üstünde | artırım baskısı↑ | bedelli (resmî veri) | orta | CNBC, AA, Reuters |
+| 2026-12-23 | BEA / Conference Board | Kasım PCE yıllık %3,8'de kaldı (beklentinin üstünde); Aralık tüketici güveni 92,2'ye düştü (beklenti 102) | − | yüksek (resmî veri) | ağır | CNBC, AA, Bloomberg, Fast Company |
 
 ## Denge
 05.12: 9 Aralık artırımı için denge değişmedi (artış yönü ağır). Ocak sorusu (%28) için denge aşağı: istihdam −6 bin ve −78 bin revizyon bedelli veri; karşı ağırlık PCE %3,8.
