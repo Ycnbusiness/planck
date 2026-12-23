@@ -1,9 +1,13 @@
 {
- "guncelleme": "2026-12-23T04:16+00:00",
+ "guncelleme": "2026-12-23T04:31+00:00",
  "haber_sayisi": 3000,
  "kume_sayisi": 2095,
- "hatali_akislar": {},
- "iki_kaynakli": 152,
+ "hatali_akislar": {
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 150,
  "kumeler": [
   {
    "baslik": "Charity shops report rising DVD and CD sales as nostalgia drives demand",
@@ -378,53 +382,6 @@
    ]
   },
   {
-   "baslik": "Trump greets Israel's Eisenkot before first face-to-face talks",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World",
-    "Middle East Eye",
-    "Reuters",
-    "jewishaz.com"
-   ],
-   "ilk": "2026-12-22T18:15+00:00",
-   "son": "2026-12-23T01:16+00:00",
-   "hikaye": [],
-   "puan": 11,
-   "linkler": [
-    {
-     "kaynak": "jewishaz.com",
-     "baslik": "Eisenkot lands in Florida for Trump meeting at Mar - a - Lago",
-     "link": "https://www.jewishaz.com/us_worldnews/eisenkot-lands-in-florida-for-trump-meeting-at-mar-a-lago/article_5a6ee401-4391-4bee-ac91-4b5b1b95b902.html",
-     "zaman": "2026-12-22T18:15+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-     "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-     "zaman": "2026-12-22T19:01+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-     "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-     "zaman": "2026-12-22T19:01+00:00"
-    },
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Israel's Eisenkot meets Trump for first talks",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcUJBYjlheDFQQk9jU3o5QTZSZER1bGRLRjlrQV9EdV9uWDRQMlhfN1RCNWoydmxHa1BicFlveWgwdlgyV3JpdUdJRGFPTzVIWXM5TXlkVXI2SDlBTXFfMkVQYjd3OGpIYUM2X2Q4MWpEb3JQVWlfSUF2aHB2OWlxWmZ6cVNZX2dTdTVhUlFrRXQ3eWJSQmpCb2V1YzUyUQ?oc=5",
-     "zaman": "2026-12-22T23:16+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Trump greets Israel's Eisenkot before first face-to-face talks",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41YmxOeW5wR243aERuMVUyMXpEVWw1bGo0Y1A2SVJkZVpMTGZGRG8yR1lBZ1ZZSXJFdXV6S1hhRVhzZnZ0bUhSNXM1RUVPNUh1TkMyVnliR2FRNndfRmk4bDJFMFdTU1k?oc=5",
-     "zaman": "2026-12-23T01:16+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Trump confirms deal to sell historic property near White House to his library foundation",
    "kaynak_sayisi": 5,
    "kaynaklar": [
@@ -789,6 +746,46 @@
      "baslik": "Senate backs curbs on AI chip sales to China amid Nvidia scandal",
      "link": "http://www.pittsburghstar.com/news/279517116/senate-backs-curbs-on-ai-chip-sales-to-china-amid-nvidia-scandal",
      "zaman": "2026-12-22T18:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Israel's Eisenkot meets Trump for first talks",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World",
+    "Middle East Eye",
+    "jewishaz.com"
+   ],
+   "ilk": "2026-12-22T18:15+00:00",
+   "son": "2026-12-22T23:16+00:00",
+   "hikaye": [],
+   "puan": 9,
+   "linkler": [
+    {
+     "kaynak": "jewishaz.com",
+     "baslik": "Eisenkot lands in Florida for Trump meeting at Mar - a - Lago",
+     "link": "https://www.jewishaz.com/us_worldnews/eisenkot-lands-in-florida-for-trump-meeting-at-mar-a-lago/article_5a6ee401-4391-4bee-ac91-4b5b1b95b902.html",
+     "zaman": "2026-12-22T18:15+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+     "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+     "zaman": "2026-12-22T19:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+     "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+     "zaman": "2026-12-22T19:01+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Israel's Eisenkot meets Trump for first talks",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcUJBYjlheDFQQk9jU3o5QTZSZER1bGRLRjlrQV9EdV9uWDRQMlhfN1RCNWoydmxHa1BicFlveWgwdlgyV3JpdUdJRGFPTzVIWXM5TXlkVXI2SDlBTXFfMkVQYjd3OGpIYUM2X2Q4MWpEb3JQVWlfSUF2aHB2OWlxWmZ6cVNZX2dTdTVhUlFrRXQ3eWJSQmpCb2V1YzUyUQ?oc=5",
+     "zaman": "2026-12-22T23:16+00:00"
     }
    ]
   },
@@ -1753,6 +1750,46 @@
    ]
   },
   {
+   "baslik": "Trump greets Israel's Eisenkot before first face-to-face talks",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Reuters"
+   ],
+   "ilk": "2026-12-22T17:16+00:00",
+   "son": "2026-12-23T01:16+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Trump and Israel’s Eisenkot to discuss Iran, Gaza and Syria in their first face-to-face talks",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
+     "zaman": "2026-12-22T17:16+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
+     "zaman": "2026-12-22T17:52+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
+     "zaman": "2026-12-22T23:46+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Trump greets Israel's Eisenkot before first face-to-face talks",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41YmxOeW5wR243aERuMVUyMXpEVWw1bGo0Y1A2SVJkZVpMTGZGRG8yR1lBZ1ZZSXJFdXV6S1hhRVhzZnZ0bUhSNXM1RUVPNUh1TkMyVnliR2FRNndfRmk4bDJFMFdTU1k?oc=5",
+     "zaman": "2026-12-23T01:16+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Live: Trump meets Israel’s Eisenkot, says ‘no immediate plan’ on Iran",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -1946,46 +1983,6 @@
    ]
   },
   {
-   "baslik": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-22T17:16+00:00",
-   "son": "2026-12-22T23:46+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Trump and Israel’s Eisenkot to discuss Iran, Gaza and Syria in their first face-to-face talks",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
-     "zaman": "2026-12-22T17:16+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Israel’s Eisenkot Seeks US Reset in Trump Talks Over Iran",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMjJJZlhFZU5sNzU0dlpDUjN1RDZadkpsZ2xsYnJFeVJJdWJ5ZjQ5VmEtRlZsTk1SYVltcWZUMnhQcXU1S2s4YzlSWVB6TkxrQ0ItUXNHQkU5OEZCT0ZXc2t1d0E4Z0lvVzh0VUZreFFKSjVmNVVQZlhuU1Noa2J5dmR0SlhfaUJEcGFiZGIwMzNQUzJpWmRmNDNUR3JTUjlrZUhGMGFUVTFtWXFBaDE1Rg?oc=5",
-     "zaman": "2026-12-22T17:16+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
-     "zaman": "2026-12-22T17:52+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
-     "zaman": "2026-12-22T23:46+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2044,62 +2041,6 @@
      "baslik": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-22T22:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "'I Think AMD Does Fine and MU Does, Too,' Says Jim Cramer. Micron Just Dropped 6% as China Threatens to Hit Back Over U.S. Chip Bill",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "24/7 Wall St.",
-    "Yahoo Finance"
-   ],
-   "ilk": "2026-12-22T20:46+00:00",
-   "son": "2026-12-22T22:16+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "‘I Think AMD Does Fine and MU Does, Too,’ Says Jim Cramer. Micron Just Dropped 6% as China Threatens to Hit Back Over U.S. Chip Bill",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTlpwRUZDUS1mSzdTMWpDY2VyQVZ3ZE56OG1zaWFnMV9obHk0eWpDbndURElnWjI1WFI2MmJpZlpjZVZyNkcwWEVJajlIcDBZWjBBVEQwZFZUSE01Ym1QVkdWZXZta3lUR1hJMWU2TDd5ZUlORjk4X0xsMmVwa3l6aUZDLTYzbHd3V3pUZHgyaTQ?oc=5",
-     "zaman": "2026-12-22T20:46+00:00"
-    },
-    {
-     "kaynak": "24/7 Wall St.",
-     "baslik": "'I Think AMD Does Fine and MU Does, Too,' Says Jim Cramer. Micron Just Dropped 6% as China Threatens to Hit Back Over U.S. Chip Bill",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX2RRNjBtN0RQeVFOTC13NU5kb0w0RmZGQ3NVcEZTZFR2SDJmbHRMUG5nSHZVeXR1WE0xWk9YTHAwMEtEMy1JV2FuXzBJZEw1aVQ2TTlNT2UycUxRb25kTEhnTm9wSVgtSVJlc01pcFJXdkoyZ0xiYTJmUFprWUlwQU0tNlozUklfVHgzZHVRQ3JYT2h2SUZxYkxhVFctbkV6NndYalJUNEUtT20yYTZaQWlJa3JvZzJFVkc0ZWlhTTFzY3ZMT2dPREVhbm9KOHVMVFYyVVVHbURjdkJNT1hWd0stcC1BN3dSM21vdnZ0eVE4azRoOGloUVBiR0JtZw?oc=5",
-     "zaman": "2026-12-22T22:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Fires, blackouts reported across Kyiv as Russia strikes ahead of Christmas truce, injuring 5",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "DW",
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-22T21:59+00:00",
-   "son": "2026-12-22T22:16+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "DW",
-     "baslik": "Russia strikes Kyiv ahead of Christmas ceasefire — mayor",
-     "link": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-22T21:59+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Fires, blackouts reported across Kyiv as Russia strikes ahead of Christmas truce, injuring 5",
-     "link": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
-     "zaman": "2026-12-22T22:16+00:00"
     }
    ]
   },
@@ -2308,6 +2249,62 @@
    ]
   },
   {
+   "baslik": "'I Think AMD Does Fine and MU Does, Too,' Says Jim Cramer. Micron Just Dropped 6% as China Threatens to Hit Back Over U.S. Chip Bill",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "24/7 Wall St.",
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-22T20:46+00:00",
+   "son": "2026-12-22T22:16+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "‘I Think AMD Does Fine and MU Does, Too,’ Says Jim Cramer. Micron Just Dropped 6% as China Threatens to Hit Back Over U.S. Chip Bill",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTlpwRUZDUS1mSzdTMWpDY2VyQVZ3ZE56OG1zaWFnMV9obHk0eWpDbndURElnWjI1WFI2MmJpZlpjZVZyNkcwWEVJajlIcDBZWjBBVEQwZFZUSE01Ym1QVkdWZXZta3lUR1hJMWU2TDd5ZUlORjk4X0xsMmVwa3l6aUZDLTYzbHd3V3pUZHgyaTQ?oc=5",
+     "zaman": "2026-12-22T20:46+00:00"
+    },
+    {
+     "kaynak": "24/7 Wall St.",
+     "baslik": "'I Think AMD Does Fine and MU Does, Too,' Says Jim Cramer. Micron Just Dropped 6% as China Threatens to Hit Back Over U.S. Chip Bill",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX2RRNjBtN0RQeVFOTC13NU5kb0w0RmZGQ3NVcEZTZFR2SDJmbHRMUG5nSHZVeXR1WE0xWk9YTHAwMEtEMy1JV2FuXzBJZEw1aVQ2TTlNT2UycUxRb25kTEhnTm9wSVgtSVJlc01pcFJXdkoyZ0xiYTJmUFprWUlwQU0tNlozUklfVHgzZHVRQ3JYT2h2SUZxYkxhVFctbkV6NndYalJUNEUtT20yYTZaQWlJa3JvZzJFVkc0ZWlhTTFzY3ZMT2dPREVhbm9KOHVMVFYyVVVHbURjdkJNT1hWd0stcC1BN3dSM21vdnZ0eVE4azRoOGloUVBiR0JtZw?oc=5",
+     "zaman": "2026-12-22T22:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Fires, blackouts reported across Kyiv as Russia strikes ahead of Christmas truce, injuring 5",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "DW",
+    "Kyiv Independent"
+   ],
+   "ilk": "2026-12-22T21:59+00:00",
+   "son": "2026-12-22T22:16+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "DW",
+     "baslik": "Russia strikes Kyiv ahead of Christmas ceasefire — mayor",
+     "link": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-22T21:59+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "Fires, blackouts reported across Kyiv as Russia strikes ahead of Christmas truce, injuring 5",
+     "link": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
+     "zaman": "2026-12-22T22:16+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Yemen's Houthis say 13 killed in Saudi strike on Sanaa outskirts",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2430,34 +2427,6 @@
      "baslik": "AI export curbs hit global chip stocks, spark diplomatic pushback",
      "link": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html",
      "zaman": "2026-12-22T21:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Galaxy Digital must pay $100 million to BitGo over failed crypto merger",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "Reuters"
-   ],
-   "ilk": "2026-12-22T17:16+00:00",
-   "son": "2026-12-22T21:01+00:00",
-   "hikaye": [
-    "kripto"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Novogratz’s Galaxy Must Pay $100 Million for Busted Crypto Deal",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQenJvdkxaenZpUUtrVFhoRHVQc21HdHZMUlhCOGtRS3NKWVJza2NkV25xSkRoOVppY2JXQnpJNU1DVWtOTEZ2elF2Z01qSm11dlBDVVpBTDZQaW5lYmZRVnJNdzlWekFnOFhjNlN1Z193MXlvdVZMLUQ0OS1qeXprSEd5MmxZOWRkZGlCeXdIa3A1RWxIN2xwVTNoTERrYk50b203TnVvdUlPVzFRRXJpcmtrbw?oc=5",
-     "zaman": "2026-12-22T17:16+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Galaxy Digital must pay $100 million to BitGo over failed crypto merger",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaHVaLXBZR3pHMGN0WklYWmlCQzI5eHR5Q0ZNWWpZTTJpMUZIbGhmRTVyeFlNN2otWTFIQXBPTUhUeGM5ekZ1b3hKd3RrZEQxd2hlTVNGR1lJdlhlTW5Wd0loOHdueVhNUFgxTHNiRENlRHZ3Mm1xekpCNTRFSk15VDRKSzhGOGhlTTNJQzNaWDQ2WUs0VVVQUk1PamtLN2NYRG01OVhWeXRNOUhMb2RQV2ZDRWVmT25MYkYwbldPYVU?oc=5",
-     "zaman": "2026-12-22T21:01+00:00"
     }
    ]
   },
@@ -3858,28 +3827,168 @@
    ]
   },
   {
-   "baslik": "Watch SpaceX Recovers Entire Starship Rocket After Launch",
-   "kaynak_sayisi": 2,
+   "baslik": "Trump Weighs Chip Bill, Film Legend Clint Eastwood Dies, More",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "BBC World",
     "Bloomberg.com"
    ],
-   "ilk": "2026-12-22T18:31+00:00",
-   "son": "2026-12-22T22:16+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-23T02:31+00:00",
+   "son": "2026-12-23T04:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "BBC World",
-     "baslik": "SpaceX successfully catches booster after Starship rocket launch",
-     "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-22T18:31+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Trump Chip Bill Reservations, Clint Eastwood Dies at 96, More",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdHlPMTZVSDJfeXVpUGtpT1ZxUHhRcVpsWFZ1YlRGaUxaY3Z0dDN0NDBOQkVpNDROYlpVMWVJMnkxZUhrWXRlejZKMEx6cENtQWE3WVU1WkI2VXpBb3RDdGMyQzdvRWliZTU2d1RmQ3FMdVUxY2tYZ2F0TzRkbjJORzNOU3lVc1ZPa1VHMVhTRHZBSWk1bFBNeVE0NWM1SUltcDBYWjJkTVZ6WEk?oc=5",
+     "zaman": "2026-12-23T02:31+00:00"
     },
     {
      "kaynak": "Bloomberg.com",
-     "baslik": "Watch SpaceX Recovers Entire Starship Rocket After Launch",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRDAwSnNwdGttWjVPeDE4MElvd050LTdCSUNjVkRyWmI3QVhzY0tTa0tXelZXM3F4Yk9leWk0UWpjOEFqcHJXYVJJX2k4WGI1alk4WG5RV1JEaWhES3lZSmxJdjRzLWp6X2N6MW9DS1hxR1hWUnFjSUlqUEdUX085bGFaZTZLblVlRVJWT005WGNfTTdhTGdwVzA0WmdUdTRrd0IydWVwZnlVUQ?oc=5",
-     "zaman": "2026-12-22T22:16+00:00"
+     "baslik": "Trump Chip Bill Skepticism, Film Icon Clint Eastwood Dies, More",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWlNVbVM5azN0TXpoaFhqSG5UVXZTYzc4ZThrZV9xNUtZaDVablQtUlh3MDdkMXRWWU5rbW1zRVRsNUFCZG84M1h2ZHdNRHlkNWJkem5LMU1NQnEzRGdGNW9RUWUtQ3ZUT3Q3a1NpdHZvUzlGNUp1cU5TbThTcEFaUHRDYWgtekZrOUlMYW5VbVNzdGxQV0RjeDBSaWtkWVlFRmwzM2R0dnNyRFpuWHc?oc=5",
+     "zaman": "2026-12-23T03:16+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Trump on Chip Curbs: We'll See, Clint Eastwood Dies, More",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNld6ZVpueHJ3V1RFUmlPVm5Sd2JqYV9WZ0VuQjFQVFRhV0pmWlI1M1BLNGZSbXlicXJyQTdKem83eUxXaWVBaXRIblFHdm5VLVFTdjNGY1VBYllETXZjSVg3a01tNjQ2UnlEMHY2bHFScnhBeUF3SXg2RUEzNWtCaFhWWlg2YlNwNjc2bF9zcDRZNE9iU3ZJVGtEeVgyUWpQMVBCTA?oc=5",
+     "zaman": "2026-12-23T04:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Trump Weighs Chip Bill, Film Legend Clint Eastwood Dies, More",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMi1WRGJFN1BWMDBkZjJKaGQweTZyZUdCdVp6VC1LX2ZxZDVQT1NpZkRCUk9VR1lVYWdZOGV2TWQ0dkI5UHBCMmI3Z3RuTEhuLUJIaUt3Z19GV2FoekJWeF83YncyRzNrN0xYZUhtSXYxMWl6bUpEbVN5Um5BOWdya1pDWkM4M1ZkOXRfM2xvTkdXQnBIV1F5dmRwTVRFV3lwVnZnRFZNWVpJQ1E?oc=5",
+     "zaman": "2026-12-23T04:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump rules out immediate joint Iran offensive after meeting Israeli PM Eisenkot",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Euronews"
+   ],
+   "ilk": "2026-12-23T04:31+00:00",
+   "son": "2026-12-23T04:31+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "Trump rules out immediate joint Iran offensive after meeting Israeli PM Eisenkot",
+     "link": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot",
+     "zaman": "2026-12-23T04:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Iraqi prime minister orders probe into attacks on oil tankers",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-23T04:31+00:00",
+   "son": "2026-12-23T04:31+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Iraqi prime minister orders probe into attacks on oil tankers",
+     "link": "https://www.aa.com.tr/en/middle-east/iraqi-prime-minister-orders-probe-into-attacks-on-oil-tankers/4167964",
+     "zaman": "2026-12-23T04:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Jose Enrique Gonzalez Sanchez, Brisa Bridgestone Sabanci: Profile and Biography",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-23T04:31+00:00",
+   "son": "2026-12-23T04:31+00:00",
+   "hikaye": [
+    "ispanya-siyaset"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Jose Enrique Gonzalez Sanchez, Brisa Bridgestone Sabanci: Profile and Biography",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12VGdtMlJuYUNpLWpOUHRZY0VJTTVvWmVtc2x4eEY1di1Oc2hYUjIxc21QT2RSUV91aXctbGxGaTh6aDZzeldFUkVQeFhfMDh5eDZ4THhiU290NFRvdmc?oc=5",
+     "zaman": "2026-12-23T04:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Kripto para borsası Paribu'da güvenlik alarmı: Açıklama geldi",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Sözcü Gazetesi"
+   ],
+   "ilk": "2026-12-23T04:31+00:00",
+   "son": "2026-12-23T04:31+00:00",
+   "hikaye": [
+    "kripto"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Sözcü Gazetesi",
+     "baslik": "Kripto para borsası Paribu'da güvenlik alarmı: Açıklama geldi",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcWMxRGVMMm4tNGN6eGx1cDJGRUZMRDVjUGFobHBIT25Fdm5iMlFZNTRZN25ZWVZNOEFyTFpFTTN5bDFJYlM0QndqaWF4OHhwTDRiUnhNOTFzNXQza0dTX3lIdGpZcDB1T2xjX1VSX2Q4bXBpNEt2MnJEUFBCWDNieVVqOEdIUGI3Mk12UXI2YXo5Zl94a2tYZg?oc=5",
+     "zaman": "2026-12-23T04:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Fox News"
+   ],
+   "ilk": "2026-12-23T04:31+00:00",
+   "son": "2026-12-23T04:31+00:00",
+   "hikaye": [
+    "abd-iran-savasi",
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Fox News",
+     "baslik": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObkN1amQwc2lvaFA2dHdkdjlqd2R1MnhsQmFvQnhBbWtVQ3ZvNXlhUVkwRFNPd0RLRHZ3SzdpUjBXNEJaOEs2S24wYUR4bkdnLUwyTUNrLUxhNDh5Ymp2M0NXUXdZYXFvemVqYnBxMklOMG1TOTlIakFsMmF6MnBnRXl2UVVVYklEVGQzMDNWdjZnVTFZVkZKSHBDSGVYcGEtWmRFM01MT3FqNGpOczlHS9IBtgFBVV95cUxQWS1uNThtZ0lGUTJzblNvejZBYWJSbmo4VkYxZDkxWmVKUlNYSVNNa0o4U0lINEdONHpaUFRHOVRmdkR2WFI4LWtJUnhoZzkyX2d3LWoxMHp5eWgxSjE5OUpOelpqWElFeVc1NGMwRlJmTUp1TGUyelZJcGQ0QjREUTh1dUs4UnQ2eUsxajZjRE1SV2VTTVRyRGlpU2NCZUdtbnc0YmExeTdQM2xzN19jQ1ZjN21mZw?oc=5",
+     "zaman": "2026-12-23T04:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump imposes 100 percent tariff on coal used in steelmaking",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "The Hill"
+   ],
+   "ilk": "2026-12-23T04:31+00:00",
+   "son": "2026-12-23T04:31+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "The Hill",
+     "baslik": "Trump imposes 100 percent tariff on coal used in steelmaking",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT1FwS084MElOTzhpNW15dGVONEhOalMwWVhZRkdHdnRqMlRUUlczUXF3alozTWxJdS05UnRpZlgtME1tMDFJbW5FMzdxd280RkRMR3pXR3RJdUM3U0ZjT2ZfQ01PM3kwSE5IZ2JMQ2ozdEttd2lFYVlVZXB4OTYwWkN2WDdmQi1aeXJuSUhOOWVDNEJCSEVuM2hB0gGfAUFVX3lxTE02dm4tdWdHaEVHUXA4NktiMDUyRElXNnVlWFJBNnpWWkpWdHZuR3dGMGJwbmtkVXNVLVhEampXQWNZeU8xcXZqeWM0eWdrNjREVDdyT0wzeEJxdGVqUmRqdHpSa2NHQi13eEdOMmI4VzA1LUxVc3VOOFE1Tlg3WThCdkt6NjhpRkQ1WGNLckRmbW12ZjhudW96RnFYR0dEWQ?oc=5",
+     "zaman": "2026-12-23T04:31+00:00"
     }
    ]
   },
@@ -4152,39 +4261,6 @@
      "kaynak": "Reuters",
      "baslik": "YieldMax HIMS Option Income Strategy ETF (HIYY.N) | Stock Price & Latest News",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fbEpNN3ppT2pDSHc5dkdPVnh2QTBxOGF6S1pHN0VKYkp2bE02djVDb1k1SUE1TkMxQnVFdnZoR0xLUlQza0RUaFBIVngxLW9TRzBJa3JaMVE?oc=5",
-     "zaman": "2026-12-23T04:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trump on Chip Curbs: We'll See, Clint Eastwood Dies, More",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-23T02:31+00:00",
-   "son": "2026-12-23T04:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump Chip Bill Reservations, Clint Eastwood Dies at 96, More",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdHlPMTZVSDJfeXVpUGtpT1ZxUHhRcVpsWFZ1YlRGaUxaY3Z0dDN0NDBOQkVpNDROYlpVMWVJMnkxZUhrWXRlejZKMEx6cENtQWE3WVU1WkI2VXpBb3RDdGMyQzdvRWliZTU2d1RmQ3FMdVUxY2tYZ2F0TzRkbjJORzNOU3lVc1ZPa1VHMVhTRHZBSWk1bFBNeVE0NWM1SUltcDBYWjJkTVZ6WEk?oc=5",
-     "zaman": "2026-12-23T02:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump Chip Bill Skepticism, Film Icon Clint Eastwood Dies, More",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWlNVbVM5azN0TXpoaFhqSG5UVXZTYzc4ZThrZV9xNUtZaDVablQtUlh3MDdkMXRWWU5rbW1zRVRsNUFCZG84M1h2ZHdNRHlkNWJkem5LMU1NQnEzRGdGNW9RUWUtQ3ZUT3Q3a1NpdHZvUzlGNUp1cU5TbThTcEFaUHRDYWgtekZrOUlMYW5VbVNzdGxQV0RjeDBSaWtkWVlFRmwzM2R0dnNyRFpuWHc?oc=5",
-     "zaman": "2026-12-23T03:16+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump on Chip Curbs: We'll See, Clint Eastwood Dies, More",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNld6ZVpueHJ3V1RFUmlPVm5Sd2JqYV9WZ0VuQjFQVFRhV0pmWlI1M1BLNGZSbXlicXJyQTdKem83eUxXaWVBaXRIblFHdm5VLVFTdjNGY1VBYllETXZjSVg3a01tNjQ2UnlEMHY2bHFScnhBeUF3SXg2RUEzNWtCaFhWWlg2YlNwNjc2bF9zcDRZNE9iU3ZJVGtEeVgyUWpQMVBCTA?oc=5",
      "zaman": "2026-12-23T04:01+00:00"
     }
    ]
@@ -5625,96 +5701,6 @@
      "baslik": "Australia Corporate Watchdog Halts Online Services on Cyber Risk",
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPV0NOVE9KLTBqTl9ycUQ3M1c1RE93b1lNWUxlcTlFVm1MR09ORjdTZ0ZjNTBUb1VRU3dRVUZvVVpfQjgzQmpJVXJWdzkybldDdUFsVWVFNF9SVXZLVnZJRlo0bUhKYzBPYk5DMmF4WU5EeWhFd3c5TUhsZjc2TXctRGVBaThtRDZXUlBZbjBMQlEyOTZOMEY4Z004SUhqbkF3QlBmOG1ncnVjZ0paby1NS3ptQjVSb1YtVGw2VjJyTVBQaW9CY3ZPVzBEcDhtSXg0QkhoeA?oc=5",
      "zaman": "2026-12-23T01:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Assassinated scientist led Iran's chemical weapons effort, sources say",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Axios"
-   ],
-   "ilk": "2026-12-23T01:45+00:00",
-   "son": "2026-12-23T01:45+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Axios",
-     "baslik": "Assassinated scientist led Iran's chemical weapons effort, sources say",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFZBeUdKNkNWUUJXcld3bE9ITkdNVHVtUjdxNTdNTHdFblJud19qOFNwdFpyWkZhdTFRRVB6bVZ0TTg3eUswRW5jUTdJNzdoS0RVS3VDOVJpODZIS1JwOXQxYnFiaF9hVHJfdGlXTXZIWVVMWWtacFBpaGdJNk9BZGNnTQ?oc=5",
-     "zaman": "2026-12-23T01:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Brussels completes €45B payout to cash-strapped Ukraine",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "POLITICO.eu"
-   ],
-   "ilk": "2026-12-23T01:45+00:00",
-   "son": "2026-12-23T01:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "POLITICO.eu",
-     "baslik": "Brussels completes €45B payout to cash-strapped Ukraine",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSE1vc2FnQzhXbk9JVUh6dUM2YUxhZVRxMzBJMnZDWEFxOFFDWlVZVXA0c3JiOTRmSDRoRVVYb2pRZXBSemlnSWhKVFhWSWtoV1U0UllYWlhmMWZtOEtsVmJCdDBpTTltSUdkSEVLbEtJbFVlN2NnVU1QTnk3ZTgxdnJ6MElPY2ROcHlWbUN3MU9DZw?oc=5",
-     "zaman": "2026-12-23T01:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Sami Abdul Mohesen Al-Hawaj, Qatar Industrial Manufacturing: Profile and Biography",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-23T01:16+00:00",
-   "son": "2026-12-23T01:31+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Abdulla Khalaf Al-Tamimi, Qatar Industrial Manufacturing: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Tdm44dlU5MDJLbEFZRTNVYUdZS1F0MzRtazZ1TEw3M1hLLWVLTDdXYXo4RHNja0NVRTJVb1pGd29QQkswY3R3bFJ6MXNjeTlQMUg2YUFxeldralN4OEE?oc=5",
-     "zaman": "2026-12-23T01:16+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Sami Abdul Mohesen Al-Hawaj, Qatar Industrial Manufacturing: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pTUdUZlRWT092QWpnQjNRY3hZMEJDZDBoMWFKTFFTQnJfMzl2M1pQWG9zTVBxZ3BQS1F0bkp6MEF0UUtLRTVvczZwb3NkWGdGU0JtdFNEQ0x1Z1hJU1E?oc=5",
-     "zaman": "2026-12-23T01:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ermenistan Başbakanı Paşinyan sosyal medyada nasıl fenomen oldu?",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "BBC Türkçe"
-   ],
-   "ilk": "2026-12-23T01:31+00:00",
-   "son": "2026-12-23T01:31+00:00",
-   "hikaye": [
-    "kafkasya-abd"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "BBC Türkçe",
-     "baslik": "Ermenistan Başbakanı Paşinyan sosyal medyada nasıl fenomen oldu?",
-     "link": "https://www.bbc.com/turkce/articles/cm366n2157zdo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-23T01:31+00:00"
     }
    ]
   }
