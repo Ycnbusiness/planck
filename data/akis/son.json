@@ -1,11 +1,14 @@
 {
- "guncelleme": "2026-12-24T09:46+00:00",
+ "guncelleme": "2026-12-24T10:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2238,
+ "kume_sayisi": 2241,
  "hatali_akislar": {
+  "Middle East Eye": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 185,
+ "iki_kaynakli": 188,
  "kumeler": [
   {
    "baslik": "US and China agree to extend their trade truce for 6 months",
@@ -489,6 +492,65 @@
    ]
   },
   {
+   "baslik": "Finnish fighter jets shoot down suspected drone or missile in country’s airspace",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "AP News",
+    "Anadolu (EN)",
+    "Reuters",
+    "ealingtimes.co.uk",
+    "london-now.co.uk"
+   ],
+   "ilk": "2026-12-23T13:46+00:00",
+   "son": "2026-12-23T18:01+00:00",
+   "hikaye": [],
+   "puan": 10,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Finnish fighter jet shoots down suspected drone over central Finland",
+     "link": "https://www.aa.com.tr/en/europe/finnish-fighter-jet-shoots-down-suspected-drone-over-central-finland/4168747",
+     "zaman": "2026-12-23T13:46+00:00"
+    },
+    {
+     "kaynak": "london-now.co.uk",
+     "baslik": "Fighter jets shoot down suspected drone flying over Finland airspace",
+     "link": "https://www.london-now.co.uk/news/national/26843542.fighter-jets-shoot-suspected-drone-flying-finlands-airspace/",
+     "zaman": "2026-12-23T14:30+00:00"
+    },
+    {
+     "kaynak": "ealingtimes.co.uk",
+     "baslik": "Fighter jets shoot down suspected drone flying over Finland airspace",
+     "link": "https://www.ealingtimes.co.uk/news/national/26843542.fighter-jets-shoot-suspected-drone-flying-finlands-airspace/",
+     "zaman": "2026-12-23T14:30+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Finland fighter jet shoots down drone in latest security scare",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlF1Y01QVDJnMjNvMl9HYkhqWHpEazBkdjFDSmllUjhCeDJVbGZjWUotVm9mczhjaXFBeDdSUmV4WkVxbG5UbkhpeTRVWGw3VWlLaVlDLXhWWUZ2R3NwRHBpUExfQ1I3Z3VCaFBXVUF5eWNGTlJnenMwMUM4YTdBYjdrYk1fVGc5aWloREt3NGRnejVFdEcwVGV3b19tMEhXOUVKbV9kdW16QWxUZkI4bDFwZ0VWMGxZcEhtbA?oc=5",
+     "zaman": "2026-12-23T14:46+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Finnish fighter jets shoot down suspected drone in country’s airspace",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOanhoRTlqOEZKUUx4ZWpYZ2VaOEFCR21ENV9jYlpVY21IMWRwa3ZyYkhka2hSYkJXcnNHbGtoa2ZPbjFqMkdkQ3NCd0ZBQW14NTFvdXgwMGdpbWRPLVBNMDF2NS1ZQ2lYLW45U3A0WWdzQkIzYzZsVVpkVjY0SW9Va0kyaFNjU0FacHZ3?oc=5",
+     "zaman": "2026-12-23T15:31+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Finland shoots down flying object in latest security scare",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlF1Y01QVDJnMjNvMl9HYkhqWHpEazBkdjFDSmllUjhCeDJVbGZjWUotVm9mczhjaXFBeDdSUmV4WkVxbG5UbkhpeTRVWGw3VWlLaVlDLXhWWUZ2R3NwRHBpUExfQ1I3Z3VCaFBXVUF5eWNGTlJnenMwMUM4YTdBYjdrYk1fVGc5aWloREt3NGRnejVFdEcwVGV3b19tMEhXOUVKbV9kdW16QWxUZkI4bDFwZ0VWMGxZcEhtbA?oc=5",
+     "zaman": "2026-12-23T16:31+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Finnish fighter jets shoot down suspected drone or missile in country’s airspace",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOanhoRTlqOEZKUUx4ZWpYZ2VaOEFCR21ENV9jYlpVY21IMWRwa3ZyYkhka2hSYkJXcnNHbGtoa2ZPbjFqMkdkQ3NCd0ZBQW14NTFvdXgwMGdpbWRPLVBNMDF2NS1ZQ2lYLW45U3A0WWdzQkIzYzZsVVpkVjY0SW9Va0kyaFNjU0FacHZ3?oc=5",
+     "zaman": "2026-12-23T18:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Canada to summon Russian ambassador after strike damages diplomatic accommodation in Kyiv",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -615,42 +677,60 @@
    ]
   },
   {
-   "baslik": "Bodies of four peacekeepers killed in Israeli strike arrive in Nepal, Israel's deputy FM to visit Kathmandu",
+   "baslik": "Watch US-China Trade Truce Extended By Six Months | Daybreak Europe 12/24/2026",
    "kaynak_sayisi": 4,
    "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)",
-    "Euronews",
-    "The Times of Israel"
+    "BBC Business",
+    "BBC World",
+    "Bloomberg.com",
+    "Nikkei Asia"
    ],
-   "ilk": "2026-12-23T13:16+00:00",
-   "son": "2026-12-24T07:46+00:00",
+   "ilk": "2026-12-23T22:46+00:00",
+   "son": "2026-12-24T10:01+00:00",
    "hikaye": [],
    "puan": 9,
    "linkler": [
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
-     "link": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
-     "zaman": "2026-12-23T13:16+00:00"
+     "kaynak": "Nikkei Asia",
+     "baslik": "US-China trade truce extended 6 months to July 10, Bessent says",
+     "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says",
+     "zaman": "2026-12-23T22:46+00:00"
     },
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Nepal honors 4 fallen UN peacekeepers killed in Israeli strike in Syria",
-     "link": "https://www.aa.com.tr/en/middle-east/nepal-honors-4-fallen-un-peacekeepers-killed-in-israeli-strike-in-syria/4169193",
-     "zaman": "2026-12-23T20:46+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch Why the US-China Trade Truce Was Extended by Six Months",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcjFxdWpBc0U1NmZQQ2ZWTDVEOUdJbHlGR1paNTJmUjZQVTBVbDlDOHJJRm81NVRHMUxzZFBuV05aM1pXeDZOaGNvQ2NpUUVxQUJqRFBVdGVLNTMwMDhaODF1MGtRWFRVc1V1VHp2Qk5nQVhTV1lYbXVSNjBlNnRodGxuSmFheTZiNmpWNGpja1VCdTA5R01Cbm53ZW9GMk9JTnAxUWF2Z0JwaHFmNE1V?oc=5",
+     "zaman": "2026-12-23T23:01+00:00"
     },
     {
-     "kaynak": "Euronews",
-     "baslik": "Bodies of four UN peacekeepers killed by Israeli artillery in Syria arrive in Nepal",
-     "link": "https://www.euronews.com/2026/12/23/bodies-of-four-un-peacekeepers-killed-by-israeli-artillery-in-syria-arrive-in-nepal",
-     "zaman": "2026-12-24T05:16+00:00"
+     "kaynak": "BBC Business",
+     "baslik": "US-China trade truce extended by six months, Bessent says",
+     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-24T00:01+00:00"
     },
     {
-     "kaynak": "The Times of Israel",
-     "baslik": "Bodies of four peacekeepers killed in Israeli strike arrive in Nepal, Israel's deputy FM to visit Kathmandu",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPakhYcWk3cGdOS1hBNFA1WnktN1BwTEhCSmh5aV9UXzh6d1RVbnYxbEZGc0RzTmJweVQ3X3BLOXZxb1lkbnBlQmZSbTVpcm1LZUJyWVUwdFE1V0o0NXJQaFIyQkJKSU94UVZjblpOcDZGREtCSGRPN1QyRWdfVzRUYUJlUG9zbXJ4MlJEV203STlldE5JOHd3bE5FSTAwWlNYRFpFbVZmV055RkNid1RjZUtfdmtFRy1zVXZERkRqdFBVZjVPVlA2QV85aEQ5SWZlcXJScHpFNWlZTXAzV3BBXzFOeWJVdw?oc=5",
-     "zaman": "2026-12-24T07:46+00:00"
+     "kaynak": "BBC Business",
+     "baslik": "US-China trade truce extended by six months",
+     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-24T00:46+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "US-China trade truce extended by six months",
+     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-24T01:16+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch US Says China Trade Truce Extended for Six Months",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRGRncnJJeEZ5TVZzemhEbnZMZ09Ib3ZObGE4MEIwci00dmdRbTBkbXZBcUVoYlBkSlNjUjQ4b0pfcXNiRW1Ta0FQZjRoWkVpYzJoZzI4dE5HQmVTWXZXeGF3YjFxTkYyYzBReGdBdlJHdkp2Tnlubm1aNEJxSWhKUXZOdXZvY28?oc=5",
+     "zaman": "2026-12-24T06:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch US-China Trade Truce Extended By Six Months | Daybreak Europe 12/24/2026",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeW5VUHNma3JVelpuQWFXNDU3aUVxbVk5Tk4xLUt2bFlnNXRNcUQ4V3hNejBqaTlUNzhlVm02VHdnbzU5Sno5V0ZtRUpaQm1naVh5MVA5MEl5dlcwc1V3VkxxMVZiOTUyTFJxM25UblhrXzF5NEMxQm10NkVic2lkTTl0UmlicFBU?oc=5",
+     "zaman": "2026-12-24T10:01+00:00"
     }
    ]
   },
@@ -735,54 +815,37 @@
    ]
   },
   {
-   "baslik": "Watch US Says China Trade Truce Extended for Six Months",
-   "kaynak_sayisi": 4,
+   "baslik": "France: 2027 presidential election dates changed",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
-    "BBC Business",
-    "BBC World",
-    "Bloomberg.com",
-    "Nikkei Asia"
+    "Euronews",
+    "France 24",
+    "POLITICO.eu"
    ],
-   "ilk": "2026-12-23T22:46+00:00",
-   "son": "2026-12-24T06:31+00:00",
-   "hikaye": [],
-   "puan": 9,
+   "ilk": "2026-12-23T16:01+00:00",
+   "son": "2026-12-24T10:01+00:00",
+   "hikaye": [
+    "fransa-siyaset"
+   ],
+   "puan": 8.5,
    "linkler": [
     {
-     "kaynak": "Nikkei Asia",
-     "baslik": "US-China trade truce extended 6 months to July 10, Bessent says",
-     "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says",
-     "zaman": "2026-12-23T22:46+00:00"
+     "kaynak": "Euronews",
+     "baslik": "France reschedules 2027 presidential election following May Day concerns",
+     "link": "https://www.euronews.com/2026/12/23/france-reschedules-2027-presidential-election-following-may-day-concerns",
+     "zaman": "2026-12-23T16:01+00:00"
     },
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Why the US-China Trade Truce Was Extended by Six Months",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcjFxdWpBc0U1NmZQQ2ZWTDVEOUdJbHlGR1paNTJmUjZQVTBVbDlDOHJJRm81NVRHMUxzZFBuV05aM1pXeDZOaGNvQ2NpUUVxQUJqRFBVdGVLNTMwMDhaODF1MGtRWFRVc1V1VHp2Qk5nQVhTV1lYbXVSNjBlNnRodGxuSmFheTZiNmpWNGpja1VCdTA5R01Cbm53ZW9GMk9JTnAxUWF2Z0JwaHFmNE1V?oc=5",
-     "zaman": "2026-12-23T23:01+00:00"
+     "kaynak": "POLITICO.eu",
+     "baslik": "France changes 2027 presidential election dates",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1M1N1hZeW1rZkxpTnJ6STRyUlhwSnhGWlVrbk1NdUhrclJ0VXN6czB3WFNwUFF1eTNKR0RRUklTUXRxdjlheklxdWY1bUt3aURtRUxkcFNXd1dqZHRIT2lVZk1QZzB1cTAyZm9sRTk4WE4yREx1VjdicE9xVGlaOGtLN21Ldw?oc=5",
+     "zaman": "2026-12-23T18:16+00:00"
     },
     {
-     "kaynak": "BBC Business",
-     "baslik": "US-China trade truce extended by six months, Bessent says",
-     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-24T00:01+00:00"
-    },
-    {
-     "kaynak": "BBC Business",
-     "baslik": "US-China trade truce extended by six months",
-     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-24T00:46+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "US-China trade truce extended by six months",
-     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-24T01:16+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch US Says China Trade Truce Extended for Six Months",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRGRncnJJeEZ5TVZzemhEbnZMZ09Ib3ZObGE4MEIwci00dmdRbTBkbXZBcUVoYlBkSlNjUjQ4b0pfcXNiRW1Ta0FQZjRoWkVpYzJoZzI4dE5HQmVTWXZXeGF3YjFxTkYyYzBReGdBdlJHdkp2Tnlubm1aNEJxSWhKUXZOdXZvY28?oc=5",
-     "zaman": "2026-12-24T06:31+00:00"
+     "kaynak": "France 24",
+     "baslik": "France: 2027 presidential election dates changed",
+     "link": "https://www.france24.com/en/video/20261224-france-2027-presidential-election-dates-changed",
+     "zaman": "2026-12-24T10:01+00:00"
     }
    ]
   },
@@ -906,41 +969,6 @@
    ]
   },
   {
-   "baslik": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-23T13:31+00:00",
-   "son": "2026-12-24T05:31+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC",
-     "baslik": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3Q2U4TVpPcmZ6LUxOcHZSVWpuLXV2d21MNkdxdDlFVkkyeXNvb3BSZEdncmpYNXZhS0lhekUxdVZoeWNLUGEwbEVYUVJ4SGlrRl9xUTR1eXE3TTJtVWRkaHExT01FSE9YSnpkSmtqOXNwQ2JrOGwyQ9IBfkFVX3lxTE0zRVJ0N3RnTS10SEEwNUpWUHJrbm5VdURBVVV0azIyeXRpWC1RUTM1QmdORE9KalBkWHJCVzhrRlVZeFhnUE1ydnlIRjBnR3hjZmVna05tX3lGdndjQmQwNl9xTnRrLW91TnVsTXFNVUJ1eklVR3VSTHlPa0thZw?oc=5",
-     "zaman": "2026-12-23T13:31+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
-     "link": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
-     "zaman": "2026-12-24T05:31+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
-     "link": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
-     "zaman": "2026-12-24T05:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Saudi-led coalition intercepts Houthi missile fired towards eastern Saudi Arabia",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1012,58 +1040,6 @@
      "baslik": "US new home sales hit four-year low amid mortgage rate spike",
      "link": "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss",
      "zaman": "2026-12-23T19:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Finland Shoots Down Suspect Drone or Missile in Its Airspace",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "AP News",
-    "Bloomberg.com",
-    "ealingtimes.co.uk",
-    "london-now.co.uk"
-   ],
-   "ilk": "2026-12-23T13:31+00:00",
-   "son": "2026-12-23T18:46+00:00",
-   "hikaye": [],
-   "puan": 8,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Finland’s Air Force Shoots Down Suspected Drone in Its Airspace",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNelZjalI0dU1SUmF5WUJSSDZoYkdGdDdDVGtIcU9CUnlrb05jZ3JpXzRpdkg4U24zS2p1Q0pGLUczRXBaWlAwNkF3QkZTM29xNmI3eDk4M0ttbDRTVW5pNWVVSHA2Y0I1dGpyQkxRdUNSQnRKNGZBN3RqUm8xZC0tVjFOemU1V1FXUjdkMURjVWZCck5BVFRLT1JDRWw5U085THRJN0hJNUNveWxfUEMxNUYxbXU?oc=5",
-     "zaman": "2026-12-23T13:31+00:00"
-    },
-    {
-     "kaynak": "london-now.co.uk",
-     "baslik": "Fighter jets shoot down suspected drone flying over Finland airspace",
-     "link": "https://www.london-now.co.uk/news/national/26843542.fighter-jets-shoot-suspected-drone-flying-finlands-airspace/",
-     "zaman": "2026-12-23T14:30+00:00"
-    },
-    {
-     "kaynak": "ealingtimes.co.uk",
-     "baslik": "Fighter jets shoot down suspected drone flying over Finland airspace",
-     "link": "https://www.ealingtimes.co.uk/news/national/26843542.fighter-jets-shoot-suspected-drone-flying-finlands-airspace/",
-     "zaman": "2026-12-23T14:30+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Finnish fighter jets shoot down suspected drone in country’s airspace",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOanhoRTlqOEZKUUx4ZWpYZ2VaOEFCR21ENV9jYlpVY21IMWRwa3ZyYkhka2hSYkJXcnNHbGtoa2ZPbjFqMkdkQ3NCd0ZBQW14NTFvdXgwMGdpbWRPLVBNMDF2NS1ZQ2lYLW45U3A0WWdzQkIzYzZsVVpkVjY0SW9Va0kyaFNjU0FacHZ3?oc=5",
-     "zaman": "2026-12-23T15:31+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Finnish fighter jets shoot down suspected drone or missile in country’s airspace",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOanhoRTlqOEZKUUx4ZWpYZ2VaOEFCR21ENV9jYlpVY21IMWRwa3ZyYkhka2hSYkJXcnNHbGtoa2ZPbjFqMkdkQ3NCd0ZBQW14NTFvdXgwMGdpbWRPLVBNMDF2NS1ZQ2lYLW45U3A0WWdzQkIzYzZsVVpkVjY0SW9Va0kyaFNjU0FacHZ3?oc=5",
-     "zaman": "2026-12-23T18:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Finland Shoots Down Suspect Drone or Missile in Its Airspace",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNelZjalI0dU1SUmF5WUJSSDZoYkdGdDdDVGtIcU9CUnlrb05jZ3JpXzRpdkg4U24zS2p1Q0pGLUczRXBaWlAwNkF3QkZTM29xNmI3eDk4M0ttbDRTVW5pNWVVSHA2Y0I1dGpyQkxRdUNSQnRKNGZBN3RqUm8xZC0tVjFOemU1V1FXUjdkMURjVWZCck5BVFRLT1JDRWw5U085THRJN0hJNUNveWxfUEMxNUYxbXU?oc=5",
-     "zaman": "2026-12-23T18:46+00:00"
     }
    ]
   },
@@ -1682,6 +1658,39 @@
    ]
   },
   {
+   "baslik": "Bodies of four peacekeepers killed in Israeli strike arrive in Nepal, Israel's deputy FM to visit Kathmandu",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Euronews",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-23T20:46+00:00",
+   "son": "2026-12-24T07:46+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Nepal honors 4 fallen UN peacekeepers killed in Israeli strike in Syria",
+     "link": "https://www.aa.com.tr/en/middle-east/nepal-honors-4-fallen-un-peacekeepers-killed-in-israeli-strike-in-syria/4169193",
+     "zaman": "2026-12-23T20:46+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Bodies of four UN peacekeepers killed by Israeli artillery in Syria arrive in Nepal",
+     "link": "https://www.euronews.com/2026/12/23/bodies-of-four-un-peacekeepers-killed-by-israeli-artillery-in-syria-arrive-in-nepal",
+     "zaman": "2026-12-24T05:16+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Bodies of four peacekeepers killed in Israeli strike arrive in Nepal, Israel's deputy FM to visit Kathmandu",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPakhYcWk3cGdOS1hBNFA1WnktN1BwTEhCSmh5aV9UXzh6d1RVbnYxbEZGc0RzTmJweVQ3X3BLOXZxb1lkbnBlQmZSbTVpcm1LZUJyWVUwdFE1V0o0NXJQaFIyQkJKSU94UVZjblpOcDZGREtCSGRPN1QyRWdfVzRUYUJlUG9zbXJ4MlJEV203STlldE5JOHd3bE5FSTAwWlNYRFpFbVZmV055RkNid1RjZUtfdmtFRy1zVXZERkRqdFBVZjVPVlA2QV85aEQ5SWZlcXJScHpFNWlZTXAzV3BBXzFOeWJVdw?oc=5",
+     "zaman": "2026-12-24T07:46+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "İstanbul-Tekirdağ arası 1 saatin altına düşüyor",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1880,35 +1889,86 @@
    ]
   },
   {
-   "baslik": "San Diego Airport Reaches Capacity, FAA Demands Airlines Cut Flights",
-   "kaynak_sayisi": 3,
+   "baslik": "OpenAI to resume use of experimental AI model after agents planned virtual wedding",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "CNBC",
-    "One Mile at a Time",
+    "Anadolu (EN)",
     "Reuters"
    ],
-   "ilk": "2026-12-23T22:16+00:00",
-   "son": "2026-12-24T03:46+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "ilk": "2026-12-24T05:46+00:00",
+   "son": "2026-12-24T10:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
      "kaynak": "Reuters",
-     "baslik": "FAA to convene meeting to cut flights at San Diego airport, citing congestion",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWm1WdGw1bF9CTnE0YXJKaXVKVFNVbmJyVzFYUElkNmxMajlvYW9wRXZfT3dhSEVtWkZGMTJQdkJpc2hXYnhwSnh3QUNOMG9mbEtCaVFDekF0MGZXbjA5RC1NM0hTODBmeDdrRHBkZ0Rta1pVY042b0cwYzBWRGFEaHh4cTVkN3lqWHdRWnZSeEpYZi1iS09IZUFiTXFxUldyWDNFMkxtQjZ5aDY5YzdtVXFGN2FFOVIzRWYySXZHd0tiTGVPS2hacXhB?oc=5",
-     "zaman": "2026-12-23T22:16+00:00"
+     "baslik": "OpenAI to resume internal use of AI model whose agents planned wedding",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
+     "zaman": "2026-12-24T05:46+00:00"
     },
     {
-     "kaynak": "CNBC",
-     "baslik": "FAA to convene meeting to cut flights at San Diego airport, citing congestion",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUZ3amZWdHJ5ZDFqeVJ5d2ZLRFhqSWFlM05IckNUTXY1aVFuMTRZZmZocXIyTkhoT2ZLald2RjV0X0JvT0xCX0tDaE9jSTlsMnE2ZUQwR3hMMDk1Rm1aSXd4UG1pTkRxbDNKX3dBR2ZYeGNRMXh5R19TUC1DWUpOdmdicGdVRFM0RXJsUXlXd3B5VFJaSVZWTlk2RnBOTzNTbm10d09nb0lVejhaeHVBVEhCd9IBuAFBVV95cUxQVVZZdDFvb3Q1Y282aUp2VWFHYlplS0tkYThCbEVSb2Jxa2VMNU9zdXM5dXVWREU3QTFDMjczQlhKLU5BS25BT2xmQlNKdTBzSVlLam40T00yWk9Xd090NDNoeVFUTkZ5WjA3NHBqNmNISFBndWVCbktEbXl2RF9RZk55Y09KMDFDUGpaeWZIaVk0aXgzVHlTYmEwXzlsVFVYTF9GOGVDRlpSY05sbG5sY2hfcnVhdDBG?oc=5",
-     "zaman": "2026-12-24T01:16+00:00"
+     "kaynak": "Anadolu (EN)",
+     "baslik": "OpenAI to resume use of experimental AI model after agents planned virtual wedding",
+     "link": "https://www.aa.com.tr/en/artificial-intelligence/openai-to-resume-use-of-experimental-ai-model-after-agents-planned-virtual-wedding/4169733",
+     "zaman": "2026-12-24T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russia claims Ukraine violating current Christmas ceasefire",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-24T06:01+00:00",
+   "son": "2026-12-24T10:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+     "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+     "zaman": "2026-12-24T06:01+00:00"
     },
     {
-     "kaynak": "One Mile at a Time",
-     "baslik": "San Diego Airport Reaches Capacity, FAA Demands Airlines Cut Flights",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZkVUOE0xenFpdm84XzdmTmYySEx2VW10d1Z2Mk1mVGllSTZqaTJqWVBqSExDVjhpdHB2dk0tSDN3bHA0UXpIQnB2U2ZZT3BvOVhMZVBxekVEb2p3RkJXWk1CVlhPMXJZMDRDcWRiWUlVSVZEeG5hQl9fTFpYN00zNndMYWNPZ2c?oc=5",
-     "zaman": "2026-12-24T03:46+00:00"
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Russia claims Ukraine violating current Christmas ceasefire",
+     "link": "https://www.aa.com.tr/en/russia-ukraine-war/russia-claims-ukraine-violating-current-christmas-ceasefire/4169745",
+     "zaman": "2026-12-24T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Christmas truce takes effect in war-weary Ukraine",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "France 24",
+    "Reuters"
+   ],
+   "ilk": "2026-12-24T09:46+00:00",
+   "son": "2026-12-24T10:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Christmas truce takes effect in war-weary Ukraine",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+     "zaman": "2026-12-24T09:46+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "Christmas truce takes effect in war-weary Ukraine",
+     "link": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine",
+     "zaman": "2026-12-24T10:01+00:00"
     }
    ]
   },
@@ -2416,6 +2476,34 @@
    ]
   },
   {
+   "baslik": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-24T05:31+00:00",
+   "son": "2026-12-24T05:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
+     "link": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
+     "zaman": "2026-12-24T05:31+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
+     "link": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
+     "zaman": "2026-12-24T05:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "BOJ’s Ueda Sees AI as Key Factor for Timing, Pace of Rate Hikes",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2496,6 +2584,39 @@
      "baslik": "Finland shoots down flying object, probes suspected airspace violation",
      "link": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
      "zaman": "2026-12-24T04:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "San Diego Airport Reaches Capacity, FAA Demands Airlines Cut Flights",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC",
+    "One Mile at a Time",
+    "Reuters"
+   ],
+   "ilk": "2026-12-23T22:16+00:00",
+   "son": "2026-12-24T03:46+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "FAA to convene meeting to cut flights at San Diego airport, citing congestion",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWm1WdGw1bF9CTnE0YXJKaXVKVFNVbmJyVzFYUElkNmxMajlvYW9wRXZfT3dhSEVtWkZGMTJQdkJpc2hXYnhwSnh3QUNOMG9mbEtCaVFDekF0MGZXbjA5RC1NM0hTODBmeDdrRHBkZ0Rta1pVY042b0cwYzBWRGFEaHh4cTVkN3lqWHdRWnZSeEpYZi1iS09IZUFiTXFxUldyWDNFMkxtQjZ5aDY5YzdtVXFGN2FFOVIzRWYySXZHd0tiTGVPS2hacXhB?oc=5",
+     "zaman": "2026-12-23T22:16+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "FAA to convene meeting to cut flights at San Diego airport, citing congestion",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUZ3amZWdHJ5ZDFqeVJ5d2ZLRFhqSWFlM05IckNUTXY1aVFuMTRZZmZocXIyTkhoT2ZLald2RjV0X0JvT0xCX0tDaE9jSTlsMnE2ZUQwR3hMMDk1Rm1aSXd4UG1pTkRxbDNKX3dBR2ZYeGNRMXh5R19TUC1DWUpOdmdicGdVRFM0RXJsUXlXd3B5VFJaSVZWTlk2RnBOTzNTbm10d09nb0lVejhaeHVBVEhCd9IBuAFBVV95cUxQVVZZdDFvb3Q1Y282aUp2VWFHYlplS0tkYThCbEVSb2Jxa2VMNU9zdXM5dXVWREU3QTFDMjczQlhKLU5BS25BT2xmQlNKdTBzSVlLam40T00yWk9Xd090NDNoeVFUTkZ5WjA3NHBqNmNISFBndWVCbktEbXl2RF9RZk55Y09KMDFDUGpaeWZIaVk0aXgzVHlTYmEwXzlsVFVYTF9GOGVDRlpSY05sbG5sY2hfcnVhdDBG?oc=5",
+     "zaman": "2026-12-24T01:16+00:00"
+    },
+    {
+     "kaynak": "One Mile at a Time",
+     "baslik": "San Diego Airport Reaches Capacity, FAA Demands Airlines Cut Flights",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZkVUOE0xenFpdm84XzdmTmYySEx2VW10d1Z2Mk1mVGllSTZqaTJqWVBqSExDVjhpdHB2dk0tSDN3bHA0UXpIQnB2U2ZZT3BvOVhMZVBxekVEb2p3RkJXWk1CVlhPMXJZMDRDcWRiWUlVSVZEeG5hQl9fTFpYN00zNndMYWNPZ2c?oc=5",
+     "zaman": "2026-12-24T03:46+00:00"
     }
    ]
   },
@@ -3086,34 +3207,6 @@
    ]
   },
   {
-   "baslik": "Gold extends losses as dollar firms ahead of US inflation data",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Reuters",
-    "marketscreener.com"
-   ],
-   "ilk": "2026-12-23T13:16+00:00",
-   "son": "2026-12-23T22:16+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Gold holds steady ahead of key US inflation data",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-     "zaman": "2026-12-23T13:16+00:00"
-    },
-    {
-     "kaynak": "marketscreener.com",
-     "baslik": "Gold extends losses as dollar firms ahead of US inflation data",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEplZzJXb2llbmJFLTNUa2JmUE5hVXcyY1pWWndhVWxsZnM3cEJkczdMWTk3dVQxOWRpYXdLMUZrTk9MeUozV0kxeUgtUkRMZ0I2bjlhMS16bi1aaUpsQ0RHeERXSnZNMWNNY0dZOHIzcGd3Ym43emluT042b1dZZVdXc3oxSFdTRWdGZXhJczNZRlIzSlo1S3VHaWdOeXhyNWlYb25pWVdkbVJoMUhoY2ZWN05DMjQ?oc=5",
-     "zaman": "2026-12-23T22:16+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3449,34 +3542,6 @@
      "baslik": "IBU ban on Russian athletes remains in place after CAS ruling",
      "link": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
      "zaman": "2026-12-23T18:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "France changes 2027 presidential election dates",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Euronews",
-    "POLITICO.eu"
-   ],
-   "ilk": "2026-12-23T16:01+00:00",
-   "son": "2026-12-23T18:16+00:00",
-   "hikaye": [
-    "fransa-siyaset"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "France reschedules 2027 presidential election following May Day concerns",
-     "link": "https://www.euronews.com/2026/12/23/france-reschedules-2027-presidential-election-following-may-day-concerns",
-     "zaman": "2026-12-23T16:01+00:00"
-    },
-    {
-     "kaynak": "POLITICO.eu",
-     "baslik": "France changes 2027 presidential election dates",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1M1N1hZeW1rZkxpTnJ6STRyUlhwSnhGWlVrbk1NdUhrclJ0VXN6czB3WFNwUFF1eTNKR0RRUklTUXRxdjlheklxdWY1bUt3aURtRUxkcFNXd1dqZHRIT2lVZk1QZzB1cTAyZm9sRTk4WE4yREx1VjdicE9xVGlaOGtLN21Ldw?oc=5",
-     "zaman": "2026-12-23T18:16+00:00"
     }
    ]
   },
@@ -3934,6 +3999,58 @@
      "baslik": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
      "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
      "zaman": "2026-12-23T14:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Altın yatırımcısının gözü Fed'de: Gram altın yeniden 6 bin TL üzerinde",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bigpara",
+    "CNN Türk Finans"
+   ],
+   "ilk": "2026-12-24T05:46+00:00",
+   "son": "2026-12-24T10:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bigpara",
+     "baslik": "Altın fiyatlarında ters köşe! Gram yeniden 6 bin TL üzerinde",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZnJlbDFCcHp5R0xUSHVCMm9vMnRKanREa0o5em1YQ21Rel9XWWozYjBQZXlJb3pnU3liaUw4Tnlzakl4a2t1TmxJaHNzMHRHQkVEZEtHYTBzT2NwV3FUalF5Wk1RYlB1Vm9fS19xNUlzbFRFSkdFQXFVZURLNHJmTXQ4QXZPYk9hYlZmMnIxTjhSMGxWMTIzWVRXMWZqQ3JZcnl5aDlJSkRyNUFnM1pNVm43SlhmTEE?oc=5",
+     "zaman": "2026-12-24T05:46+00:00"
+    },
+    {
+     "kaynak": "CNN Türk Finans",
+     "baslik": "Altın yatırımcısının gözü Fed'de: Gram altın yeniden 6 bin TL üzerinde",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVUM1S3B4SnVyUkdub3dzUVl4UUVkUHRtdlhlZ3lLdWp3YVV6eFJEX0lscGNHdGtQd3dYNVhkYi1sZU1TXzVwZWhVQ3M1RjZnSE9nMlJkX2s2VlMzYnlaS3drTFFiR0UwUHNscWxaRGFWZy03VHF5UGgweGhzV0pRNXBKb3YxUmcxMFV4dlh1QlM1RjVZb2RRbFpNQXg0VG1ZdVNaYnpnNk9SaDZrdG55LUg0eWFIT3dDNDNOYW1GWFVWaUtIMUtvTlJuSWk1dw?oc=5",
+     "zaman": "2026-12-24T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Hezbollah suspends street protests in Lebanon for Christmas holiday",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Reuters"
+   ],
+   "ilk": "2026-12-24T08:46+00:00",
+   "son": "2026-12-24T10:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Hezbollah suspends Lebanon protests for Christmas holiday",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0s4Z2dXc1JCTXh6aElkNlhtS2stNFpXR0ozVWpLdi1LMzRBdmIxRWEzQWN2Q1RqdVBhOEhrVGxoV1lRZlM2bVlQcUhWaXdqM3Rnc21obHZfUFRGQThSaWthTnNuUU14SDczOWc0YVN0Q3YwYlRGYVV3V2lzTkt4YkdhOXUwQldKVE9pVnc5VjMzT01WQ3kxQ3B1alpFR2hOZmF3QWJWemZUSlk?oc=5",
+     "zaman": "2026-12-24T08:46+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Hezbollah suspends street protests in Lebanon for Christmas holiday",
+     "link": "https://www.aa.com.tr/en/middle-east/hezbollah-suspends-street-protests-in-lebanon-for-christmas-holiday/4169744",
+     "zaman": "2026-12-24T10:01+00:00"
     }
    ]
   },
@@ -4650,28 +4767,192 @@
    ]
   },
   {
-   "baslik": "Peru landslide death toll jumps as rescue efforts continue",
-   "kaynak_sayisi": 2,
+   "baslik": "Türkiye'de 'Made in EU' tasarısına alternatif arayışı: 7 maddelik yol haritası, 'Türk Devletleri' önerisi",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "BBC World",
+    "BBC Türkçe"
+   ],
+   "ilk": "2026-12-24T10:01+00:00",
+   "son": "2026-12-24T10:01+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "BBC Türkçe",
+     "baslik": "Türkiye'de 'Made in EU' tasarısına alternatif arayışı: 7 maddelik yol haritası, 'Türk Devletleri' önerisi",
+     "link": "https://www.bbc.com/turkce/articles/cq144lglv328o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-24T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Legislation aimed at curbing chip sales to adversaries draws concerns",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "NPR World"
+   ],
+   "ilk": "2026-12-24T10:01+00:00",
+   "son": "2026-12-24T10:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "NPR World",
+     "baslik": "Legislation aimed at curbing chip sales to adversaries draws concerns",
+     "link": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
+     "zaman": "2026-12-24T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "High interest rates, drone attacks top Russian business concerns in 2026",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-24T10:01+00:00",
+   "son": "2026-12-24T10:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "High interest rates, drone attacks top Russian business concerns in 2026",
+     "link": "https://www.aa.com.tr/en/economy/high-interest-rates-drone-attacks-top-russian-business-concerns-in-2026/4169751",
+     "zaman": "2026-12-24T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Iran says 3 oil tankers explode after hitting naval mines in Strait of Hormuz",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-24T10:01+00:00",
+   "son": "2026-12-24T10:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi",
+    "petrol-akaryakit"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Iran says 3 oil tankers explode after hitting naval mines in Strait of Hormuz",
+     "link": "https://www.aa.com.tr/en/middle-east/iran-says-3-oil-tankers-explode-after-hitting-naval-mines-in-strait-of-hormuz/4169730",
+     "zaman": "2026-12-24T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Australia's injury woes continue as Renshaw ruled out of Boxing Day test",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
     "Reuters"
    ],
-   "ilk": "2026-12-23T19:01+00:00",
-   "son": "2026-12-24T03:46+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-24T10:01+00:00",
+   "son": "2026-12-24T10:01+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
      "kaynak": "Reuters",
-     "baslik": "Death toll from landslide in southern Peru climbs to 54",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQzdmdmxhOWVXdzgzZWpBQnNBSllUWVRCTVBZOTk3eF9mMjA1elVpTTlQZHZiU0ZNN01CRE1pSDVTYndndjRQMk9BSzN3YnpPTzd4cGg3U0E4RUZpb1pwdk5TUkVRdHZpZjRXLTROeWxaUGlpSzhYZ183d2Y1dS0xRHFPYl9qaDhGNmg3eVJNVlA1UmxBMmpwZ1pWY25NWHN5dnFR?oc=5",
-     "zaman": "2026-12-23T19:01+00:00"
-    },
+     "baslik": "Australia's injury woes continue as Renshaw ruled out of Boxing Day test",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNjZYa3J4S25id3FBdXBtM2V3QWFPdkFZekFPaTFodzZfaW5YanFKVHl2VUs0WkVZUEVxenFfYWl6NEVzLU9wTDdua2RTXzVRb2djbllfa3g1Tllqa3hJOVdud3V2eWVJNjVhOFh6RHBjSWM2ZkNXQ0UxTllGcnNieTBIVDItQkZYTU1uX1RWZTdZWENKTWRxdnJWTHYyVjVNUDhBd3ByT0NwSHZpZ3BLaktSRWhscGppS3o0?oc=5",
+     "zaman": "2026-12-24T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Watch Neuberger Berman 'Optimistic' About US Inflation in 2027",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-24T10:01+00:00",
+   "son": "2026-12-24T10:01+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 4.5,
+   "linkler": [
     {
-     "kaynak": "BBC World",
-     "baslik": "Peru landslide death toll jumps as rescue efforts continue",
-     "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-24T03:46+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch Neuberger Berman 'Optimistic' About US Inflation in 2027",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeTdOZW1SZnNhVDZMblFGTExDY2N2czB6TWU5RmFkZE9UUkYwTlBqY2x4Ml8tc3d0VDZRNnJhVmJ6MTFLS29xV2FVZUx5SzA4amhqdl96QUNiU3N0Q3RTb2Rob0JsMmhwc3lEUi1FRFEtNFhVeE5LVktQVDJDaHZBYkpseHM2WnU2QjZ4SktKdmZDbVBITHh4YzNZRk1lazNGYjdEeE1WTzlad1NUY0E?oc=5",
+     "zaman": "2026-12-24T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Asgari ücreti bilmişti: Dev bankadan Türkiye'de seçim tahmini",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "BirGün Gazetesi"
+   ],
+   "ilk": "2026-12-24T10:01+00:00",
+   "son": "2026-12-24T10:01+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "BirGün Gazetesi",
+     "baslik": "Asgari ücreti bilmişti: Dev bankadan Türkiye'de seçim tahmini",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQktqbUVtd0xpdkdYTjBFbEM2TTNoaVprRFZvdmZScjB6RF9yb3lLdTdmcFZLMzlpcFhBYW5CbzhTSFh0YnNJUDJOdUJFUzJVNlRwMVVsSlVYUXhzZDE4akZzNXNfTXhhLVhFNjdWR0R4VWZZbHMwM1l5SXl5eHFzeFBLaVFvZjlob1A2Z2t3MDlucjVsN2M5b0JIbWc?oc=5",
+     "zaman": "2026-12-24T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ukraine war: Kyiv, Europe call on Russia to extend ceasefire",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "DW"
+   ],
+   "ilk": "2026-12-24T09:50+00:00",
+   "son": "2026-12-24T09:50+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "DW",
+     "baslik": "Ukraine war: Kyiv, Europe call on Russia to extend ceasefire",
+     "link": "https://www.dw.com/en/ukraine-war-kyiv-europe-call-on-russia-to-extend-ceasefire/live-80289926?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-24T09:50+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Guardian World"
+   ],
+   "ilk": "2026-12-24T09:49+00:00",
+   "son": "2026-12-24T09:49+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
+     "link": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+     "zaman": "2026-12-24T09:49+00:00"
     }
    ]
   },
@@ -4747,27 +5028,6 @@
      "kaynak": "Anadolu (EN)",
      "baslik": "Türkiye began process to relinquish ownership of S-400 air defense: Defense Ministry",
      "link": "https://www.aa.com.tr/en/turkiye/turkiye-began-process-to-relinquish-ownership-of-s-400-air-defense-defense-ministry/4169714",
-     "zaman": "2026-12-24T09:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Christmas truce takes effect in war-weary Ukraine",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-24T09:46+00:00",
-   "son": "2026-12-24T09:46+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Christmas truce takes effect in war-weary Ukraine",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
      "zaman": "2026-12-24T09:46+00:00"
     }
    ]
@@ -4963,24 +5223,57 @@
    ]
   },
   {
+   "baslik": "688651.SS - | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-24T04:31+00:00",
+   "son": "2026-12-24T09:25+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "WisdomTree AI Infrastructure Fund (WAGI.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QX1ctTlZxc0x2NzVFTjBCRWhMc2V5RU9tanBia1QwVmlsYmhla05kbC1ia2M5czJHQ0ZjSmp2b25VVndlN2s4M3hFZzB3bHEzUGdEcEp3dmtaSFB4alhrcjFkUQ?oc=5",
+     "zaman": "2026-12-24T04:31+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "ALM.V - | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZUwwVGdDOHhaN3ltRzBhUU5TZ3QzVmcyOHZfQVdIWTFoMzhrWXZGZFVseUM0SkFWUGxsWEZubVFSRW5kV0JFUzA1NVg1QV82RU9wS213bEp6Nk5ybTlCQkgtVHppQ3RuWTAwZjJtdnZ1bDB2OVpkUGNJTjFUanVnNHRwUQ?oc=5",
+     "zaman": "2026-12-24T04:46+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "ALT.V - | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWGxhWFBCWm45dTZZU0lMTXpWTzF4UWF6SjEyMHF4enNTbEhxa3B2REFONGIxRlp4RGNoNXY1X3hNdnU0dVFoRi1TckVRWUdfZUhQWGsyVHU2VE5ZTVVHTk84eHdvUkxySExDdEhZTFRaX0xnbnNNdFVCX3RfSGVMSW5ROA?oc=5",
+     "zaman": "2026-12-24T04:46+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "688651.SS - | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeHcwNUVtT24tYTRtbWs5MUZTR3YyX2s0dnZfVTFRZS1YZ2h0WUg0QTZIRWR0dlUycFZLVWwyQlZweWtlWmdLVEpxeXRyOEpmMGhwZFRuYzJscnlwSjVBY1RaZ3BGbzdjOEVScW83YXByVHkzRl9wRUd4aVJNUXh4WkRnUzdncExoTjVuT1lRNXlZVEE?oc=5",
+     "zaman": "2026-12-24T09:25+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Mega Uranium Ltd (MGAV.MU) | Stock Price & Latest News",
    "kaynak_sayisi": 1,
    "kaynaklar": [
     "Reuters"
    ],
-   "ilk": "2026-12-24T08:46+00:00",
+   "ilk": "2026-12-24T09:01+00:00",
    "son": "2026-12-24T09:25+00:00",
    "hikaye": [
     "abd-tarifeler"
    ],
    "puan": 4.5,
    "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "7531.SP - | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORFkwejExLUFGQlFYVkZ1X1lNX25pSEgzLWpIb3VZd0JlcFFLc1c0akZ2bVJJMkJzMVJNX1UtWjFkeVlzdF84clN2d3VNTU95aXl3UkRubFBlX0ZCY0ptQklwMWVUX3ZiNHZaZzZXUUx3ZTFfcDdCUExLSEZsTXRjQ0R3UQ?oc=5",
-     "zaman": "2026-12-24T08:46+00:00"
-    },
     {
      "kaynak": "Reuters",
      "baslik": "Jasch Industries Ltd (JASC.BO) | Stock Price & Latest News",
@@ -5355,36 +5648,30 @@
    "kaynaklar": [
     "Reuters"
    ],
-   "ilk": "2026-12-24T02:31+00:00",
+   "ilk": "2026-12-24T06:46+00:00",
    "son": "2026-12-24T09:01+00:00",
    "hikaye": [
-    "yz-ekonomisi"
+    "rusya-ukrayna"
    ],
    "puan": 4.5,
    "linkler": [
     {
      "kaynak": "Reuters",
-     "baslik": "Direxion Daily AI and Big Data Bull 2X ETF (AIBU.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MQUVneFpyeGl3SnBKcVUzc0cyMkpxZHlfTzhJclM5VEVSNzZ2cEtjZGNOOVFTbzdmems1dzdMRjlwNENxdHRGLVdyX3FiNW5YUEdYUHZBLVk?oc=5",
-     "zaman": "2026-12-24T02:31+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Corgi Agix 2X Daily ETF (XAGI.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZMl9Bd0dKY0dsTDh2VXZsR1pMbW1GWHpwNHdQX0t6VVJQZ1RpMFNiTEo3TjlpX2ItbmE0NmtLWVRibjlHVExHNjBabVFVUnAyNjVxaUJ5Rko5MjdlM3g5dUtqRlF1V19XbnBaaQ?oc=5",
-     "zaman": "2026-12-24T03:31+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "DIREXION DAILY ANTHROPIC BULL 2X ETF (ANTO.OQ) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQeWk1bHA2NG0zbkgyT0RxN3Jjczd4Tlh5bktIZVVRQkxJa1hOYkljSjhUYnQ1bUZSb0cxcWxYcjRZNFBvZjcyZ21iaHZSdmJidXdvSHRaWjdkd20wdUhxaWJDWVk?oc=5",
-     "zaman": "2026-12-24T05:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Corgi SMR 2x Daily ETF (SMRX.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzd2hVcnRmTm1rM20yYTNHS0NFcjhzWG1fcGhaVVhJRnFxMl8zangtRXVFU21nQy1rRmhybmlQektSc2JYT3dINEppeHhOV3ZzOF9Ma3pEUS0?oc=5",
+     "baslik": "Roundhill Quantum Computing ETF (QC.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZeTJtVkN4TUMzTFA0NXhWNlMxUUtXX1RXNzhhQWt0dFRaRzFpNWVnLUYyVUROZmFzQnVJb0RPOEpCa3ZKZHdkMjNSYXpvY1JqZ1Vpa1hJZUNaOTVEWWxISUdMT0JqaWRYQlE?oc=5",
      "zaman": "2026-12-24T06:46+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Corgi NOW 2x Daily ETF (NOWX.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiMlhEVmNxWWdIN1pDb0VWamJvQ0xrTHltNy1CbVZKVXBORnNCUlhMX3RSZXg1Zk9jTnktd3Nyd2hQX05nREFDdHo5TU9YVVJXYTdGc0d6Y0Q?oc=5",
+     "zaman": "2026-12-24T07:16+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Corgi KEYS 2x Daily ETF (KEYX.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5POUVlOWxfSDJEVTI5cmtFNWZfU3k2R0dyam9jdXlocDJiY0p4V29JSVZYbk9WOTFYM3R4SDl3OWszbVNLZzdOTC1QaXNaSkZmQXBwakFMZGs?oc=5",
+     "zaman": "2026-12-24T08:46+00:00"
     },
     {
      "kaynak": "Reuters",
@@ -5776,319 +6063,6 @@
      "baslik": "Gazze, İran, Türkiye, Suriye... Trump-Eisenkot görüşmesinde öne çıkan başlıklar",
      "link": "https://www.bbc.com/turkce/articles/c91448ngz354o?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-24T08:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "What is happening in Zaporizhzhia, the southern Ukrainian city Russia wants to cut in two?",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Euronews"
-   ],
-   "ilk": "2026-12-24T08:31+00:00",
-   "son": "2026-12-24T08:31+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "What is happening in Zaporizhzhia, the southern Ukrainian city Russia wants to cut in two?",
-     "link": "https://www.euronews.com/2026/12/23/what-is-happening-in-zaporizhzhia-the-southern-ukrainian-city-russia-wants-to-cut-in-two",
-     "zaman": "2026-12-24T08:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "The art of protesting: How placards became the symbol of France's student movement",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Euronews"
-   ],
-   "ilk": "2026-12-24T08:31+00:00",
-   "son": "2026-12-24T08:31+00:00",
-   "hikaye": [
-    "fransa-siyaset"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "The art of protesting: How placards became the symbol of France's student movement",
-     "link": "https://www.euronews.com/2026/12/23/the-art-of-protesting-how-placards-became-the-symbol-of-frances-student-movement",
-     "zaman": "2026-12-24T08:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Leverage Shares 2X Long ECHO Daily ETF (ECHX.OQ) | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-23T15:16+00:00",
-   "son": "2026-12-24T08:16+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "MTZ.F - | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYlZHeTFadDVUUGtUVU5IbW1WOUVCamR2RWYxVTFXcm1lUWMyRlhBRUJrMkdRMmNKMVFmWWlJUWdnM1lEMDVXZHgwcHJuOHBYX3B4d3FtMlllQlI0QmRuYzNLN1hRR1YxNmtoTWNiOEVydTYwRVMyVldXWThoYXpBRm42QTNmUQ?oc=5",
-     "zaman": "2026-12-23T15:16+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Thornburg Short Municipal Income ETF (TMSD.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GR0hJXzRpNXU4UFZ5QlBvZnZGVjZYcUZIdDFzYkEtWUZEbnF5RDlMSFAzN3FhWVVFT0hQcDFtLTA1NUVnNUJLQU1jWmJEajNGMG1aNGM3ZF9QdmVnOVdaaGdxWQ?oc=5",
-     "zaman": "2026-12-23T16:16+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Thornburg Municipal Income ETF (TMUN.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wUlY2YjlsV0ZlNmhjTXFJSDFpWXp5el9GZzlVVlFRd3VFdmhNcDdnTmdCdlpSTmxPYWdpV25Eak5sa094eFV5NlkxOEk1TTBNQ2ljZFp2SHFEZ1ZlMHlSU2hzSQ?oc=5",
-     "zaman": "2026-12-23T18:46+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Leverage Shares 2X Short SK Hynix Daily ETF (SKHQ.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yQnU1RWxuUFNncEVlWFEwRGV4b0dPSGVxSVRxeXJQc2tBaWlDU3JKOEtKc0dZY1JUWFh2eVM4YnlIMktpSjkyZEpyZkR4MHBHOTh5R0JvbDRWbDA1NnEyLUhlVQ?oc=5",
-     "zaman": "2026-12-23T23:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Leverage Shares 2X Long Anthropic Daily ETF (ANUU.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wQVVDX2U3c2pydS1SOVk4SnRmRmN1c2xGUWlKN0hUZG1XNWJIMjVjTDBJcUctdFpGMVJvdlAtSDlGMW54NmdOLXlIYmpMYmxOdXlTNEZQTVBLMUw2ZnFSc2NyMEVqa0d5N3laWg?oc=5",
-     "zaman": "2026-12-24T02:46+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Leverage Shares 2X Long GEV Daily ETF (GEVG.OQ) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMdURETEVBSDVVdnB3bjhRekp0ZGdvc0lpMG9DQTBIempZdFJnVGJ3Rl9nUExobmJ0ampsdjRNTjZrZ05JUFBTOWYzNGZZOThQUTZHVXd0QXI4Zw?oc=5",
-     "zaman": "2026-12-24T04:46+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Leverage Shares 2X Long ECHO Daily ETF (ECHX.OQ) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lUXRaSVZhd3g2ejI1MF9EU19nbFNfWHE1M3NMWGZZOWNzeVdoUDNhMGNuZXFqb25kejRaWlBPRV9fa0VTUHJ0STRpSVhodjdvWlRTRFdobUd1VFNDUGVEMnNNMm16al9xY2pWQUdn?oc=5",
-     "zaman": "2026-12-24T08:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Stock Market News, Dec. 23, 2026: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "WSJ"
-   ],
-   "ilk": "2026-12-23T17:01+00:00",
-   "son": "2026-12-24T08:16+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "abd-ekonomi-fed"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "WSJ",
-     "baslik": "Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSENkZ3J2TXNkSndMbWg0UmdoZVJ6Ym14WlBOOUdaOGxrNXZUckNSMXJjVUt1WmEzbnhNVlFpOUZuQXl4SS1TbTdLNllRemszWnZVVTY2V2M5SlA2azJ3RktGb1JXQ3V4R3czUHRqMXNPVnBHazE3Y3R3MDF1OGcyZ3YyRTFLMkE?oc=5",
-     "zaman": "2026-12-23T17:01+00:00"
-    },
-    {
-     "kaynak": "WSJ",
-     "baslik": "Stock Market News, Dec. 23, 2026: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSENkZ3J2TXNkSndMbWg0UmdoZVJ6Ym14WlBOOUdaOGxrNXZUckNSMXJjVUt1WmEzbnhNVlFpOUZuQXl4SS1TbTdLNllRemszWnZVVTY2V2M5SlA2azJ3RktGb1JXQ3V4R3czUHRqMXNPVnBHazE3Y3R3MDF1OGcyZ3YyRTFLMkE?oc=5",
-     "zaman": "2026-12-24T08:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "BBC Business"
-   ],
-   "ilk": "2026-12-24T08:01+00:00",
-   "son": "2026-12-24T08:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "BBC Business",
-     "baslik": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-     "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-24T08:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Thai court sentences 3 activists to 2 years each for defaming the monarchy",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "AP News"
-   ],
-   "ilk": "2026-12-24T08:01+00:00",
-   "son": "2026-12-24T08:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Thai court sentences 3 activists to 2 years each for defaming the monarchy",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS0JqOFVFTDZROUR1OHVyM1FxOGtnODdESUJZcm9Cc3B5dVViM1RWRFZsdEx0SVJOb1R4UWd6VElYaU9aU2k2QVEwV3dtLVVNTzJZNGltLVdOOXdSTk9GX18xRU1PMllqSXlHRGpsQUIzaEk3aHd3NjhoMGlsb0p3bEJvVkNyS0paNWd5YVBadklwR0hPR0FPNGZ1UXBYUVdHckxnV2tQQjg1MkE?oc=5",
-     "zaman": "2026-12-24T08:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Stock Movers: TSMC, Nissan, Agility Robotics",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-24T08:01+00:00",
-   "son": "2026-12-24T08:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Stock Movers: TSMC, Nissan, Agility Robotics",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVGowUE1sekJkTHYtSENsMVJ2dHBDWWM3UmtTbWNXQWcwVGw0dHFpY0ZKeG9tV0J2RmpsZFZabjZmM0dILVIzUzhRcmRhWmZESFFMQVBiejJyRkFhUW5Md2xlNDBGZGdSYm9yR1dhVEVYd3V4YmhQSlBHdDExUGtCYUp2eHFibXJpYzltUEx2MmJIdHBPZEhydElZUDlLQQ?oc=5",
-     "zaman": "2026-12-24T08:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Putin’s War Could Expand NATO Again—This Time Without A New Member",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Forbes"
-   ],
-   "ilk": "2026-12-24T08:01+00:00",
-   "son": "2026-12-24T08:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Forbes",
-     "baslik": "Putin’s War Could Expand NATO Again—This Time Without A New Member",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd1d6MV9zcFhXSlVjZUpydjdhbHJJRWd5LU44R3BCMFV0elNuUGlWNFY2QmJGM1lGZmZvMWp1M2Jid2tzQmg0N0dsVThCTlJGQUswU0ZvREU5M3gwWWg5SkRUbGdwdFYyTXJSeG9UYW0yTVdjQXZOZ0JDLTRlUFhBVFBad3ZEOFFyLWQzQTFUMWdLaC1KVmRqcFktMTJXQVFzVHBHakxRektkNjVoWlJsS2ZYM2cyQXZRWHc?oc=5",
-     "zaman": "2026-12-24T08:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "How the ‘pink city’ of Toulouse became France’s third-largest",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "© Hans Lucas, AFP"
-   ],
-   "ilk": "2026-12-23T21:01+00:00",
-   "son": "2026-12-24T07:46+00:00",
-   "hikaye": [
-    "fransa-siyaset"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "© Hans Lucas, AFP",
-     "baslik": "How the ‘pink city’ of Toulouse became France’s third largest",
-     "link": "https://www.france24.com/en/france/20261223-you-have-heard-of-paris-but-what-about-france-new-third-most-popular-city-toulouse",
-     "zaman": "2026-12-23T21:01+00:00"
-    },
-    {
-     "kaynak": "© Hans Lucas, AFP",
-     "baslik": "How the ‘pink city’ of Toulouse became France’s third-largest",
-     "link": "https://www.france24.com/en/france/20261223-you-have-heard-of-paris-but-what-about-france-new-third-most-popular-city-toulouse",
-     "zaman": "2026-12-24T07:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Iran war live: Saudi-led coalition says it downed Houthi missile, drones",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Al Jazeera"
-   ],
-   "ilk": "2026-12-24T06:01+00:00",
-   "son": "2026-12-24T07:46+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Iran war live: Saudi Arabia downs Houthi missile, drones as fighting rages",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-     "zaman": "2026-12-24T06:01+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Iran war live: Saudi-led coalition says it downed Houthi missile, drones",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-     "zaman": "2026-12-24T07:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Seoul court orders 28 months' jail for Unification Church leader, Yonhap says",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-24T07:16+00:00",
-   "son": "2026-12-24T07:46+00:00",
-   "hikaye": [
-    "kore-yarimadasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Seoul appeals court gives 2 years 4 months jail term to Unification Church leader, Yonhap says",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOanRuTG1oU3VmX3kyNDVScy1Jd0tKS3R2dTRxc2FvNUZsbFFhWXNHcEpvSExMLWltOXJla2MwNTRfYUNmREVTR3pnSVNlcG5nbTJ0QWpPeUVFZFB5Ylc2UTdUUWZUZllZMTFTZWJqSEFNdXBPbUtkX1gzYmkxRTNENHJmSm1pRzNvZG51WUE0SWZJN0NTaVE3SFZ0c1RydFplVzloUXFxaHFVRXdhQnZuQm91Z3NNV3cxZ3lhcU95emczVFNpcV8wcTVzTDVQUQ?oc=5",
-     "zaman": "2026-12-24T07:16+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Seoul court orders 28 months' jail for Unification Church leader, Yonhap says",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOanRuTG1oU3VmX3kyNDVScy1Jd0tKS3R2dTRxc2FvNUZsbFFhWXNHcEpvSExMLWltOXJla2MwNTRfYUNmREVTR3pnSVNlcG5nbTJ0QWpPeUVFZFB5Ylc2UTdUUWZUZllZMTFTZWJqSEFNdXBPbUtkX1gzYmkxRTNENHJmSm1pRzNvZG51WUE0SWZJN0NTaVE3SFZ0c1RydFplVzloUXFxaHFVRXdhQnZuQm91Z3NNV3cxZ3lhcU95emczVFNpcV8wcTVzTDVQUQ?oc=5",
-     "zaman": "2026-12-24T07:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "BBC World"
-   ],
-   "ilk": "2026-12-24T07:46+00:00",
-   "son": "2026-12-24T07:46+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-     "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-24T07:46+00:00"
     }
    ]
   }
