@@ -1,15 +1,15 @@
 {
- "guncelleme": "2026-12-24T07:01+00:00",
+ "guncelleme": "2026-12-24T07:16+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2282,
+ "kume_sayisi": 2285,
  "hatali_akislar": {
-  "Times of Israel": "HTTP Error 429: Too Many Requests",
-  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "France 24": "HTTP Error 403: Forbidden",
   "Google News TR": "HTTP Error 429: Too Many Requests",
   "Google News World": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 203,
+ "iki_kaynakli": 195,
  "kumeler": [
   {
    "baslik": "US, China Extend Trade Truce as Chip Tensions Persist",
@@ -222,6 +222,57 @@
    ]
   },
   {
+   "baslik": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "Axios",
+    "CNBC",
+    "CNBC World",
+    "batonrougepost.com",
+    "iraqsun.com"
+   ],
+   "ilk": "2026-12-23T11:31+00:00",
+   "son": "2026-12-24T07:16+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi",
+    "abd-tarifeler"
+   ],
+   "puan": 12.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC",
+     "baslik": "Trump reportedly warns AI chip export curbs risk ‘large scale trade war’",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZUVZsZld6QkNHdDdsdHdncnd3NTdsdnlpRXNkdWJlZUV2djhyX0N3NHBqWFJ0cWxQb1BrRWh2dWJmcm9vUnZPZHQ4LTgweTRIU0J4R0h2Q2FKYmhFN2FqZW45aWFxRkhsbjJHenBnRlBRY2ZEa0tPWFB5Y2huU3PSAYQBQVVfeXFMT0VWeGZ4ZFgtZ01qTUlpUkNPbEdYM1ppVGNaNEhLMnl6RlM1d0NNWmlGRzJWM09EbkdoSVcwaUotU0puWXQ2X1RDY2RQUHpKQ3VMSVEzMlJWRUFkNDVSSmFCbVA0N3U5cFdrYUU3X1QzU2dXNGNncHVTY1Npb3dhTk83Rlhu?oc=5",
+     "zaman": "2026-12-23T11:31+00:00"
+    },
+    {
+     "kaynak": "Axios",
+     "baslik": "Trump warns China chip curbs could force trade war, hinting at veto",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSVJuV29fdDBmRUNuZ2syU2xYb1c5ODV3ZS1wT1JfOTdhYVh6dHpQV3RuZXM0ZWNhUGxTX0dtMEUzZTU4akRoYlpTbkM2NTRLM2laN09sY0ZvT2pub1Ayc204cm5LZw?oc=5",
+     "zaman": "2026-12-23T14:16+00:00"
+    },
+    {
+     "kaynak": "batonrougepost.com",
+     "baslik": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
+     "link": "http://www.batonrougepost.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
+     "zaman": "2026-12-23T21:15+00:00"
+    },
+    {
+     "kaynak": "iraqsun.com",
+     "baslik": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
+     "link": "http://www.iraqsun.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
+     "zaman": "2026-12-23T21:15+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+     "link": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+     "zaman": "2026-12-24T07:16+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
    "kaynak_sayisi": 5,
    "kaynaklar": [
@@ -305,7 +356,7 @@
     "abd-cin-teknoloji",
     "abd-tarifeler"
    ],
-   "puan": 12.5,
+   "puan": 11.5,
    "linkler": [
     {
      "kaynak": "Anadolu (EN)",
@@ -585,50 +636,6 @@
      "baslik": "Russia unleashed strikes on Ukraine ahead of a Christmas ceasefire",
      "link": "https://www.npr.org/2026/12/23/nx-s1-6089957/russia-unleashed-strikes-on-ukraine-ahead-of-a-christmas-ceasefire",
      "zaman": "2026-12-23T22:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Axios",
-    "CNBC",
-    "batonrougepost.com",
-    "iraqsun.com"
-   ],
-   "ilk": "2026-12-23T11:31+00:00",
-   "son": "2026-12-23T21:15+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi",
-    "abd-tarifeler"
-   ],
-   "puan": 9.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC",
-     "baslik": "Trump reportedly warns AI chip export curbs risk ‘large scale trade war’",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZUVZsZld6QkNHdDdsdHdncnd3NTdsdnlpRXNkdWJlZUV2djhyX0N3NHBqWFJ0cWxQb1BrRWh2dWJmcm9vUnZPZHQ4LTgweTRIU0J4R0h2Q2FKYmhFN2FqZW45aWFxRkhsbjJHenBnRlBRY2ZEa0tPWFB5Y2huU3PSAYQBQVVfeXFMT0VWeGZ4ZFgtZ01qTUlpUkNPbEdYM1ppVGNaNEhLMnl6RlM1d0NNWmlGRzJWM09EbkdoSVcwaUotU0puWXQ2X1RDY2RQUHpKQ3VMSVEzMlJWRUFkNDVSSmFCbVA0N3U5cFdrYUU3X1QzU2dXNGNncHVTY1Npb3dhTk83Rlhu?oc=5",
-     "zaman": "2026-12-23T11:31+00:00"
-    },
-    {
-     "kaynak": "Axios",
-     "baslik": "Trump warns China chip curbs could force trade war, hinting at veto",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSVJuV29fdDBmRUNuZ2syU2xYb1c5ODV3ZS1wT1JfOTdhYVh6dHpQV3RuZXM0ZWNhUGxTX0dtMEUzZTU4akRoYlpTbkM2NTRLM2laN09sY0ZvT2pub1Ayc204cm5LZw?oc=5",
-     "zaman": "2026-12-23T14:16+00:00"
-    },
-    {
-     "kaynak": "batonrougepost.com",
-     "baslik": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
-     "link": "http://www.batonrougepost.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
-     "zaman": "2026-12-23T21:15+00:00"
-    },
-    {
-     "kaynak": "iraqsun.com",
-     "baslik": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
-     "link": "http://www.iraqsun.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
-     "zaman": "2026-12-23T21:15+00:00"
     }
    ]
   },
@@ -1565,6 +1572,39 @@
      "baslik": "US Fed’s preferred inflation gauge holds at 3.8% in November, above expectations",
      "link": "https://www.aa.com.tr/en/economy/us-fed-s-preferred-inflation-gauge-holds-at-38-in-november-above-expectations/4168817",
      "zaman": "2026-12-23T14:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Myanmar announces 36-hour unilateral Christmas ceasefire",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "AP News",
+    "Anadolu (EN)",
+    "DW"
+   ],
+   "ilk": "2026-12-23T15:46+00:00",
+   "son": "2026-12-24T07:16+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "DW",
+     "baslik": "Myanmar military announces Christmas ceasefire",
+     "link": "https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-23T15:46+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Myanmar’s military-backed leader announces 36-hour unilateral ceasefire for Christmas",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbV95S2ZZWlZwVmxQSEIwT2J2Q0JkTnJJTWxSa2NHRlQ4UnRsU2hJSDhxdnZPUzRsTnRxZnZOdHVZdGc2SnNmeVl0bnZ5YWNxSklBbjM2N29uR1U4bXVZYU5YRzBsTnZ0MjEyb2ctNFNqazc5SWNtWTdVTF9iWGlwVDkwYkpGQ1FIbVFBclJyZFlyMDk3cFl1WlJJSDhWZw?oc=5",
+     "zaman": "2026-12-23T16:31+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Myanmar announces 36-hour unilateral Christmas ceasefire",
+     "link": "https://www.aa.com.tr/en/asia-pacific/myanmar-announces-36-hour-unilateral-christmas-ceasefire/4169374",
+     "zaman": "2026-12-24T07:16+00:00"
     }
    ]
   },
@@ -3973,118 +4013,6 @@
    ]
   },
   {
-   "baslik": "An Inflationary Shift in Corporate Psychology",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-23T11:01+00:00",
-   "son": "2026-12-23T12:31+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "An Inflationary Shift in Corporate Psychology",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcnBTRWtQdkdIdnhMY0pUbHJfSlBUQ0l3WF9CcE9GSklQNnAxZnRFZzdiZkZVMVIxYmFoa0hRbEJOYkFvcmQ3V1I0TUxMWlpTbWp5Zzh4WEh1ZVlHUmlweWsyakRVQ3FUMFV2cmJJYm5qTUNyTUNYUWZMVEM0MUk0d3U5Z2VGaVNESXFhNG01TGt0ak4wbzFnRGZDT29UMzdN?oc=5",
-     "zaman": "2026-12-23T11:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "An Inflationary Shift in Corporate Psychology",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcnBTRWtQdkdIdnhMY0pUbHJfSlBUQ0l3WF9CcE9GSklQNnAxZnRFZzdiZkZVMVIxYmFoa0hRbEJOYkFvcmQ3V1I0TUxMWlpTbWp5Zzh4WEh1ZVlHUmlweWsyakRVQ3FUMFV2cmJJYm5qTUNyTUNYUWZMVEM0MUk0d3U5Z2VGaVNESXFhNG01TGt0ak4wbzFnRGZDT29UMzdN?oc=5",
-     "zaman": "2026-12-23T12:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Russia Mounts Massive Attack on Kyiv a Day Before Truce",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-23T11:01+00:00",
-   "son": "2026-12-23T12:16+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Russia Mounts Massive Attack on Kyiv a Day Before Truce",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWXlhaE1iSUZUODIwaXJfa2RkRDRSOFpVZWF2SXg1UU5raGxuQVIzc3FUaGZ5clMtSnVWUkVVTDdjOE9rbEh2YkRsbnBlWTF2QWdWTUNUdUlBeXZ6WHRIVUYtalhsUTE2bFRuWldNaDJ5UmJUWVJaWUJQNldCVE03eGtGNjBmRzJDQzVuOFA2Smp5RXd1M0h0TDJ2b25WZXRsRnhKSmVsSTVESElpbE9PSDdTM3k?oc=5",
-     "zaman": "2026-12-23T11:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Russia Mounts Massive Attack on Kyiv a Day Before Truce",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWUJ1WXZjY1NVRVdhVDJlMGJCQUZSNnY3R2hJdlpSTk9FRW9BV3RBX3o0aWh0TVJ0Q19WSzBxR2MyVVE4Nmw5dVRaMUl3Wm5sYnpsY29QY1kwS2ZLVVNQbHg5cGdNVUFDZDhlc01zVndyZURCNVptNkEzeFZ3c1ZoM093RVl3VTJwdnM2ZUQxRW5BajNyZE5KT2hWbDQzNzcxVzV3X1dWanZ3SmNNalE?oc=5",
-     "zaman": "2026-12-23T12:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Bloomberg Daybreak: Trump Says No Iran Strike Planned",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-23T11:01+00:00",
-   "son": "2026-12-23T12:01+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Bloomberg Daybreak: Trump Says No Iran Strike Planned",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaHMzZTh1dTBNamhTemtOeDhWMXRkUGJzRTM3dVVyQUlwSEtqaDFDMnZMNHBWUF9QYnpRVHBnV0J0ejZUU1FiejFQRzFPcGJkOXVyWTNGSEozeHFOVms0Y2VVN1NiYk1GMTdYdTNuRXNmbEY2NnV0UmdCZlNUbEN4a1BWX1U1Z2xzRFBsX0ZaVkVKZGpwZWduYTVIQnZsRzhWUkt4Y0RtVjVFRnc1?oc=5",
-     "zaman": "2026-12-23T11:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Bloomberg Daybreak: Trump Says No Iran Strike Planned",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaHMzZTh1dTBNamhTemtOeDhWMXRkUGJzRTM3dVVyQUlwSEtqaDFDMnZMNHBWUF9QYnpRVHBnV0J0ejZUU1FiejFQRzFPcGJkOXVyWTNGSEozeHFOVms0Y2VVN1NiYk1GMTdYdTNuRXNmbEY2NnV0UmdCZlNUbEN4a1BWX1U1Z2xzRFBsX0ZaVkVKZGpwZWduYTVIQnZsRzhWUkt4Y0RtVjVFRnc1?oc=5",
-     "zaman": "2026-12-23T12:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Putin’s War in Ukraine Shows No Sign of Ending Despite Holiday Halts",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-23T11:01+00:00",
-   "son": "2026-12-23T12:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Putin’s War in Ukraine Shows No Sign of Ending Despite Holiday Halts",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbDFPeU1sZzY4RkR4ak5zbThQWk5KMXpaYzAtNG9ieWZMWDdmNjM4cEVuNGFWTXI1V3g0VXVveVZkQkxRVEhKWTVRNFNpMGtEQ2FQaElubnlBVW9kQmx1TVloWVRjVTB5QUlmSWs3R3RqbFZ0X3R3Z1ZUWW50RDBxaU1YVlg0cGFwakh3U2xZS0laV2lTdENQNUtOVE1TNDl2SzE0RkEzdUgzcnFwd2JpdjlfX2E5d1N6N0t0a0UzZkVjRFBwMHc?oc=5",
-     "zaman": "2026-12-23T11:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Putin’s War in Ukraine Shows No Sign of Ending Despite Holiday Halts",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbDFPeU1sZzY4RkR4ak5zbThQWk5KMXpaYzAtNG9ieWZMWDdmNjM4cEVuNGFWTXI1V3g0VXVveVZkQkxRVEhKWTVRNFNpMGtEQ2FQaElubnlBVW9kQmx1TVloWVRjVTB5QUlmSWs3R3RqbFZ0X3R3Z1ZUWW50RDBxaU1YVlg0cGFwakh3U2xZS0laV2lTdENQNUtOVE1TNDl2SzE0RkEzdUgzcnFwd2JpdjlfX2E5d1N6N0t0a0UzZkVjRFBwMHc?oc=5",
-     "zaman": "2026-12-23T12:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Affirm Founder Max Levchin Says ‘Buy Now, Pay Later’ Can Survive Inflation",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4171,6 +4099,38 @@
    ]
   },
   {
+   "baslik": "US plans $45 billion in LNG sales to Europe over next 13 years, FT says",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg.com",
+    "Reuters"
+   ],
+   "ilk": "2026-12-24T05:31+00:00",
+   "son": "2026-12-24T07:16+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "US plans $45 billion in LNG sales to Europe over next 13 years, FT reports",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZDFObHpGTUt3ZmhNQ0RILUlfNWhnQ1duSzBWekNYVnBmVVZkajdUbHl6c29IS1gyeUFOZE92b1J4TlhKclBlZ0x6a3l4bWJKVHpESVB3N2lCT3lueS1pMG5mWXdSMkRQcUR0OGVWdS1nYTVVQXpFTUVDUXZHakdSZS1MRTVneTEyeThuMF9kR2h4c212TnViTzBTWENnS2lDcHBNOWE3b0dzSGtfU2NYWlhIQVoxeUNOdEE?oc=5",
+     "zaman": "2026-12-24T05:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVXo3bE1RUk9TMUhrZkdhTEZPalRtTFA5SzI0UlNJc0RlUEpWdjYyNmxkQUNkckhFaXYzS2lZazdNT3l5TEF2SUg0VFhlSGlkV1J2R0QwTXQtX2xzd1JOOEh3MVRqRlVxanB6ZURhS1BGQzdGWEt6dE90TWhiTl9Calg3Q3BZQ3hDZFpPUkdJRmMxbWVjWkE1RXJSd3JSSmY1NTRUM25XWHA1Vm5iNUdmVS1R?oc=5",
+     "zaman": "2026-12-24T07:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "US plans $45 billion in LNG sales to Europe over next 13 years, FT says",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZDFObHpGTUt3ZmhNQ0RILUlfNWhnQ1duSzBWekNYVnBmVVZkajdUbHl6c29IS1gyeUFOZE92b1J4TlhKclBlZ0x6a3l4bWJKVHpESVB3N2lCT3lueS1pMG5mWXdSMkRQcUR0OGVWdS1nYTVVQXpFTUVDUXZHakdSZS1MRTVneTEyeThuMF9kR2h4c212TnViTzBTWENnS2lDcHBNOWE3b0dzSGtfU2NYWlhIQVoxeUNOdEE?oc=5",
+     "zaman": "2026-12-24T07:16+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Adalet Bakanı Gürlek, Tayfun Kahraman'ın hukuki durumunu nasıl değerlendirdi?",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4192,32 +4152,6 @@
      "kaynak": "BBC Türkçe",
      "baslik": "Adalet Bakanı Gürlek, Tayfun Kahraman'ın hukuki durumunu nasıl değerlendirdi?",
      "link": "https://www.bbc.com/turkce/articles/crlyy5j4lj86o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-24T07:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "Reuters"
-   ],
-   "ilk": "2026-12-24T05:31+00:00",
-   "son": "2026-12-24T07:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "US plans $45 billion in LNG sales to Europe over next 13 years, FT reports",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZDFObHpGTUt3ZmhNQ0RILUlfNWhnQ1duSzBWekNYVnBmVVZkajdUbHl6c29IS1gyeUFOZE92b1J4TlhKclBlZ0x6a3l4bWJKVHpESVB3N2lCT3lueS1pMG5mWXdSMkRQcUR0OGVWdS1nYTVVQXpFTUVDUXZHakdSZS1MRTVneTEyeThuMF9kR2h4c212TnViTzBTWENnS2lDcHBNOWE3b0dzSGtfU2NYWlhIQVoxeUNOdEE?oc=5",
-     "zaman": "2026-12-24T05:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVXo3bE1RUk9TMUhrZkdhTEZPalRtTFA5SzI0UlNJc0RlUEpWdjYyNmxkQUNkckhFaXYzS2lZazdNT3l5TEF2SUg0VFhlSGlkV1J2R0QwTXQtX2xzd1JOOEh3MVRqRlVxanB6ZURhS1BGQzdGWEt6dE90TWhiTl9Calg3Q3BZQ3hDZFpPUkdJRmMxbWVjWkE1RXJSd3JSSmY1NTRUM25XWHA1Vm5iNUdmVS1R?oc=5",
      "zaman": "2026-12-24T07:01+00:00"
     }
    ]
@@ -4585,6 +4519,38 @@
    ]
   },
   {
+   "baslik": "Adalet Bakanı Akın Gürlek Tayfun Kahraman için ne dedi?",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC",
+    "Habertürk"
+   ],
+   "ilk": "2026-12-23T14:31+00:00",
+   "son": "2026-12-24T04:16+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Habertürk",
+     "baslik": "Adalet Bakanı Akın Gürlek'ten Tayfun Kahraman kararı açıklaması",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONUxSVEJZZkNGaHRvVDFzWi1vUHhKWi1uYXRpdWcxQlNxMk1UcTlRclV2VVNHdEs1eEpLQUx5RUtKQlF3QWJRUE9NeE1SYkgxSFh3YUFxN1lJOU5hSGIxWkd0dk0ydF9XX0FYcDItQ3pHMjRJRER6SHJlRXF1VlhCcDY0WVE3Qm5UcjhCd1dYUFh2cUx6RkJmMjVSVU5zVmdDOV9pdklMOA?oc=5",
+     "zaman": "2026-12-23T14:31+00:00"
+    },
+    {
+     "kaynak": "Habertürk",
+     "baslik": "Adalet Bakanı Akın Gürlek'ten Tayfun Kahraman kararı açıklaması | Son dakika haberleri",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONUxSVEJZZkNGaHRvVDFzWi1vUHhKWi1uYXRpdWcxQlNxMk1UcTlRclV2VVNHdEs1eEpLQUx5RUtKQlF3QWJRUE9NeE1SYkgxSFh3YUFxN1lJOU5hSGIxWkd0dk0ydF9XX0FYcDItQ3pHMjRJRER6SHJlRXF1VlhCcDY0WVE3Qm5UcjhCd1dYUFh2cUx6RkJmMjVSVU5zVmdDOV9pdklMOA?oc=5",
+     "zaman": "2026-12-23T15:16+00:00"
+    },
+    {
+     "kaynak": "BBC",
+     "baslik": "Adalet Bakanı Akın Gürlek Tayfun Kahraman için ne dedi?",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yeWZjQ1dUUENXZEVNZDRqX0xFcXNtdndJWm9IZFozbUpwX0tIcDVyMG1kTUt5VmFZaDRGMG1FVG5qU1BhaGpRcE5STnU0TW1haUhMaFlPM1h3emNTbHfSAWNBVV95cUxNUWVNdnBFSXlsLXhydWhZZGZ3ZVlBWFpqQ3I3MHRhcC1fQUpaSy1KamwyUHMzLTZqdklOemIzR3hxUHdvRW9DN2F4UEFsWG5zbDQzZ1BXNXZ4OGF2d25qanFvSkU?oc=5",
+     "zaman": "2026-12-24T04:16+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4695,6 +4661,117 @@
    ]
   },
   {
+   "baslik": "Corgi NOW 2x Daily ETF (NOWX.N) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-24T06:46+00:00",
+   "son": "2026-12-24T07:16+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Roundhill Quantum Computing ETF (QC.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZeTJtVkN4TUMzTFA0NXhWNlMxUUtXX1RXNzhhQWt0dFRaRzFpNWVnLUYyVUROZmFzQnVJb0RPOEpCa3ZKZHdkMjNSYXpvY1JqZ1Vpa1hJZUNaOTVEWWxISUdMT0JqaWRYQlE?oc=5",
+     "zaman": "2026-12-24T06:46+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Corgi NOW 2x Daily ETF (NOWX.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiMlhEVmNxWWdIN1pDb0VWamJvQ0xrTHltNy1CbVZKVXBORnNCUlhMX3RSZXg1Zk9jTnktd3Nyd2hQX05nREFDdHo5TU9YVVJXYTdGc0d6Y0Q?oc=5",
+     "zaman": "2026-12-24T07:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russia says Ukrainian drone strikes kill 2 as Christmas ceasefire takes effect",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-24T07:16+00:00",
+   "son": "2026-12-24T07:16+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Russia says Ukrainian drone strikes kill 2 as Christmas ceasefire takes effect",
+     "link": "https://www.aa.com.tr/en/russia-ukraine-war/russia-says-ukrainian-drone-strikes-kill-2-as-christmas-ceasefire-takes-effect/4169378",
+     "zaman": "2026-12-24T07:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "General Staff: Russia has lost 1,703,459 troops in Ukraine since Feb. 24, 2022",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Kyiv Independent"
+   ],
+   "ilk": "2026-12-24T07:16+00:00",
+   "son": "2026-12-24T07:16+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "General Staff: Russia has lost 1,703,459 troops in Ukraine since Feb. 24, 2022",
+     "link": "https://kyivindependent.com/general-staff-russia-has-lost-1-703-459-troops-in-ukraine-since-feb-24-2022/",
+     "zaman": "2026-12-24T07:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Seoul appeals court gives 2 years 4 months jail term to Unification Church leader, Yonhap says",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-24T07:16+00:00",
+   "son": "2026-12-24T07:16+00:00",
+   "hikaye": [
+    "kore-yarimadasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Seoul appeals court gives 2 years 4 months jail term to Unification Church leader, Yonhap says",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOanRuTG1oU3VmX3kyNDVScy1Jd0tKS3R2dTRxc2FvNUZsbFFhWXNHcEpvSExMLWltOXJla2MwNTRfYUNmREVTR3pnSVNlcG5nbTJ0QWpPeUVFZFB5Ylc2UTdUUWZUZllZMTFTZWJqSEFNdXBPbUtkX1gzYmkxRTNENHJmSm1pRzNvZG51WUE0SWZJN0NTaVE3SFZ0c1RydFplVzloUXFxaHFVRXdhQnZuQm91Z3NNV3cxZ3lhcU95emczVFNpcV8wcTVzTDVQUQ?oc=5",
+     "zaman": "2026-12-24T07:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Watch The Impact of the Ukraine War on European Defense",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-24T07:16+00:00",
+   "son": "2026-12-24T07:16+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch The Impact of the Ukraine War on European Defense",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWk5iUk96WWJWTHAzV1dIQjUxcEZZX21LTERQaVVLRmNTODMyQnlHWUR5Rks4MGN5V2Y3Y0ZGR1dBT05UVHFOT21ZdGtIVENYdVl4Qk5lQjhkOHZSU3VtVEs1Z0tCeHZlbmdzQXZCdi01RU9sUjZrcWZOVDYydVVIUnhuYlFSY3FDRGx3dEhuUlVGQU1MZzNrRnJVa011VWFJaFdoZU1zMA?oc=5",
+     "zaman": "2026-12-24T07:16+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Why I find little comfort in the Christmas truce in Ukraine",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -4775,6 +4852,27 @@
      "baslik": "Brace yourself—2027 is likely to be 'weird' as AI capabilities continue to accelerate",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MZDE0UjBIbl8ya0hrM2NEWFVXb0gxX19FckxvUDB4bTZSZGhvWnlWM3lPV1B4QTRzZm5kanVOaEVPT2NjNGd5ZW16c1A5YWV6aHFBQmwwUTBFRk92VnBwZ3ZIM2xMNjR0UGwxTEdUR0tVR1JhWk5Lcll6ZW4?oc=5",
      "zaman": "2026-12-24T07:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Guardian World"
+   ],
+   "ilk": "2026-12-24T06:59+00:00",
+   "son": "2026-12-24T06:59+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
+     "link": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
+     "zaman": "2026-12-24T06:59+00:00"
     }
    ]
   },
@@ -4870,27 +4968,6 @@
      "kaynak": "Reuters",
      "baslik": "Two dead in Ukrainian drone strikes on Russia, governors say",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdnpVVWJ2ZFVMa1dLUDVPTnl0ZFItSDVJY3YxdnVfZTh3Vzk3ODBFQ0xEYTlQd2FGR2JQZjBTNTlWSzhPbzk3SXdXS056TlVVMENDS0hTVUktMThsNGgwblg5cGl3UDlReTFydVhNU0FZd1hRbVZQQ2lzNnVHZFdCZzRvaWttMVY0eVk4UHAxVmEyd1lIRHJKRGF3Y2F4QVE1YkFsNA?oc=5",
-     "zaman": "2026-12-24T06:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Roundhill Quantum Computing ETF (QC.N) | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-24T06:46+00:00",
-   "son": "2026-12-24T06:46+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Roundhill Quantum Computing ETF (QC.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZeTJtVkN4TUMzTFA0NXhWNlMxUUtXX1RXNzhhQWt0dFRaRzFpNWVnLUYyVUROZmFzQnVJb0RPOEpCa3ZKZHdkMjNSYXpvY1JqZ1Vpa1hJZUNaOTVEWWxISUdMT0JqaWRYQlE?oc=5",
      "zaman": "2026-12-24T06:46+00:00"
     }
    ]
@@ -5956,76 +6033,6 @@
      "baslik": "Snow dusts Australia’s alpine peaks the day before a ‘cold, wet and windy’ Christmas Day",
      "link": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
      "zaman": "2026-12-24T04:56+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "REX AI Chipmaking ETF (CHIP.OQ) | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-24T04:31+00:00",
-   "son": "2026-12-24T04:46+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "DEFIANCE 2X ANT SHORT DAILY ETF (ANTQ.OQ) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tN1hrYWQwV19DU284WTR1Q2l0QXZTWlNkaXZ2QWxnY2VhSVFfMTI3UjVMa2JkaHlBRzkwQnRrNzVsdUJZQllrLXl1ellnWkp2VGxOMUFOSE5VcVAxYUZVX05JenZtNUU1NnU4RFN3?oc=5",
-     "zaman": "2026-12-24T04:31+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "REX AI Chipmaking ETF (CHIP.OQ) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04cVd3RzJKQ0ZDT2ZQRFhhaXlmMTF4QlU2SFFtakJ4N1dXZlJRVVhtSmtfUjE1NWtkV1ZpS0lfczdya0xFREV2QkZsV1hkYi1JeFZwSGFVZks2MExsQ3g3Z0pPQXlQWDRrTUxYX253?oc=5",
-     "zaman": "2026-12-24T04:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Some Thais joined Russian army 'voluntarily', others were deceived, says foreign minister",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Euronews"
-   ],
-   "ilk": "2026-12-24T04:46+00:00",
-   "son": "2026-12-24T04:46+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Some Thais joined Russian army 'voluntarily', others were deceived, says foreign minister",
-     "link": "https://www.euronews.com/2026/12/23/some-thais-joined-russian-army-voluntarily-others-were-deceived-says-foreign-minister",
-     "zaman": "2026-12-24T04:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "The Guardian"
-   ],
-   "ilk": "2026-12-24T04:46+00:00",
-   "son": "2026-12-24T04:46+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "The Guardian",
-     "baslik": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdXA2cXJ0LUFHWWRaM2diRWJ6d0w5czNQVHpMaWd1NGFDc0ltNzNfSV9VMVN0d01zS3hIempyNjVNYkwyU1l6T1JFVi1xemM2U29mQTJ5T215cUdGZmVEU2szd0VpODZuQ0FZdmhVSnNMRTNFXzhyNFB4YWNKX1FNcjB3SXl4dEx5OVcyUER2QQ?oc=5",
-     "zaman": "2026-12-24T04:46+00:00"
     }
    ]
   }
