@@ -1,11 +1,16 @@
 {
- "guncelleme": "2026-12-24T17:16+00:00",
+ "guncelleme": "2026-12-24T17:31+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2123,
+ "kume_sayisi": 2120,
  "hatali_akislar": {
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Middle East Eye": "HTTP Error 429: Too Many Requests",
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News TR": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 138,
+ "iki_kaynakli": 139,
  "kumeler": [
   {
    "baslik": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -276,9 +281,9 @@
    "baslik": "Fragile Christmas truce begins after deadly Russian strikes on Ukraine",
    "kaynak_sayisi": 5,
    "kaynaklar": [
+    "CBS News",
     "Euronews",
     "Euronews.com",
-    "Financial Times",
     "France 24",
     "© Thomas Peter, Reuters"
    ],
@@ -294,6 +299,12 @@
      "baslik": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
      "link": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
      "zaman": "2026-12-23T23:45+00:00"
+    },
+    {
+     "kaynak": "CBS News",
+     "baslik": "Massive Russian strikes across Ukraine kill at least 17 before Christmas ceasefire begins",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNWpwRGQzYldmLVVFOW10a0x4WThGMV9YeXVmVFhKLTVZTnEzalBERU9DMGNURmJZSlFoZmtxZjVlbXhucHhmemVpQ2hvcXNRN1NNV0ZKVVo3QzEtSXZnODVGUElJcE4yM0tfeUZiYkVSbkZCTEhEemZNdEpqNGg0S1BR?oc=5",
+     "zaman": "2026-12-24T04:16+00:00"
     },
     {
      "kaynak": "© Thomas Peter, Reuters",
@@ -314,16 +325,57 @@
      "zaman": "2026-12-24T11:46+00:00"
     },
     {
-     "kaynak": "Financial Times",
-     "baslik": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORDVpRmlwRmdXaEt6M2g1S2NXUmVlWVBzd3FGeXZONDNjQzQ1TGdOVkFSZER6T3M0UFdMejVSVnF1SUpfNnhTZ3lYcmJOXzhMZ0pham9ia201NmdXcThCYUt1Y3dOMkNOMXo0aHl3WkV3TGlZUVZXdGNmcFhnMEpsbHVHMWg?oc=5",
-     "zaman": "2026-12-24T12:46+00:00"
-    },
-    {
      "kaynak": "Euronews",
      "baslik": "Fragile Christmas truce begins after deadly Russian strikes on Ukraine",
      "link": "https://www.euronews.com/2026/12/23/canada-summons-russian-ambassador-after-kyiv-strike-damages-diplomatic-building",
      "zaman": "2026-12-24T17:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Anadolu (EN)",
+    "CNBC Top",
+    "CNBC World",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-24T04:01+00:00",
+   "son": "2026-12-24T17:31+00:00",
+   "hikaye": [],
+   "puan": 11,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Trump signs $1.4 trillion farm bill into law",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
+     "zaman": "2026-12-24T04:01+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Trump signs $1.4 trillion farm bill into law, touts support for US farmers",
+     "link": "https://www.aa.com.tr/en/americas/trump-signs-14-trillion-farm-bill-into-law-touts-support-for-us-farmers/4169292",
+     "zaman": "2026-12-24T04:01+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Trump signs sweeping farm bill into law as Snap cuts delayed",
+     "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill",
+     "zaman": "2026-12-24T13:49+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+     "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+     "zaman": "2026-12-24T17:31+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+     "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+     "zaman": "2026-12-24T17:31+00:00"
     }
    ]
   },
@@ -482,69 +534,21 @@
    ]
   },
   {
-   "baslik": "Trump says 'no immediate plan' for new military action against Iran",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "BBC World",
-    "CNBC Top",
-    "CNBC World",
-    "NPR World"
-   ],
-   "ilk": "2026-12-23T22:31+00:00",
-   "son": "2026-12-24T15:46+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 10.5,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-     "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-23T22:31+00:00"
-    },
-    {
-     "kaynak": "NPR World",
-     "baslik": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-     "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-     "zaman": "2026-12-23T23:01+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Trump says 'no immediate plan' for new military action against Iran",
-     "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-     "zaman": "2026-12-24T15:46+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Trump says 'no immediate plan' for new military action against Iran",
-     "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-     "zaman": "2026-12-24T15:46+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
    "kaynak_sayisi": 4,
    "kaynaklar": [
     "AP News",
     "Al Jazeera",
-    "NPR World",
+    "Financial Times",
     "The Times of Israel"
    ],
-   "ilk": "2026-12-23T22:31+00:00",
+   "ilk": "2026-12-23T23:16+00:00",
    "son": "2026-12-24T13:31+00:00",
    "hikaye": [
     "rusya-ukrayna"
    ],
    "puan": 10.5,
    "linkler": [
-    {
-     "kaynak": "NPR World",
-     "baslik": "Russia unleashed strikes on Ukraine ahead of a Christmas ceasefire",
-     "link": "https://www.npr.org/2026/12/23/nx-s1-6089957/russia-unleashed-strikes-on-ukraine-ahead-of-a-christmas-ceasefire",
-     "zaman": "2026-12-23T22:31+00:00"
-    },
     {
      "kaynak": "The Times of Israel",
      "baslik": "17 killed in hourslong Russian barrage on Ukraine ahead of Christmas ceasefire",
@@ -556,6 +560,12 @@
      "baslik": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
      "zaman": "2026-12-23T23:45+00:00"
+    },
+    {
+     "kaynak": "Financial Times",
+     "baslik": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORDVpRmlwRmdXaEt6M2g1S2NXUmVlWVBzd3FGeXZONDNjQzQ1TGdOVkFSZER6T3M0UFdMejVSVnF1SUpfNnhTZ3lYcmJOXzhMZ0pham9ia201NmdXcThCYUt1Y3dOMkNOMXo0aHl3WkV3TGlZUVZXdGNmcFhnMEpsbHVHMWg?oc=5",
+     "zaman": "2026-12-24T12:46+00:00"
     },
     {
      "kaynak": "AP News",
@@ -805,41 +815,6 @@
    ]
   },
   {
-   "baslik": "Rusya ile Ukrayna arasında ateşkes başladı! 48 saatlik sessizlik",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "BBC Türkçe",
-    "Haberler",
-    "Son Dakika"
-   ],
-   "ilk": "2026-12-23T22:31+00:00",
-   "son": "2026-12-24T17:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "BBC Türkçe",
-     "baslik": "Ukrayna ile Rusya arasında iki günlük Noel ateşkesi başladı",
-     "link": "https://www.bbc.com/turkce/articles/crq88vvlj2eeo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-23T22:31+00:00"
-    },
-    {
-     "kaynak": "Son Dakika",
-     "baslik": "Rusya ile Ukrayna arasında ateşkes başladı! 48 saatlik sessizlik",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ1phWnVybGZSS0VfWC1HdHZJYkI0WGdCTzZLcDFZS2x4YTR6cW5wN2xIdjJFRTlaUFlDdkMxTUdjbUM2c0FNbDZ0N2NIRGxVRW1XYVhPdE9IdUtSZTVPU2dLZDVxTDYxMm56S2xGTVlEQ0ZVeFREWnRrUE9aR096Nm0xQmhUUmZPekF2LVhyV1pXSURBazhfLdIBlgFBVV95cUxNZ2pvQXVIZHpVZXJiRThtMnpOYWtGLXNzWWNkb3V2bkNjT2lBMUJMUVJleWdVZEIyZ2RvM3JBZDNCZlE2dVd4bTdNTXpJM01HUEZZX01hSXBoR0V0SW50cUtUSWI5S2tlekNnck4tdHVBTWF1WkloRG9xYlFwZ2R2QTBIMzQ1b0NkR0J4alRxMkRjR2hHVUE?oc=5",
-     "zaman": "2026-12-24T13:16+00:00"
-    },
-    {
-     "kaynak": "Haberler",
-     "baslik": "Rusya ile Ukrayna arasında ateşkes başladı! 48 saatlik sessizlik",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0luUFV3Wi1qUnBDOXJyVGp1c00yQ2xTMC1kem5jTF9fb1pRV1dzQUt2d1FPRnFxekxneGtkWmx1d1JmdnhfZ3pzaXRNVWlreW91QWF6Tjl1TjliRzlQMEMwalJhRmNFSW14MFRoQ0toZUF5c0pYQ3F0VWhSa0k0S3R3QmY3elNVMS16YUI0bUsxRkdzVWpfVkFUN1LSAZYBQVVfeXFMUGh2bGVDRzhOX0RzbGVWSHZOal84TDVGRTk3dktKUkVMWDdoTW5oanNiTUtSdlBXekFpYUZCNUl0U2Z0WFVxYTBDVWhIdE9EUm53QngtOUFSbzVwM2V4VUFVWmNUejQ0TndnQXVBbGxmTmJQWE4zOXUwaFlXc0NaeFBZOVRYM2NOd0ZLMC1ieHV5ckduR053?oc=5",
-     "zaman": "2026-12-24T17:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Türkiye Kupası | Beşiktaş-Eskişehirspor maçı ne zaman, saat kaçta, hangi kanalda?",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -953,6 +928,41 @@
      "baslik": "Ukraine and Russia trade blame over violations as Christmas truce begins",
      "link": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
      "zaman": "2026-12-24T16:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump says 'no immediate plan' for new military action against Iran",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World",
+    "NPR World"
+   ],
+   "ilk": "2026-12-23T23:01+00:00",
+   "son": "2026-12-24T15:46+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "NPR World",
+     "baslik": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+     "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+     "zaman": "2026-12-23T23:01+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Trump says 'no immediate plan' for new military action against Iran",
+     "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+     "zaman": "2026-12-24T15:46+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Trump says 'no immediate plan' for new military action against Iran",
+     "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+     "zaman": "2026-12-24T15:46+00:00"
     }
    ]
   },
@@ -1326,39 +1336,6 @@
    ]
   },
   {
-   "baslik": "Trump signs sweeping farm bill into law as Snap cuts delayed",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)",
-    "Guardian World"
-   ],
-   "ilk": "2026-12-24T04:01+00:00",
-   "son": "2026-12-24T13:49+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Trump signs $1.4 trillion farm bill into law",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
-     "zaman": "2026-12-24T04:01+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Trump signs $1.4 trillion farm bill into law, touts support for US farmers",
-     "link": "https://www.aa.com.tr/en/americas/trump-signs-14-trillion-farm-bill-into-law-touts-support-for-us-farmers/4169292",
-     "zaman": "2026-12-24T04:01+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Trump signs sweeping farm bill into law as Snap cuts delayed",
-     "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill",
-     "zaman": "2026-12-24T13:49+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Diesel falls below $5 a gallon for the first time in months",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1517,6 +1494,118 @@
      "baslik": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
      "link": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
      "zaman": "2026-12-24T11:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "China urges US not to implement chip bill, confirms trade truce extension",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "South China Morning Post"
+   ],
+   "ilk": "2026-12-24T07:46+00:00",
+   "son": "2026-12-24T17:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "China confirms 6-month trade truce extension with US",
+     "link": "https://www.aa.com.tr/en/asia-pacific/china-confirms-6-month-trade-truce-extension-with-us/4169425",
+     "zaman": "2026-12-24T07:46+00:00"
+    },
+    {
+     "kaynak": "South China Morning Post",
+     "baslik": "China urges US not to implement chip bill, confirms trade truce extension",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNlI4RV9CUzNJX1JqS3F0SWlQX3BkZEJEaEJtYjRVTjZ0NVFodUx4Vnd2RFZmc2pMbTdFSHNXYlhVMkp0MFV4NWJ1NWNPUWhpZk5ya2xEbkhzSkhyM21XYUxNTTgxb0JSUlk3SzZxbzRDQTUxelpSeFAyTjZRUXVuTHNpWm0wQ1hNVEJoeHYzbkJlaW1Pb0FwN1FhWlFrazFoSnRHYUdiTFoyb1hVdzBJWktQS2FuOWgtbGwzY2V5OVN4UdIBwgFBVV95cUxQNFRhNERGeExxcWU0c2NTQURhb1pHc1JIb29kemNtVk5tcmJfUUlYaUh3VXlSUWxRN0pISDBaZVRDTEd4Znc2X2o2TGt4VGlEWlJRanBPeURkX1NpQ3ZSZmthb0JKQ2VUN0lJRDhfU0Y3eWplcFZrRG9LNFRYbmppUmZTMmhuU3lJeXRNaTMwaW1tQ1B2MExFeHVfc3F5T3RDSzZwV19BTXBNcmV5UjVDalQ2TGJrWERkMmpQLTVTZFJPUQ?oc=5",
+     "zaman": "2026-12-24T17:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Couple convicted in Israel of spying for Iran",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-24T17:16+00:00",
+   "son": "2026-12-24T17:31+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Lod couple convicted of spying for Iran, prosecutors seek record jail term",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONVptTTExVTNFWi1RaUxyZHJ6d0pYZWRvSG9LV2g0UEFmd2liZXEtcEdGMDl0bHRhZDhtcVBIYXc0dVpnYmE1MGpUelBjTXY5dWhDYkRJN2VxRkFpVVBOTFlxR2Q4T0RRbzV4TTZNamo5OWRDSW5kQXZfcDFWenZSSjNDU1lXMDNETU5iaHMzRE1vcGltM2s0ZjNoZVR0WFhiUnpCeHZYZ9IBrAFBVV95cUxQNW84V2RaUXNIeVAwZFR1empEUERFNlc1MnB3UUJOMGpsN2ktejR3bXBHOEpNREZqaVNsS293Zi1sYzF0R2s2dDQ1Q2hjNk5US0xGT3h2a2Y0RU5MNzRoaWdNRWRGeWk4TTRmd25lbU41T3l5VG9EajFud3FiR2ZaWmNDaF9KcTBNN0ViRC1lNDhDVTJhTHhiX3Itb3pSVnZ0NGJCQ01fdEl2S1ZG?oc=5",
+     "zaman": "2026-12-24T17:16+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Couple convicted in Israel of spying for Iran",
+     "link": "https://www.aa.com.tr/en/middle-east/couple-convicted-in-israel-of-spying-for-iran/4170280",
+     "zaman": "2026-12-24T17:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-24T17:31+00:00",
+   "son": "2026-12-24T17:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+     "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+     "zaman": "2026-12-24T17:31+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+     "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+     "zaman": "2026-12-24T17:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Rusya ile Ukrayna arasında ateşkes başladı! 48 saatlik sessizlik",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Haberler",
+    "Son Dakika"
+   ],
+   "ilk": "2026-12-24T13:16+00:00",
+   "son": "2026-12-24T17:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Son Dakika",
+     "baslik": "Rusya ile Ukrayna arasında ateşkes başladı! 48 saatlik sessizlik",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ1phWnVybGZSS0VfWC1HdHZJYkI0WGdCTzZLcDFZS2x4YTR6cW5wN2xIdjJFRTlaUFlDdkMxTUdjbUM2c0FNbDZ0N2NIRGxVRW1XYVhPdE9IdUtSZTVPU2dLZDVxTDYxMm56S2xGTVlEQ0ZVeFREWnRrUE9aR096Nm0xQmhUUmZPekF2LVhyV1pXSURBazhfLdIBlgFBVV95cUxNZ2pvQXVIZHpVZXJiRThtMnpOYWtGLXNzWWNkb3V2bkNjT2lBMUJMUVJleWdVZEIyZ2RvM3JBZDNCZlE2dVd4bTdNTXpJM01HUEZZX01hSXBoR0V0SW50cUtUSWI5S2tlekNnck4tdHVBTWF1WkloRG9xYlFwZ2R2QTBIMzQ1b0NkR0J4alRxMkRjR2hHVUE?oc=5",
+     "zaman": "2026-12-24T13:16+00:00"
+    },
+    {
+     "kaynak": "Haberler",
+     "baslik": "Rusya ile Ukrayna arasında ateşkes başladı! 48 saatlik sessizlik",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0luUFV3Wi1qUnBDOXJyVGp1c00yQ2xTMC1kem5jTF9fb1pRV1dzQUt2d1FPRnFxekxneGtkWmx1d1JmdnhfZ3pzaXRNVWlreW91QWF6Tjl1TjliRzlQMEMwalJhRmNFSW14MFRoQ0toZUF5c0pYQ3F0VWhSa0k0S3R3QmY3elNVMS16YUI0bUsxRkdzVWpfVkFUN1LSAZYBQVVfeXFMUGh2bGVDRzhOX0RzbGVWSHZOal84TDVGRTk3dktKUkVMWDdoTW5oanNiTUtSdlBXekFpYUZCNUl0U2Z0WFVxYTBDVWhIdE9EUm53QngtOUFSbzVwM2V4VUFVWmNUejQ0TndnQXVBbGxmTmJQWE4zOXUwaFlXc0NaeFBZOVRYM2NOd0ZLMC1ieHV5ckduR053?oc=5",
+     "zaman": "2026-12-24T17:01+00:00"
     }
    ]
   },
@@ -1843,6 +1932,34 @@
    ]
   },
   {
+   "baslik": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-24T10:31+00:00",
+   "son": "2026-12-24T13:52+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "European leaders call for extended Ukraine holiday ceasefire",
+     "link": "https://www.aa.com.tr/en/europe/european-leaders-call-for-extended-ukraine-holiday-ceasefire/4169781",
+     "zaman": "2026-12-24T10:31+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+     "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+     "zaman": "2026-12-24T13:52+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2098,62 +2215,6 @@
    ]
   },
   {
-   "baslik": "China urges US to halt chip export controls bill implementation",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-23T23:01+00:00",
-   "son": "2026-12-24T11:16+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump Hints He’ll Veto China Chip Export Bill",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeFdJT3lSY3VUT1lNN3ptMUc1ZzJFRkdrdnQ1TXF5NWtwTTBHdjM2Yndqd1YwcG1vWU1TMmZIVC1jQWZ4YVN3ZjFDZVBNQWQwV1Bhd05PakdWYmJ5WG9EVXQxU3dNZHh1R0dWcFZDV0R3RktrczNMcnVtak45bWFZWU9teWNjeFBoeWt1VGhmVW0wU1VZY01FWWIwQzNhUXRYZ3RWRXp2cVdZajFwd1VNa0hyZW1Idw?oc=5",
-     "zaman": "2026-12-23T23:01+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "China urges US to halt chip export controls bill implementation",
-     "link": "https://www.aa.com.tr/en/asia-pacific/china-urges-us-to-halt-chip-export-controls-bill-implementation/4169867",
-     "zaman": "2026-12-24T11:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-24T11:01+00:00",
-   "son": "2026-12-24T11:16+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-     "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-     "zaman": "2026-12-24T11:01+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-     "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-     "zaman": "2026-12-24T11:16+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2327,6 +2388,62 @@
      "baslik": "UN appoints senior insider Catherine Pollard as caretaker chief",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xRWlHVjZSbTFETnh3WlhqN0dudldxS2wwS0V2RG9RWTAwU0VaVEFxSmpVdUtNTFFSYjVVQVUzVkYxZ01VRWlRZm9kLV9UbTNnbHVJdTNYS2cyUnNtUnpnUWlIRUZINVE?oc=5",
      "zaman": "2026-12-24T02:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "China urges US to halt chip export controls bill implementation",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-23T23:01+00:00",
+   "son": "2026-12-24T11:16+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Trump Hints He’ll Veto China Chip Export Bill",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeFdJT3lSY3VUT1lNN3ptMUc1ZzJFRkdrdnQ1TXF5NWtwTTBHdjM2Yndqd1YwcG1vWU1TMmZIVC1jQWZ4YVN3ZjFDZVBNQWQwV1Bhd05PakdWYmJ5WG9EVXQxU3dNZHh1R0dWcFZDV0R3RktrczNMcnVtak45bWFZWU9teWNjeFBoeWt1VGhmVW0wU1VZY01FWWIwQzNhUXRYZ3RWRXp2cVdZajFwd1VNa0hyZW1Idw?oc=5",
+     "zaman": "2026-12-23T23:01+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "China urges US to halt chip export controls bill implementation",
+     "link": "https://www.aa.com.tr/en/asia-pacific/china-urges-us-to-halt-chip-export-controls-bill-implementation/4169867",
+     "zaman": "2026-12-24T11:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-24T11:01+00:00",
+   "son": "2026-12-24T11:16+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+     "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+     "zaman": "2026-12-24T11:01+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+     "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+     "zaman": "2026-12-24T11:16+00:00"
     }
    ]
   },
@@ -2793,34 +2910,6 @@
    ]
   },
   {
-   "baslik": "Massive Russian strikes across Ukraine kill at least 17 before Christmas ceasefire begins",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "CBS News"
-   ],
-   "ilk": "2026-12-23T22:31+00:00",
-   "son": "2026-12-24T04:16+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-     "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-     "zaman": "2026-12-23T22:31+00:00"
-    },
-    {
-     "kaynak": "CBS News",
-     "baslik": "Massive Russian strikes across Ukraine kill at least 17 before Christmas ceasefire begins",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNWpwRGQzYldmLVVFOW10a0x4WThGMV9YeXVmVFhKLTVZTnEzalBERU9DMGNURmJZSlFoZmtxZjVlbXhucHhmemVpQ2hvcXNRN1NNV0ZKVVo3QzEtSXZnODVGUElJcE4yM0tfeUZiYkVSbkZCTEhEemZNdEpqNGg0S1BR?oc=5",
-     "zaman": "2026-12-24T04:16+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Silicon Valley Tech Executives Are Hiring Witches and Astrologers",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2930,6 +3019,64 @@
      "baslik": "Libya reopens Al-Hamada–AZ Zawiya oil pipeline, resumes operations",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcWV2RWNNbGFXR0otZkxzVmtOU18wckNYcUJTN1JwaDF1MUZMcUZlRFgzdTZiVzhIU1VtU2l3amN0QVE3SzdRME9kLUo3MFFrbEo2MDIzNnh0Z3g1d2NiNk4waGlzZFJoTjdpRXY4QXJyM2J6c3hZdmVaQ2pWWFd5dm5RN3Atc0Uxc0w1WThyWmQwSWttbGJmeFNkZ09EdXk4cmQ1Q3d1Rm1DYWl2enN2XzJ3b2o5ekU?oc=5",
      "zaman": "2026-12-23T23:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Japan’s megabanks are betting billions on India’s credit boom",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-24T00:46+00:00",
+   "son": "2026-12-24T17:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Japan’s megabanks are betting billions on India’s credit boom",
+     "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+     "zaman": "2026-12-24T00:46+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Japan’s megabanks are betting billions on India’s credit boom",
+     "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+     "zaman": "2026-12-24T17:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Israeli strikes kill three in Gaza as children’s hospital generator fails",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-24T09:01+00:00",
+   "son": "2026-12-24T17:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Israeli strike kills Palestinian couple, wounds their 2 children in southern Gaza",
+     "link": "https://www.aa.com.tr/en/middle-east/israeli-strike-kills-palestinian-couple-wounds-their-2-children-in-southern-gaza/4169597",
+     "zaman": "2026-12-24T09:01+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Israeli strike kills two in Gaza as children’s hospital generator fails",
+     "link": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+     "zaman": "2026-12-24T11:16+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Israeli strikes kill three in Gaza as children’s hospital generator fails",
+     "link": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+     "zaman": "2026-12-24T17:31+00:00"
     }
    ]
   },
@@ -3246,32 +3393,6 @@
      "baslik": "Three dead, seven injured in Damascus taxi explosion",
      "link": "https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion",
      "zaman": "2026-12-24T16:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC Business",
-    "BBC World"
-   ],
-   "ilk": "2026-12-23T22:31+00:00",
-   "son": "2026-12-24T16:16+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-     "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-23T22:31+00:00"
-    },
-    {
-     "kaynak": "BBC Business",
-     "baslik": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-     "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-24T16:16+00:00"
     }
    ]
   },
@@ -3846,54 +3967,155 @@
    ]
   },
   {
-   "baslik": "Lawsuit: SpaceX Employee Died After Being Overworked",
-   "kaynak_sayisi": 2,
+   "baslik": "Stock Movers: USA Rare Earth, Crypto Stocks, SK Hynix(Podcast)",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "NBC News",
-    "Newser"
+    "Bloomberg.com"
    ],
-   "ilk": "2026-12-23T22:46+00:00",
-   "son": "2026-12-24T11:16+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-24T17:01+00:00",
+   "son": "2026-12-24T17:31+00:00",
+   "hikaye": [
+    "kripto"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "NBC News",
-     "baslik": "SpaceX employee died after being pressured to work 80 hours a week and denied medical leave, lawsuit says",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX0xOMFZ5ZW1jWFlfUXR0SEN6UXYtY1VCdTgwcGlVT3M5aWlNRlgxdk43Sk5HLVFqckpjbHlJa0M2c1dqWllkcUQwUWk3dVp5U204WHJQekFySTl2NkV6YjdqRlJJVFl3a2JkZ05Da3ZnSkVlXzVZUUFtNmVoODh3ck01LUJoVFRnbU5jWDc3bGJTQzhkUU93bURXbjE4U2JETkZYTVRyaEtCSFlyVnlDc3I0UzluOVpIX0E?oc=5",
-     "zaman": "2026-12-23T22:46+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Stock Movers: USA Rare Earth, SK Hynix, Altria",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcXgxVDBvSHhVVzNoa0tnTzlZTEdQQ3lFUmg0TmpwUWhKdU51Z05uZGktLW41ZXRNWUFYUGRibFgwUWlyMHdRNjVHWmNVaWNOei1INEQ2YklxRkIxRUJabUJLdlhERVB0ZzM4eUhrZTFueVgxRzY4a3F5b1BqbWZtbmI3cVNKdzVVMFN6MnZvc3VRQ2lLaEw1MDgxZjltUGhT?oc=5",
+     "zaman": "2026-12-24T17:01+00:00"
     },
     {
-     "kaynak": "Newser",
-     "baslik": "Lawsuit: SpaceX Employee Died After Being Overworked",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOODVWVHpadjJBTVJHR3dXQ3hMSWp3Q09uWkJFMkJGbm11cEpvZ3g4NGJ2cEFJd1BKcldzbFV2ejhjN0lGZTZSdFhQemt5bDYxQzE4N1dIRFFvOXpyV1BpZDZ1RUFHcEdQNV81elV0OGtzUE8yU2ctcmZ2dVMwM1gyM2U3NWV4WGdhRk81SWM4NGRmdVVXb1J3?oc=5",
-     "zaman": "2026-12-24T11:16+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Stock Movers: USA Rare Earth, Crypto Stocks, SK Hynix(Podcast)",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOXzNDNVB6Tnp2U3FPc3plMkszRnROTlhQTEZra0ROckM0TXZmeUF1TFF6NnlTcmsxUmllTktyWVc0Yl82dUlVSm80Ql96VWhPZ21KZU1KNmNKYTFGYjFDTEQ5dlM1RzBIdERKMzRBRWxEM013dHFfaEo2Q3pPTHFUNEpqS3hyVEppc0ZlUWxac3FrUGJldnF2cHV1YVBxMXFwbExlM3FTOHFrZw?oc=5",
+     "zaman": "2026-12-24T17:31+00:00"
     }
    ]
   },
   {
-   "baslik": "Israeli strike kills two in Gaza as children’s hospital generator fails",
-   "kaynak_sayisi": 2,
+   "baslik": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Al Jazeera",
+    "CNBC Top"
+   ],
+   "ilk": "2026-12-24T17:31+00:00",
+   "son": "2026-12-24T17:31+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+     "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+     "zaman": "2026-12-24T17:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "YEAR-ENDER – How France’s year of protests set stage for 2027 presidential election",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
     "Anadolu (EN)"
    ],
-   "ilk": "2026-12-24T09:01+00:00",
-   "son": "2026-12-24T11:16+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-24T17:31+00:00",
+   "son": "2026-12-24T17:31+00:00",
+   "hikaye": [
+    "fransa-siyaset"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
      "kaynak": "Anadolu (EN)",
-     "baslik": "Israeli strike kills Palestinian couple, wounds their 2 children in southern Gaza",
-     "link": "https://www.aa.com.tr/en/middle-east/israeli-strike-kills-palestinian-couple-wounds-their-2-children-in-southern-gaza/4169597",
-     "zaman": "2026-12-24T09:01+00:00"
-    },
+     "baslik": "YEAR-ENDER – How France’s year of protests set stage for 2027 presidential election",
+     "link": "https://www.aa.com.tr/en/politics/year-ender-how-france-s-year-of-protests-set-stage-for-2027-presidential-election/4170300",
+     "zaman": "2026-12-24T17:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "New Pentagon Cyber Strategy Calls for Closer Private-Sector Ties",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-24T17:31+00:00",
+   "son": "2026-12-24T17:31+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 4.5,
+   "linkler": [
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "Israeli strike kills two in Gaza as children’s hospital generator fails",
-     "link": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
-     "zaman": "2026-12-24T11:16+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "New Pentagon Cyber Strategy Calls for Closer Private-Sector Ties",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSXE0Vzh3U0Z3M2ZpaHBMb2xKb1VWWmdLa0VzTzV5aHhOUnZoVVd1YjUtdVlTM1J0Z0pwb2Uydkp0RXdDZmNUZUxjNTdkbl9TSjJLZTFFY3NyNEFSSWNzcHJMZUloY254TElTUm50N1NKM1BrRjZzUkc3dURYV0c4VF81QnVBSXlYUGhlQ21JWHRONDdsWXpkdmRHWUxjN2V4UEJ4RUMwMGRRQjlxanViTE1UTzd6UQ?oc=5",
+     "zaman": "2026-12-24T17:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russia and Ukraine Begin Rare Holiday Truce as Peace Remains Elusive",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-24T17:31+00:00",
+   "son": "2026-12-24T17:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Russia and Ukraine Begin Rare Holiday Truce as Peace Remains Elusive",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNmZ2Q21OaWZoT0lrVlB0V1RiTXRiMFMtUl9USkFPSE8wVXpoY0RqRUZkYlVCMUhLR3JVTDJUbzlKZXJLamhIWTd1Yk1NcXFlb1BmVTktWWlZdU1DUTE1dmdheTZaWElHYkJWOEtuVnBSVmlMcFJKN2dZZkh3YzlsbFJ5aWVUREF1R0R3c1hFRjZFVkd0Wnd5Z0RHTkI1MWY1eldsT1pNVi1KM1ptRmtUWV9UemVhZVdEWEJV?oc=5",
+     "zaman": "2026-12-24T17:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "OpenAI is hiring people to work on physical stores — and paying them up to $423K",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Business Insider"
+   ],
+   "ilk": "2026-12-24T17:31+00:00",
+   "son": "2026-12-24T17:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Business Insider",
+     "baslik": "OpenAI is hiring people to work on physical stores — and paying them up to $423K",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNEZ4UzVDYjJlMFN4emZPeFdGTG5rc2M0eHU2NFR1MXBXc2tBTjE1X296UW9EenBqWW9HeUs5NHY5X3pzWXR5dTBrUmh2N1FkVHZVVGxJS2lXSTRYRE1mZnU3OUxxVHl6OE9IRXFwdVlyVDZZYlJvSGF3RzlvakdUWQ?oc=5",
+     "zaman": "2026-12-24T17:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "AI Is Coming for the Corporate Org Chart, and Middle Managers",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "The New York Times"
+   ],
+   "ilk": "2026-12-24T17:31+00:00",
+   "son": "2026-12-24T17:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "The New York Times",
+     "baslik": "AI Is Coming for the Corporate Org Chart, and Middle Managers",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11U2xXc0E1M1lfTjJHanZDa1ZNb1lsNDhjeC1Oc1pKQnVkbDdfNS1pTXdoVm5Vdk5GZjBFM19kVTRSYWQyS1lmbGdfWWd0RjRkVUpxYjVxUFVTVVV6SnZKbFcyNlJhOVRKU0lYV05EcFFVaWExN0E?oc=5",
+     "zaman": "2026-12-24T17:31+00:00"
     }
    ]
   },
@@ -4064,27 +4286,6 @@
      "kaynak": "Anadolu (EN)",
      "baslik": "Americans favor AI-skeptical presidential candidates over regular AI users: Poll",
      "link": "https://www.aa.com.tr/en/politics/americans-favor-ai-skeptical-presidential-candidates-over-regular-ai-users-poll/4170275",
-     "zaman": "2026-12-24T17:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Lod couple convicted of spying for Iran, prosecutors seek record jail term",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-24T17:16+00:00",
-   "son": "2026-12-24T17:16+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Lod couple convicted of spying for Iran, prosecutors seek record jail term",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONVptTTExVTNFWi1RaUxyZHJ6d0pYZWRvSG9LV2g0UEFmd2liZXEtcEdGMDl0bHRhZDhtcVBIYXc0dVpnYmE1MGpUelBjTXY5dWhDYkRJN2VxRkFpVVBOTFlxR2Q4T0RRbzV4TTZNamo5OWRDSW5kQXZfcDFWenZSSjNDU1lXMDNETU5iaHMzRE1vcGltM2s0ZjNoZVR0WFhiUnpCeHZYZ9IBrAFBVV95cUxQNW84V2RaUXNIeVAwZFR1empEUERFNlc1MnB3UUJOMGpsN2ktejR3bXBHOEpNREZqaVNsS293Zi1sYzF0R2s2dDQ1Q2hjNk5US0xGT3h2a2Y0RU5MNzRoaWdNRWRGeWk4TTRmd25lbU41T3l5VG9EajFud3FiR2ZaWmNDaF9KcTBNN0ViRC1lNDhDVTJhTHhiX3Itb3pSVnZ0NGJCQ01fdEl2S1ZG?oc=5",
      "zaman": "2026-12-24T17:16+00:00"
     }
    ]
@@ -5712,176 +5913,6 @@
      "baslik": "Cumhurbaşkanı Erdoğan, Cumhurbaşkanı Aliyev ile telefonda görüştü",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2l4YlpvN3FMWncyM0FTc19LZ2h4RHNaMXVSbHNISWx3X0E4YzZvalFqNDJZQkdmbE1lSTFqdlJoWDhBMmxiNkM0dTkyV0dVdnY4VlVLalQyZmJhR1pnZXlHVU5rdWdhSnc5MmJMX25nbEk2ZWR5RHgwYjQtWGE2bEw4RTgzT2pGd1VJZU1oWHpocnNCb1UwWk1IOVRWZjJsb0NsSkduY2xMTms?oc=5",
      "zaman": "2026-12-24T15:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Şanlıurfa'da Bakan Çiftçi'ye defli karşılama: \"Terörsüz Türkiye\" şarkısı detayı",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "İnternet Haber"
-   ],
-   "ilk": "2026-12-24T15:31+00:00",
-   "son": "2026-12-24T15:31+00:00",
-   "hikaye": [
-    "turkiye-ekonomi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "İnternet Haber",
-     "baslik": "Şanlıurfa'da Bakan Çiftçi'ye defli karşılama: \"Terörsüz Türkiye\" şarkısı detayı",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeXNUZWh2VFRpeDUzTHVSSWhyNzVqSDk1QUtfUHNLZE9mNnJNYTRxczFVUzYxSGNWbGZaXzM2dGFjdlI4RzU4ZXZlMlJFbm9TZ3Ftc0FoTDNfTEZZTzZ6WWhuN2xsNXQtWXRqN0VTVldVQy1QRm11SzRXajNHbWpVNEVPS2NHbWdwV0kxZzJlNUVYaHpOOTBjWnhKSkZMOGtTMDVpdDdLZ056U1czTmFXbkpBNzh2OUZG?oc=5",
-     "zaman": "2026-12-24T15:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Kanser ve diyabetle mücadelede nanoteknoloji ve yapay zeka dönemi",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Ensonhaber"
-   ],
-   "ilk": "2026-12-24T15:31+00:00",
-   "son": "2026-12-24T15:31+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Ensonhaber",
-     "baslik": "Kanser ve diyabetle mücadelede nanoteknoloji ve yapay zeka dönemi",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNC04cFAzN0F5ZU11Z3ZTc01zOS1Dc1E2ZG16Z3N6dlNHa2REVEwyMWl3NnB2Z2pueVFfYVJ0amxlaG1PUFNDYzU5RUw3VFNoc0JqODhiRHJoU0ZWYjQ5YVB5RVh4TGotUkh1RU04RWJDbzJkY2wyTEZoMHhIS1JMdU9feXF3aTk3UC1FQk1wcjBUNUx5NGZEdlpMQWM4WWJUYTJr?oc=5",
-     "zaman": "2026-12-24T15:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Salgın Türkiye'ye de yayılıyor! Uzmanlardan uyarı üstüne uyarı: İlk 4 güne dikkat!",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Haber 7"
-   ],
-   "ilk": "2026-12-24T15:31+00:00",
-   "son": "2026-12-24T15:31+00:00",
-   "hikaye": [
-    "turkiye-ekonomi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Haber 7",
-     "baslik": "Salgın Türkiye'ye de yayılıyor! Uzmanlardan uyarı üstüne uyarı: İlk 4 güne dikkat!",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYWEtdWkzWTBJSmstSlZCaHdDcWpOc3h5Yms1QTVqejlBNDFsNTN0eDBEd3dOWjBTNDRiY1RoeV9LZ0NlTm9OVW5WSXFtbHB2MVBOWW0yS1BPNmEyYW9XM3NOS28zLTUzdFF5UlZKM0ZUMkdDZnQxSHN0Ry1RV1hoUHkzOVRJY0RUSzJQX083enFDU1NpcVdKeWRhUGpHdlV6dWFrbUVSMzMwdlRUaXRnRWt0WDFibm80VFpDM0dTVQ?oc=5",
-     "zaman": "2026-12-24T15:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "'Xi Holds All the Cards': Steve Hanke Says Trump Knows US 'Would Lose a Trade War With China' Over Chip Export Bill",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Yahoo Finance"
-   ],
-   "ilk": "2026-12-24T15:31+00:00",
-   "son": "2026-12-24T15:31+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "'Xi Holds All the Cards': Steve Hanke Says Trump Knows US 'Would Lose a Trade War With China' Over Chip Export Bill",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ1lHVTBWN0psdXdUUXB5bHRXVV82VmlublFHTEN4ekJ4VnRoWmstSW1zQ29FSjNfUTIzZXJiMnNTMTkzVGs0YksybFBlYXZPTkVuSWtDUTQwWTlaQ3ZRWXdRM3FhdlBtNTU5ZkNyXzlKTDRHVFNsbllxZHYwcElyaU0xOUpHejVZWUpYSnBTNVRvaF9rUXc?oc=5",
-     "zaman": "2026-12-24T15:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "The Motley Fool"
-   ],
-   "ilk": "2026-12-24T15:31+00:00",
-   "son": "2026-12-24T15:31+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "The Motley Fool",
-     "baslik": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3BidW9TR3ZXNk02eEptam5hUmFsaG1MTElTeHVOQjFwRHh1cjJmelF1Y3I4RmtSV0JyeWg0anRwYnZ0Mkd4aEw0QVJmcWJWMUhjY1JPa3VkYnRlYUVRV2l5dGpJUkI5YjVvdkdDVl9Xd1ZFQkhnNVk3YzNEUk55WHpvY05NZmlxUGJGVXI3TkV3REY1WnVlYkJNZnJuM0hoektaZTJkNUdtN3VMMF9YSUtKYw?oc=5",
-     "zaman": "2026-12-24T15:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Traveler accidentally flushes valuable item down plane toilet, triggering scramble to save it",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Fox News"
-   ],
-   "ilk": "2026-12-24T15:31+00:00",
-   "son": "2026-12-24T15:31+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Fox News",
-     "baslik": "Traveler accidentally flushes valuable item down plane toilet, triggering scramble to save it",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMm5MNXZWR055U3ZfRngyNTZHY2N2WGJ2VUEzdDdWX3VkcUFiQ3ZrLUE4enQyVTA3OVp6Vlc0SXF2VGVqdElMeTBjaEtOaDRQTjlPcDFUQldaaXVFOXgxZUpNMUgtM1czcEtMY0lzcldNZUYtUTZaMHY0ZmZsaVZTMF9wMjVWVDM0Q0dYaDVoYnY1ZGw5RklVUC14dWJEcHd0OWpoMXFZbEFQRVViSDFSYldocHZaZm1M0gG-AUFVX3lxTE1FeG5ueWg1WUxHX3U4UXhQMm5pY0FhbEFwTGtLdmIzS0tONmVab2w3ZkF2Wkp5NlMzYlRydjREeXQtQW43QldqZnpLRzMweFFLSkItdWh1ZEZUYjlkUVB1cXlWR1FnTGdsUl9nZzBTVFNnWDFsTFVtOE9jYzBHdHY1YUs2eVlONW9sRzgwX0pZMC1sSHpNN0Mxakp2TFlFTmk3NnVBNTU4bXdxNW1vSHRMUHhhb0k4N2RkUFBURkE?oc=5",
-     "zaman": "2026-12-24T15:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Year after Syria cuts two zeros, new pound weakens as inflation hits 38%",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Euronews"
-   ],
-   "ilk": "2026-12-24T15:16+00:00",
-   "son": "2026-12-24T15:16+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Year after Syria cuts two zeros, new pound weakens as inflation hits 38%",
-     "link": "https://www.euronews.com/2026/12/24/year-after-syria-cuts-two-zeros-new-pound-weakens-as-inflation-hits-38",
-     "zaman": "2026-12-24T15:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Rising bond yields, debt to test AI boom in 2027",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-24T15:16+00:00",
-   "son": "2026-12-24T15:16+00:00",
-   "hikaye": [
-    "yz-ekonomisi",
-    "abd-ekonomi-fed"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Rising bond yields, debt to test AI boom in 2027",
-     "link": "https://www.aa.com.tr/en/economy/rising-bond-yields-debt-to-test-ai-boom-in-2027/4170188",
-     "zaman": "2026-12-24T15:16+00:00"
     }
    ]
   }
