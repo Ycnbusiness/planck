@@ -1,8 +1,14 @@
 {
- "guncelleme": "2026-12-24T12:46+00:00",
+ "guncelleme": "2026-12-24T13:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2204,
- "hatali_akislar": {},
+ "kume_sayisi": 2200,
+ "hatali_akislar": {
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "Google News TR": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
  "iki_kaynakli": 180,
  "kumeler": [
   {
@@ -149,40 +155,24 @@
   },
   {
    "baslik": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-   "kaynak_sayisi": 6,
+   "kaynak_sayisi": 8,
    "kaynaklar": [
+    "Al Jazeera",
     "CNBC",
     "CNBC Top",
     "CNBC World",
+    "France 24",
     "Guardian World",
     "Kyiv Independent",
     "Reuters"
    ],
-   "ilk": "2026-12-23T16:16+00:00",
-   "son": "2026-12-23T19:28+00:00",
+   "ilk": "2026-12-23T18:01+00:00",
+   "son": "2026-12-24T11:46+00:00",
    "hikaye": [
     "rusya-ukrayna"
    ],
-   "puan": 13.5,
+   "puan": 18.5,
    "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "SpaceX says unauthorized drone use on Starlink in Ukraine was extensive",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
-     "zaman": "2026-12-23T16:16+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "SpaceX says Starlink was extensively used by unauthorized drones in Ukraine",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
-     "zaman": "2026-12-23T17:46+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-     "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-     "zaman": "2026-12-23T18:01+00:00"
-    },
     {
      "kaynak": "CNBC World",
      "baslik": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
@@ -212,6 +202,24 @@
      "baslik": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
      "link": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
      "zaman": "2026-12-23T19:28+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+     "link": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+     "zaman": "2026-12-23T19:28+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+     "link": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+     "zaman": "2026-12-24T02:31+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+     "link": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+     "zaman": "2026-12-24T11:46+00:00"
     }
    ]
   },
@@ -472,54 +480,6 @@
    ]
   },
   {
-   "baslik": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Al Jazeera",
-    "BBC World",
-    "Bloomberg.com",
-    "France 24"
-   ],
-   "ilk": "2026-12-24T00:16+00:00",
-   "son": "2026-12-24T12:16+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 10.5,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-24T00:16+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "SpaceX Acknowledges Slowing Starlink Over Ukraine Drone Use",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2FyQ0k4LWk3Z2RqRmlFZDRTek50SWZHUkVBYUZROUl2Z291Tmk1bHp2R2VheV9fZGFHWUF4bWd2NE5QcUZqZEVtZkVlQTltb2p5MG5xNkxPWG5zU3VYQjZPYjhXM25MdXNjMkdGWmhnaHB3ZWc4cE02Z3U2dDZoRzJBWnFxbWNLMUFTdzdaOVUzMUJ2Z3NkeWFPT0s5eVA5ekVja1p4YzRJV2d6MlE?oc=5",
-     "zaman": "2026-12-24T01:16+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-     "link": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-     "zaman": "2026-12-24T02:31+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-     "link": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
-     "zaman": "2026-12-24T11:46+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-24T12:16+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -759,42 +719,43 @@
    ]
   },
   {
-   "baslik": "Cristiano Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
-   "kaynak_sayisi": 4,
+   "baslik": "Ukraine and allies call on Russia to extend Christmas truce into January",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)",
-    "France 24",
-    "Reuters"
+    "BBC World",
+    "DW",
+    "Euronews"
    ],
-   "ilk": "2026-12-23T19:16+00:00",
-   "son": "2026-12-24T06:46+00:00",
-   "hikaye": [],
-   "puan": 9,
+   "ilk": "2026-12-24T09:50+00:00",
+   "son": "2026-12-24T13:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 8.5,
    "linkler": [
     {
-     "kaynak": "Reuters",
-     "baslik": "Ronaldo strikes as Al Nassr win Saudi Super Cup",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONFRJOXUxUmx6R1RvUUVKck1iR2gtYmQzYWxVRUNscEVVQ25ZTVZoTEZBM1BrQnJNTEs2aktEYVV6Yl81cm9qanZyVHo3VTViR0loa2dfenRBWGY4d3luQnZhUGlCSzdGSHpzeUNGbHVPZFIteFg0N19oaWQwOFZpS2ZGNXczalJfUWtuVGVrTkg1SXpMaHZ3SDhR?oc=5",
-     "zaman": "2026-12-23T19:16+00:00"
+     "kaynak": "DW",
+     "baslik": "Ukraine war: Kyiv and European allies call for extending two-day truce",
+     "link": "https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-24T09:50+00:00"
     },
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "Cristiano Ronaldo goal helps Al-Nassr beat Al-Ahli to win Saudi Super Cup",
-     "link": "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup?traffic_source=rss",
-     "zaman": "2026-12-23T20:01+00:00"
+     "kaynak": "BBC World",
+     "baslik": "Ukraine and European allies call for 48-hour truce to be extended",
+     "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-24T11:01+00:00"
     },
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Ronaldo scores 992nd career goal as Al Nassr win Saudi Super Cup",
-     "link": "https://www.aa.com.tr/en/sports/ronaldo-scores-992nd-career-goal-as-al-nassr-win-saudi-super-cup/4169191",
-     "zaman": "2026-12-23T20:46+00:00"
+     "kaynak": "BBC World",
+     "baslik": "Ukraine and European allies call for 48-hour truce to extend into January",
+     "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-24T11:16+00:00"
     },
     {
-     "kaynak": "France 24",
-     "baslik": "Cristiano Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
-     "link": "https://www.france24.com/en/tv-shows/sports/20261224-cristiano-ronaldo-scores-992nd-goal-as-al-nassr-win-super-cup",
-     "zaman": "2026-12-24T06:46+00:00"
+     "kaynak": "Euronews",
+     "baslik": "Ukraine and allies call on Russia to extend Christmas truce into January",
+     "link": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january",
+     "zaman": "2026-12-24T13:01+00:00"
     }
    ]
   },
@@ -830,6 +791,47 @@
      "baslik": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORDVpRmlwRmdXaEt6M2g1S2NXUmVlWVBzd3FGeXZONDNjQzQ1TGdOVkFSZER6T3M0UFdMejVSVnF1SUpfNnhTZ3lYcmJOXzhMZ0pham9ia201NmdXcThCYUt1Y3dOMkNOMXo0aHl3WkV3TGlZUVZXdGNmcFhnMEpsbHVHMWg?oc=5",
      "zaman": "2026-12-24T12:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "AP News",
+    "Anadolu (EN)",
+    "BBC World"
+   ],
+   "ilk": "2026-12-23T20:31+00:00",
+   "son": "2026-12-24T12:16+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "SpaceX says it capped Starlink use in Ukraine to curb drone warfare",
+     "link": "https://www.aa.com.tr/en/russia-ukraine-war/spacex-says-it-capped-starlink-use-in-ukraine-to-curb-drone-warfare/4169178",
+     "zaman": "2026-12-23T20:31+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ29KbGtWV3R3SUR2Ym9qYWNmLXU2aDZtY3RXYlJ1cHhueDFvbDR5cS1IdGRJV2xHOG5sWlRaYVRnMS1Fb1lLT0lNSzhibk5wS0l2RkNLRlBlc3dJQU94UFEtWUNUbXpsY2FxZGo2Tk5PMVdnMUIzelFjend1WnNJZFl3Q3hoWXBVTWhvMm5vNW1uWnhNN3Z0X2VjeXlJR0hlQVdQYzNnOThBT1paYWhhaUxnSVpTTHpVVlZzU09ValpUbnc?oc=5",
+     "zaman": "2026-12-23T23:31+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-24T00:16+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-24T12:16+00:00"
     }
    ]
   },
@@ -1164,6 +1166,46 @@
    ]
   },
   {
+   "baslik": "Cristiano Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Anadolu (EN)",
+    "France 24",
+    "Reuters"
+   ],
+   "ilk": "2026-12-23T19:16+00:00",
+   "son": "2026-12-24T06:46+00:00",
+   "hikaye": [],
+   "puan": 8,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Ronaldo strikes as Al Nassr win Saudi Super Cup",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONFRJOXUxUmx6R1RvUUVKck1iR2gtYmQzYWxVRUNscEVVQ25ZTVZoTEZBM1BrQnJNTEs2aktEYVV6Yl81cm9qanZyVHo3VTViR0loa2dfenRBWGY4d3luQnZhUGlCSzdGSHpzeUNGbHVPZFIteFg0N19oaWQwOFZpS2ZGNXczalJfUWtuVGVrTkg1SXpMaHZ3SDhR?oc=5",
+     "zaman": "2026-12-23T19:16+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Cristiano Ronaldo goal helps Al-Nassr beat Al-Ahli to win Saudi Super Cup",
+     "link": "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup?traffic_source=rss",
+     "zaman": "2026-12-23T20:01+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Ronaldo scores 992nd career goal as Al Nassr win Saudi Super Cup",
+     "link": "https://www.aa.com.tr/en/sports/ronaldo-scores-992nd-career-goal-as-al-nassr-win-saudi-super-cup/4169191",
+     "zaman": "2026-12-23T20:46+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "Cristiano Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+     "link": "https://www.france24.com/en/tv-shows/sports/20261224-cristiano-ronaldo-scores-992nd-goal-as-al-nassr-win-super-cup",
+     "zaman": "2026-12-24T06:46+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Massive Russian strikes across Ukraine kill at least 17 before Christmas ceasefire begins",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1246,41 +1288,6 @@
    ]
   },
   {
-   "baslik": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "Anadolu (EN)",
-    "Guardian World"
-   ],
-   "ilk": "2026-12-23T19:28+00:00",
-   "son": "2026-12-23T23:31+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-     "link": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-     "zaman": "2026-12-23T19:28+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "SpaceX says it capped Starlink use in Ukraine to curb drone warfare",
-     "link": "https://www.aa.com.tr/en/russia-ukraine-war/spacex-says-it-capped-starlink-use-in-ukraine-to-curb-drone-warfare/4169178",
-     "zaman": "2026-12-23T20:31+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ29KbGtWV3R3SUR2Ym9qYWNmLXU2aDZtY3RXYlJ1cHhueDFvbDR5cS1IdGRJV2xHOG5sWlRaYVRnMS1Fb1lLT0lNSzhibk5wS0l2RkNLRlBlc3dJQU94UFEtWUNUbXpsY2FxZGo2Tk5PMVdnMUIzelFjend1WnNJZFl3Q3hoWXBVTWhvMm5vNW1uWnhNN3Z0X2VjeXlJR0hlQVdQYzNnOThBT1paYWhhaUxnSVpTTHpVVlZzU09ValpUbnc?oc=5",
-     "zaman": "2026-12-23T23:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "US rare earth miners rally after Reuters report on China export curbs",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1349,6 +1356,51 @@
      "baslik": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XUnpvNTZsRDZ1eVltaF9BeDlmcFlrZVdMaHpDbmlyelM0UXZZZ3pEN2d4VVBTT2k2REFBSUg1T2RhSktrdjFvZ1IxSDVLUE5OWExWTk1mUU5yclN2d2Mya1hOUHRqN3BvOGljM1pVTHFDMFo2UXfSAXtBVV95cUxQelpScFNGV00zX2xqX0pENXF5NEhmem1RNFlERDBXb1R2cHpSSEd0Y05pRGU2ZWVsWUlScUwySlRKRE5PZDRVcnN5Umt5N2FITU91a0tJdEJ0WnpXT0VwYmNTVWFyUWhlYURZMm9ZNzdpWjlReVdlQjNUazQ?oc=5",
      "zaman": "2026-12-23T17:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "DW",
+    "Reuters",
+    "© Abdul Majeed, AFP"
+   ],
+   "ilk": "2026-12-24T07:46+00:00",
+   "son": "2026-12-24T12:52+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Several people killed in bombing in northwest Pakistan, police say",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
+     "zaman": "2026-12-24T07:46+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "At least 13 killed in bombing in northwest Pakistan, police say",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
+     "zaman": "2026-12-24T08:46+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
+     "zaman": "2026-12-24T11:16+00:00"
+    },
+    {
+     "kaynak": "© Abdul Majeed, AFP",
+     "baslik": "At least 27 killed in suicide bombing in northwest Pakistan",
+     "link": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+     "zaman": "2026-12-24T12:31+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+     "link": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-24T12:52+00:00"
     }
    ]
   },
@@ -2062,40 +2114,6 @@
    ]
   },
   {
-   "baslik": "Ukraine and European allies call for 48-hour truce to extend into January",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC World",
-    "DW"
-   ],
-   "ilk": "2026-12-24T09:50+00:00",
-   "son": "2026-12-24T11:16+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "DW",
-     "baslik": "Ukraine war: Kyiv and European allies call for extending two-day truce",
-     "link": "https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-24T09:50+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Ukraine and European allies call for 48-hour truce to be extended",
-     "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-24T11:01+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Ukraine and European allies call for 48-hour truce to extend into January",
-     "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-24T11:16+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2626,34 +2644,6 @@
    ]
   },
   {
-   "baslik": "Europe brushes off Kushner’s Ukraine ultimatum as ‘hot air’",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "POLITICO.eu",
-    "Politico"
-   ],
-   "ilk": "2026-12-23T17:16+00:00",
-   "son": "2026-12-24T06:46+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Politico",
-     "baslik": "Europe brushes off Kushner’s Ukraine ultimatum as ‘hot air’",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVVl0dVp4R0llQktGb1piZ1FYWU5Jb1pjcGtudDFmMWVHSEVtdGZlRlk2UTV3VjFhVFN2WEtfbFRxQXF2YmFGOHpVOEkwSjlsT2ZucF9aTWExcllORG1JSklhQWs4NnpZVXg4dklndHVFWHNyaVJIdjFPWDhabXgyejkxQmZCbW50VjVybFZ5R2lsT3JkR3Z0NDZ2Tl82SzY5?oc=5",
-     "zaman": "2026-12-23T17:16+00:00"
-    },
-    {
-     "kaynak": "POLITICO.eu",
-     "baslik": "Europe brushes off Kushner’s Ukraine ultimatum as ‘hot air’",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcnNnLWkySElJdFpVZmpzcGRueVAyWi1EZm03bndsSG5FeldYVHVzZk1icklzQVVxNk11bEw5elhaRlNqZm5NVHFJOTJfWFV5VUd1U19nOU9CaWVNQzVaSWJyTGN2Ri0talFJTE1hS29lMnl2X3I5WTk1bzUyTDBxOU53SEJ6V2Q5UU9ZQUNmM1ZKWmFZdlE?oc=5",
-     "zaman": "2026-12-24T06:46+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3029,6 +3019,34 @@
    ]
   },
   {
+   "baslik": "Europe brushes off Kushner’s Ukraine ultimatum as ‘hot air’",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "POLITICO.eu",
+    "Politico"
+   ],
+   "ilk": "2026-12-23T17:16+00:00",
+   "son": "2026-12-24T06:46+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Politico",
+     "baslik": "Europe brushes off Kushner’s Ukraine ultimatum as ‘hot air’",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVVl0dVp4R0llQktGb1piZ1FYWU5Jb1pjcGtudDFmMWVHSEVtdGZlRlk2UTV3VjFhVFN2WEtfbFRxQXF2YmFGOHpVOEkwSjlsT2ZucF9aTWExcllORG1JSklhQWs4NnpZVXg4dklndHVFWHNyaVJIdjFPWDhabXgyejkxQmZCbW50VjVybFZ5R2lsT3JkR3Z0NDZ2Tl82SzY5?oc=5",
+     "zaman": "2026-12-23T17:16+00:00"
+    },
+    {
+     "kaynak": "POLITICO.eu",
+     "baslik": "Europe brushes off Kushner’s Ukraine ultimatum as ‘hot air’",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcnNnLWkySElJdFpVZmpzcGRueVAyWi1EZm03bndsSG5FeldYVHVzZk1icklzQVVxNk11bEw5elhaRlNqZm5NVHFJOTJfWFV5VUd1U19nOU9CaWVNQzVaSWJyTGN2Ri0talFJTE1hS29lMnl2X3I5WTk1bzUyTDBxOU53SEJ6V2Q5UU9ZQUNmM1ZKWmFZdlE?oc=5",
+     "zaman": "2026-12-24T06:46+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3194,6 +3212,34 @@
      "baslik": "Oracle’s AI Spending Spree Torches $86 Billion of Larry Ellison’s Fortune: Report",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMTZBb01NNGtJNGlUcG5WMl9MdFRmQXFVY2JNc3BPR2xoT0g0dXR3aDNTZmdZcU9nY0RYUWM2M0JidDI2clRYcTZuUEs2amcxSHhXX1BmUmFNMXYtdk1xNjUxRzFkMmVjNGRxcHpPTk93YTRtc3pXeVlFaU9pOFdFNXM2RDZqdU4xc3dtU0lQSXFxNEV5dzRoYjRJeEIyMVIyWHUzbHhwUXdaNm16Wm1FdWNLTkY?oc=5",
      "zaman": "2026-12-24T03:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "SpaceX Acknowledges Slowing Starlink Over Ukraine Drone Use",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg.com",
+    "nbcmontana.com"
+   ],
+   "ilk": "2026-12-23T21:15+00:00",
+   "son": "2026-12-24T01:16+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "nbcmontana.com",
+     "baslik": "SpaceX acknowledges it cut Ukraine access to Starlink over lack of contracted aerial use",
+     "link": "https://nbcmontana.com/news/nation-world/spacex-acknowledges-it-cut-ukraines-access-to-starlink-over-lack-of-contracted-aerial-use-elon-musk-donald-trump-russia-war-pete-hegseth-drone-attacks",
+     "zaman": "2026-12-23T21:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "SpaceX Acknowledges Slowing Starlink Over Ukraine Drone Use",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2FyQ0k4LWk3Z2RqRmlFZDRTek50SWZHUkVBYUZROUl2Z291Tmk1bHp2R2VheV9fZGFHWUF4bWd2NE5QcUZqZEVtZkVlQTltb2p5MG5xNkxPWG5zU3VYQjZPYjhXM25MdXNjMkdGWmhnaHB3ZWc4cE02Z3U2dDZoRzJBWnFxbWNLMUFTdzdaOVUzMUJ2Z3NkeWFPT0s5eVA5ekVja1p4YzRJV2d6MlE?oc=5",
+     "zaman": "2026-12-24T01:16+00:00"
     }
    ]
   },
@@ -3659,6 +3705,32 @@
    ]
   },
   {
+   "baslik": "Six killed after lightning strikes soccer game in South Africa",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Reuters"
+   ],
+   "ilk": "2026-12-23T19:46+00:00",
+   "son": "2026-12-24T13:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Six killed in South Africa by lightning strike during football match",
+     "link": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
+     "zaman": "2026-12-23T19:46+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Six killed after lightning strikes soccer game in South Africa",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLTJ1Z1BxWVB5Yi1yLWtpMGkzb3RYVzBiY2xMdFJScEZFLTNwc3l4MnNiXzlJSHRiX1JudmRvZE1NTU1CLS1vOTVPMk9UQzluSEpUYnBqYlJSamFmQmF4N3RKSUxIUllIc2dLaDRNQUJMRXo5Y1YyU0VyZFlXMnJYUW5laVRTVmlrQnVkRE9MN0N5WUdIWVIwcm9zRldLNjQ4bVA1ODAxZjlWcnlTLXE5T1ZlWnVXSHM?oc=5",
+     "zaman": "2026-12-24T13:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Thousands of South Korean students protest ruling party push to oust Supreme Court chief justice",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3790,44 +3862,6 @@
      "kaynak": "The New York Times",
      "baslik": "Singapore to Bring Criminal Charges Against Megaspeed",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOak1MdzJEdVFJU0t2Y0tGSDNTR3gzMEhQUUVJN296OGtsSUdwT0pmQXZVdlRwMkoxRmJqTWZyRURiYm04NEpGSnIxTF9RWXRxRVN3MURuMnZmLURReGFGeEp6WGxlckE4dWxOWVJhYTJONE45Z1djQzV6cTd0UzBPQQ?oc=5",
-     "zaman": "2026-12-24T12:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "At least 27 killed in suicide bombing in northwest Pakistan",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Reuters",
-    "© Abdul Majeed, AFP"
-   ],
-   "ilk": "2026-12-24T07:46+00:00",
-   "son": "2026-12-24T12:31+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Several people killed in bombing in northwest Pakistan, police say",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
-     "zaman": "2026-12-24T07:46+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "At least 13 killed in bombing in northwest Pakistan, police say",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
-     "zaman": "2026-12-24T08:46+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
-     "zaman": "2026-12-24T11:16+00:00"
-    },
-    {
-     "kaynak": "© Abdul Majeed, AFP",
-     "baslik": "At least 27 killed in suicide bombing in northwest Pakistan",
-     "link": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
      "zaman": "2026-12-24T12:31+00:00"
     }
    ]
@@ -4675,34 +4709,219 @@
    ]
   },
   {
-   "baslik": "Anglo American CEO faces Chile prosecutors over Los Bronces",
-   "kaynak_sayisi": 2,
+   "baslik": "France prepares for the traditional Christmas Eve feast",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Mining.com",
+    "© Artur Widak, NurPhoto via AFP"
+   ],
+   "ilk": "2026-12-24T13:01+00:00",
+   "son": "2026-12-24T13:01+00:00",
+   "hikaye": [
+    "fransa-siyaset"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "© Artur Widak, NurPhoto via AFP",
+     "baslik": "France prepares for the traditional Christmas Eve feast",
+     "link": "https://www.france24.com/en/europe/20261224-french-celebrants-prepare-for-the-traditional-christmas-eve-feast",
+     "zaman": "2026-12-24T13:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "France reschedules 2027 presidential election following May Day concerns",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Euronews"
+   ],
+   "ilk": "2026-12-24T13:01+00:00",
+   "son": "2026-12-24T13:01+00:00",
+   "hikaye": [
+    "fransa-siyaset"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "France reschedules 2027 presidential election following May Day concerns",
+     "link": "https://www.euronews.com/2026/12/23/france-reschedules-2027-presidential-election-following-may-day-concerns",
+     "zaman": "2026-12-24T13:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Israel orders seizure of 53 cryptocurrency wallets holding over $6M",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-24T13:01+00:00",
+   "son": "2026-12-24T13:01+00:00",
+   "hikaye": [
+    "kripto"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Israel orders seizure of 53 cryptocurrency wallets holding over $6M",
+     "link": "https://www.aa.com.tr/en/middle-east/israel-orders-seizure-of-53-cryptocurrency-wallets-holding-over-6m/4170031",
+     "zaman": "2026-12-24T13:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Cyberattack disrupts Sweden's digital ID services for users abroad",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-24T13:01+00:00",
+   "son": "2026-12-24T13:01+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Cyberattack disrupts Sweden's digital ID services for users abroad",
+     "link": "https://www.aa.com.tr/en/europe/cyberattack-disrupts-swedens-digital-id-services-for-users-abroad/4170026",
+     "zaman": "2026-12-24T13:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Turkish business group urges EU to explicitly include Türkiye in ‘Made in EU’ framework",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-24T13:01+00:00",
+   "son": "2026-12-24T13:01+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Turkish business group urges EU to explicitly include Türkiye in ‘Made in EU’ framework",
+     "link": "https://www.aa.com.tr/en/turkiye/turkish-business-group-urges-eu-to-explicitly-include-turkiye-in-made-in-eu-framework/4170017",
+     "zaman": "2026-12-24T13:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Houthis claim to attack power station, oil refinery in Riyadh",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-24T13:01+00:00",
+   "son": "2026-12-24T13:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi",
+    "petrol-akaryakit"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Houthis claim to attack power station, oil refinery in Riyadh",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORGJkakRzVHV6Zks3SU8yY2FEVmxTSHdkcU00MkpyRnV5M3VLVG1HZ2h1SndwVkd3dDNYNjhvREFJYjJyV1ZvVy1UcUE5RlNwb1dYZ1VndmpXTVFieGhsOGktRmxfOEJtb1VsbmFtSm95RjBnclJMR0hVbHQwbWp1RWgtdkhuMDRVVW9wVGRYTFpXVTgyMWlsSThIVE9rcVhRQzA4dkxMcWdkdw?oc=5",
+     "zaman": "2026-12-24T13:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "OpenAI Lab Ecosystem ETF (OAIW.P) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
     "Reuters"
    ],
-   "ilk": "2026-12-23T16:46+00:00",
-   "son": "2026-12-24T06:46+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-24T13:01+00:00",
+   "son": "2026-12-24T13:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
      "kaynak": "Reuters",
-     "baslik": "Anglo American CEO appears before prosecutors in Chile over Los Bronces spills",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeVJFY3F1UG82Mm1HOFhEUUNOdE1Wd1RjLUFrX3Y1ZHd2NzFncU5rcjI0TF9xN2drUGlTQjJkbjE2REJ4TlBPMjlGanJKaVpJRVJwck1sNlFVdU5UaENyZm9pNGdpZG5nLW5zRjJkVHBWRVM5MnZvRjZkR2g3dDRsWGZvY0hEdHdTOWdxT2dsalVFUXVtMUlkQno4V012dmpiTmc?oc=5",
-     "zaman": "2026-12-23T16:46+00:00"
+     "baslik": "KBIAf.TRE - | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaXVIaGZySjZLbkEtR21WQ2lMWDBmUU5wUXZiMzZUMVhNbDRpWk5DZTZnYl9GUUJ0alhBX2xENWQ5M3NsZ0IybkhKcTFVb05Qa3VSbm84eE5VOUxHWjUtRTNhZ3gyNjRHbTdjcmZ5b0d4MEQtNUhHS1JhcXFMdThtWXpDbWpEV2c1?oc=5",
+     "zaman": "2026-12-24T13:01+00:00"
     },
     {
      "kaynak": "Reuters",
-     "baslik": "Anglo American CEO appears before prosecutors over Los Bronces mine spill",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeVJFY3F1UG82Mm1HOFhEUUNOdE1Wd1RjLUFrX3Y1ZHd2NzFncU5rcjI0TF9xN2drUGlTQjJkbjE2REJ4TlBPMjlGanJKaVpJRVJwck1sNlFVdU5UaENyZm9pNGdpZG5nLW5zRjJkVHBWRVM5MnZvRjZkR2g3dDRsWGZvY0hEdHdTOWdxT2dsalVFUXVtMUlkQno4V012dmpiTmc?oc=5",
-     "zaman": "2026-12-23T22:31+00:00"
-    },
+     "baslik": "OpenAI Lab Ecosystem ETF (OAIW.P) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lTFdMLUQyTU9xdUpKenQ0X1FHVXdlcVh1SzFPVzRQMzB2Z3NWTkdEampITXNlTzBqNFdjLTFiNXFhcVJfbjY1OEE3N3dVWjJVTXlsdWhvOTZnR2xNUXppcUpPTmI3bGp0bUpuRw?oc=5",
+     "zaman": "2026-12-24T13:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Iran's Basij militia",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-24T13:01+00:00",
+   "son": "2026-12-24T13:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
     {
-     "kaynak": "Mining.com",
-     "baslik": "Anglo American CEO faces Chile prosecutors over Los Bronces",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNXpMcVBqclluZTZaRGRBTklyUHVyTExmWXZIczBKZTdDT3FVX3AwNWo2YXU1Y3NuY1RtMUNOX2ZLTFpQOVpWMFYtSU9VNm9yREM3eXZaMUl6MW55emNjekJSbDlQWG9ScEZXOGpZWXlGUnZWcExQdHM5TWd3bXQxVnNlcw?oc=5",
-     "zaman": "2026-12-24T06:46+00:00"
+     "kaynak": "Reuters",
+     "baslik": "Iran's Basij militia",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqZV80ZmJrOWpSQm9QUmRnczlLcHdhY01sNWZsN0c4LWI2TlZvd0RRczladmtDZ0I5Q2sxeUZmQURVWmpldUJqX1Fjc1JIY081RXJFdFA3Q3JHb0M1Z0o3X19HOS1Nc3dQS1ljRS1relFXUXNnTEpZeDNR?oc=5",
+     "zaman": "2026-12-24T13:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Mark Carney Rebukes Russia Over Ukraine as Canada’s Arctic Tensions Grow",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Newsweek"
+   ],
+   "ilk": "2026-12-24T13:01+00:00",
+   "son": "2026-12-24T13:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Newsweek",
+     "baslik": "Mark Carney Rebukes Russia Over Ukraine as Canada’s Arctic Tensions Grow",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMkU5aXNQNTBVT3N2VUVza3M2bHA2TVVJaWxReEFOeVNhc3F3b0J2b0ZhbWhiU1pZYVA2aVpaT0xPdVA3ZUxEOVFTT1NDNzRYbDQ2OUpRTHZEOXJOOXZISEdIa3E3cGZ6enBMeEJLdW1jODBrUWVteGxrdHZuUW5YYWpyTG9PQndUcFQySGxvb1lMLVhid0l4bll0Z000NEZ1TzUzeXlRdw?oc=5",
+     "zaman": "2026-12-24T13:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Why are Iran's top universities slipping in the rankings?",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "DW"
+   ],
+   "ilk": "2026-12-24T12:47+00:00",
+   "son": "2026-12-24T12:47+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "DW",
+     "baslik": "Why are Iran's top universities slipping in the rankings?",
+     "link": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-24T12:47+00:00"
     }
    ]
   },
@@ -4754,9 +4973,9 @@
     },
     {
      "kaynak": "Reuters",
-     "baslik": "Sprott Copper Miners ETF (COPP.OQ) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBreHNUaDJxQ2hHUnYzTnYyMUZITElCQTMtU0RzTnNuVndnRlEyeE5uTDlRQlQ5d1dySEd5amtKQlpSTlRXMHRVRFRSOUdtd3RPMUFxT0dDbk85T2tlQ3FNamhCX3hmcFZYajhSTw?oc=5",
-     "zaman": "2026-12-24T11:16+00:00"
+     "baslik": "Invesco Leisure and Entertainment ETF (PEJ.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jMktRQ284MTVmR2pPVWVhcmxsaWo5R2dCczAwaHRQU1BGQVFTZ0xMejliRmd5XzZxNEZRNmxxaDA0WnhnS0VHRmlIbzZBTnZleW9nYTRYWQ?oc=5",
+     "zaman": "2026-12-24T11:31+00:00"
     },
     {
      "kaynak": "Reuters",
@@ -4921,7 +5140,7 @@
    "kaynaklar": [
     "Reuters"
    ],
-   "ilk": "2026-12-24T00:16+00:00",
+   "ilk": "2026-12-23T22:31+00:00",
    "son": "2026-12-24T12:31+00:00",
    "hikaye": [
     "yz-ekonomisi"
@@ -4930,14 +5149,14 @@
    "linkler": [
     {
      "kaynak": "Reuters",
-     "baslik": "ProShares UltraShort Yen (YCS.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lUWJhWDZvclZFVXh3Zm90eVV2WFd1dXBJQVNNSEVwZS1GRDZURVJocWVFZWFhS0l2RjRvS3Z3alRiczFGTUNTRmQycWJsSGtMLXlVcUtNUQ?oc=5",
-     "zaman": "2026-12-24T00:16+00:00"
+     "baslik": "Qnity Electronics, Inc. (Q.Z) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTcThZQWJPQkpQN19ZOS11N0xBVnFVYmczM2V5QWJKS1o1WWFXenF2NWp4al8yQzhuelhOcGpoOFR0WWExUExuNVNsUF9WRmJGQVlRNFNfMTJCc1k4TTlFZGlUd2d6a1J1OGc?oc=5",
+     "zaman": "2026-12-23T22:31+00:00"
     },
     {
      "kaynak": "Reuters",
-     "baslik": "Traton SE (8TRA.DE) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XWjRjU1R0YXFHc1lWdGw4Q2oxNGh4dldiQ1BUVkRSZkdtcUs1SW9qLTExQTctbGxEMnFQbUF0UGhqUnpMRmRlSWNIZUItVDZqRDBQSkNwQ05PTVVKUWRr?oc=5",
+     "baslik": "ProShares UltraShort Yen (YCS.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lUWJhWDZvclZFVXh3Zm90eVV2WFd1dXBJQVNNSEVwZS1GRDZURVJocWVFZWFhS0l2RjRvS3Z3alRiczFGTUNTRmQycWJsSGtMLXlVcUtNUQ?oc=5",
      "zaman": "2026-12-24T00:16+00:00"
     },
     {
@@ -5798,223 +6017,6 @@
      "baslik": "SpaceX's Reported $250 Billion Nvidia Chip Buying Plan Includes Discounts And Priority Access",
      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWWpSMWgwWGRXYVN2Vk5CdDZOQnhyS2tPbzNQSGNqcGNnTmpKc1pFN25kaVVtZ3FmeUhGcnhWUTRMOGwzeWR2SzZzZFB2Y0NXNmRWTU1WcmZMWWFvMGI3dHRTWkdFZjZmS1Z6RTNWYUxFakp0UkR3UU9PVy0xSUNWSXRBU0U3b2tVSVNyazMtOHJuQkxpYW5yazFXZ3NFX0EzWF9FLURnYjhVOUlzMEIxbENVdnpaSnpHd0VjZUVMRzJ4MGpGMkhWYm9OcnU2X1pGUy1laEo4M2JETVFqMmc?oc=5",
      "zaman": "2026-12-24T11:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Pakistan Super League: Multan Sultans retain Australian batter Steve Smith",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Al Jazeera"
-   ],
-   "ilk": "2026-12-24T11:31+00:00",
-   "son": "2026-12-24T11:31+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Pakistan Super League: Multan Sultans retain Australian batter Steve Smith",
-     "link": "https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith?traffic_source=rss",
-     "zaman": "2026-12-24T11:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "NPR World"
-   ],
-   "ilk": "2026-12-24T11:31+00:00",
-   "son": "2026-12-24T11:31+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "NPR World",
-     "baslik": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-     "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-     "zaman": "2026-12-24T11:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "The Cat and the Bridge: Could artificial intelligence be a portal?",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-24T11:31+00:00",
-   "son": "2026-12-24T11:31+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "The Cat and the Bridge: Could artificial intelligence be a portal?",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQUU2T3lqREZ6b3VSZ0pBS3NpQ0preHgzV2ZTQ3g2YlZ6bDd0MXVVcnJnNlBnQldDMXdWNGg2MTEzckR1cFBZTzFkM1lJbkE1bTFudVc0T0U2ZWswOUpvVEltbzhJZ2d4bVhBUkstdV82UnRuck9aREVWaThpUkRCb3BEUjFnUi1JTHF4dTIxeTFJWGFVenJhcWc3NkNwdw?oc=5",
-     "zaman": "2026-12-24T11:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Iran builds legal case against US and Israel over attacks on civilians",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Middle East Eye"
-   ],
-   "ilk": "2026-12-24T11:31+00:00",
-   "son": "2026-12-24T11:31+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Iran builds legal case against US and Israel over attacks on civilians",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZTEzbnVFQ0FrTC1EOFpYNURuSXBuMHhEYUJtVXJpeFh4d19ncFVrNDBzTnpQVEpDNjhIWnJJcHlCUTR5MnNieldncmxsdUcwTkVkcXlSQTl4SGxkblcxaElLaFgzazcwWDAzX2N0NWNvWU1hNHE4NUFUX0tEeEoxUXdZQUNRXzd3SXJNc3IyTFpOS0cxSWRqRzEyekpiX3Q1OUNuSEZIeVMtakp0U3JSblIxOE5jbzJYSmZGN1d4aXBLdw?oc=5",
-     "zaman": "2026-12-24T11:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Oil steadies as Trump eases Iran fears amid tanker attacks",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-24T11:31+00:00",
-   "son": "2026-12-24T11:31+00:00",
-   "hikaye": [
-    "abd-iran-savasi",
-    "petrol-akaryakit"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Oil steadies as Trump eases Iran fears amid tanker attacks",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-     "zaman": "2026-12-24T11:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Telekulak skandalına Türkiye kılıfı",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Hürriyet"
-   ],
-   "ilk": "2026-12-24T11:31+00:00",
-   "son": "2026-12-24T11:31+00:00",
-   "hikaye": [
-    "turkiye-ekonomi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Hürriyet",
-     "baslik": "Telekulak skandalına Türkiye kılıfı",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM0ZCSkFwTDhQNGVtY3JYa1Y2eHJaZVkxYU8tc3dyN1pRUG83bTZjT2FwV0tyNU8ya29CVzNzTXNXaTRCX0FIZjdKSHBwTVkzLXQxR1RrQm0wTmdNTlJIS0pyaEFYOGN2WWkxVDB2SDR3VVpvWFVqOGVNTUdRRlNKT3ZSUks?oc=5",
-     "zaman": "2026-12-24T11:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "2027 asgari ücretinin dolar karşılığı belli oldu: Enflasyon hesaba katılınca tablo değişti",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Cumhuriyet"
-   ],
-   "ilk": "2026-12-24T11:31+00:00",
-   "son": "2026-12-24T11:31+00:00",
-   "hikaye": [
-    "turkiye-ekonomi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Cumhuriyet",
-     "baslik": "2027 asgari ücretinin dolar karşılığı belli oldu: Enflasyon hesaba katılınca tablo değişti",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaUFmY0RCMzdVQldGTGpoSXR4Q1E2dEw0SVYwZThyd0dBMGgzd2hLblRDUHZPNjl0NkhtMlQxeW01Y3l4SWZyY1pQN2N2OTBrbm12SDFVZUQ5dFREd01sYlBzVTRleVEza1MxRklUblpJM3RweG9ZVjd4Sm42eEYxRENJNWpqc1BvdlllQktHaU5IVnZRZWhFZVdjQURCQVVzNWpETkE5YjZoWG4xZTZlZ192SkJFSEk4STFOLVZBd3FYQ1VxY3RTSG1RNjVCcE9U?oc=5",
-     "zaman": "2026-12-24T11:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Rusya ve Ukrayna'dan tarihi karar! Putin'in talimatıyla ateşkes başladı",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Son Dakika"
-   ],
-   "ilk": "2026-12-24T11:31+00:00",
-   "son": "2026-12-24T11:31+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Son Dakika",
-     "baslik": "Rusya ve Ukrayna'dan tarihi karar! Putin'in talimatıyla ateşkes başladı",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ1phWnVybGZSS0VfWC1HdHZJYkI0WGdCTzZLcDFZS2x4YTR6cW5wN2xIdjJFRTlaUFlDdkMxTUdjbUM2c0FNbDZ0N2NIRGxVRW1XYVhPdE9IdUtSZTVPU2dLZDVxTDYxMm56S2xGTVlEQ0ZVeFREWnRrUE9aR096Nm0xQmhUUmZPekF2LVhyV1pXSURBazhfLdIBlgFBVV95cUxNZ2pvQXVIZHpVZXJiRThtMnpOYWtGLXNzWWNkb3V2bkNjT2lBMUJMUVJleWdVZEIyZ2RvM3JBZDNCZlE2dVd4bTdNTXpJM01HUEZZX01hSXBoR0V0SW50cUtUSWI5S2tlekNnck4tdHVBTWF1WkloRG9xYlFwZ2R2QTBIMzQ1b0NkR0J4alRxMkRjR2hHVUE?oc=5",
-     "zaman": "2026-12-24T11:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trump’ın tek bir korkusu var: Ya Türkiye İsrail’e saldırırsa! İsrail Başbakanı’nın yüzüne: “Sakın Türkiye’yi karşına alma, buna gücün yetmez”. Araplar, İsrail savaşlarının bedelini artık ödememeli. İntihar ederler, Körfez yok olur. Türkiye’nin İsrail için bir “zaman pla",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Yeni Şafak"
-   ],
-   "ilk": "2026-12-24T11:31+00:00",
-   "son": "2026-12-24T11:31+00:00",
-   "hikaye": [
-    "turkiye-ekonomi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Yeni Şafak",
-     "baslik": "Trump’ın tek bir korkusu var: Ya Türkiye İsrail’e saldırırsa! İsrail Başbakanı’nın yüzüne: “Sakın Türkiye’yi karşına alma, buna gücün yetmez”. Araplar, İsrail savaşlarının bedelini artık ödememeli. İntihar ederler, Körfez yok olur. Türkiye’nin İsrail için bir “zaman pla",
-     "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxPMWRPc2J1b2laWkdrX2lEdld3Vm53Q1lNeXp6N2ZtVGpNbVctMUVIb1RsYW9oVFNMdDN2M1lFOEtFeFdGMXNMNURmdzZWWkRTNUVtSkdZa1VKMXZWbmlXVHI5MnhsQmwtYk9LMXJJVGZOWnMtTjdVdGtfVjYzczJacHQtcVd2NnROeGN0SVNYdS01MHZmOWg5YUF3cl9xdjZhckhfZnFxVlJWVVp3UjRLWTNFdDgzMUxVdG5LX0p0QkNGWHJ5SldiczVpV1NtWE9UV2szdkoyNEwtR29pZjZ0Y3ppNURDSXpwSUxEaHNybVctUjdzVFcxcC1hV3FBS3F5ZWVOZGhlcnJYYjhhaXl1a3NISGE5ZHNtMDZSZk1ZS29KUXAwNFpWU3dvd3BPLWlScmpfczhsN2s5NFFGNUZMcmpHUjc0RHJkVTBiOUhTRkV3U0YybHhaa2pvNEZUbWJiMUpoY2tnUzB2Qms3YTNDYTUxRTZjOTk1eXZ2RWdObm1JMWM1RGJoTVhCZGVKWDhDMlpiWmdMandGek5VTzdMYXo1TU0wY3NvVlV0QWhmWURNZm1UM2hGUHF6RjZDUDhSSG9r?oc=5",
-     "zaman": "2026-12-24T11:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Bitcoin’s $9 Billion Christmas Options Expiry Puts Traders on Edge",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-23T23:01+00:00",
-   "son": "2026-12-24T11:16+00:00",
-   "hikaye": [
-    "kripto"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Battered Bitcoin Braces for $9 Billion Christmas Options Expiry",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZlJ5aVNsa0pVN0l2M2c1Rk5lQm9ScE0yaXUzWko0bDdtVFMtcjA3amRhMDFqRk5YaWprWkpEZ0gwczRHekV2U1pCQkRudDR3S2ptSVR5Q3JqYng5cjM4RTNDYVpJMkFTUDlmWlctWWVSYlktU3QzQzJHMWwyWUdKWjM2ak1BNUtOTWptUDVidFpiU3NrMjNHci1uRWt5QzV5NTRfTzVIUjhpU3ZfbmhqQ0pSdw?oc=5",
-     "zaman": "2026-12-23T23:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Bitcoin’s $9 Billion Christmas Options Expiry Puts Traders on Edge",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZElPOHpaRUlXYjFxVjdQYk9UWE1Rc09taFZDd1Uta0VuLURKdHlmaktFb0JmV2p6dUktTjFjVzUwd0N4SG56c296RnNTNGFYZkxlRTk5dTMxRFRueTR4Q0tEaVNoQ1VvdjVxMktvWS1VcktVckduQjdLaTQwQzBhbVYwMUJZUFdnLUJmQUNwYWQ2bXJjT2tBcm5DZmd6TV9WSGI2YVE1OVVOZ0d3SkNJdl9kR2xmRUo5bXk0?oc=5",
-     "zaman": "2026-12-24T11:16+00:00"
     }
    ]
   }
