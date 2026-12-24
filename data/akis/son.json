@@ -1,12 +1,14 @@
 {
- "guncelleme": "2026-12-24T13:16+00:00",
+ "guncelleme": "2026-12-24T13:31+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2207,
+ "kume_sayisi": 2203,
  "hatali_akislar": {
   "Middle East Eye": "HTTP Error 429: Too Many Requests",
-  "Google News Business": "HTTP Error 429: Too Many Requests"
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "Google News TR": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 176,
+ "iki_kaynakli": 180,
  "kumeler": [
   {
    "baslik": "US and China agree to extend their trade truce for 6 months",
@@ -435,6 +437,48 @@
    ]
   },
   {
+   "baslik": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "AP News",
+    "Al Jazeera",
+    "Financial Times",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-23T23:16+00:00",
+   "son": "2026-12-24T13:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "17 killed in hourslong Russian barrage on Ukraine ahead of Christmas ceasefire",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObERJdHFoRFZhY0UxcDN2QW13VHJzaVVXT1pMZkU2NTFQRWl0ZWpqcDJFdVp2REdPNUZ4NzBSX282NGttcjVLbUNhZzhraFFsTmI0VWxsdmVPYXRPcEZ5ajhoekQwUjhLRXZXZlBENzlNWUI2SklsOUNkbHhCMG05aVVuSzJ1MDBBdmxZWk92dEpIeFFTQXBkb0RQSXpLMElBQjJIRlRjbm9nejUxdkHSAbMBQVVfeXFMTkZERWo0SVQ0MmhEaWV3VlNHVzdXcnRHYmpSR3lhM0lWRDRJSnA4NXJSenVoT3FId1RkQnptaVlwOEY1Z1o2X0ZLWGE0eGRzT1lKSnRRQzV5b2g4UVpSTXo5YVN2bmpTZEk5a3RLSHQ1SjQ5elM5bS01bHpyZjd0ZkFmQUJnb1lfZl84UC1qQlFXLV9PNU1OeXZpTFR5b29kbU5DOEt3UzVUNTV0ZHZfT244TmM?oc=5",
+     "zaman": "2026-12-23T23:16+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+     "zaman": "2026-12-23T23:45+00:00"
+    },
+    {
+     "kaynak": "Financial Times",
+     "baslik": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORDVpRmlwRmdXaEt6M2g1S2NXUmVlWVBzd3FGeXZONDNjQzQ1TGdOVkFSZER6T3M0UFdMejVSVnF1SUpfNnhTZ3lYcmJOXzhMZ0pham9ia201NmdXcThCYUt1Y3dOMkNOMXo0aHl3WkV3TGlZUVZXdGNmcFhnMEpsbHVHMWg?oc=5",
+     "zaman": "2026-12-24T12:46+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
+     "zaman": "2026-12-24T13:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -757,41 +801,6 @@
    ]
   },
   {
-   "baslik": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Financial Times",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-23T23:16+00:00",
-   "son": "2026-12-24T12:46+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "17 killed in hourslong Russian barrage on Ukraine ahead of Christmas ceasefire",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObERJdHFoRFZhY0UxcDN2QW13VHJzaVVXT1pMZkU2NTFQRWl0ZWpqcDJFdVp2REdPNUZ4NzBSX282NGttcjVLbUNhZzhraFFsTmI0VWxsdmVPYXRPcEZ5ajhoekQwUjhLRXZXZlBENzlNWUI2SklsOUNkbHhCMG05aVVuSzJ1MDBBdmxZWk92dEpIeFFTQXBkb0RQSXpLMElBQjJIRlRjbm9nejUxdkHSAbMBQVVfeXFMTkZERWo0SVQ0MmhEaWV3VlNHVzdXcnRHYmpSR3lhM0lWRDRJSnA4NXJSenVoT3FId1RkQnptaVlwOEY1Z1o2X0ZLWGE0eGRzT1lKSnRRQzV5b2g4UVpSTXo5YVN2bmpTZEk5a3RLSHQ1SjQ5elM5bS01bHpyZjd0ZkFmQUJnb1lfZl84UC1qQlFXLV9PNU1OeXZpTFR5b29kbU5DOEt3UzVUNTV0ZHZfT244TmM?oc=5",
-     "zaman": "2026-12-23T23:16+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-     "zaman": "2026-12-23T23:45+00:00"
-    },
-    {
-     "kaynak": "Financial Times",
-     "baslik": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORDVpRmlwRmdXaEt6M2g1S2NXUmVlWVBzd3FGeXZONDNjQzQ1TGdOVkFSZER6T3M0UFdMejVSVnF1SUpfNnhTZ3lYcmJOXzhMZ0pham9ia201NmdXcThCYUt1Y3dOMkNOMXo0aHl3WkV3TGlZUVZXdGNmcFhnMEpsbHVHMWg?oc=5",
-     "zaman": "2026-12-24T12:46+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -945,19 +954,13 @@
     "POLITICO.eu",
     "Reuters"
    ],
-   "ilk": "2026-12-23T16:46+00:00",
+   "ilk": "2026-12-23T17:01+00:00",
    "son": "2026-12-24T10:01+00:00",
    "hikaye": [
     "fransa-siyaset"
    ],
    "puan": 8.5,
    "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "France bring presidential election forward a week",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd3RydV9EckZIc2dOa0xuTnpNMWszbTRvSWJRdWx3WGZkd09mWnk0SkVqdW5aWVdMdWJ5YlIxMjNwbWg1bkc2dWU4MFdqem0wS09qdnBwZFVPUWM0TXpwVVc5X1gwYzFEak1tSjFZOW16WEl6Wm1lR3hpelBiRmIyc3ZJeTBNWDdVSXMzMGM3R1RtUWVnbEE?oc=5",
-     "zaman": "2026-12-23T16:46+00:00"
-    },
     {
      "kaynak": "Reuters",
      "baslik": "France advances 2027 presidential election by a week",
@@ -969,6 +972,12 @@
      "baslik": "France changes 2027 presidential election dates",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1M1N1hZeW1rZkxpTnJ6STRyUlhwSnhGWlVrbk1NdUhrclJ0VXN6czB3WFNwUFF1eTNKR0RRUklTUXRxdjlheklxdWY1bUt3aURtRUxkcFNXd1dqZHRIT2lVZk1QZzB1cTAyZm9sRTk4WE4yREx1VjdicE9xVGlaOGtLN21Ldw?oc=5",
      "zaman": "2026-12-23T18:16+00:00"
+    },
+    {
+     "kaynak": "POLITICO.eu",
+     "baslik": "Mélenchon fumes as France changes election dates",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1M1N1hZeW1rZkxpTnJ6STRyUlhwSnhGWlVrbk1NdUhrclJ0VXN6czB3WFNwUFF1eTNKR0RRUklTUXRxdjlheklxdWY1bUt3aURtRUxkcFNXd1dqZHRIT2lVZk1QZzB1cTAyZm9sRTk4WE4yREx1VjdicE9xVGlaOGtLN21Ldw?oc=5",
+     "zaman": "2026-12-23T21:31+00:00"
     },
     {
      "kaynak": "France 24",
@@ -1091,43 +1100,6 @@
    ]
   },
   {
-   "baslik": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC World",
-    "batonrougepost.com",
-    "iraqsun.com"
-   ],
-   "ilk": "2026-12-23T21:15+00:00",
-   "son": "2026-12-24T07:16+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi",
-    "abd-tarifeler"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "batonrougepost.com",
-     "baslik": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
-     "link": "http://www.batonrougepost.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
-     "zaman": "2026-12-23T21:15+00:00"
-    },
-    {
-     "kaynak": "iraqsun.com",
-     "baslik": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
-     "link": "http://www.iraqsun.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
-     "zaman": "2026-12-23T21:15+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
-     "link": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
-     "zaman": "2026-12-24T07:16+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Cristiano Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -1164,6 +1136,43 @@
      "baslik": "Cristiano Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
      "link": "https://www.france24.com/en/tv-shows/sports/20261224-cristiano-ronaldo-scores-992nd-goal-as-al-nassr-win-super-cup",
      "zaman": "2026-12-24T06:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC World",
+    "batonrougepost.com",
+    "iraqsun.com"
+   ],
+   "ilk": "2026-12-23T21:15+00:00",
+   "son": "2026-12-24T07:16+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi",
+    "abd-tarifeler"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "batonrougepost.com",
+     "baslik": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
+     "link": "http://www.batonrougepost.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
+     "zaman": "2026-12-23T21:15+00:00"
+    },
+    {
+     "kaynak": "iraqsun.com",
+     "baslik": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
+     "link": "http://www.iraqsun.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
+     "zaman": "2026-12-23T21:15+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+     "link": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+     "zaman": "2026-12-24T07:16+00:00"
     }
    ]
   },
@@ -1286,38 +1295,35 @@
    ]
   },
   {
-   "baslik": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+   "baslik": "Diesel falls below $5 a gallon for the first time in months",
    "kaynak_sayisi": 3,
    "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "CNBC World"
+    "Anadolu (EN)",
+    "Bloomberg.com",
+    "NPR"
    ],
-   "ilk": "2026-12-23T16:46+00:00",
-   "son": "2026-12-23T17:31+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 7.5,
+   "ilk": "2026-12-24T08:46+00:00",
+   "son": "2026-12-24T13:31+00:00",
+   "hikaye": [],
+   "puan": 7,
    "linkler": [
     {
-     "kaynak": "CNBC Top",
-     "baslik": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-     "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-     "zaman": "2026-12-23T16:46+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "US Diesel Falls Below $5 a Gallon for First Time Since July",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRUlOVXl3UVBtdWdzajZWcXczb3p4QTY5ckFjR2x3bXdoaHlXT3M3eVRrZGlsZUhKUnhuS0hxMXJ5MzJLX0Z4WlBLYUdSTWZ5eHBiWFh2Z3haLTlhRDVoS3ZxNHptNGplazlSdXZjSXEzOTRmNU9LZDNzd3IwSFAyMHBHTDJ2SUxlZExLaFNLMVY0dV9CWHNvRkhGVGZzTkRxT1gzaFppanpZa3F2S0E?oc=5",
+     "zaman": "2026-12-24T08:46+00:00"
     },
     {
-     "kaynak": "CNBC World",
-     "baslik": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-     "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-     "zaman": "2026-12-23T16:46+00:00"
+     "kaynak": "Anadolu (EN)",
+     "baslik": "US diesel prices fall below $5 per gallon for 1st time since July",
+     "link": "https://www.aa.com.tr/en/economy/us-diesel-prices-fall-below-5-per-gallon-for-1st-time-since-july/4169823",
+     "zaman": "2026-12-24T10:46+00:00"
     },
     {
-     "kaynak": "CNBC",
-     "baslik": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XUnpvNTZsRDZ1eVltaF9BeDlmcFlrZVdMaHpDbmlyelM0UXZZZ3pEN2d4VVBTT2k2REFBSUg1T2RhSktrdjFvZ1IxSDVLUE5OWExWTk1mUU5yclN2d2Mya1hOUHRqN3BvOGljM1pVTHFDMFo2UXfSAXtBVV95cUxQelpScFNGV00zX2xqX0pENXF5NEhmem1RNFlERDBXb1R2cHpSSEd0Y05pRGU2ZWVsWUlScUwySlRKRE5PZDRVcnN5Umt5N2FITU91a0tJdEJ0WnpXT0VwYmNTVWFyUWhlYURZMm9ZNzdpWjlReVdlQjNUazQ?oc=5",
-     "zaman": "2026-12-23T17:31+00:00"
+     "kaynak": "NPR",
+     "baslik": "Diesel falls below $5 a gallon for the first time in months",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BXzZfOVAwcDVZbHNzMTc4YTFJZ1V1N0NvN251czd1cUZTdWE1TUFZSGZ5VW5mYXJaR0xpY0g4YndDWWJWMnV1Y3lBRjc2VHk0VDRFa2N0cHk5RDI5c01FQjJPeVVma2Y3RE5uRlc3LTJweWRRR3AzREFCTGNGUQ?oc=5",
+     "zaman": "2026-12-24T13:31+00:00"
     }
    ]
   },
@@ -1813,6 +1819,119 @@
      "baslik": "İstanbul-Tekirdağ arası 1 saatin altına düşüyor",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOXk4VDdQUjM1QmJhSFRJZHpldWxJby1IUXBrcXBiRVRUdFlFTXY0SDNOOWpEZjdqZGxFb0NjNllCTGNrWmJQemtqaWxUWnlDNEVidTFmVE1qMW9IeWtjYTFGUVJVSXhJWmw3WWpPbGFXUktZcm1nUGNZRE1OUFBnVkVVMndpM2o4dEJ3Y3F1V3dadkFSU1lsWXlaMHk?oc=5",
      "zaman": "2026-12-24T07:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Retail traders flock to Xerox, Kodak as cyberattacks revive analog bets",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "HuffPost",
+    "Reuters"
+   ],
+   "ilk": "2026-12-23T19:16+00:00",
+   "son": "2026-12-24T13:31+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "HuffPost",
+     "baslik": "Retail Traders Flock To Xerox, Kodak As Cyberattack Fears Revive Analog Bets",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWmhXTks2SUNnay1wRng0VVgzSDRVV2hkb2dhX2ZzSXBnaHRhb05WMHYydnlUU3ZxTUo4cF80c1huWmlvTDRPN3k1cTBPMlNOc2NtZHRLbVRCVENvWjkzZVJfZWg2LThLS3JKanJRYzFBckNmQzc1d3RkV04xX09IdzNUTFA1WTllaDVWdG5HWDd4VDVYNUhEbjlQSFJIaTg5dmplRk51cWJVaXhNQ1psRnF4ZExMV3J0ZUlnQ2tWeWktRU1lRENiekl30gHPAUFVX3lxTFA4VGNRenM0UjVzM1R2cFhaWE5WR2lPTG0xR2lRVFY4OUZKOE1QdXhiZERzbllPOWs3TmZ5RXVXVVlsMDdJSEZSWEdzSEdVajIyMjRyOGdud0w2cDIzVlpPclNWNlRLeU9PZ0ZZbFZLcGlsV1Bnc2Q2UFdtS3hDbjFOSE5xV0ZLSi12N1RPNEZGc0NJQVkwbzRjQnRvaXdZMnJTV2lNcGtINTZtWDY4RlZ4ektuT0FaWGxqdFhweEhqMDNxVC1UV2FlSmh4M1JJRQ?oc=5",
+     "zaman": "2026-12-23T19:16+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Retail traders flock to Xerox, Kodak as cyberattacks revive analog bets",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTUg4YVMzSW9zcVF0R3lnRlFVNEFWVzJULV8xS1UtQS1yTjRnSy16c2c1U2N1QUlNUmFaQk5FTExobUpVbk9DbjJhWWZjT1k4MWZpQnN0VEhPUTNSTkV6ZHJia0g0WHBZTm1xUnpLUUU4MXVWQ1NwbS1CMlFrN3RId2o3X0lCTnJocGZhTmQtd00tNDFrNlJaRmk2UjQ4cFdQdkZQV1pIRVNFeGdKLXBpUmlfS2JCSWYtbHhqVw?oc=5",
+     "zaman": "2026-12-24T13:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC",
+    "Reuters"
+   ],
+   "ilk": "2026-12-23T23:01+00:00",
+   "son": "2026-12-24T13:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczZlUjlKajdLaWZrQmN2QXh3WjFLcFM5cnZhQ21vN3pMaEZVbmEyRjBOSGtwWDhsRTRJSmVlTlMyVl9MZEJqUjR3cTBobmhDdXQtelAteG5tcmE3Tm8zc3VEZE9yQjhuNHJ2QjJMbFZ3TVN4YUQ2Qm1JNU45aFJ3MVlkRVZveUFzTVIxRlVxUWNrbC11MnQ2SWtaQTFfUEFheXBSdjVaUQ?oc=5",
+     "zaman": "2026-12-23T23:01+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSVByMUNwVlpRTlFvZVJpOTJhOU1hSVBCbTVuREJhS2NmOS1zNkp2cEVLeUN3NWFwMmZla3hUR1g3amlyLWdSaDg2UEhQYktIdEV5akFtU3ZPVi1XRzJ3ck1NRjN2YzBDU1lzUDA5WVdoclFDTnhVcEo4bGdQZXdmSGJVcG5PMlJuOVl1emFHa21BNVJGaElva21rbURXZ9IBowFBVV95cUxQakpkbmdvR2drbHVzVTNtVXBvMDFUN000ZDctQ3huUVliclVtRlJ3c3ptamhTQVBhQ0xYMXZkeUhFS2VvU3VVazR4Nk9POTB4LXQzay1LOXdYY0h4T0lUdmdvbC1LcS01QmZXWXBqYWVrX3NGUVFjQ0t2anZEUWctbGh6MnhPSV9jbkdTZ1pSTll0UkJDS0o0aFVvSF9Oc1BiNTV3?oc=5",
+     "zaman": "2026-12-24T13:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Bitcoin tops $48,000 as oil prices fall, quantum fears ease",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-24T11:46+00:00",
+   "son": "2026-12-24T13:31+00:00",
+   "hikaye": [
+    "petrol-akaryakit",
+    "kripto"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZW1IZzRhUjBQYThMOEtyOGhKTEd2Zkk2QWw2R3ViNG9xZE9ISHJXNU9ZeXlEckFwMzc4aHNjNE1lSGtZaVhIY0hWWFN1MW8yTlJaNkRMYlBJOGFIOVlnY29qaEk1NlRLaGNXdjliQWw0SGZGMXFQR0owRDhZZURtV1JJNDNjRlAzZFlfb2ZpSlN5aFhLX1ZjQ2ZkOWRKcU1XYjBkNGVrTi1MX1QyWTJObVdYMA?oc=5",
+     "zaman": "2026-12-24T11:46+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Bitcoin tops $48,000 as oil prices fall, quantum fears ease",
+     "link": "https://www.aa.com.tr/en/economy/bitcoin-tops-48-000-as-oil-prices-fall-quantum-fears-ease/4170063",
+     "zaman": "2026-12-24T13:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "OpenAI employee responsible for AI model that created virtual world",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC Business",
+    "Fox News"
+   ],
+   "ilk": "2026-12-24T12:31+00:00",
+   "son": "2026-12-24T13:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "BBC Business",
+     "baslik": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+     "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-24T12:31+00:00"
+    },
+    {
+     "kaynak": "Fox News",
+     "baslik": "OpenAI employee responsible for AI model that created virtual world",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXNhRzBteUZjQi1VUUlIdTMwZFY4aU0tMDlIVzlXUnNJN3YyLWJ6Nmhkdm5OQWdEUEZOY2FuTWhJcHdzM0d1TXFjbGFEa2xwZ3pJSXFXNlJCQTlJR0tYN09hM3dJN3RqTDdZcVp5Vkt3ano5TTROdE9LQWdONExSaTJ4MVlLNC1neG9peTVaV2ZTc3dIZl92MU9DT0ZPZl9uVnpMbkJR?oc=5",
+     "zaman": "2026-12-24T13:31+00:00"
     }
    ]
   },
@@ -3723,6 +3842,84 @@
    ]
   },
   {
+   "baslik": "General Zaluzhnyi plays his hand",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Kyiv Independent",
+    "The Kyiv Independent"
+   ],
+   "ilk": "2026-12-23T17:01+00:00",
+   "son": "2026-12-24T13:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "General Zaluzhnyi plays his hand",
+     "link": "https://kyivindependent.com/general-zaluzhnyi-plays-his-hand/",
+     "zaman": "2026-12-23T17:01+00:00"
+    },
+    {
+     "kaynak": "The Kyiv Independent",
+     "baslik": "General Zaluzhnyi plays his hand",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uTkF5X3dnYVpIa1BYaHQtMTJjb3lpN05kUFRCZHVjcUFuNlB5cDNjOXFVUm02b210VHRNdF9uLWVLcWNVSk9mcUZycFRaUFV1bzljZXh3c3l4T2VDR2NMRDBHWFdVOEEzNEotajVR?oc=5",
+     "zaman": "2026-12-24T13:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Republicans are losing faith in the economy under Trump, surveys show",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top"
+   ],
+   "ilk": "2026-12-24T10:31+00:00",
+   "son": "2026-12-24T13:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Republicans are losing faith in the economy under Trump, surveys show",
+     "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
+     "zaman": "2026-12-24T10:31+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "Republicans are losing faith in the economy under Trump, surveys show",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2OF9xS09OTUVnNWNFbWdLZWd0QVJxNUtUUjdrTGRvXzZUS001dzMtQmhfR1ZNWF9HMjkzaDR2dFZ3Z3ZzbW5vNXFzakE0MDc2NXJiR2kyOFdDVFpIaXZjeFFBNzFWNzRLZnM1NGV2Mk9id05meVg1RWJFYk80QdIBgwFBVV95cUxPbVBwWHVPbG9SVGU5VXpSZnVXM0EtNXJ3MGhCeXNZSkttaEJXSmJrN21HczMxWEVKYXRET2NJZFZ4MEZoN0wxc3hTM3RfT1A3V1M1WHNpZkswNzRqWU16cmp1SUM5OFhLcFZwbGlUU2RuOGZOVmh1OVBSajhxa3J5VFZmYw?oc=5",
+     "zaman": "2026-12-24T13:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "'Casusluk' davasında ara karar: Merdan Yanardağ ev hapsiyle tahliye edildi",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BirGün Gazetesi",
+    "Evrensel"
+   ],
+   "ilk": "2026-12-24T04:31+00:00",
+   "son": "2026-12-24T13:16+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "BirGün Gazetesi",
+     "baslik": "Merdan Yanardağ tahliye edildi",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yMnUyRFdTV181d0I1cktYalpYeEUxZ0tiVDYtUWVXLTJteGRmejM0akNia2Rnb0g5T3NJblRLZFU0S3R5LUVjUXhFY0Npd1V6NEpmQU9GYlJWZGc0N0VDT0hzWTltdmFDcVA0UU80V2s0THMz?oc=5",
+     "zaman": "2026-12-24T04:31+00:00"
+    },
+    {
+     "kaynak": "Evrensel",
+     "baslik": "'Casusluk' davasında ara karar: Merdan Yanardağ ev hapsiyle tahliye edildi",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLVpoV3dFWjZ0ZEJfSDMwQ29KTW80ZkdFUkkzRHZRY0JneFYtaVZya2FSUGlOWFFVUGsxOTBPNndrVnB4NHBINkNkWWxSMmxwa2UzNGNnY1ZMWXVXaWtZdUlSTmo3RFN1MmwtUnFuVkh0NDJjWUstUHVWMEFfd1A3d1Y5UkxDRmdvR0hyODhhOVprMTZ5NFQ0bUpxS29aVWd0OUJ0YnlmR0xOdTBtVnBr?oc=5",
+     "zaman": "2026-12-24T13:16+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Six killed after lightning strikes soccer game in South Africa",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4133,32 +4330,6 @@
      "baslik": "SpaceX makes historic double catch of Starship rocket",
      "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-24T11:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "US diesel prices fall below $5 per gallon for 1st time since July",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-24T08:46+00:00",
-   "son": "2026-12-24T10:46+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "US Diesel Falls Below $5 a Gallon for First Time Since July",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRUlOVXl3UVBtdWdzajZWcXczb3p4QTY5ckFjR2x3bXdoaHlXT3M3eVRrZGlsZUhKUnhuS0hxMXJ5MzJLX0Z4WlBLYUdSTWZ5eHBiWFh2Z3haLTlhRDVoS3ZxNHptNGplazlSdXZjSXEzOTRmNU9LZDNzd3IwSFAyMHBHTDJ2SUxlZExLaFNLMVY0dV9CWHNvRkhGVGZzTkRxT1gzaFppanpZa3F2S0E?oc=5",
-     "zaman": "2026-12-24T08:46+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "US diesel prices fall below $5 per gallon for 1st time since July",
-     "link": "https://www.aa.com.tr/en/economy/us-diesel-prices-fall-below-5-per-gallon-for-1st-time-since-july/4169823",
-     "zaman": "2026-12-24T10:46+00:00"
     }
    ]
   },
@@ -4591,34 +4762,212 @@
    ]
   },
   {
-   "baslik": "US plans $45 billion in LNG sales to Europe over next 13 years, FT says",
-   "kaynak_sayisi": 2,
+   "baslik": "Why TV prices are beating inflation",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Bloomberg.com",
+    "BBC Business"
+   ],
+   "ilk": "2026-12-24T13:31+00:00",
+   "son": "2026-12-24T13:31+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "BBC Business",
+     "baslik": "Why TV prices are beating inflation",
+     "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-24T13:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Live! Daily Briefing Dec. 23 – Trump-Eisenkot speed date: What’s next for Iran, Gaza, US aid",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-24T13:31+00:00",
+   "son": "2026-12-24T13:31+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Live! Daily Briefing Dec. 23 – Trump-Eisenkot speed date: What’s next for Iran, Gaza, US aid",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcjF5OXRfTjVkd196dmxuR0JLVTlueEtvMVVCTkJmYjlWb21rNXdBUk9SZnR2elJYcjNMYXVVZ0F2OTZQeVY0UUIzR3ZQc2dXeHJleVI5RUlXaDNEakxGczNUNmJEZTA1VEFFTWh5V2wyVXl1OWVVUVRaaTZ2bFNldlR5RHdLNzJuSFhkU09lUGxNeHVHajM2ZTdiTGdoNVVPQi1TNFNnMjNXYld1Ul9ZblVTOGlNUdIBuwFBVV95cUxPYUxsNHVMWjBJcHhfX09ELU9fZ1ZXc2s0aDlycElrSE9BMGp2QzB2Yk83bmtlQlJpNkl0QzNkTzBoUWtYNV9ZVzE1R3BQa3BuR1BHeS1lc0RNbEZIZW9LRzlXbWJIRnljQUhWMnFJdzh5NHo2QU9Tc1N3czJLb25XUkFuOWhYUGtkT2dFV290UlZXOFJjZ29QNHJ3SFR4QlVJcDhtTmt4QUhhXzlkamlZcFVMUk90ZVFQYXFz?oc=5",
+     "zaman": "2026-12-24T13:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Nicholas Bitcoin and Treasuries AfterDark ETF (NGHT.OQ) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
     "Reuters"
    ],
-   "ilk": "2026-12-24T05:31+00:00",
-   "son": "2026-12-24T07:16+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-24T13:31+00:00",
+   "son": "2026-12-24T13:31+00:00",
+   "hikaye": [
+    "kripto"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
      "kaynak": "Reuters",
-     "baslik": "US plans $45 billion in LNG sales to Europe over next 13 years, FT reports",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZDFObHpGTUt3ZmhNQ0RILUlfNWhnQ1duSzBWekNYVnBmVVZkajdUbHl6c29IS1gyeUFOZE92b1J4TlhKclBlZ0x6a3l4bWJKVHpESVB3N2lCT3lueS1pMG5mWXdSMkRQcUR0OGVWdS1nYTVVQXpFTUVDUXZHakdSZS1MRTVneTEyeThuMF9kR2h4c212TnViTzBTWENnS2lDcHBNOWE3b0dzSGtfU2NYWlhIQVoxeUNOdEE?oc=5",
-     "zaman": "2026-12-24T05:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVXo3bE1RUk9TMUhrZkdhTEZPalRtTFA5SzI0UlNJc0RlUEpWdjYyNmxkQUNkckhFaXYzS2lZazdNT3l5TEF2SUg0VFhlSGlkV1J2R0QwTXQtX2xzd1JOOEh3MVRqRlVxanB6ZURhS1BGQzdGWEt6dE90TWhiTl9Calg3Q3BZQ3hDZFpPUkdJRmMxbWVjWkE1RXJSd3JSSmY1NTRUM25XWHA1Vm5iNUdmVS1R?oc=5",
-     "zaman": "2026-12-24T07:01+00:00"
-    },
+     "baslik": "Nicholas Bitcoin and Treasuries AfterDark ETF (NGHT.OQ) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04VFlxWjlTdjhLaVJ1S0xTQlg3ZjdwRzJjRTZLNkNDdlN1NVRXWlVQcjJSbTRIdG44RGtXSDFZbmVSWXZUYzF3TTJKUEp3WFlCVlVwWTJmVzdqdw?oc=5",
+     "zaman": "2026-12-24T13:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "FUNDVIEW India's top pension fund shifts investment strategy as bond yields turn attractive",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-24T13:31+00:00",
+   "son": "2026-12-24T13:31+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 4.5,
+   "linkler": [
     {
      "kaynak": "Reuters",
-     "baslik": "US plans $45 billion in LNG sales to Europe over next 13 years, FT says",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZDFObHpGTUt3ZmhNQ0RILUlfNWhnQ1duSzBWekNYVnBmVVZkajdUbHl6c29IS1gyeUFOZE92b1J4TlhKclBlZ0x6a3l4bWJKVHpESVB3N2lCT3lueS1pMG5mWXdSMkRQcUR0OGVWdS1nYTVVQXpFTUVDUXZHakdSZS1MRTVneTEyeThuMF9kR2h4c212TnViTzBTWENnS2lDcHBNOWE3b0dzSGtfU2NYWlhIQVoxeUNOdEE?oc=5",
-     "zaman": "2026-12-24T07:16+00:00"
+     "baslik": "FUNDVIEW India's top pension fund shifts investment strategy as bond yields turn attractive",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSHUxMU5HV1RYX0loNGpSTHhZS3JLNlpReWNyclFfTmpVVWNIcDU3VkZhSFNmRGJZOVdwcHRvRVlOUl9zSXprbThPODVpelZycmR0VF8tZWFWMDBNQ0ZDV0dUUlAwVnBJZHhFN2dwMEZjamw0bXZvZ2hwbmNBV3ZKdW9IR3I1aHV4bDBJaGVDMkxVME56R2xyZDMxR3Q1M1N0dDg2M2tuNmlBbzJzWXd4NEtmN3h3TXk1aWViZmFlQ0UxV0E?oc=5",
+     "zaman": "2026-12-24T13:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "iShares iBonds Dec 2046 Term Treasury ETF (IBGC.O) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-24T13:31+00:00",
+   "son": "2026-12-24T13:31+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "iShares iBonds Dec 2046 Term Treasury ETF (IBGC.O) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzSU83R2ZHcThXMXJRZklIOHFRbWxfbmpDbl85cHFib3RyTWE3UjZpenhMSWw2VFNuUUJJTmRpa2hCODYzbVR1aWxEZzdVWWpVa1M0N2tUSW0?oc=5",
+     "zaman": "2026-12-24T13:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Poland Prepares To Mine Border With Russian Exclave",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Newsweek"
+   ],
+   "ilk": "2026-12-24T13:31+00:00",
+   "son": "2026-12-24T13:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Newsweek",
+     "baslik": "Poland Prepares To Mine Border With Russian Exclave",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbzdfUGRUOUhaYzZMMk83OUZvd0hpaWtiVGdzSDZJaFk3NGdhWHBDQUNaRDRlYUh3STJWaDNTdmNDVW1RZGw1RFFhQzZfTTdPa214Ym1TenR5a0Uwb1VTVkMtSFZKdE5KTkFPLWdBNFU4MEk4UGRkYjJSSlJ5MXJyYmJIV05RcVlidlBZVkt3?oc=5",
+     "zaman": "2026-12-24T13:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "The New York Times"
+   ],
+   "ilk": "2026-12-24T13:31+00:00",
+   "son": "2026-12-24T13:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "The New York Times",
+     "baslik": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZk1fZXVzanMyQnI0aVVrMEIzTUwtVmE1VWpYVzVXdjBSQzFMd1NRQ0pRb0wyRUJaMlRlV3hneS14d0NEOUIwQTRvV3ZsamJBSTBSY0g1Tl96R0txZWJ0UHQ1akxUU0NIUlc3X1FrYmxTNjcxZzd4RlRkSkN2VmVwTGlfZ2g5cElfbTAw?oc=5",
+     "zaman": "2026-12-24T13:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "U.S. Stocks Rise as AI Optimism Returns",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "WSJ"
+   ],
+   "ilk": "2026-12-24T13:31+00:00",
+   "son": "2026-12-24T13:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "WSJ",
+     "baslik": "U.S. Stocks Rise as AI Optimism Returns",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObE9EQWdFZzRRV0lpd01qdEFPY0RTZDYxQ3pYSTJRRXVhak9Qbl94Mzh2OEw1a0oxbUV2QW43Wkszc1ZlcWtwcG9YWDRiZ0hEcDVJV2tMMFhxaEhQdzlXVXlrSGk2Z19fem1mLS1rZi1ZVGZiUWdmQW5MZUVOZlVyMVRiVUxIZ2luQlE?oc=5",
+     "zaman": "2026-12-24T13:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "NPR"
+   ],
+   "ilk": "2026-12-24T13:31+00:00",
+   "son": "2026-12-24T13:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "NPR",
+     "baslik": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUHhBTVg0cktLOFFZWjc4UU80SXJkd3NoU3JhNTRSTTFtcFpwVVVHUnBiMld6SGdvNXNjcHVqQ3VKTURCVUFsSlI3NVl0ZkNsS29Eci14T2dYbnpacm1ZLVR3UF84VklPbzM3MVFkblM4SGhDeUFmZHA5cndYUVpadTBGUlA0cjBieVdHUjBGZmxta3BLbVYtN2hFTlg5Z3dPejV1V3lR?oc=5",
+     "zaman": "2026-12-24T13:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Jim Cramer Weighs In On 2027 AI Trade: Why Micron Beats SanDisk And Neoclouds Remain Risky",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-24T13:31+00:00",
+   "son": "2026-12-24T13:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Jim Cramer Weighs In On 2027 AI Trade: Why Micron Beats SanDisk And Neoclouds Remain Risky",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY29sVzE2T3prSzdTUFdhUWFFQVZpa0NCdVVXaF9CU3BxZF9GbHdDai1MZVVkUHN4WjhNb2pZRmlLd0NXZ2tPX3ZmUVRKaU9NVlFpQTJhZ3VWbnNMUjJRUHI2N2ljMHU3X0FkM2dHbHQ2eVI2Vm42U0lkZUg5ZVVpa2hqSm1PUElWdFlHRmtmRGE2RHRh?oc=5",
+     "zaman": "2026-12-24T13:31+00:00"
     }
    ]
   },
@@ -5242,27 +5591,6 @@
    ]
   },
   {
-   "baslik": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "BBC Business"
-   ],
-   "ilk": "2026-12-24T12:31+00:00",
-   "son": "2026-12-24T12:31+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "BBC Business",
-     "baslik": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-     "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-24T12:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "More teetotallers, more trade wars - the woes facing California's wine industry",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -5686,308 +6014,6 @@
      "baslik": "Open AI boss Altman asks Washington for a regulator - Europe already has one",
      "link": "https://www.euronews.com/2026/12/24/open-ai-boss-altman-asks-washington-for-a-regulator-europe-already-has-one",
      "zaman": "2026-12-24T12:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Kremlin says no discussions have taken place about extending Christmas ceasefire in Ukraine",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-24T12:01+00:00",
-   "son": "2026-12-24T12:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Kremlin says no discussions have taken place about extending Christmas ceasefire in Ukraine",
-     "link": "https://www.aa.com.tr/en/russia-ukraine-war/kremlin-says-no-discussions-have-taken-place-about-extending-christmas-ceasefire-in-ukraine/4169928",
-     "zaman": "2026-12-24T12:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Israeli rabbi proposes ‘horrific massacre’ of French people to drive Islam out of France",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Middle East Eye"
-   ],
-   "ilk": "2026-12-24T12:01+00:00",
-   "son": "2026-12-24T12:01+00:00",
-   "hikaye": [
-    "fransa-siyaset"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Israeli rabbi proposes ‘horrific massacre’ of French people to drive Islam out of France",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcUZ0Z3kyaFhqemV2cTJ0RWRXWXFOdWN3Z2J6MzZmOEZ5cVE0aDY0bE1BMWQ0Q0YxQnFucHVGcGthS250Uk43OVFwX2hiUG94bll0N3FsbFhJQWs2c0JlWDlIZWxKSkZpcmNDQmZ5cHktTm1KcFI3Y2VEQldvVGlsd0pCMm93MWVkVGlQR0plcnBMYTNKNVlOTV94TVN3cnpiU1dJaEZERm8teDdfdlRrZkl3?oc=5",
-     "zaman": "2026-12-24T12:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "China urges US to stop 'weaponizing' trade as Trump mulls chip bill approval",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-24T12:01+00:00",
-   "son": "2026-12-24T12:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "China urges US to stop 'weaponizing' trade as Trump mulls chip bill approval",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43cmZvZFlPOWduV3dSR3d0OTA1WnFvZlo5cERXMTFXelY4a1I0bmpKVGd3Q3dDSVVjYThXdTZWVEpNbUQ5aGNIQnhseGU5SWg0QVRZWFRaZjdHQlhtQk00RmVhcWdDU0E?oc=5",
-     "zaman": "2026-12-24T12:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ukraine: Foster families offer children a new home amid war",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "France 24"
-   ],
-   "ilk": "2026-12-24T10:16+00:00",
-   "son": "2026-12-24T11:46+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "France 24",
-     "baslik": "Ukraine: Foster families offer children a new home",
-     "link": "https://www.france24.com/en/video/20261224-ukraine-foster-families-offer-children-a-new-home",
-     "zaman": "2026-12-24T10:16+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "Ukraine: Foster families offer children a new home amid war",
-     "link": "https://www.france24.com/en/video/20261224-ukraine-foster-families-offer-children-a-new-home",
-     "zaman": "2026-12-24T11:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Australian mainland set for first white Christmas in 20 years",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "BBC World"
-   ],
-   "ilk": "2026-12-24T11:46+00:00",
-   "son": "2026-12-24T11:46+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "Australian mainland set for first white Christmas in 20 years",
-     "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-24T11:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trump leaves open whether he’ll sign AI chip export control bill",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "CNBC World"
-   ],
-   "ilk": "2026-12-24T11:46+00:00",
-   "son": "2026-12-24T11:46+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Trump leaves open whether he’ll sign AI chip export control bill",
-     "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-     "zaman": "2026-12-24T11:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Spain announces it will continue boycott of Eurovision over Israel",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-24T11:46+00:00",
-   "son": "2026-12-24T11:46+00:00",
-   "hikaye": [
-    "ispanya-siyaset"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Spain announces it will continue boycott of Eurovision over Israel",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaFVkWXZBc0xzOVdpSlZpUjlVbG05SnJWd29MM3hHOWt3N3kyY0FWNm9TTDhlTU1PZE9lUnN4ODJPNnc5M2lzUFdYVl92Y0ViNEpucVVOREdsZWNYZ2l2ZmJyem9HVmpzaC13THU1aFU2aU9jb3M0c0taNElVVFhzS25nc2FjUG9iZm9KVW5OVFFtTlpBX25IRzVsZEhRZ9IBowFBVV95cUxNSzY1RVJoYmFudUZ3Z0xDc1k4aDVVcjEzSnR2TTdMMEhlWmN0VzlwMFNvcGlwTFdmVnNlbndyamFYRlJUWmlrTEhWV2RVVGRCSnI2cThJMkpBcXlJMjd1alZ5OGE5a3lsYWdIejI4ZEUwQjFHRzFiay1CSnhLb1huVk83cVJnc1Z0WmdMY2tkRUpEM0pxRmJ4WVFYZGVreHpUcWo0?oc=5",
-     "zaman": "2026-12-24T11:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "US judge shields Americans working with ICC and Francesca Albanese",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Middle East Eye"
-   ],
-   "ilk": "2026-12-24T11:46+00:00",
-   "son": "2026-12-24T11:46+00:00",
-   "hikaye": [
-    "fransa-siyaset"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "US judge shields Americans working with ICC and Francesca Albanese",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHBpYTEzY2J6U2JiTmcta2I0bG9pWFZ5TVA5Y3VlSmlzdzcya2RFd0NHd3BxYy1saVA5SUQyVGE2VDN6d1ZZeXZHcVFTMFNWOTJoU3FWQmt5dTNkZjV3V3IxLTgxY09JeWZrY2hIR2lGME5UeDU3NndIeTllQUROU1ZVTndoVnN6SjVKNDFBQjRveWpab2pZbXd6UWY?oc=5",
-     "zaman": "2026-12-24T11:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Russian attacks kill 14, injure 93 across Ukraine over past day, leaving thousands without power on Christmas Eve",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-24T11:46+00:00",
-   "son": "2026-12-24T11:46+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Russian attacks kill 14, injure 93 across Ukraine over past day, leaving thousands without power on Christmas Eve",
-     "link": "https://kyivindependent.com/russian-attacks-kill-14-injure-93-across-ukraine-over-past-day-leaving-thousands-without-power-on-christmas-eve/",
-     "zaman": "2026-12-24T11:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Indian shares post worst week in 2 months on rate, oil woes",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-24T11:46+00:00",
-   "son": "2026-12-24T11:46+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Indian shares post worst week in 2 months on rate, oil woes",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ?oc=5",
-     "zaman": "2026-12-24T11:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-24T11:46+00:00",
-   "son": "2026-12-24T11:46+00:00",
-   "hikaye": [
-    "petrol-akaryakit",
-    "kripto"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZW1IZzRhUjBQYThMOEtyOGhKTEd2Zkk2QWw2R3ViNG9xZE9ISHJXNU9ZeXlEckFwMzc4aHNjNE1lSGtZaVhIY0hWWFN1MW8yTlJaNkRMYlBJOGFIOVlnY29qaEk1NlRLaGNXdjliQWw0SGZGMXFQR0owRDhZZURtV1JJNDNjRlAzZFlfb2ZpSlN5aFhLX1ZjQ2ZkOWRKcU1XYjBkNGVrTi1MX1QyWTJObVdYMA?oc=5",
-     "zaman": "2026-12-24T11:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Sandeep Garg, Dalmia Bharat Sugar & Industry: Profile and Biography",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-24T11:46+00:00",
-   "son": "2026-12-24T11:46+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Sandeep Garg, Dalmia Bharat Sugar & Industry: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4cnFHRXVKRldDUU1XdVd6SG5ja2tsUldud05CRFVzNjB3TGQ0emwtRWw5enQwSGRfdXo5MGp3YlNyUUlNSGl1bG00cXNYZnhTSFl0aXYtaHF3M0NoX1E?oc=5",
-     "zaman": "2026-12-24T11:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "China Extends US Trade Truce, Delaying Showdown Over Chip Curbs",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-24T11:46+00:00",
-   "son": "2026-12-24T11:46+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "China Extends US Trade Truce, Delaying Showdown Over Chip Curbs",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX2tKMkhLYVhiUU1udmxvVGh5bXlYM1J5LWtaaDZXOGFfcWRUV09RQ1pZVktyMW9WRmdBYk9XaEtBcU5WZEtnVVhTa1FkakxMTEtJV1l4Q09nVkswWFNQSU4zU0ZET3JwY1ZHMlpWakt2aU03WEpoaG5rUU5acmRtZzBMaUJQVVFBLThCU1RyQ2dZYWVJRW9KSVQ3WFo3SHdnUktKMy1BeFJQWVg1UHByTWhEeEVWVFU?oc=5",
-     "zaman": "2026-12-24T11:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Here's Where Nvidia Will Be by 2030",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "The Motley Fool"
-   ],
-   "ilk": "2026-12-24T11:46+00:00",
-   "son": "2026-12-24T11:46+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "The Motley Fool",
-     "baslik": "Here's Where Nvidia Will Be by 2030",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN0Uza3ZSM2NiYmsyQXR4dTJSQ3RnVXRkWHdtUzJEcGlCLWZQWG5TNl9WLUo1SmRUTnMyM0pXNF9EY1B6RzdCYUZ6TC1QU2RDeklhbjFuWWVYWHFUWXVDMUlLMGR6a1ZXLUtabkMxSnkxVDI1bjd0NS1vdGdVREU1Z2dZMA?oc=5",
-     "zaman": "2026-12-24T11:46+00:00"
     }
    ]
   }
