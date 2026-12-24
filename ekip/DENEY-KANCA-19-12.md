@@ -29,9 +29,27 @@
 | 21.12 | Petrol yıl sonunda 90 doların altına iner mi? (%42) | SUNUCU v3.1 | 43,9 sn |
 | 22.12 | ABD ile İran şubattan önce ateşkes ilan eder mi? (%6) | SUNUCU v3.1, lead 0 (soru sesi 0. sn) | 46,9 sn |
 | 23.12 | Emekli zammı yüzde 10,50'yi aşar mı? (%47) — açılışta asgari ücret sonucu (%52 dedik, oldu) | SUNUCU v3.1, lead 0 | 43,3 sn |
+| 24.12 | Çin nadir toprak kontrollerini geri getirir mi? (%14, önce %24) | SUNUCU v3.1, lead 0 | 45,9 sn |
 - 21.12 not: Pazartesi Haftanın Soruları W52 Reel'i deney süresince üretilmedi (günde tek Reel kuralı). W51 de atlanmıştı.
 - 21.12 Yusuf ekranı (20.12 sunucu Reel'i, ~21 sa): 136 görüntüleme, 118 kişi, ortalama izlenme 4 sn (55,7 sn'lik videoda), geçme oranı %77,3 (18.12 olay Reel'i %66,7 idi → sunucu daha kötü), etkileşim 0, takipçi olmayan %95,6; yaş 25–34 %51,5, 35–44 %24,3. Görüntülemeler 2 saatte değil 14 saatte doldu (tipikten yavaş).
 - Ara okuma (Yusuf 21.12 itirazıyla düzeltildi): 4 sn ortalama, izleyicinin videonun sonuna değil ilk saniyelerine bile kalmadığını gösterir; uzunluk hakkında hüküm vermez. Sorun ilk 2–4 sn. Süre kuralı değişmedi (konuya göre). Denenecek tek değişken: açılış (lead 0,6 → 0, soru sesi 0. saniyede).
 - 22.12 not: Açılış değişkeni uygulandı — lead 0; giriş sinyali (pembe gürültü + 55 Hz) kalktı, soru sesi ilk karede başlıyor. Kapak 0–2,8 sn ekranda; altyazı kapak süresince gizli (önceden soru altyazısı kapağın altına biniyordu). Ölçüm: 22.12'den itibaren 2. sn tutma ve geçme oranı 20–21.12 ile karşılaştırılır.
 - 22.12 akşam ham okuma (reels ızgarası, görüntüleme = oynatma sayısı, yaklaşık yaş): 22.12 Reel 27 (~10 sa); 21.12 Reel 43 (~34 sa); 20.12 Reel 141 (~58 sa); 19.12 149; 18.12 155. 21 ve 22.12'de erişim tabanın (~140–150) çok altında. Bu sayı yalnızca kaç kez oynatıldığını söyler; ilk saniyelerde kalma ya da geçme oranını göstermez, lead 0 değişkeni hakkında hüküm vermez. Neden (dağıtımın erken kesilmesi mi, saat mi, konu mu) Yusuf'un istatistik ekranı olmadan belirlenemez; 26.12 ölçümünde 21–22.12 için 'erişilen hesap' ve 'geçme oranı' ekranı gerekiyor.
 - 23.12 akşam ham okuma (ızgara, oynatma sayısı): 23.12 Reel 49 (~10 sa); 22.12 Reel 44 (~34 sa); 21.12 Reel 47 (~58 sa); 20.12 142; 19.12 150. 21–23.12 üç Reel de ~45–50 bandında; 23.12 aynı yaşta 22.12'nin (27) üstünde. Konu tekrarı tek başına açıklamıyor: 23.12 Türkiye/ekonomi konusuydu ve yine aynı bantta kaldı. Düşüş 21.12'den beri kalıcı görünüyor; nedeni istatistik ekranı olmadan ayrılamaz.
+
+## 26.12 ölçüm şablonu (24.12'de hazırlandı)
+Yusuf'tan her Reel için istatistik ekranı (Reel → Analizleri gör): görüntüleme, erişilen hesap, ort. izlenme süresi, geçme oranı, 3 sn'de kalma (izlenme grafiği), takipçi olmayan %, kaynak (Reels sekmesi / Keşfet / profil).
+
+| Reel | Açılış | Görüntüleme | Erişilen | Ort. süre | Geçme % | 2–3 sn tutma | Takipçi olmayan % |
+|---|---|---|---|---|---|---|---|
+| 18.12 olay (taban) | boş ilk kare | 145 | — | — | 66,7 | ~50 | 97,2 |
+| 19.12 olay v2 | kapak, lead yok | | | | | | |
+| 20.12 sunucu | kapak, lead 0,6 | 136 | 118 | 4 sn | 77,3 | | 95,6 |
+| 21.12 sunucu | kapak, lead 0,6 | | | | | | |
+| 22.12 sunucu | kapak, lead 0 | | | | | | |
+| 23.12 sunucu | kapak, lead 0 | | | | | | |
+| 24.12 sunucu | kapak, lead 0 | | | | | | |
+| 25.12 sunucu | kapak, lead 0 | | | | | | |
+
+Okuma kuralı: önce 'erişilen' (Instagram kaç kişiye gösterdi), sonra 'geçme %' ve 2–3 sn tutma (gösterilenler kaldı mı). Erişilen düştüyse sorun dağıtımda; erişilen aynı, geçme arttıysa sorun açılışta. Hedefler: 2 sn tutma ≥%65, Reel başına ≥2 etkileşim.
+
