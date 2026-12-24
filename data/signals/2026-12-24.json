@@ -227,6 +227,188 @@
     "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case"
    ],
    "yonlendirme": "Dosya 6. madde"
+  },
+  {
+   "id": "malezya-kral-bakan-emri",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "toplum-siyaset",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-21-malezya-fesih": [
+     25,
+     21
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0.22,
+   "K": 1,
+   "onem": 0.22,
+   "turkiye_bagi": 0,
+   "event": "Malezya Kralı Sultan İbrahim, Barisan Nasional'in hükümetten çekilmesinin ardından istifa eden bakanların 'istikrar için' görevde kalmasını emretti (saray açıklaması, 24.12); Anwar 218 milletvekilinden 126'sının desteğini koruduğunu, Savunma Bakanı Khaled Nordin'in başbakan yardımcılığının onaylandığını söyledi. UMNO emre uyan bakanı ihraçla tehdit etti, erken seçim çağrısını yineledi.",
+   "rationale": "Fesih sorusuna zayıf ters kanıt (LR 1/1,25): %25 → %21, sicile işlendi, hikâyeye iki rüzgâr satırı. Haber kapısı 3 (<4) → yayın yok, Zayıf Sinyal Defteri.",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row",
+    "https://www.usnews.com/news/world/articles/2026-12-23/malaysias-king-orders-cabinet-ministers-who-quit-to-remain-in-government (Reuters)",
+    "https://asia.nikkei.com/politics/malaysia-s-king-says-resigned-ministers-must-stay-in-government"
+   ],
+   "yonlendirme": "Zayıf sinyal (sicil güncellendi)"
+  },
+  {
+   "id": "husi-dogu-suudi-fuze",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-06-suudi-havalimani": [
+     43,
+     43
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "Suudi liderliğindeki koalisyon 24.12 sabahı Doğu Eyaleti'ne yönelen bir Husi balistik füzesini ve Riyad bölgesine yönelen dört İHA'yı düşürdüğünü açıkladı; enkaz düştü, yaralı yok (AA, Reuters, Al Jazeera). Husiler Riyad'da bir santral ile Riyad ve Yanbu rafinerilerini vurduklarını iddia etti (Suudi teyidi yok). Havalimanı durdurması bildirilmedi.",
+   "rationale": "Süren saldırı dizisinin devamı, resmî uçuş durdurması yok → havalimanı sorusu oynamadı (LR <1,2). Yanbu rafineri isabeti iddiası tek taraflı → izleme.json. Zayıf sinyal.",
+   "sources": [
+    "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-ballistic-missile-targeting-eastern-saudi-arabia/4169286",
+    "https://www.usnews.com/news/world/articles/2026-12-23/saudi-led-coalition-intercepts-houthi-missile-as-group-claims-attacks-on-kingdom (Reuters)",
+    "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz"
+   ],
+   "yonlendirme": "Zayıf sinyal + izleme"
+  },
+  {
+   "id": "cin-sahil-guvenlik-tayvan-dogu",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "tayvan",
+   "delta": 0,
+   "sorular": {
+    "on-tayvan-adli-tatbikat": [
+     55,
+     55
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Çin, Tayvan'ın doğusunda 'yargı yetkisini' göstermek amacıyla sahil güvenlik devriyesi ve deniz tatbikatı yaptı (akış: 2 yayıncı; ikinci 'kolluk operasyonu').",
+   "rationale": "Doğu Tiyatro Komutanlığı'nın kod adlı ortak tatbikatı değil; soru kriterine girmiyor, sayı oynamaz. Ateşkes uzatmasıyla aynı gün olması kayda değer. Zayıf sinyal.",
+   "sources": [
+    "akış kümesi 24.12 02:31 UTC (2 yayıncı)",
+    "https://www.aspistrategist.org.au/more-salami-slicing-now-china-mounts-coast-guard-patrols-east-of-taiwan/"
+   ],
+   "yonlendirme": "Zayıf sinyal"
+  },
+  {
+   "id": "benzin-zammi-24-12",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "turkiye-ekonomi",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-11-11-motorin-90": [
+     24,
+     24
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 3,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "event": "Benzine 24.12 00:01'den geçerli 2,40 TL zam; İstanbul benzin 77,40, motorin 89,20 TL (22.12'deki 3,15 TL motorin zammından sonra değişmedi). Sabah taramasının penceresine düşüyordu ama işlenmemişti.",
+   "rationale": "Beklenen zam; açık benzin sorusu yok, motorin-90 sorusu oynamaz (motorin sabit). Akşam Dosya'da Basra/petrol maddesine tek cümle olarak eklenebilir; ayrı madde değil.",
+   "sources": [
+    "https://www.finansopia.com/ekonomi/benzine-2-lira-40-kurusluk-zam-geldi/",
+    "https://www.karar.com/ekonomi-haberleri/akaryakita-iki-gun-arayla-ikinci-zam-motorinin-ardindan-sira-benzine-2091994",
+    "https://www.sozcu.com.tr/akaryakitta-tabelalar-bir-kez-daha-degisti-p393140"
+   ],
+   "yonlendirme": "Zayıf sinyal (Dosya 1. maddeye not önerisi)"
+  },
+  {
+   "id": "hasina-donus-iddiasi",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "toplum-siyaset",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Bangladeş'in devrik başbakanının yardımcısı, Hindistan'daki sürgünün cumartesi biteceğini söyledi (daha önce 16.12 ve 25–27.12 tarihleri duyurulmuştu).",
+   "rationale": "kırmızı çizgi — olasılık yok (adı geçen kişinin hukuki durumu: gıyabi mahkûmiyet). Yalnız yardımcı beyanı, gerçekleşme teyidi yok → izleme.json.",
+   "sources": [
+    "akış kümesi 24.12 02:00 UTC (2 yayıncı)",
+    "https://deccanherald.com/world/asia/will-return-to-bangladesh-any-day-from-december-25-to-27-sheikh-hasina-announces-homecoming-4263172"
+   ],
+   "yonlendirme": "Kırmızı çizgi + izleme"
+  },
+  {
+   "id": "ogle-diger-24-12",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "cesitli",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-19-ukrayna-karadeniz-ateskes": [
+     70,
+     70
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Ukrayna: ABD Noel ateşkesine uyumu izleyecek mekanizma kurdu (2 yayıncı); BOJ Başkanı faiz artışı zamanlamasında yapay zekâyı belirleyici etken saydı; FT: ABD'den Avrupa'ya 13 yılda 45 milyar dolarlık LNG satışı planı; Kuzeybatı Pakistan'da cenazede bombalı saldırı (en az 13 ölü) — kırmızı çizgi, olasılık yok.",
+   "rationale": "Hiçbiri açık soruyu LR ≥1,2 ile oynatmıyor; haber kapısı <4. Zayıf sinyal.",
+   "sources": [
+    "akış kümeleri 24.12 04:46–08:16 UTC"
+   ],
+   "yonlendirme": "Zayıf sinyal"
   }
- ]
+ ],
+ "ogle": {
+  "t": "2026-12-24 12:10 TSİ",
+  "pencere": "24.12 04:00 → 12:10 TSİ",
+  "ozet": "Ana akış ya da Dosya adayı yok. 6 kayıt: 1 sicil güncellemesi (Malezya fesih %25→%21), 4 zayıf sinyal, 1 kırmızı çizgi + izleme; 2 izleme kaydı."
+ }
 }
