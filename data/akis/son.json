@@ -1,11 +1,12 @@
 {
- "guncelleme": "2026-12-24T15:16+00:00",
+ "guncelleme": "2026-12-24T15:31+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2185,
+ "kume_sayisi": 2180,
  "hatali_akislar": {
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 160,
+ "iki_kaynakli": 159,
  "kumeler": [
   {
    "baslik": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
@@ -152,27 +153,38 @@
   },
   {
    "baslik": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
-   "kaynak_sayisi": 6,
+   "kaynak_sayisi": 5,
    "kaynaklar": [
     "AP News",
+    "Anadolu (EN)",
     "BBC World",
-    "CNBC Top",
-    "CNBC World",
     "Kyiv Independent",
     "The Times of Israel"
    ],
-   "ilk": "2026-12-23T23:31+00:00",
+   "ilk": "2026-12-23T20:31+00:00",
    "son": "2026-12-24T15:16+00:00",
    "hikaye": [
     "rusya-ukrayna"
    ],
-   "puan": 14.5,
+   "puan": 12.5,
    "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "SpaceX says it capped Starlink use in Ukraine to curb drone warfare",
+     "link": "https://www.aa.com.tr/en/russia-ukraine-war/spacex-says-it-capped-starlink-use-in-ukraine-to-curb-drone-warfare/4169178",
+     "zaman": "2026-12-23T20:31+00:00"
+    },
     {
      "kaynak": "AP News",
      "baslik": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ29KbGtWV3R3SUR2Ym9qYWNmLXU2aDZtY3RXYlJ1cHhueDFvbDR5cS1IdGRJV2xHOG5sWlRaYVRnMS1Fb1lLT0lNSzhibk5wS0l2RkNLRlBlc3dJQU94UFEtWUNUbXpsY2FxZGo2Tk5PMVdnMUIzelFjend1WnNJZFl3Q3hoWXBVTWhvMm5vNW1uWnhNN3Z0X2VjeXlJR0hlQVdQYzNnOThBT1paYWhhaUxnSVpTTHpVVlZzU09ValpUbnc?oc=5",
      "zaman": "2026-12-23T23:31+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-24T00:16+00:00"
     },
     {
      "kaynak": "BBC World",
@@ -187,18 +199,6 @@
      "zaman": "2026-12-24T14:46+00:00"
     },
     {
-     "kaynak": "CNBC Top",
-     "baslik": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-     "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-     "zaman": "2026-12-24T15:01+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-     "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-     "zaman": "2026-12-24T15:01+00:00"
-    },
-    {
      "kaynak": "Kyiv Independent",
      "baslik": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
      "link": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/",
@@ -207,45 +207,27 @@
    ]
   },
   {
-   "baslik": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+   "baslik": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
    "kaynak_sayisi": 5,
    "kaynaklar": [
     "Al Jazeera",
-    "Anadolu (EN)",
-    "BBC World",
-    "France 24",
-    "Guardian World"
+    "Bloomberg.com",
+    "CNBC Top",
+    "CNBC World",
+    "France 24"
    ],
-   "ilk": "2026-12-23T19:28+00:00",
-   "son": "2026-12-24T11:46+00:00",
+   "ilk": "2026-12-23T20:31+00:00",
+   "son": "2026-12-24T15:01+00:00",
    "hikaye": [
     "rusya-ukrayna"
    ],
    "puan": 12.5,
    "linkler": [
     {
-     "kaynak": "Guardian World",
-     "baslik": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-     "link": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-     "zaman": "2026-12-23T19:28+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-     "link": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-     "zaman": "2026-12-23T19:28+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "SpaceX says it capped Starlink use in Ukraine to curb drone warfare",
-     "link": "https://www.aa.com.tr/en/russia-ukraine-war/spacex-says-it-capped-starlink-use-in-ukraine-to-curb-drone-warfare/4169178",
+     "kaynak": "Bloomberg.com",
+     "baslik": "SpaceX Offers More Detail on Why It Slowed Starlink in Ukraine",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2FyQ0k4LWk3Z2RqRmlFZDRTek50SWZHUkVBYUZROUl2Z291Tmk1bHp2R2VheV9fZGFHWUF4bWd2NE5QcUZqZEVtZkVlQTltb2p5MG5xNkxPWG5zU3VYQjZPYjhXM25MdXNjMkdGWmhnaHB3ZWc4cE02Z3U2dDZoRzJBWnFxbWNLMUFTdzdaOVUzMUJ2Z3NkeWFPT0s5eVA5ekVja1p4YzRJV2d6MlE?oc=5",
      "zaman": "2026-12-23T20:31+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-24T00:16+00:00"
     },
     {
      "kaynak": "Al Jazeera",
@@ -258,6 +240,18 @@
      "baslik": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
      "link": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
      "zaman": "2026-12-24T11:46+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+     "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+     "zaman": "2026-12-24T15:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+     "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+     "zaman": "2026-12-24T15:01+00:00"
     }
    ]
   },
@@ -604,55 +598,6 @@
      "baslik": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
      "zaman": "2026-12-24T13:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World",
-    "NPR World",
-    "Reuters"
-   ],
-   "ilk": "2026-12-23T19:31+00:00",
-   "son": "2026-12-24T02:16+00:00",
-   "hikaye": [
-    "abd-iran-savasi",
-    "petrol-akaryakit"
-   ],
-   "puan": 9.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Trump says 'no immediate plan' for new military action against Iran",
-     "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-     "zaman": "2026-12-23T19:31+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Trump says 'no immediate plan' for new military action against Iran",
-     "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-     "zaman": "2026-12-23T19:31+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
-     "zaman": "2026-12-23T21:16+00:00"
-    },
-    {
-     "kaynak": "NPR World",
-     "baslik": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-     "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-     "zaman": "2026-12-23T23:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-     "zaman": "2026-12-24T02:16+00:00"
     }
    ]
   },
@@ -1072,41 +1017,6 @@
    ]
   },
   {
-   "baslik": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "TechCrunch",
-    "The Verge",
-    "Yahoo Finance"
-   ],
-   "ilk": "2026-12-23T19:46+00:00",
-   "son": "2026-12-24T12:31+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "Tesla delivers first Cybercab to private individual",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORTVCdkhRUzg4cDhxZlpvX0VrMHR3M2JaNDBFRjBYZC1oQlhhRDZUYlFadkhLbnd2djRLVHlQLVpQSFVlYUxVaXQxc1RfTGppRVhfS3FYaWhseExTQTVmSTJNclE2Z2gydnJzajhHNGRNSlpSYklUSGJseVJ0TXJvRGNERk1OS09oaF9zYzlyVVVvODlqaklkd3VSOTEtcUFSYzh2dDV2NmlmQm94?oc=5",
-     "zaman": "2026-12-23T19:46+00:00"
-    },
-    {
-     "kaynak": "TechCrunch",
-     "baslik": "Tesla delivers its first Cybercab to a private customer",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWG9PcUFaSG83ZzNnYkFMVDJPT0xVUXNxVm5Od1BDaDkyYjFkcXROOFNaaDhxY2RILXM0ODViTzFSQkgydlBmSzczalFZY2E5VHNxekg5MUdYZGhxSmVQbnp6RGN1SkFsVXEwLTZtVkdZVWlEcmxZcjdUdkZsX1RMT2hRWGFKb29VN2JUTlpyeG95TkZv?oc=5",
-     "zaman": "2026-12-23T20:46+00:00"
-    },
-    {
-     "kaynak": "The Verge",
-     "baslik": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZGIwakhVQUVjNHJwLWNic21SZWUyNHJDTlAyV0V6cUY5VExkS2pMTHh1ekJVQzBlQ2FtZGFlMFJDdTNuRVpvNUVTUVJIbVlKN1I5dkpaUGVXcWRDeUk1OG5vbUJFT0lLWldIRHRBa3NRRUtJN2lBZzNaWFlqZXhaMXk5R1EzaDRLM1k3OHVnV19lQ1oxaERnRzgtX1RWdVVaZzFUTlZtR2hUQzdRUVlvRGhxNA?oc=5",
-     "zaman": "2026-12-24T12:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "MSB’den S-400 açıklaması: S-400’lerin sahipliğinden çıkma sürecini başlattık",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1371,41 +1281,6 @@
    ]
   },
   {
-   "baslik": "Canada to summon Russian ambassador after strike damages diplomatic accommodation in Kyiv",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Euronews",
-    "Kyiv Independent",
-    "The Kyiv Independent"
-   ],
-   "ilk": "2026-12-23T19:16+00:00",
-   "son": "2026-12-24T01:46+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Canada summons Russian ambassador after Kyiv strike damages diplomatic building",
-     "link": "https://www.euronews.com/2026/12/23/canada-summons-russian-ambassador-after-kyiv-strike-damages-diplomatic-building",
-     "zaman": "2026-12-23T19:16+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Canada to summon Russian ambassador after strike damages diplomatic accommodation in Kyiv",
-     "link": "https://kyivindependent.com/canada-to-summon-russian-ambassador-after-strike-damages-diplomatic-accommodation-in-kyiv/",
-     "zaman": "2026-12-23T20:01+00:00"
-    },
-    {
-     "kaynak": "The Kyiv Independent",
-     "baslik": "Canada to summon Russian ambassador after strike damages diplomatic accommodation in Kyiv",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZUlRSnd5WkVDMFN1QzBQeFVOQ3FucHFmNkl1OG9CQjBIRmUyd2dqcWJ1VFRKNjNDa3ljdmZUMkJmRi1oNkNHUzBfRThCc2ZTWmJGeUh2VGlqcm5aSVBwZW9Md3h6dlJGUEYtVmVPM0UwcGViUjFFRjZ2YVhYaDBUb0x4ZW4tX0k4ZllKNGdOeGtzX2V5a3ZieERWY1RKeG9QakhValByS3hlMWpMQVdOZVJUdmVOeXZueWc?oc=5",
-     "zaman": "2026-12-24T01:46+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Workers rebuild large Christmas tree in Beirut torched during protests by Hezbollah supporters",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1656,22 +1531,22 @@
     "France 24",
     "© Charly Triballeau, AFP"
    ],
-   "ilk": "2026-12-23T19:31+00:00",
+   "ilk": "2026-12-23T21:16+00:00",
    "son": "2026-12-24T12:31+00:00",
    "hikaye": [],
    "puan": 7,
    "linkler": [
     {
-     "kaynak": "AP News",
-     "baslik": "UN set to give final approval to Catherine Pollard as caretaker secretary-general",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTdOT2pwWG5tYTI3Z0VMZ1U1LWR6NTd5OVdkWVBqaXVqdzBPVkxKSUNXZ3dWQ1k2bkdabHozMkJtZWVoTG1mbzRBblFfeGRIZmNCVWJZMG5RMm9oZEs2SDZtZVVrci0zaTdSdDU0MVA4TVJEemFlOXFPNk8wdDUxQ3J0TkY4aWlYR1lXTWJsTXZNaWdUNXZUNzFTQzJhZExwbWxnUmZFWXZ4NTg?oc=5",
-     "zaman": "2026-12-23T19:31+00:00"
-    },
-    {
      "kaynak": "© Charly Triballeau, AFP",
      "baslik": "UN gives final approval to Catherine Pollard as caretaker secretary-general",
      "link": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
      "zaman": "2026-12-23T21:16+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Catherine Pollard appointed as UN Caretaker Secretary-General",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVDU4SGpvdFR3MkFjcDNFRGdlWlFtNDd0WEFXZ0JOQ2JlNkkydXlaSU9XXzV2SzJDblAzU0x5WkxyUDQ3a3piN2wtcWllb0I2MDBwdUoxOVBjUEF1VExodjFrQkU5MDliM0hqXzd0ME1MM2xGQkFLbDZqTDBxdnBhdktHclVFWTZDblY5RTU1WEktWGc4Nmk0UHVtaTlQSk5wNGc4ZzdsVVlHUlNuQVE0TVB1TDBoaG9uYUtZ?oc=5",
+     "zaman": "2026-12-24T07:01+00:00"
     },
     {
      "kaynak": "© Charly Triballeau, AFP",
@@ -1846,6 +1721,34 @@
      "baslik": "Afghanistan claims retaliatory strikes on Pakistan",
      "link": "https://www.dw.com/en/afghanistan-claims-retaliatory-strikes-on-pakistan/a-80290910?maca=en-rss-en-all-1573-rdf",
      "zaman": "2026-12-24T10:38+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-24T15:31+00:00",
+   "son": "2026-12-24T15:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+     "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+     "zaman": "2026-12-24T15:31+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+     "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+     "zaman": "2026-12-24T15:31+00:00"
     }
    ]
   },
@@ -2248,6 +2151,34 @@
      "baslik": "Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
      "zaman": "2026-12-24T12:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "TechCrunch",
+    "The Verge"
+   ],
+   "ilk": "2026-12-23T20:46+00:00",
+   "son": "2026-12-24T12:31+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "TechCrunch",
+     "baslik": "Tesla delivers its first Cybercab to a private customer",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWG9PcUFaSG83ZzNnYkFMVDJPT0xVUXNxVm5Od1BDaDkyYjFkcXROOFNaaDhxY2RILXM0ODViTzFSQkgydlBmSzczalFZY2E5VHNxekg5MUdYZGhxSmVQbnp6RGN1SkFsVXEwLTZtVkdZVWlEcmxZcjdUdkZsX1RMT2hRWGFKb29VN2JUTlpyeG95TkZv?oc=5",
+     "zaman": "2026-12-23T20:46+00:00"
+    },
+    {
+     "kaynak": "The Verge",
+     "baslik": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZGIwakhVQUVjNHJwLWNic21SZWUyNHJDTlAyV0V6cUY5VExkS2pMTHh1ekJVQzBlQ2FtZGFlMFJDdTNuRVpvNUVTUVJIbVlKN1I5dkpaUGVXcWRDeUk1OG5vbUJFT0lLWldIRHRBa3NRRUtJN2lBZzNaWFlqZXhaMXk5R1EzaDRLM1k3OHVnV19lQ1oxaERnRzgtX1RWdVVaZzFUTlZtR2hUQzdRUVlvRGhxNA?oc=5",
+     "zaman": "2026-12-24T12:31+00:00"
     }
    ]
   },
@@ -2707,74 +2638,6 @@
    ]
   },
   {
-   "baslik": "Shares advance on US-China trade truce extension and oil prices fall",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-24T03:31+00:00",
-   "son": "2026-12-24T09:25+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGJQRmV4VjJRMEJrZnB6ektia09mR0lnOGVWZ2tPNk1mR3I5QzYxdGppbmdCbV9GV1VnTVYtYVkxNmhvSmI3Q2Z4NnFWYTNXUDRzN3lmZDQ3anJqdnRfQUo4bjZ2RjhTbzRyUWNBYTNLTWpXMUF1eGxfaFRjWVBVc0s1TUpHLU0tMjB2ZDlTZFQtNWRRT09ucDZVQ0k2Y1JtdHBUUXVjclE1SVp0dmlJaXZaQQ?oc=5",
-     "zaman": "2026-12-24T03:31+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Asian shares advance on US-China trade truce extension and a rally by US stocks",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMFlxRDlZMjlOSjdmR05KaGtfVnFBdE50bFl3dWZmNlhsVlE3elhLOTBzRUhjazZkS3lNemREOWllTzhBeFdSWFU3d24xWUdsMHNqaWVhMkJqa3FEeGJaUGxyRVRLY3NVTml1Q0RYQjc1TUJMRHJkcWFsNW5hckdsbTRrNFh3bl9sRk1JbjY3ay1YOTMzU3FOMG03eTlEYmM?oc=5",
-     "zaman": "2026-12-24T05:16+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Shares advance on US-China trade truce extension and oil prices fall",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMFlxRDlZMjlOSjdmR05KaGtfVnFBdE50bFl3dWZmNlhsVlE3elhLOTBzRUhjazZkS3lNemREOWllTzhBeFdSWFU3d24xWUdsMHNqaWVhMkJqa3FEeGJaUGxyRVRLY3NVTml1Q0RYQjc1TUJMRHJkcWFsNW5hckdsbTRrNFh3bl9sRk1JbjY3ay1YOTMzU3FOMG03eTlEYmM?oc=5",
-     "zaman": "2026-12-24T09:25+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "CANLI| Trabzonspor - Sebatspor maçı ne zaman, saat kaçta, hangi kanalda? (Muhtemel 11'ler)",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Fanatik",
-    "Habertürk"
-   ],
-   "ilk": "2026-12-24T08:01+00:00",
-   "son": "2026-12-24T09:16+00:00",
-   "hikaye": [
-    "turkiye-ekonomi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Fanatik",
-     "baslik": "CANLI | Beşiktaş - Eskişehirspor kupa maçı ne zaman, saat kaçta, hangi kanalda? (Muhtemel 11'ler)",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUDJQMDhldHZVQktWMkNpa3dMbUxma0pqNjBJNWhXLVoxT1M1RGVkZVNnc2dKUHAzNDZjZjZpMjU0cHdCQXRwVnBNeE9OWmxaTW85cGo5a2pVYnV1cHZ6Vzk3NGF1c3IybWl6aWE4LXBZTlJIZWlfV2hUd2NIaEFOT05ZbzhzM0VRNU1JMVMyeWdXWlZJcEExREZDMVlPa1VlUHZacURWcHJjN0kxZTFSd0JXM3NsbWl5RlFwVUtYR2w3UUM1dy1mVHh3?oc=5",
-     "zaman": "2026-12-24T08:01+00:00"
-    },
-    {
-     "kaynak": "Habertürk",
-     "baslik": "Beşiktaş Eskişehirspor maçı ne zaman, saat kaçta? Hangi kanalda CANLI yayınlanacak? (Ziraat Türkiye Kupası)",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWEUwVWVILWRNeEx0MnotTnNfLVNMeEJTZjJwWUlRNjFWdXZ5bDBJaGFxZVJ4UEpoa1hkQUNoMThlaDhNT0dOczVkVWZkcXc3YWJPSG5hNkdkaUJRaFphbk5QMFBqN09YRVlMcU9QZFd4U1N0VHNlRTBJXzJmUUZSV25TNlpKX1BKS3dYaTVYWXExYm9HSkt1VkNOdmd0NXNXVWpFRnRrUUR2MGx6RXNRM2R0UF9CYmlzVHh3clR3V0dRVG9xNGNXeFJsUW9pdVgzcEtzQldDZGU?oc=5",
-     "zaman": "2026-12-24T08:46+00:00"
-    },
-    {
-     "kaynak": "Fanatik",
-     "baslik": "CANLI| Trabzonspor - Sebatspor maçı ne zaman, saat kaçta, hangi kanalda? (Muhtemel 11'ler)",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbXF4S1lDWDl3T3Uyc0Q1bC1SaWFCaGVRRnRncmVKSldhYUF2Vi16aFZ5aG03cXJkTHdIRnNPRktkVmtQQzVMUThscDI2SEkxWDdCbnlRbTVEMGtMVF84clFRdTB4QTNNZlpiWTdKSFEwLUIyRjJVbTVKcThVdXRvVWJUTDVUTHBZdXEtTFlfQnpLU3MzUlVULXZ0Zl9fLVl4dXhhT0N1RHdZRnlHUDg4WFBQbVlLeVIyNTZvTFdEbWVVTEJHTWc?oc=5",
-     "zaman": "2026-12-24T09:16+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "3 killed, 3 injured in warehouse collapse in Texas",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2882,39 +2745,6 @@
      "baslik": "Bodies of four peacekeepers killed in Israeli strike arrive in Nepal, Israel's deputy FM to visit Kathmandu",
      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPakhYcWk3cGdOS1hBNFA1WnktN1BwTEhCSmh5aV9UXzh6d1RVbnYxbEZGc0RzTmJweVQ3X3BLOXZxb1lkbnBlQmZSbTVpcm1LZUJyWVUwdFE1V0o0NXJQaFIyQkJKSU94UVZjblpOcDZGREtCSGRPN1QyRWdfVzRUYUJlUG9zbXJ4MlJEV203STlldE5JOHd3bE5FSTAwWlNYRFpFbVZmV055RkNid1RjZUtfdmtFRy1zVXZERkRqdFBVZjVPVlA2QV85aEQ5SWZlcXJScHpFNWlZTXAzV3BBXzFOeWJVdw?oc=5",
      "zaman": "2026-12-24T07:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Catherine Pollard appointed as UN Caretaker Secretary-General",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "Euronews",
-    "UN News"
-   ],
-   "ilk": "2026-12-23T21:46+00:00",
-   "son": "2026-12-24T07:01+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "UN appoints Catherine Pollard as interim secretary-general",
-     "link": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
-     "zaman": "2026-12-23T21:46+00:00"
-    },
-    {
-     "kaynak": "UN News",
-     "baslik": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jZ3E0NVhGR3dZT2VjeGtqZXJHcUxfYmpFMDFZODVXcWhqOTR3dEhGTm83SzRWaEJsUFdOYnRyZllpclJTNzNSOWs0NDZXM3hCNUZGc0VLWQ?oc=5",
-     "zaman": "2026-12-24T00:46+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Catherine Pollard appointed as UN Caretaker Secretary-General",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVDU4SGpvdFR3MkFjcDNFRGdlWlFtNDd0WEFXZ0JOQ2JlNkkydXlaSU9XXzV2SzJDblAzU0x5WkxyUDQ3a3piN2wtcWllb0I2MDBwdUoxOVBjUEF1VExodjFrQkU5MDliM0hqXzd0ME1MM2xGQkFLbDZqTDBxdnBhdktHclVFWTZDblY5RTU1WEktWGc4Nmk0UHVtaTlQSk5wNGc4ZzdsVVlHUlNuQVE0TVB1TDBoaG9uYUtZ?oc=5",
-     "zaman": "2026-12-24T07:01+00:00"
     }
    ]
   },
@@ -3096,39 +2926,6 @@
    ]
   },
   {
-   "baslik": "US judge halts Trump administration’s bid to expel Somali refugees",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "Al Jazeera",
-    "Middle East Eye"
-   ],
-   "ilk": "2026-12-23T19:31+00:00",
-   "son": "2026-12-24T01:46+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbTRtdTZmaEh2MEFaRUJ3NXMzYXFLZ3liNVdNQUVJUjVESXJob0IwVzVNZjA0akFFUUJlUnpUODBDUk9fdG5BOW1tTHR6ZmM2Rm5QdHdRLVY4ODhPY1BVTkZrWVlCWVRtb2xhQmduTHpFbW9oRGw1SV9MZXVLNTRvTlBGLXpES2RURHFsSXBiZmVzSmhGb09yWTMxaURBa1NaQ1E?oc=5",
-     "zaman": "2026-12-23T19:31+00:00"
-    },
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "US federal judge blocks Trump attempt to deport thousands of Somali refugees",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWVFWSm5xZF8tWWxoZnhGelBNWk02VEtDTVdmalBQZU4zQlp1bHdTQXE4LVhmcHE0cWg4U0t5X2hXT1FMbnp5ekhqTEV2Vk5LQWNrX1hnRFlzR3VXTkdGMnBZTjg1RE83WHVtMlVabGFrblNHNEt1bVN2YndZLTEtMzVjSUxrRl9mM3lIT0NRMW96amVUWFVuZG5BUTBzTlZCeGF2bFpLV2s?oc=5",
-     "zaman": "2026-12-23T22:03+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "US judge halts Trump administration’s bid to expel Somali refugees",
-     "link": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
-     "zaman": "2026-12-24T01:46+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Hapur Sankalp Rally : PM Modi highlights farmer welfare , fertiliser subsidy , trade deals ; targets Congress - SP over supply rumours",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3158,6 +2955,74 @@
      "baslik": "Hapur Sankalp Rally : PM Modi highlights farmer welfare , fertiliser subsidy , trade deals ; targets Congress - SP over supply rumours",
      "link": "http://www.batonrougepost.com/news/279521247/hapur-sankalp-rally-pm-modi-highlights-farmer-welfare-fertiliser-subsidy-trade-deals-targets-congress-sp-over-supply-rumours",
      "zaman": "2026-12-23T21:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Shares advance on US-China trade truce extension and oil prices fall",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-24T03:31+00:00",
+   "son": "2026-12-24T09:25+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGJQRmV4VjJRMEJrZnB6ektia09mR0lnOGVWZ2tPNk1mR3I5QzYxdGppbmdCbV9GV1VnTVYtYVkxNmhvSmI3Q2Z4NnFWYTNXUDRzN3lmZDQ3anJqdnRfQUo4bjZ2RjhTbzRyUWNBYTNLTWpXMUF1eGxfaFRjWVBVc0s1TUpHLU0tMjB2ZDlTZFQtNWRRT09ucDZVQ0k2Y1JtdHBUUXVjclE1SVp0dmlJaXZaQQ?oc=5",
+     "zaman": "2026-12-24T03:31+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Asian shares advance on US-China trade truce extension and a rally by US stocks",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMFlxRDlZMjlOSjdmR05KaGtfVnFBdE50bFl3dWZmNlhsVlE3elhLOTBzRUhjazZkS3lNemREOWllTzhBeFdSWFU3d24xWUdsMHNqaWVhMkJqa3FEeGJaUGxyRVRLY3NVTml1Q0RYQjc1TUJMRHJkcWFsNW5hckdsbTRrNFh3bl9sRk1JbjY3ay1YOTMzU3FOMG03eTlEYmM?oc=5",
+     "zaman": "2026-12-24T05:16+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Shares advance on US-China trade truce extension and oil prices fall",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMFlxRDlZMjlOSjdmR05KaGtfVnFBdE50bFl3dWZmNlhsVlE3elhLOTBzRUhjazZkS3lNemREOWllTzhBeFdSWFU3d24xWUdsMHNqaWVhMkJqa3FEeGJaUGxyRVRLY3NVTml1Q0RYQjc1TUJMRHJkcWFsNW5hckdsbTRrNFh3bl9sRk1JbjY3ay1YOTMzU3FOMG03eTlEYmM?oc=5",
+     "zaman": "2026-12-24T09:25+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "CANLI| Trabzonspor - Sebatspor maçı ne zaman, saat kaçta, hangi kanalda? (Muhtemel 11'ler)",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Fanatik",
+    "Habertürk"
+   ],
+   "ilk": "2026-12-24T08:01+00:00",
+   "son": "2026-12-24T09:16+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Fanatik",
+     "baslik": "CANLI | Beşiktaş - Eskişehirspor kupa maçı ne zaman, saat kaçta, hangi kanalda? (Muhtemel 11'ler)",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUDJQMDhldHZVQktWMkNpa3dMbUxma0pqNjBJNWhXLVoxT1M1RGVkZVNnc2dKUHAzNDZjZjZpMjU0cHdCQXRwVnBNeE9OWmxaTW85cGo5a2pVYnV1cHZ6Vzk3NGF1c3IybWl6aWE4LXBZTlJIZWlfV2hUd2NIaEFOT05ZbzhzM0VRNU1JMVMyeWdXWlZJcEExREZDMVlPa1VlUHZacURWcHJjN0kxZTFSd0JXM3NsbWl5RlFwVUtYR2w3UUM1dy1mVHh3?oc=5",
+     "zaman": "2026-12-24T08:01+00:00"
+    },
+    {
+     "kaynak": "Habertürk",
+     "baslik": "Beşiktaş Eskişehirspor maçı ne zaman, saat kaçta? Hangi kanalda CANLI yayınlanacak? (Ziraat Türkiye Kupası)",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWEUwVWVILWRNeEx0MnotTnNfLVNMeEJTZjJwWUlRNjFWdXZ5bDBJaGFxZVJ4UEpoa1hkQUNoMThlaDhNT0dOczVkVWZkcXc3YWJPSG5hNkdkaUJRaFphbk5QMFBqN09YRVlMcU9QZFd4U1N0VHNlRTBJXzJmUUZSV25TNlpKX1BKS3dYaTVYWXExYm9HSkt1VkNOdmd0NXNXVWpFRnRrUUR2MGx6RXNRM2R0UF9CYmlzVHh3clR3V0dRVG9xNGNXeFJsUW9pdVgzcEtzQldDZGU?oc=5",
+     "zaman": "2026-12-24T08:46+00:00"
+    },
+    {
+     "kaynak": "Fanatik",
+     "baslik": "CANLI| Trabzonspor - Sebatspor maçı ne zaman, saat kaçta, hangi kanalda? (Muhtemel 11'ler)",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbXF4S1lDWDl3T3Uyc0Q1bC1SaWFCaGVRRnRncmVKSldhYUF2Vi16aFZ5aG03cXJkTHdIRnNPRktkVmtQQzVMUThscDI2SEkxWDdCbnlRbTVEMGtMVF84clFRdTB4QTNNZlpiWTdKSFEwLUIyRjJVbTVKcThVdXRvVWJUTDVUTHBZdXEtTFlfQnpLU3MzUlVULXZ0Zl9fLVl4dXhhT0N1RHdZRnlHUDg4WFBQbVlLeVIyNTZvTFdEbWVVTEJHTWc?oc=5",
+     "zaman": "2026-12-24T09:16+00:00"
     }
    ]
   },
@@ -3411,6 +3276,69 @@
      "baslik": "Finland shoots down flying object, probes suspected airspace violation",
      "link": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
      "zaman": "2026-12-24T04:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "NPR World",
+    "Reuters"
+   ],
+   "ilk": "2026-12-23T21:16+00:00",
+   "son": "2026-12-24T02:16+00:00",
+   "hikaye": [
+    "abd-iran-savasi",
+    "petrol-akaryakit"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+     "zaman": "2026-12-23T21:16+00:00"
+    },
+    {
+     "kaynak": "NPR World",
+     "baslik": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+     "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+     "zaman": "2026-12-23T23:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+     "zaman": "2026-12-24T02:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Canada to summon Russian ambassador after strike damages diplomatic accommodation in Kyiv",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Kyiv Independent",
+    "The Kyiv Independent"
+   ],
+   "ilk": "2026-12-23T20:01+00:00",
+   "son": "2026-12-24T01:46+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "Canada to summon Russian ambassador after strike damages diplomatic accommodation in Kyiv",
+     "link": "https://kyivindependent.com/canada-to-summon-russian-ambassador-after-strike-damages-diplomatic-accommodation-in-kyiv/",
+     "zaman": "2026-12-23T20:01+00:00"
+    },
+    {
+     "kaynak": "The Kyiv Independent",
+     "baslik": "Canada to summon Russian ambassador after strike damages diplomatic accommodation in Kyiv",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZUlRSnd5WkVDMFN1QzBQeFVOQ3FucHFmNkl1OG9CQjBIRmUyd2dqcWJ1VFRKNjNDa3ljdmZUMkJmRi1oNkNHUzBfRThCc2ZTWmJGeUh2VGlqcm5aSVBwZW9Md3h6dlJGUEYtVmVPM0UwcGViUjFFRjZ2YVhYaDBUb0x4ZW4tX0k4ZllKNGdOeGtzX2V5a3ZieERWY1RKeG9QakhValByS3hlMWpMQVdOZVJUdmVOeXZueWc?oc=5",
+     "zaman": "2026-12-24T01:46+00:00"
     }
    ]
   },
@@ -4386,28 +4314,339 @@
    ]
   },
   {
-   "baslik": "Death toll from Nepal flood disaster rises to 4,568",
-   "kaynak_sayisi": 2,
+   "baslik": "Prashant Vyas, Pushpsons Industries Ltd: Profile and Biography",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Al Jazeera",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-24T14:46+00:00",
+   "son": "2026-12-24T15:31+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Vishal Chauhan, Vama Industries Ltd: Profile and Biography",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmWWdGVE9Yc0cxdkRBenJPQmxxWkt2RVdSU2Z6LS00cEtUWXFkM3RFYmtSbmxNaWtFamdRSVNEVTJpQkpiQzZMNHZvMloydTlBcC14cXZFWThOaEt2cmc?oc=5",
+     "zaman": "2026-12-24T14:46+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Tanuja D, Vama Industries Ltd: Profile and Biography",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zVU50M1dfVkdLUElpbU90N3pLS1VlaWFOeDgwWTB6eXQtZWktVEhXNFVZazljenM3M1ppVGxKU0lxeW5HSldCMzJjSndKQlRkSHpoYUNjcEk3ejJDb1E?oc=5",
+     "zaman": "2026-12-24T14:46+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Prashant Vyas, Pushpsons Industries Ltd: Profile and Biography",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZcHZFZDM5TFNRSzRNRlEwM3NTbXZGaVFQcEVKNUVhczNtdVBTSXFFN3RYLXVXczJYUXdVMFhGNE5icmZqaXZPZUZnckxMdEtaQURicGI0SWxFamREMHc?oc=5",
+     "zaman": "2026-12-24T15:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Capital Group Core Plus Income ETF (CGCP.N) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
     "Reuters"
    ],
-   "ilk": "2026-12-24T04:31+00:00",
-   "son": "2026-12-24T09:16+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-24T15:16+00:00",
+   "son": "2026-12-24T15:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
      "kaynak": "Reuters",
-     "baslik": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcHEtQzhkRFNrY1lZTWE0cXZidll5eWFvRUFoaUp6T3JDRlUzMS1LWVB6c2FEREY2cEZZR2pobWt2OEVBdlRyd1Q0VXdRWGt0VE51STYtVmdwUjlrLXdjWXBqb1FDYmt4Ymp1UDg2anJ5QlFuNW8tajBFMFh5Z0xfdnc4UnhBbENyQnc5UlY5VlhtSFFySEx6SS1mZjhUamZ5QTVvb2ZYM0xPSjdvdVROLVRiV0tSRHNsTWxoSUdfSHE?oc=5",
-     "zaman": "2026-12-24T04:31+00:00"
+     "baslik": "Dan IVES Wedbush AI Autocallable Income ETF (IVEA.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWcGVCbzh0eHpTaXhHWXY0R2tWb2VzTGFCNnFYV0JGbERSRGpNdG1rSmFxbENiZVlwVjNwVmloMkUyNUNzQjJSMHdwU3ZROE85YW5lSk1KdzM?oc=5",
+     "zaman": "2026-12-24T15:16+00:00"
     },
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "Death toll from Nepal flood disaster rises to 4,568",
-     "link": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
-     "zaman": "2026-12-24T09:16+00:00"
+     "kaynak": "Reuters",
+     "baslik": "Capital Group Core Plus Income ETF (CGCP.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GanN4Q0pfTzljLWtqcXBTQ3QyUGxLX2pIaU9WV0JVeENlNjhkVm5fTktqakRNWUJnNUxmOGV2Yi1RTDNvRWcxWmQ5c2JmQmYyNjNySjczSXE?oc=5",
+     "zaman": "2026-12-24T15:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "© Eliot Blondet, AFP"
+   ],
+   "ilk": "2026-12-24T15:31+00:00",
+   "son": "2026-12-24T15:31+00:00",
+   "hikaye": [
+    "abd-iran-savasi",
+    "fransa-siyaset"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "© Eliot Blondet, AFP",
+     "baslik": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
+     "link": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian",
+     "zaman": "2026-12-24T15:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "CNBC World"
+   ],
+   "ilk": "2026-12-24T15:31+00:00",
+   "son": "2026-12-24T15:31+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC World",
+     "baslik": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+     "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+     "zaman": "2026-12-24T15:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "AI-assisted cyberattack exposes personal data at Greece's DIAS payment system",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-24T15:31+00:00",
+   "son": "2026-12-24T15:31+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "AI-assisted cyberattack exposes personal data at Greece's DIAS payment system",
+     "link": "https://www.aa.com.tr/en/europe/ai-assisted-cyberattack-exposes-personal-data-at-greeces-dias-payment-system/4170199",
+     "zaman": "2026-12-24T15:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Israel, Turkey and Qatar: What War Didn’t Break",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-24T15:31+00:00",
+   "son": "2026-12-24T15:31+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Israel, Turkey and Qatar: What War Didn’t Break",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWVZtSHhYTmI5YnFZV2VCck0ySTlNV2g0a25xaElQVS1JNktJU1lBTWNHU29mMkFha0U2Y2RLZl9XazRyeXhJVFlGTHZCcjhKSlUzSHRIV3J5cllPdVJNSkwzNjNBSldpdURiQm4taTJzeEtHdkJpVExGb3BLbUsxWjZzTQ?oc=5",
+     "zaman": "2026-12-24T15:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Analysis: Xi-Trump honeymoon tests Taiwan's diplomatic resolve",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Nikkei Asia"
+   ],
+   "ilk": "2026-12-24T15:31+00:00",
+   "son": "2026-12-24T15:31+00:00",
+   "hikaye": [
+    "tayvan-siyaset"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Nikkei Asia",
+     "baslik": "Analysis: Xi-Trump honeymoon tests Taiwan's diplomatic resolve",
+     "link": "https://asia.nikkei.com/editor-s-picks/china-up-close/analysis-xi-trump-honeymoon-tests-taiwan-s-diplomatic-resolve",
+     "zaman": "2026-12-24T15:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Asian tech stocks slump as US passes AI chip export control bill",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Nikkei Asia"
+   ],
+   "ilk": "2026-12-24T15:31+00:00",
+   "son": "2026-12-24T15:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Nikkei Asia",
+     "baslik": "Asian tech stocks slump as US passes AI chip export control bill",
+     "link": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill",
+     "zaman": "2026-12-24T15:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Cumhurbaşkanı Erdoğan, Cumhurbaşkanı Aliyev ile telefonda görüştü",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "İnternet Haber"
+   ],
+   "ilk": "2026-12-24T15:31+00:00",
+   "son": "2026-12-24T15:31+00:00",
+   "hikaye": [
+    "turkiye-abd-savunma",
+    "kafkasya-abd"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "İnternet Haber",
+     "baslik": "Cumhurbaşkanı Erdoğan, Cumhurbaşkanı Aliyev ile telefonda görüştü",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2l4YlpvN3FMWncyM0FTc19LZ2h4RHNaMXVSbHNISWx3X0E4YzZvalFqNDJZQkdmbE1lSTFqdlJoWDhBMmxiNkM0dTkyV0dVdnY4VlVLalQyZmJhR1pnZXlHVU5rdWdhSnc5MmJMX25nbEk2ZWR5RHgwYjQtWGE2bEw4RTgzT2pGd1VJZU1oWHpocnNCb1UwWk1IOVRWZjJsb0NsSkduY2xMTms?oc=5",
+     "zaman": "2026-12-24T15:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Şanlıurfa'da Bakan Çiftçi'ye defli karşılama: \"Terörsüz Türkiye\" şarkısı detayı",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "İnternet Haber"
+   ],
+   "ilk": "2026-12-24T15:31+00:00",
+   "son": "2026-12-24T15:31+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "İnternet Haber",
+     "baslik": "Şanlıurfa'da Bakan Çiftçi'ye defli karşılama: \"Terörsüz Türkiye\" şarkısı detayı",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeXNUZWh2VFRpeDUzTHVSSWhyNzVqSDk1QUtfUHNLZE9mNnJNYTRxczFVUzYxSGNWbGZaXzM2dGFjdlI4RzU4ZXZlMlJFbm9TZ3Ftc0FoTDNfTEZZTzZ6WWhuN2xsNXQtWXRqN0VTVldVQy1QRm11SzRXajNHbWpVNEVPS2NHbWdwV0kxZzJlNUVYaHpOOTBjWnhKSkZMOGtTMDVpdDdLZ056U1czTmFXbkpBNzh2OUZG?oc=5",
+     "zaman": "2026-12-24T15:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Kanser ve diyabetle mücadelede nanoteknoloji ve yapay zeka dönemi",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Ensonhaber"
+   ],
+   "ilk": "2026-12-24T15:31+00:00",
+   "son": "2026-12-24T15:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Ensonhaber",
+     "baslik": "Kanser ve diyabetle mücadelede nanoteknoloji ve yapay zeka dönemi",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNC04cFAzN0F5ZU11Z3ZTc01zOS1Dc1E2ZG16Z3N6dlNHa2REVEwyMWl3NnB2Z2pueVFfYVJ0amxlaG1PUFNDYzU5RUw3VFNoc0JqODhiRHJoU0ZWYjQ5YVB5RVh4TGotUkh1RU04RWJDbzJkY2wyTEZoMHhIS1JMdU9feXF3aTk3UC1FQk1wcjBUNUx5NGZEdlpMQWM4WWJUYTJr?oc=5",
+     "zaman": "2026-12-24T15:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Salgın Türkiye'ye de yayılıyor! Uzmanlardan uyarı üstüne uyarı: İlk 4 güne dikkat!",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Haber 7"
+   ],
+   "ilk": "2026-12-24T15:31+00:00",
+   "son": "2026-12-24T15:31+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Haber 7",
+     "baslik": "Salgın Türkiye'ye de yayılıyor! Uzmanlardan uyarı üstüne uyarı: İlk 4 güne dikkat!",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYWEtdWkzWTBJSmstSlZCaHdDcWpOc3h5Yms1QTVqejlBNDFsNTN0eDBEd3dOWjBTNDRiY1RoeV9LZ0NlTm9OVW5WSXFtbHB2MVBOWW0yS1BPNmEyYW9XM3NOS28zLTUzdFF5UlZKM0ZUMkdDZnQxSHN0Ry1RV1hoUHkzOVRJY0RUSzJQX083enFDU1NpcVdKeWRhUGpHdlV6dWFrbUVSMzMwdlRUaXRnRWt0WDFibm80VFpDM0dTVQ?oc=5",
+     "zaman": "2026-12-24T15:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "'Xi Holds All the Cards': Steve Hanke Says Trump Knows US 'Would Lose a Trade War With China' Over Chip Export Bill",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-24T15:31+00:00",
+   "son": "2026-12-24T15:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "'Xi Holds All the Cards': Steve Hanke Says Trump Knows US 'Would Lose a Trade War With China' Over Chip Export Bill",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ1lHVTBWN0psdXdUUXB5bHRXVV82VmlublFHTEN4ekJ4VnRoWmstSW1zQ29FSjNfUTIzZXJiMnNTMTkzVGs0YksybFBlYXZPTkVuSWtDUTQwWTlaQ3ZRWXdRM3FhdlBtNTU5ZkNyXzlKTDRHVFNsbllxZHYwcElyaU0xOUpHejVZWUpYSnBTNVRvaF9rUXc?oc=5",
+     "zaman": "2026-12-24T15:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "The Motley Fool"
+   ],
+   "ilk": "2026-12-24T15:31+00:00",
+   "son": "2026-12-24T15:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "The Motley Fool",
+     "baslik": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3BidW9TR3ZXNk02eEptam5hUmFsaG1MTElTeHVOQjFwRHh1cjJmelF1Y3I4RmtSV0JyeWg0anRwYnZ0Mkd4aEw0QVJmcWJWMUhjY1JPa3VkYnRlYUVRV2l5dGpJUkI5YjVvdkdDVl9Xd1ZFQkhnNVk3YzNEUk55WHpvY05NZmlxUGJGVXI3TkV3REY1WnVlYkJNZnJuM0hoektaZTJkNUdtN3VMMF9YSUtKYw?oc=5",
+     "zaman": "2026-12-24T15:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Traveler accidentally flushes valuable item down plane toilet, triggering scramble to save it",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Fox News"
+   ],
+   "ilk": "2026-12-24T15:31+00:00",
+   "son": "2026-12-24T15:31+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Fox News",
+     "baslik": "Traveler accidentally flushes valuable item down plane toilet, triggering scramble to save it",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMm5MNXZWR055U3ZfRngyNTZHY2N2WGJ2VUEzdDdWX3VkcUFiQ3ZrLUE4enQyVTA3OVp6Vlc0SXF2VGVqdElMeTBjaEtOaDRQTjlPcDFUQldaaXVFOXgxZUpNMUgtM1czcEtMY0lzcldNZUYtUTZaMHY0ZmZsaVZTMF9wMjVWVDM0Q0dYaDVoYnY1ZGw5RklVUC14dWJEcHd0OWpoMXFZbEFQRVViSDFSYldocHZaZm1M0gG-AUFVX3lxTE1FeG5ueWg1WUxHX3U4UXhQMm5pY0FhbEFwTGtLdmIzS0tONmVab2w3ZkF2Wkp5NlMzYlRydjREeXQtQW43QldqZnpLRzMweFFLSkItdWh1ZEZUYjlkUVB1cXlWR1FnTGdsUl9nZzBTVFNnWDFsTFVtOE9jYzBHdHY1YUs2eVlONW9sRzgwX0pZMC1sSHpNN0Mxakp2TFlFTmk3NnVBNTU4bXdxNW1vSHRMUHhhb0k4N2RkUFBURkE?oc=5",
+     "zaman": "2026-12-24T15:31+00:00"
     }
    ]
   },
@@ -4600,27 +4839,6 @@
      "kaynak": "Nikkei Asia",
      "baslik": "Japan's Mercian to export affordable domestically-produced wine to Taiwan",
      "link": "https://asia.nikkei.com/business/food-beverage/japan-s-mercian-to-export-affordable-domestically-produced-wine-to-taiwan",
-     "zaman": "2026-12-24T15:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Dan IVES Wedbush AI Autocallable Income ETF (IVEA.N) | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-24T15:16+00:00",
-   "son": "2026-12-24T15:16+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Dan IVES Wedbush AI Autocallable Income ETF (IVEA.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWcGVCbzh0eHpTaXhHWXY0R2tWb2VzTGFCNnFYV0JGbERSRGpNdG1rSmFxbENiZVlwVjNwVmloMkUyNUNzQjJSMHdwU3ZROE85YW5lSk1KdzM?oc=5",
      "zaman": "2026-12-24T15:16+00:00"
     }
    ]
@@ -5042,33 +5260,6 @@
      "kaynak": "Bloomberg.com",
      "baslik": "Watch Stocks pare gains after final inflation print of the year",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM3VFZ3VrV193bVd5VHp2RDk3M1BLdFRLMG1OeTQ5bjdGMy0xR0U3WG9GLUpOZ2VMVmVHbmd6akwwU1dQd3BvQUVaMjl3eE05Ul90WlptS1BfNzVLODFBOWoxdUlNYjU4QnFidnFrMXp2dm84S1kyMy1YZFdqc3UwNmNtR0JTRTdqRzBhN19KMzJycGJLREFmWmxGa2FQN2hhdUdmTXZOX3ZhUQ?oc=5",
-     "zaman": "2026-12-24T14:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Tanuja D, Vama Industries Ltd: Profile and Biography",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-24T14:46+00:00",
-   "son": "2026-12-24T14:46+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Vishal Chauhan, Vama Industries Ltd: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmWWdGVE9Yc0cxdkRBenJPQmxxWkt2RVdSU2Z6LS00cEtUWXFkM3RFYmtSbmxNaWtFamdRSVNEVTJpQkpiQzZMNHZvMloydTlBcC14cXZFWThOaEt2cmc?oc=5",
-     "zaman": "2026-12-24T14:46+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Tanuja D, Vama Industries Ltd: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zVU50M1dfVkdLUElpbU90N3pLS1VlaWFOeDgwWTB6eXQtZWktVEhXNFVZazljenM3M1ppVGxKU0lxeW5HSldCMzJjSndKQlRkSHpoYUNjcEk3ejJDb1E?oc=5",
      "zaman": "2026-12-24T14:46+00:00"
     }
    ]
@@ -5726,243 +5917,6 @@
      "baslik": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRENWVVFxQzlLX2hWUlVKemxOYVFLcmczWEtTdXJxbVV1R04xNXVycnc3TzI5djRTbG5PMS1FSHBuUl82RlRFSzg3RDdSWHRQZktpSlAxNGlGRkxNNUNTTGdxNUI1WGJEbEE1RzhTQWYwOWNpdDhEMF8teU9jWUROTGdPSWhnYzBxYU5iSTB5UEdPcmhWVFphRw?oc=5",
      "zaman": "2026-12-24T14:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "U.S. Crude Oil Inventories Unexpectedly Edge Modestly Higher",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Nasdaq"
-   ],
-   "ilk": "2026-12-24T14:01+00:00",
-   "son": "2026-12-24T14:01+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Nasdaq",
-     "baslik": "U.S. Crude Oil Inventories Unexpectedly Edge Modestly Higher",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRlNXaU1zSUlqSEszM24wWFh5czQ1Nkh3QmdQRkNhRW5Hc1R6d29vRFVHUnJPbmp5WHl1V2JkQjdlWjhLWUwyajhrRTFrOEVHdzlqb1NCeHQ5OUJZWjZVVy1uejVldGtUZzV0ZXJfc3hnVGh3aFI3d0hoeThpbUdHM3V2dFIyT2JvSE9qOGxXdGhaUmtRTXdn?oc=5",
-     "zaman": "2026-12-24T14:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Cyberattacks could disrupt power, water or payments. Here’s what you can do at home",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "AP News"
-   ],
-   "ilk": "2026-12-24T14:01+00:00",
-   "son": "2026-12-24T14:01+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Cyberattacks could disrupt power, water or payments. Here’s what you can do at home",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVnFLa0FDSGJ5cllyTDBSN1hFWWQxR2xvMGxuYzJnaFlDejJYQ1k1by1kck10U1NGOTdYOEZoSGJ5VEJlT0RnZEptOHpvdHFyOUFvdFFta3l0RDR4Y19VTGk5YkZZNGxRTTNHUVUtNDEzcnl2TjA5TmRiSm1tUkJYclhzdFJMSHgxUV9xeGdYcXJxWkEySUREM25kTEtSb2dPUklSVU5rN1FCMFZwVGpPNUctOVZYNE5iQS1kNF9pMnF2OWhhR1VZNzlfWHZiUzgzejlsT1Niaw?oc=5",
-     "zaman": "2026-12-24T14:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Guardian World"
-   ],
-   "ilk": "2026-12-24T14:00+00:00",
-   "son": "2026-12-24T14:00+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
-     "link": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
-     "zaman": "2026-12-24T14:00+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "When will house prices stop falling in Australia? Your burning property questions, answered",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Guardian World"
-   ],
-   "ilk": "2026-12-24T14:00+00:00",
-   "son": "2026-12-24T14:00+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "When will house prices stop falling in Australia? Your burning property questions, answered",
-     "link": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
-     "zaman": "2026-12-24T14:00+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Deepak Handa, Prime Industries Ltd: Profile and Biography",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-24T07:31+00:00",
-   "son": "2026-12-24T13:46+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Divya Punia, Prime Industries Ltd: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBISWZNVHNkQXFrMWQxTnhGdlZPTVFBR1N1cmxrdVJQVW10SjU0SGEwaGx4aTg5cDhkX21JUC1sdkdHTTBqbDhtNWR0djFoaGd4aUNSenBuOWZEN0txTXc?oc=5",
-     "zaman": "2026-12-24T07:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Deepak Handa, Prime Industries Ltd: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVa1VuZVdVUE9KWHJPdUZWYzd1LTJuU0NhbjgzSm9HbHhsc1I1TFJ4TDd3S0VVX2h4eVZoNkFNT0dCcmhEd0gwRG1rLXFsaXUxWHVyNlVmRVFQQmEtSlE?oc=5",
-     "zaman": "2026-12-24T13:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "NPR World"
-   ],
-   "ilk": "2026-12-24T13:46+00:00",
-   "son": "2026-12-24T13:46+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "NPR World",
-     "baslik": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
-     "link": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
-     "zaman": "2026-12-24T13:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Iran’s navy says another vessel hits mine, catches fire near Hormuz",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Middle East Eye"
-   ],
-   "ilk": "2026-12-24T13:46+00:00",
-   "son": "2026-12-24T13:46+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Iran’s navy says another vessel hits mine, catches fire near Hormuz",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTGs5dmpCMmVPbjU3NFR5VjhvbUFnYnUzWUlOSGVXWHl6SGQ3X0d3RHRJdVBoQUVRdmU2cVNQeHNuZm1sSGhNVDlkN3VYb2p4MXp4TnZtMF9xcWw2UmRVUi03UUNfb1haRjJhb2dBcWFqQzBVNjBLWVVBRmlTM0pEbWRrQmQ4eG5tb0FaYVpPUlFiMF9GVTlEQVo2WEhWRmMySlFBaFRlTmhBUUFVb3Q0T1BJaHRjcWs2Um01VzU3Yw?oc=5",
-     "zaman": "2026-12-24T13:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Iran warns Europe and Middle East against whitewashing Israel’s crimes under Eisenkot",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Middle East Eye"
-   ],
-   "ilk": "2026-12-24T13:46+00:00",
-   "son": "2026-12-24T13:46+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Iran warns Europe and Middle East against whitewashing Israel’s crimes under Eisenkot",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNTlDY1NTV1hucDJndVFKbUp3YTV1TThsZWI3VU5zMW5MVUE1ZHRlbzYyOXhiQU1PVGd0Ykd3aEJoa0RzSkY2Rjk3UVhtQjhOTTY5d003SW55SGo2Z1NUc2R1cC04Sm5zeElQa1RuckhjdHJZVENaTGY0bi1waGZiMF9hOUJBNkg4ZzUweGRoVmgyVmRqVjFrZ0VoN3lkaFRDQUhpYjRuSm9GSXlUeHVXZmZJSnBKcHFOYm1XNzVRVGdTWkY0?oc=5",
-     "zaman": "2026-12-24T13:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "France - Latest news, videos and opinion",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Middle East Eye"
-   ],
-   "ilk": "2026-12-24T13:46+00:00",
-   "son": "2026-12-24T13:46+00:00",
-   "hikaye": [
-    "fransa-siyaset"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "France - Latest news, videos and opinion",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxbnFsMy1sLWdzX3RsOFpGLWE0TkpzU1I5T0FualJ4OVM3blpNMnJ5dWpsRk9UQ19wSFhlU3JDbFBtYkw5NnpLZlRmM2R5RkJBa1BYSkw3clF1LVBueHdwMHRiUDY?oc=5",
-     "zaman": "2026-12-24T13:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Watch Key-Man Risk Returns to Nvidia After Reports of More Jensen Huang Affairs",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-24T13:46+00:00",
-   "son": "2026-12-24T13:46+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Key-Man Risk Returns to Nvidia After Reports of More Jensen Huang Affairs",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeXpKSkxKSnVRSzlvSkF5ck5zMzRQS3NVSFBYakROMWhXSmFLTXdJSG1zNlMxV25CcGVHYTRWRkpRa0wtSFpYb3o5U0hzVWhpXzVpQVpneVVOdWctLXAzTmpCeW1CSFRGWkZnNEZVRVQybFZDdWxqUkZEeTcySU9mNE9uUDY3bzFGUlhqM25EcE1tcVV3OGN2ZVFQLUh2NUpnSFFVeC1UV3FXak9sYTVqd0Q3bk13ekllU1dibW9SRQ?oc=5",
-     "zaman": "2026-12-24T13:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Watch Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-24T13:46+00:00",
-   "son": "2026-12-24T13:46+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdk9zMjFKbEwtRUtNOURhS082VVE4X2xJbzM0eFVUOVVNSjBWQkltMkxsMEF1Q1h2bWpWVThaUUhLZ3ZHX2MyOGtTVHZVNC1uSGZ3M2ctNlRGU0hLbmRObi1UM2hnVDZWbWZMZmIzRXRtVDdTNWxXYktGZk02aTJuREZucHF1ejd2TThmSFlGQTZOVlFNaTJZSHpJbFZVUzJXMHN6Q3p4V0ZKWEU?oc=5",
-     "zaman": "2026-12-24T13:46+00:00"
     }
    ]
   }
