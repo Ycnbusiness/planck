@@ -23,6 +23,7 @@ Ukrayna–Rusya savaşı Kasım'da NATO sınırına ve ortak denizlere taştı. 
 | 2026-11-21 | bilinmiyor (Ukrayna şüphesi) | Baltık'ta yaptırımlı Rus kargo gemisi Sparta II İHA'yla vuruldu | − | yüksek | orta | Al Jazeera, France 24 |
 | 2026-11-22 | bilinmiyor (İHA şüphesi) | Bingazi'de demirli Rus savaş gemisi patlamayla vuruldu | − | yüksek | orta | Cyprus Mail, Kyiv Independent |
 | 2026-12-05 | Polonya / NATO / ABD | Polonya Ukrayna üzerinde önlemeyi NATO'da önerdi; Rutte uzlaşı yok, Trump karar Polonya'nın, Kremlin karşılık uyarısı | ↑ gerilim | düşük (henüz söz) | orta | Euronews, European Pravda |
+| 2026-12-23 | Finlandiya Hava Kuvvetleri | Doğu sınırından giren muhtemel İHA'yı Pihtipudas yakınında Hornet'lerle düşürdü; ordu cismin Rusya'dan geldiğini söyledi | NATO hava sahası gerilimi ↑ | bedelli (atış) | orta | AP, Bloomberg, Euronews, Yle |
 
 ## Denge
 05.12 (Ukrayna üzerinde önleme sorusu, %15): Polonya önerdi ama yalnız seçenek analizi istedi (düşük bedel); Almanya ve NATO Genel Sekreteri uzlaşı yok diyor; ABD Başkanı kararı Polonya'ya bıraktı; Kremlin karşılık uyarısı. Denge: eylemsizlik ağır basıyor.

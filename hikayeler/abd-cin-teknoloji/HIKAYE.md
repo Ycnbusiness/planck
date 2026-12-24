@@ -36,6 +36,11 @@ ABD, Kasım'da Çin'e uzaktan hesaplama erişimini kısıtlayan yeni bir çip ku
 | 2026-12-20 | ABD Senatosu | Çip ihracat denetimlerini sıkılaştıran tasarılar kabul edildi, Temsilciler Meclisi'ne gitti; Çin karşı önlem sözü verdi | sıkılaşma | News sorusu yok (Quant nv-3 durduruldu) | orta | CNBC, Bloomberg Government, AA, BBC |
 | 22.12.2026 | ABD Temsilciler Meclisi | çip ihracat denetimi paketini 331-0 kabul edip Başkan'a gönderdi | ayrışma | bedelli (yasama oyu) | güçlü | AP, Reuters, Axios, NBC |
 | 2026-12-21 | ABD Temsilciler Meclisi; Çin Dışişleri; AB Konseyi, Hollanda | Çip ihracat denetimi paketi 331-0 ile geçti, imzaya gitti; Çin karşı önlem, AB ve Hollanda yetki itirazı açıkladı | − | yüksek (yasa) / düşük (açıklamalar) | ağır | Axios, NBC, AP |
+| 2026-12-23 | ABD Hazine Bakanı | ABD ile Çin'in ticaret ateşkesini 6 ay (10 Temmuz'a) uzatmayı kabul ettiğini açıkladı | gerilim ↓ | bedelli (resmî taahhüt) | güçlü | BBC, AP, Bloomberg, Nikkei, CNBC, Guardian, AA |
+| 2026-12-23 | ABD Başkanı / Çin (Reuters'a göre) | Başkan çip ihracat yasasının ticaret savaşı tetikleyebileceğini söyledi; Reuters, Çin'in yasaya karşılık nadir toprak kısıtlaması tartıştığını bildirdi | gerilim ↑ | bedelsiz (beyan, tek kaynaklı rapor) | zayıf | Reuters (Guardian, Bloomberg aktarımı), Yahoo Finance |
+| 2026-12-10 | ABD Başkanı | Çin ile ticaret ateşkesinin uzatılacağını duyurdu | gerilim ↓ | bedelsiz (beyan) | orta | Al Jazeera, akış |
+| 2026-12-17 | Çin Ticaret Bakanlığı | Ateşkesi uzatmak için ABD ile çalıştığını söyledi | gerilim ↓ | bedelli (resmî beyan) | orta | Fortune, Korea Times |
+| 2026-12-24 | Güç Okuma (tarama) | Aktörler: Pekin/MOFCOM (kontrol kararı), ABD Başkanı (çip yasası imza/veto), Kongre (yasa), Bessent/Greer (müzakere). Denge: iki bedelli uzatma sinyali + Başkan'ın yasaya çekincesi aşağı; tek kaynaklı misilleme raporu hafif yukarı → 10 Ocak'a kadar kontrol dönüşü %14 | denge ↓ | - | - | tarama 24.12 |
 
 ## Denge
 Kısıtlama yönü güçleniyor (bedelli kural + kaçakçılık bulgusu), ama Başkan'ın ticaret ateşkesine verdiği önem genel yasağı frenliyor: H200 askıya alma %29.

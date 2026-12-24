@@ -26,6 +26,7 @@ Fransa'da azınlık hükümeti 2027 bütçesini parlamentodan geçirmeye çalı�
 | 18–19.12 | Lecornu hükümeti | 2027 bütçesi 49.3 ile kabul; 14 gensoru reddedildi | istikrar ↑ | yüksek (bütçe kapandı) | güçlü | Euronews, France 24, Xinhua |
 | 19.12 | Sokak / İçişleri | pahalılık protestoları; şehir merkezi gösteri yasakları, 70 bin polis, yüzlerce gözaltı | gerilim ↑ | düşük | orta | AP, Al Jazeera, France 24, Euronews, CNBC |
 | 2026-12-19 | Fransız hükümeti | 2027 bütçesi 49.3 ile geçti, 14 gensoru atlatıldı; pahalılık protestolarında 70 bin polis | istikrar (kısa vade) | fesih 25→21; bütçe sorusu %57 · oldu | orta | France 24, Euronews, CNBC |
+| 2026-12-23 | Fransa hükümeti | 2027 cumhurbaşkanlığı seçim turları bir hafta öne alındı (11 ve 25 Nisan) | takvim | bedelli | zayıf | Reuters, Bloomberg, AA, Euronews, POLITICO |
 
 ## Denge
 Olumsuz ağır basıyor: azınlık hükümeti her oylamada muhalefete muhtaç, taviz bütçe açığını büyütüyor; ama fesih Cumhurbaşkanı için de yüksek bedelli olduğu için kısa vadede düşük ihtimal.

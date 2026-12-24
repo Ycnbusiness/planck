@@ -77,6 +77,7 @@ ABD ile İran arasındaki savaş Nisan 2026 ateşkesine rağmen düşük yoğunl
 | 2026-12-22 | Nakilat | Ortak sahibi olduğu LNG gemisi Al Shamal Körfez'de tanımlanamayan bir cisimle vuruldu, mürettebat sağ, hasar inceleniyor | Körfez sevkiyat riski sürüyor | bedelli (hasar) | zayıf | QNA/The Peninsula, AA |
 | 23.12 | IRGC | 3-4 tankerin Hürmüz'de mayına çarpıp yandığını, MQM-170 İHA düşürdüğünü iddia etti | gerilim↑ | bedelsiz (doğrulanmamış iddia) | orta | Euronews, Al Jazeera, AA |
 | 2026-12-23 | İran Devrim Muhafızları | Hürmüz'de en az üç tankerin mayına çarpıp yandığını iddia etti; ABD ve UKMTO yorum yapmadı | − | orta (iddia) | orta | Euronews, Al Jazeera, AA |
+| 2026-12-23 | IRGC / Irak | IRGC Hürmüz'de iki tankerin daha mayına çarptığını iddia etti (bağımsız teyit yok); Basra açığında üç tanker İHA ile vuruldu; Brent ≈%3 geriledi | geçiş ↓ / fiyat ↓ | karışık | orta | AA, Euronews, Al Jazeera, Reuters, MEE, MarineLink |
 
 ## Denge
 Olumsuz sinyaller ağır basıyor: iki taraf da sahada bedelli adımlar atıyor (saldırılar), olumlu sinyaller yalnız sözlü (10 Kasım 'savaş bitti' beyanı). Ateşkes sorusu 18→10'a indi (03.12); iki taraf da sahada bedelli adımlar atıyor, arabuluculukta yeni tarih yok. Bu yön, arabulucudan tarih gelene kadar değişmez görünüyor.

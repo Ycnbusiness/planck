@@ -1,0 +1,232 @@
+{
+ "date": "2026-12-24",
+ "scan_window": "23.12 07:00 → 24.12 07:00 TSİ",
+ "yontem": "Yöntem v2.2",
+ "hakem": {
+  "vadesi_gelen": [
+   "pk-2026-12-19-ukrayna-karadeniz-ateskes (bugün 23:59; henüz kesin değil, dokunulmadı)"
+  ],
+  "kapanan": []
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 1,
+  "yesil": 6,
+  "not": "2031 endeksleri değişmedi. Ana akış: ABD–Çin ticaret ateşkesinin 10 Temmuz'a uzatılması (S×K 1,39; günün en yüksek haber puanı, günlük taban). Görev metni v1 (pekibiz.js, |Δ|×bağ×etki) diyordu; önceki günler gibi TARAMA.md güncel kuralları (olaycevap2, S×K) uygulandı; eski formülle bütün olaylar 0 (2031 Δ yok) olurdu. Web sayfa gövdeleri okunamadı (fetch izni yanıtlanmadı); olgular ≥2 bağımsız yayıncılı akış kümelerine dayanıyor. Yeni soru açılmadı (açık soru tavanı). Story eşiğine (0,4–1,4) giren ayrı olay yok."
+ },
+ "events": [
+  {
+   "id": "abd-cin-ateskes-uzadi",
+   "class": "SARI",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-11-10-nadir-toprak": [
+     24,
+     14
+    ],
+    "dosya-2026-11-10-cin-nadir-toprak": [
+     20,
+     11
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.69,
+   "K": 2,
+   "onem": 1.39,
+   "onem_eski": 0,
+   "turkiye_bagi": 1,
+   "etki": 2,
+   "event": "23.12: ABD Hazine Bakanı ABD–Çin ticaret ateşkesinin 10 Ocak yerine 10 Temmuz'a uzatıldığını açıkladı; tarifeler donuk. Çip ihracat yasası imza bekliyor; Reuters (tek kaynak) Çin'in nadir toprak kısıtlaması tartıştığını bildirdi.",
+   "rationale": "LR 0,5 (orta) iki soruda: S 0,69 × K 2 = 1,39 (eşiğin hemen altı). Haber kapısı 5, günün en yüksek haber puanlı olayı → günlük taban gereği Olay ve Cevap. Türkiye bağı dolaylı (tedarik zinciri); 'Peki Biz?' zorla eklenmedi. 2031 endeksi değişmedi (çip cephesi açık).",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+    "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+    "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says",
+    "https://www.aa.com.tr/en/economy/us-china-agree-to-extend-trade-truce-by-6-months/4169271",
+    "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+    "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+    "AP, Bloomberg (akış kümesi)",
+    "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips (Reuters raporu aktarımı)"
+   ],
+   "klasor": "posts/2026-12-24-abd-cin-ateskes-uzadi",
+   "yonlendirme": "Ana akış: Reel 11:00 + carousel 12:00"
+  },
+  {
+   "id": "korfez-tanker-petrol",
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-11-18-brent-90-yilsonu": [
+     42,
+     42
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 0,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 3,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "event": "Basra açığında üç tanker İHA ile vuruldu (Reuters, MEE, MarineLink); IRGC Hürmüz'de iki tankerin daha mayına çarptığını iddia etti (teyitsiz); Brent ≈%3 geriledi (Trump: İran'a yakın askerî plan yok).",
+   "rationale": "İki yönlü kanıt; Brent kapanışı iki kaynakta doğrulanamadı (sayfa gövdeleri okunamadı) → sayı oynatılmadı. Hürmüz hikâyesi 21–22.12 ana akıştaydı. Dosya 1.",
+   "sources": [
+    "Reuters, MEE (akış)",
+    "https://www.marinelink.com/news/three-oil-tankers-struck-drones-near-545325",
+    "https://www.aa.com.tr/en/middle-east/iran-says-2-more-oil-tankers-hit-mines-in-strait-of-hormuz/4169071",
+    "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz",
+    "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
+   ],
+   "yonlendirme": "Dosya 1. madde"
+  },
+  {
+   "id": "rusya-ukrayna-ateskes-basladi",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-19-ukrayna-karadeniz-ateskes": [
+     70,
+     70
+    ],
+    "on-catisma-rusya-ateskes": [
+     14,
+     14
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "Ateşkes öncesi yoğun Rus saldırısı (en az 20 ölü; Kiev, Zaporijya); Kanada Rus büyükelçiyi çağırdı; ilk pencere 24–26 Aralık başladı.",
+   "rationale": "Karadeniz sorusu bugün 23:59'da vadeli; 19–24 Aralık penceresinde Kiev'den denizi açıkça anan yeni resmî açıklama bu taramada bulunamadı (Zelenskiy'nin 18.12 beyanı pencere dışında, açılışta sayıldı). Akşam/yarın kapanış kontrolü. Dosya 2.",
+   "sources": [
+    "AP, Reuters, Bloomberg (akış kümesi)",
+    "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+    "https://www.euronews.com/2026/12/23/canada-summons-russian-ambassador-after-kyiv-strike-damages-diplomatic-building",
+    "https://en.interfax.com.ua/news/general/1254787.html",
+    "https://news.liga.net/en/war/news/zelenskyy-holiday-truce-also-covers-the-black-sea"
+   ],
+   "yonlendirme": "Dosya 2. madde"
+  },
+  {
+   "id": "finlandiya-iha-dusurme",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Fin Hornet'leri doğu sınırından girdiği değerlendirilen muhtemel İHA'yı Pihtipudas yakınında düşürdü.",
+   "rationale": "Haber; sicilde sorusu yok, yeni soru açılmadı (açık soru tavanı). 'Rusya'dan geldi' atfı tek yayıncıda (Euronews) → olgu olarak yazılmadı. Dosya 3.",
+   "sources": [
+    "AP, Bloomberg (akış)",
+    "https://yle.fi/a/74-20263893",
+    "https://www.euronews.com/2026/12/23/finlands-air-force-says-it-shot-down-suspected-drone-over-central-region"
+   ],
+   "yonlendirme": "Dosya 3. madde"
+  },
+  {
+   "id": "starlink-ukrayna",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "SpaceX Ukrayna'da Starlink hızını izinsiz İHA kullanımı gerekçesiyle kısıtladı.",
+   "rationale": "Dosya 4.",
+   "sources": [
+    "Reuters, CNBC, Guardian, Kyiv Independent (akış kümesi)"
+   ],
+   "yonlendirme": "Dosya 4. madde"
+  },
+  {
+   "id": "fransa-secim-takvimi",
+   "class": "YEŞİL",
+   "risk": "avrupa",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 0,
+    "puan": 1
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Fransa 2027 seçim turlarını 11 ve 25 Nisan'a aldı.",
+   "rationale": "Takvim bilgisi; olasılıksız Dosya maddesi (5).",
+   "sources": [
+    "Reuters, Bloomberg (akış)",
+    "https://www.aa.com.tr/en/europe/france-moves-2027-presidential-election-forward-one-week/4168932",
+    "https://www.euronews.com/2026/12/23/france-reschedules-2027-presidential-election-following-may-day-concerns"
+   ],
+   "yonlendirme": "Dosya 5. madde"
+  },
+  {
+   "id": "kenya-ebola-bitti",
+   "class": "YEŞİL",
+   "risk": null,
+   "delta": 0,
+   "sorular": {
+    "pk-2026-11-22-who-pheic": [
+     11,
+     11
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 0,
+    "puan": 1
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Kenya 42 gün sonunda Ebola salgınının bittiğini ilan etti.",
+   "rationale": "Dosya 6.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cqm22902kn23o",
+    "https://www.aa.com.tr/en/africa/kenya-declares-end-to-ebola-outbreak-after-42-days/4168243",
+    "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case"
+   ],
+   "yonlendirme": "Dosya 6. madde"
+  }
+ ]
+}

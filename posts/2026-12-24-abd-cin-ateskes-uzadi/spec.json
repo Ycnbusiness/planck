@@ -1,0 +1,86 @@
+{
+ "date": "24 ARALIK 2026",
+ "tag": "ABD–Çin · Ticaret",
+ "haber": {
+  "title": "ABD ile Çin ticaret ateşkesini altı ay uzattı",
+  "text": "ABD Hazine Bakanı, iki ülkenin 10 Ocak'ta sona erecek ticaret ateşkesini altı ay, 10 Temmuz'a kadar uzatmayı kabul ettiğini açıkladı. Karşılıklı tarifeler bu süre boyunca bugünkü düzeyinde kalacak. Uzatma, ABD Kongresi'nin Çin'e yapay zekâ çipi satışını sınırlayan yasası Başkan'ın masasında beklerken geldi.",
+  "kaynak": "BBC · AP · BLOOMBERG · REUTERS · NIKKEI · CNBC · AA"
+ },
+ "neden": {
+  "text": "Ateşkes, iki ülkenin 2025'te karşılıklı tarifeleri yüzde 100'ün üstüne çıkardığı tırmanıştan sonra kuruldu ve birkaç kez uzatıldı. Başkan uzatmayı 10 Aralık'ta duyurmuştu; yeni olan, sürenin altı ay olarak belirlenmesi. Uzatma, çip yasası yüzünden ateşkesin bozulabileceği tartışılırken geldi.",
+  "taraflar": [
+   [
+    "ABD yönetimi",
+    "Uzatmayı Hazine Bakanı duyurdu. Başkan, Kongre'den gelen çip ihracat yasasının büyük bir ticaret savaşını tetikleyebileceğini söyledi; imzalayıp imzalamayacağını açıklamadı."
+   ],
+   [
+    "Çin",
+    "Çin Ticaret Bakanlığı 17 Aralık'ta uzatma için ABD ile çalıştığını söylemişti; altı aylık süreye dair ayrı açıklaması bu taramada henüz yoktu. Reuters, Pekin'in çip yasasına karşılık nadir toprak ihracatını kısıtlamayı tartıştığını bildirdi; bu haber tek kaynaklıdır."
+   ]
+  ],
+  "alt": "TARAFLARIN BEYANLARI · KENDİ CÜMLELERİMİZLE · İDDİA OLGU DEĞİLDİR"
+ },
+ "senaryolar": {
+  "baslik": "10 Temmuz'a kadar ateşkese ne olur?",
+  "dallar": [
+   {
+    "ad": "Ateşkes sessizce sürer",
+    "p": 55,
+    "kosul": "Çip yasası imzalanmaz ya da uygulaması gevşek kalır; iki taraf yeni bir yaptırım açmaz.",
+    "olursa": "Tarifeler donuk kalır, nadir toprak akışı sürer; şirketler tedarik planını yaza kadar değiştirmez.",
+    "emsal": "Ağustos ve Kasım 2025'teki uzatmalar yeni tırmanış olmadan geçti.",
+    "iz": "Çip yasası kararı ve Çin'in uzatmayı teyidi."
+   },
+   {
+    "ad": "Gerilim artar, ateşkes ayakta kalır",
+    "p": 30,
+    "kosul": "Çip yasası yürürlüğe girer; Çin tarifeye dokunmadan lisans ve ihracat incelemelerini sıkılaştırır.",
+    "olursa": "Tarifeler aynı kalır ama nadir toprak ve çip tedarikinde gecikmeler başlar; kontrollerin kısmen dönmesi de bu dala girer.",
+    "emsal": "Çin'in Ekim 2025'te nadir toprak kontrollerini genişletmesi, ardından Busan'da ateşkese dönülmesi.",
+    "iz": "Çin'in yeni lisans kuralı ya da ihracat listesi duyurusu."
+   },
+   {
+    "ad": "Ateşkes çöker",
+    "p": 15,
+    "kosul": "Taraflardan biri uzatmayı geri çeker ya da tarifeleri yeniden yükseltir.",
+    "olursa": "Tarifeler hızla yükselir, nadir toprak kontrolleri geri döner.",
+    "emsal": "Nisan 2025'te tarifelerin iki tarafta da yüzde 100'ü aşması.",
+    "iz": "Tarife artışı ya da kontrol ilanı içeren resmî bildirim."
+   }
+  ]
+ },
+ "uzman": {
+  "baslik": "Uzatmayı iki uzman nasıl okur?",
+  "mercekler": [
+   {
+    "kim": "Uluslararası ticaret ekonomisti",
+    "bakar": "Tarifelerin ne kadar süre donuk kalacağına ve şirketlerin planlama ufkuna.",
+    "bekler": "Altı aylık uzatmanın şirketlere bir sipariş dönemi kadar öngörü verdiğini, bu yüzden stok yığma ve tedarik kaydırma telaşının geçici olarak yavaşlayacağını bekler; halk bunu elektronik fiyatlarında ani sıçramanın ertelenmesi olarak görür.",
+    "izler": "Ocak–Şubat dış ticaret verilerinde ABD'nin Çin'den ithalatı."
+   },
+   {
+    "kim": "Uluslararası ilişkiler uzmanı",
+    "bakar": "Tarafların kaldıraçlarını saklayıp saklamadığına: ABD'de çip yasası, Çin'de nadir toprak.",
+    "bekler": "Ateşkesin tarifeyi dondurduğunu ama teknoloji rekabetini durdurmadığını, gerilimin manşet tarifeden lisans ve ihracat kurallarına kayacağını bekler.",
+    "izler": "Başkan'ın çip yasası kararı ve Çin'in ilk tepkisi."
+   }
+  ],
+  "ayrisma": "Ekonomist donmuş tarifelere, jeopolitik uzman açık kalan çip cephesine bakar. Ateşkesin ne kadar dayanacağını tarife değil, çip yasasına verilecek karşılık belirleyecek."
+ },
+ "olasilik": {
+  "q": "Çin, 10 Ocak 2027'ye kadar nadir toprak ihracat kontrollerini yeniden yürürlüğe koyar mı? (10.01.2027) %24 → %14 · 100'de 14",
+  "motor": 15,
+  "ayar": -1,
+  "ayar_neden": "Ateşkesin uzaması kontrollerin bu ay geri dönmesini daha az olası kılıyor. Çip yasası hâlâ imza beklediği ve Çin'in karşı önlem tartıştığı haberi geldiği için sayıyı geçmiş örneklerin çok altına indirmedik.",
+  "p": 14,
+  "frekans": "Ateşkes döneminde Çin'in askıya aldığı kontrolleri süresinden önce geri getirdiği bir örnek yok; şimdiye kadarki üç uzatmanın hiçbirinde olmadı. 100'de 86 durumda 10 Ocak'a kadar kontroller geri gelmez.",
+  "aralik": "dış 12 · iç 14 · karşı 20"
+ },
+ "karne": {
+  "konu": "Bu soruyu 10 Kasım'da %20 ile açtık, 17 Kasım'da yeni çip kuralıyla %24'e çıkardık; bugün %14. Soru kaydı: pb-2026-11-10-nadir-toprak.",
+  "genel": "21 soru kapandı. Az örnek: 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "Önümüzdeki günlerde iki şeye bakmak yeterli: Başkan'ın çip yasasını imzalayıp imzalamadığı ve Çin Ticaret Bakanlığı'nın uzatmayı teyit edip etmediği.",
+  "eylem": "Çin'den ürün ya da parça alan bir işte çalışıyorsanız, Temmuz'a kadar tarifelerin sabit kalacağını hesaba katarak sipariş planını gözden geçirmek için iyi bir zaman. Elektronik alımında acele etmeyi gerektiren bir fiyat sıçraması şu an görünmüyor."
+ },
+ "question": "Sizce altı aylık uzatma, çip yasası tartışmasına dayanır mı?"
+}

@@ -2602,5 +2602,109 @@
   "saat": "21:25",
   "tur": "dosya",
   "not": "8 madde, 10 sayfa. S&P–Nvidia AA→AA- (Reuters, Nikkei, AA), tüketici güveni 92,2 (Bloomberg, Fast Company, Finwire) aramayla teyit; diğerleri akış kümeleriyle 2+ kaynak. Künyeye 3 eksik soru kimliği eklendi."
+ },
+ {
+  "tarih": "2026-12-24",
+  "hesap": "planck.news",
+  "durum": "hazir",
+  "klasor": "posts/2026-12-24-abd-cin-ateskes-uzadi",
+  "saat": "11:00 (Reel) / 12:00 (carousel)",
+  "tur": "olay-cevap",
+  "soru": [
+   "pb-2026-11-10-nadir-toprak"
+  ],
+  "kaynaklar": [
+   "BBC",
+   "AP",
+   "Bloomberg",
+   "Reuters",
+   "Nikkei Asia",
+   "CNBC",
+   "Guardian",
+   "AA"
+  ],
+  "dogrulama": "akış kümeleri ≥2 bağımsız yayıncı + editör aramaları; sayfa gövdeleri okunamadı",
+  "editor": {
+   "hukum": "DÜZELT",
+   "onem": {
+    "S": 0.69,
+    "K": 2,
+    "puan": 1.39
+   },
+   "kapilar": [
+    true,
+    true,
+    true
+   ],
+   "bahis_testi": true,
+   "kaynaklar_yeniden": [
+    "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says",
+    "https://www.aa.com.tr/en/economy/us-china-agree-to-extend-trade-truce-by-6-months/4169271",
+    "Reuters, AP, Bloomberg (akış)",
+    "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
+    "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/"
+   ],
+   "duzeltmeler": [
+    "üç geçiş (12/14/20, medyan 14) sicile ve 5. sayfaya yazıldı",
+    "Güç Okuma: aktörler + 10.12/17.12/23.12 rüzgâr + denge cümlesi hikâyeye eklendi",
+    "2. sayfa: 10 Aralık duyurusu ve Çin'in 17 Aralık beyanı eklendi",
+    "Reuters ve Guardian kaynak listesine eklendi",
+    "senaryo 2'ye 'kısmi dönüş bu dala girer' notu"
+   ],
+   "gerekce": "Olgular iki bağımsız kaynakla doğrulandı; eksik üç geçiş, Güç Okuma ve olayın yenilik bağlamı düzeltildi → uygulandı.",
+   "not": "Ayrı editör alt çalıştırması 24.12; ikinci tur bakılmadı, ana oturum yayın öncesi bakmalı. Şablon notu: olaycevap2.js 6. sayfada 'gosterge' üstünde 'BAĞLI SORU' etiketi basıyor (karar Yusuf'ta)."
+  }
+ },
+ {
+  "tarih": "2026-12-24",
+  "hesap": "planck.news",
+  "durum": "hazir",
+  "klasor": "posts/2026-12-24-gunun-dosyasi",
+  "saat": "21:00",
+  "tur": "dosya",
+  "soru": [
+   "pk-2026-11-18-brent-90-yilsonu",
+   "pk-2026-12-19-ukrayna-karadeniz-ateskes"
+  ],
+  "kaynaklar": [
+   "Reuters",
+   "AP",
+   "Bloomberg",
+   "AA",
+   "BBC",
+   "Euronews",
+   "France 24",
+   "Yle",
+   "MarineLink"
+  ],
+  "editor": {
+   "hukum": "DÜZELT",
+   "onem": {
+    "S": 0,
+    "K": 1,
+    "puan": 0
+   },
+   "kapilar": [
+    true,
+    true,
+    true
+   ],
+   "bahis_testi": true,
+   "kaynaklar_yeniden": [
+    "https://www.marinelink.com/news/three-oil-tankers-struck-drones-near-545325",
+    "https://al-monitor.com/originals/2026/12/two-oil-tankers-hit-drones-near-iraqs-basra-port-third-targeted-further-offshore",
+    "https://www.euronews.com/2026/12/23/canada-summons-russian-ambassador-after-kyiv-strike-damages-diplomatic-building",
+    "https://www.africanews.com/2026/11/11/kenya-discharges-last-ebola-patient-begins-42-day-countdown-to-being-declared-ebola-free/"
+   ],
+   "duzeltmeler": [
+    "Basra: 'vuruldu' → 'saldırıldı'",
+    "Kanada: 'çağırdı' → 'çağıracağını açıkladı'",
+    "Kenya: 11 Kasım taburcu tarihi",
+    "caption'a '100'de X'",
+    "Starlink pdo: alternatif uydu ifadesi çıkarıldı",
+    "kapanış sorusu ilk pencereye göre"
+   ],
+   "gerekce": "Olgular tutuyor; küçük doğruluk düzeltmeleri uygulandı."
+  }
  }
 ]
