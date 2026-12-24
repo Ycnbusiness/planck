@@ -52,4 +52,4 @@ Yusuf'tan her Reel için istatistik ekranı (Reel → Analizleri gör): görünt
 | 25.12 sunucu | kapak, lead 0 | | | | | | |
 
 Okuma kuralı: önce 'erişilen' (Instagram kaç kişiye gösterdi), sonra 'geçme %' ve 2–3 sn tutma (gösterilenler kaldı mı). Erişilen düştüyse sorun dağıtımda; erişilen aynı, geçme arttıysa sorun açılışta. Hedefler: 2 sn tutma ≥%65, Reel başına ≥2 etkileşim.
-
+- 24.12 akşam ham okuma: 24.12 Reel 33 (~10 sa); 23.12 Reel 70 (~34 sa); 22.12 44; 21.12 47; 20.12 142. 23.12 (asgari ücret/emekli, Türkiye konusu) bantın üstüne çıkan ilk Reel (70); 24.12 aynı yaşta 23.12'nin (49) altında. Tek örnek; Türkiye konusunun etkisi 26.12'deki 'erişilen' ve 'kaynak' ekranıyla ayrılmalı.
