@@ -404,11 +404,118 @@
     "akış kümeleri 24.12 04:46–08:16 UTC"
    ],
    "yonlendirme": "Zayıf sinyal"
+  },
+  {
+   "id": "s400-msb-surec",
+   "class": "SARI",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-02-s400-resmi-devir": [
+     40,
+     57
+    ],
+    "pk-2026-12-02-caatsa-ssb-kalkar": [
+     22,
+     26
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.91,
+   "K": 2,
+   "onem": 1.82,
+   "turkiye_bagi": 3,
+   "event": "24.12 MSB haftalık brifingi: Sözcü Tuğamiral Zeki Aktürk 'S-400'lerin sahipliğinden çıkma sürecini başlattık' dedi; devir tamamlanınca CAATSA ve F-35 engellerinin eşzamanlı aşılabileceğini söyledi. Alıcı, takvim, imzalı anlaşma yok.",
+   "rationale": "Türk resmî kurumundan ilk bedelli sinyal: LR 2 (devir), LR 1,25 (CAATSA). S 0,91 × K 2 = 1,82 ≥ 1,4 → Olay ve Cevap (Dosya'ya alınmadı). Kriter (belirli alıcıya devir kararı/anlaşma) henüz karşılanmadı.",
+   "sources": [
+    "https://www.aa.com.tr/tr/gundem/msb-s-400lerin-sahipliginden-cikma-surecini-baslattik/4169625",
+    "https://www.hurriyetdailynews.com/turkiye-moves-to-give-up-s-400s-in-bid-for-f-35s-230954",
+    "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems",
+    "https://medyascope.tv/2026/12/24/msb-s-400lerin-sahipliginden-cikma-surecini-baslattik/",
+    "BBC Türkçe, Bloomberg HT (akış)"
+   ],
+   "klasor": "posts/2026-12-25-s400-msb-surec",
+   "yonlendirme": "Olay ve Cevap 25.12 08:30"
+  },
+  {
+   "id": "ukrayna-ateskes-uzatma-cagrisi",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-19-ukrayna-karadeniz-ateskes": [
+     70,
+     45
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 0,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 1.05,
+   "K": 2,
+   "onem": 0,
+   "event": "Ateşkes başladı; karşılıklı ihlal suçlamaları; Putin genel olarak uyulduğunu söyledi; Kiev ve Avrupalı müttefikler Ocak'a uzatma çağrısı yaptı. Kiev'den Karadeniz'i açıkça anan yeni resmî açıklama bulunamadı.",
+   "rationale": "Vadeli soru (bugün 23:59) için yokluk kanıtı: LR ≈0,35, %70→%45. Kapanış hakeme bırakıldı. Format: mevcut Dosya 2. maddesi güncellendi (onem eski etiket 0, Dosya içinde).",
+   "sources": [
+    "https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926",
+    "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+    "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january",
+    "https://www.aa.com.tr/en/politics/christmas-ceasefire-with-ukraine-generally-being-observed-by-both-sides-putin/4170258"
+   ],
+   "yonlendirme": "Dosya 2. madde (güncelleme)"
+  },
+  {
+   "id": "hollanda-meta-gozluk",
+   "class": "YEŞİL",
+   "risk": "yz-issizlik",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Hollanda'da bir mahkeme gizlilik kaygılarıyla Meta'nın akıllı gözlüklerinin satışını durdurdu.",
+   "rationale": "Haber kapısı 4; sicilde sorusu yok. Türkiye bağı 0 → pq/pp yok, pdo 'neden önemli'. Sayfa gövdesi okunamadı; olgu 5 yayıncılı akış kümesine dayanıyor (BBC, Reuters, AP, Bloomberg, CNBC).",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+    "Reuters, AP, Bloomberg, CNBC (akış)"
+   ],
+   "yonlendirme": "Dosya 6. madde"
+  },
+  {
+   "id": "aksam-diger-24-12",
+   "class": "YEŞİL",
+   "risk": null,
+   "delta": 0,
+   "sorular": {},
+   "onem": 0,
+   "event": "İran'dan Hürmüz'de dört tanker daha mayına çarptı iddiası (AA, Euronews; teyitsiz, Dosya 1. madde yeterli); Pakistan cenaze saldırısında ölü sayısı 27 (kırmızı çizgi, öğle kaydı); Imperial–Altria/JT 38,5 milyar $ teklif; İspanya Eurovision 2027 boykotu; Brent kapanışı iki kaynakta doğrulanamadı (brent-90 dokunulmadı).",
+   "rationale": "Zayıf sinyal / haber kapısı altı ya da mevcut maddelerle örtüşüyor.",
+   "yonlendirme": "Zayıf sinyal"
   }
  ],
  "ogle": {
   "t": "2026-12-24 12:10 TSİ",
   "pencere": "24.12 04:00 → 12:10 TSİ",
   "ozet": "Ana akış ya da Dosya adayı yok. 6 kayıt: 1 sicil güncellemesi (Malezya fesih %25→%21), 4 zayıf sinyal, 1 kırmızı çizgi + izleme; 2 izleme kaydı."
+ },
+ "aksam": {
+  "t": "2026-12-24 20:10 TSİ",
+  "pencere": "24.12 08:00 → 20:10 TSİ (son 12 saat)",
+  "ozet": "1 ana akış adayı (S-400 MSB açıklaması → 25.12 08:30 Olay ve Cevap), 1 Dosya ekleme (Meta gözlükleri), 1 Dosya güncellemesi (Ukrayna ateşkesi; Karadeniz %70→%45). 2031 endeksleri değişmedi; risks.json/history.json'a Δ yok."
  }
 }

@@ -26,6 +26,7 @@ Türkiye 2019'da Rus S-400'lerini aldığı için F-35 programından çıkarıld
 | 2026-12-15 | İletişim Başkanlığı | Görüşme açıklamasında F-35 programına dönüş konusunda olumlu ilerlemeden memnuniyet duyulduğunu, engellerin kaldırılmasının istendiğini bildirdi; S-400'ten, imzalı belgeden ya da takvimden söz etmedi | F-35 dönüşü ↑, S-400 belirsiz | yarı bedelli (resmî metin) | orta | AA, NTV |
 | 15.12.2026 | Türkiye, ABD, Azerbaycan, Ermenistan, Kazakistan, Özbekistan | G20'de Zengezur/TRIPP belgesi imzalandı; Trump: Kazakistan ve Özbekistan fon taahhüt etti | Türkiye–ABD yakınlaşması + | bedelsiz (imza, takvim yok) | zayıf | NTV, Dünya, Sözcü, Bloomberg |
 | 16.12.2026 | Erdoğan | Endonezya ile S-400 teması ve Rusya ile istişare olduğunu açıkladı; F-35 sözünü olumlu karşıladı | devir yönünde | orta (Moskova'ya maliyet; Jakarta inkârı sürüyor) | 1,25 | Reuters/Defense News, AP |
+| 2026-12-24 | MSB Sözcüsü Zeki Aktürk | Haftalık brifingde S-400'lerin sahipliğinden çıkma sürecinin başlatıldığını açıkladı; alıcı ve takvim vermedi; devir tamamlanınca CAATSA ve F-35 engellerinin eşzamanlı aşılabileceğini söyledi | S-400 devri ↑ | bedelli (Türk resmî kurumunun ilk açık beyanı; Moskova'ya maliyet) | orta (LR 2) | AA, Hürriyet DN, Al Jazeera, Medyascope |
 
 ## Denge
 Sözlü sinyaller iki başkentte de olumlu ama bedelli adım (resmî devir kararı, üçüncü ülke anlaşması, ABD feragat bildirimi) henüz yok; doğrulama şartı ve Ocak'taki Kongre değişimi hızı düşürüyor. Bu yüzden resmî devir kararı %25, CAATSA'nın kalkması %15 ile açıldı (02.12 öğle).
@@ -35,4 +36,5 @@ Sözlü sinyaller iki başkentte de olumlu ama bedelli adım (resmî devir karar
 ## Bağlar (kanıtlı / çelişkili / yapısal)
 
 ## Analist notu (en son akşam turu)
+24.12 akşam: İlk bedelli sinyal Ankara'dan geldi: MSB sürecin başladığını kamuoyu önünde açıkladı. Eksik olan, kriterin istediği alıcı adı ya da imzalı anlaşma; Endonezya inkâr ediyor, Rusya onayı şart. ABD yasası Kongre sertifikası ve 90 gün bekleme istediği için CAATSA devrin arkasından gelir. pk-2026-12-02-s400-resmi-devir %40→%57, CAATSA %22→%26.
 02.12 akşam: Bedelli sinyal Washington'dan geldi (Başkan açıkça söyledi), Ankara'dan henüz gelmedi: Erdoğan olumlu ama S-400'ün akıbetine dair söz yok. Güç Okuma: karar Ankara'da; Rusya ile ilişki maliyeti ve iç kamuoyu frenleyici, F-35 ve CAATSA kazancı itici. Belirleyici iz: S-400'ün depolanması/devri için resmî metin ya da ABD Kongresi'nin F-35 bildirimi. pk-2026-12-02-s400-resmi-devir %25, CAATSA kalkması %15 (28.02.2027).
