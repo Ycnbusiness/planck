@@ -1,12 +1,15 @@
 {
- "guncelleme": "2026-12-25T10:15+00:00",
+ "guncelleme": "2026-12-25T10:31+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 1988,
+ "kume_sayisi": 1991,
  "hatali_akislar": {
   "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "Google News TR": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 131,
+ "iki_kaynakli": 134,
  "kumeler": [
   {
    "baslik": "U.S. and China agree to extend their trade truce for 6 months",
@@ -81,27 +84,62 @@
    ]
   },
   {
+   "baslik": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World",
+    "France 24",
+    "Kyiv Independent"
+   ],
+   "ilk": "2026-12-24T15:16+00:00",
+   "son": "2026-12-25T10:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
+     "link": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/",
+     "zaman": "2026-12-24T15:16+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+     "link": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+     "zaman": "2026-12-25T05:31+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+     "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+     "zaman": "2026-12-25T10:31+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+     "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+     "zaman": "2026-12-25T10:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns",
-   "kaynak_sayisi": 6,
+   "kaynak_sayisi": 5,
    "kaynaklar": [
     "AP News",
     "Al Jazeera",
     "Anadolu (EN)",
     "PBS",
-    "Reuters",
     "The Guardian"
    ],
-   "ilk": "2026-12-24T15:16+00:00",
+   "ilk": "2026-12-24T15:46+00:00",
    "son": "2026-12-25T01:15+00:00",
    "hikaye": [],
-   "puan": 12,
+   "puan": 10,
    "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Dutch court orders sales halt of Meta smart glasses over privacy fears",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CT2lIWXM3NG9JMFVEdFJtUUZ6RzY1X1h2QjZ4TEY2VjgyZlYwNjFoeF85S2tETmVxbnFoT05fZ3k2dUpDS2tvLUdMcWN4MHdwVjdBOE53aVp5dEZPb3FQMmEtVXA3Qzg?oc=5",
-     "zaman": "2026-12-24T15:16+00:00"
-    },
     {
      "kaynak": "AP News",
      "baslik": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
@@ -217,46 +255,6 @@
    ]
   },
   {
-   "baslik": "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "AP News",
-    "Euronews",
-    "NPR",
-    "NPR World"
-   ],
-   "ilk": "2026-12-24T15:16+00:00",
-   "son": "2026-12-25T09:31+00:00",
-   "hikaye": [],
-   "puan": 9,
-   "linkler": [
-    {
-     "kaynak": "NPR",
-     "baslik": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tRzV3LWRJRTI2cnVfY1EwVm1GckpLXzFHV1VCeGdFNWxKdG9Ral9QTlVHS0VFQ1VHTm9lb2tOc0o1RnJGU1hYMEpmUXo0dHZiZTRuNFI4eWlVSlJPazdSLWQ4Y3hoVk5Gb0lHZXYzQW5WVnN6Qmc?oc=5",
-     "zaman": "2026-12-24T15:16+00:00"
-    },
-    {
-     "kaynak": "NPR World",
-     "baslik": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-     "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-     "zaman": "2026-12-25T05:01+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamNQSnBaWWNERHNEWXRoNGZzYUo2ek1rWENVSFRLYzE1T1BfczRvbkNRcjdIenUxM2Z5SzRTVHQwMEdSZ0Z4aWRzZnFwenlDaTZQamdXb2lYUTZfbWItZ25uWUNPMzM5ODNFRUdfVTFKaXAtNEhXOTZjdXFubVdPZmdJQ0xGZmdpeG53MlJVdW1CVWFGajJYM1pR?oc=5",
-     "zaman": "2026-12-25T05:31+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
-     "link": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
-     "zaman": "2026-12-25T09:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Peru landslide death toll climbs to 64 as rescue operations continue",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -293,6 +291,42 @@
      "baslik": "Peru landslide death toll climbs to 64 as rescue operations continue",
      "link": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
      "zaman": "2026-12-25T07:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CBS News",
+    "Euronews",
+    "NPR World"
+   ],
+   "ilk": "2026-12-24T18:31+00:00",
+   "son": "2026-12-25T10:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna",
+    "siber-saldirilar"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "CBS News",
+     "baslik": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRk5zRmcwWUMxNG9aWC10aGY3ZzVGcFFPYWhmOThhdWJPSG1uaTRNZzByMXRLQWFXNXNNcnpJUWRueW9qVFpvSHVSaU5PbUc2eEt3TkdPcjR3M1dXX1RkRHJJcFhPTnN2WG9reVZTUEhxMFBmQlJueXZ4QlRNQ1hwSmV2YTBhNGpy?oc=5",
+     "zaman": "2026-12-24T18:31+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Russia and Ukraine accuse each other of breaching fragile Christmas ceasefire, Putin says it holds",
+     "link": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i",
+     "zaman": "2026-12-25T07:01+00:00"
+    },
+    {
+     "kaynak": "NPR World",
+     "baslik": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+     "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+     "zaman": "2026-12-25T10:31+00:00"
     }
    ]
   },
@@ -639,6 +673,39 @@
    ]
   },
   {
+   "baslik": "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "AP News",
+    "Euronews",
+    "NPR World"
+   ],
+   "ilk": "2026-12-25T05:01+00:00",
+   "son": "2026-12-25T09:31+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "NPR World",
+     "baslik": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+     "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+     "zaman": "2026-12-25T05:01+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamNQSnBaWWNERHNEWXRoNGZzYUo2ek1rWENVSFRLYzE1T1BfczRvbkNRcjdIenUxM2Z5SzRTVHQwMEdSZ0Z4aWRzZnFwenlDaTZQamdXb2lYUTZfbWItZ25uWUNPMzM5ODNFRUdfVTFKaXAtNEhXOTZjdXFubVdPZmdJQ0xGZmdpeG53MlJVdW1CVWFGajJYM1pR?oc=5",
+     "zaman": "2026-12-25T05:31+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
+     "link": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
+     "zaman": "2026-12-25T09:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Copper faces $332B mining investment gap as prices retreat from record highs",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -804,35 +871,58 @@
    ]
   },
   {
-   "baslik": "Baby dies after man throws twins from third-floor window in Paris suburb",
-   "kaynak_sayisi": 3,
+   "baslik": "Russia, Ukraine trade accusations of violating Christmas ceasefire",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Euronews",
-    "Euronews.com",
-    "France 24"
+    "Anadolu (EN)",
+    "Bloomberg.com"
    ],
    "ilk": "2026-12-24T20:46+00:00",
-   "son": "2026-12-25T04:16+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "son": "2026-12-25T10:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "Euronews.com",
-     "baslik": "Man throws twin babies from third-floor apartment in Paris suburb",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTzg0U2NOZXVnWjVFYUE1MXk1Mm5xUkZLREJkeXp6NDY4VDZOX0Fvd3I4RGVfNE8xRmdIcnFIZDF1NHBiWDNSb3drdElwLTZsaDZadnkyeVRncloyeXVLM2ZJdkpIMG80RlhEakM4ZjNqUFkyOTdsUVhQc2p2RXhxbWQtdXh0M0lxV0J4cHc1Qm5USU9aZlFPYzM0R3psVnoxb2Nr?oc=5",
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch Christmas Eve: U.S.-China Trade Truce & Ukraine Ceasefire",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObFA4bjc2aEdBZHV5Z1JId3ZsNGVtVW9IbzFQR0plZ1JOM25PYnIyd20weVN1LUNIUGtrNjh6dXRaYWdJbFVmS1RBWjA0TkwzTHhQYUxEVldjQ2VqS1Nva3NIZ1dlTDdXWG1mX2ZoTnlqd29IX1NNM3JULVpVX0t4X3J2amZudDJFN2c?oc=5",
      "zaman": "2026-12-24T20:46+00:00"
     },
     {
-     "kaynak": "France 24",
-     "baslik": "Paris suburb in shock after man throws twin babies from third-floor apartment",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObnVXa3dUVl9fM3U5aWh0TEpDYkd3VmEwZ0hWMjNHenh5eUUwbG9zLVYzWWRlekJacFNnT0p4NjRkaElhR0V5bDkwVzlubF9ob0p1T09POVluMS1FaUx1bXhhWU5ES3BpbEVnSVdtY3l3a3VkVmZCelhyRjl3djJvalNFWDJFYTFJWXVaZlVaQW1hNzhvWGo3dVl5MHVvc21wRmJLSXZpWjFEZWFXckg2LTllUXlEaEoyaTltRHNzbk1RZw?oc=5",
-     "zaman": "2026-12-24T21:31+00:00"
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Russia, Ukraine trade accusations of violating Christmas ceasefire",
+     "link": "https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-trade-accusations-of-violating-christmas-ceasefire/4170864",
+     "zaman": "2026-12-25T10:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-25T10:31+00:00",
+   "son": "2026-12-25T10:31+00:00",
+   "hikaye": [
+    "kripto"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+     "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+     "zaman": "2026-12-25T10:31+00:00"
     },
     {
-     "kaynak": "Euronews",
-     "baslik": "Baby dies after man throws twins from third-floor window in Paris suburb",
-     "link": "https://www.euronews.com/2026/12/24/man-allegedly-throws-twin-babies-from-third-floor-window-in-paris",
-     "zaman": "2026-12-25T04:16+00:00"
+     "kaynak": "CNBC World",
+     "baslik": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+     "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+     "zaman": "2026-12-25T10:31+00:00"
     }
    ]
   },
@@ -1105,35 +1195,6 @@
    ]
   },
   {
-   "baslik": "Russia and Ukraine accuse each other of breaching fragile Christmas ceasefire, Putin says it holds",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CBS News",
-    "Euronews"
-   ],
-   "ilk": "2026-12-24T18:31+00:00",
-   "son": "2026-12-25T07:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna",
-    "siber-saldirilar"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "CBS News",
-     "baslik": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRk5zRmcwWUMxNG9aWC10aGY3ZzVGcFFPYWhmOThhdWJPSG1uaTRNZzByMXRLQWFXNXNNcnpJUWRueW9qVFpvSHVSaU5PbUc2eEt3TkdPcjR3M1dXX1RkRHJJcFhPTnN2WG9reVZTUEhxMFBmQlJueXZ4QlRNQ1hwSmV2YTBhNGpy?oc=5",
-     "zaman": "2026-12-24T18:31+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Russia and Ukraine accuse each other of breaching fragile Christmas ceasefire, Putin says it holds",
-     "link": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i",
-     "zaman": "2026-12-25T07:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Trump slaps 100% tariff on anthracite coal imports",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -1224,34 +1285,6 @@
    ]
   },
   {
-   "baslik": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "France 24",
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-24T15:16+00:00",
-   "son": "2026-12-25T05:31+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
-     "link": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/",
-     "zaman": "2026-12-24T15:16+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-     "link": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
-     "zaman": "2026-12-25T05:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -1337,6 +1370,39 @@
    ]
   },
   {
+   "baslik": "Baby dies after man throws twins from third-floor window in Paris suburb",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Euronews",
+    "Euronews.com",
+    "France 24"
+   ],
+   "ilk": "2026-12-24T20:46+00:00",
+   "son": "2026-12-25T04:16+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "Euronews.com",
+     "baslik": "Man throws twin babies from third-floor apartment in Paris suburb",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTzg0U2NOZXVnWjVFYUE1MXk1Mm5xUkZLREJkeXp6NDY4VDZOX0Fvd3I4RGVfNE8xRmdIcnFIZDF1NHBiWDNSb3drdElwLTZsaDZadnkyeVRncloyeXVLM2ZJdkpIMG80RlhEakM4ZjNqUFkyOTdsUVhQc2p2RXhxbWQtdXh0M0lxV0J4cHc1Qm5USU9aZlFPYzM0R3psVnoxb2Nr?oc=5",
+     "zaman": "2026-12-24T20:46+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "Paris suburb in shock after man throws twin babies from third-floor apartment",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObnVXa3dUVl9fM3U5aWh0TEpDYkd3VmEwZ0hWMjNHenh5eUUwbG9zLVYzWWRlekJacFNnT0p4NjRkaElhR0V5bDkwVzlubF9ob0p1T09POVluMS1FaUx1bXhhWU5ES3BpbEVnSVdtY3l3a3VkVmZCelhyRjl3djJvalNFWDJFYTFJWXVaZlVaQW1hNzhvWGo3dVl5MHVvc21wRmJLSXZpWjFEZWFXckg2LTllUXlEaEoyaTltRHNzbk1RZw?oc=5",
+     "zaman": "2026-12-24T21:31+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Baby dies after man throws twins from third-floor window in Paris suburb",
+     "link": "https://www.euronews.com/2026/12/24/man-allegedly-throws-twin-babies-from-third-floor-window-in-paris",
+     "zaman": "2026-12-25T04:16+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -1348,7 +1414,7 @@
    "hikaye": [
     "abd-ekonomi-fed"
    ],
-   "puan": 6.5,
+   "puan": 5.5,
    "linkler": [
     {
      "kaynak": "CNBC World",
@@ -2034,6 +2100,58 @@
    ]
   },
   {
+   "baslik": "Latest Soccer & Football News | Premier League, Champions League & European Updates",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Reuters"
+   ],
+   "ilk": "2026-12-25T00:31+00:00",
+   "son": "2026-12-25T10:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "College football | Latest News & Updates",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5",
+     "zaman": "2026-12-25T00:31+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Latest Soccer & Football News | Premier League, Champions League & European Updates",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1POWxNYUNoWlpzMmVoSjFPS3dRMm8wM1VyblpVS1ZHaFhMY2J1WXhSdGVMaFI2bUl3SklsUEl1NHR2NXliX2gxZHZYdkcxTGc?oc=5",
+     "zaman": "2026-12-25T10:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Israeli army investigation finds captive soldier likely killed by Israeli airstrike in Gaza",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-25T10:15+00:00",
+   "son": "2026-12-25T10:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Israeli army probe finds it killed its own soldier in Gaza",
+     "link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+     "zaman": "2026-12-25T10:15+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Israeli army investigation finds captive soldier likely killed by Israeli airstrike in Gaza",
+     "link": "https://www.aa.com.tr/en/middle-east/israeli-army-investigation-finds-captive-soldier-likely-killed-by-israeli-airstrike-in-gaza/4170875",
+     "zaman": "2026-12-25T10:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Why is Sheikh Hasina's planned return to Bangladesh contentious?",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2192,32 +2310,6 @@
      "baslik": "CANLI ALTIN FİYATLARI 25 ARALIK 2026: Gram altın, çeyrek altın, yarım altın ve Cumhuriyet altını bugün ne kadar?",
      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOU5MOFF0al9Kck1zOFRTQUd4THNUcUhUOXZEbXJ1ZEVWM3N5X0syRDNJMFNFbUgzaEJfLTB3WVBLdnpPQUpwSV9LaGN4TUZmdmlRZ19zR0xaOTRjYmUtNjUxOHdkTjA2UHlNRmZSU05fU2Vjd3lOWkcwekJNYllkUXVpRzlnMjFfVzZMdmg1eFBoeDZSd3ZvOFpHZ2hOZ1JKYVVUbEJIcVJGWWREbDEyYm5meEtJRkJvZ2pqRWVPSldjN0dRTG0tN2FqX1pGYl80WEEzWndSeGhqbTdNQVphQnNYQ3BQZTRf?oc=5",
      "zaman": "2026-12-25T09:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Milli muharip uçağı KAAN P1 ilk uçuşunu gerçekleştirdi. Dünya basını ne dedi?",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "NTV Haber",
-    "TRT Haber"
-   ],
-   "ilk": "2026-12-24T15:16+00:00",
-   "son": "2026-12-25T08:46+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "TRT Haber",
-     "baslik": "Gök Vatan’da milli gurur: KAAN 1 ilk uçuşunu başarıyla gerçekleştirdi",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeUVOSUFjam1hbVpkNFNqdldTYlpQcVhWSTVxSTE2YkIzNVZLbXVBVGw3UU83X1pYaDBMbEoxcEhQN01jMDNZSTFIOUlTZ2hyMVplUm5oUzNTV1hRek5oQ3hJNTVFTjB5Y3ZIQW1DNkxvb0FrOEM4Q2ExU0VLLXhMWDNfakxNZ2pNLW1MNzdLTm5XbHJ4N3huaklETHhVYkpuSXd0XzBoUHNYMEVienpFTGJwMXpha3kyMUE?oc=5",
-     "zaman": "2026-12-24T15:16+00:00"
-    },
-    {
-     "kaynak": "NTV Haber",
-     "baslik": "Milli muharip uçağı KAAN P1 ilk uçuşunu gerçekleştirdi. Dünya basını ne dedi?",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQME9kVXJYbzJYT0JWN19ldHZIaGtRT2NRLVBNeTdLUHZUaTdFS2xnRlJMQmE2OGlFR0lqMVJlelZiU0Q5S3o3Um9Ld2kyOGhPcm1adVFCaDhKOHpsMWlJdVBYZ1NhbHVjNkp4ZnVaUFBlNEIzTUZZXzczVGdob3Q5MXRqbEExbElSNDBQMy1NRzdjNk9tR2xEMmtXc1EzOUtkVWs2ckpEMHdvZV8xT0ExQ2N4dkNsUVNlaWlz0gHAAUFVX3lxTE5qLXVIcXNBd0hBVS11cWRfMUZJNnF1U3lHRUNYaGdnWVd0TGhucmlMQ1NyLTNwYXFXaWFaWHl3ZDNGaDdkNVVjN21PbEVIU3pvSjBWNHhCeFVMaUhjdG1sX2h6Nmw2RVc0dWs5THlHUWMxdkFOQTZZZGR5NV8zZ0xKQlRQNUYtVlhMNXBsLU5IcWZNOXVhV0FUUzU4azNyWVg0TldCYlZHcHd1cE1RSnZ1b0JJUld3a2dKMTlDNElrdQ?oc=5",
-     "zaman": "2026-12-25T08:46+00:00"
     }
    ]
   },
@@ -2788,6 +2880,48 @@
      "baslik": "Gaza’s last specialist children’s hospital faces closure within 24 hours",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNzl1SkhrWVd1Y1hQcnlQZWUyaXNjdHhNVUJ5MlRZejE2QWdyb2ZKZEx0aVNyVVRsc1piaVlvOXhiWUJuRExzeENiY1RGZVlIS25FNUJNY1RlT1RFaGo5RzRHNDI2a190Z1NVYlBnVGhVRFdSS0dyTUJPWktMUGhJR1lDd1c3V19YTG9OemxTX1Y3UDd1MlQtUzZpRWM2QmhvOGRTbVdwN3V5Qm9mTDlfZEd2LWxia3JCakRhN3VGSVdsOUxzZFE?oc=5",
      "zaman": "2026-12-25T04:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "2 killed in gold mine collapse in Russia’s Chelyabinsk region: Report",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-25T10:31+00:00",
+   "son": "2026-12-25T10:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "2 killed in gold mine collapse in Russia’s Chelyabinsk region: Report",
+     "link": "https://www.aa.com.tr/en/eurasia/2-killed-in-gold-mine-collapse-in-russia-s-chelyabinsk-region-report/4170873",
+     "zaman": "2026-12-25T10:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "SpaceX’s Moat Is “100x the Nvidia Moat,” per Sequoia’s Shaun Maguire. Yet SpaceX Reportedly Is Nvidia’s Biggest Buyer",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-25T10:31+00:00",
+   "son": "2026-12-25T10:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "SpaceX’s Moat Is “100x the Nvidia Moat,” per Sequoia’s Shaun Maguire. Yet SpaceX Reportedly Is Nvidia’s Biggest Buyer",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQzFUaDFyVXpYdElYZ0J1anlkYTQwOUhaQ0FyYTd2VDZTVDFiMGs2QlF3SEVQSm14YXRDRDZ6MWRIVFFPeXdFTk9XbWtMS1dZUjBqZVVxbzQyRzdnSlI5cm9YaVhJVzhDOGNlTkxsVkdRY2Y4X01pSG5ab19LSFpkZjhNR3FBT2tOa25XRElIWmtMTXFEd1otZw?oc=5",
+     "zaman": "2026-12-25T10:31+00:00"
     }
    ]
   },
@@ -3600,6 +3734,33 @@
    ]
   },
   {
+   "baslik": "TrueShares Structured Outcome (April) ETF (APRZ.N) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-25T08:01+00:00",
+   "son": "2026-12-25T08:31+00:00",
+   "hikaye": [
+    "kripto"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Grayscale Bitcoin Adopters ETF (BCOR.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CSHlBVzRiMm51WnVpYjFqM3hNM3IzbUZteWhQYWZZZVpicmkyTEljVFlzQlZ4S0o2bmNLM0Q4WUhFMndiNlUyS2VuQzhjZkZTUjFOdmNfbXQ?oc=5",
+     "zaman": "2026-12-25T08:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "TrueShares Structured Outcome (April) ETF (APRZ.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hU2tTaUNvazVkbkRYb2FXa2ltejJTamRvQUVBTmM4Mk1HQUZxUU9CTi1KWDJCWjFBY3FmR19QWUFrQjVpOG1fQnhxUGdKZlNvZGtwbENpa0U?oc=5",
+     "zaman": "2026-12-25T08:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -3847,39 +4008,6 @@
      "kaynak": "Kyiv Independent",
      "baslik": "General Staff: Russia has lost 1,704,626 troops in Ukraine since Feb. 24, 2022",
      "link": "https://kyivindependent.com/general-staff-russia-has-lost-1-704-626-troops-in-ukraine-since-feb-24-2022/",
-     "zaman": "2026-12-25T08:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Grayscale Bitcoin Adopters ETF (BCOR.N) | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-25T02:46+00:00",
-   "son": "2026-12-25T08:01+00:00",
-   "hikaye": [
-    "kripto"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "FT Vest Bitcoin Strategy Floor15 ETF - April (BFAP.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mM3RzX3d2bHUtOWxaakZHMmhGNU55T3gwci1QbVpjaWlrX0poYVdSRURPaDI4d3lOS1IzNzVrRU1vOGxYUmhXcFVkQV95Wlp5SlZMZFBWR3o?oc=5",
-     "zaman": "2026-12-25T02:46+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Neuberger Option Strategy ETF (NBOS.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44ZTVDdFIybGgtWDlaWVV6d3hDMFRmNUx4T0pVa25JWE1LUXVuM0lGR1pmZWoyaDRvdkpfeWFOdU1TZFUwQy1sUVNETWoxc2NZazNqQTgyWC0?oc=5",
-     "zaman": "2026-12-25T05:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Grayscale Bitcoin Adopters ETF (BCOR.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CSHlBVzRiMm51WnVpYjFqM3hNM3IzbUZteWhQYWZZZVpicmkyTEljVFlzQlZ4S0o2bmNLM0Q4WUhFMndiNlUyS2VuQzhjZkZTUjFOdmNfbXQ?oc=5",
      "zaman": "2026-12-25T08:01+00:00"
     }
    ]
@@ -5187,142 +5315,6 @@
      "baslik": "Trump rails against Fed in late night post before sharing pic with Hollywood icon",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVU9OWkxtV0NFZGFmOTJFWnFwcVlCWTEzMUY5YUpCc2RKRThoYUJpS3RIM0F6MkpCQzBNZzd6WVR2S1poQldCR3NWT1NPSlhsb3N5SFJoYWc1Tm5MVDl5ekI1NEtKT2kxeHI1aXltdFJzZEpoVXNOX1BwVmZ3ZDhpdmR0bnlrNjJnb1BpamVwbXBvenhRdmxGZWY5emNuN04yd3Z5ZmNZR2FRLWxjT2V5MjgwVTVGZkU?oc=5",
      "zaman": "2026-12-25T05:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Invesco DB Oil Fund",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-25T05:15+00:00",
-   "son": "2026-12-25T05:15+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Invesco DB Oil Fund",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85ZHg4UnFRWnE3a05JeXBPOGdBR1VPVEVSRTBJT0dISm9WT0tQUWI4S1k0SUpxUjhoY2NlLVJMRGZiOHNZTlZIWmoxZGowVlE?oc=5",
-     "zaman": "2026-12-25T05:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "NPR World"
-   ],
-   "ilk": "2026-12-25T05:01+00:00",
-   "son": "2026-12-25T05:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "NPR World",
-     "baslik": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-     "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-     "zaman": "2026-12-25T05:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Former head of civil service says he is ‘big into’ power of AI to transform state",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Guardian World"
-   ],
-   "ilk": "2026-12-25T05:00+00:00",
-   "son": "2026-12-25T05:00+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Former head of civil service says he is ‘big into’ power of AI to transform state",
-     "link": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
-     "zaman": "2026-12-25T05:00+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trump Will Sign Chip Bill, Ukraine to Receive Interceptors, More",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-25T00:45+00:00",
-   "son": "2026-12-25T04:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna",
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump Says Ukraine Will Get US Air Defense Interceptors Soon",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY2dxVmVibGFCNWFpa2tDSm96VU9Rb3pjenJndUhmTUVsQy1MTHpnRi1VZ3JDd3hlOEdMOTdRMzdZVGhXb1ZkYzZMZ2J5ZEtQMnVuU3Nnalg2MnRzc2pEYXFFUzdzNkc1VmhWMlRETVR0Vk9nQkMzbG5WOW5Vb0tHeExKVDNISXZ5ZENVV2RGd3AtTWxnWHJyM2VVUDI0R3VYbldDM1JaSXFpOWN5ZXd3dQ?oc=5",
-     "zaman": "2026-12-25T00:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump to Sign Chip Bill, Says Ukraine to Get Interceptors Soon, More",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM0pUcWxFSTd0T0NxeHpMQXU2c25ENHhqTngtcmt3eHF0TzdEcmhhUHhjdmx6TUs2NUJqSk15eFNJQVdiOS1fMEc4Q3RnRUJGRVF5NmRsRjRzV1pncVMtZE9kMUo5TzlNNmdMSWIySHVzN2ZNbTZNWmxxdVhXX01wYUxvNlpIVTdYTzBxcVJUcnJCY0Nsd0VUMnpYTWVLb01tXzNYTGNjak9UeV9ZZWc?oc=5",
-     "zaman": "2026-12-25T01:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump: Will Sign Chip Bill, US Interceptors for Ukraine Soon, More",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYTdpY24tVVkxUEhqaUFaakZxMXJVcmxkYlRfSWYtUUdEeU5OLU1jQWJNNWNTQWJwemZQZTJoaVJ1Q19KVVdZMDNKY3pKOFZPcGlKakxCaUgxeVh3d2N3bDBheHFSaTFzRDJSeEtPZk9hSjhfTUxCXzlxNWlicXk5cFl5bDN6d2RrQm1vZU9xMXlzUk1KQzVPNXBUNmZ1VWdIWld0VWVvYkhXQQ?oc=5",
-     "zaman": "2026-12-25T02:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump to Sign Chip Export Bill, Ukraine to Get Interceptors Soon, More",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQclA2MUtGQkRVdmJzTVF1STM0S002eWdXS1NFY2hSTlQ3UlR4S2wtYUNoeWhDY214NUdFbW95VHFpQkxuVm1YMUgzR3N4ZTNab2Y0Y2hpdEJZVlFFbk03ZzRtTWtLZWVyREpRenY4X3JDWEttX09CRVdLVzN2bVBKdTJLS0MwWG4yR2xWUGRIUl9YOVNDUFJtNU02bkNXX2VhaWU2TjNMUDZZcmFpY1AzNw?oc=5",
-     "zaman": "2026-12-25T02:46+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump to Sign Chip Bill, Ukraine to Get Patriot Missiles, More",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbjJ5QWV4UHZWdVluNEJWZWFsQ1NyUkQwYkhmd3NvYUFEQ1ZSQUtEeXdFbmRPejRfc09Dcm8ycE1adkFaMXVnU0RmZGUyR3Q3dzlBS2s5QmJEaExJdmRnMDRjRVBWcjI2TmJubk1NelY2OEVSd0RVcHp1MGJhR2tVUF9ySEZHQnh5V05VaXNBZC1LMTZrUVpGTDhXeEhXRmtMYlRwVUdodUxZanNV?oc=5",
-     "zaman": "2026-12-25T03:46+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump Will Sign Chip Bill, Ukraine to Receive Interceptors, More",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZnQ4SFo4UmtyQXlQU3M5dG1QVjNkcmJLZ09jUDNQNHBGY2Rld3RnZTJNVFBiZENGeDBaYnF4ZnBMSjFxbEhLXzdOQXdpZnBXbm5OTWlNWmJ1ckNnZkZGRm1oUE5IS3VzMHBsRExlMDJxdGFSYjJyUzVvRENUQkI2OVpac3ZWMjhWZEUyUG1faFZWMFZfaGRMWkZ5QWUtalkyNmp2XzFZYlpqZHp1MHJR?oc=5",
-     "zaman": "2026-12-25T04:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Iran builds legal case against US and Israel over attacks on civilians",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Middle East Eye"
-   ],
-   "ilk": "2026-12-25T04:45+00:00",
-   "son": "2026-12-25T04:45+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Iran builds legal case against US and Israel over attacks on civilians",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZTEzbnVFQ0FrTC1EOFpYNURuSXBuMHhEYUJtVXJpeFh4d19ncFVrNDBzTnpQVEpDNjhIWnJJcHlCUTR5MnNieldncmxsdUcwTkVkcXlSQTl4SGxkblcxaElLaFgzazcwWDAzX2N0NWNvWU1hNHE4NUFUX0tEeEoxUXdZQUNRXzd3SXJNc3IyTFpOS0cxSWRqRzEyekpiX3Q1OUNuSEZIeVMtakp0U3JSblIxOE5jbzJYSmZGN1d4aXBLdw?oc=5",
-     "zaman": "2026-12-25T04:45+00:00"
     }
    ]
   }
