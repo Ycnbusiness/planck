@@ -6,7 +6,7 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 |---|---|---|---|---|
 | [ABD–Çin teknoloji ve ticaret rekabeti (çip, nadir toprak, Tayvan)](abd-cin-teknoloji/HIKAYE.md) | jeopolitik | 7 açık / 7 | 5 | 2026-12-24 |
 | [ABD ekonomisi ve Fed](abd-ekonomi-fed/HIKAYE.md) | şirketler/piyasa | 3 açık / 6 | 5 | 2026-12-23 |
-| [ABD–İran savaşı, Körfez ve Hürmüz](abd-iran-savasi/HIKAYE.md) | jeopolitik | 8 açık / 8 | 17 | 2026-12-24 |
+| [ABD–İran savaşı, Körfez ve Hürmüz](abd-iran-savasi/HIKAYE.md) | jeopolitik | 8 açık / 8 | 17 | 2026-12-25 |
 | [ABD'de demokratik kurumlar ve basın özgürlüğü](abd-kurumlar/HIKAYE.md) | göç ve toplum | 2 açık / 3 | 2 | 2026-12-18 |
 | [ABD tarifeleri ve küresel ticaret](abd-tarifeler/HIKAYE.md) | Ekonomi | 1 açık / 1 | 2 | 2026-12-13 |
 | [Afganistan–Pakistan sınır çatışması](afganistan-pakistan/HIKAYE.md) | catisma | 0 açık / 0 | 0 | 2026-12-09 |
@@ -29,11 +29,11 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 | [Otonom silahlar için uluslararası kural süreci](otonom-silahlar/HIKAYE.md) | teknoloji | 0 açık / 0 | 1 | 2026-11-23 |
 | [Petrol fiyatı ve Türkiye'de akaryakıt](petrol-akaryakit/HIKAYE.md) | enerji | 7 açık / 9 | 12 | 2026-12-22 |
 | [Rusya–NATO deniz ve hava sınırı gerilimi (Baltık, Polonya, Akdeniz)](rusya-nato-deniz/HIKAYE.md) | jeopolitik | 1 açık / 1 | 4 | 2026-12-24 |
-| [Rusya–Ukrayna savaşı ve ateşkes arayışı](rusya-ukrayna/HIKAYE.md) | jeopolitik | 5 açık / 5 | 11 | 2026-12-24 |
+| [Rusya–Ukrayna savaşı ve ateşkes arayışı](rusya-ukrayna/HIKAYE.md) | jeopolitik | 4 açık / 5 | 11 | 2026-12-25 |
 | [Salgınlar ve küresel sağlık (kızamık, kuş gribi, DSÖ)](salgin-saglik/HIKAYE.md) | sağlık | 1 açık / 1 | 1 | 2026-12-24 |
 | [Kritik altyapıya siber saldırılar ve devlet atıfları](siber-saldirilar/HIKAYE.md) | teknoloji | 8 açık / 9 | 8 | 2026-12-23 |
 | [Tayvan iç siyaseti ve Çin baskısı](tayvan-siyaset/HIKAYE.md) | siyaset | 0 açık / 0 | 0 | 2026-11-28 |
-| [Türkiye–ABD savunma: S-400 ve F-35](turkiye-abd-savunma/HIKAYE.md) | jeopolitik | 2 açık / 2 | 4 | 2026-12-24 |
+| [Türkiye–ABD savunma: S-400 ve F-35](turkiye-abd-savunma/HIKAYE.md) | jeopolitik | 2 açık / 2 | 4 | 2026-12-25 |
 | [Türkiye ekonomisi: enflasyon, faiz, ücret, enerji tarifeleri](turkiye-ekonomi/HIKAYE.md) | türkiye ekonomisi | 8 açık / 12 | 4 | 2026-12-23 |
 | [Türkiye: savunma anlaşmaları ve kritik altyapı](turkiye-guvenlik-altyapi/HIKAYE.md) | jeopolitik | 2 açık / 2 | 1 | 2026-11-23 |
 | [Türkiye–İran gaz sözleşmesi](turkiye-iran-gaz/HIKAYE.md) | enerji | 2 açık / 2 | 1 | 2026-11-28 |

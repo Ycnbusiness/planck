@@ -1,0 +1,182 @@
+{
+ "date": "2026-12-25",
+ "scan_window": "24.12 07:00 → 25.12 07:00 TSİ",
+ "yontem": "Yöntem v2.2",
+ "hakem": {
+  "vadesi_gelen": [
+   "pk-2026-12-19-ukrayna-karadeniz-ateskes"
+  ],
+  "kapanan": [
+   {
+    "id": "pk-2026-12-19-ukrayna-karadeniz-ateskes",
+    "sonuc": "hayir",
+    "son_p": 45,
+    "kaynak": "https://en.interfax.com.ua/news/general/1257595.html"
+   }
+  ]
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 1,
+  "yesil": 4,
+  "not": "2031 endeksleri değişmedi. Ana akış: akşam görevinin 08:30'a koyduğu S-400 Olay ve Cevap'ı, gece gelen Reuters (iki kaynak, biri ABD'li yetkili) Endonezya/fiziksel devir haberiyle güncellendi; Bloomberg 16.12'de ayrı kaynakla Endonezya'yı işaret etmişti → alıcı iddiası iki bağımsız ajansta, ama isimsiz ve resmî teyitsiz; olgu değil taraflar satırında iddia olarak verildi. Görev metni v1 (pekibiz.js, |Δ|×bağ×etki) diyordu; TARAMA.md güncel kuralları (olaycevap2, S×K) uygulandı — eski formülle bütün olaylar 0 olurdu (2031 Δ yok). Yeni soru açılmadı. Ayrı Story eşiğine giren olay yok."
+ },
+ "events": [
+  {
+   "id": "s400-endonezya",
+   "class": "SARI",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-02-s400-resmi-devir": [
+     57,
+     67
+    ],
+    "pk-2026-12-02-caatsa-ssb-kalkar": [
+     26,
+     30
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.59,
+   "K": 3,
+   "onem": 1.78,
+   "onem_eski": 0,
+   "turkiye_bagi": 2,
+   "etki": 2,
+   "event": "24.12 gece: Reuters, aralarında bir ABD'li yetkilinin olduğu iki kaynağa dayanarak Türkiye'nin S-400'lerin fiziksel devrine saatler içinde başlayacağını, parçaların paketlendiğini ve alıcının Endonezya olduğunu yazdı. MSB aynı gün sahiplikten çıkma sürecini başlattığını açıklamıştı (alıcı vermedi). Ankara, Cakarta, Moskova resmî teyit vermedi; Endonezya 14.12'de karar olmadığını söylemişti.",
+   "rationale": "LR 1,5 (resmî devir) + 1,2 (CAATSA): S = 0,41+0,18 = 0,59 × K 3 = 1,78 → ana akış. Kendi başına yeni gönderi yerine, aynı hikâyenin 08:30 gönderisi güncellendi (aynı olay; konu sınırı ve 2 saat aralık). Kriter resmî açıklama istiyor, karşılanmadı.",
+   "sources": [
+    "https://www.timesofisrael.com/turkey-begins-transfer-of-russian-s-400s-to-indonesia-paving-way-for-purchase-of-us-f-35s/ (Reuters)",
+    "https://www.usnews.com/news/world/articles/2026-12-24/turkey-set-to-transfer-russian-s-400-missile-systems-to-indonesia-sources-say (Reuters)",
+    "https://www.dailysabah.com/business/economy/turkiye-reportedly-due-to-begin-s-400-transfer-to-indonesia",
+    "https://www.taskoprugazetesi.com/s-400ler-endonezyaya-mi-gitti/16031 (Bloomberg aktarımı, 16.12)",
+    "https://www.aydinlik.com.tr/haber/rusyadan-s-400-aciklamasi-turk-ortaklarimizla-bu-konuda-temas-halindeyiz-603759 (Endonezya Savunma Bakanlığı 14.12 açıklaması)"
+   ],
+   "klasor": "posts/2026-12-25-s400-msb-surec",
+   "yonlendirme": "Ana akış: 08:30 carousel (güncellendi) + 11:00 Reel"
+  },
+  {
+   "id": "hurmuz-mayin-irak-ihracat",
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-11-18-brent-90-yilsonu": [
+     42,
+     42
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 0,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 3,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "event": "İran ordusu dört tankerin daha Hürmüz'de mayına çarptığını iddia etti (teyitsiz); Irak 23.12'de İHA saldırıları nedeniyle petrol ihraç edemedi; Brent 24.12'de ~90,8 $ yatay.",
+   "rationale": "İki yönlü kanıt, Brent 90 eşiğinin hemen üstünde; sayı oynatılmadı. Hürmüz hikâyesi → Dosya 1.",
+   "sources": [
+    "https://saudigazette.com.sa/article/667194/world/iran-says-four-more-oil-tankers-catch-fire-in-strait-of-hormuz-after-hitting-sea-mines",
+    "https://www.tasnimnews.ir/en/news/2026/12/24/3779844/four-more-tankers-strike-sea-mines-in-strait-of-hormuz",
+    "https://www.nationthailand.com/news/world/40075037",
+    "https://energynow.com/2026/12/the-day-before-christmas-oil-prices-stabilize-in-christmas-eve-trading-after-sharp-selloff-as-middle-east-supply-risks-persist/"
+   ],
+   "yonlendirme": "Dosya"
+  },
+  {
+   "id": "noel-ateskesi-ihlal",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-W46-2": [
+     8,
+     8
+    ],
+    "pk-2026-12-19-ukrayna-karadeniz-ateskes": [
+     45,
+     "kapandı: hayır"
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "48 saatlik Noel ateşkesi karşılıklı ihlal suçlamalarıyla sürüyor; Putin ihlalleri önemsiz buldu; Kiev 7 Ocak'a kadar kesintisiz ateşkes istedi, Kremlin uzatma yok dedi; Avrupalı liderler 24.12–8.1 tam ateşkes çağrısı yaptı.",
+   "rationale": "Geçici ateşkes genel ateşkes sorusunu karşılamaz; sayı oynamadı. Karadeniz sorusu hakemde HAYIR kapandı.",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+    "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+    "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
+    "https://en.interfax.com.ua/news/general/1257595.html"
+   ],
+   "yonlendirme": "Dosya"
+  },
+  {
+   "id": "bm-gecici-gs",
+   "class": "YEŞİL",
+   "risk": "kurumlar",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Güvenlik Konseyi'nde halef uzlaşması çıkmayınca Genel Kurul Catherine Pollard'ı geçici genel sekreter atadı; 23.12'de yemin etti, 1.1'de başlıyor.",
+   "rationale": "Olasılıksız Dosya maddesi.",
+   "sources": [
+    "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
+    "https://www.nbcnews.com/world/latin-america/un-appoints-senior-insider-catherine-pollard-caretaker-chief-deadlock-rcna616274",
+    "https://www.rte.ie/news/2026/1223/1603966-catherine-pollard-un/"
+   ],
+   "yonlendirme": "Dosya"
+  },
+  {
+   "id": "pakistan-cenaze-saldirisi",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Hayber Pahtunhva'da cenazeye intihar saldırısı, en az 27 ölü.",
+   "rationale": "Olasılıksız Dosya maddesi (şiddetin kendisi soru olmaz).",
+   "sources": [
+    "https://www.washingtontimes.com/news/2026/dec/24/suicide-bomber-kills-27-people-injures-20-funeral-northwestern/",
+    "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
+    "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan"
+   ],
+   "yonlendirme": "Dosya"
+  }
+ ],
+ "zayif_sinyal_notu": "Hollanda Meta gözlük yasağı, ABD çip yasası, Kanada nakit uyarısı 23–24.12'de işlendi; yeni olgu yok."
+}

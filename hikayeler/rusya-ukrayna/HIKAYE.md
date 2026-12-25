@@ -61,6 +61,7 @@ Kasım'da iki hat birlikte ilerledi: masada ABD arabuluculuğunda Abu Dabi gör�
 | 2026-12-23 | Rusya / Ukrayna | Tatil ateşkesi öncesi Kiev ve Zaporijya'ya yoğun saldırı (en az 17–20 ölü); ilk 24–26 Aralık penceresi başladı; Kanada Rus büyükelçisini çağırdı | ateşkes kırılgan | bedelli | orta | Reuters/France 24, Euronews, AP, Bloomberg, Interfax-Ukraine |
 | 2026-12-24 | Rusya, Ukrayna, Kiev ve Avrupalı müttefikler | Tatil ateşkesi 24.12'de başladı; iki taraf ihlal suçlaması yaptı, Putin genel uyum dedi; Kiev ve müttefikler Ocak'a uzatma istedi | + | orta (ateşkes kırılgan) | ağır | France 24, DW, AA, Euronews |
 | 2026-12-23 | SpaceX | Ukrayna'da izinsiz İHA kullanımı gerekçesiyle Starlink hızını düşürdüğünü doğruladı | − | yüksek (şirket açıklaması) | orta | NBC, Bloomberg, Military Times, UPI |
+| 2026-12-25 | Kremlin/Kiev | Noel ateşkesi karşılıklı ihlal suçlamasıyla sürüyor; Kiev 7 Ocak'a uzatma istedi, Kremlin uzatma yok dedi | karışık | bedelsiz | zayıf | Al Jazeera, CBS |
 
 ## Denge
 Olumsuz ağır basıyor. Bedelli sinyallerin tamamı (büyük saldırılar, altyapı hedefleri, savaşın Baltık ve Akdeniz'e taşması) tırmanma yönünde; olumlu sinyaller (Abu Dabi, Şenzhen) düşük bedelli ve sonuçsuz. Esir takası tek somut adım.

@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "sorular": [
   {
    "id": "risk-catisma",
@@ -3783,8 +3783,8 @@
     "Tarih: 2019'dan beri süren düğümde Temmuz 2026'daki 'yaptırımlara bakarız' ve Rusya'nın taşınma görüşmesini doğrulaması gibi açılımlar resmî karara dönüşmedi — aşağı"
    ],
    "on_otopsi": "Yanılırsak en olası sebep: Ankara ile Washington'ın resmî açıklama yapmadan sessiz bir depolama/taşıma düzeninde anlaşması ya da kararın ABD Kongre takvimine göre Mart'tan sonraya bırakılması.",
-   "motor": 50.0,
-   "p": 57,
+   "motor": 60.0,
+   "p": 67,
    "ilk_p": 25,
    "durum": "acik",
    "sonuc": null,
@@ -3825,6 +3825,12 @@
      "p": 57,
      "motor": 50.0,
      "neden": "24.12 akşam: MSB Sözcüsü Tuğamiral Zeki Aktürk haftalık brifingde 'S-400'lerin sahipliğinden çıkma sürecini başlattık' dedi; devir tamamlanınca CAATSA ve F-35 engellerinin eşzamanlı aşılabileceğini ekledi. Alıcı, takvim, imzalı anlaşma yok → kriter henüz karşılanmadı. Türk resmî kurumundan ilk bedelli sinyal (Moskova'ya maliyet). LR 2 (orta). Kaynak: AA (TR), Hürriyet Daily News, Al Jazeera, Medyascope."
+    },
+    {
+     "t": "2026-12-25",
+     "p": 67,
+     "motor": 60.0,
+     "neden": "25.12 sabah: Reuters (24.12, ABD'li bir yetkili dahil iki kaynak) Türkiye'nin S-400'lerin fiziksel devrine 'saatler içinde' başlayacağını ve parçaların paketlendiğini, alıcının Endonezya olduğunu bildirdi; Bloomberg 15–16.12'de ayrı kaynakla Endonezya'yı işaret etmişti. Ankara, Cakarta ve Moskova alıcıyı resmen doğrulamadı (Endonezya 14.12'de karar olmadığını söylemişti). İki bağımsız ajansın isimsiz kaynaklı iddiası + MSB'nin süreç beyanı; kriter (resmî açıklama) karşılanmadı. LR 1,5: 57→67."
     }
    ],
    "bagli": [
@@ -3847,7 +3853,7 @@
    ],
    "on_otopsi": "Yanılırsak en olası sebep: Beyaz Saray'ın S-400'ün fiilen depolanmasını yeterli sayıp Ocak'tan önce feragat bildirimini yayımlaması.",
    "motor": 12.0,
-   "p": 26,
+   "p": 30,
    "ilk_p": 15,
    "durum": "acik",
    "sonuc": null,
@@ -3876,6 +3882,12 @@
      "p": 26,
      "motor": 12.0,
      "neden": "24.12 akşam: MSB devir süreci başladığını açıkladı; ABD yasası S-400'ün Türkiye'de olmadığının Kongre'ye sertifikası ve 90 gün bekleme şartı koyuyor (Hürriyet DN) → yaptırım kalkışı devrin arkasından gelir. LR 1,25 (zayıf); devir sorusunun (%57) altında."
+    },
+    {
+     "t": "2026-12-25",
+     "p": 30,
+     "motor": 12.0,
+     "neden": "25.12: Reuters'ın fiziksel devir haberi (ABD'li yetkili kaynak) ABD tarafının süreci izlediğini gösteriyor; Kongre'ye sertifika ve 90 günlük bekleme hâlâ şart. LR 1,2: 26→30."
     }
    ],
    "bagli": [
@@ -4677,9 +4689,13 @@
    "motor": 65.0,
    "p": 45,
    "ilk_p": 40,
-   "durum": "acik",
-   "sonuc": null,
-   "kapanis": null,
+   "durum": "kapandi",
+   "sonuc": 0,
+   "kapanis": {
+    "t": "2026-12-25",
+    "kaynak": "https://en.interfax.com.ua/news/general/1257595.html",
+    "not": "19–24.12 penceresinde Kiev'den Karadeniz'i açıkça anan resmî açıklama yok; Zelenskiy'nin deniz beyanı 18.12 (pencere dışı). 24.12 Telegram ve Noel mesajı denizi anmadı (Interfax-Ukraine 1257595, 1257712; CBS, Al Jazeera)."
+   },
    "gecmis": [
     {
      "t": "2026-12-19",
