@@ -80,6 +80,7 @@ ABD ile İran arasındaki savaş Nisan 2026 ateşkesine rağmen düşük yoğunl
 | 2026-12-23 | IRGC / Irak | IRGC Hürmüz'de iki tankerin daha mayına çarptığını iddia etti (bağımsız teyit yok); Basra açığında üç tanker İHA ile vuruldu; Brent ≈%3 geriledi | geçiş ↓ / fiyat ↓ | karışık | orta | AA, Euronews, Al Jazeera, Reuters, MEE, MarineLink |
 | 2026-12-24 | İran ordusu / Irak | 4 tanker daha mayına çarptı (teyitsiz); Irak 23.12'de ihracat yapamadı | tırmanma | bedelli (Irak ihracatı) | orta | Saudi Gazette (AFP), Euronews |
 | 25.12.2026 | bilinmiyor | Suudi Körfez kıyısında Cübeyl açığında tanker bilinmeyen mermiyle vuruldu, mürettebat tahliye | saldırı alanı Suudi kıyısına genişledi | — | zayıf | UKMTO via AA, Kuwait Times |
+| 2026-12-24 | UKMTO | Suudi Arabistan Cübeyl açığında bir tanker bilinmeyen bir mermiyle vuruldu, mürettebat tahliye edildi | − | yüksek (resmî bildirim) | orta | AA, Kuwait Times, Oman Observer |
 
 ## Denge
 Olumsuz sinyaller ağır basıyor: iki taraf da sahada bedelli adımlar atıyor (saldırılar), olumlu sinyaller yalnız sözlü (10 Kasım 'savaş bitti' beyanı). Ateşkes sorusu 18→10'a indi (03.12); iki taraf da sahada bedelli adımlar atıyor, arabuluculukta yeni tarih yok. Bu yön, arabulucudan tarih gelene kadar değişmez görünüyor.

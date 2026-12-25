@@ -54,3 +54,18 @@ Yusuf'tan her Reel için istatistik ekranı (Reel → Analizleri gör): görünt
 
 Okuma kuralı: önce 'erişilen' (Instagram kaç kişiye gösterdi), sonra 'geçme %' ve 2–3 sn tutma (gösterilenler kaldı mı). Erişilen düştüyse sorun dağıtımda; erişilen aynı, geçme arttıysa sorun açılışta. Hedefler: 2 sn tutma ≥%65, Reel başına ≥2 etkileşim.
 - 24.12 akşam ham okuma: 24.12 Reel 33 (~10 sa); 23.12 Reel 70 (~34 sa); 22.12 44; 21.12 47; 20.12 142. 23.12 (asgari ücret/emekli, Türkiye konusu) bantın üstüne çıkan ilk Reel (70); 24.12 aynı yaşta 23.12'nin (49) altında. Tek örnek; Türkiye konusunun etkisi 26.12'deki 'erişilen' ve 'kaynak' ekranıyla ayrılmalı.
+- 25.12 akşam ham okuma (ızgara oynatma sayısı, ~saat yaşı):
+
+| Reel | Konu | ~10 sa | 25.12 akşam |
+|---|---|---|---|
+| 18.12 | Made in EU (olay, taban) | — | 156 |
+| 19.12 | Karadeniz (olay v2) | 127 | 151 |
+| 20.12 | Karadeniz ateşkes (sunucu, lead 0,6) | — | 142 |
+| 21.12 | Basra/Brent (sunucu, lead 0,6) | — | 47 |
+| 22.12 | ABD–İran ateşkes (sunucu, lead 0) | 27 | 45 |
+| 23.12 | Asgari ücret→emekli (sunucu, lead 0) | 49 | 71 |
+| 24.12 | ABD–Çin nadir toprak (sunucu, lead 0) | 33 | 44 |
+| 25.12 | S-400 (sunucu, lead 0) | 32 | 32 |
+
+  25.12 Türkiye konusu (S-400) aynı yaşta 23.12'nin (49) altında kaldı; 'Türkiye konusu bandı aşar' adayı tek başına tutmuyor. Bant 21.12'den beri ~45 civarında sabit; 20→21.12 arasında değişen şey açılış değil (ikisi de lead 0,6). 26.12 ölçümünde 'erişilen hesap' ve 'kaynak' ekranları bu kırılmanın dağıtımda mı olduğunu gösterecek.
+

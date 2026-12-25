@@ -13,6 +13,7 @@ _Doldurulacak._
 | Tarih | Kim | Ne (kendi cümlemizle) | Yön | Bedel | Ağırlık | Kaynak |
 |---|---|---|---|---|---|---|
 | 09.12.2026 | Afganistan ve Pakistan | 5 Aralık Reko Diq maden saldırısı (8 ölü) sonrası karşılıklı hava saldırısı iddiaları; kayıp rakamları çelişkili | tırmanma | bedelli (sınır ötesi saldırı) | orta | euronews.com 09.12; nbcnews.com (Reuters) 09.12 |
+| 2026-12-24 | Hayber Pahtunhva hükümeti | Bir cenaze törenine intihar saldırısında en az 27 ölü, 37 yaralı | − | yüksek | orta | AP, Euronews, Al Jazeera |
 
 ## Denge
 _Olumlu / olumsuz hangisi ağır basıyor ve neden._
