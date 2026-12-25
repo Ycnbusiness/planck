@@ -176,7 +176,117 @@
     "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan"
    ],
    "yonlendirme": "Dosya"
+  },
+  {
+   "id": "cip-yasasi-imza-sozu",
+   "ogle": true,
+   "class": "İZLEME",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "event": "Akışta Bloomberg ve Al Jazeera başlıkları: ABD Başkanı çip ihracat denetimi yasasını imzalayacağını söyledi; Çin ABD'yi ticareti silah olarak kullanmakla suçladı.",
+   "rationale": "Üretici nv-3'ü LR 1,25 ile 61→66 önerdi; editör (ayrı alt çalıştırma) BEKLET: nv-3 Quant kanalı sorusu, News'te yayımlanmaz; imza sözü editör aramasında teyit edilmedi (23–24.12 veto sinyali). Sicil oynatılmadı.",
+   "editor": "BEKLET",
+   "yonlendirme": "İzleme (bitiş 27.12)",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+    "Bloomberg 25.12 (akış)",
+    "https://axios.com/2026/12/23/trump-china-chips-veto"
+   ]
+  },
+  {
+   "id": "ikinci-el-4-ay",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "turkiye-ekonomi",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 3,
+   "onem": 0,
+   "event": "Resmî Gazete 25.12: ikinci el araçta 6 ay/6.000 km şartı 4 aya indi, kilometre sınırı kalktı.",
+   "rationale": "Haber kapısı 3 → Zayıf Sinyal Defteri; akşam turuna Story notu.",
+   "yonlendirme": "Zayıf sinyal",
+   "sources": [
+    "https://www.sozcu.com.tr/resmi-gazete-arac-satisi-yonetmeligi-25-aralik-2026-p393471",
+    "https://www.haberturk.com/ekonomi/ikinci-el-otomobil-satisinda-6-ay-6-bin-kilometre-sarti-degisti-3937673"
+   ]
+  },
+  {
+   "id": "siber-dalga-bank-of-india",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "siber",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-10-yardim-portali-siber": [
+     30,
+     30
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "event": "Bank of India dijital transferleri durdurdu (Bloomberg, AA); diğer siber olaylar tek kaynaklı.",
+   "rationale": "Kriter dışı; sayı oynamadı.",
+   "yonlendirme": "Zayıf sinyal (Fransa ceza portalı izlemede)",
+   "sources": [
+    "https://www.aa.com.tr/en/economy/bank-of-india-halts-digital-fund-transfers-after-suspected-cyberattack/4170602",
+    "Bloomberg 25.12 (akış)"
+   ]
+  },
+  {
+   "id": "libya-trablus-havalimani",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "event": "Trablus Uluslararası Havalimanı 12 yılı aşkın aradan sonra ticari uçuşlara açıldı.",
+   "rationale": "Editör REDDET: önceden duyurulmuş plan, yenilik 1.",
+   "editor": "REDDET",
+   "yonlendirme": "Zayıf sinyal",
+   "sources": [
+    "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705",
+    "https://www.aa.com.tr/en/middle-east/libya-reopens-tripoli-international-airport-after-more-than-12-year-closure/4170532",
+    "https://centreforaviation.com/news/libyan-airlines-to-resume-operations-at-tripoli-idris-airport-on-25-dec-2026-1384537"
+   ]
   }
  ],
- "zayif_sinyal_notu": "Hollanda Meta gözlük yasağı, ABD çip yasası, Kanada nakit uyarısı 23–24.12'de işlendi; yeni olgu yok."
+ "zayif_sinyal_notu": "Hollanda Meta gözlük yasağı, ABD çip yasası, Kanada nakit uyarısı 23–24.12'de işlendi; yeni olgu yok.",
+ "ogle": {
+  "ogle": true,
+  "pencere": "25.12 04:00 → 12:10 TSİ",
+  "not": "Öğle taraması: ana akış adayı yok. Çip yasası imza sözü izlemeye (nv-3 Quant sorusu olduğu için News'te sayı verilmez; editör BEKLET). Libya havalimanı editör REDDET → zayıf sinyal. Dosya ve kuyruk değişmedi. Sicil güncellemesi yok. WebFetch sayfa okuması izin beklediği için çalışmadı; doğrulama akış kümeleri + WebSearch ile yapıldı."
+ }
 }
