@@ -1,0 +1,149 @@
+{
+ "hafta": 17,
+ "sezon": "2026-27",
+ "hazirlandi": "2026-12-25",
+ "saat_dilimi": "TSİ",
+ "not": "Süper Lig devre arası (17. hafta 15-18 Ocak 2027); bu hafta yalnız Premier League. La Liga, Serie A, Bundesliga ve Ligue 1'de 26-28 Aralık'ta maç yok. motor: sports/motor.py çıktısı (toplam 100'e beraberlikten yuvarlandı); motor_ham: yuvarlanmamış; planck: Claude ayarlı yayın değeri. Sonuçlar maç bitince girilir.",
+ "maclar": [
+  {
+   "lig": "Premier League",
+   "tarih": "2026-12-26",
+   "saat": "15:30",
+   "ev": "Aston Villa",
+   "dep": "Leeds United",
+   "motor": [
+    36,
+    28,
+    36
+   ],
+   "motor_ham": [
+    36,
+    28,
+    36
+   ],
+   "planck": [
+    34,
+    28,
+    38
+   ],
+   "xg": [
+    1.26,
+    1.26
+   ],
+   "claude_notu": "Aston Villa'da Onana ve Goretzka sakat, João Gomes cezalı; Leeds'te kaptan Ampadu cezalı. Villa ligde 12 maçtır yenilmiyor.",
+   "sonuc": null
+  },
+  {
+   "lig": "Premier League",
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "ev": "Fulham",
+   "dep": "Brighton",
+   "motor": [
+    17,
+    25,
+    58
+   ],
+   "motor_ham": [
+    17,
+    25,
+    58
+   ],
+   "planck": [
+    17,
+    25,
+    58
+   ],
+   "xg": [
+    0.77,
+    1.66
+   ],
+   "claude_notu": null,
+   "sonuc": null
+  },
+  {
+   "lig": "Premier League",
+   "tarih": "2026-12-26",
+   "saat": "20:30",
+   "ev": "Hull City",
+   "dep": "Liverpool",
+   "motor": [
+    40,
+    30,
+    30
+   ],
+   "motor_ham": [
+    40,
+    29,
+    30
+   ],
+   "planck": [
+    37,
+    30,
+    33
+   ],
+   "xg": [
+    1.23,
+    1.03
+   ],
+   "claude_notu": "Hull'da McBurnie sakat; Liverpool'da Araujo cezalı, Gravenberch ve Bradley yok, Van Dijk şüpheli. Hull iç sahada sekiz maçtır yenilmiyor.",
+   "sonuc": null
+  },
+  {
+   "lig": "Premier League",
+   "tarih": "2026-12-26",
+   "saat": "23:00",
+   "ev": "Newcastle United",
+   "dep": "Manchester City",
+   "motor": [
+    39,
+    24,
+    37
+   ],
+   "motor_ham": [
+    39,
+    24,
+    37
+   ],
+   "planck": [
+    35,
+    24,
+    41
+   ],
+   "xg": [
+    1.6,
+    1.56
+   ],
+   "claude_notu": "Newcastle'da Wissa cezalı, Livramento ve kaleci Jaouen yok, Burn ve Dedic şüpheli; Manchester City'de yalnız Kovačić eksik.",
+   "sonuc": null
+  },
+  {
+   "lig": "Premier League",
+   "tarih": "2026-12-27",
+   "saat": "22:00",
+   "ev": "Crystal Palace",
+   "dep": "Arsenal",
+   "motor": [
+    18,
+    21,
+    61
+   ],
+   "motor_ham": [
+    18,
+    20,
+    61
+   ],
+   "planck": [
+    16,
+    21,
+    63
+   ],
+   "xg": [
+    1.13,
+    2.18
+   ],
+   "claude_notu": "Crystal Palace'ta Mateta ve Chilwell yok, Mitchell ve Benítez şüpheli; Arsenal'de Saka'nın dönüşü beklenmiyor.",
+   "sonuc": null
+  }
+ ]
+}

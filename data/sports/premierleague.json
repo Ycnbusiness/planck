@@ -2,8 +2,8 @@
  "league": "premierleague",
  "name": "Premier League",
  "season": "2026-27",
- "source": "4 Aralık tablosu + data/sports/sonuclar/2026-12-07-premierleague.json (27–30 Kasım turu önceki tabloda iki kez sayılmıştı; 7 Aralık'ta düzeltildi, statmuse.com tablosuyla averaj ve puan uyumlu) | 14 Aralık: data/sports/sonuclar/2026-12-14-premierleague.json eklendi. | 18 Aralık: hafta sonu fikstürü squawka.com (14 Aralık) ve fifplay.com/betfred fikstür listesiyle; saatler TSİ. Tablo 14 Aralık itibarıyla güncel (arada lig maçı yok). | 21 Aralık: data/sports/sonuclar/2026-12-21-premierleague.json eklendi + 14 Aralık bekleyenleri (tablo farkından: Hull City 2-0 Tottenham). Tablo footballwebpages/sportsmole tablosuyla birebir uyumlu. Chelsea–Aston Villa 21 Aralık pazartesi bekliyor.",
- "asof": "2026-12-21",
+ "source": "4 Aralık tablosu + data/sports/sonuclar/2026-12-07-premierleague.json (27–30 Kasım turu önceki tabloda iki kez sayılmıştı; 7 Aralık'ta düzeltildi, statmuse.com tablosuyla averaj ve puan uyumlu) | 14 Aralık: data/sports/sonuclar/2026-12-14-premierleague.json eklendi. | 18 Aralık: hafta sonu fikstürü squawka.com (14 Aralık) ve fifplay.com/betfred fikstür listesiyle; saatler TSİ. Tablo 14 Aralık itibarıyla güncel (arada lig maçı yok). | 21 Aralık: data/sports/sonuclar/2026-12-21-premierleague.json eklendi + 14 Aralık bekleyenleri (tablo farkından: Hull City 2-0 Tottenham). Tablo footballwebpages/sportsmole tablosuyla birebir uyumlu. Chelsea–Aston Villa 21 Aralık pazartesi bekliyor. | 25 Aralık: Chelsea 0-2 Aston Villa (21 Aralık) tabloya işlendi; tablo footballtransfers.com (16. hafta sonrası, 21 Aralık) ile birebir. 17. hafta fikstürü si.com festive schedule + footballtransfers.com; saatler TSİ (GMT+3). Palace–Arsenal saati için thesportsbank.net 20:00 diyor, iki liste 19:00 GMT; 19:00 GMT esas alındı.",
+ "asof": "2026-12-25",
  "table": [
   [
    "Arsenal",
@@ -48,6 +48,13 @@
    25
   ],
   [
+   "Aston Villa",
+   16,
+   29,
+   23,
+   25
+  ],
+  [
    "Newcastle United",
    16,
    25,
@@ -63,9 +70,9 @@
   ],
   [
    "Chelsea",
-   15,
+   16,
    30,
-   27,
+   29,
    23
   ],
   [
@@ -74,13 +81,6 @@
    22,
    22,
    23
-  ],
-  [
-   "Aston Villa",
-   15,
-   27,
-   23,
-   22
   ],
   [
    "Tottenham",
@@ -146,6 +146,59 @@
    11
   ]
  ],
- "schedule": [],
- "fixtures": []
+ "schedule": [
+  [
+   "Aston Villa",
+   "Leeds United",
+   "2026-12-26",
+   "15:30"
+  ],
+  [
+   "Fulham",
+   "Brighton",
+   "2026-12-26",
+   "18:00"
+  ],
+  [
+   "Hull City",
+   "Liverpool",
+   "2026-12-26",
+   "20:30"
+  ],
+  [
+   "Newcastle United",
+   "Manchester City",
+   "2026-12-26",
+   "23:00"
+  ],
+  [
+   "Crystal Palace",
+   "Arsenal",
+   "2026-12-27",
+   "22:00"
+  ]
+ ],
+ "fixtures": [
+  [
+   "Aston Villa",
+   "Leeds United"
+  ],
+  [
+   "Fulham",
+   "Brighton"
+  ],
+  [
+   "Hull City",
+   "Liverpool"
+  ],
+  [
+   "Newcastle United",
+   "Manchester City"
+  ],
+  [
+   "Crystal Palace",
+   "Arsenal"
+  ]
+ ],
+ "week": 17
 }

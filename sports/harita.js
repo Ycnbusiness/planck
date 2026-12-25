@@ -25,6 +25,7 @@ h2{font-size:76px;line-height:1;font-weight:700;letter-spacing:-.03em;margin:0;t
 .ql{display:inline-flex;align-items:center;gap:22px}.ql img{height:56px}.ql span{width:2px;height:52px;background:${MUT}}.ql em{font-style:normal;font-family:AL,AX,sans-serif;font-weight:700;letter-spacing:.01em;color:#9aa3b2}`;
 // Planck T+ · Hafta Sonu Haritası. Kullanım: node sports/harita.js spec.json çıktı_klasörü
 // spec: {"week":12,"league":"Trendyol Süper Lig","date":"20 KASIM 2026","launch":true,
+//        "subnote":"(isteğe bağlı) kapakta küçük not, ör. devre arası bilgisi",
 //        "matches":[{"ev":"Galatasaray","dep":"Samsunspor","when":"Cmt 20:00","p":[78,14,8],"motor":[78,14,8],"note":"..."}], "karne":null}
 const spec = JSON.parse(fs.readFileSync(process.argv[2], 'utf8')); const OUTD = process.argv[3]; fs.mkdirSync(OUTD, { recursive: true });
 const Tm = (s) => `<svg width="${s}" height="${s}" viewBox="0 0 64 64"><path d="M32 13V60" stroke="#eef1f6" stroke-width="11" fill="none"/><rect x="8" y="6" width="48" height="10" fill="${BLUE}"/></svg>`;
@@ -50,7 +51,7 @@ const match = (m) => { const adj = m.motor ? m.p.map((v,k)=>v-m.motor[k]) : null
 let i = 1;
 pages.push(frame(`<div>${tlock(60)}</div>
 <div style="margin-top:auto"><div class="eb mono">${spec.league} · ${spec.week}. hafta<b></b></div><h1 style="margin-top:28px">Hafta Sonu<br>Haritası</h1>
-<p class="b" style="margin-top:32px;max-width:24ch;font-size:36px;line-height:50px">${spec.matches.length} maç, her biri için kazanma, beraberlik ve kaybetme olasılığı.</p></div>
+<p class="b" style="margin-top:32px;max-width:24ch;font-size:36px;line-height:50px">${spec.matches.length} maç, her biri için kazanma, beraberlik ve kaybetme olasılığı.</p>${spec.subnote?`<p class="mono" style="margin:28px 0 0;font-size:22px;line-height:32px;color:${MUT};letter-spacing:.04em;max-width:40ch">${spec.subnote}</p>`:''}</div>
 <div style="margin-top:64px;border-top:2px solid ${DIM};padding-top:30px;display:flex;justify-content:space-between" class="mono"><span style="font-size:22px;color:${MUT}">Oyun durur, hesap başlar.</span><span style="font-size:22px;color:${MUT}">Motor + Claude</span></div>`, i++, 'HARİTA'));
 if (spec.launch) {
  pages.push(frame(`<div class="eb mono">Planck T+ nedir<b></b></div><h2 style="margin-top:28px">Mola İşareti, Oyunun Durduğu ve Hesabın Yapıldığı An</h2>
