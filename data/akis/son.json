@@ -1,9 +1,13 @@
 {
- "guncelleme": "2026-12-25T10:46+00:00",
+ "guncelleme": "2026-12-25T11:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 1992,
- "hatali_akislar": {},
- "iki_kaynakli": 143,
+ "kume_sayisi": 2004,
+ "hatali_akislar": {
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 146,
  "kumeler": [
   {
    "baslik": "U.S. and China agree to extend their trade truce for 6 months",
@@ -134,44 +138,94 @@
    ]
   },
   {
-   "baslik": "Russia, Ukraine trade accusations of Christmas truce violations",
+   "baslik": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
    "kaynak_sayisi": 4,
    "kaynaklar": [
-    "Anadolu (EN)",
-    "Bloomberg.com",
-    "France 24",
-    "Reuters"
+    "AP News",
+    "NPR World",
+    "Reuters",
+    "isp.netscape.com"
    ],
-   "ilk": "2026-12-24T15:46+00:00",
-   "son": "2026-12-25T10:46+00:00",
+   "ilk": "2026-12-24T21:16+00:00",
+   "son": "2026-12-25T11:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna",
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+     "zaman": "2026-12-24T21:16+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Trump says he will sign a bill curbing China’s access to advanced US computing chips",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZndmMFdiVGVpUm53R084UmxVenREaXNLZlQ3TDF4ODlIOVVhck5UNU95c2dRWUdNcmNNYTZLclU2aGxKSEtCVmhwczJoSDVjUENpekRwLXY3SWtRenRmbUcxSVpOWDRoSnFhQjJiYTFzVEFhdlY3ZnkzVzNnUVpXMUxKdWxOUnVyRUtTVnhQVHVIZw?oc=5",
+     "zaman": "2026-12-24T21:16+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+     "zaman": "2026-12-25T00:16+00:00"
+    },
+    {
+     "kaynak": "isp.netscape.com",
+     "baslik": "Trump says he will sign a bill curbing China access to advanced US computing chips",
+     "link": "https://isp.netscape.com:443/pf/story/0001/20261225/315ba62255081296ea4ecfecb404d7b1",
+     "zaman": "2026-12-25T10:15+00:00"
+    },
+    {
+     "kaynak": "NPR World",
+     "baslik": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+     "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+     "zaman": "2026-12-25T11:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World",
+    "France 24",
+    "Kyiv Independent"
+   ],
+   "ilk": "2026-12-25T05:31+00:00",
+   "son": "2026-12-25T11:01+00:00",
    "hikaye": [
     "rusya-ukrayna"
    ],
    "puan": 10.5,
    "linkler": [
     {
-     "kaynak": "Reuters",
-     "baslik": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-     "zaman": "2026-12-24T15:46+00:00"
-    },
-    {
      "kaynak": "France 24",
-     "baslik": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-     "link": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
-     "zaman": "2026-12-24T16:01+00:00"
+     "baslik": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+     "link": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+     "zaman": "2026-12-25T05:31+00:00"
     },
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Christmas Truce Holds in Russia War on Ukraine",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYmdhbThULU1NMU9HSjZCUW16aHRaQURPVW55bGxmcTJlXzdJYTgyTVYxTFR2SVdob2twQmxmYXdwRGdZWXh1SWdNbkJzazVqMjVqUHRqaGpObzU1cUg4eDlyQUw2RWRUTTRkUlAwR2hUdHR5c2Zwdm9RS2pyQmVRVVNfVU40QWJqblM2SVhXSlZvbGc1U1ZoS3RJZ2dRRFpVNklUbXE2c0NkVjNkcnV5ejk5SnlLNHN3WU1BYk9DY3JVR3c?oc=5",
-     "zaman": "2026-12-24T17:16+00:00"
+     "kaynak": "CNBC Top",
+     "baslik": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+     "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+     "zaman": "2026-12-25T10:31+00:00"
     },
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Russia, Ukraine trade accusations of Christmas truce violations",
-     "link": "https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-trade-accusations-of-violating-christmas-ceasefire/4170864",
-     "zaman": "2026-12-25T10:46+00:00"
+     "kaynak": "CNBC World",
+     "baslik": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+     "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+     "zaman": "2026-12-25T10:31+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
+     "link": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/",
+     "zaman": "2026-12-25T11:01+00:00"
     }
    ]
   },
@@ -429,6 +483,41 @@
    ]
   },
   {
+   "baslik": "Russia, Ukraine trade accusations of Christmas truce violations",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Bloomberg.com",
+    "France 24"
+   ],
+   "ilk": "2026-12-24T16:01+00:00",
+   "son": "2026-12-25T10:46+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "France 24",
+     "baslik": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+     "link": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+     "zaman": "2026-12-24T16:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Christmas Truce Holds in Russia War on Ukraine",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYmdhbThULU1NMU9HSjZCUW16aHRaQURPVW55bGxmcTJlXzdJYTgyTVYxTFR2SVdob2twQmxmYXdwRGdZWXh1SWdNbkJzazVqMjVqUHRqaGpObzU1cUg4eDlyQUw2RWRUTTRkUlAwR2hUdHR5c2Zwdm9RS2pyQmVRVVNfVU40QWJqblM2SVhXSlZvbGc1U1ZoS3RJZ2dRRFpVNklUbXE2c0NkVjNkcnV5ejk5SnlLNHN3WU1BYk9DY3JVR3c?oc=5",
+     "zaman": "2026-12-24T17:16+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Russia, Ukraine trade accusations of Christmas truce violations",
+     "link": "https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-trade-accusations-of-violating-christmas-ceasefire/4170864",
+     "zaman": "2026-12-25T10:46+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -465,41 +554,6 @@
    ]
   },
   {
-   "baslik": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World",
-    "France 24"
-   ],
-   "ilk": "2026-12-25T05:31+00:00",
-   "son": "2026-12-25T10:31+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "France 24",
-     "baslik": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-     "link": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
-     "zaman": "2026-12-25T05:31+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-     "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-     "zaman": "2026-12-25T10:31+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-     "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-     "zaman": "2026-12-25T10:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Christmas ceasefire largely holding despite minor violations",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -530,49 +584,6 @@
      "kaynak": "dw.com",
      "baslik": "Christmas ceasefire largely holding despite minor violations",
      "link": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926",
-     "zaman": "2026-12-25T10:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trump says he will sign a bill curbing China access to advanced US computing chips",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "Reuters",
-    "isp.netscape.com"
-   ],
-   "ilk": "2026-12-24T21:16+00:00",
-   "son": "2026-12-25T10:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna",
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-     "zaman": "2026-12-24T21:16+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Trump says he will sign a bill curbing China’s access to advanced US computing chips",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZndmMFdiVGVpUm53R084UmxVenREaXNLZlQ3TDF4ODlIOVVhck5UNU95c2dRWUdNcmNNYTZLclU2aGxKSEtCVmhwczJoSDVjUENpekRwLXY3SWtRenRmbUcxSVpOWDRoSnFhQjJiYTFzVEFhdlY3ZnkzVzNnUVpXMUxKdWxOUnVyRUtTVnhQVHVIZw?oc=5",
-     "zaman": "2026-12-24T21:16+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-     "zaman": "2026-12-25T00:16+00:00"
-    },
-    {
-     "kaynak": "isp.netscape.com",
-     "baslik": "Trump says he will sign a bill curbing China access to advanced US computing chips",
-     "link": "https://isp.netscape.com:443/pf/story/0001/20261225/315ba62255081296ea4ecfecb404d7b1",
      "zaman": "2026-12-25T10:15+00:00"
     }
    ]
@@ -1152,6 +1163,63 @@
      "baslik": "Guyana's Catherine Pollard sworn in as caretaker UN secretary-general",
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYmV4RUI0bWt0amNVdmpHRFNqQV8xWnkxNGhOVUJIMWRsU181c2N5bHFZMlVEazI1WTBqbU9VaWJEbW9kNUZvVkdWTDNDbTJfU1NNYnVEY1VZWXg4Q3RqME9wSXRfejhUeU5fRnpzNHpxT3ZlNUdmSW5qSUlrcU5TUVhIdkFhZW5CMTJJZEhob0J6MDZ2UXBueG16ekZOMlhVZGQwcEo0bXdJRXlEWVcwaE1kRmItSWdUbkpuVUp3?oc=5",
      "zaman": "2026-12-25T06:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "France 24",
+    "© Eliot Blondet, AFP"
+   ],
+   "ilk": "2026-12-24T21:31+00:00",
+   "son": "2026-12-25T11:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi",
+    "fransa-siyaset"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "France 24",
+     "baslik": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaTdiUWFORV90bUxIVmdyY0FzR0g2QkJYZUpzcDJ4d3FaeWVJYjZEb1VQNlViazVyeEV2NlhXODdyWnJuOEstd040NEpiRl9ma0VjWUpjNlA0cFQ4dm9Ca3NNVmNoYWxZejFHaG9QQ2JpZXctSTFjdHktRUc0d056RWxyYUtsMDNtMXUyNHZiU0NoTUZ4enM4Yzg2MU9Pek9rYTZNbVRRZ21VY3lKdURxWDk2VWJEVjBncUFJaS1fRWhjZ3JtV3BLWi1sYw?oc=5",
+     "zaman": "2026-12-24T21:31+00:00"
+    },
+    {
+     "kaynak": "© Eliot Blondet, AFP",
+     "baslik": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
+     "link": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian",
+     "zaman": "2026-12-25T11:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-25T11:01+00:00",
+   "son": "2026-12-25T11:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+     "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+     "zaman": "2026-12-25T11:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+     "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+     "zaman": "2026-12-25T11:01+00:00"
     }
    ]
   },
@@ -2392,6 +2460,64 @@
    ]
   },
   {
+   "baslik": "Trader Joe’s Just Issued a Health Alert on a Popular Frozen Item",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "EatingWell",
+    "PIX11"
+   ],
+   "ilk": "2026-12-24T18:31+00:00",
+   "son": "2026-12-25T11:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "PIX11",
+     "baslik": "Trader Joe’s issues public health alert for frozen food",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOEZ0czdnR2wwUDFYNllYUE4tVXFwR2w0VThaOExzc09STndSWHU0dFc4YjNPcEJoTFF3c1NaY0d2b1MwYUJudUZDY2V0Z3A1QnllUE5DbTZPakhvZ21vYThHYVF0SHV2UG9uUG5pY1FpVFdJTncxcEJIdXRrSFhtUTZUU0hZOHZIczg1RUlwbWFCSTjSAZgBQVVfeXFMTTlYczFBRDFSZDQ1MkR5cnE1eGNrWGtnVER3dGJNZUZyeTJLVGNQMEEwRllHVmgxMlQzQVVtTGJwTm1zazk0ZTQ5WU1uUUNlSU1hNnIzVzcwUTNidVRWdEZycnFuY0REbHlfWkYwYzAxVDNncy1SSE1lTTdSbVRnTEpzekRqQ3NvUGdTbUNfMmhFQ2ozRWpDUXA?oc=5",
+     "zaman": "2026-12-24T18:31+00:00"
+    },
+    {
+     "kaynak": "EatingWell",
+     "baslik": "Trader Joe’s Just Issued a Health Alert on a Popular Frozen Item",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSXVsQl83cmpueHZELVZrU29BdWZFWldlLXRyQnJpVENzR1JPUG9iOW9wVkRYNG50dnZ4ZlZyZ1FSSXpCLTkzUm1KSV92cmFDTUtDVUxYR1A1ZF9HZVJlV1pIWkM0VnB4MDVOQXVVazQ0RWJza0J0TllMUlpYSUFMUA?oc=5",
+     "zaman": "2026-12-25T11:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Israel finds its military most likely killed captive soldier in Gaza",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-25T10:15+00:00",
+   "son": "2026-12-25T11:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Israeli army probe finds it killed its own soldier in Gaza",
+     "link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+     "zaman": "2026-12-25T10:15+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Israeli army investigation finds captive soldier likely killed by Israeli airstrike in Gaza",
+     "link": "https://www.aa.com.tr/en/middle-east/israeli-army-investigation-finds-captive-soldier-likely-killed-by-israeli-airstrike-in-gaza/4170875",
+     "zaman": "2026-12-25T10:31+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Israel finds its military most likely killed captive soldier in Gaza",
+     "link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+     "zaman": "2026-12-25T11:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2497,32 +2623,6 @@
      "kaynak": "Reuters",
      "baslik": "Latest Soccer & Football News | Premier League, Champions League & European Updates",
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1POWxNYUNoWlpzMmVoSjFPS3dRMm8wM1VyblpVS1ZHaFhMY2J1WXhSdGVMaFI2bUl3SklsUEl1NHR2NXliX2gxZHZYdkcxTGc?oc=5",
-     "zaman": "2026-12-25T10:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Israeli army investigation finds captive soldier likely killed by Israeli airstrike in Gaza",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-25T10:15+00:00",
-   "son": "2026-12-25T10:31+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Israeli army probe finds it killed its own soldier in Gaza",
-     "link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-     "zaman": "2026-12-25T10:15+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Israeli army investigation finds captive soldier likely killed by Israeli airstrike in Gaza",
-     "link": "https://www.aa.com.tr/en/middle-east/israeli-army-investigation-finds-captive-soldier-likely-killed-by-israeli-airstrike-in-gaza/4170875",
      "zaman": "2026-12-25T10:31+00:00"
     }
    ]
@@ -3250,6 +3350,111 @@
      "baslik": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
      "link": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
      "zaman": "2026-12-25T05:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Year after Syria cuts two zeros, new pound weakens as inflation hits 38%",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Euronews"
+   ],
+   "ilk": "2026-12-25T11:01+00:00",
+   "son": "2026-12-25T11:01+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "Year after Syria cuts two zeros, new pound weakens as inflation hits 38%",
+     "link": "https://www.euronews.com/2026/12/24/year-after-syria-cuts-two-zeros-new-pound-weakens-as-inflation-hits-38",
+     "zaman": "2026-12-25T11:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Türkiye eyes chess medals with Indian grandmaster Ramesh as national coach",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-25T11:01+00:00",
+   "son": "2026-12-25T11:01+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Türkiye eyes chess medals with Indian grandmaster Ramesh as national coach",
+     "link": "https://www.aa.com.tr/en/sports/turkiye-eyes-chess-medals-with-indian-grandmaster-ramesh-as-national-coach/4170890",
+     "zaman": "2026-12-25T11:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Analysis: Xi-Trump honeymoon tests Taiwan's diplomatic resolve",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Nikkei Asia"
+   ],
+   "ilk": "2026-12-25T11:01+00:00",
+   "son": "2026-12-25T11:01+00:00",
+   "hikaye": [
+    "tayvan-siyaset"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Nikkei Asia",
+     "baslik": "Analysis: Xi-Trump honeymoon tests Taiwan's diplomatic resolve",
+     "link": "https://asia.nikkei.com/editor-s-picks/china-up-close/analysis-xi-trump-honeymoon-tests-taiwan-s-diplomatic-resolve",
+     "zaman": "2026-12-25T11:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Yunan basını yazdı: Trump'ın Türkiye telkini İsrail'de nasıl yankılandı?",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Cumhuriyet"
+   ],
+   "ilk": "2026-12-25T11:01+00:00",
+   "son": "2026-12-25T11:01+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Cumhuriyet",
+     "baslik": "Yunan basını yazdı: Trump'ın Türkiye telkini İsrail'de nasıl yankılandı?",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPXzBqRjlyRjFfek16ckQ2REpBaFhxTXMtbllPcXgxMU84ZFVfNEpLTlYxQzFiSDd0QUJ0SzFpNFQyel90Q3JTWWNsZ3gwWEY1V3M2QUhNMnIzcmVmaEFZNW9EVGRPUTlNMlg0ZEx3Z0xuT3phemotTm1kTllNZG1lZWRMcUNiTUZjNUpHYkJ3TlFsTTBGNDVCUERyWkpjQk44SUpSaDY1M2xMektiRlVKMVFsOWY?oc=5",
+     "zaman": "2026-12-25T11:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Georgia's surrogacy industry is booming, but at what cost?",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "DW"
+   ],
+   "ilk": "2026-12-25T10:51+00:00",
+   "son": "2026-12-25T10:51+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "DW",
+     "baslik": "Georgia's surrogacy industry is booming, but at what cost?",
+     "link": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-25T10:51+00:00"
     }
    ]
   },
@@ -4237,6 +4442,39 @@
    ]
   },
   {
+   "baslik": "Defiance Silver Corp (D4E.F) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-25T05:31+00:00",
+   "son": "2026-12-25T09:01+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Evolution Petroleum Corp (EPM.P) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUbURlalNrRUZqaEI4S01EYVhYamh0Mkp5TjJXcDluNU0xYUtyOFVVdlhob2hPQkdqX1hva1QxQ2tkVENIMFhielgxZHVMVzNHREx3bGZFeTRuZmF4M2FMVTBlZ1BpSkR0YWxwMw?oc=5",
+     "zaman": "2026-12-25T05:31+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Unicredit, SpA (CRDI.MI) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XNVFTZDc3Nk5Ta3pORlJaR0RodXlCSDdoUzI3QTF3eTIzVFpKMVNxZTVoLVZjc1N1RmljLU9ha1FRQ204MF9sMkFNSmZUV2p1aDk3ZTg1YTJiNXFjNWI4?oc=5",
+     "zaman": "2026-12-25T06:16+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Defiance Silver Corp (D4E.F) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxQVZQb2NES25vb1R1b1ZMZXFZU21MQjQ0NXFoTV9vVmlXX2ZacmZJaFZmdEtyeXY0UlZSV1VtLXkwT3p0U0NVak1GdVBrQ3FfbWJ6aTVvV1YwSnl5R2RCSHRHUFpTSUFaZ1E?oc=5",
+     "zaman": "2026-12-25T09:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Iran says 2 more tankers exploded after mine hits near Hormuz",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -4432,12 +4670,6 @@
     },
     {
      "kaynak": "Reuters",
-     "baslik": "GX.GO - | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sVTdUQnZianhVMHVQV3VURnNwMXQzYWd5cUo3aDhSalh5NHB5dzZDX0VITFhPMld0Y0NXZXFTQXR0eEZDeXZGTHlwR3VVX1A5bjZxWTAtVGtScXk4RFJRTlhJdWNSWXhiSEpLNTU4d1BTS1J2ZlpZdnRn?oc=5",
-     "zaman": "2026-12-25T00:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
      "baslik": "SGI Enhanced Nasdaq-100 ETF (QXQ.O) | Stock Price & Latest News",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFSlQ4dThYM3M1aHM0eGtldUNReFdPaVh0MWVSejRNVTlYbnAxVWd1NXhOc0dIYlVjMTBwSVRCM1lyU2FqcVBsNnNDd3A0djFrbGZCSkN6bw?oc=5",
      "zaman": "2026-12-25T00:01+00:00"
@@ -4566,33 +4798,6 @@
      "kaynak": "Reuters",
      "baslik": "Calamos S&P 500 Structured Alt Prtctn ETF - August (CPSA.N) | Stock Price & Latest News",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41Z1NzNzhUUEktR2xPazBKQkNRcmNoMVdRVEZabnpsaTlHT0NHTHZOdDNteFdMLUNVR1puYlF4SHdKNjZmNHV1RDY3SlNqZ01QQkFidjdQWDU?oc=5",
-     "zaman": "2026-12-25T08:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "TrueShares Structured Outcome (April) ETF (APRZ.N) | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-25T08:01+00:00",
-   "son": "2026-12-25T08:31+00:00",
-   "hikaye": [
-    "kripto"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Grayscale Bitcoin Adopters ETF (BCOR.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CSHlBVzRiMm51WnVpYjFqM3hNM3IzbUZteWhQYWZZZVpicmkyTEljVFlzQlZ4S0o2bmNLM0Q4WUhFMndiNlUyS2VuQzhjZkZTUjFOdmNfbXQ?oc=5",
-     "zaman": "2026-12-25T08:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "TrueShares Structured Outcome (April) ETF (APRZ.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hU2tTaUNvazVkbkRYb2FXa2ltejJTamRvQUVBTmM4Mk1HQUZxUU9CTi1KWDJCWjFBY3FmR19QWUFrQjVpOG1fQnhxUGdKZlNvZGtwbENpa0U?oc=5",
      "zaman": "2026-12-25T08:31+00:00"
     }
    ]
@@ -4845,6 +5050,39 @@
      "kaynak": "Kyiv Independent",
      "baslik": "General Staff: Russia has lost 1,704,626 troops in Ukraine since Feb. 24, 2022",
      "link": "https://kyivindependent.com/general-staff-russia-has-lost-1-704-626-troops-in-ukraine-since-feb-24-2022/",
+     "zaman": "2026-12-25T08:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Grayscale Bitcoin Adopters ETF (BCOR.N) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-25T02:46+00:00",
+   "son": "2026-12-25T08:01+00:00",
+   "hikaye": [
+    "kripto"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "FT Vest Bitcoin Strategy Floor15 ETF - April (BFAP.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mM3RzX3d2bHUtOWxaakZHMmhGNU55T3gwci1QbVpjaWlrX0poYVdSRURPaDI4d3lOS1IzNzVrRU1vOGxYUmhXcFVkQV95Wlp5SlZMZFBWR3o?oc=5",
+     "zaman": "2026-12-25T02:46+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Neuberger Option Strategy ETF (NBOS.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44ZTVDdFIybGgtWDlaWVV6d3hDMFRmNUx4T0pVa25JWE1LUXVuM0lGR1pmZWoyaDRvdkpfeWFOdU1TZFUwQy1sUVNETWoxc2NZazNqQTgyWC0?oc=5",
+     "zaman": "2026-12-25T05:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Grayscale Bitcoin Adopters ETF (BCOR.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CSHlBVzRiMm51WnVpYjFqM3hNM3IzbUZteWhQYWZZZVpicmkyTEljVFlzQlZ4S0o2bmNLM0Q4WUhFMndiNlUyS2VuQzhjZkZTUjFOdmNfbXQ?oc=5",
      "zaman": "2026-12-25T08:01+00:00"
     }
    ]
@@ -5266,204 +5504,6 @@
      "baslik": "Japan National ID Site Hack Exposes Personal Data of Thousands",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY3pDelRsYk1naTVqLURpR0wwU2Z0eVY0SllJdmZOcUgzbVYzSzdFeDdTaUtqc2N3QzlVcGt3M1l6QlZPSlZrUDVQN2lSUFdqakswbzJmNGxtZDlRMUV0eF9XTlZWODlnV0Z1Q1FDbm41UUh2NDhGY2l2MzFRWGJuX1kxSnZwTVZ0WVFYMFdTSXVfNDNoN3VuVEVxTUpTeHFQU2laRHJmQXpsLUFWcWZxaFNJSQ?oc=5",
      "zaman": "2026-12-25T07:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Türkiye'de iki yaş grubu risk altında: En çok görülen virüs açıklandı, 48 saat uyarısı geldi",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Sözcü Gazetesi"
-   ],
-   "ilk": "2026-12-25T07:31+00:00",
-   "son": "2026-12-25T07:31+00:00",
-   "hikaye": [
-    "turkiye-ekonomi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Sözcü Gazetesi",
-     "baslik": "Türkiye'de iki yaş grubu risk altında: En çok görülen virüs açıklandı, 48 saat uyarısı geldi",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOenR1eXAyTFpWaHV0ZURkU2VHZDNKZEVZdlp2RTdhejltcUF2SHRKdjRYcGNsY3F4RktCak9HdUlXVkVub3lxNURnTFJIQnkwdm5jeFIxTXZKZlFuUEdyd0phUS1Yd2V2NjlhaEFLNTVaV200WEVhdkItTW1QQWdqM1pOeU83T0ctZzhWTTBmMUNvOWJBYm9DLXdjMm51TXYtWjNTZWEtODdLTGVRcnkxVU5HN0F3d1NBOFBRX2VLMUY?oc=5",
-     "zaman": "2026-12-25T07:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Michael Burry Bets Big on This AI Chip Stock as ‘Natural Winner’ over Nvidia. Here’s Why",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "TipRanks"
-   ],
-   "ilk": "2026-12-25T07:31+00:00",
-   "son": "2026-12-25T07:31+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "TipRanks",
-     "baslik": "Michael Burry Bets Big on This AI Chip Stock as ‘Natural Winner’ over Nvidia. Here’s Why",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTGQzdGd1aDh1Vml4Ym5jMkxBbWRJQ0VzNWZ2dVhmc1ZvVFpfT1lVakNmdTVjZEJBNTNkZVo0dFNkX1B0OHl1SEtIbmlJZ204QzQ5NVF2QmRMOGNqUk1TS3huZ2VlT1R1MTRZS3JwaERhTWNSS3NaUTU5OXdXQ3VvTHI3OFA?oc=5",
-     "zaman": "2026-12-25T07:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Russia says it foiled alleged plot targeting high-ranking military official in Moscow",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-25T07:15+00:00",
-   "son": "2026-12-25T07:15+00:00",
-   "hikaye": [
-    "petrol-akaryakit",
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Russia says it foiled alleged plot targeting high-ranking military official in Moscow",
-     "link": "https://www.aa.com.tr/en/eurasia/russia-says-it-foiled-alleged-plot-targeting-high-ranking-military-official-in-moscow/4170592",
-     "zaman": "2026-12-25T07:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Christmas on Bondi Beach canceled as wild weather hits Australia",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-25T07:15+00:00",
-   "son": "2026-12-25T07:15+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Christmas on Bondi Beach canceled as wild weather hits Australia",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VbXh6b0s4akdzakc2UGhNWWc1MVpoemRGN3dfNWw5TmVYOFkyTkpiQTBFc0NYWWxfN2JvY1ZTS0JqYTF0Yko4TU9NclVYTWxsZDktMEhfSW0zZjlJR2h5eWdPdVNYZmM?oc=5",
-     "zaman": "2026-12-25T07:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ex-Mossad chief: Senior Iranian and Hezbollah officials didn’t know about October 7 attacks ahead of time",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-24T21:01+00:00",
-   "son": "2026-12-25T07:01+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Ex-Mossad chief: Senior Iranian and Hezbollah officials didn’t know details of October 7 attacks",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVFpzbkRMWS1GV3QyeUNPay1Wb2d2UmJ1Y05iYk9GN3dWYm9DaXhGTnV6TDZLbE14NkV5clJWYzlDM1FkQXhlN3NOR2VNN25xNm1ZWGFrb3R3SE1WTjZQRUJINTE2ekF5X3VCYUdmdDd2bUlwVVFxSkZVX2lYbTdvN2RVQmZxTTQyUXYxSlNmYkNQTmIwQ2JReEtkbWtWSVhKcDN4dmlPQ2duaG1YUlFHamxGaUJmWFhiNFhHNF9Vb2d6ckYxeTJQLUJSdzYxUWJKd3FqbG5ydw?oc=5",
-     "zaman": "2026-12-24T21:01+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Ex-Mossad chief: Senior Iranian and Hezbollah officials didn’t know about October 7 attacks ahead of time",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVFpzbkRMWS1GV3QyeUNPay1Wb2d2UmJ1Y05iYk9GN3dWYm9DaXhGTnV6TDZLbE14NkV5clJWYzlDM1FkQXhlN3NOR2VNN25xNm1ZWGFrb3R3SE1WTjZQRUJINTE2ekF5X3VCYUdmdDd2bUlwVVFxSkZVX2lYbTdvN2RVQmZxTTQyUXYxSlNmYkNQTmIwQ2JReEtkbWtWSVhKcDN4dmlPQ2duaG1YUlFHamxGaUJmWFhiNFhHNF9Vb2d6ckYxeTJQLUJSdzYxUWJKd3FqbG5ydw?oc=5",
-     "zaman": "2026-12-25T07:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "BBC Business"
-   ],
-   "ilk": "2026-12-25T07:01+00:00",
-   "son": "2026-12-25T07:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "BBC Business",
-     "baslik": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-     "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-25T07:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "More teetotallers, more trade wars - the woes facing California's wine industry",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "BBC Business"
-   ],
-   "ilk": "2026-12-25T07:01+00:00",
-   "son": "2026-12-25T07:01+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "BBC Business",
-     "baslik": "More teetotallers, more trade wars - the woes facing California's wine industry",
-     "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-25T07:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Yapay zeka çağında öğrenciler için adil sınav mümkün mü, neler yapılabilir?",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "BBC Türkçe"
-   ],
-   "ilk": "2026-12-25T07:01+00:00",
-   "son": "2026-12-25T07:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "BBC Türkçe",
-     "baslik": "Yapay zeka çağında öğrenciler için adil sınav mümkün mü, neler yapılabilir?",
-     "link": "https://www.bbc.com/turkce/articles/cmg44yvg6gv7o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-25T07:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Al Jazeera"
-   ],
-   "ilk": "2026-12-25T07:01+00:00",
-   "son": "2026-12-25T07:01+00:00",
-   "hikaye": [
-    "abd-iran-savasi",
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
-     "link": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
-     "zaman": "2026-12-25T07:01+00:00"
     }
    ]
   }
