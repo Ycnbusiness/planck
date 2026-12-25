@@ -1,14 +1,12 @@
 {
- "guncelleme": "2026-12-25T05:15+00:00",
+ "guncelleme": "2026-12-25T05:31+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2012,
+ "kume_sayisi": 2007,
  "hatali_akislar": {
-  "Times of Israel": "HTTP Error 429: Too Many Requests",
-  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
-  "Google News World": "HTTP Error 429: Too Many Requests",
+  "Google News TR": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 131,
+ "iki_kaynakli": 130,
  "kumeler": [
   {
    "baslik": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns",
@@ -152,8 +150,9 @@
   },
   {
    "baslik": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-   "kaynak_sayisi": 6,
+   "kaynak_sayisi": 7,
    "kaynaklar": [
+    "AP News",
     "BBC World",
     "DW",
     "Euronews",
@@ -162,9 +161,9 @@
     "© Abdul Majeed, AFP"
    ],
    "ilk": "2026-12-24T12:31+00:00",
-   "son": "2026-12-25T05:01+00:00",
+   "son": "2026-12-25T05:31+00:00",
    "hikaye": [],
-   "puan": 13,
+   "puan": 15,
    "linkler": [
     {
      "kaynak": "© Abdul Majeed, AFP",
@@ -201,6 +200,61 @@
      "baslik": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
      "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
      "zaman": "2026-12-25T05:01+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamNQSnBaWWNERHNEWXRoNGZzYUo2ek1rWENVSFRLYzE1T1BfczRvbkNRcjdIenUxM2Z5SzRTVHQwMEdSZ0Z4aWRzZnFwenlDaTZQamdXb2lYUTZfbWItZ25uWUNPMzM5ODNFRUdfVTFKaXAtNEhXOTZjdXFubVdPZmdJQ0xGZmdpeG53MlJVdW1CVWFGajJYM1pR?oc=5",
+     "zaman": "2026-12-25T05:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World",
+    "France 24",
+    "Kyiv Independent",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-24T14:46+00:00",
+   "son": "2026-12-25T05:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 12.5,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "SpaceX says restrictions on Ukraine drone speeds are tied to unauthorized Starlink use",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaklkU0hHRWlqTzVnLXphNTBET3pnenFSbUthRGlJbzU0dXZQemoyT3VESWlXRDVOakotZFZ1VkhvdTBnZ3Y4dXMweXdMak9ldF9MQ28ybWJlZ3p5b1UzNFhOcFBqdzA0elE1LUd3cjJXRmNVVURaQTVXT1dndWJzVEhLbXQ4THdkLXF6dTd4TlA5N0FsZzB3bmw2WnFyYkVIOEFPNUt2S0tNSGlYNHY4V0Y4TjQ2ODcy0gG-AUFVX3lxTE1zQllzbjNlRmUzN3p2RjBNa2p5eVVWSHpac01WTl9JYThqbWtnX1gzX19nVG81a3RMdE56MTlzVklLQ2FuMDRwc3pkU1Z5NWlNX3RBMlFYcHl6LTd1SUhucldOV3oyazdXSy1UNkI2ek5NZ0pwNXhoOHQyVFByVEVCUTl6bnFJV3hGRWI3RVNXTjRfSTl4TFJiREhfMXo4aVVSMHBZLTl1dUR6OFhQUHljZGFXNU1QOENnSWtaNXc?oc=5",
+     "zaman": "2026-12-24T14:46+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+     "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+     "zaman": "2026-12-24T15:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+     "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+     "zaman": "2026-12-24T15:01+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
+     "link": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/",
+     "zaman": "2026-12-24T15:16+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+     "link": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+     "zaman": "2026-12-25T05:31+00:00"
     }
    ]
   },
@@ -260,60 +314,6 @@
    ]
   },
   {
-   "baslik": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "CNBC World",
-    "Gizmodo"
-   ],
-   "ilk": "2026-12-24T12:16+00:00",
-   "son": "2026-12-24T23:16+00:00",
-   "hikaye": [
-    "kripto"
-   ],
-   "puan": 10.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-     "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-     "zaman": "2026-12-24T12:16+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-     "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-     "zaman": "2026-12-24T12:31+00:00"
-    },
-    {
-     "kaynak": "Gizmodo",
-     "baslik": "UAE’s ‘Spy Sheikh’ Gives Away His Stake in Trump’s Crypto Company as Democrats Close In",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUko4bFRnajd2emM0dy1xc1lMMHVOUzE2MnZiblBTSkZKU3lUNk1HaFdlaFR1X3dGb3hoSFYxczdLaTNvLUgtb2dVVHJ5YkU5TGFHTlUzZ0VaejNhMlNLR183OExhbFNJYkJNVTR0UDhHOUZ0SllLMDg3N3Q4blB4N3pKNU5nLUJfckNLRk81aGpodVp2allTZ3U1TEJvNUthNWlBd3I1UkdFM2RrdTByNFg1SWE?oc=5",
-     "zaman": "2026-12-24T16:16+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-     "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-     "zaman": "2026-12-24T21:31+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-     "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-     "zaman": "2026-12-24T22:46+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaE94N3g5bmFuYzNzbnNKX1J0NjYwbDRmS01YSUlTN2hUckpVcDZtZUxnLTQ1RGw4dnctYmllQXFlcEUxeUdiU3VGY2RIMTlldEptX2s4NjNzMWljYjZLSUVhNzV1ekk3U28wZTZhbzc5bllPc1J4clZOWFB6aUh6eXF0ckN2ZmZmSzRB0gGQAUFVX3lxTE1oeU1qQVhvRGt1MTJUbDg5OGRiVWZuM20zUzBsQlcyYXhVM1U0VkxCTEI4WHM0R3hndm92QTRZSEg0U1VUN2kySmd6NFotZ1Y3RVZTZDR2ZXROaGl0NnhTczV1aGtaMXdxcDNvZHFQVElxTHg5SG5nLTA3V0VWcDR0R0Q1ZDhHUUt4OEctYzZ1LQ?oc=5",
-     "zaman": "2026-12-24T23:16+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Sale of Meta smart glasses banned in Netherlands",
    "kaynak_sayisi": 5,
    "kaynaklar": [
@@ -367,44 +367,91 @@
    ]
   },
   {
-   "baslik": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
+   "baslik": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
    "kaynak_sayisi": 4,
    "kaynaklar": [
+    "CNBC",
     "CNBC Top",
     "CNBC World",
-    "Kyiv Independent",
-    "The Times of Israel"
+    "Gizmodo"
    ],
-   "ilk": "2026-12-24T14:46+00:00",
-   "son": "2026-12-24T15:16+00:00",
+   "ilk": "2026-12-24T12:16+00:00",
+   "son": "2026-12-24T23:16+00:00",
    "hikaye": [
-    "rusya-ukrayna"
+    "kripto"
    ],
    "puan": 9.5,
    "linkler": [
     {
-     "kaynak": "The Times of Israel",
-     "baslik": "SpaceX says restrictions on Ukraine drone speeds are tied to unauthorized Starlink use",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaklkU0hHRWlqTzVnLXphNTBET3pnenFSbUthRGlJbzU0dXZQemoyT3VESWlXRDVOakotZFZ1VkhvdTBnZ3Y4dXMweXdMak9ldF9MQ28ybWJlZ3p5b1UzNFhOcFBqdzA0elE1LUd3cjJXRmNVVURaQTVXT1dndWJzVEhLbXQ4THdkLXF6dTd4TlA5N0FsZzB3bmw2WnFyYkVIOEFPNUt2S0tNSGlYNHY4V0Y4TjQ2ODcy0gG-AUFVX3lxTE1zQllzbjNlRmUzN3p2RjBNa2p5eVVWSHpac01WTl9JYThqbWtnX1gzX19nVG81a3RMdE56MTlzVklLQ2FuMDRwc3pkU1Z5NWlNX3RBMlFYcHl6LTd1SUhucldOV3oyazdXSy1UNkI2ek5NZ0pwNXhoOHQyVFByVEVCUTl6bnFJV3hGRWI3RVNXTjRfSTl4TFJiREhfMXo4aVVSMHBZLTl1dUR6OFhQUHljZGFXNU1QOENnSWtaNXc?oc=5",
-     "zaman": "2026-12-24T14:46+00:00"
-    },
-    {
      "kaynak": "CNBC Top",
-     "baslik": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-     "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-     "zaman": "2026-12-24T15:01+00:00"
+     "baslik": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+     "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+     "zaman": "2026-12-24T12:16+00:00"
     },
     {
      "kaynak": "CNBC World",
-     "baslik": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-     "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-     "zaman": "2026-12-24T15:01+00:00"
+     "baslik": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+     "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+     "zaman": "2026-12-24T12:31+00:00"
     },
     {
-     "kaynak": "Kyiv Independent",
-     "baslik": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
-     "link": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/",
-     "zaman": "2026-12-24T15:16+00:00"
+     "kaynak": "Gizmodo",
+     "baslik": "UAE’s ‘Spy Sheikh’ Gives Away His Stake in Trump’s Crypto Company as Democrats Close In",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUko4bFRnajd2emM0dy1xc1lMMHVOUzE2MnZiblBTSkZKU3lUNk1HaFdlaFR1X3dGb3hoSFYxczdLaTNvLUgtb2dVVHJ5YkU5TGFHTlUzZ0VaejNhMlNLR183OExhbFNJYkJNVTR0UDhHOUZ0SllLMDg3N3Q4blB4N3pKNU5nLUJfckNLRk81aGpodVp2allTZ3U1TEJvNUthNWlBd3I1UkdFM2RrdTByNFg1SWE?oc=5",
+     "zaman": "2026-12-24T16:16+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+     "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+     "zaman": "2026-12-24T21:31+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+     "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+     "zaman": "2026-12-24T22:46+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaE94N3g5bmFuYzNzbnNKX1J0NjYwbDRmS01YSUlTN2hUckpVcDZtZUxnLTQ1RGw4dnctYmllQXFlcEUxeUdiU3VGY2RIMTlldEptX2s4NjNzMWljYjZLSUVhNzV1ekk3U28wZTZhbzc5bllPc1J4clZOWFB6aUh6eXF0ckN2ZmZmSzRB0gGQAUFVX3lxTE1oeU1qQVhvRGt1MTJUbDg5OGRiVWZuM20zUzBsQlcyYXhVM1U0VkxCTEI4WHM0R3hndm92QTRZSEg0U1VUN2kySmd6NFotZ1Y3RVZTZDR2ZXROaGl0NnhTczV1aGtaMXdxcDNvZHFQVElxTHg5SG5nLTA3V0VWcDR0R0Q1ZDhHUUt4OEctYzZ1LQ?oc=5",
+     "zaman": "2026-12-24T23:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Euronews",
+    "Financial Times",
+    "France 24"
+   ],
+   "ilk": "2026-12-24T12:46+00:00",
+   "son": "2026-12-25T05:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "Financial Times",
+     "baslik": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORDVpRmlwRmdXaEt6M2g1S2NXUmVlWVBzd3FGeXZONDNjQzQ1TGdOVkFSZER6T3M0UFdMejVSVnF1SUpfNnhTZ3lYcmJOXzhMZ0pham9ia201NmdXcThCYUt1Y3dOMkNOMXo0aHl3WkV3TGlZUVZXdGNmcFhnMEpsbHVHMWg?oc=5",
+     "zaman": "2026-12-24T12:46+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Fragile Christmas truce begins after deadly Russian strikes on Ukraine",
+     "link": "https://www.euronews.com/2026/12/23/canada-summons-russian-ambassador-after-kyiv-strike-damages-diplomatic-building",
+     "zaman": "2026-12-24T17:16+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
+     "link": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
+     "zaman": "2026-12-25T05:31+00:00"
     }
    ]
   },
@@ -692,30 +739,31 @@
    ]
   },
   {
-   "baslik": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+   "baslik": "Trump leaves open whether he’ll sign AI chip export control bill",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Al Jazeera",
-    "Reuters"
+    "Bloomberg.com",
+    "CNBC World"
    ],
-   "ilk": "2026-12-24T12:01+00:00",
-   "son": "2026-12-25T05:15+00:00",
+   "ilk": "2026-12-24T19:46+00:00",
+   "son": "2026-12-25T05:31+00:00",
    "hikaye": [
-    "abd-cin-teknoloji"
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
    ],
    "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "Reuters",
-     "baslik": "China urges US to stop 'weaponizing' trade as Trump mulls chip bill approval",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43cmZvZFlPOWduV3dSR3d0OTA1WnFvZlo5cERXMTFXelY4a1I0bmpKVGd3Q3dDSVVjYThXdTZWVEpNbUQ5aGNIQnhseGU5SWg0QVRZWFRaZjdHQlhtQk00RmVhcWdDU0E?oc=5",
-     "zaman": "2026-12-24T12:01+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Trump Tells NBC He Will Soon Sign Chip Export Control Measure",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcDRqOElzaFlLNl8xUFdlUGxJZ0JLWm12Rk9QeVdlX1diREd0OVdxbjJMNXZCNHFvSUhJeXBIVHlUX1VUT2pnOXRxd1BEamwtSGM4OGo3UURDYUVwV1cwVEw1VzlrMWJxUW5IN01iYkx1Z2hhMktDWHhxNEU0dFlOQ1B0YmwzR2o2V01UZXBiVlRJd2NSbmRNSmhCdXZoRVY4dGZ0Rmx2V3E0cEljZ21jTDlBNA?oc=5",
+     "zaman": "2026-12-24T19:46+00:00"
     },
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
-     "link": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
-     "zaman": "2026-12-25T05:15+00:00"
+     "kaynak": "CNBC World",
+     "baslik": "Trump leaves open whether he’ll sign AI chip export control bill",
+     "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+     "zaman": "2026-12-25T05:31+00:00"
     }
    ]
   },
@@ -1672,34 +1720,6 @@
    ]
   },
   {
-   "baslik": "Fragile Christmas truce begins after deadly Russian strikes on Ukraine",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Euronews",
-    "Financial Times"
-   ],
-   "ilk": "2026-12-24T12:46+00:00",
-   "son": "2026-12-24T17:16+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Financial Times",
-     "baslik": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORDVpRmlwRmdXaEt6M2g1S2NXUmVlWVBzd3FGeXZONDNjQzQ1TGdOVkFSZER6T3M0UFdMejVSVnF1SUpfNnhTZ3lYcmJOXzhMZ0pham9ia201NmdXcThCYUt1Y3dOMkNOMXo0aHl3WkV3TGlZUVZXdGNmcFhnMEpsbHVHMWg?oc=5",
-     "zaman": "2026-12-24T12:46+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Fragile Christmas truce begins after deadly Russian strikes on Ukraine",
-     "link": "https://www.euronews.com/2026/12/23/canada-summons-russian-ambassador-after-kyiv-strike-damages-diplomatic-building",
-     "zaman": "2026-12-24T17:16+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Rusya ile Ukrayna arasında ateşkes başladı! 48 saatlik sessizlik",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -1977,34 +1997,6 @@
      "baslik": "OpenAI employee responsible for AI model that created virtual world",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXNhRzBteUZjQi1VUUlIdTMwZFY4aU0tMDlIVzlXUnNJN3YyLWJ6Nmhkdm5OQWdEUEZOY2FuTWhJcHdzM0d1TXFjbGFEa2xwZ3pJSXFXNlJCQTlJR0tYN09hM3dJN3RqTDdZcVp5Vkt3ano5TTROdE9LQWdONExSaTJ4MVlLNC1neG9peTVaV2ZTc3dIZl92MU9DT0ZPZl9uVnpMbkJR?oc=5",
      "zaman": "2026-12-24T13:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Anthropic's internal AI agents could cheat safety controls, report says",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC Business",
-    "BBC World"
-   ],
-   "ilk": "2026-12-24T11:46+00:00",
-   "son": "2026-12-24T12:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "BBC Business",
-     "baslik": "Anthropic's internal AI agents could cheat safety controls, report says",
-     "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-24T11:46+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Anthropic's internal AI agents could cheat safety controls, report says",
-     "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-24T12:01+00:00"
     }
    ]
   },
@@ -2735,28 +2727,204 @@
    ]
   },
   {
-   "baslik": "Yeniden Refah'ta bir ayrılık daha: Ali Yüksel'in ardından Suat Kılıç da istifa etti",
-   "kaynak_sayisi": 2,
+   "baslik": "Evolution Petroleum Corp (EPM.P) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "BirGün Gazetesi",
-    "Sözcü Gazetesi"
+    "Reuters"
    ],
-   "ilk": "2026-12-24T19:31+00:00",
-   "son": "2026-12-24T23:16+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-25T01:52+00:00",
+   "son": "2026-12-25T05:31+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "BirGün Gazetesi",
-     "baslik": "Yeniden Refah'ta darp iddialarının ardından bir istifa daha: Suat Kılıç partiden ayrıldı",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNHJCUkxfY19jbXFSdE1EOVBpbXQyWDhCYm8tSXhaeG51UDZlSDg2Ym9CNDJQeVdLQ3BwQ0VXLVVJZUw3NVVMSjBxZmpFcHNac0NLM3V6d3JDdmxHOXFzVjNaWEtzcDJVYmhUM01OU19jNjdUWDlITzUteHU2OGtpVHdVb1RiNlczcWtHakhPcVc2aXlJdXE0TG52Z0NyenJDcXJsQnhuQkNfVlBzc1lLNDZzTTNrck1xZTJPS2R0MzU?oc=5",
-     "zaman": "2026-12-24T19:31+00:00"
+     "kaynak": "Reuters",
+     "baslik": "Jack Nathan Medical Corp (JNH.V) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sbF9SUnJOSXNkT1dHb1R3LVNFUVppUURqTGwyejkybDZLMFZCTjRBQ2s2djc0VkNvenA5NkNRNmVwRlgyOW1WN0dDVHo3U0REZmJFaW80YmpXSngzUVg2dWk0RHdsNjBGamc?oc=5",
+     "zaman": "2026-12-25T01:52+00:00"
     },
     {
-     "kaynak": "Sözcü Gazetesi",
-     "baslik": "Yeniden Refah'ta bir ayrılık daha: Ali Yüksel'in ardından Suat Kılıç da istifa etti",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOWDdjeEtBaG5hb2NKeWlfcC1sVnRnMXdRZFNOQUNaOEVWRlhiRS1RVi12eGJUeW11OTM3S2U0QkxySnNtMUY5M09xUEJUeW5mMXJkVTRnTFRtX0NVbC1rX3ZLLTMzdw?oc=5",
-     "zaman": "2026-12-24T23:16+00:00"
+     "kaynak": "Reuters",
+     "baslik": "PVH Corp. (PVH.Z) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qZm15WmFMRy1JQVhTb25ETWpzcnhoVVB3bC10R2RyWE9Vei1QUzlkT2Q4VTVrOHg5NHFselhRSDVPd04tS1lJRFBLVm4xUGJDY1FNdGxsTDFWUGhQc2lJMUJ5MzQ1am1paWRwNg?oc=5",
+     "zaman": "2026-12-25T04:31+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Evolution Petroleum Corp (EPM.P) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUbURlalNrRUZqaEI4S01EYVhYamh0Mkp5TjJXcDluNU0xYUtyOFVVdlhob2hPQkdqX1hva1QxQ2tkVENIMFhielgxZHVMVzNHREx3bGZFeTRuZmF4M2FMVTBlZ1BpSkR0YWxwMw?oc=5",
+     "zaman": "2026-12-25T05:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ukraine: Foster families offer children a new home amid war",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "France 24"
+   ],
+   "ilk": "2026-12-25T05:31+00:00",
+   "son": "2026-12-25T05:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "France 24",
+     "baslik": "Ukraine: Foster families offer children a new home amid war",
+     "link": "https://www.france24.com/en/video/20261224-ukraine-foster-families-offer-children-a-new-home",
+     "zaman": "2026-12-25T05:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "US judge shields Americans working with ICC and Francesca Albanese",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Middle East Eye"
+   ],
+   "ilk": "2026-12-25T05:31+00:00",
+   "son": "2026-12-25T05:31+00:00",
+   "hikaye": [
+    "fransa-siyaset"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "US judge shields Americans working with ICC and Francesca Albanese",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHBpYTEzY2J6U2JiTmcta2I0bG9pWFZ5TVA5Y3VlSmlzdzcya2RFd0NHd3BxYy1saVA5SUQyVGE2VDN6d1ZZeXZHcVFTMFNWOTJoU3FWQmt5dTNkZjV3V3IxLTgxY09JeWZrY2hIR2lGME5UeDU3NndIeTllQUROU1ZVTndoVnN6SjVKNDFBQjRveWpab2pZbXd6UWY?oc=5",
+     "zaman": "2026-12-25T05:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russian attacks kill 14, injure 93 across Ukraine over past day, leaving thousands without power on Christmas Eve",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Kyiv Independent"
+   ],
+   "ilk": "2026-12-25T05:31+00:00",
+   "son": "2026-12-25T05:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "Russian attacks kill 14, injure 93 across Ukraine over past day, leaving thousands without power on Christmas Eve",
+     "link": "https://kyivindependent.com/russian-attacks-kill-14-injure-93-across-ukraine-over-past-day-leaving-thousands-without-power-on-christmas-eve/",
+     "zaman": "2026-12-25T05:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Thai November exports rise 29.7% on year, highest growth in over 5 years",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-25T05:31+00:00",
+   "son": "2026-12-25T05:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Thai November exports rise 29.7% on year, highest growth in over 5 years",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTUt4OVE3WFFMbzhUZ053b1lZNlFUblFNc2xFeF9OdVNZY3g2SUgtZ1kyUXJTanNNdGdqR3RvamRZdjU1MnFiTDBFR2t5MVB5ZmdHNThqcFUzMXFXUXlnRm1PZlF0c0lJalRVaHhReDZpb2dOT3NrYllEeFJ0MVBYS2kyemZPWVM2dVNPMVpBbjE4S3hsU1dyNjd5WDJrMjN4T3lmUnNpMTZvaUIwUl9uRFJR?oc=5",
+     "zaman": "2026-12-25T05:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "What has Trump said on bill passed by Congress to restrict China's access to AI chips?",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-25T05:31+00:00",
+   "son": "2026-12-25T05:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "What has Trump said on bill passed by Congress to restrict China's access to AI chips?",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb3BBVmdUQUFIX3NvSWJWbk5PeDhEd2R0Vm5YVHBsNVBhWGZfdjV0UEhqMVJzcW5xZkkxd1ktZ1lDLVlQXzRzOTZqUTFqVng4S3dPUTF5ZENiUXllbGQzOXYxYlIwcXQzYm4xVDJjNEZEUE5Sb0NuVGhHM0kzNy1kaG1kb3Q0VVdKTUxEdUZ3cTl2a2JVelRaOFhVNnNtZkNvSDBaVkhuY0lPMHViY05ZcmJnTktjNlZzeU5tWlpLWWYwaWRMYXJV?oc=5",
+     "zaman": "2026-12-25T05:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Qiyuan Zhao, Shaanxi Tonly Heavy Industries Co Ltd: Profile and Biography",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-25T05:31+00:00",
+   "son": "2026-12-25T05:31+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Qiyuan Zhao, Shaanxi Tonly Heavy Industries Co Ltd: Profile and Biography",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5TTFiWmhjNlVKR3BtalZQTTBBOTh6UWNrUHUtSXRGdzVYd2s0QUlfN2d3RXc2c3c5TDNPejQ3WGh0RTM5dEpTdGw5eVFrall3YjBYVjNuWkNQakZTTkE?oc=5",
+     "zaman": "2026-12-25T05:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump rails against Fed in late night post before sharing pic with Hollywood icon",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "The Independent"
+   ],
+   "ilk": "2026-12-25T05:31+00:00",
+   "son": "2026-12-25T05:31+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "The Independent",
+     "baslik": "Trump rails against Fed in late night post before sharing pic with Hollywood icon",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVU9OWkxtV0NFZGFmOTJFWnFwcVlCWTEzMUY5YUpCc2RKRThoYUJpS3RIM0F6MkpCQzBNZzd6WVR2S1poQldCR3NWT1NPSlhsb3N5SFJoYWc1Tm5MVDl5ekI1NEtKT2kxeHI1aXltdFJzZEpoVXNOX1BwVmZ3ZDhpdmR0bnlrNjJnb1BpamVwbXBvenhRdmxGZWY5emNuN04yd3Z5ZmNZR2FRLWxjT2V5MjgwVTVGZkU?oc=5",
+     "zaman": "2026-12-25T05:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Al Jazeera"
+   ],
+   "ilk": "2026-12-25T05:15+00:00",
+   "son": "2026-12-25T05:15+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+     "link": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+     "zaman": "2026-12-25T05:15+00:00"
     }
    ]
   },
@@ -3427,51 +3595,6 @@
    ]
   },
   {
-   "baslik": "ProShares Ultra Utilities (UPW.P) | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-24T12:01+00:00",
-   "son": "2026-12-25T03:16+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "PROSHARES ULTRA ANTHROPIC (ANTU.OQ) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wZFBQYkhwVjRHMTJmaU5Fa2I0azIzbHJ3ZHBnRldVWmwyQVZ2Z2FTVHJCOVJXZ0JEeUsyQi01aXJDM1hUejNRZkhheDM4S3ZXRGJIVVhrb05KRzZGcDA0REFPOWRtaGN1c0U2blhn?oc=5",
-     "zaman": "2026-12-24T12:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "002064.ZK - | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kZmxSazEtQUlMQ1R1UUNSaG9GTXNyak9SRjBiM3BIS2U1LW1VeEJSakdRUDZlcEMxODgxVTNKbHpEQ3JlRXpVUTEwS0lJYmpVOTlQcGhHOXE2eFNFQktKc21uVGM5cUtKQWFHZA?oc=5",
-     "zaman": "2026-12-24T12:16+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "ProShares Ultra Technology (ROM.A) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52Yk5jWW5wS2FvZGFTMm11QzYxWnJMMVdseUtpMWJhZExGNEpQX0JWS0J2YS1QTGlhbF96dzNsdjRxRklkUzVGNktNTDR3b3liTThrYWxrWQ?oc=5",
-     "zaman": "2026-12-24T12:31+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "ProShares Ultra Yen (YCL.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fODNQbGs4MWxCU3M4RjZUaW5xbjY4czNtUHllN0ZrSUJZdHBYTGRELWNyV1Q1THdWYWR6TEV1d2tTVVY5OXBYZWZ5aXZjYVJGSDlRV0tnSQ?oc=5",
-     "zaman": "2026-12-25T00:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "ProShares Ultra Utilities (UPW.P) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lTW1XUXM0bVgxQmp6dUtRRWdmQTBXYkZnY0JPNk1GZklOYndnMlVQQjNJbUV6WWdPNHc5YTZxYWlPYnV0dzNPVkczdkdsalIwMy1SRm53QQ?oc=5",
-     "zaman": "2026-12-25T03:16+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "iShares 25+ Year Treasury STRIPS Bond ETF (GOVZ.N) | Stock Price & Latest News",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -3614,33 +3737,6 @@
      "baslik": "Türkiye Kupası'nda son 16'ya kalan takımlar belli oldu: Gözler kura çekimine çevrildi",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWHpIRE5fOGR6RDg1aVhHa3YyaDB1N1Zod0NVV3VtUGlyU2Q2TjcxbkFBSE5QRktHVEs2VGdjeWdGRzl1SFRXMGNQM2JZcmIyZkVid1FkcHRoeXdIQzdsQXhFS3VrM1Z1VldkeU5RWXBqek5jbW9lc3NjMHV3SEhZaFdEczdLMEZucWJsZXM2Q3RTSmM3dnNWUWlnU29CLWltWFNZLVR5NDV3LTNCaXFvT0E3LUljb2wzR3dvdTFDVExlVk8wbHc?oc=5",
      "zaman": "2026-12-25T03:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Miramar Hotel and Investment Co Ltd (MMHTF.PK) | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-25T02:01+00:00",
-   "son": "2026-12-25T02:46+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Kranti Industries Ltd (KRAI.BO) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wRm1pbzR2dGYzcVB6WE5NejJieTFRX3A4SjRERTc1N2VPcWJjeWxYMThZOWVTYzhQZl9qTnlIaEZDNXZ1S2tKUnpWd3UzM0IwSE9BemU0dF9lelhINlpwUVRtU01rMko0LVhhRg?oc=5",
-     "zaman": "2026-12-25T02:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Miramar Hotel and Investment Co Ltd (MMHTF.PK) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nTnV5S245RnA5MzExM0RTSWFHcGdDZDVOTzZmM243OFQ1eUFRNV9nMzdTY2ZCLTJNb09NOUZSVTRzTko1ODVsZFZBcVpNU2s5cmtoTzZaOVN1ZE9DWjhQN1JLclJLcHBKM1M2QzRQWEE?oc=5",
-     "zaman": "2026-12-25T02:46+00:00"
     }
    ]
   },
@@ -3875,6 +3971,45 @@
      "baslik": "S-400'lerin Endonezya'ya transferi başladı",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObjRyb3FJS2taM0JIQmM5cmRweGJ2SC1TUWhad3A3aG5QYXkzbHF6MU8xMUFJdWVORHBDdmdHVDhwY19fUW56MTRxczFEQmRBQThlbDloYW1rSEpoTENSSDJVM21oVFNvdzdtaFVaRmgyYzJLSE03d3p0dVRveHdQMXFXbHJmN1ZmeXVSTVVvR3HSAZYBQVVfeXFMTUVEN0o3SzRhLVhvSF9zSmRBeE9NMmlrREJGTTJMc1NMTWxFUlZnVEFDbkRaNVI4RUZLeHVySlJkMF80T1B6UUl2eHhfcEFmTGUydVlTNFg5NGlwTkhaTFdsM2l1VkJhOHlWeFZQTFl1amhsczlVbjAtNjM0WHlTOHBuSTZ1OTNJUF8tVnFiOVd6ZmJsdGN3?oc=5",
      "zaman": "2026-12-25T02:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Kranti Industries Ltd (KRAI.BO) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-24T18:01+00:00",
+   "son": "2026-12-25T02:01+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Shivom Investment & Consultancy Ltd (SHIT.BO) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLUTNYYU5SM2h5aUxoTU41YjJRT0NFUnpWOWstZk9CSTRlWHF2Q1JkSzJrQ2hkaDYtZ1hrS0lFcWJtYU55VGJUOHBlRXR3d3JDMmM3eGQ2OWZjZFBEU0I4Y0g5RUNQaTQ1RWhNWA?oc=5",
+     "zaman": "2026-12-24T18:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Automotive Axles Ltd (ATOA.NS) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16QktRUlNBTXdFVFFSRWd2NEpfbzBBNFFJZHV1VFMyZ0FDY3JBM2ZtYl9fbU4zZGZ0NFBSRTdPanVpWjdXZVNDUjVqamY5empnMG4tX2x2OWVONVU4dkNtN2FwbnI0WVVzUzFVMWJGNA?oc=5",
+     "zaman": "2026-12-24T18:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Juno Industries Ltd. (JUNO.V) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZWFBoUURhS0JscEh2Z1VCcnlQTEV6WlhfSXYyUHJrMnZmWHJKUWp2OU5ZdVFxcEl5ZHhqV3pqdmEyLXFKM0dkNXFtbExfc1JHOXhTTGhOdkNKS21IN3c?oc=5",
+     "zaman": "2026-12-24T18:16+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Kranti Industries Ltd (KRAI.BO) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wRm1pbzR2dGYzcVB6WE5NejJieTFRX3A4SjRERTc1N2VPcWJjeWxYMThZOWVTYzhQZl9qTnlIaEZDNXZ1S2tKUnpWd3UzM0IwSE9BemU0dF9lelhINlpwUVRtU01rMko0LVhhRg?oc=5",
+     "zaman": "2026-12-25T02:01+00:00"
     }
    ]
   },
@@ -4229,39 +4364,6 @@
    ]
   },
   {
-   "baslik": "Beetaloo Energy Australia Ltd (EEGUF.PK) | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-25T00:01+00:00",
-   "son": "2026-12-25T01:15+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Mueller Die lila Logistik SE (MLLG.DE) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZTm5WcWRyZEJnRHFFU3VwMWt3MHhpcHhfQ3puUTU0NTdndUI4Mzd1ZEVFX3BMaG5BaERBdlFHVmpPZ1p1WXh2elZrNUFoalFfai1BVnBvcmNTSURpNkxaWkVBand5VlR0LTA3OA?oc=5",
-     "zaman": "2026-12-25T00:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "SM Energy Co (SM.P) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jS19lRUxlOG56eVNKWWNGaWJ5NDZZdVM3aTVmVGZHUnFZdHFDMUVEdHVyNW1PSWpkVWJFU21pX1BUcGdrYm5RbWVCLUFjWml2SkVJb0taZ0VFcWtBMVl0bVJDUXdob3JMejlR?oc=5",
-     "zaman": "2026-12-25T00:16+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Beetaloo Energy Australia Ltd (EEGUF.PK) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TVVNWMkRzTUpvX29nQXkwTnFYX3RGUUItdDA1cllaXzA5V1FrNTNxSGFxdjVZSFNPcjN3UWl1TzhoSi1jRDh6R010bWhkV044VmJidEFHS0lIU1o5UlhJdDRYTVNXMmpWYWo2X0FB?oc=5",
-     "zaman": "2026-12-25T01:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "GCOMHWTT:IND | Bloomberg Global Commodity Midland Crude TR Index | Indices | Bloomberg Professional Services",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -4284,6 +4386,33 @@
      "kaynak": "Bloomberg.com",
      "baslik": "GCOMHWTT:IND | Bloomberg Global Commodity Midland Crude TR Index | Indices | Bloomberg Professional Services",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KTm1PYUdmb2JfRUJtQmVKdmIyRXRaSk0zZkR1Yl9hbkdicWpFTXY0bkZOWmh4VGppUF9QZzdHclNHdGpLX3NVRm00YXoyeGw4THRBM01KTjNscmtnVjZvc183WVp2OXBEVzhSLWdScllDLU5QSXNzcWRtN3cxRmc?oc=5",
+     "zaman": "2026-12-25T01:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Beijing Century Real Technology Co Ltd (300150.SZ) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-25T01:15+00:00",
+   "son": "2026-12-25T01:15+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Beetaloo Energy Australia Ltd (EEGUF.PK) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TVVNWMkRzTUpvX29nQXkwTnFYX3RGUUItdDA1cllaXzA5V1FrNTNxSGFxdjVZSFNPcjN3UWl1TzhoSi1jRDh6R010bWhkV044VmJidEFHS0lIU1o5UlhJdDRYTVNXMmpWYWo2X0FB?oc=5",
+     "zaman": "2026-12-25T01:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Beijing Century Real Technology Co Ltd (300150.SZ) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EaVF6T2laSm41VXNTN2J4eGRORGRjcFQwMFpmYVdxNEk1dFplV0ZNQUd1YzdDSl83c2dkNGRKdnBmR2tMa3RXMHZVeUk1QUpDUDhpcEszSk5XdVR3d2lYUzV0V3NnOFlUSXJhXzlaLUZRdw?oc=5",
      "zaman": "2026-12-25T01:15+00:00"
     }
    ]
@@ -4467,39 +4596,6 @@
      "baslik": "Tulsa men's basketball player Brent Moss released after two days in ICE custody, according to report",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVnVEdzJ6OTNJQTZjRFc3enpkejZxblphdEo5dVFrZEl2T0xlUnB3d3lUdDZoX3lTbTFyZHEyUGhlZFJUcEhaQmZGREl2YVExRUdFRV9FRkQzSm9nVXEwLWM3WjRLQ19NaEF5VUxvVlRkNTBEOFRFT0N6RzBhY2FiQjBqX0RRblE?oc=5",
      "zaman": "2026-12-25T00:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Bound and Beyond PCL (BEYOND_n.BK) | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-24T18:01+00:00",
-   "son": "2026-12-25T00:16+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Thai Steel Cable PCL (TSC_n.BK) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hdmw0eGVvNE9kVXRONGtmOE8xZ3JneDBiOENYUGpCc1FpbXJCaW1ZeEkxd01oWFQwdUlnUmdwZGVqSjNZODM1Q0oxSDcyR0VfR2dwVEJ3V3piNTlOcEx2MXc4VXR1ekpHZGNqNjNB?oc=5",
-     "zaman": "2026-12-24T18:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Suedzucker AG (SZUG.H) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53dkdzTDc0NURnRnkxb1ZIVHRCeHl6dzc3VzRoNk9TbG9xaHc2THhXbTFtSndYeHhPWEIwc1FiUWYwV3EyZm5sMEJpRExIVUZ1cVFaZDZhRjc2SzVOeDZ4eWN5WDVLVUJTR25n?oc=5",
-     "zaman": "2026-12-24T18:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Bound and Beyond PCL (BEYOND_n.BK) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LZm9IN1h3LVV2NmVLSVZUSnNBNHFCekhvWFRaUnhnVFFqc0EwMXo1ak1WR0p3T1FrcWd5NXJzbUhOQmRDazAwaFJ3ekwtNHJIQkpiNUlKLXhDNHg3SW5xMTRwZFVwYXJXSi1GQUl0NWRabnpM?oc=5",
-     "zaman": "2026-12-25T00:16+00:00"
     }
    ]
   },
@@ -5064,91 +5160,27 @@
    ]
   },
   {
-   "baslik": "AI anxiety adds edge to South Korean student protests against judge impeachment",
-   "kaynak_sayisi": 1,
+   "baslik": "Yeniden Refah'ta bir ayrılık daha: Ali Yüksel'in ardından Suat Kılıç da istifa etti",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Nikkei Asia"
+    "BirGün Gazetesi",
+    "Sözcü Gazetesi"
    ],
-   "ilk": "2026-12-24T19:16+00:00",
+   "ilk": "2026-12-24T19:31+00:00",
    "son": "2026-12-24T23:16+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
+   "hikaye": [],
+   "puan": 4,
    "linkler": [
     {
-     "kaynak": "Nikkei Asia",
-     "baslik": "AI anxiety adds edge to South Korea's student protest against judge impeachment",
-     "link": "https://asia.nikkei.com/spotlight/society/ai-anxiety-adds-edge-to-south-korea-s-student-protest-against-judge-impeachment",
-     "zaman": "2026-12-24T19:16+00:00"
+     "kaynak": "BirGün Gazetesi",
+     "baslik": "Yeniden Refah'ta darp iddialarının ardından bir istifa daha: Suat Kılıç partiden ayrıldı",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNHJCUkxfY19jbXFSdE1EOVBpbXQyWDhCYm8tSXhaeG51UDZlSDg2Ym9CNDJQeVdLQ3BwQ0VXLVVJZUw3NVVMSjBxZmpFcHNac0NLM3V6d3JDdmxHOXFzVjNaWEtzcDJVYmhUM01OU19jNjdUWDlITzUteHU2OGtpVHdVb1RiNlczcWtHakhPcVc2aXlJdXE0TG52Z0NyenJDcXJsQnhuQkNfVlBzc1lLNDZzTTNrck1xZTJPS2R0MzU?oc=5",
+     "zaman": "2026-12-24T19:31+00:00"
     },
     {
-     "kaynak": "Nikkei Asia",
-     "baslik": "AI anxiety adds edge to South Korean student protests against judge impeachment",
-     "link": "https://asia.nikkei.com/spotlight/society/ai-anxiety-adds-edge-to-south-korean-student-protests-against-judge-impeachment",
-     "zaman": "2026-12-24T23:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Report: Israeli military data shows it choked off aid to Gaza in breach of Trump plan",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Middle East Eye"
-   ],
-   "ilk": "2026-12-24T23:16+00:00",
-   "son": "2026-12-24T23:16+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Report: Israeli military data shows it choked off aid to Gaza in breach of Trump plan",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTEwxQUJYMFFVQWc5NzU5YThQREZlWUtOUGdYYWhpa0E0dDZIV3laaURyN2l1ZkxGczBFR0U5TWc3WXlzVE1TbmpBSXZPT19qbHE5aHVBb0ZmUEdRQnV6N1dScWw5b3Y3a1hERDF6bzZyZzYzeDBJRGpPalhFREQ5ZXJfRjVDcmhJaHRCMVZVREozU2hzZ3h0enZUX29vVjQ0VzY0YUQwUXVaMUVlVGd3TFVTYVhZcnI0SEZpaGZ5eE95cVZyaHJ3?oc=5",
-     "zaman": "2026-12-24T23:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Yahoo Finance"
-   ],
-   "ilk": "2026-12-24T23:16+00:00",
-   "son": "2026-12-24T23:16+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPc1hBNi1ka2xhQkMyY1NIYUpWR0ZxUHB3Y0w1U1p3ZzBsRXE3R0pELXVRRDYzUDJZZUlpNjVUZTZsMGxubUpETVRsVk9XSkpOaTcyd0lqWEhGdlRKM2VVaTE3US02VXoxZWtqZDdnYTRSQVk1ZmJnT2pESVk2Qk0ya0gxS0VEa0N5ZGVmNG5JOVEyZTJNLUpGQTM0OUpGbXpJbGlmTUtRXzZMUFNKS2NEamIzbXlGMHJLVWZuSUUwVW53MEN6UE80RkxjdHdrUQ?oc=5",
-     "zaman": "2026-12-24T23:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Anthropic stock soars past $2 trillion as its AI agents put each other to work",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Yahoo Finance"
-   ],
-   "ilk": "2026-12-24T23:16+00:00",
-   "son": "2026-12-24T23:16+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "Anthropic stock soars past $2 trillion as its AI agents put each other to work",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeVF1ei1vMXRxTWlDcnJjN2hQaGJVbHAxSm9fbHRDMUgxOTlFVVRTTmVhUElZUVg4RUVoQWwybkdDMUotcHVib0UtLXVUY0MtMzZoQjNXb0JyZTRmQm1sTXB3WWMtYWRnNF9nU21MSk9DWHBCOVNTeEJqcDBlS0lreXBkRmFtZUpSQk5JTnY1YkFRb2t0ZU9R?oc=5",
+     "kaynak": "Sözcü Gazetesi",
+     "baslik": "Yeniden Refah'ta bir ayrılık daha: Ali Yüksel'in ardından Suat Kılıç da istifa etti",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOWDdjeEtBaG5hb2NKeWlfcC1sVnRnMXdRZFNOQUNaOEVWRlhiRS1RVi12eGJUeW11OTM3S2U0QkxySnNtMUY5M09xUEJUeW5mMXJkVTRnTFRtX0NVbC1rX3ZLLTMzdw?oc=5",
      "zaman": "2026-12-24T23:16+00:00"
     }
    ]
@@ -5422,64 +5454,6 @@
      "baslik": "BDDK'dan kredi kartı limitlerine yeni düzenleme",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbDFGZG9GTDVkUUZHSjlTZ2o1ZW1FQjVSWTd0SUpZX2RJVG1tYmZTMllmbzFoeFdVU1htWXJsNWRvcUZGMUZjM2pabHU0a2VLMURjRUl4VDZhWEhManZ1NzEwUkJqdE5RYUpBUTVvTGZzS1VIbTVUSkVQeXlldmdGWV9ENnR4Tm0wbXN3?oc=5",
      "zaman": "2026-12-24T20:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "İki önemli istifanın yaşandığı Yeniden Refah Partisi'nde neler oluyor?",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC",
-    "BBC Türkçe"
-   ],
-   "ilk": "2026-12-24T12:16+00:00",
-   "son": "2026-12-24T19:46+00:00",
-   "hikaye": [],
-   "puan": 4,
-   "linkler": [
-    {
-     "kaynak": "BBC Türkçe",
-     "baslik": "İki önemli istifanın gündeme geldiği Yeniden Refah Partisi'nde neler oluyor?",
-     "link": "https://www.bbc.com/turkce/articles/cqz00m8ded18o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-24T12:16+00:00"
-    },
-    {
-     "kaynak": "BBC",
-     "baslik": "İki önemli istifanın gündeme geldiği Yeniden Refah Partisi'nde neler oluyor?",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzTGJlajlSQlYxblgwZ2JFNE1kOEU0NmNuRm9qdnduZmxnVHRMVnd1MjVJN1h1ZDZJUXB6SkdKWlJ5cjNBSXI2OFlvaUp1b1ViZGg0a0FURWYzOXFQcnc?oc=5",
-     "zaman": "2026-12-24T17:16+00:00"
-    },
-    {
-     "kaynak": "BBC Türkçe",
-     "baslik": "İki önemli istifanın yaşandığı Yeniden Refah Partisi'nde neler oluyor?",
-     "link": "https://www.bbc.com/turkce/articles/cqz00m8ded18o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-24T19:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "U.S. diesel prices below $5 per gallon for first time since July",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "NPR",
-    "upi"
-   ],
-   "ilk": "2026-12-24T13:31+00:00",
-   "son": "2026-12-24T19:46+00:00",
-   "hikaye": [],
-   "puan": 4,
-   "linkler": [
-    {
-     "kaynak": "NPR",
-     "baslik": "Diesel falls below $5 a gallon for the first time in months",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BXzZfOVAwcDVZbHNzMTc4YTFJZ1V1N0NvN251czd1cUZTdWE1TUFZSGZ5VW5mYXJaR0xpY0g4YndDWWJWMnV1Y3lBRjc2VHk0VDRFa2N0cHk5RDI5c01FQjJPeVVma2Y3RE5uRlc3LTJweWRRR3AzREFCTGNGUQ?oc=5",
-     "zaman": "2026-12-24T13:31+00:00"
-    },
-    {
-     "kaynak": "upi",
-     "baslik": "U.S. diesel prices below $5 per gallon for first time since July",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNclFXTzV5UUpVZnllQ1EwcklCZk1QT1NlZU85bFNsQ2ZOVlZvSVlXSGNwUTF1VVgycnJHSDRDcnRaWVhSdnlad3I1SUFYRFdfYVlPSWxwWTVqRzg2dG03cXNSbE90aW9yWUFWLWNXSFkyaVltSkM2UW5YbEhOX1lTLVFpeHNDME5qSVZ4V3E1a2_SAZYBQVVfeXFMTm84eExHdjNWLWxpNTFBODcwWjVFQ0pqbjBTZWlna09yN0pfZEJWUXVla2N0Ry1pSzVFUXVYaTZ0NDg0OUI5aUlBUk9LUFRjekNrOWpWRldTLXR0c2E1anhhbnNTeHJmVkEwSUxXR1ZRbVNWX25VYUZpeXFnalI1Ti1qNG1wNkVOQWUxN2FkVVZmVnZITDJR?oc=5",
-     "zaman": "2026-12-24T19:46+00:00"
     }
    ]
   }
