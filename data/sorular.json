@@ -2513,7 +2513,7 @@
    ],
    "on_otopsi": "Yanılırsak: Hürmüz/ABD–İran tarafında beklenmedik ateşkes ya da tersine arz kesintisi.",
    "motor": 46.0,
-   "p": 42,
+   "p": 39,
    "ilk_p": 42,
    "durum": "acik",
    "sonuc": null,
@@ -2614,6 +2614,12 @@
      "p": 42,
      "motor": 46.0,
      "neden": "21.12: 20.12 Irak sularında SHT2 tankeri İHA ile vuruldu, Basra'da pompalama geçici durdu (Euronews/Basra Petrol kaynağı); 21.12 UKMTO Hürmüz'de iki gemi vuruldu (Reuters, AA); Brent 21.12 Asya ≈90,77 $ (+%0,8; etnet/Longbridge, Bloomberg). Motor 46 (S=90,77, 8 işlem günü, σ %50), Claude −4"
+    },
+    {
+     "t": "2026-12-25",
+     "p": 39,
+     "motor": 46.0,
+     "neden": "25.12 akşam: UKMTO, Suudi Arabistan'ın Körfez kıyısında Cübeyl açığında bir tankerin bilinmeyen bir mermiyle vurulduğunu, mürettebatın tahliye edildiğini bildirdi (Anadolu, Kuwait Times/Oman Observer). Körfez'deki saldırı alanı Suudi kıyısına genişledi; piyasalar Noel'de kapalı. LR 0,9 (zayıf): 42→39."
     }
    ]
   },
@@ -4066,7 +4072,7 @@
    ],
    "on_otopsi": "Yanılırsak en olası sebep: Polonya topraklarına yeni bir füze ya da İHA düşmesinin hükümeti hızlı ve tek taraflı bir karara itmesi.",
    "motor": 10.0,
-   "p": 15,
+   "p": 16,
    "ilk_p": 15,
    "durum": "acik",
    "sonuc": null,
@@ -4077,6 +4083,12 @@
      "p": 15,
      "motor": 10.0,
      "neden": "açılış"
+    },
+    {
+     "t": "2026-12-25",
+     "p": 16,
+     "motor": 10.0,
+     "neden": "25.12 akşam: Finlandiya 23.12'de kendi hava sahasında düşürdüğü cismin büyük olasılıkla patlayıcı taşıyan bir Rus Kh-101 seyir füzesi olduğunu açıkladı, Rus büyükelçisini çağırdı; NATO Genel Sekreteri olayı savaşın tehlikeli bir sonucu olarak niteledi (AP, Reuters, Washington Post, AA, Yle). Ukrayna üzerinde önleme fikrine baskıyı artırır ama NATO'da uzlaşı yok. LR 1,1 (zayıf): 15→16."
     }
    ],
    "bagli": [
@@ -4769,6 +4781,39 @@
      "motor": 25.0,
      "neden": "Öğle taraması 24.12: Kral (Agong) hükümetten çekilen BN bakanlarına istikrar gerekçesiyle görevde kalma emri verdi; Anwar 218 milletvekilinden 126'sının desteğini koruduğunu söyledi, yeni başbakan yardımcısı onaylandı (Al Jazeera, Reuters/US News, Nikkei). Saray fesihten çok süreklilik yönünde sinyal verdi; UMNO emre uymayan bakanı ihraç tehdidi aşağı yönü sınırlıyor. Zayıf ters kanıt, LR 1/1,25: %25 → %21."
     }
+   ]
+  },
+  {
+   "id": "pk-2026-12-25-finlandiya-madde4",
+   "kanal": "news",
+   "tur": "surec",
+   "q": "Finlandiya 31 Ocak 2027'ye kadar NATO Antlaşması'nın 4. maddesi uyarınca istişare talep eder mi?",
+   "acilis": "2026-12-25",
+   "deadline": "2027-01-31",
+   "kriter": "25 Aralık 2026 – 31 Ocak 2027 (TSİ 23:59) arasında Finlandiya hükümeti NATO Antlaşması 4. madde uyarınca istişare talep ederse ya da NATO, Finlandiya'nın talebiyle 4. madde istişaresi yapıldığını açıklarsa EVET. Başka bir üyenin talebiyle yapılan ve Finlandiya'nın yalnız katıldığı istişareler, olağan NAC toplantıları ve bilgilendirmeler sayılmaz.",
+   "kaynak_cozum": "Finlandiya Cumhurbaşkanlığı/Dışişleri, NATO basın açıklamaları + Reuters/AP",
+   "taban": "Son emsaller: Polonya Kasım 2022 (sınırda füze, 2 ölü) 4. maddeye gitmedi; Polonya Eylül 2025 (İHA ihlali) ve Estonya Eylül 2025 (savaş uçağı ihlali) 1–2 gün içinde gitti. Talep genelde ilk 48 saatte gelir; olaydan iki gün sonra talep yok. Taban %20.",
+   "mercekler": [
+    "Uluslararası ilişkiler: patlayıcı taşıdığı değerlendirilen bir Rus seyir füzesi bir NATO üyesinin hava sahasında düşürüldü; ittifak dayanışmasını göstermek için 4. madde düşük bedelli bir araç — yukarı",
+    "Güvenlik çalışmaları: Helsinki olayı iki gün sonra açıkladı ve ilk adım olarak büyükelçi çağırmayı seçti; tırmanmayı sınırlama eğilimi — aşağı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: incelemede füzenin Finlandiya'yı hedef aldığına dair bir bulgu çıkması ya da yeni bir ihlal yaşanması.",
+   "motor": 20.0,
+   "p": 20,
+   "ilk_p": 20,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-12-25",
+     "p": 20,
+     "motor": 20.0,
+     "neden": "açılış"
+    }
+   ],
+   "bagli": [
+    "risk-catisma"
    ]
   }
  ]

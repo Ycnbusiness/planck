@@ -288,5 +288,84 @@
   "ogle": true,
   "pencere": "25.12 04:00 → 12:10 TSİ",
   "not": "Öğle taraması: ana akış adayı yok. Çip yasası imza sözü izlemeye (nv-3 Quant sorusu olduğu için News'te sayı verilmez; editör BEKLET). Libya havalimanı editör REDDET → zayıf sinyal. Dosya ve kuyruk değişmedi. Sicil güncellemesi yok. WebFetch sayfa okuması izin beklediği için çalışmadı; doğrulama akış kümeleri + WebSearch ile yapıldı."
+ },
+ "aksam": {
+  "aksam": true,
+  "pencere": "25.12 08:00 → 23:05 TSİ (akşam Dosya görevi)",
+  "not": "WebFetch izin beklediği için çalışmadı; doğrulama akış kümeleri (son.json) + WebSearch ile yapıldı.",
+  "events": [
+   {
+    "id": "finlandiya-rus-fuzesi",
+    "haber_puani": {
+     "olcek": 2,
+     "yenilik": 1,
+     "acik_uc": 2
+    },
+    "S": 0.69,
+    "K": 2,
+    "onem": 1.38,
+    "yonlendirme": "Dosya (1. madde) — ana akış eşiğinin hemen altında; günün ana akışı S-400",
+    "sicil": [
+     "yeni: pk-2026-12-25-finlandiya-madde4 %20",
+     "pk-2026-12-05-nato-ukrayna-onleme 15→16 (LR 1,1)"
+    ],
+    "risks": "catisma değişmedi (yeşil)",
+    "kaynaklar": [
+     "AP/ABC",
+     "Washington Post",
+     "Yle",
+     "Anadolu",
+     "Euronews",
+     "Ukrainska Pravda",
+     "Reuters",
+     "Bloomberg",
+     "CNN"
+    ]
+   },
+   {
+    "id": "cubeyl-tanker",
+    "haber_puani": {
+     "olcek": 1,
+     "yenilik": 1,
+     "acik_uc": 1
+    },
+    "S": 0.11,
+    "K": 3,
+    "onem": 0.32,
+    "yonlendirme": "Dosya (Körfez maddesiyle birleşti)",
+    "sicil": [
+     "pk-2026-11-18-brent-90-yilsonu 42→39 (LR 0,9)"
+    ],
+    "risks": "enerji değişmedi",
+    "kaynaklar": [
+     "Anadolu",
+     "Kuwait Times",
+     "Oman Observer",
+     "Middle East Eye"
+    ]
+   },
+   {
+    "id": "kaan-p1-ilk-ucus",
+    "haber_puani": {
+     "olcek": 1,
+     "yenilik": 1,
+     "acik_uc": 1
+    },
+    "S": 0,
+    "K": 1,
+    "onem": 0,
+    "yonlendirme": "Zayıf sinyal (beklenen adım: yıl sonu hedefi; haber kapısı 3)",
+    "kaynaklar": [
+     "TRT",
+     "NTV",
+     "Defence Turkey",
+     "Aviacionline"
+    ]
+   },
+   {
+    "id": "putin-celp-286bin",
+    "yonlendirme": "Geçildi (olağan yıllık celp kararnamesi)"
+   }
+  ]
  }
 }
