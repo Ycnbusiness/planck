@@ -1,9 +1,12 @@
 {
- "guncelleme": "2026-12-25T12:31+00:00",
+ "guncelleme": "2026-12-25T12:46+00:00",
  "haber_sayisi": 3000,
  "kume_sayisi": 2017,
- "hatali_akislar": {},
- "iki_kaynakli": 155,
+ "hatali_akislar": {
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 165,
  "kumeler": [
   {
    "baslik": "Donald Trump discusses Home Alone 2 and Iran in chats with children and military",
@@ -200,6 +203,56 @@
      "baslik": "Cheap skin care essentials for winter",
      "link": "https://www.journal-advocate.com/2026/12/24/cheap-skin-care-essentials-for-winter/",
      "zaman": "2026-12-25T12:00+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "AP News",
+    "BBC Business",
+    "BBC World",
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-24T17:16+00:00",
+   "son": "2026-12-25T12:46+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 12.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC World",
+     "baslik": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+     "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+     "zaman": "2026-12-24T17:16+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaGE5cFhvMm1WSHNSVXFXZDJKZG5tVnpkRjhVWWR4X01nZ1BoOHlNaXlPNm5EX0NxbmRGVDVXSnRZVjBjeUEtb0tPV1BmUk1JbHJ0TVQ0OEt2UmszTjBDdHY2QTV0WV92clFZTVV2TUlYVmxRWFMxdmlBLS1QbUxBdXBlYVRSOG5IeDdCdXM0NlpvUEhQWFd4dnVWanNGSmJHVWhSLTR0cU9yY3VWZDdUOF9ySUZPTzlYekRhNC1OSW1UTF8zaXVoTVpJQVdzUnl0XzJBSUtFRnUzaG96Wng4eDZTa0FWd0lI?oc=5",
+     "zaman": "2026-12-24T18:16+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "US and China agree to extend trade truce by six months",
+     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-24T19:01+00:00"
+    },
+    {
+     "kaynak": "BBC Business",
+     "baslik": "US and China agree to extend trade truce by six months",
+     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-24T19:01+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+     "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+     "zaman": "2026-12-25T12:46+00:00"
     }
    ]
   },
@@ -493,49 +546,6 @@
    ]
   },
   {
-   "baslik": "US and China agree to extend trade truce by six months",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "AP News",
-    "BBC Business",
-    "BBC World",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-24T17:16+00:00",
-   "son": "2026-12-24T19:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 9.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC World",
-     "baslik": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-     "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-     "zaman": "2026-12-24T17:16+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaGE5cFhvMm1WSHNSVXFXZDJKZG5tVnpkRjhVWWR4X01nZ1BoOHlNaXlPNm5EX0NxbmRGVDVXSnRZVjBjeUEtb0tPV1BmUk1JbHJ0TVQ0OEt2UmszTjBDdHY2QTV0WV92clFZTVV2TUlYVmxRWFMxdmlBLS1QbUxBdXBlYVRSOG5IeDdCdXM0NlpvUEhQWFd4dnVWanNGSmJHVWhSLTR0cU9yY3VWZDdUOF9ySUZPTzlYekRhNC1OSW1UTF8zaXVoTVpJQVdzUnl0XzJBSUtFRnUzaG96Wng4eDZTa0FWd0lI?oc=5",
-     "zaman": "2026-12-24T18:16+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "US and China agree to extend trade truce by six months",
-     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-24T19:01+00:00"
-    },
-    {
-     "kaynak": "BBC Business",
-     "baslik": "US and China agree to extend trade truce by six months",
-     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-24T19:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "İkinci el araç ticaretinde 6 bin kilometre şartı kaldırıldı",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -738,6 +748,42 @@
      "baslik": "Peru landslide death toll climbs to 64 as rescue operations continue",
      "link": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
      "zaman": "2026-12-25T07:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-24T22:01+00:00",
+   "son": "2026-12-25T12:46+00:00",
+   "hikaye": [
+    "yz-ekonomisi",
+    "siber-saldirilar"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC",
+     "baslik": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQnZvU29LMlo3TXBaamRzSHFvWHotZjJDTVVKRGFCdTdRc0VwNTFidVc3ZEZibUVqdVAzM0xBSVAwTUJGajQ0cDB1TEpYaEJDMWRsajRVUElwNHRfc19BckYxcGF6YUpVRkVsSDZiUHYwMXVuUzBBLUZpMFBWSldfNnFpcE9xMDlvZWV5a2YySHA1bEY2X0JBRF93dU00OEd6Zjg4RtIBqgFBVV95cUxQSEl0MXFhYy1oN2E4Q0sxLW1pZXhXRWQtNGY4SF9XNHp4RWZQTlRmZVNDRm5XUjc0VmxRZ1cwbFZLQ3pLbFdCNTJodHVIQnZ2dTBoQVVfQ1JEb21QeThNQ2c1NDJoNlJiT0RPTV8wZjc3VFcxaDlfTWlKRGdTcHJqaXBCdXBJNFNaY3hmSDU2X0ZpLUF2RjhEVXNKNHhrUV9MRTRtQ2JTSzdOZw?oc=5",
+     "zaman": "2026-12-24T22:01+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+     "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+     "zaman": "2026-12-25T12:46+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+     "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+     "zaman": "2026-12-25T12:46+00:00"
     }
    ]
   },
@@ -1523,6 +1569,174 @@
      "baslik": "Sale of Meta smart glasses banned in Netherlands",
      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-25T07:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russia Reopens Crimean Bridge to Cars Under Temporary Scheme After Crippling Ukrainian Strikes",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg.com",
+    "Kyiv Post"
+   ],
+   "ilk": "2026-12-25T08:31+00:00",
+   "son": "2026-12-25T12:46+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Russia Reopens Crimea Bridge to Passenger Cars on Temporary Plan",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOalRneVhnNXZVNGpZT2FQSWdNQVI0Z09GTHlpdHpzckRpb1hfT2M0bl9PdC1jTW5fM2VIb0NZaGN5UEpYTGJwb1E0MHJOVG0tcHVPNTgwNXo4OC1nMFhXUGYzWXBPTDdoYWVIWWF0NllZYkZtSU51Qk1mdW5Hcy0zS3BTdUI3cVZDMVJJanllR0ptc2lteGlZelhrWmcxOFBobTFZX2VGV2VydUZyeHY4NVBJOUxNQQ?oc=5",
+     "zaman": "2026-12-25T08:31+00:00"
+    },
+    {
+     "kaynak": "Kyiv Post",
+     "baslik": "Russia Reopens Crimean Bridge to Cars Under Temporary Scheme After Crippling Ukrainian Strikes",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5vbWtWbmZrVDYzMlRkeEYyOE5KRGZvV1lIdEtQZm1IQzdMVEJycko3cUZFVmNaTjRPMHprUXJGQzF3UzhkY0d1bDRjaw?oc=5",
+     "zaman": "2026-12-25T12:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "The Motley Fool",
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-25T10:46+00:00",
+   "son": "2026-12-25T12:46+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUVgzTFhCVmc3dmxRVkhJT3ZmMFRRMThsRHBVTUhPT05ldlZFMjJaSm96YXM3SHlOZzk1NGdOdWZRb1dueEUtU0xiYlZmZnJ5QzJuSVpXLXh4WEdadC1qX0F2YjJVdnRqNUNZbXEwa3BhQU1KMlpoV3FEZHQtY1NGU3E3TlAxOWVQcVNXa3RjaGdpTXhQdlNyZGxYZ3NPZw?oc=5",
+     "zaman": "2026-12-25T10:46+00:00"
+    },
+    {
+     "kaynak": "The Motley Fool",
+     "baslik": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3BidW9TR3ZXNk02eEptam5hUmFsaG1MTElTeHVOQjFwRHh1cjJmelF1Y3I4RmtSV0JyeWg0anRwYnZ0Mkd4aEw0QVJmcWJWMUhjY1JPa3VkYnRlYUVRV2l5dGpJUkI5YjVvdkdDVl9Xd1ZFQkhnNVk3YzNEUk55WHpvY05NZmlxUGJGVXI3TkV3REY1WnVlYkJNZnJuM0hoektaZTJkNUdtN3VMMF9YSUtKYw?oc=5",
+     "zaman": "2026-12-25T12:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Pope Leo XIV prays for Gaza, Sudan, Ukraine in traditional Christmas blessing",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Euronews",
+    "© Alessandra Tarantino, AP"
+   ],
+   "ilk": "2026-12-25T11:31+00:00",
+   "son": "2026-12-25T12:46+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "© Alessandra Tarantino, AP",
+     "baslik": "Pope Leo prays for end to 'darkness' in Gaza, Sudan and Ukraine in 'Urbi et Orbi' blessing",
+     "link": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
+     "zaman": "2026-12-25T11:31+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Pope Leo XIV prays for Gaza, Sudan, Ukraine in traditional Christmas blessing",
+     "link": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing",
+     "zaman": "2026-12-25T12:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Finland says object it shot down was a Russian cruise missile",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg.com",
+    "Reuters"
+   ],
+   "ilk": "2026-12-25T11:46+00:00",
+   "son": "2026-12-25T12:46+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Finland Shot Down 'Likely' Russian Missile, Crimea Bridge Opens",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSkJLbTFWbzZuaGM5SlotWlJjMjNicVdudTExUk5lWjVOeGlmeTg1YllDazcyci03b0NBQUtMUUowUHZVRllzX240VVYwZERleUdRWExmV3F4TnhLTFV6RlJ6ekNLaGlMOVpNVXl1RGlqQmlfZi1zNDA0MzNlYURSdXBnMTVuNzBXU1VLX2VpNWZMeGs5dGw0czZlSFoyLWdPSXFmZm5DTXlOS2lO?oc=5",
+     "zaman": "2026-12-25T11:46+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Finland says object it shot down was a Russian cruise missile",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+     "zaman": "2026-12-25T12:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Megaspeed, linked to Nvidia in chip smuggling probe, to face criminal charges in Singapore",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CBS News",
+    "wvtm13.com"
+   ],
+   "ilk": "2026-12-25T12:00+00:00",
+   "son": "2026-12-25T12:46+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "wvtm13.com",
+     "baslik": "Former Nvidia customer Megaspeed to face criminal charges",
+     "link": "https://www.wvtm13.com/article/nvidia-chip-smuggling-case-megaspeed-singapore-charges/74793524",
+     "zaman": "2026-12-25T12:00+00:00"
+    },
+    {
+     "kaynak": "CBS News",
+     "baslik": "Megaspeed, linked to Nvidia in chip smuggling probe, to face criminal charges in Singapore",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTHlFUnkyMnl4WjYtc3dST09pMkFLS1VVbVNEcGwtRDJ4MlFyRUc4S0d2bFBKd2xGUS1lekgtTWNGczFYOHBqRUdQNEFHY3UxdUNsSzJoaEU3WmpyNE5lVVIzMG9RMGdEdS1PSGFsNmVmNjFrMlJldldFa2plLXo0enB6MEZkMEhGUFlYUFpEMUI?oc=5",
+     "zaman": "2026-12-25T12:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Türkiye Kupası'nda Fenerbahçe, Galatasaray, Beşiktaş ve Trabzonspor'un rakipleri belli oldu",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Hürriyet",
+    "NTVSpor"
+   ],
+   "ilk": "2026-12-25T12:31+00:00",
+   "son": "2026-12-25T12:46+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Hürriyet",
+     "baslik": "Canlı - Ziraat Türkiye Kupası son 16 turu kura çekimi başladı! Beşiktaş, Fenerbahçe, Galatasaray ve Trabzonspor'un rakipleri belli oluyor",
+     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNUnN4cmFqcm9hM2djV0pVZ3NnME81M2Z3Y0drN3cxZmpFYXEyRzREa3NueUFkZlF1YXBiMHJkTjB6blFSTV9xN1ppUGItbFRDNkwySFNzUDd4dXZuUEhDdzZDZjNUVi1LYzlUNy1xc3VBeEppYWZfcUlZSkpHcHZLOUw0UVVleDd5RFlaZWl0UW9yTGRfdkNtSWptTnRUaGdNdTlOU0hFTEllYlA1MWE0YVgyMzBlX1VKbWZDNXZCNFFoUzM1QWFTUGF6NUdaSHQyY3FNcmxGcGxpdmZIZ0NXNy1BTy1mMi1FanJ5YWhCMzRlejRVSExLM0FVWlFnUE0yV2NPbUVvTG5tQQ?oc=5",
+     "zaman": "2026-12-25T12:31+00:00"
+    },
+    {
+     "kaynak": "NTVSpor",
+     "baslik": "Türkiye Kupası'nda Fenerbahçe, Galatasaray, Beşiktaş ve Trabzonspor'un rakipleri belli oldu",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMWhFZ2RkU0RzRmxMMWR3bUJ6aXIzemttZURleTFqWjJHaExkVlBLVzhsN0g1Vl9SOEotalFrZ29aSXpqY1pMdkVHV0VlNFptYzk2S25kU2xrOHhKTVVTblp2YXhVaU9jU2JkdWltbklnWEFMUHhpc3RJWkNRZ3JvVTJoNmE4bXdQQUwyTnowYjVhZ3RPZWtMZDQ3THdmOVQzWndQMUVRRndWR0k4ZzgwaS1reVgzNk1iU3pZUlU1NGZ4aW1rMzFOaGo2X0rSAdIBQVVfeXFMT24tY25NRWJuUnUzX2o5UDBMZUxXZnduYlVaemJlamZ2VmptYU13QnpoMkRrZ0IwZ3hXenI5UTdxSlBTMTV4cHJjVmNYQ0U1b21MTjdYQkJHTk1HQW5mczk2ZkJCNTJMSGxvdlhmbThzMl9qYjZmM0czR1BrRmVTX3VOVlk1OFhwY2trNXJwMjdDM25iSE05Z0FESG5lMUp5X25SQVkzSUV0QmtwUU50cjVQZi1Mc3drdUh4c1psVjJQX25JQURiSENESkRya2NRX19R?oc=5",
+     "zaman": "2026-12-25T12:46+00:00"
     }
    ]
   },
@@ -2731,6 +2945,58 @@
    ]
   },
   {
+   "baslik": "Three dead, seven injured in Damascus taxi explosion",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Euronews"
+   ],
+   "ilk": "2026-12-24T20:01+00:00",
+   "son": "2026-12-25T12:46+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Three killed, several injured in Damascus taxi explosion",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+     "zaman": "2026-12-24T20:01+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Three dead, seven injured in Damascus taxi explosion",
+     "link": "https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion",
+     "zaman": "2026-12-25T12:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Pope Leo XIV marks Christmas with warning of AI, hope for peace",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "DW"
+   ],
+   "ilk": "2026-12-25T09:31+00:00",
+   "son": "2026-12-25T12:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Pope Leo XIV calls for peace around the world at Christmas mass",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
+     "zaman": "2026-12-25T09:31+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "Pope Leo XIV marks Christmas with warning of AI, hope for peace",
+     "link": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-warning-of-ai-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-25T12:30+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Diesel Prices Dip Below $5 for First Time in Months",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3821,38 +4087,185 @@
    ]
   },
   {
-   "baslik": "These stores and restaurants will be open on Christmas Day 2026",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "KING5.com",
-    "TODAY.com"
-   ],
-   "ilk": "2026-12-25T01:15+00:00",
-   "son": "2026-12-25T06:31+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "TODAY.com",
-     "baslik": "A Complete List of Stores Open on Christmas Day 2026",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95VDdpYWxXUl9LYnNkR3dlclFTak5kMWNPRnUzUmhfLVYtc2pRTlFyUmZqYlV4M21iRmdWRUV1ZmpHUTFvOVhHdG5CZWx6OVNvaW1LLW81dDB0Ym95Rl9CTlZ5R0VqeTdEUGkwMThBM0dXQmFhUjd6TDk0eEJyUQ?oc=5",
-     "zaman": "2026-12-25T01:15+00:00"
-    },
-    {
-     "kaynak": "KING5.com",
-     "baslik": "These stores and restaurants will be open on Christmas Day 2026",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZkxzS2pLRXFfbUdpdW10X2pwNk04b2Z4Wm1YUFNyYlpfZ25qQ2NQUVJoMUpKZi1SdjJCbk1NQ1E0dVVFSWx5MElQWXVpdWNWd0RkQmZlSVlVRW13ZVlQQ0hkWkc4UmlIaWg1MnZ4VWd0VWZWUmxfbW1DalQ5TU1KTFpHUDVsVVM1MkhsWmdCU3FIQVdQcllyS05RS2N2bUpqOG9ZWU1aOE5FZ0tnXzQ2bkNMVmtkanU1aVJCNmZDdGM0clkwRDFqSTB3Zw?oc=5",
-     "zaman": "2026-12-25T06:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Templeton Emerging Markets Debt ETF (TEMD.N) | Stock Price & Latest News",
+   "baslik": "Vanguard Ultra-Short Treasury ETF (VGUS.O) | Stock Price & Latest News",
    "kaynak_sayisi": 1,
    "kaynaklar": [
     "Reuters"
    ],
-   "ilk": "2026-12-25T05:46+00:00",
+   "ilk": "2026-12-25T08:31+00:00",
+   "son": "2026-12-25T12:46+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "TrueShares Structured Outcome (April) ETF (APRZ.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hU2tTaUNvazVkbkRYb2FXa2ltejJTamRvQUVBTmM4Mk1HQUZxUU9CTi1KWDJCWjFBY3FmR19QWUFrQjVpOG1fQnhxUGdKZlNvZGtwbENpa0U?oc=5",
+     "zaman": "2026-12-25T08:31+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Vanguard Consumer Staples ETF (VDC.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VZ1JMSVpKVm05Xzk4QWxpWEROUGZkbDVweTZXaVp5NmlsLXhtbGFhQ2ZWdmp0ZjJucDJNT29KUVJQUEpjUlMybU1pZkw3MXRmOHBxc0tVZw?oc=5",
+     "zaman": "2026-12-25T08:46+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Vanguard Ultra-Short Treasury ETF (VGUS.O) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5udlQ5OGg5QUlfaWtXUFctbzV2UVNNMHd5WDU4QndubUZtRF91RFdMdlBYR1d4ZVh0ZGdvMlZibWItTEFhZ2huQk9kN3BodE5HS2RBQU1TZms?oc=5",
+     "zaman": "2026-12-25T12:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "T REX 2X Long Anthropic Daily Target ETF (CLAU.N) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-25T09:45+00:00",
+   "son": "2026-12-25T12:46+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Defiance Daily Target 2X Short QBTS ETF (QBTZ.O) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Ed0dGcHF0VTRtbUhWT1RmNXdIYnhHZ2NzSDE1NjE0R3NSdmJQZEY3Q1RrYmJibXlZcHFjVlpzZjZ5MUZiVTg3YnY0OEpjTFpjY1piX3UwU2M?oc=5",
+     "zaman": "2026-12-25T09:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Leverage Shares 2X Long GLW Daily ETF (GLWG.O) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80dE1DY3otemc3alhNd3J5aGVKZmV2bm44Q284bHlTTE9YTUVfYWh0bEJjNVJLb19UckhVVGdyZU5KSk1SbjE2VExydXdhTkY2dWtHZWtNVlI?oc=5",
+     "zaman": "2026-12-25T10:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "T REX 2X Long Anthropic Daily Target ETF (CLAU.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBraml2TXNrWnpKWHdySWhWdHhqRTBEQ2NfdlZYLVVMLVN4Q0h0OFlMQ1VZMDQ0TXJ0XzNIZGxnd1pnY1hBYXNrSWQ1bWtzTlpTenppRUZHaHU?oc=5",
+     "zaman": "2026-12-25T12:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "CNBC World"
+   ],
+   "ilk": "2026-12-25T12:46+00:00",
+   "son": "2026-12-25T12:46+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC World",
+     "baslik": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
+     "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+     "zaman": "2026-12-25T12:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "CrowdStrike sees Japan as key market amid AI cyberattacks surge: CEO",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Nikkei Asia"
+   ],
+   "ilk": "2026-12-25T12:46+00:00",
+   "son": "2026-12-25T12:46+00:00",
+   "hikaye": [
+    "yz-ekonomisi",
+    "siber-saldirilar"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Nikkei Asia",
+     "baslik": "CrowdStrike sees Japan as key market amid AI cyberattacks surge: CEO",
+     "link": "https://asia.nikkei.com/editor-s-picks/interview/crowdstrike-sees-japan-as-key-market-amid-ai-cyberattacks-surge-ceo",
+     "zaman": "2026-12-25T12:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Finland Downs 'Likely' Russian Missile, Trump to Sign Chip Bill",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-25T12:46+00:00",
+   "son": "2026-12-25T12:46+00:00",
+   "hikaye": [
+    "rusya-ukrayna",
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Finland Downs 'Likely' Russian Missile, Trump to Sign Chip Bill",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbENISlJXaFBNOFBBNUVfS0Y0M1hSRjhkVVI5RzExQVVmaWdSanp4ZHlVRVRlYnZraGF2VWhEeWZnblR0ZW9oUGRXVVJPR0F3SUw4dllhTmo1NHp6Y0hOazByZzhJeGdpYklOWFdxRk1QblVYNXJ0LUg4VE45Mk9HZEZOakUxa3c0clVxQW5CYzJXQW9ja0FDV21EMnZTLUFRUFVBMm1RTjJLY0Rp?oc=5",
+     "zaman": "2026-12-25T12:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "İstanbul'da sosyal medya tuzağı: Bir şişe içkiye 90 bin lira hesap çıkardılar",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "NTV Haber"
+   ],
+   "ilk": "2026-12-25T12:46+00:00",
+   "son": "2026-12-25T12:46+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "NTV Haber",
+     "baslik": "İstanbul'da sosyal medya tuzağı: Bir şişe içkiye 90 bin lira hesap çıkardılar",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa1JJN0tObEFsaW5nYXcxUFJaMHoyV1l3akp0MmZRWmtoVktaOWpQazI3Q3hGQ2lHOUNmOHZ2b3RlQ2thMG54VjgtZExULV9vc2FDczlHUldqdlhXYzZwemlMeFlqLUk1bDA4cExqUHJZSXhQUGxvWjVBNHYtTUQ1RTVWaTYzNDYtNTJDeGtaYWRJc29TYW5IYThTR2t5dHNUWDZMVmVhdkJRdC10Nk15NlhCeFpXZndyWmZVZ3Jn?oc=5",
+     "zaman": "2026-12-25T12:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Bradley Tusk wants Jensen Huang out, and Mohamed El-Erian says the Nvidia CEO should stop talking",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-25T12:46+00:00",
+   "son": "2026-12-25T12:46+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Bradley Tusk wants Jensen Huang out, and Mohamed El-Erian says the Nvidia CEO should stop talking",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQN1B2LWRMWUVab3piMEY2Q0Fwd3lsZFJTOEZVbXpaTHF2R2htX1FwdHBmcWxkUDNPUmNpUWtNQlAxMFJrMmQyNllDdTgyZ09yOUlyQVV5OXdTb2x6MHFYZzRPM1pjbmtNVlNTMmpFTExCS3QzcHJLYlZ2VWpuUzkzSC1MUmItS0NzeW1Ed3RkeTNBRnVUUTF2RXdaWTdkSU1SRWxsMGtqM2pEOGJhVzZsbDBnalVpQ1BOZ3BiVjN3T29HSHowd2l0c1diZHZLLTdtWXpia3lkYzZDUkh1S2xSNG01U2NOMi1hR3dRZWdESHNfZw?oc=5",
+     "zaman": "2026-12-25T12:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Emerging Markets AI Mag 3 ETF (EMAG.OQ) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-24T19:31+00:00",
    "son": "2026-12-25T12:31+00:00",
    "hikaye": [
     "yz-ekonomisi"
@@ -3861,26 +4274,26 @@
    "linkler": [
     {
      "kaynak": "Reuters",
+     "baslik": "William Blair Emerging Markets Equity ETF (WBEM.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KZkRaanhramtMamxGb1BRWmpXTEI4M0Z5QkstMnhWczMwMnN5RGwtXzZLY3VRWmZTRVpXZDZLWXlKVl9PdzdPTWZ2cnVsRjFmcmVDY0puVk96RXc3bzNqVU5YUQ?oc=5",
+     "zaman": "2026-12-24T19:31+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "PeakShares RMR Prime Equity ETF (PRMR.O) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EOTd6R0NhSUhITXJDd1J2MEhybkxncUZPXzR5Q2Frb3FkczdnMlktSkNWdXQtcGFuRWx1TGk4empDQjBlS2VzRFd5OTV6U1U4VldNVWZUd0o?oc=5",
+     "zaman": "2026-12-24T19:31+00:00"
+    },
+    {
+     "kaynak": "Reuters",
      "baslik": "Strive Emerging Markets Ex-China ETF (STXE.N) | Stock Price & Latest News",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IM2lBdDRlS1RhVXdJQU1GN2NsSzBfVm9tbEJON2VSUzhCbUR0R0tvZnJ3Y3BHQ3JGUV9DWHYwTUdMVlJ3a0VwbDBmWXQtMnR3N01VNDBmTXQ?oc=5",
      "zaman": "2026-12-25T05:46+00:00"
     },
     {
      "kaynak": "Reuters",
-     "baslik": "State Street SPDR S&P Emerging Mkts ex-China ETF (XCNY.O) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wUE9JbGtmR196aE5fN0ZObHF6NTBTUVNKa1pNdnc0NWRTQjZqbFZOZVZVaXBQNklSZkJKUWo5WHVIdVBJZGgteTRpSDNqbVctUk5UMW43T28?oc=5",
-     "zaman": "2026-12-25T05:46+00:00"
-    },
-    {
-     "kaynak": "Reuters",
      "baslik": "Emerging Markets AI Mag 3 ETF (EMAG.OQ) | Stock Price & Latest News",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqeWFMM3BPQWpkVG0yN042VWxPZnJCODRzLXJHZXp0Ykw4ci1oWTF6Zkt4MGpzV1Iwam5yYjE2UDJHeWtiUlp5RG9WY3RfWEpNRXlBY1dqQ3VDZw?oc=5",
-     "zaman": "2026-12-25T12:31+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Templeton Emerging Markets Debt ETF (TEMD.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4V0FNWUdJNjVoWGNDenlmV3dUMDZLQ1pNak5sX0VTSUhfelRkSEdtSWp3eEJXbktXSUVCYURSWkxlSUxjQUhuNHk3ZE1salVfRnhBOVF2bmc?oc=5",
      "zaman": "2026-12-25T12:31+00:00"
     }
    ]
@@ -4028,27 +4441,6 @@
      "kaynak": "Reuters",
      "baslik": "South African sprinter Munyai dies aged 28",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbVkxUXhQZl9xSlFhRHRuZk14TVo4MHRhTTdKVktENGxHOHpWV3BzTWVUa2RYdm1JSU1laUoyZ2JzOXA5d1l3Y0ZrRUxpbGduZ0ZUUFBwdFA3OC1xRzA5VThLaG1rZ3h6cG1ic2YxbHZDMHhrUnhHcldST1hvWE15bVJxQi1hQkJkMENWZ0l3?oc=5",
-     "zaman": "2026-12-25T12:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Canlı - Ziraat Türkiye Kupası son 16 turu kura çekimi başladı! Beşiktaş, Fenerbahçe, Galatasaray ve Trabzonspor'un rakipleri belli oluyor",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Hürriyet"
-   ],
-   "ilk": "2026-12-25T12:31+00:00",
-   "son": "2026-12-25T12:31+00:00",
-   "hikaye": [
-    "turkiye-ekonomi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Hürriyet",
-     "baslik": "Canlı - Ziraat Türkiye Kupası son 16 turu kura çekimi başladı! Beşiktaş, Fenerbahçe, Galatasaray ve Trabzonspor'un rakipleri belli oluyor",
-     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNUnN4cmFqcm9hM2djV0pVZ3NnME81M2Z3Y0drN3cxZmpFYXEyRzREa3NueUFkZlF1YXBiMHJkTjB6blFSTV9xN1ppUGItbFRDNkwySFNzUDd4dXZuUEhDdzZDZjNUVi1LYzlUNy1xc3VBeEppYWZfcUlZSkpHcHZLOUw0UVVleDd5RFlaZWl0UW9yTGRfdkNtSWptTnRUaGdNdTlOU0hFTEllYlA1MWE0YVgyMzBlX1VKbWZDNXZCNFFoUzM1QWFTUGF6NUdaSHQyY3FNcmxGcGxpdmZIZ0NXNy1BTy1mMi1FanJ5YWhCMzRlejRVSExLM0FVWlFnUE0yV2NPbUVvTG5tQQ?oc=5",
      "zaman": "2026-12-25T12:31+00:00"
     }
    ]
@@ -4724,27 +5116,6 @@
    ]
   },
   {
-   "baslik": "Former Nvidia customer Megaspeed to face criminal charges",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "wvtm13.com"
-   ],
-   "ilk": "2026-12-25T12:00+00:00",
-   "son": "2026-12-25T12:00+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "wvtm13.com",
-     "baslik": "Former Nvidia customer Megaspeed to face criminal charges",
-     "link": "https://www.wvtm13.com/article/nvidia-chip-smuggling-case-megaspeed-singapore-charges/74793524",
-     "zaman": "2026-12-25T12:00+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Russian missile is caught on camera just before killing civilians as Xmas ceasefire is called",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -4892,27 +5263,6 @@
    ]
   },
   {
-   "baslik": "Finland Shot Down 'Likely' Russian Missile, Crimea Bridge Opens",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-25T11:46+00:00",
-   "son": "2026-12-25T11:46+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Finland Shot Down 'Likely' Russian Missile, Crimea Bridge Opens",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSkJLbTFWbzZuaGM5SlotWlJjMjNicVdudTExUk5lWjVOeGlmeTg1YllDazcyci03b0NBQUtMUUowUHZVRllzX240VVYwZERleUdRWExmV3F4TnhLTFV6RlJ6ekNLaGlMOVpNVXl1RGlqQmlfZi1zNDA0MzNlYURSdXBnMTVuNzBXU1VLX2VpNWZMeGs5dGw0czZlSFoyLWdPSXFmZm5DTXlOS2lO?oc=5",
-     "zaman": "2026-12-25T11:46+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Reuters: S-400’ler Endonezya yolcusu",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -5003,27 +5353,6 @@
    ]
   },
   {
-   "baslik": "Pope Leo prays for end to 'darkness' in Gaza, Sudan and Ukraine in 'Urbi et Orbi' blessing",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "© Alessandra Tarantino, AP"
-   ],
-   "ilk": "2026-12-25T11:31+00:00",
-   "son": "2026-12-25T11:31+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "© Alessandra Tarantino, AP",
-     "baslik": "Pope Leo prays for end to 'darkness' in Gaza, Sudan and Ukraine in 'Urbi et Orbi' blessing",
-     "link": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
-     "zaman": "2026-12-25T11:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Trump says 'no immediate plan' for new military action against Iran",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -5092,7 +5421,7 @@
    "kaynaklar": [
     "Reuters"
    ],
-   "ilk": "2026-12-25T08:40+00:00",
+   "ilk": "2026-12-25T10:15+00:00",
    "son": "2026-12-25T11:15+00:00",
    "hikaye": [
     "yz-ekonomisi"
@@ -5101,9 +5430,9 @@
    "linkler": [
     {
      "kaynak": "Reuters",
-     "baslik": "NYLIM MacKay Muni Allocation ETF (MMMA.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oekw4c3djMjhZaURxajFwSzIyQl9NcllaNGNtOGVrNWFnQ09RSmNTRUs0ZDdUaExMVUhVaTdPOTBLVkk2TTlkOUJEd0hwTzVXUHNJZXVPMGg?oc=5",
-     "zaman": "2026-12-25T08:40+00:00"
+     "baslik": "ALPS CoreCommodity Natural Resources ETF (CCNR.O) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSeGlHU0Y0czMxUXo4aE9PdngwWk5uY21BVnVoZDZEQXBjVE56WmxfUGVXdXFVUTBTWUd2bFpycmU0cHFWeVNYcE9NcGdIcFgtel9yVWtaOU8?oc=5",
+     "zaman": "2026-12-25T10:15+00:00"
     },
     {
      "kaynak": "Reuters",
@@ -5342,263 +5671,6 @@
      "baslik": "Georgia's surrogacy industry is booming, but at what cost?",
      "link": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-all-1573-rdf",
      "zaman": "2026-12-25T10:51+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Türkiye’s role in European automotive supply chain must be preserved: Industry executive",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-25T10:46+00:00",
-   "son": "2026-12-25T10:46+00:00",
-   "hikaye": [
-    "turkiye-ekonomi",
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Türkiye’s role in European automotive supply chain must be preserved: Industry executive",
-     "link": "https://www.aa.com.tr/en/economy/turkiye-s-role-in-european-automotive-supply-chain-must-be-preserved-industry-executive/4170886",
-     "zaman": "2026-12-25T10:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Years after escaping, defectors pursue careers they’d never heard of in North Korea",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "AP News"
-   ],
-   "ilk": "2026-12-25T10:46+00:00",
-   "son": "2026-12-25T10:46+00:00",
-   "hikaye": [
-    "kore-yarimadasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Years after escaping, defectors pursue careers they’d never heard of in North Korea",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORGQxOVIweXM1STVTVTBXbGFrUGppZmQyQUNBdmFKN0dHNHltMDE1VTJRNEZ2UnI1bDUtNUE4Y2tCOTFJcHNTSzZfRW04aW1ZRV83dUc4MkY5cEQ3ZTc1QlhIWHRhN0hwaFgxbUd0R1BQMnpybTZEcGZURHZZRjRrZ0syNlBVclhoMElTM1g0T2x3TGR4RmpETjE0TjZ5bzNHSkFQa3hXRDNISG12NTY4QTRHMmllYldkaGdXeXhWSUk0RVZseTU0bWtIWllHeTl1NUNCMDdn?oc=5",
-     "zaman": "2026-12-25T10:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Pope Leo XIV highlights challenges of AI in Christmas appeal for human dignity",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "AP News"
-   ],
-   "ilk": "2026-12-25T10:46+00:00",
-   "son": "2026-12-25T10:46+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Pope Leo XIV highlights challenges of AI in Christmas appeal for human dignity",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdk5VX2hHM2l0dGU0Qmk0RVdvZ29IczFlVUJUNTFuajJzdzdZOXNBak1uemJ2MDB3bzVvX0xtN0p0SU9peDV6UUV6dDNaQkxtTzE1akZwdW1UR253N3dFOWVJc2NzanVvU0ZCc2gtSks2b2tBZ2FOdVRwOFVmUktidFNzZ01uck5Wd0NjWExCLXRsMWc?oc=5",
-     "zaman": "2026-12-25T10:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Watch Shake Shack Founder Danny Meyer: How Beef Is Sourced Around the World",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-25T10:46+00:00",
-   "son": "2026-12-25T10:46+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Danny Meyer on How Shake Shack Saved Eleven Madison Park",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYVpObGphUEtlU1l3YjNDbUhUTC05Vm5pZXMxQ2ZYbUZKZXJOODNRVmhHUEJma1RNc0Y5XzgtRTQ3WFk4ejItZFFRaDZBQU9XZ0J1ZUV4ZVJ2UlRXNnkyQld5WmVVU2tCR3VRZUZnNjNON2JtTzIwNThvXzFObWZ6S3c1V0FWdXJ4THFURTRYcElmVkU1NTNIWXg0NWttMTN3TmZBS0I2bHg?oc=5",
-     "zaman": "2026-12-25T10:46+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Shake Shack Founder Danny Meyer: How Beef Is Sourced Around the World",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWF9iWERxeTFia0pYQVdCRkdyTHozZUFLRzl0ZV9lcU12SktYcldTd1VIeEtyRXRuT0d4bC1VYkFhcTNxM2N1bzhieTZsSGtKZFhORzIyN0pHZDVmOU5ZWjVlRUlpYmFtVXQtOGNXTS1BWmtDV0JYTXhic0pVS21VNDlPUEZKZEVWSTVvR3Z6T0dOQm15a3NGTFhoRGdrSXpQU0dQLUFIWGROdEpxcFllVDZtUzR6cmg1?oc=5",
-     "zaman": "2026-12-25T10:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Iran’s strategy for a wider war and building economic resilience",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Al Jazeera"
-   ],
-   "ilk": "2026-12-25T10:46+00:00",
-   "son": "2026-12-25T10:46+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Iran’s strategy for a wider war and building economic resilience",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZmxJQS1maHlUYTRJcGxoaGhQN0tjM0NibGp3cGRCeHVTRXZUaG5CRUU2MUp3YTAyQzRjbmtSNy1meWNZRUstdkZCejFwTHNzeDBCZ2FmTVc4SkVyQ1pDTFlfdy11RHZYYWhqbjREOEZ5bThLQ0VWdVE2QUhzeUhXLVBmQ2lVUEdnUUdLVFRmQkJIbzU1OWFEN1pyNXZrYmM0NVBNTGgza1VRcE9vN3fSAbMBQVVfeXFMTm0ydmp0Y0x6LXluV0xkdFZJNjczMnlwSUNiOWt4a2JfRnU4c1hPSy1IUHZFV0ZuWWJac0pjclBDRkdCenBaTWdPSlpjOHRyZTA0R2lya1JVUkJ3WUZzSTBTbkNEZTg4MmdZTGhrUlByc0lEZVFfYjQ0dnFGanpZRUllYS12d2ZKTkRHeUdMVDZ0Z0Z4UEVyMzBuTm5lcEdsaVBSMlU0WWhjWVZtN3c0LXFUdVk?oc=5",
-     "zaman": "2026-12-25T10:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Yahoo Finance"
-   ],
-   "ilk": "2026-12-25T10:46+00:00",
-   "son": "2026-12-25T10:46+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUVgzTFhCVmc3dmxRVkhJT3ZmMFRRMThsRHBVTUhPT05ldlZFMjJaSm96YXM3SHlOZzk1NGdOdWZRb1dueEUtU0xiYlZmZnJ5QzJuSVpXLXh4WEdadC1qX0F2YjJVdnRqNUNZbXEwa3BhQU1KMlpoV3FEZHQtY1NGU3E3TlAxOWVQcVNXa3RjaGdpTXhQdlNyZGxYZ3NPZw?oc=5",
-     "zaman": "2026-12-25T10:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "2 killed in gold mine collapse in Russia’s Chelyabinsk region: Report",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-25T10:31+00:00",
-   "son": "2026-12-25T10:31+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "2 killed in gold mine collapse in Russia’s Chelyabinsk region: Report",
-     "link": "https://www.aa.com.tr/en/eurasia/2-killed-in-gold-mine-collapse-in-russia-s-chelyabinsk-region-report/4170873",
-     "zaman": "2026-12-25T10:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "SpaceX’s Moat Is “100x the Nvidia Moat,” per Sequoia’s Shaun Maguire. Yet SpaceX Reportedly Is Nvidia’s Biggest Buyer",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Yahoo Finance"
-   ],
-   "ilk": "2026-12-25T10:31+00:00",
-   "son": "2026-12-25T10:31+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "SpaceX’s Moat Is “100x the Nvidia Moat,” per Sequoia’s Shaun Maguire. Yet SpaceX Reportedly Is Nvidia’s Biggest Buyer",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQzFUaDFyVXpYdElYZ0J1anlkYTQwOUhaQ0FyYTd2VDZTVDFiMGs2QlF3SEVQSm14YXRDRDZ6MWRIVFFPeXdFTk9XbWtMS1dZUjBqZVVxbzQyRzdnSlI5cm9YaVhJVzhDOGNlTkxsVkdRY2Y4X01pSG5ab19LSFpkZjhNR3FBT2tOa25XRElIWmtMTXFEd1otZw?oc=5",
-     "zaman": "2026-12-25T10:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Leverage Shares 2X Long GLW Daily ETF (GLWG.O) | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-25T06:46+00:00",
-   "son": "2026-12-25T10:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Leverage Shares 2X Long NET Daily ETF (NETG.OQ) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TQTlnaTdyQVFUSVUtc3hKVnoxbmY3LVhHaFVXVmZrbVM4QjJDaVRzYVpudEJ2VGZtdTVaeUh3c1ZHUkJLNTBBSjBSNDNKbEtmZ2k1NGVjcHY0QQ?oc=5",
-     "zaman": "2026-12-25T06:46+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "T-Rex 2X Long DJT Daily Target ETF (DJTU.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEXzBrdlZ3dHNvRk9Nb3NfTlBFTlNkQW5VNnhJbDRicE5KdXo2ellua0lyZ3A5dmk3UTl6WFY1NzYtaXR2eWhrTHVuMk1JNlcwdTljMFczX2s?oc=5",
-     "zaman": "2026-12-25T06:46+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Leverage Shares 2X Long Anthropic Daily ETF (ANUU.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wQVVDX2U3c2pydS1SOVk4SnRmRmN1c2xGUWlKN0hUZG1XNWJIMjVjTDBJcUctdFpGMVJvdlAtSDlGMW54NmdOLXlIYmpMYmxOdXlTNEZQTVBLMUw2ZnFSc2NyMEVqa0d5N3laWg?oc=5",
-     "zaman": "2026-12-25T08:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Leverage Shares 2X Long GLW Daily ETF (GLWG.O) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80dE1DY3otemc3alhNd3J5aGVKZmV2bm44Q284bHlTTE9YTUVfYWh0bEJjNVJLb19UckhVVGdyZU5KSk1SbjE2VExydXdhTkY2dWtHZWtNVlI?oc=5",
-     "zaman": "2026-12-25T10:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "What If AI Cyberattacks Leave You Cashless and Stranded Abroad?",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-25T10:15+00:00",
-   "son": "2026-12-25T10:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi",
-    "siber-saldirilar"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "What If AI Cyberattacks Leave You Cashless and Stranded Abroad?",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU2RMS3BoTmJRRlFGRWROR1FLQmdNSmlZOV81VFlZbXBfdFVXUVFKZ0dOc2c3T0Jyczk4NzRPQ3lYYkx4dTd5ZnZWemVyZWdpb2tDQlJHamtuUkhNNHpUa0lLb0hRMFFzYXRUbVhBSVlKY0FkUVpQZFlkenlRaXRUdWp2VmlELTc2NlZESmhBUXltVXpiVzFJQjJoTQ?oc=5",
-     "zaman": "2026-12-25T10:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "The Global Oil Shock That Wasn’t",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-25T10:15+00:00",
-   "son": "2026-12-25T10:15+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "The Global Oil Shock That Wasn’t",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd21zMHZ6V1YyeUZHMjFPU1o2RTdkZ0FZd2I3LUU0ajRpdWR2SmdjR3l5X3VIYkJ0d3Y4cGdKMzRTWk9rajdsM0kzMWJVejZZNU5EOEV5Y2NfVHZ5LWk4VHlDTm9hYlNzcW5MdVhCUlI4cFQ4eGFYbTlMUThjSDJuOTd2NmhJWGhYVGZN?oc=5",
-     "zaman": "2026-12-25T10:15+00:00"
     }
    ]
   }
