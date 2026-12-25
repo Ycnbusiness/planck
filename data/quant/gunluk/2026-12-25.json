@@ -1,0 +1,170 @@
+{
+ "tarih": "2026-12-25",
+ "referans_seans": "24.12.2026 BIST kapanışı (BloombergHT otomatik özet, 18:30 TSİ). 25.12 ABD piyasaları kapalı.",
+ "fiyatlar": {
+  "usdtry_tcmb": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "TCMB today.xml okunamadı (fetch izni alınamadı); gösterge kur kaydedilmedi"
+  },
+  "usdtry_piyasa": {
+   "deger": 51.6277,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-24-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798757",
+   "saat": "24.12.2026 18:29:26 TSİ",
+   "not": "tablo alış 51,6257 / satış 51,6297; serbest piyasa, TCMB değil"
+  },
+  "eurtry_piyasa": {
+   "deger": 55.2544,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-24-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798757",
+   "saat": "24.12.2026 18:29:06 TSİ",
+   "not": "tablo alış 55,2480 / satış 55,2607 orta; gövde metni 55,33 diyor, tablo esas alındı"
+  },
+  "bist100_kapanis": {
+   "deger": 11094.44,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-24-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798757",
+   "saat": "24.12.2026 ~18:30 TSİ",
+   "not": "+%1,32; gün aralığı 11.014,41–11.141,61"
+  },
+  "gram_altin_tl": {
+   "deger": 6053.46,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-24-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798757",
+   "saat": "24.12.2026 ~18:30 TSİ",
+   "not": "Kapalı Çarşı, +%1,01"
+  },
+  "ons_altin_usd": {
+   "deger": 3643.05,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-24-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798757",
+   "saat": "24.12.2026 18:29 TSİ",
+   "not": "tablo alış 3.642,72 / satış 3.643,38; +%0,49"
+  },
+  "brent_usd": {
+   "deger": 90.09,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-24-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798757",
+   "saat": "24.12.2026 18:30 TSİ",
+   "not": "yalnız gövde metni"
+  },
+  "bitcoin_usd": {
+   "deger": 49387,
+   "kaynak": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-24-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798757",
+   "saat": "24.12.2026 18:30 TSİ",
+   "not": "yalnız gövde metni; 22.12'de 45.339 idi (%+8,9 iki günde, tek kaynak, doğrulanmadı)"
+  },
+  "abd_2y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "ABD Hazine sayfası okunamadı (izin), haber aramaları 24.12 değeri vermedi"
+  },
+  "abd_10y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "ABD Hazine sayfası okunamadı (izin), haber aramaları 24.12 değeri vermedi"
+  },
+  "tr_2y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "TR gösterge tahvil getirisi için 24.12 kaynaklı değer bulunamadı"
+  },
+  "tr_10y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "TR gösterge tahvil getirisi için 24.12 kaynaklı değer bulunamadı"
+  }
+ },
+ "piyasa_fiyatlamasi": {
+  "fed_ocak_2027_cme": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "CME FedWatch sayfası okunamadı (PROVENANCE_REQUIRED)"
+  },
+  "fed_mart_2027_cme": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "CME FedWatch sayfası okunamadı"
+  },
+  "fed_ocak_2027_kalshi": {
+   "deger": {
+    "artirim_25bp": 57,
+    "sabit": 40,
+    "fazla": 3
+   },
+   "kaynak": "https://kalshi.com/markets/kxfeddecision/x/kxfeddecision-27jan",
+   "saat": "kopya 06.12.2026 08:00 UTC",
+   "bayat": true,
+   "neden": "19 günlük kopya, 9 Aralık artırımından önce; motor girdisi olarak KULLANILMADI"
+  },
+  "fed_mart_2027_kalshi": {
+   "deger": {
+    "artirim_25bp": 58,
+    "sabit": 38,
+    "indirim_25bp": 6
+   },
+   "kaynak": "https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-27mar",
+   "saat": "kopya 15.12.2026 10:49 UTC",
+   "bayat": true,
+   "neden": "10 günlük kopya; motor girdisi olarak KULLANILMADI"
+  },
+  "tcmb_sonraki_ppk": {
+   "tarih": "2027-01-21 14:00",
+   "kaynak": "https://www.endeks24.com/veri-gunu/2027-01-21-ppk",
+   "beklenti": null,
+   "neden": "yeni anket/swap beklentisi bulunamadı; son kaynaklı: BloombergHT anketi 10.12 (ilk indirim 15 kurum Mart, 1 kurum Şubat 2027), 23.12 dosyasında kayıtlı"
+  },
+  "polymarket_kalshi_fed_resesyon_brent": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "güncel olasılık sayfası okunamadı; kaydedilmedi"
+  }
+ },
+ "oynaklik": {
+  "gerceklesen_30g_usdtry": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "30 günlük günlük kapanış serisi toplanmadı; depodaki günlük dosyalarda eksik değerler var, hesap yapılmadı"
+  },
+  "ima_edilen_altin": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "GVZ güncel değeri bulunamadı"
+  },
+  "ima_edilen_brent": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "OVX güncel değeri bulunamadı"
+  },
+  "ima_edilen_bist": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "VBTS/opsiyon verisi bulunamadı"
+  }
+ },
+ "takvim_7_gun": {
+  "kayitli": [
+   {
+    "tarih": "2027-01-21",
+    "olay": "TCMB PPK, 14:00",
+    "kaynak": "https://www.endeks24.com/veri-gunu/2027-01-21-ppk",
+    "not": "sayfa tarihsiz; 7 gün dışında"
+   },
+   {
+    "tarih": "2027-01-27",
+    "olay": "Fed FOMC, 1:00 pm EST",
+    "kaynak": "https://kalshi.com/markets/kxfeddecision/x/kxfeddecision-27jan",
+    "not": "7 gün dışında"
+   }
+  ],
+  "neden": "25.12–01.01 arası TÜFE, PPK, FOMC, ABD TÜFE/istihdam, OPEC+ için kaynaklı tarih bulunamadı; 25.12 ABD tatil"
+ },
+ "uyari": "24.12 değerleri tek kaynaktan (BloombergHT otomatik haber, 15 dk gecikme uyarılı); ikinci kaynakla doğrulanmadı."
+}

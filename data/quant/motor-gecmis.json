@@ -1426,5 +1426,47 @@
   "motor": null,
   "kaynak_turu": null,
   "not": "hesaplanmadı: güncel (22-23.12) kaynaklı girdi yok; Fed için ikinci el %83,8 (21.12) kayıtlı ama motor girdisi olarak kullanılmadı"
+ },
+ {
+  "tarih": "2026-12-25",
+  "soru": "q-usdtry-60",
+  "motor": 73,
+  "kaynak_turu": "resmi-tahmin",
+  "not": "S=51.6277, K=60, anket 12 ay=61.89 (μ=0.181), σ=%10 | spot 24.12 BloombergHT; μ: TCMB anketi 61,89 (Aralık); σ=%10 varsayım (oynaklık verisi toplanamadı)"
+ },
+ {
+  "tarih": "2026-12-25",
+  "soru": "q-brent-110",
+  "motor": 53,
+  "kaynak_turu": "oynaklik",
+  "not": "S=90.09, K=110, σ=OVX %45.5, μ=0.00, T=0,5 | spot 24.12 BloombergHT; OVX %45,5 7 Aralık değeri (bayat, güncellenemedi)"
+ },
+ {
+  "tarih": "2026-12-25",
+  "soru": "q-altin-4500",
+  "motor": 54,
+  "kaynak_turu": "oynaklik",
+  "not": "S=3643.05, K=4500, σ=GVZ %34.7, μ=0, T=1 | spot 24.12 BloombergHT; GVZ %34,7 7 Aralık değeri (bayat, güncellenemedi)"
+ },
+ {
+  "tarih": "2026-12-25",
+  "soru": "q-tr-tufe-30",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: güncel kaynaklı girdi yok (TÜFE beklentisi / ABD getiri-işsizlik / Nasdaq-VIX toplanamadı)"
+ },
+ {
+  "tarih": "2026-12-25",
+  "soru": "q-abd-resesyon",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: güncel kaynaklı girdi yok (TÜFE beklentisi / ABD getiri-işsizlik / Nasdaq-VIX toplanamadı)"
+ },
+ {
+  "tarih": "2026-12-25",
+  "soru": "q-nasdaq-25",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: güncel kaynaklı girdi yok (TÜFE beklentisi / ABD getiri-işsizlik / Nasdaq-VIX toplanamadı)"
  }
 ]
