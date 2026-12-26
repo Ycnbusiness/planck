@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-26T11:46+00:00",
+ "guncelleme": "2026-12-26T12:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2146,
+ "kume_sayisi": 2141,
  "hatali_akislar": {
+  "Middle East Eye": "HTTP Error 429: Too Many Requests",
   "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
-  "Google News Business": "HTTP Error 429: Too Many Requests",
-  "GDELT": "HTTP Error 429: Too Many Requests"
+  "Google News TR": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 189,
+ "iki_kaynakli": 192,
  "kumeler": [
   {
    "baslik": "Donald Trump discusses Home Alone 2 and Iran in chats with children and military",
@@ -412,6 +412,72 @@
    ]
   },
   {
+   "baslik": "Ebola death toll surpasses 7,000 in DR Congo",
+   "kaynak_sayisi": 6,
+   "kaynaklar": [
+    "AP News",
+    "Al Jazeera",
+    "DW",
+    "Reuters",
+    "The Times of Israel",
+    "© Sebastien Kitsa Musayi, AP"
+   ],
+   "ilk": "2026-12-26T09:01+00:00",
+   "son": "2026-12-26T12:01+00:00",
+   "hikaye": [],
+   "puan": 13,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Congo Ebola death toll surpasses 7,000, government data shows",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5",
+     "zaman": "2026-12-26T09:01+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Death toll in Congo’s Ebola outbreak surpasses 7,000 people",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN29wWm4wN3dkb0pIb3EzdzRXNHlJX2NvVEdKOTV2QkRGRFRUbTVacGlTNXVWUS05bmZZQ2MxYTU3ajhFemRQN2RvOVB5eDgwdjRoVEs3WlFJdkM4YS16dUp0dGU4X0hjbGlJSURRaXJZZk5vREYxQ0dSbzdlbXBiTVUyV1pXZ2M?oc=5",
+     "zaman": "2026-12-26T10:01+00:00"
+    },
+    {
+     "kaynak": "© Sebastien Kitsa Musayi, AP",
+     "baslik": "Ebola death toll tops 7,000 in record outbreak, government data shows",
+     "link": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
+     "zaman": "2026-12-26T10:16+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Congo says Ebola outbreak death toll tops 7,000",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5",
+     "zaman": "2026-12-26T10:31+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "Congo: Ebola outbreak death toll tops 7,000",
+     "link": "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-26T10:48+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "DR Congo: Ebola outbreak death toll tops 7,000",
+     "link": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-26T10:48+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Death toll from Ebola outbreak in Democratic Republic of Congo tops 7,000, government data shows",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPazZKdlFUQXZQRHJzU3RXQXloZEJibFg5Y3hLOWMtcXN4ZEZzVVNHQkNSUE1JM3R0Tko0bzBQSTF4VmZZcmJRXzFQVm45N0R6cEEzQkxBWGFSWjdCXzY4VWxsd1RDaUNjTmZOVVRyLUpZT0JqVjNTM2xvdTlQNmU3SFUxVG5uSFRUakV5RG1ScGpzU1JfVmZya19iVk9vcmRJbmNqd3Rkb08waXFrckVROFFQeFhoZ052QUFSZkh6UDJOVFp6Z3Y2Q0pPVmZ3Y0ZCdDdGQlpwSQ?oc=5",
+     "zaman": "2026-12-26T11:46+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Ebola death toll surpasses 7,000 in DR Congo",
+     "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+     "zaman": "2026-12-26T12:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Boko Haram attack kills dozens of Chadian soldiers",
    "kaynak_sayisi": 6,
    "kaynaklar": [
@@ -684,59 +750,6 @@
      "baslik": "US Debt Secretary : Iran Abbas Pazouki mocks Bessent over oil reserves , questions American  superpower  status",
      "link": "http://www.japanherald.com/news/279524327/us-debt-secretary-iran-abbas-pazouki-mocks-bessent-over-oil-reserves-questions-american-superpower-status",
      "zaman": "2026-12-25T12:00+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Death toll from Ebola outbreak in Democratic Republic of Congo tops 7,000, government data shows",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "AP News",
-    "DW",
-    "Reuters",
-    "The Times of Israel",
-    "© Sebastien Kitsa Musayi, AP"
-   ],
-   "ilk": "2026-12-26T09:01+00:00",
-   "son": "2026-12-26T11:46+00:00",
-   "hikaye": [],
-   "puan": 11,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Congo Ebola death toll surpasses 7,000, government data shows",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5",
-     "zaman": "2026-12-26T09:01+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Death toll in Congo’s Ebola outbreak surpasses 7,000 people",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN29wWm4wN3dkb0pIb3EzdzRXNHlJX2NvVEdKOTV2QkRGRFRUbTVacGlTNXVWUS05bmZZQ2MxYTU3ajhFemRQN2RvOVB5eDgwdjRoVEs3WlFJdkM4YS16dUp0dGU4X0hjbGlJSURRaXJZZk5vREYxQ0dSbzdlbXBiTVUyV1pXZ2M?oc=5",
-     "zaman": "2026-12-26T10:01+00:00"
-    },
-    {
-     "kaynak": "© Sebastien Kitsa Musayi, AP",
-     "baslik": "Ebola death toll tops 7,000 in record outbreak, government data shows",
-     "link": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
-     "zaman": "2026-12-26T10:16+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Congo says Ebola outbreak death toll tops 7,000",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5",
-     "zaman": "2026-12-26T10:31+00:00"
-    },
-    {
-     "kaynak": "DW",
-     "baslik": "Congo: Ebola outbreak death toll tops 7,000",
-     "link": "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-26T10:48+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Death toll from Ebola outbreak in Democratic Republic of Congo tops 7,000, government data shows",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPazZKdlFUQXZQRHJzU3RXQXloZEJibFg5Y3hLOWMtcXN4ZEZzVVNHQkNSUE1JM3R0Tko0bzBQSTF4VmZZcmJRXzFQVm45N0R6cEEzQkxBWGFSWjdCXzY4VWxsd1RDaUNjTmZOVVRyLUpZT0JqVjNTM2xvdTlQNmU3SFUxVG5uSFRUakV5RG1ScGpzU1JfVmZya19iVk9vcmRJbmNqd3Rkb08waXFrckVROFFQeFhoZ052QUFSZkh6UDJOVFp6Z3Y2Q0pPVmZ3Y0ZCdDdGQlpwSQ?oc=5",
-     "zaman": "2026-12-26T11:46+00:00"
     }
    ]
   },
@@ -2171,6 +2184,74 @@
      "baslik": "Landslides kill at least 17 people in northern Ecuador",
      "link": "https://www.aa.com.tr/en/americas/landslides-kill-at-least-17-people-in-northern-ecuador/4171481",
      "zaman": "2026-12-26T06:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Saudi-led coalition intercepts Houthi cruise missile targeting Riyadh region",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-25T08:01+00:00",
+   "son": "2026-12-26T12:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Saudi-led coalition intercepts Houthi missile as Iran-backed group claims attacks",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdk5raUNJblZRZFp4ZnhhcjBKdG9ESEJaV3RYYUFlMnUwVWlmRzNVdGNWNVBQZ2hsRDhIUXlPTGZUV2p0WF9iNE5TV0szYUJRRk9zY2xqLXk1NTRQVG9sVGlPWXhkNTBnM3dpZHJoYlRFU2xvRWZ5aEpUQlZJNzhVbndtV3JsY1BrTGw5cWJMa09qTi1BSldyN0VLYnFFZ0xoeWlsdXQwaDRGM3c0eGxXV0ln0gG3AUFVX3lxTE5jcUpBU1R3eUloZHdTbWNhdjRieFpWM0tvbVdfaVI4T1oxNGlCU3hvREpkOVRzT0x5UGNkenJxazIteUdDMnFac1lMQzBhazVLZTJRUTVrUVk3YWZFX0U4YTRaeUh6RTQ4OTU2N2lPY2dpVGIwMzBuVmxDcWZaZ09JMHRPZUJQVlpnRWlybXVaa3dFZUUzMENJU0tsOFhqYmdCNE1wbDRDQUdMeUV0WnM4UXlxbU1tMA?oc=5",
+     "zaman": "2026-12-25T08:01+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Saudi-led coalition intercepts Houthi cruise missile targeting Riyadh region",
+     "link": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-cruise-missile-targeting-riyadh-region/4171736",
+     "zaman": "2026-12-26T12:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Reuters"
+   ],
+   "ilk": "2026-12-26T07:01+00:00",
+   "son": "2026-12-26T12:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Russia, Ukraine report renewed strikes following end of Christmas ceasefire",
+     "link": "https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-report-renewed-strikes-following-end-of-christmas-ceasefire/4171494",
+     "zaman": "2026-12-26T07:01+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "1 killed in Kyiv as Russia, Ukraine report renewed strikes after Christmas ceasefire",
+     "link": "https://www.aa.com.tr/en/russia-ukraine-war/1-killed-in-kyiv-as-russia-ukraine-report-renewed-strikes-after-christmas-ceasefire/4171494",
+     "zaman": "2026-12-26T07:45+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "2 killed as Russia, Ukraine report renewed strikes after Christmas ceasefire",
+     "link": "https://www.aa.com.tr/en/russia-ukraine-war/2-killed-as-russia-ukraine-report-renewed-strikes-after-christmas-ceasefire/4171494",
+     "zaman": "2026-12-26T12:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+     "zaman": "2026-12-26T12:01+00:00"
     }
    ]
   },
@@ -3871,6 +3952,32 @@
    ]
   },
   {
+   "baslik": "Islamist Boko Haram attack kills 56 soldiers in Chad",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC World",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-26T08:45+00:00",
+   "son": "2026-12-26T12:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+     "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-26T08:45+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Islamist Boko Haram attack kills 56 soldiers in Chad",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeUZIQzNQdGd6LTN6RHhaaE9wRUxGWTlZQzFfd0k1S3lOcUF4MmVwbE1tak9ESWhCZTNfbkVKbmdReXdZSGFPRi1sQUVQUkxKc2U3ZDFYc0RiN1VRU2x2Tl9yTlF4NjVpbmYxaVVTYUNZbjJrOHlqZmtyX0wzdFJMUDl2OXJickQ0YzVF0gGQAUFVX3lxTE9LN3ZrMXY2LV9vUUdOUXhON0lSaFQ3LWRaR3YzWWwyNXVUOUo5eEFseXBRTTdzUGRKZGVxS3dXVEp6M3RRaGN6QWNQYkVCdjl5bTJFaUx3ZnBTR2JoVDNJLTlINHRBaWNvOGV1aXVPazZsdlVDWWtLejhCbjdENVI5eDVfSkpRZ2NoUnRFTkhyMw?oc=5",
+     "zaman": "2026-12-26T12:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4605,6 +4712,48 @@
    ]
   },
   {
+   "baslik": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "BBC Business"
+   ],
+   "ilk": "2026-12-26T12:01+00:00",
+   "son": "2026-12-26T12:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "BBC Business",
+     "baslik": "Anthropic's internal AI agents could cheat safety controls, report says",
+     "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-26T12:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "CNBC Top"
+   ],
+   "ilk": "2026-12-26T12:01+00:00",
+   "son": "2026-12-26T12:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way",
+     "link": "https://www.cnbc.com/make-it/2026/12/23/openai-ai-agents-virtual-wedding-procrastination.html",
+     "zaman": "2026-12-26T12:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Türkiye to continue working toward full independence in defense industry: Turkish president",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -5014,6 +5163,39 @@
    ]
   },
   {
+   "baslik": "Invesco California AMT-Free Municipal Bond ETF (PWZ.N) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-25T09:31+00:00",
+   "son": "2026-12-26T10:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Allspring Strategic Municipal Bond Fund ETF (ASTM.OQ) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10a1hkQWNzUzYxNV84U3VqZXNkcDNUVHF4YzZUajlmR3RvT1M0Sm9vUDVzMXZiRkhzTVZTRXNKV1hfWFE5SUFRNnNIUl93czZhSlNadlRBcmxualllc0phaGRIeVZrdldWNUNhalh3?oc=5",
+     "zaman": "2026-12-25T09:31+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "VegaShares Space And AI ETF (XSPC.OQ) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFY0RVdEl3YXZsY0NLaE5rTkF6eUdyUTV6alNmQlFBLWNhMnpVeW91T3JnRzVSNXZyWGVER2NwNUFfb2pLQUttX3RhQmZ5c3FwVE0zWkxYZS0xczdMRHNRNnkxbkZyd242WVBJQ3B3?oc=5",
+     "zaman": "2026-12-25T11:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Invesco California AMT-Free Municipal Bond ETF (PWZ.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BclZFZVFQSkUyRzYtaldWdHdGejBOX25PMFltM0p1Q3BVWW5zM1gtTmd0MXdSQlZmM3BRQ3o2amd2Q3pwU0RrOWhiTnoyZnVNaUdiSFIxYw?oc=5",
+     "zaman": "2026-12-26T10:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "ATAM Başkanı Prof. Dr. Ahmet Kılınç: Atatürk'ün niyeti Ankara'ya cuma günü ulaşmaktı, patlayan lastik bir gün geciktirdi",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -5231,13 +5413,19 @@
    "kaynaklar": [
     "Reuters"
    ],
-   "ilk": "2026-12-25T16:01+00:00",
+   "ilk": "2026-12-25T15:59+00:00",
    "son": "2026-12-26T09:31+00:00",
    "hikaye": [
     "kripto"
    ],
    "puan": 4.5,
    "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "GraniteShares YieldBOOST AMD ETF (AMYY.O) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CNDZJeHczODlKNl9XV2VBX01VT2ZTeXRTeTBBTVdSeTQyNHZsTlVEazJtdzZhV1B6ejgyUC1FMHVtWk5SbnE1WFBSTFJvS1V4WW1nbWFHLTg?oc=5",
+     "zaman": "2026-12-25T15:59+00:00"
+    },
     {
      "kaynak": "Reuters",
      "baslik": "Direxion Daily SpaceX Bear 2X ETF (LOFD.N) | Stock Price & Latest News",
@@ -5249,12 +5437,6 @@
      "baslik": "Direxion Daily Bitcoin Bull 2X ETF (BTCU.N) | Stock Price & Latest News",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6UEkwa0hNeS1xX21VMXdISW9GMm50a05SZVBiaHJnazRWX0hocXhqLW9ualJvQ1JUVlBUTW5OWWxpSlhfX0VZTE9OQ3NicU1BYlc0bVpYR0E?oc=5",
      "zaman": "2026-12-25T17:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Tradr 2X Long FCEL Daily ETF (FCEX.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fa2RyX3dQdEZXUll6REFSWU92eU5kQkZlUDFBMDdlUDgwOV93bUpIUnFpWHhwMmR0N2NRZFBUcnFadS10V3hod2VfZWctZzFMclY5M0VBOW5pVW54N0J2a21TeWNzUUZRUHh3RQ?oc=5",
-     "zaman": "2026-12-25T18:45+00:00"
     },
     {
      "kaynak": "Reuters",
@@ -5632,33 +5814,6 @@
    ]
   },
   {
-   "baslik": "1 killed in Kyiv as Russia, Ukraine report renewed strikes after Christmas ceasefire",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-26T07:01+00:00",
-   "son": "2026-12-26T07:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Russia, Ukraine report renewed strikes following end of Christmas ceasefire",
-     "link": "https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-report-renewed-strikes-following-end-of-christmas-ceasefire/4171494",
-     "zaman": "2026-12-26T07:01+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "1 killed in Kyiv as Russia, Ukraine report renewed strikes after Christmas ceasefire",
-     "link": "https://www.aa.com.tr/en/russia-ukraine-war/1-killed-in-kyiv-as-russia-ukraine-report-renewed-strikes-after-christmas-ceasefire/4171494",
-     "zaman": "2026-12-26T07:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Legislation aimed at curbing chip sales to adversaries draws concerns",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -5979,123 +6134,6 @@
      "baslik": "F-35 krizi: Türkiye Rusya'dan aldığı S-400'leri Endonezya'ya gönderiyor",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSjhSU3I5RnhSb0lQM0NBYzFyS0VPWGg1bnBkV3VVamthOFVrWFZYZEdJRVdxYlF5MTA5ZS1XUUVaNDBTSVBKLVlidE8xeHpLZHEyV3pOel9UX21lX0UzR1Z2UVB5SEdwT21hUFdTS2NackVSQkdlTGk1TWF3U2JHZzg5eWJsUjRPOTNqa3I1al8yalFDVEHSAZYBQVVfeXFMT2FRWmVsSExLeDdaczhmRlVETVZXaGNtTzJCU0x3dGZCQ2hGWE03ODZCZXhuMS1PcVYwS2Rab1l2SXFSR3Qxc3hMUWdvTDdfRUFkdUdudlVKdXRiU2tNNEZiQ0ppSmd2anhRYW9BMl9RdDRZYXFUS193SGtMaW1qMjNGbjlZRUJLZkgzUkZVVGFYZlJreW9B?oc=5",
      "zaman": "2026-12-26T06:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Merih Demiral o günleri unutmadı: Türkiye'ye dönüş için açık kapı bıraktı",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "NTVSpor"
-   ],
-   "ilk": "2026-12-26T06:31+00:00",
-   "son": "2026-12-26T06:31+00:00",
-   "hikaye": [
-    "turkiye-ekonomi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "NTVSpor",
-     "baslik": "Merih Demiral o günleri unutmadı: Türkiye'ye dönüş için açık kapı bıraktı",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUGNWYThsNkFPTnBCMlR4ckl5c3ROeGdtc0NDSXc2WWVwd3doRk9wVmVuMVRyS0ZzSndGZ3Z0TzBWRE03QmhaUGhEYk5WaXo1TEhNQ3k4YnpSVk5mZk1PQ3JTN3FEZnQwbE4wdTR0OFhRVXdXOHd6TzNFY0xuU3Fzb2RyeTNRSFFWQ2hpNDR0UlJDak5oYzlYY0I2aDRSQmp6bTFPRGJIdUxUQmp0LW1RNGNzNkpVZGPSAbwBQVVfeXFMTW5rLVhoM3p2c0VZZUhnVy1RYWxzZVNTS0pXQXYxMldycjlUTGJYbHhkOFB3cXZBSVMyWjM3c0VQclFuQ3o1cktSVHUyWk9jZG00NndzY2t2dW9oUThHSE5JZGFTeEtLejJOOWZpMmt5cDVEaTg0MjkzRF9ZdHlEamxJT0ZmbEZRbmtteWNiRjZmTndua01PaWhTVmVHVWRyRGZSbGNkT1ZUeWxoZlRONTlvX2RzRnNGYlJzcUs?oc=5",
-     "zaman": "2026-12-26T06:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Kiran Velpula, Blue Cloud Softech Solutions Ltd: Profile and Biography",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-25T23:01+00:00",
-   "son": "2026-12-26T06:16+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Blue Cloud Softech Solutions Ltd",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LTzY4QUFGdHRUZ1pqSUZOanBmZWY0QkVvR1RWaGsxMTRMdHFsNXc3MFpocW12R2k0Tk5mMFY1YUJYZ0xOSzh5b1RMTTlOMmdreHp2cmxWQ1dCbHZiZko1Q3dkaw?oc=5",
-     "zaman": "2026-12-25T23:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Mounika Manikonda, Blue Cloud Softech Solutions Ltd: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCMGY1dVhhc0xTcGdmcTRwbUVkb3o4cTJaUTJ6bXpJWVJHNVlqTWc4VmV4WTFvYmh4QzVXTUt2RHpWUEtYSkV2Z0JvT1BmWXJ1Rk1pbThRSnhTVHhwZXc?oc=5",
-     "zaman": "2026-12-26T04:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Kiran Velpula, Blue Cloud Softech Solutions Ltd: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjdGtPbU5aaFV3UF9DcnoyN1pXeEJ5SU9tUkZGOFZpOW5UQjZnTFNEY2MzNEtXQ0s3ZFZfSTJIQ2FMdHFWWWh2ZlBEZUlKOE1wdmcweDBJX2NIdDhYb3c?oc=5",
-     "zaman": "2026-12-26T06:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "CNBC Top"
-   ],
-   "ilk": "2026-12-26T06:16+00:00",
-   "son": "2026-12-26T06:16+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
-     "link": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
-     "zaman": "2026-12-26T06:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Kocaeli’de asgari ücreti vatandaşa sorduk! İşte sokağın sesi",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Çağdaş Kocaeli Gazetesi"
-   ],
-   "ilk": "2026-12-26T06:16+00:00",
-   "son": "2026-12-26T06:16+00:00",
-   "hikaye": [
-    "turkiye-ekonomi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Çağdaş Kocaeli Gazetesi",
-     "baslik": "Kocaeli’de asgari ücreti vatandaşa sorduk! İşte sokağın sesi",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcWR0RUNpNkxscklRVFlGRUxpcWVZVGFkcjFRY2hZSFB3dUREZmprRmJOLS1HXy1aZVI1S1otUXlJTnZUTjUwSmRfVGlNcFN1TFpTTndXTWlDV3l6ejFhRWlHVklHYXVHMjdNMGdFd0hFZFZ5T0VxdXEwbktWNWJDS0hJVS0zcl9IT2h6M0lHSjl5YXozUFN0azB6X3Z4QdIBowFBVV95cUxPdHRjaVJ3eXYtSGgzeld5SWNGbFZ3WWxubUxZMHhGUGpCdEdtcGp1WGZLOFZNVEdxVkRhZ1VIVEk1SENaRGZJVjlyZWpNNkIwYXdMYkJySWVPTEd5dElxMTF3YURhOHBWZXBlaURYWWF3RF9uWnlMVU03MXlZVGVDNGo2TEhJbi1JV2hhdnp4V1RPOUx1NW1CeFZsODlRWFV5RVlN?oc=5",
-     "zaman": "2026-12-26T06:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Tüm yönleriyle Türkiye’nin 5. nesil savaş uçağı... Sırada KAAN-2 var",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Hürriyet"
-   ],
-   "ilk": "2026-12-26T06:16+00:00",
-   "son": "2026-12-26T06:16+00:00",
-   "hikaye": [
-    "turkiye-ekonomi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Hürriyet",
-     "baslik": "Tüm yönleriyle Türkiye’nin 5. nesil savaş uçağı... Sırada KAAN-2 var",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSXRxWFpkVjFIcFQ0MTdMSlhNY21VelZ1NURURjY3WVFXY3U0QWJqU1lkeXBTX2hoSmNoSGVRdmEtZmVWaHJiTmF3dmQ3YTZ5Wnp4NVRQRlNFSU9hMGhlRFRCdzJyWXNYWDdDRXpMb3dkTWtJcGZyaFplTlUxdnYwSmhGWlRsRmlKLV9GcUxYbFRpS0JGdTBjc05rQzVCUTg1Q1VpeFRPWk9fRHM?oc=5",
-     "zaman": "2026-12-26T06:16+00:00"
     }
    ]
   }
