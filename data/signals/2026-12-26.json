@@ -183,7 +183,134 @@
     "https://www.aa.com.tr/en/middle-east/iran-says-2-tankers-hit-mines-catch-fire-west-of-strait-of-hormuz/4171412"
    ],
    "hikaye": "abd-iran-savasi"
+  },
+  {
+   "id": "endonezya-s400-yalanlama",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "turkiye-abd-savunma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-02-s400-resmi-devir": [
+     67,
+     62
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.22,
+   "K": 2,
+   "onem": 0.45,
+   "turkiye_bagi": 1,
+   "event": "Endonezya 26.12'de Türkiye'den S-400 alma planı olmadığını ikinci kez açıkladı ve devrin kendisine yapılmak üzere olduğu haberini reddetti (Reuters 24.12'de isimsiz kaynakla devrin başlayacağını yazmıştı). Ankara alıcıyı resmen açıklamadı.",
+   "rationale": "LR 0,8 (zayıf; 14.12 yalanlaması fiyatlanmıştı) → %67→%62, motor 60→55. S 0,22 × K2 = 0,45 → Günün Dosyası.",
+   "editor": "DÜZELT (7 madde) → uygulandı → YAYINLA (2. tur)",
+   "yonlendirme": "Günün Dosyası 4. madde",
+   "hikaye": "turkiye-abd-savunma",
+   "sources": [
+    "https://www.yahoo.com/news/world/articles/indonesia-denies-planning-buy-400-065556464.html",
+    "https://www.turkiyetoday.com/world/indonesia-denies-plan-to-buy-turkiyes-s-400s-rejects-transfer-report-3235270",
+    "https://www.anews.com.tr/world/2026/12/26/indonesia-denies-planning-to-buy-s-400-air-defence-from-turkiye"
+   ]
+  },
+  {
+   "id": "sudan-etiyopya-savas-ilani",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Sudan hükümeti, Etiyopya'nın RSF aracılığıyla yürüttüğünü öne sürdüğü saldırganlığı savaş ilanı saydığını açıkladı; Etiyopya 24.12'de tarafsızlık açıklamıştı, bir habere göre son suçlamayı reddetti.",
+   "rationale": "Haber kapısı 4, sicilde soru yok → olasılıksız Dosya maddesi adayı. Editör: kaynaklar A/B katmanında değil (AA, Al Jazeera) → BEKLET. Editör notu: Sudan Mart'tan beri suçluyor, yenilik 'savaş ilanı' diline geçiş; akşam turu ya süreç sorusu açar ya da yenilik 0 ise zayıf sinyale indirir; çelişki varsa Yusuf'a.",
+   "editor": "BEKLET",
+   "yonlendirme": "İzleme (bitiş 26.12 18:30)",
+   "editor_onerilen_metin": {
+    "text": "Sudan hükümeti 26 Aralık'ta, Etiyopya'nın paramiliter Hızlı Destek Kuvvetleri (RSF) aracılığıyla saldırı yürüttüğünü öne sürdü ve bunu savaş ilanı saydığını açıkladı. Hartum Etiyopya'yı Mart'tan beri RSF'ye destek vermekle suçluyor, Kasım'da BM'ye şikâyette bulunmuştu. Etiyopya 24 Aralık'ta savaşta tarafsız olduğunu söylemiş, RSF'yi sınırından uzak durması için uyarmıştı; [yanıt teyidine göre].",
+    "pdo": "Üç yılı aşan Sudan iç savaşı, iki devlet arasında açık bir çatışmaya dönüşme riski taşıyor. Böyle bir genişleme Kızıldeniz çevresindeki güvenliği bozar, bölgeden yeni göç dalgalarına yol açabilir. Önümüzdeki günlerde üç şey belirleyici olacak: Addis Ababa'nın resmî tavrı, sınırda asker hareketi olup olmadığı ve Afrika Birliği ya da IGAD'ın taraflara arabuluculuk teklif edip etmediği."
+   },
+   "sources": [
+    "https://www.aa.com.tr/en/africa/sudan-says-alleged-ethiopian-aggression-through-rsf-is-declaration-of-war-/4171500",
+    "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of",
+    "https://www.thenationalnews.com/news/mena/2026/12/26/tensions-between-ethiopia-and-sudans-military-backed-government-spike/",
+    "https://goachronicle.com/sudan-calls-ethiopian-aggression-through-rsf-a-declaration-of-war-addis-ababa-denies-attacks-came-from-its-soil/"
+   ]
+  },
+  {
+   "id": "abd-savas-gemisi-kuba",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Küba açıklarında bir ABD savaş gemisi görüldü; saldırı korkusu büyüyor (Reuters, Al Jazeera, Times of Israel, AA). Resmî açıklama ya da somut askerî adım yok.",
+   "rationale": "Dört yayıncı, ancak sayfalar okunamadı; olgu 'gemi görüldü' düzeyinde. Soru açmak için resmî adım bekleniyor (şiddetin kendisi soru olmaz). İzleme.",
+   "yonlendirme": "İzleme (bitiş 28.12)",
+   "sources": [
+    "https://www.usnews.com/news/world/articles/2026-12-25/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount",
+    "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
+    "https://www.timesofisrael.com/us-warship-spotted-off-cubas-coast-amid-fears-of-possible-american-military-strike/",
+    "https://www.aa.com.tr/en/americas/us-naval-warship-seen-near-cuba-as-tensions-mount-report/4171464"
+   ]
+  },
+  {
+   "id": "kirmizi-cizgi-26-12-ogle",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": null,
+   "delta": 0,
+   "sorular": {},
+   "S": 0,
+   "K": 0,
+   "onem": 0,
+   "event": "Çad'da Boko Haram saldırısı, 50'den fazla asker öldü (Reuters, Guardian, AFP); Resmî Gazete'de 11 kuruluş ve 9 kişinin mal varlıklarının dondurulması (Haber 7, Sözcü).",
+   "rationale": "Kırmızı çizgi — olasılık yok (§9: terör saldırısı; adı geçen kişi/kuruluşların hukuki durumu).",
+   "yonlendirme": "Kırmızı çizgi — olasılık yok",
+   "sources": []
+  },
+  {
+   "id": "ogle-diger-26-12",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": null,
+   "delta": 0,
+   "sorular": {},
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "event": "Arakçi: ABD ile ciddi ateşkes görüşmesi yok; Tokyo çekirdek enflasyonu; Kanada nakit talebi; Rusya 2027 askere alma; Brezilya yangını; Ekvador heyelanı; otomotiv konkordatosu.",
+   "rationale": "Sicil oynatmadı ya da tek kaynak.",
+   "yonlendirme": "Zayıf sinyal",
+   "sources": []
   }
  ],
- "zayif_sinyal_notu": "Japonya rekor savunma bütçesi (AP, AA, Bloomberg), İran'ın Avustralya donanmasını terör örgütü ilan etmesi (AA, Guardian), ABD'nin antrasit kömürüne %100 tarife (AA, The Hill), Sırbistan'da pazar günkü cumhurbaşkanlığı seçimi öncesi patlayıcı fabrikası patlamaları (AP) — sicil oynatmadı, Dosya'ya alınmadı."
+ "zayif_sinyal_notu": "Japonya rekor savunma bütçesi (AP, AA, Bloomberg), İran'ın Avustralya donanmasını terör örgütü ilan etmesi (AA, Guardian), ABD'nin antrasit kömürüne %100 tarife (AA, The Hill), Sırbistan'da pazar günkü cumhurbaşkanlığı seçimi öncesi patlayıcı fabrikası patlamaları (AP) — sicil oynatmadı, Dosya'ya alınmadı.",
+ "ogle": {
+  "ogle": true,
+  "pencere": "26.12 04:00 → 12:40 TSİ",
+  "ozet": "Ana akış adayı yok. Endonezya'nın S-400 yalanlaması sicili oynattı (%67→%62) ve editör YAYINLA ile Günün Dosyası'na 4. madde oldu. Sudan–Etiyopya 'savaş ilanı' editör BEKLET → izleme (18:30). Küba açıklarında ABD savaş gemisi → izleme (28.12). Çad saldırısı ve mal varlığı dondurma kırmızı çizgi. Diğerleri zayıf sinyal. Ses ve İz 07.12'de kapandığı için PILOT listesine satır eklenmedi. Not: ABD–Çin ticaret ateşkesinin 6 ay uzatılması (25.12 öğleden sonra, 4 yayıncı) sabah penceresindeydi ama signals'ta yok; akşam turu çip yasası gönderisiyle ilişkisini kontrol etmeli. WebFetch yine izin bekledi; doğrulama akış kümeleri + WebSearch."
+ }
 }
