@@ -1,14 +1,16 @@
 {
- "guncelleme": "2026-12-26T15:45+00:00",
+ "guncelleme": "2026-12-26T16:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2139,
+ "kume_sayisi": 2147,
  "hatali_akislar": {
+  "Middle East Eye": "HTTP Error 429: Too Many Requests",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
   "Google News TR": "HTTP Error 429: Too Many Requests",
   "Google News World": "HTTP Error 429: Too Many Requests",
-  "Google News Business": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 205,
+ "iki_kaynakli": 202,
  "kumeler": [
   {
    "baslik": "Donald Trump discusses Home Alone 2 and Iran in chats with children and military",
@@ -1924,6 +1926,39 @@
    ]
   },
   {
+   "baslik": "Hezbollah supporters block Beirut airport road as protests resume",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Anadolu (EN)",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-26T12:31+00:00",
+   "son": "2026-12-26T16:01+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Hezbollah supporters block Beirut airport road as protests resume",
+     "link": "https://www.aa.com.tr/en/middle-east/hezbollah-supporters-block-beirut-airport-road-as-protests-resume/4171775",
+     "zaman": "2026-12-26T12:31+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Hezbollah supporters renew anti-government protests in Beirut, block roads to airport",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcG85aVgzWnRMYXl5dnd3N1ZMaFZxYm02RlpxZzZ5dlduSUZQNFFtUTlnMWFoZy1rVFRFX1k0TG1mbU5tUzc2T2t3ckJTTUdBUzRqUlp4aGFVRWlmYUExZDFhY0xLUTJoeXdEUERLWjBBTksyNmpXR2JIc180M3dKMTd0eXA1NUFDR3gxRzNfMzR5VmxUdmY4cmo1QnlwQWdYSG1ac3pRaFlWdGQyMWR4MUZhbGg0UUw2dVkydENNeGh2UWpjUGlnZ0tB?oc=5",
+     "zaman": "2026-12-26T14:43+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Hezbollah supporters block Beirut airport road as protests resume",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+     "zaman": "2026-12-26T16:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Sale of Meta smart glasses banned in Netherlands",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2758,35 +2793,6 @@
    ]
   },
   {
-   "baslik": "Russia resumes strikes across Ukraine after ceasefire ends",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC World",
-    "Guardian World"
-   ],
-   "ilk": "2026-12-25T21:54+00:00",
-   "son": "2026-12-26T09:46+00:00",
-   "hikaye": [
-    "rusya-ukrayna",
-    "siber-saldirilar"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-     "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-     "zaman": "2026-12-25T21:54+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Russia resumes strikes across Ukraine after ceasefire ends",
-     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-26T09:46+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "US warship spotted off Cuba’s coast amid fears of possible American military strike",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2993,6 +2999,35 @@
      "baslik": "Serbia presidential vote on Sunday overshadowed by explosives factory blasts",
      "link": "https://www.wgauradio.com/news/business/serbias-presidential/G5WI2K6UVU7DDH6QPTHACCJLHY/",
      "zaman": "2026-12-25T10:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC World",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-25T21:54+00:00",
+   "son": "2026-12-26T09:46+00:00",
+   "hikaye": [
+    "rusya-ukrayna",
+    "siber-saldirilar"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+     "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+     "zaman": "2026-12-25T21:54+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Russia resumes strikes across Ukraine after ceasefire ends",
+     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-26T09:46+00:00"
     }
    ]
   },
@@ -4118,34 +4153,6 @@
    ]
   },
   {
-   "baslik": "Russian attacks kill 2, injure 10 across Ukraine despite ceasefire, strike Kherson apartment building on Christmas Eve",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-25T09:31+00:00",
-   "son": "2026-12-25T11:31+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Residential building in Ukrainian city of Kherson hit by Russian strike despite Christmas ceasefire",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQS1VVdXZxbFlkRUVrelFoU3k2NHlibXFCekVUNFlaY1N2NlZ4d3QtaGEyU2tHMXR1TWlVRTdzOG90cm5heFR2ejItNHB5dFJzYzFseXAwd2ZFZ0ZUc2ZfN0FiTHJDLW0yckU3Qy1Oa2dZR1FMS2J3OXJ0dFhJeFJRR1ZSYWpESWpZb2hvNC1mYk02S0Vsc1NKdjNVd0lIbkFfZTgwQVhNUExyLTh2QVZZemtaZ2RidVNJU0J3UXlQVUxRYzMtWm1UakxGWUhKbzFSeC1ES19tek9NNExZWHZLTU4yRmQtRWhtc2N4MXBR?oc=5",
-     "zaman": "2026-12-25T09:31+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Russian attacks kill 2, injure 10 across Ukraine despite ceasefire, strike Kherson apartment building on Christmas Eve",
-     "link": "https://kyivindependent.com/russian-attacks-kill-2-injure-10-across-ukraine-despite-ceasefire-strike-kherson-apartment-building-on-christmas-eve/",
-     "zaman": "2026-12-25T11:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4226,6 +4233,32 @@
      "baslik": "An Icon Returns : SanQi at Four Seasons Hotel Mumbai",
      "link": "http://www.beijingbulletin.com/news/279524273/an-icon-returns-sanqi-at-four-seasons-hotel-mumbai",
      "zaman": "2026-12-25T10:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Al Jazeera"
+   ],
+   "ilk": "2026-12-25T20:31+00:00",
+   "son": "2026-12-26T16:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaG5Jcnl5UzBNQXJTdHNqeXlGMTExZHQ5WXZ4M19hT19XVXkzbFFxdU1EOHlpRzFoRUo3VWhuTXNWVmFFUUYySDBkZW9tYjJIZUJfRTBlX28xZXlSMjRESkFfOWtCZ3JRZEFSOThtUmdqQWNIdHRCakRIUkNIRGxiczVNci1ySGxoZlpHbktWYmZtY2EzT0ZmdXZ5N1hiY1BKS1JYQlczeGVrY0xSREQtQWln?oc=5",
+     "zaman": "2026-12-25T20:31+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+     "zaman": "2026-12-26T16:01+00:00"
     }
    ]
   },
@@ -4379,32 +4412,6 @@
      "kaynak": "Habertürk",
      "baslik": "Nijerya'nın Kano eyaletinde difteri nedeniyle 118 kişi hayatını kaybetti",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaTZOTlVTRHB2SnRKanc3S1VMamVEVFRCOTdyQVA1MS12THFOVUZLUnJmaWcyMkxZSkdudWYwaXQwXzVtSDRFd1Q2LTRwdWhMaWtkazdwa2NfdEZiTVd0R3dVZTBQY2pzUDVSOElNTEZsLXNVdHNPdmdkWUJXZTdoZjFrMV9iRnFaYzhVQ0JDMk1vcFJySzY1T2wxWjl4TVpLR2FGdV91QkhHOVhxeVVsLXJ1UQ?oc=5",
-     "zaman": "2026-12-26T14:43+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Hezbollah supporters renew anti-government protests in Beirut, block roads to airport",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-26T12:31+00:00",
-   "son": "2026-12-26T14:43+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Hezbollah supporters block Beirut airport road as protests resume",
-     "link": "https://www.aa.com.tr/en/middle-east/hezbollah-supporters-block-beirut-airport-road-as-protests-resume/4171775",
-     "zaman": "2026-12-26T12:31+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Hezbollah supporters renew anti-government protests in Beirut, block roads to airport",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcG85aVgzWnRMYXl5dnd3N1ZMaFZxYm02RlpxZzZ5dlduSUZQNFFtUTlnMWFoZy1rVFRFX1k0TG1mbU5tUzc2T2t3ckJTTUdBUzRqUlp4aGFVRWlmYUExZDFhY0xLUTJoeXdEUERLWjBBTksyNmpXR2JIc180M3dKMTd0eXA1NUFDR3gxRzNfMzR5VmxUdmY4cmo1QnlwQWdYSG1ac3pRaFlWdGQyMWR4MUZhbGg0UUw2dVkydENNeGh2UWpjUGlnZ0tB?oc=5",
      "zaman": "2026-12-26T14:43+00:00"
     }
    ]
@@ -5046,6 +5053,69 @@
    ]
   },
   {
+   "baslik": "France recognizes 2,141 more municipalities as natural disaster areas after drought",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-26T16:01+00:00",
+   "son": "2026-12-26T16:01+00:00",
+   "hikaye": [
+    "fransa-siyaset"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "France recognizes 2,141 more municipalities as natural disaster areas after drought",
+     "link": "https://www.aa.com.tr/en/europe/france-recognizes-2-141-more-municipalities-as-natural-disaster-areas-after-drought/4171962",
+     "zaman": "2026-12-26T16:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Kyiv Independent"
+   ],
+   "ilk": "2026-12-26T16:01+00:00",
+   "son": "2026-12-26T16:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says",
+     "link": "https://kyivindependent.com/russia-launches-101-attacks-on-ukrainian-forces-despite-christmas-ceasefire-general-staff-says/",
+     "zaman": "2026-12-26T16:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Harvard Researcher Says Anthropic's AI-Generated Biological Hypotheses Contain \"Obvious Biological and Chemical Constraints That Claude Has Overlooked\"",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Futurism"
+   ],
+   "ilk": "2026-12-26T16:01+00:00",
+   "son": "2026-12-26T16:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Futurism",
+     "baslik": "Harvard Researcher Says Anthropic's AI-Generated Biological Hypotheses Contain \"Obvious Biological and Chemical Constraints That Claude Has Overlooked\"",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWGRCR0xyNUswLV9TWVpXVHhqdFpSSEpLdUFvTDlBM2p4NEFKeXQ3US12cS0tLVhVR25jWV9VVlRKUXFpWkFRNmlsSnFVQm1XTWs3cm4xTzRTRndkWUd1cmdJcDU2VFJDMzFtT01EUUZPTGxLS1JHX0JqZXFtVVFDRUhvR2lBWmRUMjVHQnZBZUZBVGgwLUhsREptV3FBQ1lQV3c?oc=5",
+     "zaman": "2026-12-26T16:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Iran FM urges all parties in Iraq to exercise ‘restraint’ amid threats from Tehran-backed group",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -5340,9 +5410,9 @@
     },
     {
      "kaynak": "Reuters",
-     "baslik": "DORMY.ST - | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QQWZvRXZKS0w4R3V2WnJBQmNxMXdSQXV6Wnp1MkJBMHNqLUx5UHNnWVJEeDlvNTVvZmNiM2ZIekY3cHJ5NXcwMTNDQXdIWDQ0ODJpVlpCTnJGV3NwWGlSSGM0RVJ2RjVnbUk3XzVYbUI?oc=5",
-     "zaman": "2026-12-25T20:46+00:00"
+     "baslik": "005680F.KS - | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaUJvNEpvNF9GeXY3aWpab3FkUkJSb2x4WFN2N2NfR1ctbVkxWGZHWTRHNEZTNWIxV3c0Wi1YazEteFlhcGVPMUg5cTNNVEJUVWRpeERORHFoNWIzM0pnNDJzZjA3WGtKM2NmNU1Hak9HbWs4Z0xPb2RjN2U0OHBTWC1HUzRKQ05jX3c?oc=5",
+     "zaman": "2026-12-25T14:01+00:00"
     },
     {
      "kaynak": "Reuters",
@@ -6195,69 +6265,6 @@
      "kaynak": "Anadolu (EN)",
      "baslik": "Rising AI demand drives up US data centers’ electricity, water needs",
      "link": "https://www.aa.com.tr/en/americas/rising-ai-demand-drives-up-us-data-centers-electricity-water-needs/4171765",
-     "zaman": "2026-12-26T12:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Russia launches Soyuz-2.1b rocket carrying spacecraft",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-26T12:31+00:00",
-   "son": "2026-12-26T12:31+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Russia launches Soyuz-2.1b rocket carrying spacecraft",
-     "link": "https://www.aa.com.tr/en/science-technology/russia-launches-soyuz-21b-rocket-carrying-spacecraft/4171757",
-     "zaman": "2026-12-26T12:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Italy's Nexi says card data relating to 42,000 transactions affected in hack",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-26T12:31+00:00",
-   "son": "2026-12-26T12:31+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Italy's Nexi says card data relating to 42,000 transactions affected in hack",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXI4TzgycDdSQnppVFkzYmpBaTlfSnB1a1d2cGF4WnZZa0xFVWtWRzlsT1JJUlV4bEg3Y0puTHF3Vk9BSTVjUmp5R2x6SDJfbnZxcHI1bTJnQlZTRFRHQjczUElzd2lBTkJvUVByVmI5UlRjMjVmbURxV2VoSWNCWVpaWDV6cXBnWXJQUGhfcS1URmVHT0w2amtpcWNSNG1pUkE2SFRvZ3R2QzJOQl82TnBzSUkyVzRlVTdqeGlDQmN2dw?oc=5",
-     "zaman": "2026-12-26T12:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Erdoğan’ın İzmir gündemi: Körfez’in altından metro, Çeşme’ye ücretsiz otoyol!",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Takvim"
-   ],
-   "ilk": "2026-12-26T12:31+00:00",
-   "son": "2026-12-26T12:31+00:00",
-   "hikaye": [
-    "turkiye-abd-savunma"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Takvim",
-     "baslik": "Erdoğan’ın İzmir gündemi: Körfez’in altından metro, Çeşme’ye ücretsiz otoyol!",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcmJ0ZDBoUEFna2s0d1pFb1RwbnNDSXAzY0Y2WEpyWmFoVmVRb2MyeGI1MUg2ekt3bjVJVjZlTnlWLURVMFBWSi1xaFFFck4xb1plQWR5aXhEaHFiRFRrSmlfWGpod05ReGVCMTBqSmpuWFhWby1qbVBHbV8weGlhOXdoNHZsSkl6NFJBTzBPWQ?oc=5",
      "zaman": "2026-12-26T12:31+00:00"
     }
    ]
