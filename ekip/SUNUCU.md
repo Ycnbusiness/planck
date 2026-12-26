@@ -36,3 +36,6 @@ Veri (18.12 Made in EU olay Reel'i): izleyicinin ~%50'si 2. saniyede gidiyor, %9
 
 ## Kapanan soru köprüsü (23.12)
 Sorusu kapanmış bir olay sunucuya kalırsa format bozulmasın diye: Reel kapanan soruyu değil, aynı hikâyedeki **açık** soruyu taşır (baslik, p, cevap tarihi, iki gelecek). Kapanan sonuç 2–3 cümlelik geçiş olarak okunur: "Kasım'da bu soruya 100'de X demiştim; soru evet/hayır kapandı. Sıra …". Böylece OLURSA/OLMAZSA ekranı geçmiş bir soruya uygulanmaz. İlk örnek: 23.12 asgari ücret → emekli zammı.
+
+## Ses üretilemezse (26.12)
+ElevenLabs üretimi 'failed' dönerse bir kez daha dene; ikinci de başarısızsa `account_get_usage` ile hesap durumuna bak. `status: past_due` ya da kredi bitmişse sunucu o gün üretilmez: aynı klasördeki olay Reel'i (olayreel.js) yayınlanır, Yusuf'a tek satırla bildirilir. Ödeme/abonelik değişikliği Yusuf'un kararıdır.
