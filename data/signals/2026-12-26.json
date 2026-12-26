@@ -312,5 +312,44 @@
   "ogle": true,
   "pencere": "26.12 04:00 → 12:40 TSİ",
   "ozet": "Ana akış adayı yok. Endonezya'nın S-400 yalanlaması sicili oynattı (%67→%62) ve editör YAYINLA ile Günün Dosyası'na 4. madde oldu. Sudan–Etiyopya 'savaş ilanı' editör BEKLET → izleme (18:30). Küba açıklarında ABD savaş gemisi → izleme (28.12). Çad saldırısı ve mal varlığı dondurma kırmızı çizgi. Diğerleri zayıf sinyal. Ses ve İz 07.12'de kapandığı için PILOT listesine satır eklenmedi. Not: ABD–Çin ticaret ateşkesinin 6 ay uzatılması (25.12 öğleden sonra, 4 yayıncı) sabah penceresindeydi ama signals'ta yok; akşam turu çip yasası gönderisiyle ilişkisini kontrol etmeli. WebFetch yine izin bekledi; doğrulama akış kümeleri + WebSearch."
+ },
+ "aksam": {
+  "pencere": "26.12 12:40 → 20:30 TSİ",
+  "ozet": "Yeni Dosya maddesi: Riyad'da önlenen Husi füzesinin parçalarından iki ölüm. Havalimanı durdurma sorusu %43→%22 (olay LR 1,25 yukarı, ama 5 günlük pencere için Motor yeniden hesaplandı), THY Suudi %29→%14. 2031 endeksinde değişim yok. Diğerleri: Irak'ın Ketaib Hizbullah tehditleri sonrası en yüksek alarm (Reuters, AA; içerik okunamadı, sicil sorusu yok → zayıf sinyal), Kongo'da Ebola ölümleri 7.000'i aştı (Reuters, AP, DW; haber kapısı 2, PHEIC sorusu yeni olay şartı nedeniyle oynamadı), Bangladeş'te Hasina'nın dönüş protestoları (önceki günden), Rekabet Kurulu'nun 27 restoran soruşturması (24.12 duyurusu, pencere dışı). Sudan–Etiyopya izlemesi düştü. WebFetch izni yine yanıtsız; doğrulama akış kümeleri + WebSearch başlıklarıyla.",
+  "events": [
+   {
+    "id": "riyad-fuze-parcasi-olum",
+    "class": "YEŞİL",
+    "risk": "catisma",
+    "delta": 0,
+    "sorular": {
+     "pk-2026-12-06-suudi-havalimani": [
+      43,
+      22
+     ],
+     "pb-2026-12-06-thy-suudi": [
+      29,
+      14
+     ]
+    },
+    "haber_kapisi": {
+     "olcek": 1,
+     "yenilik": 1,
+     "acik_uc": 1,
+     "puan": 3
+    },
+    "turkiye_bagi": 1,
+    "event": "Suudi makamları, Riyad bölgesinde önlenen ve Husilere atfedilen bir füzenin parçalarının iki kadını öldürdüğünü açıkladı; havalimanında resmî durdurma bildirilmedi.",
+    "rationale": "Olay LR 1,25 (zayıf); düşüş süre etkisinden: 5 gün kala Motor %10, Claude +12.",
+    "sources": [
+     "https://www.aa.com.tr/en/middle-east/2-women-killed-24-people-injured-by-debris-from-intercepted-houthi-missile-in-riyadh/4171927",
+     "https://www.usnews.com/news/world/articles/2026-12-26/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile-that-is-blamed-on-houthis",
+     "Reuters (Google News): Two women killed by shrapnel from intercepted Houthi missile in Riyadh region, Saudi authorities say"
+    ],
+    "hikaye": "yemen-husi-suudi",
+    "dosya": true
+   }
+  ],
+  "dosya": "posts/2026-12-26-gunun-dosyasi"
  }
 }

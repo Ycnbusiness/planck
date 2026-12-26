@@ -30,6 +30,7 @@ _Doldurulacak._
 | 20.12 | Husiler / Suudi koalisyonu | Koalisyon, Husi İHA'sının Cidde'de Khazeen Gas LPG tesisine isabet ettiğini açıkladı; 19.12 Husiler Cidde ve Kızıldeniz limanlarını hedef ilan etmişti | tırmanma | bedelli (Suudi tarafı isabeti kabul etti) | orta | Reuters, AA, Euronews |
 | 2026-12-20 | Koalisyon / Husiler | Koalisyon, Husi İHA'sının Cidde'de Khazeen Gas LPG tesisine isabet ettiğini açıkladı; Husiler bir gün önce Cidde'yi hedef ilan etmişti | tırmanma, batı kıyısına yayılma | suudi-havalimanı 38→43, THY 25→29 | orta | AA, Gulf News, Zawya/Reuters |
 | 2026-12-20 | Suudi Arabistan / Husiler | Sana'ya Suudi hava saldırıları (Husilere göre 7–10 ölü); Husiler Cizan sanayi limanında iskeleye saldırdı | karşılıklı tırmanma | bedelli | orta | Euronews, MEE, Reuters, AA |
+| 26.12.2026 | Suudi makamları | Riyad bölgesinde önlenen, Husilere atfedilen füzenin parçaları iki kadını öldürdü; havalimanında durdurma yok | gerilim ↑ | bedelli (can kaybı) | orta | Reuters, AP, AA |
 
 ## Denge
 (09.12, ayrı Güç Okuma) Durdurmama ağır basıyor: karar veren açık kalmaktan kazanıyor. Bunu bozabilecek olan, Husilerin kulelerden havalimanına dönmesi.
