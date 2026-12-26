@@ -1,13 +1,11 @@
 {
- "guncelleme": "2026-12-26T08:01+00:00",
+ "guncelleme": "2026-12-26T08:15+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2158,
+ "kume_sayisi": 2164,
  "hatali_akislar": {
-  "Times of Israel": "HTTP Error 429: Too Many Requests",
-  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
-  "Google News Business": "HTTP Error 429: Too Many Requests"
+  "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 180,
+ "iki_kaynakli": 179,
  "kumeler": [
   {
    "baslik": "Donald Trump discusses Home Alone 2 and Iran in chats with children and military",
@@ -403,6 +401,12 @@
      "zaman": "2026-12-26T05:10+00:00"
     },
     {
+     "kaynak": "Guardian World",
+     "baslik": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+     "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+     "zaman": "2026-12-26T05:10+00:00"
+    },
+    {
      "kaynak": "BBC World",
      "baslik": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
@@ -562,6 +566,48 @@
      "baslik": "US Debt Secretary : Iran Abbas Pazouki mocks Bessent over oil reserves , questions American  superpower  status",
      "link": "http://www.japanherald.com/news/279524327/us-debt-secretary-iran-abbas-pazouki-mocks-bessent-over-oil-reserves-questions-american-superpower-status",
      "zaman": "2026-12-25T12:00+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russian missiles target Kyiv after Christmas ceasefire ends",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "DW",
+    "Euronews",
+    "The Times of Israel",
+    "© Gleb Garanich, Reuters"
+   ],
+   "ilk": "2026-12-26T06:16+00:00",
+   "son": "2026-12-26T08:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "© Gleb Garanich, Reuters",
+     "baslik": "Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends",
+     "link": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+     "zaman": "2026-12-26T06:16+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Russian missiles target Kyiv after Christmas truce ends",
+     "link": "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends",
+     "zaman": "2026-12-26T07:01+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
+     "link": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-26T07:40+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Russian missiles target Kyiv after Christmas ceasefire ends",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkZRSjRackxXUFNUVnRTaVFsY1p6dUZRTzhuUUpPWDJDeGNSVnpNR0hxLUlNYklodXJfRzQ4TVRzckRWYjVGbmk1QXpiSlhTUU9aOXZDMjU3YkRnYThPV0lyNE9vNkFvQlpmaHVCQkx2dmxMWGFNcGxOaGFObElmbVV1WkM3UF96TzNYWnh0ZEpFdk15OVhzcm5IVVdtY3hNelZ6R1JRemY?oc=5",
+     "zaman": "2026-12-26T08:15+00:00"
     }
    ]
   },
@@ -1075,41 +1121,6 @@
      "baslik": "Suicide bomber kills at least 27 at funeral in northwest Pakistan",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM294UlltUzBiVmZWWExIQVJfUHhna0xUSEZCcFh1NnhRVVk4LXNvVXQ2TzVsTlpCMWd3NElkbTVNX2hqSC1MUTFXWGNlQkRULVpkVHFTR2U3Tm9Hc21keUhqdDdSay1xSDJwNGE0SWZaQlp0ZGljWFBqR0ZGeWQ0dzlNc2g3RUlHWlV1ajdYUkM3OThROVpuN0FPeFZNWkx3OUYwbGE5cTM5ZHFJWmtoQl8xNW0yU0MwNGc?oc=5",
      "zaman": "2026-12-26T03:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "DW",
-    "Euronews",
-    "© Gleb Garanich, Reuters"
-   ],
-   "ilk": "2026-12-26T06:16+00:00",
-   "son": "2026-12-26T07:40+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "© Gleb Garanich, Reuters",
-     "baslik": "Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends",
-     "link": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
-     "zaman": "2026-12-26T06:16+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Russian missiles target Kyiv after Christmas truce ends",
-     "link": "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends",
-     "zaman": "2026-12-26T07:01+00:00"
-    },
-    {
-     "kaynak": "DW",
-     "baslik": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
-     "link": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-26T07:40+00:00"
     }
    ]
   },
@@ -1933,6 +1944,58 @@
    ]
   },
   {
+   "baslik": "1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC World",
+    "Kyiv Independent"
+   ],
+   "ilk": "2026-12-25T22:31+00:00",
+   "son": "2026-12-26T08:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends",
+     "link": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+     "zaman": "2026-12-25T22:31+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-25T23:31+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "Russia missiles strike residential building, critical infrastructure in Kyiv shortly after Christmas ceasefire ends",
+     "link": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+     "zaman": "2026-12-26T01:01+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "Russian missiles strike residential building, critical infrastructure in Kyiv shortly after Christmas ceasefire ends",
+     "link": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+     "zaman": "2026-12-26T01:16+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "11 injured in Kyiv as Russian missiles strike residential building, critical infrastructure shortly after Christmas ceasefire ends",
+     "link": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+     "zaman": "2026-12-26T02:45+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends",
+     "link": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+     "zaman": "2026-12-26T08:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Indonesia denies planning to buy S-400 air defence from Turkey",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2104,52 +2167,6 @@
      "baslik": "What’s FP-7? Ukraine’s homegrown ballistic missile that gives Kyiv much-needed boost",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTUh3bnRfc1VFU0VjRmpZeGs4QVZtQ09nUzJYdHNhY0h5OVFMRDhNcDVRbUdxN25wQjk1OXdQZ0xDVE5ubm8yMmxKWkxRajAyUlUzRG5YOFNhYlByNnZ0eDh6bHg2Q2dwbkhRbXNOUHhYZ00zVmtzS0d3dUQwRWczeVFHcl9xekN5OXBnTkJaUHlKWHdyZ3FKYzJwbTBfRndPSE12SVJDNVg4UQ?oc=5",
      "zaman": "2026-12-26T03:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "11 injured in Kyiv as Russian missiles strike residential building, critical infrastructure shortly after Christmas ceasefire ends",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC World",
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-25T22:31+00:00",
-   "son": "2026-12-26T02:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends",
-     "link": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
-     "zaman": "2026-12-25T22:31+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-25T23:31+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Russia missiles strike residential building, critical infrastructure in Kyiv shortly after Christmas ceasefire ends",
-     "link": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
-     "zaman": "2026-12-26T01:01+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Russian missiles strike residential building, critical infrastructure in Kyiv shortly after Christmas ceasefire ends",
-     "link": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
-     "zaman": "2026-12-26T01:16+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "11 injured in Kyiv as Russian missiles strike residential building, critical infrastructure shortly after Christmas ceasefire ends",
-     "link": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
-     "zaman": "2026-12-26T02:45+00:00"
     }
    ]
   },
@@ -3813,6 +3830,32 @@
    ]
   },
   {
+   "baslik": "Israeli police officers take smiling selfie beside unconscious Palestinian woman in East Jerusalem",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-25T11:46+00:00",
+   "son": "2026-12-26T08:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
+     "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
+     "zaman": "2026-12-25T11:46+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Israeli police officers take smiling selfie beside unconscious Palestinian woman in East Jerusalem",
+     "link": "https://www.aa.com.tr/en/middle-east/israeli-police-officers-take-smiling-selfie-beside-unconscious-palestinian-woman-in-east-jerusalem/4171539",
+     "zaman": "2026-12-26T08:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4159,6 +4202,69 @@
      "baslik": "Bangladesh’s ousted leader Hasina to return home Monday as tensions rise in the country",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObU52clE0eDVTQnRMYzB5cmhuVW9XU0xQdGtaMnFnbC13ZWhyQUNpUm1hMnFwcmJkQVJOZmdVSnN2V0NOMVdlcGVRaWhobWxaQUF2a2hyeTFHQ05wYXhHU2xzSy12M29FZjVqcDNRZzg0dWE3WWpqTXNDVGlwZXBKZVMxZ2JyZHlyby1pN1ZUSWlrZDVWazhxc1pDOEV6MUY3ZDNtWXZB?oc=5",
      "zaman": "2026-12-26T02:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Israel’s Next Billion-Dollar Industry Is Hiding in the Arava’s Salty Water",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-26T08:15+00:00",
+   "son": "2026-12-26T08:15+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Israel’s Next Billion-Dollar Industry Is Hiding in the Arava’s Salty Water",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdGtuS2hhVGlxZ1p1VUQxMDRjamNVMnhMcUl6MzVmaGxQc1pGMHFTb1ZlQ2QxS3BkLXU2Z1VDeVBabWEwQnhJczE0aGhPX20yLW5yYnFXUDVpNXZtQmtBbk9yR1RyVXljbExMc18wSllabm1mV3VzVXRTOHlwNHVzRDFWTnh3MkJMbnVlSEtZdnFGc3dBNldGcHZ6R04wUzRKVWg3UEoySFY?oc=5",
+     "zaman": "2026-12-26T08:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "New Zealand strike early as Australia take shelter in rain-hit Melbourne test",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-26T08:15+00:00",
+   "son": "2026-12-26T08:15+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "New Zealand strike early as Australia take shelter in rain-hit Melbourne test",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUDctakMxVVZXVzNScU1hb1ZQTkJ6Tk1vcFhvV2d4OHVpRFBDZ2tDNW12Uk8za1VnUFJBdExqUnpjakRhY0U1MXFHeG44TkIyN0JBZnRDc0NLal9xV0c2dWl2Zl9NOUlodk1UX0poMWFLUGlJcE5YTHRSTGFQMm14YnhFdHZSOXVCN2UxcGYyVzVCazVvVkp6MmlLaDdVZkVnTUE?oc=5",
+     "zaman": "2026-12-26T08:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Turkey could rebuild Syria's air defenses, Israeli researchers warn",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "The Jerusalem Post"
+   ],
+   "ilk": "2026-12-26T08:15+00:00",
+   "son": "2026-12-26T08:15+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "The Jerusalem Post",
+     "baslik": "Turkey could rebuild Syria's air defenses, Israeli researchers warn",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91S1hRam5Fb0VsNDZQb0xhNVZKem5qemdTSHhmZV9iSlJuR25RSWgxMDlWaWdUN21reGZYZ1NHdGJ2TmE4dUtqZFFZdklTazVOWS1iSVlhUy1sMWtP?oc=5",
+     "zaman": "2026-12-26T08:15+00:00"
     }
    ]
   },
@@ -4937,45 +5043,6 @@
    ]
   },
   {
-   "baslik": "SEI Select Emerging Markets Equity ETF (SEEM.O) | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-25T12:31+00:00",
-   "son": "2026-12-26T04:45+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Emerging Markets AI Mag 3 ETF (EMAG.OQ) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqeWFMM3BPQWpkVG0yN042VWxPZnJCODRzLXJHZXp0Ykw4ci1oWTF6Zkt4MGpzV1Iwam5yYjE2UDJHeWtiUlp5RG9WY3RfWEpNRXlBY1dqQ3VDZw?oc=5",
-     "zaman": "2026-12-25T12:31+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Templeton Emerging Markets Debt ETF (TEMD.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4V0FNWUdJNjVoWGNDenlmV3dUMDZLQ1pNak5sX0VTSUhfelRkSEdtSWp3eEJXbktXSUVCYURSWkxlSUxjQUhuNHk3ZE1salVfRnhBOVF2bmc?oc=5",
-     "zaman": "2026-12-25T12:31+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "MFS Blended Research Emerging Markets Equity ETF (BREE.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SdENpcjhMQnI3SDVnbUNyWGhONC13YmN2WWF3aXZfdVN4Qjh2NUs5WExSUU05cXlnNkkzVTlrWTdxQXE0LXdPc2ZvZW4xMUVkak1Gd1ZMenQ?oc=5",
-     "zaman": "2026-12-25T13:31+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "SEI Select Emerging Markets Equity ETF (SEEM.O) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oWTVMM3hDdmZCOFMydXFIVFpUOGg1YnlQVjNxcnBIdlVSdS1xRW1YZjl4eHk2d00zUGRENmliU3FxZ3RLalBldk93X25wb2Q0RmE2dEYxQy0?oc=5",
-     "zaman": "2026-12-26T04:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Australia 81-3 v New Zealand in rain-hit third test",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -5167,6 +5234,45 @@
      "baslik": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
      "link": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
      "zaman": "2026-12-26T04:12+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "NYLIM MacKay Muni Insured ETF (MMIN.N) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-25T08:40+00:00",
+   "son": "2026-12-26T04:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "NYLIM MacKay Muni Allocation ETF (MMMA.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oekw4c3djMjhZaURxajFwSzIyQl9NcllaNGNtOGVrNWFnQ09RSmNTRUs0ZDdUaExMVUhVaTdPOTBLVkk2TTlkOUJEd0hwTzVXUHNJZXVPMGg?oc=5",
+     "zaman": "2026-12-25T08:40+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Global X Gold Miners ETF (AUAU.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Fb1dUX3RFLTFFYnZnRkZHNFltN1ZIaU5jeTZCaDBVUHZtM080Q1JDQTNNaXNtTWRMVGR6NDhocXNtdmhaRDl6X1MxZFAwU3o2T3RkX1ZWWi0?oc=5",
+     "zaman": "2026-12-25T11:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Global X China Semiconductor ETF (CCHP.OQ) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oWmpTTnhiSjhwbjZMNUptWnlJeHNIX3AwVDNxcjFiS1I0b19CNmNUcUpQa2FVRGFMbmdpbFdScnpEMzdMYkFyY0pFVGttS0xEUXlTT3ZTVXFVUQ?oc=5",
+     "zaman": "2026-12-25T15:46+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "NYLIM MacKay Muni Insured ETF (MMIN.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsX0ZHdDFmeTFQUjFkZEJ6OENINS03a3pfWE04V2dBYlNnX21wRmdjdVdUVTU4bzIxMDRxS01VZHEtcm04SldZSVFBcENNRHV3Mkw4WUZKdTI?oc=5",
+     "zaman": "2026-12-26T04:01+00:00"
     }
    ]
   },
@@ -5400,91 +5506,6 @@
      "baslik": "Finnish president says it's 'highly likley' downed object was a Russian cruise missile",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPamp0Tldldm55NEYxZW1YRTFCRXhiZ0FaOThZVnB5bUdmTi1XSmhVbnN3LTFDeS1Wa1N5MWJtQlBQcVRkeEsxSXZjMU9CMVYyX2J3cjRCLThhVEpycjhBallxRTNuMmRvTXpnZ0didkhBNDZVNWlGaVp6U1FFZVdZZ2hVWDNQUndMUGdaYVRCeXZLR1RRWUhQN1NsRjlwckNOWDJpeXg2SFZGc0hpak9STWRvUW5VNTlFVnc?oc=5",
      "zaman": "2026-12-26T02:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "CNBC World"
-   ],
-   "ilk": "2026-12-26T02:01+00:00",
-   "son": "2026-12-26T02:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-     "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-     "zaman": "2026-12-26T02:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "CNBC World"
-   ],
-   "ilk": "2026-12-26T02:01+00:00",
-   "son": "2026-12-26T02:01+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
-     "link": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
-     "zaman": "2026-12-26T02:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Powerful Iran-backed Iraqi militia claims Thursday drone attack on Kuwait",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-26T02:01+00:00",
-   "son": "2026-12-26T02:01+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Powerful Iran-backed Iraqi militia claims Thursday drone attack on Kuwait",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWldGMTVZclNubGVNN3lxZ1ZtTGw5NVRacVdOaU1rS0ZlYWN6Z3Q0ODMzNEstM3M3RGZQdWRZLVlLdzZSR0VycWQ0SHdzdGtRUnR6MXVaYzBXTGpzTDVjZUlMTHliT1BJM1R1YjNCMzhGZjc1b1VoU1gtcXhBYmdMRnFMczJ2emMxVDZGYnpLbV8wSGwxZmVqTzhMeW13RnFHU3hiYW1nc2hVSDVuOHZQS2xMNEJmUk5ONUdR?oc=5",
-     "zaman": "2026-12-26T02:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "2026 was the year AI pace-quitting became a thing",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "TechCrunch"
-   ],
-   "ilk": "2026-12-26T02:01+00:00",
-   "son": "2026-12-26T02:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "TechCrunch",
-     "baslik": "2026 was the year AI pace-quitting became a thing",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM3hGOENucW0xaGxGMktuMzB4el9GaWV5eXh5b0FDc2JkNTlmYTFlT1RBRnlqQUZIZ2pzcU1McjM4bGZ6THluUDJmdkd6VGdxWF9WSUpIRk01Yl9XdFNFV3Y0VnByNFRhQ0lseno5Q2kyR0NGdnVmUUh5eTk0YWNNNnc0SlVOTW9Lc3BmRw?oc=5",
-     "zaman": "2026-12-26T02:01+00:00"
     }
    ]
   },
