@@ -1,12 +1,13 @@
 {
- "guncelleme": "2026-12-26T14:15+00:00",
+ "guncelleme": "2026-12-26T14:31+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2127,
+ "kume_sayisi": 2130,
  "hatali_akislar": {
-  "Middle East Eye": "HTTP Error 429: Too Many Requests",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 200,
+ "iki_kaynakli": 202,
  "kumeler": [
   {
    "baslik": "Donald Trump discusses Home Alone 2 and Iran in chats with children and military",
@@ -866,6 +867,55 @@
    ]
   },
   {
+   "baslik": "Russia hits Kyiv with missiles after Christmas truce ends",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "AP News",
+    "Bloomberg.com",
+    "NPR",
+    "NPR World"
+   ],
+   "ilk": "2026-12-26T09:01+00:00",
+   "son": "2026-12-26T14:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna",
+    "siber-saldirilar"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 and wounding 13",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
+     "zaman": "2026-12-26T09:01+00:00"
+    },
+    {
+     "kaynak": "NPR World",
+     "baslik": "Russia hits Kyiv with missiles after Christmas truce ends",
+     "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+     "zaman": "2026-12-26T09:31+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Russia hits Kyiv after Christmas truce ends. Finland probes suspected Russian airspace breach",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
+     "zaman": "2026-12-26T10:46+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Russia Attacks Kyiv After Truce Ends, Finland Airspace Violated",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZTR2dVljQndMNHJuZUJBSVFsQ1NldmFlUDlXWEdJMWsyaktyTGdDTzI2THZfY3Ewa0drSzNTaWgxLUdrR09XbFNmMmUyREM5Qi1zVmhKNS1iVlRQSmNPeFNWY3huWEJVb2FpbnJLSzZjNzVFQ0k4cmxnZWQ2cU94ZWhTTDR2MzlVNDFNUmVSeVVnZW1NQl9oMEl3b0hIRFY3ODZCRzZ3WTRlazJTNWY0?oc=5",
+     "zaman": "2026-12-26T11:31+00:00"
+    },
+    {
+     "kaynak": "NPR",
+     "baslik": "Russia hits Kyiv with missiles after Christmas truce ends",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU0xXT0hQS0NWNm92bW5ndl94MDM1MHZZT2lXN1BNYkI2NFNyNVdtdjN1WU9CRFUzM0hmaG5xcHVEcTFhUllGRnNwbENqZDYyNnJUOGlQb1FiTmFHR2lvWEg4anRFYkxxdUsyODU1Y0dHR29lRWlDNUhqamxIUFhnSk1ReTMzMXpabVp3X0lTMVNjR0FrRGJveFNtVWhMYzQ5LXc?oc=5",
+     "zaman": "2026-12-26T14:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Japan approves a record €77.3 billion defence budget",
    "kaynak_sayisi": 5,
    "kaynaklar": [
@@ -875,17 +925,11 @@
     "NBC News",
     "thehindu.com"
    ],
-   "ilk": "2026-12-25T08:16+00:00",
+   "ilk": "2026-12-25T08:46+00:00",
    "son": "2026-12-26T06:16+00:00",
    "hikaye": [],
    "puan": 10,
    "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Japan approves a record $82.8B defense budget, ramping up drones and stealth strike",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWmhrRXZrRk91d0lldDVHRU5iZDJ0VEhUdHQ3QVdrMy1HOXBSTm5oUmZQd1RIUG44SVJ6VWsxTUNvZHBFTHU1MWlwdUJyYUlKYlJpYVg3a21VWElpTnZ0X3pub1RtbHBoOVdyc0l2b1dwZy1BYkIxVEt4M2h0a2NrSE1kcjlySWRHT2tsRzJsa1FFNDYxblZvUmQ4a2RIMnBpNEtDOGpHdGRvZw?oc=5",
-     "zaman": "2026-12-25T08:16+00:00"
-    },
     {
      "kaynak": "AP News",
      "baslik": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike",
@@ -1347,48 +1391,6 @@
    ]
   },
   {
-   "baslik": "Russia Attacks Kyiv After Truce Ends, Finland Airspace Violated",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "Bloomberg.com",
-    "NPR World"
-   ],
-   "ilk": "2026-12-26T09:01+00:00",
-   "son": "2026-12-26T11:31+00:00",
-   "hikaye": [
-    "rusya-ukrayna",
-    "siber-saldirilar"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 and wounding 13",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
-     "zaman": "2026-12-26T09:01+00:00"
-    },
-    {
-     "kaynak": "NPR World",
-     "baslik": "Russia hits Kyiv with missiles after Christmas truce ends",
-     "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-     "zaman": "2026-12-26T09:31+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Russia hits Kyiv after Christmas truce ends. Finland probes suspected Russian airspace breach",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
-     "zaman": "2026-12-26T10:46+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Russia Attacks Kyiv After Truce Ends, Finland Airspace Violated",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZTR2dVljQndMNHJuZUJBSVFsQ1NldmFlUDlXWEdJMWsyaktyTGdDTzI2THZfY3Ewa0drSzNTaWgxLUdrR09XbFNmMmUyREM5Qi1zVmhKNS1iVlRQSmNPeFNWY3huWEJVb2FpbnJLSzZjNzVFQ0k4cmxnZWQ2cU94ZWhTTDR2MzlVNDFNUmVSeVVnZW1NQl9oMEl3b0hIRFY3ODZCRzZ3WTRlazJTNWY0?oc=5",
-     "zaman": "2026-12-26T11:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Stampede at Christmas charity event in Nigeria kills at least 19 as crowds gather for food, police say",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -1465,46 +1467,6 @@
      "baslik": "King Charles leads the glamour at the Sandringham Christmas Day service as Queen Camilla stays at home - so who attended?",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYUFqTFBZb2x4Qmk5T3pGYnM4c3VaV1F3cVJCNTVUc3hUcDNWVzFTbUFqa0VCdlVGLTBqdHRqSEc0MW5iYUh5MUVzUUFVNTQ4c3FfbUptX29MekZ6OEdXNjJtZERldFZZNnNscjE1azNtTHIxOVlDV19jeE9NQVgxT2lmMjdpUm1GcGwzaDdESlUxT3A1THo5bEpKbjlTclQyekZ3?oc=5",
      "zaman": "2026-12-25T17:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Serbia presidential vote on Sunday overshadowed by explosives factory blasts",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "AP News",
-    "idahostatejournal.com",
-    "isp.netscape.com",
-    "wgauradio.com"
-   ],
-   "ilk": "2026-12-25T08:16+00:00",
-   "son": "2026-12-25T10:15+00:00",
-   "hikaye": [],
-   "puan": 8,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Serbia’s presidential vote this weekend overshadowed by explosives factory blasts",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV1NXbUdDY2JpeWxBM1VycGRxd24wRDdlUEZZaFBHcEpRS0lfdUsteXpiSkZQM09SWHR5TDRERzFVMGRWZ1lONGNUY1EyS3lRdGh6bk5XdEdHY2ZKNjk2OFdNQXJLYTZoWGd1QXNZLXpLeXpYa3lSV253Yl9ZRzdJemJVMVA3cm5RZ2FhYzhjWHJVem9hSEdETHBVSEtCWWNFWjM4?oc=5",
-     "zaman": "2026-12-25T08:16+00:00"
-    },
-    {
-     "kaynak": "isp.netscape.com",
-     "baslik": "Serbia presidential vote this weekend overshadowed by explosives factory blasts",
-     "link": "https://isp.netscape.com:443/news/world/story/0001/20261225/0b8d2a609ce2ecf14080966702cf14ec",
-     "zaman": "2026-12-25T10:15+00:00"
-    },
-    {
-     "kaynak": "idahostatejournal.com",
-     "baslik": "Serbia presidential vote this weekend overshadowed by explosives factory blasts",
-     "link": "http://www.idahostatejournal.com/news/serbias-presidential-vote-this-weekend-overshadowed-by-explosives-factory-blasts/article_fe034066-4ef3-5829-8180-77ebcc848dca.html",
-     "zaman": "2026-12-25T10:15+00:00"
-    },
-    {
-     "kaynak": "wgauradio.com",
-     "baslik": "Serbia presidential vote on Sunday overshadowed by explosives factory blasts",
-     "link": "https://www.wgauradio.com/news/business/serbias-presidential/G5WI2K6UVU7DDH6QPTHACCJLHY/",
-     "zaman": "2026-12-25T10:15+00:00"
     }
    ]
   },
@@ -2358,6 +2320,40 @@
    ]
   },
   {
+   "baslik": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Reuters",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-26T13:31+00:00",
+   "son": "2026-12-26T14:31+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Seven killed in strike on school in Yemen's Taiz, medical sources say",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3?oc=5",
+     "zaman": "2026-12-26T13:31+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Seven people killed in strike on school in Yemen’s Taiz, sources say",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMFJnczR4M2d2R0taQUU5TzBQV0g3TF9PUjA2aFlkSkxtY2JqRDkzdmdxcEEzd29XRWpDT2dCb3dOU0lWcXJ6Y0hQTGljYUxlZjBUazhJNjhOMldBR1BDbGNYRkwtczdBUjQ5eHZHTWJGZkZzMzFOalp6R3FnbjJNTWVXOXNCVUN6QWVORVVtdW9tUEw4d0lUUDN2LUZZVWpPZE42b3ZoOGNDeW5xSDRfTlhn?oc=5",
+     "zaman": "2026-12-26T14:31+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3?oc=5",
+     "zaman": "2026-12-26T14:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Amazon dumped $45M movie about OpenAI’s Sam Altman after CEO Andy Jassy screened it: report",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -2685,58 +2681,6 @@
    ]
   },
   {
-   "baslik": "1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC World",
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-25T22:31+00:00",
-   "son": "2026-12-26T08:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends",
-     "link": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
-     "zaman": "2026-12-25T22:31+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-25T23:31+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Russia missiles strike residential building, critical infrastructure in Kyiv shortly after Christmas ceasefire ends",
-     "link": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
-     "zaman": "2026-12-26T01:01+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Russian missiles strike residential building, critical infrastructure in Kyiv shortly after Christmas ceasefire ends",
-     "link": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
-     "zaman": "2026-12-26T01:16+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "11 injured in Kyiv as Russian missiles strike residential building, critical infrastructure shortly after Christmas ceasefire ends",
-     "link": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
-     "zaman": "2026-12-26T02:45+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends",
-     "link": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
-     "zaman": "2026-12-26T08:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Çeyrek, gram ve yarım altın fiyatları bugün ne kadar? (26 Aralık 2026 güncel altın satış fiyatları)",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2931,6 +2875,91 @@
      "baslik": "RBI turns net seller of dollars in October , sells USD 23 . 84 billion",
      "link": "http://www.irishsun.com/news/279524561/rbi-turns-net-seller-of-dollars-in-october-sells-usd-2384-billion",
      "zaman": "2026-12-25T12:00+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Serbia presidential vote on Sunday overshadowed by explosives factory blasts",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "idahostatejournal.com",
+    "isp.netscape.com",
+    "wgauradio.com"
+   ],
+   "ilk": "2026-12-25T10:15+00:00",
+   "son": "2026-12-25T10:15+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "isp.netscape.com",
+     "baslik": "Serbia presidential vote this weekend overshadowed by explosives factory blasts",
+     "link": "https://isp.netscape.com:443/news/world/story/0001/20261225/0b8d2a609ce2ecf14080966702cf14ec",
+     "zaman": "2026-12-25T10:15+00:00"
+    },
+    {
+     "kaynak": "idahostatejournal.com",
+     "baslik": "Serbia presidential vote this weekend overshadowed by explosives factory blasts",
+     "link": "http://www.idahostatejournal.com/news/serbias-presidential-vote-this-weekend-overshadowed-by-explosives-factory-blasts/article_fe034066-4ef3-5829-8180-77ebcc848dca.html",
+     "zaman": "2026-12-25T10:15+00:00"
+    },
+    {
+     "kaynak": "wgauradio.com",
+     "baslik": "Serbia presidential vote on Sunday overshadowed by explosives factory blasts",
+     "link": "https://www.wgauradio.com/news/business/serbias-presidential/G5WI2K6UVU7DDH6QPTHACCJLHY/",
+     "zaman": "2026-12-25T10:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC World",
+    "Kyiv Independent"
+   ],
+   "ilk": "2026-12-25T22:31+00:00",
+   "son": "2026-12-26T08:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends",
+     "link": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+     "zaman": "2026-12-25T22:31+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-25T23:31+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "Russia missiles strike residential building, critical infrastructure in Kyiv shortly after Christmas ceasefire ends",
+     "link": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+     "zaman": "2026-12-26T01:01+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "Russian missiles strike residential building, critical infrastructure in Kyiv shortly after Christmas ceasefire ends",
+     "link": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+     "zaman": "2026-12-26T01:16+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "11 injured in Kyiv as Russian missiles strike residential building, critical infrastructure shortly after Christmas ceasefire ends",
+     "link": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+     "zaman": "2026-12-26T02:45+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends",
+     "link": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+     "zaman": "2026-12-26T08:15+00:00"
     }
    ]
   },
@@ -4207,6 +4236,58 @@
    ]
   },
   {
+   "baslik": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Guardian World",
+    "The Guardian"
+   ],
+   "ilk": "2026-12-26T13:45+00:00",
+   "son": "2026-12-26T14:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+     "link": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+     "zaman": "2026-12-26T13:45+00:00"
+    },
+    {
+     "kaynak": "The Guardian",
+     "baslik": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTEF4RzVQLTdTVFR3aWVKQzJEb1FoN0NOVHYyNDlmRkphOWVma1kyd3p0cUZuUzJWN0NJUE5sVFJENlZMRUUyUnczMGkzeWlBREtqSkVrazBGYTdYRE4zREhGTG9aT1lYbmpocmpMeEZHbGd6ejRmX0p4ejlSOEMta2JSMHRIc25DRG9GMHliS1l3eGlQNHhYNTZTSi1TblNkM3RhS3kyb0tPQ2FRQURWMkZVRnVoM0lobi1qLVV4RVJMU2pIZGJzejBjVTBINGV0WldzQXF3dw?oc=5",
+     "zaman": "2026-12-26T14:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Iraq orders highest alert for military, security forces after Kataib Hezbollah threats",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Reuters"
+   ],
+   "ilk": "2026-12-26T14:15+00:00",
+   "son": "2026-12-26T14:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWg5RkZ5b0hKQnZaYUtNeE0zSHR1WTVDRElMWGltNkVscUtxaW5mYlRTTEFXcjJpOXFFTk9UNjdINUlDbENRY2ZYZFFhdEVTdUFzR3lLZVI0Zkt6UmNpWW5rd3BRdmdDSnpjYk40OE8wdzI4bk44dmZwSzhpWTlnbGZBdTVzanZJOXludU1oZTdDVFRHVHR0UXkwY3p5SEdMd2Myb0Z2Z1o4a2U3bjBzbXFjTkV6ZTV3SWs5RGE2T1BGQ1lKT2c?oc=5",
+     "zaman": "2026-12-26T14:15+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Iraq orders highest alert for military, security forces after Kataib Hezbollah threats",
+     "link": "https://www.aa.com.tr/en/middle-east/iraq-orders-highest-alert-for-military-security-forces-after-kataib-hezbollah-threats/4171874",
+     "zaman": "2026-12-26T14:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "England captain Joe Root has injury scare in second test against South Africa",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4993,28 +5074,83 @@
    ]
   },
   {
-   "baslik": "Israeli police officers take smiling selfie beside unconscious Palestinian woman in East Jerusalem",
-   "kaynak_sayisi": 2,
+   "baslik": "General Staff: Russia has lost 1,704,626 troops in Ukraine since Feb. 24, 2022",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)"
+    "Kyiv Independent"
    ],
-   "ilk": "2026-12-25T11:46+00:00",
-   "son": "2026-12-26T08:15+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-26T08:45+00:00",
+   "son": "2026-12-26T14:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
-     "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
-     "zaman": "2026-12-25T11:46+00:00"
+     "kaynak": "Kyiv Independent",
+     "baslik": "General Staff: Russia has lost 1,705,641 troops in Ukraine since Feb. 24, 2022",
+     "link": "https://kyivindependent.com/general-staff-russia-has-lost-1-705-641-troops-in-ukraine-since-feb-24-2022/",
+     "zaman": "2026-12-26T08:45+00:00"
     },
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Israeli police officers take smiling selfie beside unconscious Palestinian woman in East Jerusalem",
-     "link": "https://www.aa.com.tr/en/middle-east/israeli-police-officers-take-smiling-selfie-beside-unconscious-palestinian-woman-in-east-jerusalem/4171539",
-     "zaman": "2026-12-26T08:15+00:00"
+     "kaynak": "Kyiv Independent",
+     "baslik": "General Staff: Russia has lost 1,704,626 troops in Ukraine since Feb. 24, 2022",
+     "link": "https://kyivindependent.com/general-staff-russia-has-lost-1-704-626-troops-in-ukraine-since-feb-24-2022/",
+     "zaman": "2026-12-26T14:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "IncomeSTKd 1x Bitcoin & 1x Gold Premium ETF (ISBG.N) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-26T11:46+00:00",
+   "son": "2026-12-26T14:31+00:00",
+   "hikaye": [
+    "kripto"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Prosper Gold Corp (PGXFF.PK) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WR0dUWDlKTkhGd2l1NmhZaFpMaGQ3Yy1Ob1YtQ1I4eGlCMGVZb28xc1VXUmd1T2xscUhSV2VIakQ4Zk4wWnd5SE5lTG9yWUFCYnhXM241NDRhejg5ai1WRA?oc=5",
+     "zaman": "2026-12-26T11:46+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "ATRDau.NS - | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaVk4bVdOeWgxSXhrZTQtNUdpdDJQUy1GY2owTmRsLUo4YXdpY3BXWUdSOHZ0T2FUZmJnZmhWamFRbHFhcFFSS1pMc1pRbm5LVEk0RU5Kaks3Nmo0eFdXb2d1dmxvbl95TVBlN2M5Rzl4emZXamJsS2NZRFNRR1pJYXpidzVyZ19sUGlRaFdHQ1VEeGM?oc=5",
+     "zaman": "2026-12-26T13:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "IncomeSTKd 1x Bitcoin & 1x Gold Premium ETF (ISBG.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EbzN1WjJOWG9OdDlySnp4cGdqanhmeUg2YlJ5M2RsU05ZdndFaHBBV3l6bEt2d2hQOUFPTXVwM2tXTHZpeDhzVy1oUHB4cTJoQmROWFVwckU?oc=5",
+     "zaman": "2026-12-26T14:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russia’s pre-truce push cost it 70 vehicles. They were the decoy for a rare Russian win",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Euromaidan Press"
+   ],
+   "ilk": "2026-12-26T14:31+00:00",
+   "son": "2026-12-26T14:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Euromaidan Press",
+     "baslik": "Russia’s pre-truce push cost it 70 vehicles. They were the decoy for a rare Russian win",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XWFpWSlRWSmsxanV4NndHSDdHTWd5QXYtS2VjNUlGQWp6dzdublJoWGNiRU1OcjBVOXRkZllBckczMzhmSUN6Q2JkN3F3Rl9qRzBnVS1qQ1d0UUducllnal8tYXZCdw?oc=5",
+     "zaman": "2026-12-26T14:31+00:00"
     }
    ]
   },
@@ -6089,117 +6225,6 @@
      "baslik": "Trump leaves open whether he’ll sign AI chip export control bill",
      "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
      "zaman": "2026-12-26T11:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Russian attacks kill 14, injure 93 across Ukraine over past day, leaving thousands without power on Christmas Eve",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-26T11:31+00:00",
-   "son": "2026-12-26T11:31+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Russian attacks kill 14, injure 93 across Ukraine over past day, leaving thousands without power on Christmas Eve",
-     "link": "https://kyivindependent.com/russian-attacks-kill-14-injure-93-across-ukraine-over-past-day-leaving-thousands-without-power-on-christmas-eve/",
-     "zaman": "2026-12-26T11:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "The New York Times"
-   ],
-   "ilk": "2026-12-26T09:15+00:00",
-   "son": "2026-12-26T11:15+00:00",
-   "hikaye": [
-    "fransa-siyaset"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "The New York Times",
-     "baslik": "France’s Village Bars Are Closing at Record Rates. Can This One Reopen?",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObDRsZU5yZjR3NzM5eGtKS3VLbVRjUzRhdjRqSEhXek9zVE5wNkh6YjQzckVkUjBRcFFqUlFja1gyc3ZlRC1na1U3NWwyVEtOdThVMnpGcHR4VTJqeDhOaGpqZWQzZW43bU4zeUFnOGF0bUEzSjBGOWlsRkNReVROaGk5dXg?oc=5",
-     "zaman": "2026-12-26T09:15+00:00"
-    },
-    {
-     "kaynak": "The New York Times",
-     "baslik": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObDRsZU5yZjR3NzM5eGtKS3VLbVRjUzRhdjRqSEhXek9zVE5wNkh6YjQzckVkUjBRcFFqUlFja1gyc3ZlRC1na1U3NWwyVEtOdThVMnpGcHR4VTJqeDhOaGpqZWQzZW43bU4zeUFnOGF0bUEzSjBGOWlsRkNReVROaGk5dXg?oc=5",
-     "zaman": "2026-12-26T11:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Yahoo Finance"
-   ],
-   "ilk": "2026-12-26T11:15+00:00",
-   "son": "2026-12-26T11:15+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
-     "zaman": "2026-12-26T11:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Now, right after the downgrade, is not the time to buy Nvidia",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "TheStreet"
-   ],
-   "ilk": "2026-12-26T11:15+00:00",
-   "son": "2026-12-26T11:15+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "TheStreet",
-     "baslik": "Now, right after the downgrade, is not the time to buy Nvidia",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95SEtqakNpV3JRcDA4bFlCUFVPUWR4a016LThuaGtzdlNWQW82MHlXTEQ3NGtNaExSb2s5dU81UlNYT0lJSnp5OTJ5eE9WRlJZVDZSekd3WFJLanRmTXA0ZWNCS2RNRF9nc0hUZFd6UlNPcHowR2FDZXpXZw?oc=5",
-     "zaman": "2026-12-26T11:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "NPR World"
-   ],
-   "ilk": "2026-12-26T11:01+00:00",
-   "son": "2026-12-26T11:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "NPR World",
-     "baslik": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-     "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-     "zaman": "2026-12-26T11:01+00:00"
     }
    ]
   }
