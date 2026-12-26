@@ -4,12 +4,12 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 
 | Hikâye | Alan | Sorular | Gönderiler | Son güncelleme |
 |---|---|---|---|---|
-| [ABD–Çin teknoloji ve ticaret rekabeti (çip, nadir toprak, Tayvan)](abd-cin-teknoloji/HIKAYE.md) | jeopolitik | 7 açık / 7 | 5 | 2026-12-24 |
+| [ABD–Çin teknoloji ve ticaret rekabeti (çip, nadir toprak, Tayvan)](abd-cin-teknoloji/HIKAYE.md) | jeopolitik | 8 açık / 8 | 6 | 2026-12-26 |
 | [ABD ekonomisi ve Fed](abd-ekonomi-fed/HIKAYE.md) | şirketler/piyasa | 3 açık / 6 | 5 | 2026-12-23 |
 | [ABD–İran savaşı, Körfez ve Hürmüz](abd-iran-savasi/HIKAYE.md) | jeopolitik | 8 açık / 8 | 17 | 2026-12-25 |
 | [ABD'de demokratik kurumlar ve basın özgürlüğü](abd-kurumlar/HIKAYE.md) | göç ve toplum | 2 açık / 3 | 2 | 2026-12-18 |
 | [ABD tarifeleri ve küresel ticaret](abd-tarifeler/HIKAYE.md) | Ekonomi | 1 açık / 1 | 2 | 2026-12-13 |
-| [Afganistan–Pakistan sınır çatışması](afganistan-pakistan/HIKAYE.md) | catisma | 0 açık / 0 | 0 | 2026-12-09 |
+| [Afganistan–Pakistan sınır çatışması](afganistan-pakistan/HIKAYE.md) | catisma | 0 açık / 0 | 0 | 2026-12-25 |
 | [Asya piyasalarında satış ve müdahaleler](asya-piyasalar/HIKAYE.md) | şirketler/piyasa | 0 açık / 0 | 1 | 2026-11-26 |
 | [Belçika: hükümet ve bütçe krizi](belcika-siyaset/HIKAYE.md) | Avrupa siyaseti | 0 açık / 0 | 1 | 2026-12-12 |
 | [Buffett sonrası Berkshire](berkshire-buffett/HIKAYE.md) | ekonomi | 0 açık / 0 | 0 | 2026-12-02 |
@@ -29,9 +29,9 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 | [Otonom silahlar için uluslararası kural süreci](otonom-silahlar/HIKAYE.md) | teknoloji | 0 açık / 0 | 1 | 2026-11-23 |
 | [Petrol fiyatı ve Türkiye'de akaryakıt](petrol-akaryakit/HIKAYE.md) | enerji | 7 açık / 9 | 12 | 2026-12-22 |
 | [Rusya–NATO deniz ve hava sınırı gerilimi (Baltık, Polonya, Akdeniz)](rusya-nato-deniz/HIKAYE.md) | jeopolitik | 1 açık / 1 | 4 | 2026-12-24 |
-| [Rusya–Ukrayna savaşı ve ateşkes arayışı](rusya-ukrayna/HIKAYE.md) | jeopolitik | 5 açık / 6 | 11 | 2026-12-25 |
+| [Rusya–Ukrayna savaşı ve ateşkes arayışı](rusya-ukrayna/HIKAYE.md) | jeopolitik | 5 açık / 6 | 11 | 2026-12-26 |
 | [Salgınlar ve küresel sağlık (kızamık, kuş gribi, DSÖ)](salgin-saglik/HIKAYE.md) | sağlık | 1 açık / 1 | 1 | 2026-12-24 |
-| [Kritik altyapıya siber saldırılar ve devlet atıfları](siber-saldirilar/HIKAYE.md) | teknoloji | 8 açık / 9 | 8 | 2026-12-23 |
+| [Kritik altyapıya siber saldırılar ve devlet atıfları](siber-saldirilar/HIKAYE.md) | teknoloji | 8 açık / 9 | 8 | 2026-12-26 |
 | [Tayvan iç siyaseti ve Çin baskısı](tayvan-siyaset/HIKAYE.md) | siyaset | 0 açık / 0 | 0 | 2026-11-28 |
 | [Türkiye–ABD savunma: S-400 ve F-35](turkiye-abd-savunma/HIKAYE.md) | jeopolitik | 2 açık / 2 | 4 | 2026-12-25 |
 | [Türkiye ekonomisi: enflasyon, faiz, ücret, enerji tarifeleri](turkiye-ekonomi/HIKAYE.md) | türkiye ekonomisi | 8 açık / 12 | 4 | 2026-12-23 |

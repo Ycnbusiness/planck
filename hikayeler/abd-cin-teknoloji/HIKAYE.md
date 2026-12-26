@@ -42,6 +42,8 @@ ABD, Kasım'da Çin'e uzaktan hesaplama erişimini kısıtlayan yeni bir çip ku
 | 2026-12-17 | Çin Ticaret Bakanlığı | Ateşkesi uzatmak için ABD ile çalıştığını söyledi | gerilim ↓ | bedelli (resmî beyan) | orta | Fortune, Korea Times |
 | 2026-12-24 | Güç Okuma (tarama) | Aktörler: Pekin/MOFCOM (kontrol kararı), ABD Başkanı (çip yasası imza/veto), Kongre (yasa), Bessent/Greer (müzakere). Denge: iki bedelli uzatma sinyali + Başkan'ın yasaya çekincesi aşağı; tek kaynaklı misilleme raporu hafif yukarı → 10 Ocak'a kadar kontrol dönüşü %14 | denge ↓ | - | - | tarama 24.12 |
 | 2026-12-23 | ABD ve Çin | Ticaret ateşkesi 10 Temmuz'a kadar 6 ay uzatıldı; tarifeler yerinde | + | yüksek (resmî) | ağır | CNBC, AA, Korea Times |
+| 2026-12-25 | ABD Başkanı | Kongre'nin oybirliğiyle geçirdiği çip ihracat denetimi yasasını imzalayacağını söyledi (23.12'de 'göreceğiz' demişti) | kısıtlama ↑ | orta (kamuoyu önünde söz, imza yok) | ağır | NPR, Euronews, Bloomberg, Gizmodo |
+| 2026-12-25 | Çin | Yasa yürürlüğe girerse küresel tedarik zincirinde kaos uyarısı ve karşı önlem tehdidi | misilleme ↑ | düşük (söz) | orta | BBC, Al Jazeera, SCMP, Axios |
 
 ## Denge
 Kısıtlama yönü güçleniyor (bedelli kural + kaçakçılık bulgusu), ama Başkan'ın ticaret ateşkesine verdiği önem genel yasağı frenliyor: H200 askıya alma %29.

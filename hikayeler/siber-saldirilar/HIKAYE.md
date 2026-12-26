@@ -41,6 +41,7 @@ Kasım'da Batı'da kamu ve ticari altyapıya peş peşe siber olaylar yaşandı:
 | 14.12.2026 | Birleşik Krallık hükümeti | Haziran 2026 enerji sektörü siber saldırısını 'neredeyse kesin' değerlendirmesiyle Rusya FSB'sine (Centre 16) resmen atfetti, birime yaptırım açıkladı; Başbakan G20'de Putin'e sorunu açacağını söyledi | devlet atfı / caydırma | bedelli (yaptırım) | güçlü | Reuters, AP, DW, Guardian, Bloomberg, AA |
 | 2026-12-21 | ECB denetim kurulu (Tuominen) | Bankaların bu yıl ECB'ye 90 siber olay bildirdiği, geçen yılın iki katı olduğu açıklandı; evde sınırlı acil nakit önerildi | − | düşük (söyleşi) | orta | ECB, AFP |
 | 2026-12-23 | Paribu | Sıcak cüzdanlarda güvenlik olayı; TL ve kripto yatırma-çekme önlem olarak durduruldu, alım satım sürdü; 13–15 milyon dolar çıkış iddiası doğrulanmadı | Türkiye'de finansal siber olay ↑ | bedelli (hizmet durdu) | zayıf | BloombergHT, CNBC-e, Milli Gazete |
+| 2026-12-25 | Güney Kore Gümrük | Yapay zekâ destekli olduğundan şüphelenilen saldırıda yaklaşık 860 bin yolcunun verisinin açığa çıkmış olabileceğini açıkladı | siber ↑ | yüksek (resmî) | düşük | Reuters, AA, Al Jazeera |
 
 ## Denge
 Atıf yönüne hafif eğilim: olay sıklığı artıyor ve gemi hack soruşturması İran'ı adıyla gündeme getirdi; ama resmî atıf süreçleri haftalar-aylar sürüyor ve son üç olayın hiçbirinde atıf yok.

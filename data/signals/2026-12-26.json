@@ -1,0 +1,189 @@
+{
+ "date": "2026-12-26",
+ "scan_window": "25.12 07:00 → 26.12 07:00 TSİ",
+ "yontem": "Yöntem v2.2",
+ "hakem": {
+  "vadesi_gelen": [],
+  "kapanan": []
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 1,
+  "yesil": 4,
+  "not": "2031 endeksinde tek değişim: ABD–Çin teknoloji ayrışması 64→66. Ana akış: ABD Başkanı'nın çip ihracat yasasını imzalama sözü ve Çin'in karşı önlem uyarısı. Editör (ayrı alt çalıştırma) nv-3'ün Quant sorusu olduğunu, yayında kullanılamayacağını belirtti; gönderi yeni News sorusu pk-2026-12-26-cin-cip-karsilik (%40) üzerine yeniden kuruldu, nv-3 sicilde 61→74 güncellendi ama yayınlanmadı. Görev metni v1 (pekibiz.js, |Δ|×bağ×etki) diyor; önceki günler gibi TARAMA.md güncel kuralları (olaycevap2, S×K) uygulandı, eski puan bilgi için kaydedildi. WebFetch izinleri bu çalıştırmada yanıtsız kaldı; olgular akış kümeleri ve arama sonuçlarındaki birden çok bağımsız yayıncı başlığıyla doğrulandı, metinde ayrıntı bu başlıklarla sınırlı tutuldu."
+ },
+ "events": [
+  {
+   "id": "abd-cip-yasasi-imza",
+   "class": "SARI",
+   "risk": "abd-cin-teknoloji",
+   "delta": 2,
+   "sorular": {
+    "pk-2026-12-26-cin-cip-karsilik": [
+     null,
+     40
+    ],
+    "pb-2026-11-10-nadir-toprak": [
+     14,
+     20
+    ],
+    "dosya-2026-11-10-cin-nadir-toprak": [
+     11,
+     16
+    ],
+    "nv-3 (quant, yayında yok)": [
+     61,
+     74
+    ],
+    "risk-abd-cin-teknoloji": [
+     63,
+     66
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 1.69,
+   "K": 2,
+   "onem": 3.38,
+   "onem_eski": 4,
+   "turkiye_bagi": 1,
+   "etki": 2,
+   "event": "ABD Başkanı 25.12'de, Kongre'nin oybirliğiyle geçirdiği ve 21.12'de Beyaz Saray'a gönderilen çip ihracat denetimi yasasını (Export Controls Modernization Act) imzalayacağını söyledi; 23.12'de kararsızdı. Yasa ileri çipleri lisansa bağlıyor, en güçlülerini belirli Çinli kuruluşlara yasaklıyor, müttefik hizalaması ve çip takibi getiriyor. Çin tedarik zincirinde kaos uyarısı yaptı, karşı önlem duyurdu. İmza yok.",
+   "rationale": "Yeni soru S=0,69 (asgari) + nadir toprak LR 1,5 (0,41) + nv-3 LR 1,8 (0,59) = 1,69 × K2 = 3,4 → ana akış. 2031 riski +2 (yasal, kalıcı ayrışma adımı; imza bekleniyor).",
+   "sources": [
+    "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+    "https://www.euronews.com/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai-chips",
+    "https://gizmodo.com/trump-says-hell-sign-chip-export-bill-china-warns-of-countermeasures-2000856708",
+    "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+    "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill",
+    "https://scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
+    "https://abc7ny.com/story/see-trump-noncommittal-signing-chip-export-control-bill-congress-passed-unanimously/20189097"
+   ],
+   "klasor": "posts/2026-12-26-abd-cip-yasasi-imza",
+   "hikaye": "abd-cin-teknoloji"
+  },
+  {
+   "id": "finlandiya-yeni-ihlal",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-25-finlandiya-madde4": [
+     20,
+     25
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.26,
+   "K": 1,
+   "onem": 0.26,
+   "onem_eski": 0,
+   "turkiye_bagi": 1,
+   "etki": 2,
+   "event": "Finlandiya, düşürülen cismin büyük olasılıkla Rus seyir füzesi olduğunu açıkladıktan sonra 25.12'de bir Rus askerî hava aracının hava sahasını ihlal ettiğinden şüphelendiğini bildirdi. 4. madde talebi yok.",
+   "rationale": "Ön-otopsideki 'yeni ihlal' koşulu kısmen gerçekleşti; LR 1,3 → %25. Dosya.",
+   "sources": [
+    "https://www.ctvnews.ca/world/russia-ukraine-war/article/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/",
+    "https://www.upi.com/Top_News/World-News/2026/12/25/finland-suspects-Russian-military-craft-violating-airspace/3241798238255",
+    "https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html",
+    "https://www.kyivpost.com/post/93989"
+   ],
+   "hikaye": "rusya-ukrayna"
+  },
+  {
+   "id": "noel-ateskesi-bitti-kiev",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-W46-2": [
+     8,
+     5
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 2,
+    "puan": 3
+   },
+   "S": 0.51,
+   "K": 1,
+   "onem": 0.51,
+   "onem_eski": 0,
+   "turkiye_bagi": 1,
+   "etki": 1,
+   "event": "48 saatlik Noel ateşkesi bitti; Rus füzeleri Kiev'de konut ve altyapıyı vurdu, iki ölü bildirildi; taraflar ihlal suçlamalarını sürdürdü.",
+   "rationale": "Yıl sonu ateşkes sorusu 5 gün kala LR 0,6 → %5. Dosya.",
+   "sources": [
+    "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i",
+    "https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html"
+   ],
+   "hikaye": "rusya-ukrayna"
+  },
+  {
+   "id": "guney-kore-gumruk-siber",
+   "class": "YEŞİL",
+   "risk": "siber",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-W46-1": [
+     40,
+     40
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "onem_eski": 0,
+   "turkiye_bagi": 0,
+   "etki": 1,
+   "event": "Güney Kore gümrük idaresi, yapay zekâ destekli olduğundan şüphelenilen saldırıda yaklaşık 860 bin yolcunun verisinin açığa çıkmış olabileceğini açıkladı.",
+   "rationale": "Eğilimi doğruluyor, sayı oynamıyor. Dosya.",
+   "sources": [
+    "https://www.aa.com.tr/en/economy/south-korea-suspected-ai-assisted-cyberattack-may-have-exposed-860-000-travelers-data/4170814",
+    "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea"
+   ],
+   "hikaye": "siber-saldirilar"
+  },
+  {
+   "id": "iran-tanker-mayin-iddiasi",
+   "class": "İZLEME",
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-11-18-brent-90-yilsonu": [
+     39,
+     39
+    ]
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 2,
+   "etki": 2,
+   "event": "İran, Hürmüz'ün batısında iki tankerin daha mayına çarpıp alev aldığını iddia etti (AA aktarımı); bağımsız teyit (UKMTO, armatör) bulunamadı. Piyasalar kapalı.",
+   "rationale": "Tek kaynaklı iddia (İran); olgu olarak kullanılmadı.",
+   "sources": [
+    "https://www.aa.com.tr/en/middle-east/iran-says-2-tankers-hit-mines-catch-fire-west-of-strait-of-hormuz/4171412"
+   ],
+   "hikaye": "abd-iran-savasi"
+  }
+ ],
+ "zayif_sinyal_notu": "Japonya rekor savunma bütçesi (AP, AA, Bloomberg), İran'ın Avustralya donanmasını terör örgütü ilan etmesi (AA, Guardian), ABD'nin antrasit kömürüne %100 tarife (AA, The Hill), Sırbistan'da pazar günkü cumhurbaşkanlığı seçimi öncesi patlayıcı fabrikası patlamaları (AP) — sicil oynatmadı, Dosya'ya alınmadı."
+}
