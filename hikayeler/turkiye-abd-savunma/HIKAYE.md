@@ -30,6 +30,7 @@ Türkiye 2019'da Rus S-400'lerini aldığı için F-35 programından çıkarıld
 | 2026-12-24 | Reuters (iki isimsiz kaynak, biri ABD'li yetkili) | S-400 parçaları paketleniyor, Endonezya'ya fiziksel devir saatler içinde başlayacak | devir yönünde | bedelsiz (isimsiz); Ankara/Cakarta teyit yok | orta | timesofisrael.com (Reuters) |
 | 2026-12-24 | MSB; Reuters | MSB S-400 sahiplikten çıkma sürecini başlattı; Reuters isimsiz kaynakla Endonezya'ya taşımanın başlayacağını yazdı, Cakarta doğrulamadı | + | yüksek (MSB) / orta (Reuters) | ağır | AA, Reuters, Jakarta Post |
 | 2026-12-26 | Endonezya (Reuters aktarımı) | Türkiye'den S-400 alma planı olmadığını ikinci kez açıkladı, devrin kendisine yapılmak üzere olduğu haberini reddetti; Ankara alıcıyı resmen açıklamadı | S-400 devri ↓ (Endonezya yolu zayıfladı) | bedelsiz (ret) | zayıf (LR 0,8) | Reuters/Yahoo, Türkiye Today |
+| 2026-12-26 | Endonezya | Türkiye'den S-400 alma planı olmadığını yeniden açıkladı; Ankara alıcıyı resmen açıklamadı | − | yüksek (resmî ret) | orta | Yahoo, A News, Türkiye Today |
 
 ## Denge
 Sözlü sinyaller iki başkentte de olumlu ama bedelli adım (resmî devir kararı, üçüncü ülke anlaşması, ABD feragat bildirimi) henüz yok; doğrulama şartı ve Ocak'taki Kongre değişimi hızı düşürüyor. Bu yüzden resmî devir kararı %25, CAATSA'nın kalkması %15 ile açıldı (02.12 öğle).

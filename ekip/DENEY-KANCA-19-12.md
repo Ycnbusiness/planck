@@ -70,4 +70,6 @@ Okuma kuralı: önce 'erişilen' (Instagram kaç kişiye gösterdi), sonra 'geç
 
   25.12 Türkiye konusu (S-400) aynı yaşta 23.12'nin (49) altında kaldı; 'Türkiye konusu bandı aşar' adayı tek başına tutmuyor. Bant 21.12'den beri ~45 civarında sabit; 20→21.12 arasında değişen şey açılış değil (ikisi de lead 0,6). 26.12 ölçümünde 'erişilen hesap' ve 'kaynak' ekranları bu kırılmanın dağıtımda mı olduğunu gösterecek.
 - 26.12: Sunucu üretilemedi. ElevenLabs hesabı 'past_due' (ödeme gecikmiş); iki ses üretimi 'failed' döndü. 7. gün olay Reel'i (olayreel v2, kapaklı) ile çıktı; deneyin son günü sunucu değil, ölçümde ayrı satır.
+- 26.12 akşam ham okuma (ızgara oynatma sayısı): 26.12 OLAY Reel'i (sessiz, 27 sn, kapaklı, yedek) ~10 saatte **133**; aynı yaşta sunucu Reel'leri 27–49 (22–25.12). 25.12: 36 · 24.12: 45 · 23.12: 74 · 22.12: 48 · 21.12: 47 · 20.12: 142 · 19.12: 151 · 18.12: 156.
+  Ne söylüyor: oynatma sayısı yalnızca kaç kez oynatıldığını ölçer. 21.12'den beri ~45 bandında olan hesap, sunucu yerine kısa olay Reel'i çıkınca tek günde taban seviyesine (~140–150) döndü. Bu, '21.12 sonrası hesap geneli dağıtım cezası' adayını zayıflatıyor; 'sunucu formatı (sesli, 43–52 sn) 21.12'den sonra dağıtılmıyor' adayını güçlendiriyor. İstisna: 20.12 sunucu 142 aldı. Tek gözlem; nedeni (format mı, süre mi, ses mi) istatistik ekranı ayırır.
 
