@@ -1,11 +1,14 @@
 {
- "guncelleme": "2026-12-26T13:46+00:00",
+ "guncelleme": "2026-12-26T14:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2129,
+ "kume_sayisi": 2128,
  "hatali_akislar": {
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 196,
+ "iki_kaynakli": 199,
  "kumeler": [
   {
    "baslik": "Donald Trump discusses Home Alone 2 and Iran in chats with children and military",
@@ -82,6 +85,79 @@
    ]
   },
   {
+   "baslik": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+   "kaynak_sayisi": 11,
+   "kaynaklar": [
+    "AP News",
+    "Anadolu (EN)",
+    "Euronews",
+    "Euronews.com",
+    "France 24",
+    "NPR World",
+    "Reuters",
+    "clickorlando.com",
+    "dailyliberal.com.au",
+    "newspressnow.com",
+    "oskaloosa.com"
+   ],
+   "ilk": "2026-12-25T10:46+00:00",
+   "son": "2026-12-25T19:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 23.5,
+   "linkler": [
+    {
+     "kaynak": "newspressnow.com",
+     "baslik": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+     "link": "https://www.newspressnow.com/news/world_news/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/article_92ffea39-ec81-5637-8d38-db810b9515a2.html",
+     "zaman": "2026-12-25T12:00+00:00"
+    },
+    {
+     "kaynak": "dailyliberal.com.au",
+     "baslik": "Ukraine , Russia trade blame amid Christmas truce",
+     "link": "https://www.dailyliberal.com.au/story/9414037/ukraine-russia-trade-blame-amid-christmas-truce/",
+     "zaman": "2026-12-25T12:00+00:00"
+    },
+    {
+     "kaynak": "oskaloosa.com",
+     "baslik": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+     "link": "https://www.oskaloosa.com/news/national_news/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/article_101c3891-e740-514d-ac77-6d1939f1b7dd.html",
+     "zaman": "2026-12-25T12:00+00:00"
+    },
+    {
+     "kaynak": "clickorlando.com",
+     "baslik": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+     "link": "https://www.clickorlando.com/news/world/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/",
+     "zaman": "2026-12-25T12:00+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+     "link": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+     "zaman": "2026-12-25T12:01+00:00"
+    },
+    {
+     "kaynak": "Euronews.com",
+     "baslik": "Russian attack kills 2 amid accusations of Christmas truce violations",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV3AzTktGOFo4eVdOa2V1Z0tFVlVmeHYyMFBsTGd2YzRnR2ZDY2VfekFnT0lUNGE2eW11ckZ0T1VyY0s0QzhLeXBCZ0Vwd29zenF4QkptbGVZZVpDUExvNTdQUXoxQzhteWI1Si1JRHd4TXFCcFBNWS03U1hnem9WWEVUR1AxOGJkRkxpcFR1WFJJQVByNW9iX05GQzRXc2hKT0xIMTVLbFR6RXVySjJmcFZpcURkeEhsQUdabVVyYlN2YklL?oc=5",
+     "zaman": "2026-12-25T15:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+     "zaman": "2026-12-25T15:59+00:00"
+    },
+    {
+     "kaynak": "NPR World",
+     "baslik": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+     "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+     "zaman": "2026-12-25T19:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
    "kaynak_sayisi": 9,
    "kaynaklar": [
@@ -149,76 +225,6 @@
      "baslik": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
      "zaman": "2026-12-25T23:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-   "kaynak_sayisi": 8,
-   "kaynaklar": [
-    "AP News",
-    "Al Jazeera",
-    "Euronews",
-    "Euronews.com",
-    "NPR World",
-    "clickorlando.com",
-    "newspressnow.com",
-    "oskaloosa.com"
-   ],
-   "ilk": "2026-12-25T10:46+00:00",
-   "son": "2026-12-26T01:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 17.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5",
-     "zaman": "2026-12-25T10:46+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-     "link": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i",
-     "zaman": "2026-12-25T11:15+00:00"
-    },
-    {
-     "kaynak": "newspressnow.com",
-     "baslik": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-     "link": "https://www.newspressnow.com/news/world_news/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/article_92ffea39-ec81-5637-8d38-db810b9515a2.html",
-     "zaman": "2026-12-25T12:00+00:00"
-    },
-    {
-     "kaynak": "oskaloosa.com",
-     "baslik": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-     "link": "https://www.oskaloosa.com/news/national_news/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/article_101c3891-e740-514d-ac77-6d1939f1b7dd.html",
-     "zaman": "2026-12-25T12:00+00:00"
-    },
-    {
-     "kaynak": "clickorlando.com",
-     "baslik": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-     "link": "https://www.clickorlando.com/news/world/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/",
-     "zaman": "2026-12-25T12:00+00:00"
-    },
-    {
-     "kaynak": "Euronews.com",
-     "baslik": "Russian attack kills 2 amid accusations of Christmas truce violations",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV3AzTktGOFo4eVdOa2V1Z0tFVlVmeHYyMFBsTGd2YzRnR2ZDY2VfekFnT0lUNGE2eW11ckZ0T1VyY0s0QzhLeXBCZ0Vwd29zenF4QkptbGVZZVpDUExvNTdQUXoxQzhteWI1Si1JRHd4TXFCcFBNWS03U1hnem9WWEVUR1AxOGJkRkxpcFR1WFJJQVByNW9iX05GQzRXc2hKT0xIMTVLbFR6RXVySjJmcFZpcURkeEhsQUdabVVyYlN2YklL?oc=5",
-     "zaman": "2026-12-25T15:01+00:00"
-    },
-    {
-     "kaynak": "NPR World",
-     "baslik": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-     "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-     "zaman": "2026-12-25T19:15+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-     "link": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
-     "zaman": "2026-12-26T01:45+00:00"
     }
    ]
   },
@@ -812,55 +818,6 @@
    ]
   },
   {
-   "baslik": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Euronews",
-    "France 24",
-    "Reuters",
-    "dailyliberal.com.au"
-   ],
-   "ilk": "2026-12-25T07:46+00:00",
-   "son": "2026-12-25T15:59+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 11.5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Ukraine and allies call on Russia to extend Christmas truce into January",
-     "link": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january",
-     "zaman": "2026-12-25T07:46+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Russia, Ukraine trade accusations of Christmas truce violations",
-     "link": "https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-trade-accusations-of-violating-christmas-ceasefire/4170864",
-     "zaman": "2026-12-25T10:46+00:00"
-    },
-    {
-     "kaynak": "dailyliberal.com.au",
-     "baslik": "Ukraine , Russia trade blame amid Christmas truce",
-     "link": "https://www.dailyliberal.com.au/story/9414037/ukraine-russia-trade-blame-amid-christmas-truce/",
-     "zaman": "2026-12-25T12:00+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-     "link": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
-     "zaman": "2026-12-25T12:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-     "zaman": "2026-12-25T15:59+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "US Debt Secretary : Iran Abbas Pazouki mocks Bessent over oil reserves , questions American  superpower  status",
    "kaynak_sayisi": 5,
    "kaynaklar": [
@@ -1134,6 +1091,46 @@
      "baslik": "Interview : Iranian business association eyes expanding trade with China",
      "link": "http://www.southeastasiapost.com/news/279524287/interview-iranian-business-association-eyes-expanding-trade-with-china",
      "zaman": "2026-12-25T10:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Guardian World",
+    "Reuters",
+    "The Guardian",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-26T02:16+00:00",
+   "son": "2026-12-26T14:01+00:00",
+   "hikaye": [],
+   "puan": 9,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Pakistan shuts down Al Jazeera bureau after dispute over coverage of deadly attack",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXBOdkN2TFFCM19pQkl4Vkk0RXpkUm1POVBtM2pyUXpzQTJXWjVydWZkU3R1cENNa1JxYmRpRDRXYUJCbDJkNE1RTDhyMFh3SVRvcEt2ZFBfdUtSbUQ1QUx6UUFSQkdKVlJ3M181aW1UcWhYazU0WHZxaU1ZcW1VRndYWWkxblBnTTNJdGFlaEVfQVA3aHpkT1J6TDFxWGt5UkpjV1dLN1pJLWswM1JvWnk2WdIBuAFBVV95cUxNTFlLckFiSmR3LUQ2cDFNNllMX1FveUZLOEtOa3g1UFJDRmxidEZ1WHEwa2lucS1VUGF0LWdKbDBDdkhoVHRoMDM3dzlUMzE5OFlCSXVWT0NaNkdWSzRCVjVYNjBtaWdiWGpZQ1l3ejhTN0dxSzZ4MzgzLUxobHpXLWpMaUwzUzZTcDFuNUcwWmY2Qno3RkFmcGJxVl9ha1A1YmJSdm1FYnBtd01nUnY2bi1jcHFsSlF1?oc=5",
+     "zaman": "2026-12-26T02:16+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWlpPY2NjTjI1OXlKR0Rack5HWmVaUVhIajhkNWNabkQ1Ull3dmdQUnFFZTI3SHQxanExZ3dqaVR1amo3WkhDcWVUM0NVbGYtTEwwT19zWlF0TU9PNGpGYm01T2x3SHlsX29vUmcydnlUSW1KQjZuZEpqVDFUX2daRmV1NHRCNjhxQk5VZk9QcVQyTV9KYzFGcUFRbzJhWVNmS0NOaFJ3WEFBNUVpcVNrZ25hbUVfTlBDaGNuQ3k0dER3cDltbWZCT2FDMUxCZTg?oc=5",
+     "zaman": "2026-12-26T11:46+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
+     "link": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+     "zaman": "2026-12-26T12:58+00:00"
+    },
+    {
+     "kaynak": "The Guardian",
+     "baslik": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTEF4RzVQLTdTVFR3aWVKQzJEb1FoN0NOVHYyNDlmRkphOWVma1kyd3p0cUZuUzJWN0NJUE5sVFJENlZMRUUyUnczMGkzeWlBREtqSkVrazBGYTdYRE4zREhGTG9aT1lYbmpocmpMeEZHbGd6ejRmX0p4ejlSOEMta2JSMHRIc25DRG9GMHliS1l3eGlQNHhYNTZTSi1TblNkM3RhS3kyb0tPQ2FRQURWMkZVRnVoM0lobi1qLVV4RVJMU2pIZGJzejBjVTBINGV0WldzQXF3dw?oc=5",
+     "zaman": "2026-12-26T14:01+00:00"
     }
    ]
   },
@@ -1778,41 +1775,6 @@
    ]
   },
   {
-   "baslik": "France to get accelerated access to pancreatic cancer treatment Rasonque",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Euronews",
-    "Euronews.com",
-    "© Justin Sullivan, Getty via AFP"
-   ],
-   "ilk": "2026-12-25T08:01+00:00",
-   "son": "2026-12-25T17:45+00:00",
-   "hikaye": [
-    "fransa-siyaset"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "Euronews.com",
-     "baslik": "Emmanuel Macron secures accelerated access in France to new pancreatic cancer drug Rasonque",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcE5iNnJvMVJmX3JualNmUEZva19kRXEtRGtVZlJfTnhKWmVKd29PTlk4U2dpZVVPbmZjcEhwRU5CaEtzSVhpVm9TUDNrSXJyLWZuX2E4S0VUVm9kVnhWOUN6WXhnNENJWFRMell6ZnJIaHYzNDVKeTNKYzF3TGVUMklXWFNQZmZqUGlmTWVkbFQ5NFdtWFhKV3RhMmhLaWRYenVsS1FVcUJjeV9zMzExN1N2WEpDUnc0TVFrLWNoT0ZyMTNV?oc=5",
-     "zaman": "2026-12-25T08:01+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Emmanuel Macron secures accelerated access in France to new pancreatic cancer drug Rasonque",
-     "link": "https://www.euronews.com/2026/12/24/emmanuel-macron-secures-accelerated-access-in-france-to-new-pancreatic-cancer-drug-rasonqu",
-     "zaman": "2026-12-25T14:46+00:00"
-    },
-    {
-     "kaynak": "© Justin Sullivan, Getty via AFP",
-     "baslik": "France to get accelerated access to pancreatic cancer treatment Rasonque",
-     "link": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque",
-     "zaman": "2026-12-25T17:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -1919,7 +1881,7 @@
    ]
   },
   {
-   "baslik": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+   "baslik": "Child among 7 Palestinians killed in Israeli attacks across Gaza",
    "kaynak_sayisi": 3,
    "kaynaklar": [
     "Al Jazeera",
@@ -1927,7 +1889,7 @@
     "Middle East Eye"
    ],
    "ilk": "2026-12-25T08:46+00:00",
-   "son": "2026-12-26T13:31+00:00",
+   "son": "2026-12-26T14:01+00:00",
    "hikaye": [],
    "puan": 7,
    "linkler": [
@@ -1948,39 +1910,78 @@
      "baslik": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
      "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
      "zaman": "2026-12-26T13:31+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Child among 7 Palestinians killed in Israeli attacks across Gaza",
+     "link": "https://www.aa.com.tr/en/middle-east/child-among-7-palestinians-killed-in-israeli-attacks-across-gaza/4171587",
+     "zaman": "2026-12-26T14:01+00:00"
     }
    ]
   },
   {
-   "baslik": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
+   "baslik": "Sale of Meta smart glasses banned in Netherlands",
    "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Guardian World",
-    "Reuters",
-    "The Times of Israel"
+    "BBC Business",
+    "BBC World",
+    "DW.com"
    ],
-   "ilk": "2026-12-26T02:16+00:00",
-   "son": "2026-12-26T12:58+00:00",
+   "ilk": "2026-12-25T14:16+00:00",
+   "son": "2026-12-26T14:01+00:00",
    "hikaye": [],
    "puan": 7,
    "linkler": [
     {
-     "kaynak": "The Times of Israel",
-     "baslik": "Pakistan shuts down Al Jazeera bureau after dispute over coverage of deadly attack",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXBOdkN2TFFCM19pQkl4Vkk0RXpkUm1POVBtM2pyUXpzQTJXWjVydWZkU3R1cENNa1JxYmRpRDRXYUJCbDJkNE1RTDhyMFh3SVRvcEt2ZFBfdUtSbUQ1QUx6UUFSQkdKVlJ3M181aW1UcWhYazU0WHZxaU1ZcW1VRndYWWkxblBnTTNJdGFlaEVfQVA3aHpkT1J6TDFxWGt5UkpjV1dLN1pJLWswM1JvWnk2WdIBuAFBVV95cUxNTFlLckFiSmR3LUQ2cDFNNllMX1FveUZLOEtOa3g1UFJDRmxidEZ1WHEwa2lucS1VUGF0LWdKbDBDdkhoVHRoMDM3dzlUMzE5OFlCSXVWT0NaNkdWSzRCVjVYNjBtaWdiWGpZQ1l3ejhTN0dxSzZ4MzgzLUxobHpXLWpMaUwzUzZTcDFuNUcwWmY2Qno3RkFmcGJxVl9ha1A1YmJSdm1FYnBtd01nUnY2bi1jcHFsSlF1?oc=5",
-     "zaman": "2026-12-26T02:16+00:00"
+     "kaynak": "DW.com",
+     "baslik": "Meta ordered to stop selling smart glasses in the Netherlands",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFRLeUc2VXRxSGs1YWtvRzZmN0NtMG1sZkJmakZkaWM3cHplbEFOTXE2alBvREw3VjZjT3dwWVVUNUtpSDRBTnVLdW1fNzhkNTJsRFZUWkVnaXprNWY4aWUzLTRrQUZObGFWVlhpemhSTnB2TFBCMENJX3lnOTBFcV9Wc2xFQzM5eGNOVDJENGdfWGJqSEgzTmJB0gGaAUFVX3lxTE5CQkJfNXhjUk45dkZ3QXNjWm9sVE02c2p0blJVS294MnlhMHJoOGsxaGJscnJqNGxnZGdfcDdDcy1KMXM5X1hWWVhqWmVDLWtEMnJHa0JfQXpLZEhGN1ZGS3FpdWJ0V1dBY2p0Nm1lV2VZR0duZzlEM3cxVjVSaG84TTN6YUpaUktOOVNhS2Rnbmx4NXE1djA1aGc?oc=5",
+     "zaman": "2026-12-25T14:16+00:00"
     },
     {
-     "kaynak": "Reuters",
-     "baslik": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWlpPY2NjTjI1OXlKR0Rack5HWmVaUVhIajhkNWNabkQ1Ull3dmdQUnFFZTI3SHQxanExZ3dqaVR1amo3WkhDcWVUM0NVbGYtTEwwT19zWlF0TU9PNGpGYm01T2x3SHlsX29vUmcydnlUSW1KQjZuZEpqVDFUX2daRmV1NHRCNjhxQk5VZk9QcVQyTV9KYzFGcUFRbzJhWVNmS0NOaFJ3WEFBNUVpcVNrZ25hbUVfTlBDaGNuQ3k0dER3cDltbWZCT2FDMUxCZTg?oc=5",
-     "zaman": "2026-12-26T11:46+00:00"
+     "kaynak": "BBC World",
+     "baslik": "Sale of Meta smart glasses banned in Netherlands",
+     "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-26T14:01+00:00"
     },
     {
-     "kaynak": "Guardian World",
-     "baslik": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
-     "link": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
-     "zaman": "2026-12-26T12:58+00:00"
+     "kaynak": "BBC Business",
+     "baslik": "Sale of Meta smart glasses banned in Netherlands",
+     "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-26T14:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "South African fitness influencer Sbahle Mpisane found stabbed to death",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Al Jazeera",
+    "BBC",
+    "BBC World"
+   ],
+   "ilk": "2026-12-25T17:16+00:00",
+   "son": "2026-12-26T14:01+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+     "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-25T17:16+00:00"
+    },
+    {
+     "kaynak": "BBC",
+     "baslik": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fSC00em1PaEczYmlUd3hDbkdUbVp4bXd0NC1zS1M0ZWVUdVg5dGV0QmZsUi1uY2NtM2xEdUxDTUl1MWlrYUU0QXVQQlJPZVZzMEZ0UGlVVjIyM0U?oc=5",
+     "zaman": "2026-12-25T21:15+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "South African fitness influencer Sbahle Mpisane found stabbed to death",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
+     "zaman": "2026-12-26T14:01+00:00"
     }
    ]
   },
@@ -2353,6 +2354,62 @@
      "baslik": "Çeyrek, gram ve yarım altın fiyatları bugün ne kadar? (26 Aralık 2026 güncel altın satış fiyatları)",
      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcFZxTE90Z0lEbS1xQzNUV2V4Nll1dDlSN2RtZG83b0VaLUZ0dTR2ZmdwaGM4WVpTTERodnM5dU43dnNDa1UydlBPWXhLaDEwNHE3UndkUVVDaG02SlZTMHlJUk41MnBLTk41OXJlV2NaSFFlU2w2czZtWFlFLU5jSzdnRGhEdzdSaTZxWVE4bVU4c2JIRWNab2dhRW9wN2FxUmVmZklnMnE5TmY1am0tSzJvVkJpWjhjU0RFMXBwUVhoVTRZRXQzeXhjVHlGRG45OTRTdkhfQTI2QUs0REVNcDFPQU4?oc=5",
      "zaman": "2026-12-26T08:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-26T13:01+00:00",
+   "son": "2026-12-26T14:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Iraq orders security deployment across Baghdad amid Kataib Hezbollah threats",
+     "link": "https://www.aa.com.tr/en/middle-east/iraq-orders-security-deployment-across-baghdad-amid-kataib-hezbollah-threats/4171794",
+     "zaman": "2026-12-26T13:01+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+     "link": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+     "zaman": "2026-12-26T14:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "North Korea's Kim opens ski resort in tourism drive",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "DW",
+    "Reuters"
+   ],
+   "ilk": "2026-12-25T23:31+00:00",
+   "son": "2026-12-26T13:47+00:00",
+   "hikaye": [
+    "kore-yarimadasi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "North Korea's Kim marks ski resort opening as 'revolutionary' success",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNUxnMEt3ckxqUVdZS1h3WWl3STI4MzNYOGpsdU1sTk5teEhEallONno0dU5faERuZmFZYUpPOVFaUUM5YVB4ODhaay1nYkwya0piM3BScEVQOFNOd3Jid3JUSXpDZ0xTbEs1UnhzTHBTM1k5N0ZoVjZ6dVFNUGFPYkJQZnVIZlE4UU0xdzJ2c2l4VFZmczZsdTBiMlJlSnFPbS15LW56YkQ4RVFadFRXUTlkYlpTc3kzdWc?oc=5",
+     "zaman": "2026-12-25T23:31+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "North Korea's Kim opens ski resort in tourism drive",
+     "link": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-26T13:47+00:00"
     }
    ]
   },
@@ -3020,6 +3077,34 @@
    ]
   },
   {
+   "baslik": "Kyiv Comes Under Ballistic Missile Attack After Christmas Truce",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-26T01:45+00:00",
+   "son": "2026-12-26T01:45+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+     "link": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+     "zaman": "2026-12-26T01:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Kyiv Comes Under Ballistic Missile Attack After Christmas Truce",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVldKaXhQV2Q2QjRxbFd1T3l5RU5wRlAtSTZJSFVrSmJKRzFXbEFrbzNZYVUzVnJCN1Nhb3luMktyRFROMWgtV1dyRDVIamFVTklqWFAtQlJFVHRRb0lZZmFpRktQU0RuSmNGRm52LTFMRjAzTDVBU2dsY1NCc0lnWEVYZTh3cHJZYURqRU8wOW1naXc1YUpiWE1YeDBPR2trNm9rb3lwcGlnR09SRWlGNUpVS3o?oc=5",
+     "zaman": "2026-12-26T01:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Packers LB Zaire Franklin says his family was threatened after play with Bears RB Kyle Monangai",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3383,6 +3468,34 @@
      "baslik": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5",
      "zaman": "2026-12-25T19:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "France to get accelerated access to pancreatic cancer treatment Rasonque",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Euronews",
+    "© Justin Sullivan, Getty via AFP"
+   ],
+   "ilk": "2026-12-25T14:46+00:00",
+   "son": "2026-12-25T17:45+00:00",
+   "hikaye": [
+    "fransa-siyaset"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "Emmanuel Macron secures accelerated access in France to new pancreatic cancer drug Rasonque",
+     "link": "https://www.euronews.com/2026/12/24/emmanuel-macron-secures-accelerated-access-in-france-to-new-pancreatic-cancer-drug-rasonqu",
+     "zaman": "2026-12-25T14:46+00:00"
+    },
+    {
+     "kaynak": "© Justin Sullivan, Getty via AFP",
+     "baslik": "France to get accelerated access to pancreatic cancer treatment Rasonque",
+     "link": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque",
+     "zaman": "2026-12-25T17:45+00:00"
     }
    ]
   },
@@ -4089,6 +4202,84 @@
    ]
   },
   {
+   "baslik": "Peru landslide death toll climbs to 64 as rescue operations continue",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "BBC"
+   ],
+   "ilk": "2026-12-25T13:46+00:00",
+   "son": "2026-12-26T14:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "BBC",
+     "baslik": "Peru landslide death toll jumps as rescue efforts continue",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUZF9GdVQ1MWV1ZklZZk5OS3VkX2dDMXdNYTV3WC1DN3c4UXNIZ0FMeU9NN2FlLVktbXlvY3UtVi04aFdsZWxpQWZEemdER0VTd1VjajhCYUl0dm8?oc=5",
+     "zaman": "2026-12-25T13:46+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Peru landslide death toll climbs to 64 as rescue operations continue",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOVRtME82V1EzOFkyOTVUek0wQVBaTmhMSjQ0ZzF6WmJJRllqS2JCLWZxUXFOWEhMNF9ZSVoyR3dacV9fZHk1YmNmYTd3R2hHZVZodXQ2S2dna25pSGFQWUZjT2VBVGpOdlplcmxsaTZIS2NhcDVYSEg2UEl4MldnMGprOURzUUFyZ1FtRFBKeVlUcWVZbE5ndS04c21nQno4aHI3cWRvLVRPd2NqblM00gG0AUFVX3lxTE5VU1RiMVlrYnJBczhJZnV5STdoN2JvakxYSkdLSS0xNnZJbkxuNElLWmxRdGxBUkQyZm9fcDNCRjBjMUFuOTNmNU42LXVWUkJPMUNCOXNFc0JIRDh1Sl94NGhTazliUkxlQUg3Qi1lUERMbl95MUlmaXVUSVFfVV96OVV3a0p5TzFQUTFabEtyaDhuZHNWMkYzcVV2RlZvZjREZzN2UWlNcWdrNGtYMUJMbC03TA?oc=5",
+     "zaman": "2026-12-26T14:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "The Motley Fool",
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-26T09:15+00:00",
+   "son": "2026-12-26T14:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "The Motley Fool",
+     "baslik": "4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaWZfZDVQNUJRal8wb2wzbWFHSzN6dldXaEwyaExEcUJZenRWTURYd21MTmdIUkxTN0VLMmNyZlp6dk5UY2h1dVZBbnhaVXVzSUVhaXVxNGVjVG9ybnBRRVNROWhOOElfNktHSzkwME1Fb05tbk93Wm1kQWVmZUZLVHVzd0tUbWlOQVlwUHVrUUJDQkNwMUkxcE1n?oc=5",
+     "zaman": "2026-12-26T09:15+00:00"
+    },
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd2xvdEdJYWxhYU5xZEk3QUNkTm9fbzNaUDRtZmhiMDdiRzhxVlM2Q3FqSDEzeTkwZXJxVDlLbVB3NHRFcmxlTDRGV0R4WURhWUZrS0VncU9nbE1MTTFmNGpOZHRpVDZ3Qk9ZQjdhVlp5bDJGcE9iTDRtSDU2RnNHR0VZeGZUcEp5VnI5SzNpU3NFUQ?oc=5",
+     "zaman": "2026-12-26T14:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Buffett's children remain in control at Berkshire... for now",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-26T14:01+00:00",
+   "son": "2026-12-26T14:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Buffett's children remain in control at Berkshire... for now",
+     "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+     "zaman": "2026-12-26T14:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Buffett's children remain in control at Berkshire... for now",
+     "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+     "zaman": "2026-12-26T14:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "U.K. Prime Minister Responds After Milei Suggests Trump Will Help Argentina ‘Recover’ Falkland Islands",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4719,32 +4910,6 @@
    ]
   },
   {
-   "baslik": "Republicans are losing faith in the economy under Trump, surveys show",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC",
-    "CNBC Top"
-   ],
-   "ilk": "2026-12-25T08:01+00:00",
-   "son": "2026-12-26T08:31+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "CNBC",
-     "baslik": "Republicans are losing faith in the economy under Trump, surveys show",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2OF9xS09OTUVnNWNFbWdLZWd0QVJxNUtUUjdrTGRvXzZUS001dzMtQmhfR1ZNWF9HMjkzaDR2dFZ3Z3ZzbW5vNXFzakE0MDc2NXJiR2kyOFdDVFpIaXZjeFFBNzFWNzRLZnM1NGV2Mk9id05meVg1RWJFYk80QdIBgwFBVV95cUxPbVBwWHVPbG9SVGU5VXpSZnVXM0EtNXJ3MGhCeXNZSkttaEJXSmJrN21HczMxWEVKYXRET2NJZFZ4MEZoN0wxc3hTM3RfT1A3V1M1WHNpZkswNzRqWU16cmp1SUM5OFhLcFZwbGlUU2RuOGZOVmh1OVBSajhxa3J5VFZmYw?oc=5",
-     "zaman": "2026-12-25T08:01+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Republicans are losing faith in the economy under Trump, surveys show",
-     "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
-     "zaman": "2026-12-26T08:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4819,6 +4984,90 @@
      "baslik": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
      "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
      "zaman": "2026-12-26T08:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Could hackers take control of your car?",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "BBC Business"
+   ],
+   "ilk": "2026-12-26T14:01+00:00",
+   "son": "2026-12-26T14:01+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "BBC Business",
+     "baslik": "Could hackers take control of your car?",
+     "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-26T14:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Cumhurbaşkanı Erdoğan, İzmir'e yeni projeleri açıkladı: \"Tarihi dönüm noktası\"",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "NTV Haber"
+   ],
+   "ilk": "2026-12-26T14:01+00:00",
+   "son": "2026-12-26T14:01+00:00",
+   "hikaye": [
+    "turkiye-abd-savunma"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "NTV Haber",
+     "baslik": "Cumhurbaşkanı Erdoğan, İzmir'e yeni projeleri açıkladı: \"Tarihi dönüm noktası\"",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUR6dWV3aXJfN0dYWUU4TFJTeUJ5MGR2OUg2VUFCWkRBaS1FRm1lZkhNbWdTX3lOVTdiZ2h0bUlka25RaFBVdHlCRkROWUJuRkZ3cmFPRV9VekpIUzZMRnVKTWpQc0R4d2xDenZEcDBaSVhTbmZ5Tm9NLWQ5V3VQLUE4bmctSEZ0dmxub3FYWjl5eDhtbG9uUFZJMW5CV29hYXUyaFpn0gGrAUFVX3lxTFBQSlp4ZENJWGNsbV9FNWpiM3VybFhHTnh6NzN3empFSUNCMFVXdlBKYkRjbE14MDZFMkpPVzE0VkhIdlFkS3dyTVdXb1R3dl9tNGsyMnAzRDVLa1NJMnY1VURhUFo1Vnl0bXZYTXZudkR0Z1NkWDljblNDX0NCVkNFOXA0amNocFFoQzZ0dl80cFN4eHE2eXRvS25xMUh1aTJKV0JyS1RoSVBqQQ?oc=5",
+     "zaman": "2026-12-26T14:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Thousands without heating in Kyiv as Russia resumes strikes",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Yahoo"
+   ],
+   "ilk": "2026-12-26T14:01+00:00",
+   "son": "2026-12-26T14:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Yahoo",
+     "baslik": "Thousands without heating in Kyiv as Russia resumes strikes",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDE2MGVlMEZLNENxdTZBbWdMNDZtajIzWmVBdXJHZzVrNnhoVUYxZDR6cmhRcHM3aEsxZ0ZLZzc1Yy1seFVMRktHem9za1FPRmlBMGp6LW9tOGpUNHdFaUVMV0V2cWJHTEJQeC1adjk4TTNXai1sN1JYTU9CWnVNZHo4c1VXT2J1NWlLVWtYX2lyUFJyYm1EcmZSTDV3TTNN?oc=5",
+     "zaman": "2026-12-26T14:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Donald Trump Says ‘I Don’t Want to Preside over a Depression’ When Asked if He Bet on the Wrong Horse by Backing Nvidia CEO Jensen Huang’s Return",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-26T14:01+00:00",
+   "son": "2026-12-26T14:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Donald Trump Says ‘I Don’t Want to Preside over a Depression’ When Asked if He Bet on the Wrong Horse by Backing Nvidia CEO Jensen Huang’s Return",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ3hUbDJRWmdmc08yMVIzYlpJRzhuSUV6LXN6WmNZUkhpZEcyUU9jWmlxdzAzbWh2NXI3SktzWUJ3dFhxWk9aMDNWVDQ1VmJYSEVyQkZvbU14X0hVMnBDaXBOSm0yMWN5YnE0VVhPenNHbVdMSHpmN19TekpZR0x5aDZGS1ZPZmNBOUw0YWloSWhuZw?oc=5",
+     "zaman": "2026-12-26T14:01+00:00"
     }
    ]
   },
@@ -5965,248 +6214,6 @@
      "baslik": "ATAM Başkanı Prof. Dr. Ahmet Kılınç: Atatürk'ün niyeti Ankara'ya cuma günü ulaşmaktı, patlayan lastik bir gün geciktirdi",
      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOaFlWSXNoNmZHd015bXdvaEVJM2NRVERmbHBKUnJHc2JGM29TOWpGSVZiZkk4ZjVXbUNRXzFxOXNGQTVzcVc3VElzVTU3cVpVMjltcUkwRUZUb3FaeXhxaXhrbUZPRUtNRUtRNWNURlF1V0FGU3Q1TVNTdC1NUnVuVG90X3Z0Y1UtUWkzMHJKWlNTZUFfeXBSLVRneGlsWU5TeGFsMmJOYmF2N3FZekh6OTJLdXdwODdjWWRZT1dVTFZHQzJZNHVwRTI5cE1MYmFsMUpYVGZKMGZlSF85MmFXUnNBN3Z3Um9ONlZrSzln?oc=5",
      "zaman": "2026-12-26T10:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Endonezya, Türkiye'den S-400 hava savunma sistemi satın alma haberlerini yalanladı",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "BBC Türkçe"
-   ],
-   "ilk": "2026-12-26T10:16+00:00",
-   "son": "2026-12-26T10:16+00:00",
-   "hikaye": [
-    "turkiye-ekonomi",
-    "turkiye-abd-savunma"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "BBC Türkçe",
-     "baslik": "Endonezya, Türkiye'den S-400 hava savunma sistemi satın alma haberlerini yalanladı",
-     "link": "https://www.bbc.com/turkce/articles/crjee91111wqo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-26T10:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Beşiktaş'ta Türkiye Kupası sonrası Milot Rashica çıkmazı! - Beşiktaş - Spor Haberleri",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Milliyet"
-   ],
-   "ilk": "2026-12-26T10:16+00:00",
-   "son": "2026-12-26T10:16+00:00",
-   "hikaye": [
-    "turkiye-ekonomi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Milliyet",
-     "baslik": "Beşiktaş'ta Türkiye Kupası sonrası Milot Rashica çıkmazı! - Beşiktaş - Spor Haberleri",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWUs0cmlUU2owLS1SLWV5MzNNeDBTR3JvYlg0amx1Wk1XZlZEd2YtYm00Mjg4T0pLQ290eWVVQ2k3T3BfRWx2U09reERBaHRWUXoxR29IYlZ3b09DaFRrNGdnS3dJSm4zdWRfdjhyNmxJZjFzdjdUdGxOQTRDX214OWozTFlPaTlTUEdYR0dNNVBFV3UzalZRN05qZEZYVTQ?oc=5",
-     "zaman": "2026-12-26T10:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ukrainian mother determined to keep Christmas spirit alive despite war with Russia: \"They can't break us\"",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "CBS News"
-   ],
-   "ilk": "2026-12-26T10:16+00:00",
-   "son": "2026-12-26T10:16+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "CBS News",
-     "baslik": "Ukrainian mother determined to keep Christmas spirit alive despite war with Russia: \"They can't break us\"",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFFyV1V5Z1JwWm56QWc1Y2o1c0dHNl9jVDdEQWsyVjRlLWdWcnpoVWtKX1JnT1VfQ0NlVWh6UEVYb2lkUmlESWlBRHdEcmt6V3paREo5ZG55ZVhkamZMRDJadE53RHZmNTNfa0NmZjRTTlZuUTFRZGMtSWpVZW9jQ0dCUQ?oc=5",
-     "zaman": "2026-12-26T10:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Iran declares Australian navy a ‘terrorist organisation’ as war of words escalates",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "7NEWS"
-   ],
-   "ilk": "2026-12-26T10:16+00:00",
-   "son": "2026-12-26T10:16+00:00",
-   "hikaye": [
-    "abd-iran-savasi",
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "7NEWS",
-     "baslik": "Iran declares Australian navy a ‘terrorist organisation’ as war of words escalates",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYnRWWHNyX1JhMXhkVXk1X2lZeE5XVkl4Tm5GQjlmY2pabW9NVkxVQkxha3hLZnhXSGVKQmFHT1pJcHFieEZXY0l0RHBXYWF5b0FjeC15b3BnRi1GUEt3eHoyUU1XNXZ4N1BhcDVSdjV3S21fWjVYOXdaM3R2bk1QWlpVaHBzM2JLRERtMDYweDVUR3E1RFpwUHJPSF9DRkJJVDlXWWc5amNWd0hTUDdnNV9KUzVQTzdybkVaOUh0Znp0dldtS3RkbQ?oc=5",
-     "zaman": "2026-12-26T10:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "How AI companies can avoid paying their fair share",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "NPR"
-   ],
-   "ilk": "2026-12-26T10:16+00:00",
-   "son": "2026-12-26T10:16+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "NPR",
-     "baslik": "How AI companies can avoid paying their fair share",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSWxoU3NkYjl0ZFRKUk5TWnQzRU1YTVN1VWlSMFhmOUZwLU12U3pTRVBBUlRUWmMxMmtKOGN1NmxHcjF3YWpxQ0xrWVV5MUVUWmhSQm1aRC00VVpHUkc4RGxMcWJCbFVwTS1oeFVkN1JnSHVxd1R5VFh2aFJxY2RlOW1BdFMwOGZBc0hFSXg3Tm1nYTRtaWg4QkpPYXY4SlNWeWFNTGUyRllaMUwweDNROHJLYkc2czJ4?oc=5",
-     "zaman": "2026-12-26T10:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Suspected Russian plane near Porvoo",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "France 24"
-   ],
-   "ilk": "2026-12-26T10:01+00:00",
-   "son": "2026-12-26T10:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "France 24",
-     "baslik": "Suspected Russian plane near Porvoo",
-     "link": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
-     "zaman": "2026-12-26T10:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "High-level Iraqi political, security delegation in Tehran for talks on regional developments",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-26T10:01+00:00",
-   "son": "2026-12-26T10:01+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "High-level Iraqi political, security delegation in Tehran for talks on regional developments",
-     "link": "https://www.aa.com.tr/en/middle-east/high-level-iraqi-political-security-delegation-in-tehran-for-talks-on-regional-developments/4171629",
-     "zaman": "2026-12-26T10:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "'Unique opportunity' — Europe wants Christmas ceasefire in Ukraine to last beyond holidays",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-26T10:01+00:00",
-   "son": "2026-12-26T10:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "'Unique opportunity' — Europe wants Christmas ceasefire in Ukraine to last beyond holidays",
-     "link": "https://kyivindependent.com/unique-opportunity-europe-wants-christmas-ceasefire-in-ukraine-to-last-beyond-holidays/",
-     "zaman": "2026-12-26T10:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Nexi Says Cyber Incident Affected About 42,000 Transactions",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-26T09:46+00:00",
-   "son": "2026-12-26T09:46+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Nexi Says Cyber Incident Affected About 42,000 Transactions",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdExYMWxfUTFGX2twRkM4NTJ4NjNnRnlyajgxcmpHZTlfNGZZWjhTd3MzWjlYbjdWRzd6YWZxc2FpV3hJLVNOeWlRQzBkWWp0amRGbVJ5Z095LVphXzhyaFdsOG1jTS1FdC1Tc2FUaDF6VDVCZV9CNy1sbUdUenVLNXBZVUJkNHpTWlpjQ3F5cDRib2NWTl9McmdvWHc0UDZMaGJBVWoyNHplOWRuaFE4?oc=5",
-     "zaman": "2026-12-26T09:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Direxion Daily Magnificent 7 Bear 1X ETF (QQQD.N) | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-25T16:01+00:00",
-   "son": "2026-12-26T09:31+00:00",
-   "hikaye": [
-    "kripto"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Direxion Daily SpaceX Bear 2X ETF (LOFD.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wUER6RjVfdC1wY2tha3lTeHBROVM1N1N4N0otRlhwLVh1RWdTcW51RWMwTHJwSDVIVXlCaWhzdnlRRDkyZVkyMGlrOC03RXBuX3k3b19VeW4?oc=5",
-     "zaman": "2026-12-25T16:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Roundhill Magnificent Seven ETF (MAGS.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16aWJZNzM1bTBYdDFQamNQU0w3MDBMNTJGY2kteG5oRkZjWVUta2Z1d205VHdWS2dqYnpHUTJYY2RHVDlnaUhZdWxZMWFqUUlXVlEza2NXT1k?oc=5",
-     "zaman": "2026-12-25T16:16+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Direxion Daily Bitcoin Bull 2X ETF (BTCU.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6UEkwa0hNeS1xX21VMXdISW9GMm50a05SZVBiaHJnazRWX0hocXhqLW9ualJvQ1JUVlBUTW5OWWxpSlhfX0VZTE9OQ3NicU1BYlc0bVpYR0E?oc=5",
-     "zaman": "2026-12-25T17:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Direxion Daily Energy Bull 2X ETF (ERX.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXTnlXZ0ZsQV9GZVB1XzNBcG1jUW91dkN4clppSEZOaWJ2TU5YOWNuZWVQOURmSEhiZEI3cEtscWxqQnZwMVZ6eV9VMkIxU1hGVUJTWmd2SQ?oc=5",
-     "zaman": "2026-12-26T00:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Direxion Daily PANW Bull 2X ETF (PALU.O) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YUGRZdFlEamFQVFR4dFNHLU9QMzZGS2xRWVE0aDg5VjVsS0lUY3k3S2JHLWZHckx5VHV5MVJEaXFOWXlkeUJWb3NhYW4yTldSS252dFE5cGQ?oc=5",
-     "zaman": "2026-12-26T01:29+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Direxion Daily Magnificent 7 Bear 1X ETF (QQQD.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1Nm9FVFY1ZXVtQm1icW5aWlhqNFFJZGxNVUF3TEVXQVFFR0ktRXRFQkc3S3dVVEdCYTZiNFFiRzJKZGxpRGNHd1J4VlRGWDI2ekZuNzVPQXM?oc=5",
-     "zaman": "2026-12-26T09:31+00:00"
     }
    ]
   }
