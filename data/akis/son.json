@@ -1,11 +1,13 @@
 {
- "guncelleme": "2026-12-27T22:31+00:00",
+ "guncelleme": "2026-12-27T22:46+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2051,
+ "kume_sayisi": 2058,
  "hatali_akislar": {
+  "France 24": "HTTP Error 403: Forbidden",
   "Times of Israel": "HTTP Error 429: Too Many Requests",
   "Middle East Eye": "HTTP Error 429: Too Many Requests",
-  "Google News TR": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
  "iki_kaynakli": 248,
@@ -373,78 +375,6 @@
    ]
   },
   {
-   "baslik": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba – KTBB News , Weather , Talk",
-   "kaynak_sayisi": 14,
-   "kaynaklar": [
-    "AP News",
-    "Bloomberg.com",
-    "Politico",
-    "koco.com",
-    "ktbb.com",
-    "lasvegassun.com",
-    "leadertelegram.com",
-    "sitkasentinel.com",
-    "the-messenger.com",
-    "wbaltv.com",
-    "wlrn.org",
-    "wmtw.com"
-   ],
-   "ilk": "2026-12-26T23:01+00:00",
-   "son": "2026-12-27T13:45+00:00",
-   "hikaye": [],
-   "puan": 28,
-   "linkler": [
-    {
-     "kaynak": "wmtw.com",
-     "baslik": "70 , 000 gallons of diesel seized from ship headed to Cuba",
-     "link": "https://www.wmtw.com/article/dominican-republic-seizes-70000-gallons-of-diesel-headed-to-cuba/74797077",
-     "zaman": "2026-12-27T03:30+00:00"
-    },
-    {
-     "kaynak": "wbaltv.com",
-     "baslik": "70 , 000 gallons of diesel seized from ship headed to Cuba",
-     "link": "https://www.wbaltv.com/article/dominican-republic-seizes-70000-gallons-of-diesel-headed-to-cuba/74797077",
-     "zaman": "2026-12-27T04:00+00:00"
-    },
-    {
-     "kaynak": "wpbf.com",
-     "baslik": "70 , 000 gallons of diesel seized from ship headed to Cuba",
-     "link": "https://www.wpbf.com/article/dominican-republic-seizes-70000-gallons-of-diesel-headed-to-cuba/74797077",
-     "zaman": "2026-12-27T04:00+00:00"
-    },
-    {
-     "kaynak": "the-messenger.com",
-     "baslik": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba",
-     "link": "https://www.the-messenger.com/news/world/article_2276d6b2-d4e8-5d88-8496-a9a8cfa24522.html",
-     "zaman": "2026-12-27T04:00+00:00"
-    },
-    {
-     "kaynak": "leadertelegram.com",
-     "baslik": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba",
-     "link": "http://www.leadertelegram.com/news/world/dominican-republic-seizes-70-000-gallons-of-diesel-from-ship-headed-to-cuba/article_ab9eb852-dd4f-5d70-8f66-c32eee6ef330.html",
-     "zaman": "2026-12-27T04:00+00:00"
-    },
-    {
-     "kaynak": "koco.com",
-     "baslik": "70 , 000 gallons of diesel seized from ship headed to Cuba",
-     "link": "https://www.koco.com/article/dominican-republic-seizes-70000-gallons-of-diesel-headed-to-cuba/74797077",
-     "zaman": "2026-12-27T04:30+00:00"
-    },
-    {
-     "kaynak": "lasvegassun.com",
-     "baslik": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba - Las Vegas Sun News",
-     "link": "https://lasvegassun.com/news/2026/dec/26/dominican-republic-seizes-70000-gallons-of-diesel/",
-     "zaman": "2026-12-27T06:45+00:00"
-    },
-    {
-     "kaynak": "ktbb.com",
-     "baslik": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba – KTBB News , Weather , Talk",
-     "link": "https://ktbb.com/post/?p=1571052",
-     "zaman": "2026-12-27T13:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Arab News | Israel says struck  senior  Hezbollah military official in central Lebanon",
    "kaynak_sayisi": 13,
    "kaynaklar": [
@@ -513,6 +443,78 @@
      "baslik": "Arab News | Israel says struck  senior  Hezbollah military official in central Lebanon",
      "link": "https://www.arabnews.com/middle-east/hezbollah-says-its-chief-of-staff-abu-issa-killed-in-israeli-strike-on-mount-lebanon-3017873",
      "zaman": "2026-12-27T04:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba – KTBB News , Weather , Talk",
+   "kaynak_sayisi": 12,
+   "kaynaklar": [
+    "Politico",
+    "koco.com",
+    "ktbb.com",
+    "lasvegassun.com",
+    "leadertelegram.com",
+    "sitkasentinel.com",
+    "the-messenger.com",
+    "wbaltv.com",
+    "wlrn.org",
+    "wmtw.com",
+    "wpbf.com",
+    "wsvn.com"
+   ],
+   "ilk": "2026-12-27T01:01+00:00",
+   "son": "2026-12-27T13:45+00:00",
+   "hikaye": [],
+   "puan": 24,
+   "linkler": [
+    {
+     "kaynak": "wmtw.com",
+     "baslik": "70 , 000 gallons of diesel seized from ship headed to Cuba",
+     "link": "https://www.wmtw.com/article/dominican-republic-seizes-70000-gallons-of-diesel-headed-to-cuba/74797077",
+     "zaman": "2026-12-27T03:30+00:00"
+    },
+    {
+     "kaynak": "wbaltv.com",
+     "baslik": "70 , 000 gallons of diesel seized from ship headed to Cuba",
+     "link": "https://www.wbaltv.com/article/dominican-republic-seizes-70000-gallons-of-diesel-headed-to-cuba/74797077",
+     "zaman": "2026-12-27T04:00+00:00"
+    },
+    {
+     "kaynak": "wpbf.com",
+     "baslik": "70 , 000 gallons of diesel seized from ship headed to Cuba",
+     "link": "https://www.wpbf.com/article/dominican-republic-seizes-70000-gallons-of-diesel-headed-to-cuba/74797077",
+     "zaman": "2026-12-27T04:00+00:00"
+    },
+    {
+     "kaynak": "the-messenger.com",
+     "baslik": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba",
+     "link": "https://www.the-messenger.com/news/world/article_2276d6b2-d4e8-5d88-8496-a9a8cfa24522.html",
+     "zaman": "2026-12-27T04:00+00:00"
+    },
+    {
+     "kaynak": "leadertelegram.com",
+     "baslik": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba",
+     "link": "http://www.leadertelegram.com/news/world/dominican-republic-seizes-70-000-gallons-of-diesel-from-ship-headed-to-cuba/article_ab9eb852-dd4f-5d70-8f66-c32eee6ef330.html",
+     "zaman": "2026-12-27T04:00+00:00"
+    },
+    {
+     "kaynak": "koco.com",
+     "baslik": "70 , 000 gallons of diesel seized from ship headed to Cuba",
+     "link": "https://www.koco.com/article/dominican-republic-seizes-70000-gallons-of-diesel-headed-to-cuba/74797077",
+     "zaman": "2026-12-27T04:30+00:00"
+    },
+    {
+     "kaynak": "lasvegassun.com",
+     "baslik": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba - Las Vegas Sun News",
+     "link": "https://lasvegassun.com/news/2026/dec/26/dominican-republic-seizes-70000-gallons-of-diesel/",
+     "zaman": "2026-12-27T06:45+00:00"
+    },
+    {
+     "kaynak": "ktbb.com",
+     "baslik": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba – KTBB News , Weather , Talk",
+     "link": "https://ktbb.com/post/?p=1571052",
+     "zaman": "2026-12-27T13:45+00:00"
     }
    ]
   },
@@ -2792,41 +2794,6 @@
    ]
   },
   {
-   "baslik": "Hackers exploit Coinbase platform bug to steal 'small amount' of corporate cash, exchange says",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Fox Business",
-    "Reuters",
-    "Yahoo Finance"
-   ],
-   "ilk": "2026-12-26T23:16+00:00",
-   "son": "2026-12-27T09:01+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Coinbase says hackers exploited bug to steal corporate cash",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5",
-     "zaman": "2026-12-26T23:16+00:00"
-    },
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "Coinbase Hit as Hackers Take ‘Small Amount’ of Corporate Cash",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVVwN2VubHRXLUdyWmxxY050eUZlWVVRajlpbzZlZDRjNkp4NVhGRXNnelBZZ2Z5aW9kaVJUaEVZaVRuSEQyOE8xanZBT1lGcU1jbG5LeXVBWnQ2ekQ4MmVLSk5FNW5SUjc1bFV1bjg0Rlp1STQxbkoyd05pbGlubEZvTlJ1X2RkbmlXdWFodXRmbEJCSU5ycWIxdHY0aU0?oc=5",
-     "zaman": "2026-12-27T01:16+00:00"
-    },
-    {
-     "kaynak": "Fox Business",
-     "baslik": "Hackers exploit Coinbase platform bug to steal 'small amount' of corporate cash, exchange says",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVnZHdWdlNEtmNlRFV1ZqdzRqcFRYS0FfajB5UGk0bjBTQkdOVTRqX0tOaXhleE1iVlJoaHJieDNUdlkxS19NU3YtVDNOYkg2MHFQQVJ5aU9nejhHZzlSQ3NtekdFQW1FLXZHTXdOYk4tZTlnWUdYSmtXV3VVSzUxRGRlZXdybG1OR1RmSTYxSXhRQURmYXVRbUVQSEQ5cEVfQTk1M01YbUF0UVV0NktvMW8tTnJndVNtTS1nQ0d6RXdld9IBxwFBVV95cUxQazRhdXk1MzRzMndlalBRcFpfUjNfR1lVNl9RRFctQV9mc1g3X3h6SjdrclZWekpiN0pOWTdvNlUyQTBIMm8zV052b2lITWRlLVZTeXUxRXplRUh6R2lxQ0R2b0dvRGtiQ2lLdHhaX240czBwWHBCOVdtTUJfazllWi1QaHJPQ1hSQWZldUxJdWZOTmFfZjRRbzZTeXZ5c2lXYXhqalU5NW95NWY0VEZEc2R5akFJUjlLY3BpeThwR3d5MUJ6LVV3?oc=5",
-     "zaman": "2026-12-27T09:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "SK Hynix begins HBM4E chip production amid intensifying competition with Samsung",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2858,6 +2825,39 @@
      "baslik": "SK Hynix begins HBM4E chip production amid intensifying competition with Samsung",
      "link": "https://en.apa.az/ict/sk-hynix-begins-hbm4e-chip-production-amid-intensifying-competition-with-samsung-544724",
      "zaman": "2026-12-27T03:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump says he will let export-control bill become law without his signature",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World",
+    "Reuters"
+   ],
+   "ilk": "2026-12-27T21:46+00:00",
+   "son": "2026-12-27T22:46+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Trump says he will let export-control bill become law without his signature",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+     "zaman": "2026-12-27T21:46+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Trump says he will let export-control bill become law without his signature",
+     "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+     "zaman": "2026-12-27T22:46+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Trump says he will let export-control bill become law without his signature",
+     "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+     "zaman": "2026-12-27T22:46+00:00"
     }
    ]
   },
@@ -5585,6 +5585,32 @@
    ]
   },
   {
+   "baslik": "Sırbistan'da cumhurbaşkanlığı seçimi: Öğrenci Listesi'nin adayı Saicic, zaferini ilan etti",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC Türkçe",
+    "Cumhuriyet"
+   ],
+   "ilk": "2026-12-27T21:15+00:00",
+   "son": "2026-12-27T22:46+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "BBC Türkçe",
+     "baslik": "Sırbistan'da cumhurbaşkanı seçimi: Öğrenci hareketi zafer ilan etti",
+     "link": "https://www.bbc.com/turkce/articles/c65yyvdr8rp8o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-27T21:15+00:00"
+    },
+    {
+     "kaynak": "Cumhuriyet",
+     "baslik": "Sırbistan'da cumhurbaşkanlığı seçimi: Öğrenci Listesi'nin adayı Saicic, zaferini ilan etti",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQmhoMzJIS1RHR09BR0l4dUdZdXE0VjNHUXI5QXhxazE4cHlHbGo1WkRpbnFGN1c3UUU5aWhYQWJPS0hScWZ2cUhselptNDBOdDZBV3BkYzdmM0VjQWhCR2VyZmluaXN5Q2VWeVc2V0xtUHE0SnVBbDVIZy1Lc3RXdWtFdEk0RzdGOXZHSzc4MnlYSVZnM2s4UHlvNHZxbC1zSG9VeDQ1SzllWXJWdE1La2xERHlERGFNaGYwYXhKN1BaN3czcmtnUWhVaVM?oc=5",
+     "zaman": "2026-12-27T22:46+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Man arrested in 1970 killing of teen in Colorado",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -6387,28 +6413,87 @@
    ]
   },
   {
-   "baslik": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-   "kaynak_sayisi": 2,
+   "baslik": "L'Ukraine frappe une usine russe avec ses propres missiles, dit Zelensky - Reuters",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
+    "Reuters"
    ],
-   "ilk": "2026-12-27T15:01+00:00",
-   "son": "2026-12-27T16:31+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-27T22:46+00:00",
+   "son": "2026-12-27T22:46+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "CNBC Top",
-     "baslik": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-     "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-     "zaman": "2026-12-27T15:01+00:00"
-    },
+     "kaynak": "Reuters",
+     "baslik": "L'Ukraine frappe une usine russe avec ses propres missiles, dit Zelensky - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeWhsMFV6dVN2YmpTRzFoOWY1Q1VnWHZJMDFIcHh2ZXhyM3MwbzVDd25mTEZQQVRDYi1KUnlqS3pHVE4td2Q0MmZBck5xUkJXcDFocVJONUN5MXhXbFcxbmNfSjZUZzA3WjctcnRUaU5HT0VZZElrWTZBU0VlR2FKZXlROEZUcDRrM1hJRFQyV2ptRXU1LVhDMFRwRXI0dm05cmlfcmNSWU51NzBsZXllWHRBd1UyRDZWSnc?oc=5",
+     "zaman": "2026-12-27T22:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "WSJ"
+   ],
+   "ilk": "2026-12-27T22:46+00:00",
+   "son": "2026-12-27T22:46+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "tayvan-siyaset"
+   ],
+   "puan": 4.5,
+   "linkler": [
     {
-     "kaynak": "CNBC World",
-     "baslik": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-     "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-     "zaman": "2026-12-27T16:31+00:00"
+     "kaynak": "WSJ",
+     "baslik": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
+     "zaman": "2026-12-27T22:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "The Hacker News"
+   ],
+   "ilk": "2026-12-27T22:46+00:00",
+   "son": "2026-12-27T22:46+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "The Hacker News",
+     "baslik": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53TlV2c2x0YzNCZXIzc09UWEFOMVlPX1E3LTlKdGVlclM0NmwzY0R2R2VFMWRmUDE5ck0xVFdmeVBGaWJiSkZUNFFjMzRPdC0wbjY1UWFiVnROVG9adE5JM0FWS0tBRUh6NFo0MU9SbGdEd3pXY2thOVJqNkNldw?oc=5",
+     "zaman": "2026-12-27T22:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "From AI crash to El Niño: five threats to the global economy in 2027",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "The Guardian"
+   ],
+   "ilk": "2026-12-27T22:46+00:00",
+   "son": "2026-12-27T22:46+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "The Guardian",
+     "baslik": "From AI crash to El Niño: five threats to the global economy in 2027",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQelJwX29GU0Z6UVhLSE9SXzZNLXJUM0lIUFM2NFVwTFIxelljUTBDUzFwM0JRWGRFSk5JYXZTeXVDRzk4QVZ4dS1RdUtBUWRhOGRFOGlQM2pMMTBnLUFLckhOTkZmekVuS3labExrNlkwWUwtMEdJekNEcF9fUXlDamx0RVF2OHJWSTNIcUNYd2hvd1FGVFFaOQ?oc=5",
+     "zaman": "2026-12-27T22:46+00:00"
     }
    ]
   },
@@ -6819,108 +6904,40 @@
    ]
   },
   {
-   "baslik": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+   "baslik": "Reckoner BBB-B CLO ETF (RCLO.N) | Stock Price & Latest News",
    "kaynak_sayisi": 1,
    "kaynaklar": [
-    "© Anton Shtuka, AFP"
+    "Reuters"
    ],
-   "ilk": "2026-12-27T21:15+00:00",
+   "ilk": "2026-12-27T07:16+00:00",
    "son": "2026-12-27T21:15+00:00",
    "hikaye": [
-    "rusya-ukrayna"
+    "siber-saldirilar"
    ],
    "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "© Anton Shtuka, AFP",
-     "baslik": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
-     "link": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
-     "zaman": "2026-12-27T21:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "France’s Mistral AI Suffered Cyberattack in November, AFP Says",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-27T21:15+00:00",
-   "son": "2026-12-27T21:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi",
-    "siber-saldirilar",
-    "fransa-siyaset"
-   ],
-   "puan": 4.5,
-   "linkler": [
+     "kaynak": "Reuters",
+     "baslik": "Reckoner BBB-B CLO Annual ETF (RCLY.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWQV9EdVljU2FOSFhvaGRaRXlMVHlkVW94amZBS2FUQkoxbzdEU2lDTmRjck5fNVdFOU8wOFUwbzAwdE52X2dnVndnNEwtQ0U3R2lhYnE0Ny0?oc=5",
+     "zaman": "2026-12-27T07:16+00:00"
+    },
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "France’s Mistral AI Suffered Cyberattack in November, AFP Says",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2dINm84VnJMMFE3WnVJazFOSDN2R1VfUGVFU1JCY1lzdXlXWDZSYzdLM0lLLWliYllzekE2NFJMaFE2amtpdldXUFRLeS1qSVM2Q1diWkt1MDdvZ3QtajRLNUdkbHo3YnRCSFItcEFidHktYTJoVVA0bmpXRjdIMmx2VF9NT3VFaXFPTl93OHkyR1RxMnhoQ09aVmFJc1U0WldzWmtKeENXaHpoalQ4d1Rn?oc=5",
-     "zaman": "2026-12-27T21:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Brazil Extradites Alleged Russian Spy as Soccer Star Returns",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-27T21:15+00:00",
-   "son": "2026-12-27T21:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
+     "kaynak": "Reuters",
+     "baslik": "iShares Cybersecurity and Tech ETF (IHAK.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aa2wteUpLZGVhd3FZdkZXcEVidHlkeDA0Y3A0MGJVQTZpUk9jeWtrLV9OcjZRMHhoOFBDNmtiemIzVmVTNHNuVG95ckJRSTVHRnhPT0xBVVI?oc=5",
+     "zaman": "2026-12-27T09:46+00:00"
+    },
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Brazil Extradites Alleged Russian Spy as Soccer Star Returns",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVpwbThBQzNoOWhuT3lnc05GckVrZ3ZId3F0QTRaMnVldmV2OGZKaXBEcWMyMmRYNGZrWHFLRVpyVzZObW1xNVpuaG93MjdYanNWdlVVVTF0ajNVd2RsNU1ySFFCbTVaWEkxTnhIR0F4c1haNUY3NjVLQ2pXTElBR3RVdkxTWHRQWmN6RlVsVEZtRDJHVWdhTGlSZllfNldfWGh2ajc3MFRXaUVtOWhNaA?oc=5",
-     "zaman": "2026-12-27T21:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-27T21:15+00:00",
-   "son": "2026-12-27T21:15+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 4.5,
-   "linkler": [
+     "kaynak": "Reuters",
+     "baslik": "iShares Core S&P Mid-Cap ETF (IJH.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByOFNLNlF5cy1SNUpLaE5Vb1ZtRlI5djNidXF5Qm9zbmYybE9sd0JSOC0zRGR0b0hqb1ljNEpDdnZ4NVZrZnl2Z1VGdEdZSzhzcTdYaWttRQ?oc=5",
+     "zaman": "2026-12-27T20:45+00:00"
+    },
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSExiMGV5dVRzUk54UG05ZnUtOG9GOFFBVktxekdkUGd4Q3dTZUU2Z05oSUdfS3dWQUI0VmNjNXMtWWJFZ2lCSFlXS3VIOVdnTXVkTXdvTEZWZVdIalltMkJkN1pnSDhlUnUyZmpZUHZFekt2Zk4ybzNyM1VXZHlVeHlyUldnbGNNRHBWQkxnYnJMYjg5VVFKbEhGSVpYOEVXQk5WdHBmYm5DbzJYTVM1dmd2SQ?oc=5",
-     "zaman": "2026-12-27T21:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "SOL Parti'den İstanbul'da asgari ücret eylemi: Bu düzenle mutabık olmayacağız!",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "BirGün Gazetesi"
-   ],
-   "ilk": "2026-12-27T21:15+00:00",
-   "son": "2026-12-27T21:15+00:00",
-   "hikaye": [
-    "turkiye-ekonomi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "BirGün Gazetesi",
-     "baslik": "SOL Parti'den İstanbul'da asgari ücret eylemi: Bu düzenle mutabık olmayacağız!",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQWp5RlNULWNuTW4xbnpSTmxIeTlsZGFIREN1eGJYSkdEbUxkeG5KdnZ3MzJYQ2hZb3p1Q1FGdVdyZVEybVB2enRMbXF3Mk1tTlh1WWtkUzBoaEthZ3RFckxjRURQSDJlZnpWQ1h4VUU3a3VfbW5sMEdZdC1IM25QSl9MdE9NQUwwNEU0QVZETUVZWUJsOHM1eE9ZaFFEa19QV3RrRkxIeEhFZ3pEbHNnUG1B?oc=5",
+     "kaynak": "Reuters",
+     "baslik": "Reckoner BBB-B CLO ETF (RCLO.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wcFZweVpDN2NtV1hGQWVHWTBsMzZPM3FrQkU0VV96YXRVYkdKRDk3eGxFSnk2TTVWWFdXMVVQMW8tWVRVV3V4Z3lQQ2RPM3ctUHVaSWNZZVg?oc=5",
      "zaman": "2026-12-27T21:15+00:00"
     }
    ]
