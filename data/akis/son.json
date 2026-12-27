@@ -1,12 +1,15 @@
 {
- "guncelleme": "2026-12-27T10:15+00:00",
+ "guncelleme": "2026-12-27T10:31+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2043,
+ "kume_sayisi": 2049,
  "hatali_akislar": {
-  "France 24": "HTTP Error 403: Forbidden",
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 245,
+ "iki_kaynakli": 246,
  "kumeler": [
   {
    "baslik": "Iraq raises security alert after militia threat near US Embassy in Baghdad",
@@ -1143,6 +1146,71 @@
    ]
   },
   {
+   "baslik": "Pro-Netanyahu supporters clash with police, set fires",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "BBC",
+    "BBC World",
+    "France 24",
+    "Middle East Eye",
+    "Reuters"
+   ],
+   "ilk": "2026-12-26T20:45+00:00",
+   "son": "2026-12-27T10:31+00:00",
+   "hikaye": [],
+   "puan": 11,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
+     "zaman": "2026-12-26T20:45+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+     "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-26T23:31+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Pro-Netanyahu protesters clash with Israeli police, set fire",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWm1tdHVkX0hZV18zUjlQMHVzUS1oNy1kVG81ZmFySzl3Q2J6Y00xS2VKeGs4ajZ5ckRleEFsM2RpNElKd3pIZFF3czBKa3ZVMEFTTFcyeWpGNzF2UWJTU3hNc2Vwb3RzNm1xRE5NQ1Zkb2JqOHR5S0Y2LS1EY013STBRUElEdW10b0VhaUtlbEhuMXRSYjMtZm8xZzhjMXV4Wmg4dXBJRkFnQ05pcUd1OQ?oc=5",
+     "zaman": "2026-12-26T23:31+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
+     "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-27T00:01+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Scores reported injured as Pro-Netanyahu protesters clash with Israeli police",
+     "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-27T00:45+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+     "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-27T01:16+00:00"
+    },
+    {
+     "kaynak": "BBC",
+     "baslik": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqNlR1VjZva1NNYkFvekZxbmZHbEYyWG1GU25vektRWkxMdTBBa19IbHpOY3RDS045SFVaakFyVS1BSjlTUldUZ3RuVEtOaG5tY05nMVVRS28xMkU?oc=5",
+     "zaman": "2026-12-27T03:31+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "Pro-Netanyahu supporters clash with police, set fires",
+     "link": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
+     "zaman": "2026-12-27T10:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander",
    "kaynak_sayisi": 5,
    "kaynaklar": [
@@ -2222,64 +2290,6 @@
    ]
   },
   {
-   "baslik": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "BBC",
-    "BBC World",
-    "Middle East Eye",
-    "Reuters"
-   ],
-   "ilk": "2026-12-26T20:45+00:00",
-   "son": "2026-12-27T03:31+00:00",
-   "hikaye": [],
-   "puan": 8,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Pro-Netanyahu protesters clash with Israeli police, set fires",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
-     "zaman": "2026-12-26T20:45+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
-     "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-26T23:31+00:00"
-    },
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Pro-Netanyahu protesters clash with Israeli police, set fire",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWm1tdHVkX0hZV18zUjlQMHVzUS1oNy1kVG81ZmFySzl3Q2J6Y00xS2VKeGs4ajZ5ckRleEFsM2RpNElKd3pIZFF3czBKa3ZVMEFTTFcyeWpGNzF2UWJTU3hNc2Vwb3RzNm1xRE5NQ1Zkb2JqOHR5S0Y2LS1EY013STBRUElEdW10b0VhaUtlbEhuMXRSYjMtZm8xZzhjMXV4Wmg4dXBJRkFnQ05pcUd1OQ?oc=5",
-     "zaman": "2026-12-26T23:31+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
-     "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-27T00:01+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Scores reported injured as Pro-Netanyahu protesters clash with Israeli police",
-     "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-27T00:45+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-     "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-27T01:16+00:00"
-    },
-    {
-     "kaynak": "BBC",
-     "baslik": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqNlR1VjZva1NNYkFvekZxbmZHbEYyWG1GU25vektRWkxMdTBBa19IbHpOY3RDS045SFVaakFyVS1BSjlTUldUZ3RuVEtOaG5tY05nMVVRS28xMkU?oc=5",
-     "zaman": "2026-12-27T03:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Bangladesh’s ousted leader Hasina to return home Monday as tensions rise",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -2368,52 +2378,6 @@
      "baslik": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
      "link": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
      "zaman": "2026-12-26T13:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Güney Kıbrıs'ta Türkçe krizi! Bir selam yetti, ortalık karıştı",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Haber 7",
-    "Haberler",
-    "Son Dakika",
-    "Sözcü Gazetesi"
-   ],
-   "ilk": "2026-12-26T05:01+00:00",
-   "son": "2026-12-26T09:01+00:00",
-   "hikaye": [],
-   "puan": 8,
-   "linkler": [
-    {
-     "kaynak": "Haber 7",
-     "baslik": "Hazımsızlığın böylesi! Güney Kıbrıs'ta Türkçe selam krizi",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ25XWkNiMWVsQ0lnNVV4N0FpZWp1cGpVMW1fTGdNbG5XQnFSUnc3dGdsaEQ3QTdycmpORUdLUjgwVWdKa0I3QWZ3TkZEOFpsTlp0Q09adEt2ZTZWOGZkLXVzbmVrX2NiWDV4N1k2ZVNEQkR4N0k4QU5wWnltM3ZqM2JrOWRMdEIwdXRxQnRhSzdab0VoMWY3QWl1Rk_SAacBQVVfeXFMTzktbmcxeTNkQTBsZE5xakJDWUJ5dVFjUDBvZng0Y2J2Y1NwclU4V2V6NHRwMGt3LVhfN2N1UzY0aks0VXludkp2VVlkeTd6UkstT2xNZkswY0RMekVrOUVUMnlwanBhSUpmeHpvSVlzT3hUQ1FvcG9kaWx0OE5tNlJQQnFfTDkwZktXYTlPRnZodjJscHNrdlpHMVhaMl9KWGpkQjJEMzQ?oc=5",
-     "zaman": "2026-12-26T05:01+00:00"
-    },
-    {
-     "kaynak": "Haberler",
-     "baslik": "Güney Kıbrıs'ta Türkçe selam krizi! İlk kadın rektöre tepki yağdı",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSkRIRVk4eFMyMTBNcE5fZ3lfTEtkbG9jR18xX3FwZ1FhY1ZSR2JyZWw2U1ZrN292SG5UdjBJT2IzSm9xV2U5c3BKNkhIdWRhTTFSY1RKUWgyZ2tHUDBqMnMtSnlHbXU4eERjblFnMlRTRXFZeV9EbmRDYWhsM1JOS1dFOW1pcnloWnRHU25XSVNwR080UnfSAZMBQVVfeXFMTkp5ZndBSzBiNkVEcUwtMlNjU0FjRWFkb2I3YW82eVFqejBya09DLV9ldFY1Z0NVOXJJWFIzTG1Db3BKQ25IZ2tTRF9ISnZaTUZJSDJiSUVFTXk5OVEzUnRKb0Zva2dNRFNPbGw0WEpwZ2NnRVNHLWpWRjJaS0hMQWlsbDJ4Z3VZdnZ1c0ZIdkY3dGJR?oc=5",
-     "zaman": "2026-12-26T05:15+00:00"
-    },
-    {
-     "kaynak": "Son Dakika",
-     "baslik": "Güney Kıbrıs'ta Türkçe selam krizi! İlk kadın rektöre tepki yağdı",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLWVyUjR2UHc5NkNfeU5NejFuOFhwWUtFbTBGN0huVmluUjhCaTNJWkp5LUY5cEhlUkhPWUk4UTcyanlseFlHOG5IN0tBSng1Q2piWEF5cVBpS3hKNUQya1J5dmliVk9KQVpiU19HazhETG0wRUZmak53bm9kMWhBR3pzczAwYnJYd2tGb2wxLU91YnF1ZUHSAZMBQVVfeXFMUEd1UFNlNUVNU0xKRlBHVkx3V0RLbm5nN0NHc0UyMUtmVXZwUUFIX3lFWUlGaDBzelczeVRVSDdDM3JuRUtjbHBHd2dkTmtKVGZBTXBHUFlLcURHUDNhcUtIWVZiSVhMUGprVXZXQWlUb2lZcmNTd1hEU3JRMzB1UTJRWGx1SWxXZzVYWnp4dm1sejJ3?oc=5",
-     "zaman": "2026-12-26T05:31+00:00"
-    },
-    {
-     "kaynak": "Sözcü Gazetesi",
-     "baslik": "Hazımsızlığın böylesi! Güney Kıbrıs'ta Türkçe selam krizi: Ortalık karıştı",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR0pkN25GT3N2VDVoQ05Mbk93cS1YemNNVVpkTURfdUhLaXoxdWFKVmVBd3FUSU5BX096N2c4dzlQMXZ4VHdzQms5UmYtcDRzeVNpRkdmMGZLRkQxOEtJV3d6RE5TZWNiTTdneEVUMF9WX2xQQ2wtTHVhS3M1X3lJbVlxWFlOaGhGNVFJS3VwaTZUM2ZtTWMxYWpraVlXbTlUN2lvalI2UUM?oc=5",
-     "zaman": "2026-12-26T05:45+00:00"
-    },
-    {
-     "kaynak": "Sözcü Gazetesi",
-     "baslik": "Güney Kıbrıs'ta Türkçe krizi! Bir selam yetti, ortalık karıştı",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRS1hWk1ybUZkd3h1cmh2MWtKQTVkSDhraUU4MC1jMjVwa0I5elpVN2NjSVB1LVBvWUFPd2gwXzZ0azZodDdQTXdMc3pfYzdRRmVWSlp6UWZnanZ4LXVWNGNxRUp2VnFoVWFjbFJLWHNHTDVqMnZlQV9CTHdfbTFkdXRlUHZ5Ym9lQWpwS29uS08waEExOUdDTw?oc=5",
-     "zaman": "2026-12-26T09:01+00:00"
     }
    ]
   },
@@ -3223,35 +3187,58 @@
    ]
   },
   {
-   "baslik": "Cuba open to dialogue with US but will not abandon sovereignty , revolution : President Diaz - Canel",
-   "kaynak_sayisi": 3,
+   "baslik": "Zelenskyy says 4 killed, 12 injured in Russian strikes on Ukraine",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "economictimes.indiatimes.com",
-    "haitisun.com",
-    "timesofoman.com"
+    "Anadolu (EN)",
+    "DW"
    ],
-   "ilk": "2026-12-27T03:30+00:00",
-   "son": "2026-12-27T04:30+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "ilk": "2026-12-26T17:10+00:00",
+   "son": "2026-12-27T10:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "timesofoman.com",
-     "baslik": "Cuba open to dialogue with US but will not abandon sovereignty , revolution : President Diaz - Canel",
-     "link": "https://timesofoman.com/article/180855-cuba-open-to-dialogue-with-us-but-will-not-abandon-sovereignty-revolution-president-diaz-canel",
-     "zaman": "2026-12-27T03:30+00:00"
+     "kaynak": "DW",
+     "baslik": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+     "link": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-26T17:10+00:00"
     },
     {
-     "kaynak": "economictimes.indiatimes.com",
-     "baslik": "Cuba will not surrender : President Diaz - Canel offers US dialogue but rules out giving up sovereignty",
-     "link": "https://economictimes.indiatimes.com/news/international/world-news/cuba-will-not-surrender-president-diaz-canel-offers-us-dialogue-but-rules-out-giving-up-sovereignty/articleshow/137073478.cms",
-     "zaman": "2026-12-27T03:30+00:00"
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Zelenskyy says 4 killed, 12 injured in Russian strikes on Ukraine",
+     "link": "https://www.aa.com.tr/en/russia-ukraine-war/zelenskyy-says-4-killed-12-injured-in-russian-strikes-on-ukraine/4172378",
+     "zaman": "2026-12-27T10:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "1+1 evde yaşayan gence 60 bin liralık su faturası: Hamam mı işletiyorum?",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Haberler",
+    "Sözcü Gazetesi"
+   ],
+   "ilk": "2026-12-27T05:15+00:00",
+   "son": "2026-12-27T10:31+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Sözcü Gazetesi",
+     "baslik": "1+1 eve 60 bin liralık su faturası şoku: 'Hamam mı işletiyorum?'",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZEtlcmpSVlR0SE83ZFdHOG5uUmNnLVo3anJqZnBsdjl2b1hPbUc4YlVsb2dwS3o2WjA3Rk1pcFdCZzZKV3g0Z281TXVIaUxlaUotS0E2ak1TN1NoOEVDRktEaVRqX1M2U3RDRFNCdXZEWTJqQ010SjdiR01DU2kyYTI0a0p6bW1HOEZnN0hadWw5M0JENGIwdA?oc=5",
+     "zaman": "2026-12-27T05:15+00:00"
     },
     {
-     "kaynak": "haitisun.com",
-     "baslik": "Cuba open to dialogue with US but will not abandon sovereignty , revolution : President Diaz - Canel",
-     "link": "http://www.haitisun.com/news/279527133/cuba-open-to-dialogue-with-us-but-will-not-abandon-sovereignty-revolution-president-diaz-canel",
-     "zaman": "2026-12-27T04:30+00:00"
+     "kaynak": "Haberler",
+     "baslik": "1+1 evde yaşayan gence 60 bin liralık su faturası: Hamam mı işletiyorum?",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSDBsUjF0N0wzMmk2Q1BoQTI2bldDSHROQXJWbGlmSDNrenB0NWRtTWY4WWp1bmplenN6TnBFS00wV2lHSlpuMHR4bmJ5c19lS1h5U1ZLZG9JVWF3ZWFSaTItdW5maGlXSEo1NnprNkgwenBNTXJmTWpKaGRwamRpTTQ1YmdiOTJOQWxPd2pNdm1rZHlKNGdYbjl4QmpQMGcz0gGaAUFVX3lxTE5DUEt0MEdmdFJHQW5IVHVVUmN1YmNUSkZBMk5lSi1DdVV6bW9UVVlDR21jNTIyRHEwcnNOUE1tRnNRRFRGT2xpaVNZcGdZVFRXa0s3OUM2X0liRXZLMFBwMVB1YlFrT1hLRGdnWjZNV3VuaE1fS0F1SENGMXVnbU85NWlJc01KOUpOR0NaOTdiMEZtTFl3NVlFeFE?oc=5",
+     "zaman": "2026-12-27T10:31+00:00"
     }
    ]
   },
@@ -3795,59 +3782,35 @@
    ]
   },
   {
-   "baslik": "Yeni Pandemi mi Geliyor? Türkiye'de Son Durum Açıklandı",
-   "kaynak_sayisi": 2,
+   "baslik": "Cuba open to dialogue with US but will not abandon sovereignty , revolution : President Diaz - Canel",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Onedio",
-    "Sözcü Gazetesi"
+    "economictimes.indiatimes.com",
+    "haitisun.com",
+    "timesofoman.com"
    ],
-   "ilk": "2026-12-26T06:16+00:00",
-   "son": "2026-12-27T04:16+00:00",
-   "hikaye": [
-    "turkiye-ekonomi"
-   ],
-   "puan": 6.5,
+   "ilk": "2026-12-27T03:30+00:00",
+   "son": "2026-12-27T04:30+00:00",
+   "hikaye": [],
+   "puan": 6,
    "linkler": [
     {
-     "kaynak": "Sözcü Gazetesi",
-     "baslik": "564 okul kapatıldı, milyonlarca vaka bildirildi: Yeni pandemi mi geliyor? Türkiye'de son durum açıklandı",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMUpvRmU0Q2d5N0E4V1lQRUZ1NWFqU0ktQmo0aFkyLUJUSG9GYlFtcTZiUEMwWHUxOE1SOWdFT1JWMkY4ZGtkbEtIbEE1el9MSDVwSHpfcE1tc2gtdXRWZzJqY3NEMF91NXMzVTdjTHFqR1NhMEdaVVR4c1drd04zdVYxTTNLcFFheWthUmFqcVJKVTQ5eGluM1ZKeVZYbHJnYkNndTJZVW5ESEgxeEIxamR4SDB0Y3BQcUhfRUx2ZG0wdw?oc=5",
-     "zaman": "2026-12-26T06:16+00:00"
+     "kaynak": "timesofoman.com",
+     "baslik": "Cuba open to dialogue with US but will not abandon sovereignty , revolution : President Diaz - Canel",
+     "link": "https://timesofoman.com/article/180855-cuba-open-to-dialogue-with-us-but-will-not-abandon-sovereignty-revolution-president-diaz-canel",
+     "zaman": "2026-12-27T03:30+00:00"
     },
     {
-     "kaynak": "Onedio",
-     "baslik": "Yeni Pandemi mi Geliyor? Türkiye'de Son Durum Açıklandı",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT2hzUmRYb0lmNFdiNnpROExxNTdTd3lxd0J5VzdFRkJ3LVl3THR3eDhYOWthTnNqWEQ1V0hBRnVhVUFUSFg1ZTVxQ0NLV1RjSWRCS0UzdnBiY3BabmRxV1BkZVhPeFM5VjgzOTlSQmhpUWZ4QVRrd01CV1JNTUlvQ1gzTDVTS1dXWVd4M3FyT1Y?oc=5",
-     "zaman": "2026-12-27T04:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "China threatens retaliation over US AI chip export bill",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "NewsNation",
-    "Seeking Alpha"
-   ],
-   "ilk": "2026-12-26T20:16+00:00",
-   "son": "2026-12-27T04:16+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Seeking Alpha",
-     "baslik": "China pledges retaliatory measures if U.S. enacts chip export bill",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVm52VjNUbVE2bzNtLXVDLVc4NG9fN1psbVRrZGhNNXRxeUZQaDZ3akJHdDRLNHF0RDdDcXkxSG1haTlQdXVFelNhaHlTWFlEMENMeExJSGlyR0ZwOEpTV2ZqRTdueHNIME9pMmI4bEhab3NDMmdNVGhWMno2VHZfcUhEeTRiTjFpSWo1cG5DVzFlYVVfNFE?oc=5",
-     "zaman": "2026-12-26T20:16+00:00"
+     "kaynak": "economictimes.indiatimes.com",
+     "baslik": "Cuba will not surrender : President Diaz - Canel offers US dialogue but rules out giving up sovereignty",
+     "link": "https://economictimes.indiatimes.com/news/international/world-news/cuba-will-not-surrender-president-diaz-canel-offers-us-dialogue-but-rules-out-giving-up-sovereignty/articleshow/137073478.cms",
+     "zaman": "2026-12-27T03:30+00:00"
     },
     {
-     "kaynak": "NewsNation",
-     "baslik": "China threatens retaliation over US AI chip export bill",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFlaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDjSAaQBQVVfeXFMUFRGdHJCSk5KdlJ4TC1rTXc3NVNleG9VamJ4MGhNanRMc1lMUjN6QklqdUtoS0Jqc25VNVpqZGNEN0NZdm1kY1Z4NlBBZDhlTHpmU1FPaGFWT2VDODdrXzMxcGtyeFhaVTlvRVFpVUFHdkVwVWJfMkxxbFRLd2xKQzdxWkY3LWo5T0d3a0UyX1dvb2l4eWNmdkt4TEpRMXZwNFJjbkE?oc=5",
-     "zaman": "2026-12-27T04:16+00:00"
+     "kaynak": "haitisun.com",
+     "baslik": "Cuba open to dialogue with US but will not abandon sovereignty , revolution : President Diaz - Canel",
+     "link": "http://www.haitisun.com/news/279527133/cuba-open-to-dialogue-with-us-but-will-not-abandon-sovereignty-revolution-president-diaz-canel",
+     "zaman": "2026-12-27T04:30+00:00"
     }
    ]
   },
@@ -4268,6 +4231,102 @@
      "baslik": "US warship spotted off the coast of Cuba amid mounting tensions",
      "link": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
      "zaman": "2026-12-26T11:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Güney Kıbrıs'ta Türkçe krizi! Bir selam yetti, ortalık karıştı",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Haberler",
+    "Son Dakika",
+    "Sözcü Gazetesi"
+   ],
+   "ilk": "2026-12-26T05:15+00:00",
+   "son": "2026-12-26T09:01+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "Haberler",
+     "baslik": "Güney Kıbrıs'ta Türkçe selam krizi! İlk kadın rektöre tepki yağdı",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSkRIRVk4eFMyMTBNcE5fZ3lfTEtkbG9jR18xX3FwZ1FhY1ZSR2JyZWw2U1ZrN292SG5UdjBJT2IzSm9xV2U5c3BKNkhIdWRhTTFSY1RKUWgyZ2tHUDBqMnMtSnlHbXU4eERjblFnMlRTRXFZeV9EbmRDYWhsM1JOS1dFOW1pcnloWnRHU25XSVNwR080UnfSAZMBQVVfeXFMTkp5ZndBSzBiNkVEcUwtMlNjU0FjRWFkb2I3YW82eVFqejBya09DLV9ldFY1Z0NVOXJJWFIzTG1Db3BKQ25IZ2tTRF9ISnZaTUZJSDJiSUVFTXk5OVEzUnRKb0Zva2dNRFNPbGw0WEpwZ2NnRVNHLWpWRjJaS0hMQWlsbDJ4Z3VZdnZ1c0ZIdkY3dGJR?oc=5",
+     "zaman": "2026-12-26T05:15+00:00"
+    },
+    {
+     "kaynak": "Son Dakika",
+     "baslik": "Güney Kıbrıs'ta Türkçe selam krizi! İlk kadın rektöre tepki yağdı",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLWVyUjR2UHc5NkNfeU5NejFuOFhwWUtFbTBGN0huVmluUjhCaTNJWkp5LUY5cEhlUkhPWUk4UTcyanlseFlHOG5IN0tBSng1Q2piWEF5cVBpS3hKNUQya1J5dmliVk9KQVpiU19HazhETG0wRUZmak53bm9kMWhBR3pzczAwYnJYd2tGb2wxLU91YnF1ZUHSAZMBQVVfeXFMUEd1UFNlNUVNU0xKRlBHVkx3V0RLbm5nN0NHc0UyMUtmVXZwUUFIX3lFWUlGaDBzelczeVRVSDdDM3JuRUtjbHBHd2dkTmtKVGZBTXBHUFlLcURHUDNhcUtIWVZiSVhMUGprVXZXQWlUb2lZcmNTd1hEU3JRMzB1UTJRWGx1SWxXZzVYWnp4dm1sejJ3?oc=5",
+     "zaman": "2026-12-26T05:31+00:00"
+    },
+    {
+     "kaynak": "Sözcü Gazetesi",
+     "baslik": "Hazımsızlığın böylesi! Güney Kıbrıs'ta Türkçe selam krizi: Ortalık karıştı",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR0pkN25GT3N2VDVoQ05Mbk93cS1YemNNVVpkTURfdUhLaXoxdWFKVmVBd3FUSU5BX096N2c4dzlQMXZ4VHdzQms5UmYtcDRzeVNpRkdmMGZLRkQxOEtJV3d6RE5TZWNiTTdneEVUMF9WX2xQQ2wtTHVhS3M1X3lJbVlxWFlOaGhGNVFJS3VwaTZUM2ZtTWMxYWpraVlXbTlUN2lvalI2UUM?oc=5",
+     "zaman": "2026-12-26T05:45+00:00"
+    },
+    {
+     "kaynak": "Sözcü Gazetesi",
+     "baslik": "Güney Kıbrıs'ta Türkçe krizi! Bir selam yetti, ortalık karıştı",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRS1hWk1ybUZkd3h1cmh2MWtKQTVkSDhraUU4MC1jMjVwa0I5elpVN2NjSVB1LVBvWUFPd2gwXzZ0azZodDdQTXdMc3pfYzdRRmVWSlp6UWZnanZ4LXVWNGNxRUp2VnFoVWFjbFJLWHNHTDVqMnZlQV9CTHdfbTFkdXRlUHZ5Ym9lQWpwS29uS08waEExOUdDTw?oc=5",
+     "zaman": "2026-12-26T09:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Yeni Pandemi mi Geliyor? Türkiye'de Son Durum Açıklandı",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Onedio",
+    "Sözcü Gazetesi"
+   ],
+   "ilk": "2026-12-26T06:16+00:00",
+   "son": "2026-12-27T04:16+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Sözcü Gazetesi",
+     "baslik": "564 okul kapatıldı, milyonlarca vaka bildirildi: Yeni pandemi mi geliyor? Türkiye'de son durum açıklandı",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMUpvRmU0Q2d5N0E4V1lQRUZ1NWFqU0ktQmo0aFkyLUJUSG9GYlFtcTZiUEMwWHUxOE1SOWdFT1JWMkY4ZGtkbEtIbEE1el9MSDVwSHpfcE1tc2gtdXRWZzJqY3NEMF91NXMzVTdjTHFqR1NhMEdaVVR4c1drd04zdVYxTTNLcFFheWthUmFqcVJKVTQ5eGluM1ZKeVZYbHJnYkNndTJZVW5ESEgxeEIxamR4SDB0Y3BQcUhfRUx2ZG0wdw?oc=5",
+     "zaman": "2026-12-26T06:16+00:00"
+    },
+    {
+     "kaynak": "Onedio",
+     "baslik": "Yeni Pandemi mi Geliyor? Türkiye'de Son Durum Açıklandı",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT2hzUmRYb0lmNFdiNnpROExxNTdTd3lxd0J5VzdFRkJ3LVl3THR3eDhYOWthTnNqWEQ1V0hBRnVhVUFUSFg1ZTVxQ0NLV1RjSWRCS0UzdnBiY3BabmRxV1BkZVhPeFM5VjgzOTlSQmhpUWZ4QVRrd01CV1JNTUlvQ1gzTDVTS1dXWVd4M3FyT1Y?oc=5",
+     "zaman": "2026-12-27T04:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "China threatens retaliation over US AI chip export bill",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "NewsNation",
+    "Seeking Alpha"
+   ],
+   "ilk": "2026-12-26T20:16+00:00",
+   "son": "2026-12-27T04:16+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Seeking Alpha",
+     "baslik": "China pledges retaliatory measures if U.S. enacts chip export bill",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVm52VjNUbVE2bzNtLXVDLVc4NG9fN1psbVRrZGhNNXRxeUZQaDZ3akJHdDRLNHF0RDdDcXkxSG1haTlQdXVFelNhaHlTWFlEMENMeExJSGlyR0ZwOEpTV2ZqRTdueHNIME9pMmI4bEhab3NDMmdNVGhWMno2VHZfcUhEeTRiTjFpSWo1cG5DVzFlYVVfNFE?oc=5",
+     "zaman": "2026-12-26T20:16+00:00"
+    },
+    {
+     "kaynak": "NewsNation",
+     "baslik": "China threatens retaliation over US AI chip export bill",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFlaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDjSAaQBQVVfeXFMUFRGdHJCSk5KdlJ4TC1rTXc3NVNleG9VamJ4MGhNanRMc1lMUjN6QklqdUtoS0Jqc25VNVpqZGNEN0NZdm1kY1Z4NlBBZDhlTHpmU1FPaGFWT2VDODdrXzMxcGtyeFhaVTlvRVFpVUFHdkVwVWJfMkxxbFRLd2xKQzdxWkY3LWo5T0d3a0UyX1dvb2l4eWNmdkt4TEpRMXZwNFJjbkE?oc=5",
+     "zaman": "2026-12-27T04:16+00:00"
     }
    ]
   },
@@ -5264,6 +5323,38 @@
    ]
   },
   {
+   "baslik": "At least nine killed in stadium crush before French rapper's Cameroon concert",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC World",
+    "© Noumbissi Moyo Kevin Audran, AFP"
+   ],
+   "ilk": "2026-12-27T04:16+00:00",
+   "son": "2026-12-27T10:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "People killed in crush at Cameroon stadium before Tiakola concert",
+     "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-27T04:16+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+     "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-27T07:31+00:00"
+    },
+    {
+     "kaynak": "© Noumbissi Moyo Kevin Audran, AFP",
+     "baslik": "At least nine killed in stadium crush before French rapper's Cameroon concert",
+     "link": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
+     "zaman": "2026-12-27T10:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Emre Belözoğlu kararı Aziz Yıldırım'a bildirdi: Fenerbahçe'de 8 futbolcuyla yol ayrımı",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -6250,80 +6341,65 @@
    ]
   },
   {
-   "baslik": "Bipartisan US lawmakers warn Trump against military action in Cuba , questions legal basis",
-   "kaynak_sayisi": 2,
+   "baslik": "Demand for cash jumps in Canada after cyber-attack warning",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Al Jazeera",
-    "venezuelastar.com"
+    "BBC Business"
    ],
-   "ilk": "2026-12-26T17:15+00:00",
-   "son": "2026-12-27T04:30+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-27T10:31+00:00",
+   "son": "2026-12-27T10:31+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "US lawmakers increasingly warn Trump against taking military action in Cuba",
-     "link": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
-     "zaman": "2026-12-26T17:15+00:00"
-    },
-    {
-     "kaynak": "venezuelastar.com",
-     "baslik": "Bipartisan US lawmakers warn Trump against military action in Cuba , questions legal basis",
-     "link": "http://www.venezuelastar.com/news/279527130/bipartisan-us-lawmakers-warn-trump-against-military-action-in-cuba-questions-legal-basis",
-     "zaman": "2026-12-27T04:30+00:00"
+     "kaynak": "BBC Business",
+     "baslik": "Demand for cash jumps in Canada after cyber-attack warning",
+     "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-27T10:31+00:00"
     }
    ]
   },
   {
-   "baslik": "Why are tensions high between the US and Cuba right now ?",
-   "kaynak_sayisi": 2,
+   "baslik": "Dünya genelinde siber saldırı alarmı: Para transferi durdu, internet bankacılığı kapatıldı",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "BBC World",
-    "kosovarja-ks.com"
+    "Sözcü Gazetesi"
    ],
-   "ilk": "2026-12-27T03:45+00:00",
-   "son": "2026-12-27T04:30+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-27T10:31+00:00",
+   "son": "2026-12-27T10:31+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "BBC World",
-     "baslik": "Why are tensions high between the US and Cuba right now?",
-     "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-27T03:45+00:00"
-    },
-    {
-     "kaynak": "kosovarja-ks.com",
-     "baslik": "Why are tensions high between the US and Cuba right now ?",
-     "link": "https://www.kosovarja-ks.com/en/2026/12/tensions-cuba/",
-     "zaman": "2026-12-27T04:30+00:00"
+     "kaynak": "Sözcü Gazetesi",
+     "baslik": "Dünya genelinde siber saldırı alarmı: Para transferi durdu, internet bankacılığı kapatıldı",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeENZWktiNmU3cC1iRl9LTVZia2JNWnNTdjBnMHpHYzlxSEk0cHppd1EzbU1HUHF4VUZMN2FzbEcyeWxKNFNzOUpWaDdzaDJfNEJib0VZejlfdlk2dllnZVd0RG9wVEJCempJRlQ1TjlQeHNIOTA4N1hWbE15TVpYY2hXSlF0R2ZOOG5vV1NMTkJSVHhwb3lHajc1LUZWdUJUU2ktQWRSU01EZTZVZHZjWlpjcjdpWlRNSDhSb0dn?oc=5",
+     "zaman": "2026-12-27T10:31+00:00"
     }
    ]
   },
   {
-   "baslik": "Brazil's Lula to return to Davos after 20 years, push for multilateralism",
-   "kaynak_sayisi": 2,
+   "baslik": "Christmas coal: Trump signs 100% tariff on anthracite imports, citing national security",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "Reuters",
-    "Yahoo"
+    "Fox Business"
    ],
-   "ilk": "2026-12-26T17:46+00:00",
-   "son": "2026-12-27T04:16+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-27T10:31+00:00",
+   "son": "2026-12-27T10:31+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Reuters",
-     "baslik": "Brazil's Lula to return to Davos after 20 years, push for multilateralism",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMDRqSVZGN2dTRnNvMmo1S3F5U1BIUWtBSGVFcXFqalVmLVhSVENJdnJyaVg4Mnlyd1ktdFhYanlDeG5NSms5QU9hZDZSMWtNeHRGZWR4eDJSRXVMMi05d0tBaEtHOEhIU0lRR1l4U05QOXJXbTJWT2E3Z3N4VXIwMU05U0FZNExYc1gtZWR4UWJFY3JIdmtEaHgyU3FGN1lqekZEZlpnd3dKaUs5eFdlTnRB?oc=5",
-     "zaman": "2026-12-26T17:46+00:00"
-    },
-    {
-     "kaynak": "Yahoo",
-     "baslik": "Brazil's Lula to return to Davos after 20 years, push for multilateralism",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSGpmTFNaNUFrZWp3RU5sOHVhYkc5dXR3UXVFcUpaNmRfVVpfaFFCajJqMmIwSXlyMERZWUhoc09GdFJPMnU3T3R5Nm9EWno4aVltNTA0MGtHVEhSVjJTVnVKOEJmVTk3X1VHNXpoWTRRaWxzZzBjbWVtYmJvdXdqRm04MnpWQQ?oc=5",
-     "zaman": "2026-12-27T04:16+00:00"
+     "kaynak": "Fox Business",
+     "baslik": "Christmas coal: Trump signs 100% tariff on anthracite imports, citing national security",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQejhBWDhnNkc0Y3FaQ3UwTVFoMXl6TGJjRHZ0MTVJMDB5MjBESHFndER5aW43TjY0cXZ1Y29HeDQ0Q2thbllFR0szb05ZTklFUy0tLUk1YkJIZVFFejI1WmZOS3NCckZ0RnFKQUw3SExldTY4ZzNPLV96ZEtySTNzaldqaEwwbUJDU3FSMFFYRDY0a2pCN3NvYjloNFFQWWQ3Skx6WFpWbmFDS3hPZFJmZ1JPTHJTTnZESU05aXZmSUvSAcYBQVVfeXFMTUtqT1VNcFQzbk94RWNWRC1fTEJCbEJZUmI2UE9MRHlneEcxb0lmUFZ0Zi1lWldha19INmEtQnNuRk5lVFRLM0k5WU5BUzFBZ0h3ZlpyaXVkUDNnNW53OUhkeGY4NTA2RVg0YXFjQ0NjUkJ4bkpBT2hUSWw3WFFZLWo0eUpSX3F2RVB5c1pTTW05THY2bVpVYlVaV2lhb0RTTlVfZW9EZTlwNVdjU2djb1o1S0hMU0hfWE5IVWhZMnlVSHRpOGl3?oc=5",
+     "zaman": "2026-12-27T10:31+00:00"
     }
    ]
   },
@@ -6471,7 +6547,7 @@
    "kaynaklar": [
     "Reuters"
    ],
-   "ilk": "2026-12-27T00:15+00:00",
+   "ilk": "2026-12-26T21:01+00:00",
    "son": "2026-12-27T09:46+00:00",
    "hikaye": [
     "siber-saldirilar"
@@ -6480,15 +6556,9 @@
    "linkler": [
     {
      "kaynak": "Reuters",
-     "baslik": "Defiance Robotics Actuators ETF (AT) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnZzdoUUZLdHVCekdHSXc1ZGcwUEs4X0FsWW5VRUtCeGQ3cDJHSHg1UUkzOTR1Um5qS0E3U2o4MXdMRm45T2QzUVJkTHJrYUxvdVc1UlVrZGZSYmNtNXc?oc=5",
-     "zaman": "2026-12-27T00:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "iShares Global Consumer Staples ETF (KXI.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yX01hREhPR21Pa1M0OWhLYUdKRGY3blNDa2pLc2x3VkYtWlBYUUNOMHJvZDdDU1FfaW10U0lIWmpwSUdpOGVTdlB2Sl9EVlpZSW5jdWRsOA?oc=5",
-     "zaman": "2026-12-27T00:15+00:00"
+     "baslik": "iShares iBonds Oct 2034 Term TIPS ETF (IBIK.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yWWEzS0NlVW5hN2dpREFMdmhwNFY5MWRlQzFMRWdoUERGTTlCTERCT1B0YmZDcmQxeTZIbXhvVGxzRDUzNEptZ05sbjd1eko1UjJXQUNELUY?oc=5",
+     "zaman": "2026-12-26T21:01+00:00"
     },
     {
      "kaynak": "Reuters",
@@ -6829,69 +6899,6 @@
      "baslik": "Egyptian, Saudi foreign ministers discuss efforts to resume US-Iran talks, developments in Yemen",
      "link": "https://www.aa.com.tr/en/middle-east/egyptian-saudi-foreign-ministers-discuss-efforts-to-resume-us-iran-talks-developments-in-yemen/4172303",
      "zaman": "2026-12-27T09:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Young Chinese turn back to handwritten notebooks in age of AI",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Nikkei Asia"
-   ],
-   "ilk": "2026-12-27T09:01+00:00",
-   "son": "2026-12-27T09:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Nikkei Asia",
-     "baslik": "Young Chinese turn back to handwritten notebooks in age of AI",
-     "link": "https://asia.nikkei.com/business/consumer/young-chinese-turn-back-to-handwritten-notebooks-in-age-of-ai",
-     "zaman": "2026-12-27T09:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Bahçeli'den 'Barış 2027' mesajı! 11 maddelik çağrı yaptı: Ankara'yı işaret etti",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Cumhuriyet"
-   ],
-   "ilk": "2026-12-27T09:01+00:00",
-   "son": "2026-12-27T09:01+00:00",
-   "hikaye": [
-    "turkiye-abd-savunma"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Cumhuriyet",
-     "baslik": "Bahçeli'den 'Barış 2027' mesajı! 11 maddelik çağrı yaptı: Ankara'yı işaret etti",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdVBTRTV4bloxSHpwNUswX1EtNnJJU1p3OGVuTk15eklDQXJ2WEo0Mzl2WnJMUGNqVFd5MDA4MzlxMEVhS19KTHJMZVp1cHAyV1ljUEtZbDVneWx3X2tzR1VvQlZMY3p5RDdkMzFWVEFGV1JMWVBwLWFXSWE4dkdjUWI2Tlk5TjJxcGdGSndOY0FaT0xWQUYxcDJBbnF2VlZxSjZxNnlHX3NLY2ZCMXZNMV9QYXJ4Tmc5VS13cF93?oc=5",
-     "zaman": "2026-12-27T09:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Dışişleri'nden Husiler'e kınama",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Habertürk"
-   ],
-   "ilk": "2026-12-27T09:01+00:00",
-   "son": "2026-12-27T09:01+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Habertürk",
-     "baslik": "Dışişleri'nden Husiler'e kınama",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWV6SkUySU9XTWNjZ0w3RnNDazJJaHFUZVQyZ0xobXVQYVlQT0pCUVFINnpfd0dET0lZOUMzc1p5MldPU2FVYXQwQWFhZGxCQ2I1MW9fbFB2dDRyTWtxeGlxS3ViRFNyOTJ2S2RaTFV2VHRhaVFjQmg0UWhCcmM0ZHhSYWN6Um0ya1E?oc=5",
-     "zaman": "2026-12-27T09:01+00:00"
     }
    ]
   }
