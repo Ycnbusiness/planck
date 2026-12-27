@@ -1,13 +1,19 @@
 {
- "guncelleme": "2026-12-27T08:31+00:00",
+ "guncelleme": "2026-12-27T08:46+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2052,
+ "kume_sayisi": 2053,
  "hatali_akislar": {
   "Times of Israel": "HTTP Error 429: Too Many Requests",
-  "Google News Business": "HTTP Error 429: Too Many Requests",
+  "Middle East Eye": "HTTP Error 503: Service Unavailable",
+  "Google News: Reuters": "HTTP Error 503: Service Unavailable",
+  "Google News: AP": "HTTP Error 503: Service Unavailable",
+  "Google News: Bloomberg": "HTTP Error 503: Service Unavailable",
+  "Google News TR": "HTTP Error 503: Service Unavailable",
+  "Google News World": "HTTP Error 503: Service Unavailable",
+  "Google News Business": "HTTP Error 503: Service Unavailable",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 242,
+ "iki_kaynakli": 243,
  "kumeler": [
   {
    "baslik": "Iraq raises security alert after militia threat near US Embassy in Baghdad",
@@ -3216,51 +3222,6 @@
    ]
   },
   {
-   "baslik": "Fon vurgunu soruşturmasında tutuklanmışlardı: Eski AKP Milletvekili Ertan Aydın ve Yunus Arıncı tahliye edildi",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "BirGün Gazetesi",
-    "Sözcü Gazetesi",
-    "İnternet Haber"
-   ],
-   "ilk": "2026-12-26T15:31+00:00",
-   "son": "2026-12-27T02:31+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "Sözcü Gazetesi",
-     "baslik": "Fon soruşturmasında Yunus Arıncı, Ertan Aydın ve Alper Öztürk'e adli kontrolle tahliye",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR1U4VkdGaFk5YThvMFhXU3lwQzZ6QnNaWU9DMm1SY1hiZ2RyT3B3NDQwc3hOVmZ6RzZKWnVUY2pzVDhiTTFHT09pazlnY3JQZWNkQ1llYmVxdjBaSHRFVjRkWTB6TjNOZm9mczZqSUo0ZXk1bWtMSXBVNWt1dlVDRVpzbmI5X0VSU0pCSkVucjFFZjFjdWt6dnBIOU9RV2phbUpoQzg0M1k0azNJRVFaVkN0RXY0c20wbHc?oc=5",
-     "zaman": "2026-12-26T15:31+00:00"
-    },
-    {
-     "kaynak": "BirGün Gazetesi",
-     "baslik": "Fon vurgunu soruşturmasında tutuklanmışlardı: Eski AKP Milletvekili Ertan Aydın, Yunus Arıncı ve Alper Öztürk tahliye edildi",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSXZWZ3BmdjEwR0VZMnl1M2hCeEJkNTZzQ3l0ZTJXQnNhMmlRY2Z6WVowTHhfOGMwSml4Y1R4dWtCVXp5cHZCRVBDQVE2dVJ4cmJ1bm1vSWZpNGgxRUZmQmJjMlVNaENZd2JwdmNJU2NfeHFMdFNnVEZ1bnYwRHVjbW1BR0pkUEpQdkpadUhJY2lERjRFOW5Fb19Ydm5GanZVQzIxMWE5aUpVbk5zMWdZVWFSV3VDRkt4X1FUd0VBaWg0Ri1GZk04NU1yRjBXeW9WaV85MkJFNDVZeDgzRnItcW04eWF2Zkp0dF9LdnVPZw?oc=5",
-     "zaman": "2026-12-26T16:45+00:00"
-    },
-    {
-     "kaynak": "Sözcü Gazetesi",
-     "baslik": "Fon soruşturmasında Yunus Arıncı, Ertan Aydın, Alper Öztürk ve Mustafa Aksu'ya adli kontrolle tahliye",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR1U4VkdGaFk5YThvMFhXU3lwQzZ6QnNaWU9DMm1SY1hiZ2RyT3B3NDQwc3hOVmZ6RzZKWnVUY2pzVDhiTTFHT09pazlnY3JQZWNkQ1llYmVxdjBaSHRFVjRkWTB6TjNOZm9mczZqSUo0ZXk1bWtMSXBVNWt1dlVDRVpzbmI5X0VSU0pCSkVucjFFZjFjdWt6dnBIOU9RV2phbUpoQzg0M1k0azNJRVFaVkN0RXY0c20wbHc?oc=5",
-     "zaman": "2026-12-26T17:15+00:00"
-    },
-    {
-     "kaynak": "İnternet Haber",
-     "baslik": "Fon soruşturmasında kritik karar: Yunus Arıncı, Ertan Aydın ve Alper Öztürk tahliye edildi",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbmpTVzRiSlFIRm5jb1F2UlJ1bE5NLUoxWjF5LXI4ZkhZaFBvTUs0T01vT2Rsd1R5YWxPcXFBLTM1Y1VRQzlVU2twSkJZdGJJOHhTeWRTUXEzdkdZS1d1bWZwYUcwMkJrTVUxOUllNFE0aERUWFY1RmtPcldHLTRjR3Z6aEY5bGV1eW9qbndPZHJEeWNXMzM2dzgxY09yMmpkZWFlMFFZWDJNem5zdFVlWEl3RG5NSHctS25lRmpfcUFmZXZUVzNXcHhZSQ?oc=5",
-     "zaman": "2026-12-26T19:07+00:00"
-    },
-    {
-     "kaynak": "BirGün Gazetesi",
-     "baslik": "Fon vurgunu soruşturmasında tutuklanmışlardı: Eski AKP Milletvekili Ertan Aydın ve Yunus Arıncı tahliye edildi",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY21XYlFEWC15bmd5UWx2V2R6TlVRUWNqVF9BY0JYNDhvTkJUbWRTYkZKZ3pUTGpRLU5HT0pnUmROelRpZ1NOX19jYXNQLWpGcWJJOXVldFJQZjZoamVXR3hxTGpVMWE4dkk2dFlQRExvUE9KcHNoQ2d5NWNFTDhWY210SG1jbWE2TU5fNEVpN2FQLU9nVHlISHhGaUJkRjk0TU10emd4OG84dmpibWhDT2RCQ1ZkQ1MtZ2s2blhTTFlQQkJ1MnM1aEx2dE5udVdJenlIU1VIa1NBMDVvVUE?oc=5",
-     "zaman": "2026-12-27T02:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "The controversial Rosebank oil field in Britain highlights a global energy tension",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -3880,30 +3841,47 @@
    ]
   },
   {
-   "baslik": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
-   "kaynak_sayisi": 2,
+   "baslik": "Fon vurgunu soruşturmasında tutuklanmışlardı: Eski AKP Milletvekili Ertan Aydın ve Yunus Arıncı tahliye edildi",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Fox News",
-    "New York Post"
+    "BirGün Gazetesi",
+    "Sözcü Gazetesi",
+    "İnternet Haber"
    ],
-   "ilk": "2026-12-26T06:45+00:00",
-   "son": "2026-12-27T02:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
+   "ilk": "2026-12-26T15:31+00:00",
+   "son": "2026-12-27T02:31+00:00",
+   "hikaye": [],
+   "puan": 6,
    "linkler": [
     {
-     "kaynak": "Fox News",
-     "baslik": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQXQyMTF6NktEM2NBZWF6cjZPV01ZUFkyUHBSNUJZVEVBbGxzR0dqaTE1ZEprMXRWaW9MX2dvZXdQcG1lMDF4Q0wySGtvMTNxS3JqaWJkTFNmYUtnamMtRGZpaGdYZTQyMmkxSmJtVjd1SEdYNjFIZUlfbUt3TFdVb0llSlJ6bmlqVy1qQ3o4UXpVSDFIS3NQNU0taFZ0UEdnWnY3VWhfVXFmeHNIZWJiS0Y3MHVWd9IBuwFBVV95cUxOX0ZmNk9EY3BWX0xCS1V1U2FmREV6eFJaT0dfbVlzWmdxbkszNHFuajVhVnh4VmRON1BrTWpTSjFsWHdkQ1FjTm1TcW4tMEVHR2lUSktlbVpFSl9VRm5pQjlEd1kyVmZZeWNQSXRCbHAxdmt1X2N4czYyS3VqS19VWURFdUVlZ1JLLVV6SmhWR2xsMFdCVU1qRVJfXzBvQ2tENnNQNkFmd3hzVkRKQ2E3SXdESEJ6OEhLQXE4?oc=5",
-     "zaman": "2026-12-26T06:45+00:00"
+     "kaynak": "Sözcü Gazetesi",
+     "baslik": "Fon soruşturmasında Yunus Arıncı, Ertan Aydın ve Alper Öztürk'e adli kontrolle tahliye",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR1U4VkdGaFk5YThvMFhXU3lwQzZ6QnNaWU9DMm1SY1hiZ2RyT3B3NDQwc3hOVmZ6RzZKWnVUY2pzVDhiTTFHT09pazlnY3JQZWNkQ1llYmVxdjBaSHRFVjRkWTB6TjNOZm9mczZqSUo0ZXk1bWtMSXBVNWt1dlVDRVpzbmI5X0VSU0pCSkVucjFFZjFjdWt6dnBIOU9RV2phbUpoQzg0M1k0azNJRVFaVkN0RXY0c20wbHc?oc=5",
+     "zaman": "2026-12-26T15:31+00:00"
     },
     {
-     "kaynak": "New York Post",
-     "baslik": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQci1pWHBsT0V3ODNMRUh6S0RLeTN2UlM5N05wVWdWMi1aaFVWeXd0emlWUEw3QnhsanlHWmhIU2NqNlc0WkZrOGJvWmFKcnltbjlZSUVqRGlydkRNUExnYTNCZXNIRDAwaU5fNDl4eXJwRkVuTkYwd284QVlFMmh0dVc2dDZjSF9HYWZJcEZSTkJGSC03dXU1ZHFn?oc=5",
-     "zaman": "2026-12-27T02:45+00:00"
+     "kaynak": "BirGün Gazetesi",
+     "baslik": "Fon vurgunu soruşturmasında tutuklanmışlardı: Eski AKP Milletvekili Ertan Aydın, Yunus Arıncı ve Alper Öztürk tahliye edildi",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSXZWZ3BmdjEwR0VZMnl1M2hCeEJkNTZzQ3l0ZTJXQnNhMmlRY2Z6WVowTHhfOGMwSml4Y1R4dWtCVXp5cHZCRVBDQVE2dVJ4cmJ1bm1vSWZpNGgxRUZmQmJjMlVNaENZd2JwdmNJU2NfeHFMdFNnVEZ1bnYwRHVjbW1BR0pkUEpQdkpadUhJY2lERjRFOW5Fb19Ydm5GanZVQzIxMWE5aUpVbk5zMWdZVWFSV3VDRkt4X1FUd0VBaWg0Ri1GZk04NU1yRjBXeW9WaV85MkJFNDVZeDgzRnItcW04eWF2Zkp0dF9LdnVPZw?oc=5",
+     "zaman": "2026-12-26T16:45+00:00"
+    },
+    {
+     "kaynak": "Sözcü Gazetesi",
+     "baslik": "Fon soruşturmasında Yunus Arıncı, Ertan Aydın, Alper Öztürk ve Mustafa Aksu'ya adli kontrolle tahliye",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR1U4VkdGaFk5YThvMFhXU3lwQzZ6QnNaWU9DMm1SY1hiZ2RyT3B3NDQwc3hOVmZ6RzZKWnVUY2pzVDhiTTFHT09pazlnY3JQZWNkQ1llYmVxdjBaSHRFVjRkWTB6TjNOZm9mczZqSUo0ZXk1bWtMSXBVNWt1dlVDRVpzbmI5X0VSU0pCSkVucjFFZjFjdWt6dnBIOU9RV2phbUpoQzg0M1k0azNJRVFaVkN0RXY0c20wbHc?oc=5",
+     "zaman": "2026-12-26T17:15+00:00"
+    },
+    {
+     "kaynak": "İnternet Haber",
+     "baslik": "Fon soruşturmasında kritik karar: Yunus Arıncı, Ertan Aydın ve Alper Öztürk tahliye edildi",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbmpTVzRiSlFIRm5jb1F2UlJ1bE5NLUoxWjF5LXI4ZkhZaFBvTUs0T01vT2Rsd1R5YWxPcXFBLTM1Y1VRQzlVU2twSkJZdGJJOHhTeWRTUXEzdkdZS1d1bWZwYUcwMkJrTVUxOUllNFE0aERUWFY1RmtPcldHLTRjR3Z6aEY5bGV1eW9qbndPZHJEeWNXMzM2dzgxY09yMmpkZWFlMFFZWDJNem5zdFVlWEl3RG5NSHctS25lRmpfcUFmZXZUVzNXcHhZSQ?oc=5",
+     "zaman": "2026-12-26T19:07+00:00"
+    },
+    {
+     "kaynak": "BirGün Gazetesi",
+     "baslik": "Fon vurgunu soruşturmasında tutuklanmışlardı: Eski AKP Milletvekili Ertan Aydın ve Yunus Arıncı tahliye edildi",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY21XYlFEWC15bmd5UWx2V2R6TlVRUWNqVF9BY0JYNDhvTkJUbWRTYkZKZ3pUTGpRLU5HT0pnUmROelRpZ1NOX19jYXNQLWpGcWJJOXVldFJQZjZoamVXR3hxTGpVMWE4dkk2dFlQRExvUE9KcHNoQ2d5NWNFTDhWY210SG1jbWE2TU5fNEVpN2FQLU9nVHlISHhGaUJkRjk0TU10emd4OG84dmpibWhDT2RCQ1ZkQ1MtZ2s2blhTTFlQQkJ1MnM1aEx2dE5udVdJenlIU1VIa1NBMDVvVUE?oc=5",
+     "zaman": "2026-12-27T02:31+00:00"
     }
    ]
   },
@@ -4312,6 +4290,34 @@
      "baslik": "Landslides kill at least 17 people in northern Ecuador",
      "link": "https://www.aa.com.tr/en/americas/landslides-kill-at-least-17-people-in-northern-ecuador/4171481",
      "zaman": "2026-12-26T06:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Fox News",
+    "New York Post"
+   ],
+   "ilk": "2026-12-26T06:45+00:00",
+   "son": "2026-12-27T02:45+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Fox News",
+     "baslik": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQXQyMTF6NktEM2NBZWF6cjZPV01ZUFkyUHBSNUJZVEVBbGxzR0dqaTE1ZEprMXRWaW9MX2dvZXdQcG1lMDF4Q0wySGtvMTNxS3JqaWJkTFNmYUtnamMtRGZpaGdYZTQyMmkxSmJtVjd1SEdYNjFIZUlfbUt3TFdVb0llSlJ6bmlqVy1qQ3o4UXpVSDFIS3NQNU0taFZ0UEdnWnY3VWhfVXFmeHNIZWJiS0Y3MHVWd9IBuwFBVV95cUxOX0ZmNk9EY3BWX0xCS1V1U2FmREV6eFJaT0dfbVlzWmdxbkszNHFuajVhVnh4VmRON1BrTWpTSjFsWHdkQ1FjTm1TcW4tMEVHR2lUSktlbVpFSl9VRm5pQjlEd1kyVmZZeWNQSXRCbHAxdmt1X2N4czYyS3VqS19VWURFdUVlZ1JLLVV6SmhWR2xsMFdCVU1qRVJfXzBvQ2tENnNQNkFmd3hzVkRKQ2E3SXdESEJ6OEhLQXE4?oc=5",
+     "zaman": "2026-12-26T06:45+00:00"
+    },
+    {
+     "kaynak": "New York Post",
+     "baslik": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQci1pWHBsT0V3ODNMRUh6S0RLeTN2UlM5N05wVWdWMi1aaFVWeXd0emlWUEw3QnhsanlHWmhIU2NqNlc0WkZrOGJvWmFKcnltbjlZSUVqRGlydkRNUExnYTNCZXNIRDAwaU5fNDl4eXJwRkVuTkYwd284QVlFMmh0dVc2dDZjSF9HYWZJcEZSTkJGSC03dXU1ZHFn?oc=5",
+     "zaman": "2026-12-27T02:45+00:00"
     }
    ]
   },
@@ -5230,6 +5236,32 @@
      "baslik": "Finnish president says it's 'highly likley' downed object was a Russian cruise missile",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPamp0Tldldm55NEYxZW1YRTFCRXhiZ0FaOThZVnB5bUdmTi1XSmhVbnN3LTFDeS1Wa1N5MWJtQlBQcVRkeEsxSXZjMU9CMVYyX2J3cjRCLThhVEpycjhBallxRTNuMmRvTXpnZ0didkhBNDZVNWlGaVp6U1FFZVdZZ2hVWDNQUndMUGdaYVRCeXZLR1RRWUhQN1NsRjlwckNOWDJpeXg2SFZGc0hpak9STWRvUW5VNTlFVnc?oc=5",
      "zaman": "2026-12-26T02:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Flights resume at Beirut airport after Hezbollah suspends sit-in",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "DW"
+   ],
+   "ilk": "2026-12-26T23:28+00:00",
+   "son": "2026-12-27T08:46+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "DW",
+     "baslik": "Hezbollah blocks roads to Beirut airport, flights canceled",
+     "link": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-26T23:28+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Flights resume at Beirut airport after Hezbollah suspends sit-in",
+     "link": "https://www.aa.com.tr/en/middle-east/flights-resume-at-beirut-airport-after-hezbollah-suspends-sit-in/4172286",
+     "zaman": "2026-12-27T08:46+00:00"
     }
    ]
   },
@@ -6388,28 +6420,44 @@
    ]
   },
   {
-   "baslik": "Julius Randle, Nets outlast Pelicans after back-and-forth battle",
-   "kaynak_sayisi": 2,
+   "baslik": "Türkiye extends condolences to Paraguay over deadly floods",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "AP News",
-    "Reuters"
+    "Anadolu (EN)"
    ],
-   "ilk": "2026-12-27T02:16+00:00",
-   "son": "2026-12-27T02:45+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-27T08:46+00:00",
+   "son": "2026-12-27T08:46+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "AP News",
-     "baslik": "Julius Randle scores 33, leads Nets to 113-110 win over Pelicans",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbjQ1T3VidElONnZBOEFaMUNIZWh6R2VoaTJZblhOb2NWSW1GY2pxQ01hSG9DLXFVZExyMUFweXVTVHBkY2RaU0FKTVhUU3E4QlZjb093dng4UVhINEl6QTVvLXptSXBDU2d3RnRZZUlQSHZmeG5vX1A1ZTNsdC15V3BLX01uQQ?oc=5",
-     "zaman": "2026-12-27T02:16+00:00"
-    },
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Türkiye extends condolences to Paraguay over deadly floods",
+     "link": "https://www.aa.com.tr/en/turkiye/turkiye-extends-condolences-to-paraguay-over-deadly-floods/4172284",
+     "zaman": "2026-12-27T08:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Yemeni army targets Houthi trucks over diversion of fuel supplies from Taiz",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-27T08:46+00:00",
+   "son": "2026-12-27T08:46+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
     {
-     "kaynak": "Reuters",
-     "baslik": "Julius Randle, Nets outlast Pelicans after back-and-forth battle",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOXk5YVNDeFQyQzF0aWs2cWVBQ0dBQUZNMzlTZ3hiSHdpRE51M0t0bHBBd24wdDJDZzd0aDBMWW9xQmVrM2hiZXhJal95d1prV0c3TmJYWDNReEduaE11X3BRQzdwVXNoR01EOVdWTTd1T1IxOUdfdzNMOFkxb0hmVUI3MGV4cElRZUI4by1Sd1QxcmpVVVhTaXh0OUpTWVA2QXRXTW5tejBvTGlVUnFEQmZnRzRtaVhqOWp2STBjWQ?oc=5",
-     "zaman": "2026-12-27T02:45+00:00"
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Yemeni army targets Houthi trucks over diversion of fuel supplies from Taiz",
+     "link": "https://www.aa.com.tr/en/middle-east/yemeni-army-targets-houthi-trucks-over-diversion-of-fuel-supplies-from-taiz/4172242",
+     "zaman": "2026-12-27T08:46+00:00"
     }
    ]
   },
@@ -6842,49 +6890,6 @@
      "kaynak": "BBC Türkçe",
      "baslik": "En eski mağara resminden, Türkiye'de bulunan en eski batığa 2026'da bilimdeki keşifler",
      "link": "https://www.bbc.com/turkce/articles/c8n55z2514kqo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-27T07:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Taiwan's 'family friendly' tech industry holds back working moms",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Nikkei Asia"
-   ],
-   "ilk": "2026-12-27T07:45+00:00",
-   "son": "2026-12-27T07:45+00:00",
-   "hikaye": [
-    "tayvan-siyaset",
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Nikkei Asia",
-     "baslik": "Taiwan's 'family friendly' tech industry holds back working moms",
-     "link": "https://asia.nikkei.com/spotlight/big-in-asia/taiwan-s-family-friendly-tech-industry-holds-back-working-moms",
-     "zaman": "2026-12-27T07:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Japan's oil stockpiling deals are a building block for Asia energy security",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Nikkei Asia"
-   ],
-   "ilk": "2026-12-27T07:45+00:00",
-   "son": "2026-12-27T07:45+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Nikkei Asia",
-     "baslik": "Japan's oil stockpiling deals are a building block for Asia energy security",
-     "link": "https://asia.nikkei.com/opinion/japan-s-oil-stockpiling-deals-are-a-building-block-for-asia-energy-security",
      "zaman": "2026-12-27T07:45+00:00"
     }
    ]
