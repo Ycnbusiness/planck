@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-27",
+ "scan_window": "26.12 07:00 → 27.12 07:00 TSİ",
+ "yontem": "Yöntem v2.2",
+ "hakem": {
+  "vadesi_gelen": [],
+  "kapanan": []
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 1,
+  "yesil": 3,
+  "not": "2031 endekslerinde değişim yok. Ana akış: Beyrut'ta Hizbullah destekçilerinin havalimanı ablukası (Pazar sabahı uçuşları birkaç saat durdu) ve İsrail'in Beyrut'un güneyinde Hizbullah genelkurmay başkanını hedef aldığını açıklaması. İki yeni soru: pk-2026-12-27-beyrut-havalimani %45, pb-2026-12-27-thy-beyrut %25. Pazar (haftalık ritimde boş gün) ama 06.12/13.12/20.12 emsaliyle taban içerik üretildi. Görev metni v1 (pekibiz.js, |Δ|×bağ×etki, 'Bu içerik…' satırı) diyor; önceki günler gibi TARAMA.md/Anayasa güncel kuralları (olaycevap2, S×K, yeni künye) uygulandı, eski puan bilgi için kaydedildi. WebFetch izni yine yanıtsız (PROVENANCE_REQUIRED); olgular akış kümelerindeki birden çok bağımsız yayıncı başlığıyla doğrulandı. Editör (ayrı alt çalıştırma): Olay ve Cevap DÜZELT → uygulandı (sayı medyana 50→45, cenaze ifadesi çıkarıldı, durdurmanın birkaç saatlik olduğu eklendi, İsrail açıklama satırı başlıklara göre kuruldu, Hizbullah satırı eklendi, senaryolar ayrıştırıldı, pb 30→25); Dosya DÜZELT → uygulandı."
+ },
+ "events": [
+  {
+   "id": "beyrut-havalimani-israil",
+   "class": "SARI",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-27-beyrut-havalimani": [
+     null,
+     45
+    ],
+    "pb-2026-12-27-thy-beyrut": [
+     null,
+     25
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 1.38,
+   "K": 3,
+   "onem": 4.14,
+   "onem_eski": 0,
+   "turkiye_bagi": 1,
+   "etki": 2,
+   "event": "Hizbullah destekçileri 26.12'de Noel arasından sonra hükümet karşıtı eylemlerini yeniden başlatıp Beyrut havalimanı yollarını kapattı; en uzun oturma eyleminin ardından Pazar sabahı uçuşları birkaç saatliğine durduruldu. Aynı gün İsrail ordusu Beyrut'un güneyinde (Lübnan Dağı) önce üst düzey bir Hizbullah üyesini, sonraki açıklamalarda genelkurmay başkanını hedef aldığını açıkladı; sonuç doğrulanmadı.",
+   "rationale": "İki yeni soru, her biri S=0,69 (asgari) → S 1,38 × K3 (seyahat, 90 gün içinde doğrudan) = 4,1 → ana akış. 2031 çatışma riski zaten çok yüksek bantta, Δ0. Eski puan (|Δ|×bağ×etki) = 0.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
+    "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet",
+    "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+    "Reuters: Hezbollah stages longest sit-in yet outside Beirut airport (26.12)",
+    "AP: Hezbollah supporters block Beirut airport road a day after Christmas pause (26.12)",
+    "The Times of Israel: Beirut airport suspends flights as Hezbollah supporters blockade access roads (27.12)",
+    "Reuters: Israeli military says it struck senior Hezbollah member (26.12)",
+    "https://www.aa.com.tr/en/middle-east/israeli-army-claims-it-targeted-senior-hezbollah-military-member-in-mount-lebanon/4172076",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon",
+    "Middle East Eye: Israel says it targeted Hezbollah chief of staff in strike south of Beirut (27.12)"
+   ],
+   "klasor": "posts/2026-12-27-beyrut-havalimani",
+   "hikaye": "lubnan-hizbullah"
+  },
+  {
+   "id": "polonya-rus-dron",
+   "class": "YEŞİL",
+   "risk": "avrupa",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "Polonya Başbakanı, büyük olasılıkla Rus dronunun Hrubieszow yakınında hava sahasını ihlal ettiğini açıkladı; Polonya jetleri Baltık'ta Rus keşif uçağını önledi.",
+   "rationale": "Haber kapısı 4 → Dosya maddesi; Finlandiya 4. madde sorusu oynamadı (LR≈1).",
+   "sources": [
+    "https://www.aa.com.tr/en/europe/likely-russian-drone-violates-polish-airspace-near-hrubieszow-tusk-says/4172106",
+    "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/",
+    "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
+   ],
+   "hikaye": "rusya-nato-deniz",
+   "dosya": true
+  },
+  {
+   "id": "irak-abd-buyukelcilik-alarm",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "Ketaib Hizbullah'ın ABD Büyükelçiliği çevresi için tahliye uyarısı sonrası Irak güvenlik güçleri en yüksek alarmda; İran yanlısı bir grup 25.12'de Kuveyt'teki ABD üssünü hedef aldığını öne sürdü.",
+   "rationale": "Haber kapısı 4 → Dosya maddesi; sicil sorusu yok.",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know",
+    "Reuters: Iraq puts security forces on alert after militia threat",
+    "Anadolu (EN): Iraq tightens security across Baghdad"
+   ],
+   "hikaye": "abd-iran-savasi",
+   "dosya": true
+  },
+  {
+   "id": "dominik-kuba-yakit",
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Dominik Cumhuriyeti Küba'ya giden bir gemideki ~70 bin galon dizele el koydu; bir gün önce Küba açıklarında ABD savaş gemisi görüldü.",
+   "rationale": "Haber kapısı 5, sicil sorusu yok → Dosya maddesi ('neden önemli').",
+   "sources": [
+    "AP News (26.12)",
+    "Bloomberg (26.12)",
+    "Politico (26.12)",
+    "Al Jazeera (26.12)"
+   ],
+   "dosya": true
+  }
+ ],
+ "zayif_sinyal_notu": "Coinbase'den kurumsal nakit çalınması (Bloomberg, Reuters; haber kapısı 3), Pakistan'ın Al Jazeera bürosunu kapatması (Guardian, Reuters, ToI, France24; 3), Çin sanayi kârlarında %14,8 artış (Bloomberg, Reuters), SK Hynix HBM4E seri üretimi (Bloomberg, Reuters), Zelenski'nin yılbaşı öncesi büyük Rus saldırısı uyarısı (BBC, Kyiv Independent), Kongo'da Ebola ölümleri 7.000'i aştı (önceki günden), Çad'da Boko Haram saldırısı (kırmızı çizgi: şiddetin kendisi) — sicil oynatmadı, Dosya'ya alınmadı."
+}

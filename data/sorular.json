@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "sorular": [
   {
    "id": "risk-catisma",
@@ -4901,6 +4901,72 @@
    ],
    "bagli": [
     "risk-abd-cin-teknoloji"
+   ]
+  },
+  {
+   "id": "pk-2026-12-27-beyrut-havalimani",
+   "kanal": "news",
+   "tur": "surec",
+   "q": "Beyrut Refik Hariri Uluslararası Havalimanı'nda ticari uçuşlar Ocak 2027'de en az bir gün resmî duyuruyla durdurulur mu?",
+   "acilis": "2026-12-27",
+   "deadline": "2027-01-31",
+   "kriter": "1–31 Ocak 2027 (Beyrut saati 23:59) arasında herhangi bir gün Lübnan Sivil Havacılık Genel Müdürlüğü, havalimanı işletmesi ya da Lübnan hükümeti ticari kalkış ve/veya inişlerin protesto, yol ablukası ya da güvenlik gerekçesiyle geçici olarak durdurulduğunu duyurursa ya da bunu iki bağımsız büyük ajans (Reuters, AP, AFP) haber yaparsa EVET. Aralık'ta başlayıp 1 Ocak'a uzayan durdurma da sayılır. Tek tek havayolu iptalleri, rötarlar ve hava koşulu kaynaklı kesintiler sayılmaz.",
+   "kaynak_cozum": "Lübnan Sivil Havacılık / havalimanı duyuruları + Reuters/AP/AFP",
+   "taban": "Hizbullah destekçilerinin hükümet karşıtı eylemleri Aralık başından beri sürüyor; havalimanı yolu Aralık'ta birkaç kez kapandı, 26–27 Aralık gecesi Pazar sabahı uçuşları birkaç saatliğine durduruldu. Yaklaşık dört haftada bir resmî durdurma; 31 günlük pencerede en az bir kez olma tabanı %45. Emsal: Şubat 2025'te Hizbullah'ın eski liderinin cenazesi sırasında havalimanı uçuşları birkaç saat durduruldu.",
+   "mercekler": [
+    "Siyaset bilimi: silahsızlandırma takvimi sürdükçe sokak baskısı havalimanı gibi görünür hedeflere yönelir; İsrail saldırısı tabanı sertleştirir — yukarı",
+    "Ulaştırma ekonomisi: havalimanı ülkenin tek uluslararası kapısı; uzun kapanma hükümet ve ordu için bedelli, yol hızla açılır — aşağı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: hükümetle Hizbullah arasında eylemleri havalimanından uzaklaştıran bir uzlaşma ya da ordunun yolu kalıcı olarak açık tutması.",
+   "motor": 45.0,
+   "p": 45,
+   "ilk_p": 45,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-12-27",
+     "p": 45,
+     "motor": 45.0,
+     "neden": "açılış"
+    }
+   ],
+   "bagli": [
+    "risk-catisma"
+   ]
+  },
+  {
+   "id": "pb-2026-12-27-thy-beyrut",
+   "kanal": "news",
+   "tur": "surec",
+   "q": "THY, AJet ya da Pegasus, 28 Aralık 2026 – 31 Ocak 2027 arasında Beyrut seferlerini en az bir gün iptal ettiğini ya da askıya aldığını duyurur mu?",
+   "acilis": "2026-12-27",
+   "deadline": "2027-01-31",
+   "kriter": "28 Aralık 2026 – 31 Ocak 2027 arasında Türk Hava Yolları, AJet ya da Pegasus Beyrut'a tarifeli seferlerin en az bir gün için güvenlik, havalimanı kapanması ya da protesto gerekçesiyle iptal edildiğini veya askıya alındığını resmî kanallarından duyurursa ya da bunu iki bağımsız kaynak haber yaparsa EVET. Tek sefer rötarı ve yön değiştirme sayılmaz.",
+   "kaynak_cozum": "THY/AJet/Pegasus resmî duyuruları + iki bağımsız haber kaynağı",
+   "taban": "Türk havayolları Beyrut'a her gün birden çok sefer yapıyor; havalimanı resmî olarak durursa seferler fiilen iptal olur ama kısa kesintilerde çoğu zaman ayrı duyuru yapılmaz. Havalimanı durdurma sorusu %45 × duyuru/haberleşme olasılığı ~%55 ≈ %25. Claude ayarı 0.",
+   "mercekler": [
+    "Havacılık: kısa süreli kapanmalarda havayolları duyuru yerine tek tek yolcu bilgilendirmesi yapar — aşağı",
+    "Güvenlik: cephe ısınırsa yabancı havayolları toplu askıya alma ilan eder, Türk şirketleri de izler — yukarı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: kapanmaların birkaç saatle sınırlı kalması ve havayollarının resmî duyuru yapmaması.",
+   "motor": 25.0,
+   "p": 25,
+   "ilk_p": 25,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-12-27",
+     "p": 25,
+     "motor": 25.0,
+     "neden": "açılış"
+    }
+   ],
+   "bagli": [
+    "risk-catisma"
    ]
   }
  ]
