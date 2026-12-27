@@ -22,7 +22,7 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 | [ABD–Azerbaycan ve Güney Kafkasya](kafkasya-abd/HIKAYE.md) | jeopolitik | 1 açık / 1 | 1 | 2026-12-02 |
 | [Kore Yarımadası: Kuzey Kore, Çin ve ABD diplomasisi](kore-yarimadasi/HIKAYE.md) | jeopolitik | 2 açık / 3 | 2 | 2026-12-23 |
 | [Libya: doğu–batı bölünmesi ve Hafter ailesi](libya-siyaset/HIKAYE.md) | jeopolitik | 0 açık / 0 | 1 | 2026-12-21 |
-| [Lübnan: Hizbullah ve silahsızlandırma](lubnan-hizbullah/HIKAYE.md) | jeopolitik | 2 açık / 2 | 2 | 2026-12-27 |
+| [Lübnan: Hizbullah ve silahsızlandırma](lubnan-hizbullah/HIKAYE.md) | jeopolitik | 2 açık / 2 | 3 | 2026-12-27 |
 | [Malezya'da birlik hükümeti ve erken seçim](malezya-siyaset/HIKAYE.md) | jeopolitik ve çatışma | 1 açık / 1 | 1 | 2026-12-24 |
 | [Mekke Ortak Savunma Anlaşması: Türkiye, Pakistan, Suudi Arabistan](mekke-savunma-pakti/HIKAYE.md) | jeopolitik | 1 açık / 1 | 1 | 2026-12-03 |
 | [Nvidia: Huang'ın ayrılışı ve dönüşü](nvidia-huang/HIKAYE.md) | şirketler | 3 açık / 8 | 5 | 2026-12-23 |

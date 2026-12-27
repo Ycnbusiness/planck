@@ -19,6 +19,7 @@ Lübnan yönetimi Hizbullah'ın silahlarını devlet denetimine alma sözü verd
 | 2026-12-20 | Hizbullah | Beyrut'ta 20 günlük eylemlerin en büyüğü; dönüşte açılan ateşte en az 1 ölü, saldırgan gözaltında (1 Aralık'ta da bir asker ölmüştü) | gerilim | soru yok | orta | Reuters, AP, DW, NPR, Times of Israel |
 | 27.12.2026 | Hizbullah destekçileri / Lübnan makamları | Noel arasından sonra eylemler yeniden başladı, havalimanı yolları kapandı; Pazar sabahı uçuşları birkaç saatliğine durduruldu | silahsızlandırmaya karşı baskı | bedelli (ülkenin tek uluslararası kapısı) | orta | Reuters, AP, AFP, BBC, Al Jazeera, ToI, AA |
 | 27.12.2026 | İsrail ordusu | Beyrut'un güneyinde (Lübnan Dağı) Hizbullah'ın genelkurmay başkanı olarak tanımladığı ismi hedef aldığını açıkladı; sonuç doğrulanmadı | tırmanma | bedelli (askerî saldırı) | orta | Reuters, AP, AA, Al Jazeera, MEE |
+| 27.12.2026 | Hizbullah / İsrail ordusu | Hizbullah askerî komutanının öldürüldüğünü doğruladı; İsrail Bekaa'ya saldırı dalgası başlattı | tırmanma | bedelli | orta | Reuters, Asharq Al-Awsat, NPR, Al Jazeera |
 
 ## Denge
 Kısa vadede kapanma lehine: eylemler süreklilik kazandı ve İsrail saldırısı gerginliği artırdı. Aleyhine: ilk durdurma birkaç saat sürdü, ordu yolu açabiliyor, uzun kapanma iki taraf için de bedelli. Sonuç dengede (%45).

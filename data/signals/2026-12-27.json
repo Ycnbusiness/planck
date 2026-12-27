@@ -252,5 +252,59 @@
   "ogle": true,
   "pencere": "27.12 04:00 → 12:45 TSİ",
   "ozet": "Ana akış adayı yok (günün ana akışı sabah Beyrut; yeni olay ≥1,4 değil). Küba'da ABD askerî hareketliliği → Dosya'nın Küba maddesi güncellendi (editör DÜZELT → uygulandı). Sırbistan cumhurbaşkanlığı seçimi kırmızı çizgi, olasılık yok. Ukrayna'da gece enerji saldırısı zayıf sinyal. Çinli ödeme kuruluşlarına YZ destekli saldırı tek kaynak zinciri → izleme (29.12). Sicil güncellemesi yok. Resmî Gazete (EPDK 2027 tarifeleri, 1 Ocak yürürlük; hane için doğrudan zam yok) ve Hasina'nın 28.12 dönüşü yeni olay değil. Ses ve İz 07.12'de kapandığı için PILOT listesine satır eklenmedi. WebFetch yine izin bekledi; doğrulama akış kümeleri + WebSearch."
+ },
+ "aksam_dosya": {
+  "pencere": "27.12 12:45 → 20:10 TSİ",
+  "yeni_olaylar": [
+   {
+    "id": "lubnan-bekaa-dalga",
+    "class": "YEŞİL",
+    "risk": "catisma",
+    "delta": 0,
+    "sorular": {
+     "pk-2026-12-27-beyrut-havalimani": [
+      45,
+      45
+     ],
+     "pb-2026-12-27-thy-beyrut": [
+      25,
+      25
+     ]
+    },
+    "haber_kapisi": {
+     "olcek": 1,
+     "yenilik": 1,
+     "acik_uc": 2,
+     "puan": 4
+    },
+    "S": 0,
+    "K": 3,
+    "onem": 0,
+    "turkiye_bagi": 1,
+    "event": "Hizbullah askerî komutanının öldürüldüğünü doğruladı; İsrail Bekaa Vadisi'ne saldırı dalgası başlattı.",
+    "rationale": "Saldırılar havalimanından uzakta (Bekaa); 2024 savaşında havalimanı açık kaldı; durdurma kanalı esas olarak protesto. Sayılar değişmedi → Dosya maddesi.",
+    "sources": [
+     "Reuters: Israeli military kills Hezbollah commander, group says",
+     "https://english.aawsat.com/arab-world/5357263-hezbollah-confirms-israel-killed-group%E2%80%99s-military-commander",
+     "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+     "Reuters: Israel launches wave of strikes on eastern Lebanon",
+     "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
+    ],
+    "hikaye": "lubnan-hizbullah"
+   },
+   {
+    "id": "polonya-dron-dustu",
+    "class": "GÜNCELLEME",
+    "delta": 0,
+    "event": "Dronun Polonya topraklarına düştüğü; savcılık yeni ayrıntı açıkladı.",
+    "sources": [
+     "Reuters: Poland says Russian drone crashed on its territory",
+     "https://www.euronews.com/2026/12/27/prosecutors-release-new-details-after-suspected-russian-drone-crashes-in-poland"
+    ]
+   }
+  ],
+  "zayif_sinyal": "Vodafone dijital iş biriminin Noel öncesi siber saldırıya uğraması (AP, Reuters/The Times; ayrıntı yok, haber kapısı 3). Hürmüz'de İran'ın mayın iddiaları (günlerdir süren seri, ABD reddediyor; yeni değil). Suudi saldırısında Yemen'de 11 ölüm (Husi TV; süregelen seri). İran'ın askerî harcama önceliği (Reuters, tek kaynak). Kamerun'da stadyum izdihamı (21 ölü; risk alanı dışı).",
+  "sicil": "Güncelleme yok. Yeni Peki Biz? sorusu yok (Bekaa maddesi mevcut pb-2026-12-27-thy-beyrut'u kullanıyor).",
+  "dosya": "posts/2026-12-27-gunun-dosyasi (4 madde, 6 sayfa)"
  }
 }
