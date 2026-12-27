@@ -1,18 +1,16 @@
 {
- "guncelleme": "2026-12-27T14:31+00:00",
+ "guncelleme": "2026-12-27T14:45+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2078,
+ "kume_sayisi": 2067,
  "hatali_akislar": {
-  "Times of Israel": "HTTP Error 503: Service Unavailable",
-  "Middle East Eye": "HTTP Error 503: Service Unavailable",
-  "Google News: Reuters": "HTTP Error 503: Service Unavailable",
-  "Google News: AP": "HTTP Error 503: Service Unavailable",
-  "Google News: Bloomberg": "HTTP Error 503: Service Unavailable",
-  "Google News TR": "HTTP Error 503: Service Unavailable",
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
   "Google News World": "HTTP Error 429: Too Many Requests",
   "Google News Business": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 239,
+ "iki_kaynakli": 246,
  "kumeler": [
   {
    "baslik": "Iraq raises security alert after militia threat near US Embassy in Baghdad",
@@ -161,8 +159,8 @@
    ]
   },
   {
-   "baslik": "Serbia votes in presidential election in the wake of deadly factory blasts",
-   "kaynak_sayisi": 22,
+   "baslik": "Serbia votes in presidential election in the wake of deadly factory blasts – Ghanamma . com",
+   "kaynak_sayisi": 23,
    "kaynaklar": [
     "AP News",
     "Al Jazeera",
@@ -173,21 +171,15 @@
     "brandonsun.com",
     "dailyadvance.com",
     "dailygazette.com",
+    "ghanamma.com",
     "houstonpublicmedia.org",
-    "idahostatejournal.com",
-    "kgou.org"
+    "idahostatejournal.com"
    ],
    "ilk": "2026-12-27T04:31+00:00",
-   "son": "2026-12-27T13:46+00:00",
+   "son": "2026-12-27T14:30+00:00",
    "hikaye": [],
-   "puan": 45,
+   "puan": 47,
    "linkler": [
-    {
-     "kaynak": "kpbs.org",
-     "baslik": "Serbia votes in presidential election in the wake of deadly factory blasts",
-     "link": "https://www.kpbs.org/news/international/2026/12/26/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts",
-     "zaman": "2026-12-27T08:45+00:00"
-    },
     {
      "kaynak": "kgou.org",
      "baslik": "Serbia votes in presidential election in the wake of deadly factory blasts",
@@ -229,6 +221,86 @@
      "baslik": "Serbia votes in presidential election in the wake of deadly factory blasts",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN2RfU05kRVJ5ZG1SVXZHUUpveDdRVU1COWswbHRpRGZ1TS03QVB3d1djZ0dPUFVmdkhsNzZFRjVNMWRzTjRYMHZVUW5rbjBURnM3ZWp4UXNFZXFiUWxVNVFuQ3Q3RFE4Z0F1LUdHOEppbHphWG1seXJQUm1ZN2l1RGdVSlpuT3VFRjY0M3hwOFBiMzAyTTJlMkdiVEFfSXJQ?oc=5",
      "zaman": "2026-12-27T13:46+00:00"
+    },
+    {
+     "kaynak": "ghanamma.com",
+     "baslik": "Serbia votes in presidential election in the wake of deadly factory blasts – Ghanamma . com",
+     "link": "https://www.ghanamma.com/2026/12/27/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts-13/",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes",
+   "kaynak_sayisi": 19,
+   "kaynaklar": [
+    "AP News",
+    "bordertelegraph.com",
+    "breakingnews.ie",
+    "cravenherald.co.uk",
+    "enfieldindependent.co.uk",
+    "hackneygazette.co.uk",
+    "isp.netscape.com",
+    "lancasteronline.com",
+    "maldonandburnhamstandard.co.uk",
+    "nwemail.co.uk",
+    "penarthtimes.co.uk",
+    "romfordrecorder.co.uk"
+   ],
+   "ilk": "2026-12-27T13:15+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 40.5,
+   "linkler": [
+    {
+     "kaynak": "nwemail.co.uk",
+     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes",
+     "link": "https://www.nwemail.co.uk/news/national/26848682.russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes/",
+     "zaman": "2026-12-27T14:30+00:00"
+    },
+    {
+     "kaynak": "yorkpress.co.uk",
+     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes",
+     "link": "https://www.yorkpress.co.uk/news/national/26848682.russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes/",
+     "zaman": "2026-12-27T14:30+00:00"
+    },
+    {
+     "kaynak": "cravenherald.co.uk",
+     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes",
+     "link": "https://www.cravenherald.co.uk/news/national/26848682.russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes/",
+     "zaman": "2026-12-27T14:30+00:00"
+    },
+    {
+     "kaynak": "therecord.com",
+     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
+     "link": "https://www.therecord.com/news/world/europe/drone-that-crashed-in-southeastern-poland-was-likely-russian-polish-minister-says/article_64b2f217-0044-557d-8ba6-2a1b20aff83d.html",
+     "zaman": "2026-12-27T14:30+00:00"
+    },
+    {
+     "kaynak": "wapt.com",
+     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
+     "link": "https://www.wapt.com/article/russia-drone-crash-southeastern-poland/74797767",
+     "zaman": "2026-12-27T14:30+00:00"
+    },
+    {
+     "kaynak": "lancasteronline.com",
+     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
+     "link": "https://lancasteronline.com/news/world/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article_4f20ee3e-347e-5a0d-9043-b6dada42b57d.html",
+     "zaman": "2026-12-27T14:30+00:00"
+    },
+    {
+     "kaynak": "maldonandburnhamstandard.co.uk",
+     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes",
+     "link": "https://www.maldonandburnhamstandard.co.uk/news/national/26848682.russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes/",
+     "zaman": "2026-12-27T14:30+00:00"
+    },
+    {
+     "kaynak": "romfordrecorder.co.uk",
+     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes",
+     "link": "https://www.romfordrecorder.co.uk/news/national/26848682.russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes/",
+     "zaman": "2026-12-27T14:30+00:00"
     }
    ]
   },
@@ -462,7 +534,7 @@
    "ilk": "2026-12-26T12:31+00:00",
    "son": "2026-12-27T08:31+00:00",
    "hikaye": [],
-   "puan": 19,
+   "puan": 18,
    "linkler": [
     {
      "kaynak": "Middle East Eye",
@@ -511,69 +583,6 @@
      "baslik": "Beirut suspends all flights as protests block roads after Christmas pause",
      "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-27T08:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
-   "kaynak_sayisi": 7,
-   "kaynaklar": [
-    "AP News",
-    "bordertelegraph.com",
-    "breakingnews.ie",
-    "hackneygazette.co.uk",
-    "thepeterboroughexaminer.com",
-    "wbaltv.com",
-    "whtimes.co.uk"
-   ],
-   "ilk": "2026-12-27T13:15+00:00",
-   "son": "2026-12-27T14:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 16.5,
-   "linkler": [
-    {
-     "kaynak": "thepeterboroughexaminer.com",
-     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
-     "link": "https://www.thepeterboroughexaminer.com/news/world/europe/drone-that-crashed-in-southeastern-poland-was-likely-russian-polish-minister-says/article_a69c6695-e5a3-5c46-9cfc-c57539a12064.html",
-     "zaman": "2026-12-27T13:15+00:00"
-    },
-    {
-     "kaynak": "wbaltv.com",
-     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
-     "link": "https://www.wbaltv.com/article/russia-drone-crash-southeastern-poland/74797767",
-     "zaman": "2026-12-27T13:15+00:00"
-    },
-    {
-     "kaynak": "bordertelegraph.com",
-     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes",
-     "link": "https://www.bordertelegraph.com/news/national/26848682.russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes/",
-     "zaman": "2026-12-27T13:15+00:00"
-    },
-    {
-     "kaynak": "whtimes.co.uk",
-     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes",
-     "link": "https://www.whtimes.co.uk/news/national/26848682.russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes/",
-     "zaman": "2026-12-27T13:15+00:00"
-    },
-    {
-     "kaynak": "breakingnews.ie",
-     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes",
-     "link": "https://www.breakingnews.ie/world/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-1533439903.html",
-     "zaman": "2026-12-27T13:15+00:00"
-    },
-    {
-     "kaynak": "hackneygazette.co.uk",
-     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes",
-     "link": "https://www.hackneygazette.co.uk/news/national/26848682.russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes/",
-     "zaman": "2026-12-27T13:45+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
-     "zaman": "2026-12-27T14:15+00:00"
     }
    ]
   },
@@ -642,6 +651,136 @@
      "baslik": "Iraq puts security forces on alert after militia threat",
      "link": "https://www.bendigoadvertiser.com.au/story/9414163/iraq-puts-security-forces-on-alert-after-militia-threat/",
      "zaman": "2026-12-27T04:00+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russia hits Kyiv with missiles after Christmas truce ends , killing 1 - Las Vegas Sun News",
+   "kaynak_sayisi": 7,
+   "kaynaklar": [
+    "AP News",
+    "Guardian World",
+    "NPR",
+    "Reuters",
+    "cheknews.ca",
+    "gdnonline.com",
+    "lasvegassun.com"
+   ],
+   "ilk": "2026-12-26T14:31+00:00",
+   "son": "2026-12-27T06:45+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 15.5,
+   "linkler": [
+    {
+     "kaynak": "NPR",
+     "baslik": "Russia hits Kyiv with missiles after Christmas truce ends",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU0xXT0hQS0NWNm92bW5ndl94MDM1MHZZT2lXN1BNYkI2NFNyNVdtdjN1WU9CRFUzM0hmaG5xcHVEcTFhUllGRnNwbENqZDYyNnJUOGlQb1FiTmFHR2lvWEg4anRFYkxxdUsyODU1Y0dHR29lRWlDNUhqamxIUFhnSk1ReTMzMXpabVp3X0lTMVNjR0FrRGJveFNtVWhMYzQ5LXc?oc=5",
+     "zaman": "2026-12-26T14:31+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+     "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+     "zaman": "2026-12-26T14:39+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
+     "zaman": "2026-12-26T15:16+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+     "zaman": "2026-12-26T15:31+00:00"
+    },
+    {
+     "kaynak": "gdnonline.com",
+     "baslik": "World News : Russia pounds Kyiv with missiles as Christmas ceasefire expires",
+     "link": "https://www.gdnonline.com:443/Details/1416969",
+     "zaman": "2026-12-27T01:45+00:00"
+    },
+    {
+     "kaynak": "cheknews.ca",
+     "baslik": "Russia hits Kyiv with missiles after Christmas truce ends , killing 1",
+     "link": "https://cheknews.ca/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1-1371447/",
+     "zaman": "2026-12-27T01:45+00:00"
+    },
+    {
+     "kaynak": "lasvegassun.com",
+     "baslik": "Russia hits Kyiv with missiles after Christmas truce ends , killing 1 - Las Vegas Sun News",
+     "link": "https://lasvegassun.com/news/2026/dec/26/russia-hits-kyiv-with-missiles-after-christmas-tru/",
+     "zaman": "2026-12-27T06:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "kaynak_sayisi": 7,
+   "kaynaklar": [
+    "AP News",
+    "Anadolu (EN)",
+    "BBC World",
+    "Euronews",
+    "Euronews.com",
+    "The Times of Israel",
+    "naija247news.com"
+   ],
+   "ilk": "2026-12-26T13:16+00:00",
+   "son": "2026-12-27T14:01+00:00",
+   "hikaye": [],
+   "puan": 15,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "Boko Haram attack killed 56 Chadian soldiers, 145 wounded",
+     "link": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
+     "zaman": "2026-12-26T13:16+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
+     "link": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
+     "zaman": "2026-12-26T13:31+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "A Boko Haram raid kills 56 Chadian soldiers",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeF9GdmtLYUpONlBfUkVMb05raUZsQjRNMmZrTWRCdVhsRHVIcHhPQWc3dFpFZmtNNWdsemlxWG5DN01lVnZYOTk5QWk2VzFyWXZGQ3d2SW9kRFo5LWx2cEt5TEh2Z1E5dnZmc251RTd6d3FRMmhCaDdZVHMzM2k2MVRlRVZoM3ZkVXdidDhnMmJQUHlvQlE?oc=5",
+     "zaman": "2026-12-26T14:43+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Boko Haram attack on Chadian military patrol kills 56 soldiers, army says",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVdzd3BpS2hyYmNhUjBtU1RNX2lpS1VfLURwTFZGOE5ET0RsZllhRmdSUTRqQjFtTXRreVpzWkpwT0h1SVFRM1BOM2l6LWpkTVQ1NWJ6OWJ5Q2w4ZlhXa0RfaDNqNV9DMkF5LXJmY3Zycll5d2ZXdmZJZG5NMW9EcmhFMTUxMXZPQTVhWFh0NTQ3czAwbkpBbngxUjNNd0I2d0JuZm9mNU1kNEJWZkp6R3RzSlpuTDFqMXc?oc=5",
+     "zaman": "2026-12-26T16:16+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "56 Chadian soldiers killed, 145 wounded in Boko Haram attack near Niger border",
+     "link": "https://www.aa.com.tr/en/africa/56-chadian-soldiers-killed-145-wounded-in-boko-haram-attack-near-niger-border/4172027",
+     "zaman": "2026-12-26T18:46+00:00"
+    },
+    {
+     "kaynak": "Euronews.com",
+     "baslik": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUjdMMnJna1hVQWFfSk5NSEZscS1ab01BU3l6dVdFWmY5NFFWN2RTRWRxVmY4Vm5Hck1YNGx4aUl5bW1uUTVlaXdYSHFOOWoyZVZMaC1RbGNtZXhOZ2ZZNU1SWk9aQldFOU1PNHNhVXhUZFBBelB4Y3VOa2ZqNjVRc3RRZ0t1dXl6emFjNVNzWThHTjRuMDlB?oc=5",
+     "zaman": "2026-12-27T00:15+00:00"
+    },
+    {
+     "kaynak": "naija247news.com",
+     "baslik": "Nigeria Boko Haram Kills 56 Chadian Soldiers In Five - Hour Clash Near Niger Border",
+     "link": "https://naija247news.com/nigerias-boko-haram-kills-56-chadian-soldiers-in-five-hour-clash-near-niger-border/",
+     "zaman": "2026-12-27T02:00+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+     "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-27T14:01+00:00"
     }
    ]
   },
@@ -831,6 +970,114 @@
    ]
   },
   {
+   "baslik": "Eisenkot vows  firm hand  after violent protests . Israel strikes Lebanon and Syria .",
+   "kaynak_sayisi": 6,
+   "kaynaklar": [
+    "AP News",
+    "bostonglobe.com",
+    "isp.netscape.com",
+    "lancasteronline.com",
+    "therecord.com",
+    "wsls.com"
+   ],
+   "ilk": "2026-12-27T10:15+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [],
+   "puan": 13,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5",
+     "zaman": "2026-12-27T10:15+00:00"
+    },
+    {
+     "kaynak": "wsls.com",
+     "baslik": "Eisenkot vows a  firm hand  after violent anti - government protests , and other Mideast news",
+     "link": "https://www.wsls.com/news/world/2026/12/27/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/",
+     "zaman": "2026-12-27T13:15+00:00"
+    },
+    {
+     "kaynak": "lancasteronline.com",
+     "baslik": "Eisenkot vows a  firm hand  after violent anti - government protests , and other Mideast news",
+     "link": "https://lancasteronline.com/news/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/article_59409c91-e048-5cfa-b100-f3c050f28743.html",
+     "zaman": "2026-12-27T14:30+00:00"
+    },
+    {
+     "kaynak": "therecord.com",
+     "baslik": "Eisenkot vows a  firm hand  after violent anti - government protests , and other Mideast news",
+     "link": "https://www.therecord.com/news/world/middle-east/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/article_2cd49f6c-20c5-5e24-8cd8-c0414f8179a2.html",
+     "zaman": "2026-12-27T14:30+00:00"
+    },
+    {
+     "kaynak": "isp.netscape.com",
+     "baslik": "Eisenkot vows a  firm hand  after violent anti - government protests , and other Mideast news",
+     "link": "https://isp.netscape.com:443/news/world/story/0001/20261227/06b9ffa293c44917b64384025629e09f",
+     "zaman": "2026-12-27T14:30+00:00"
+    },
+    {
+     "kaynak": "bostonglobe.com",
+     "baslik": "Eisenkot vows  firm hand  after violent protests . Israel strikes Lebanon and Syria .",
+     "link": "https://www.bostonglobe.com/2026/12/27/world/israel-strikes-lebanon-syria-eisenkot-anti-government-protests/",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Labour looking to US Democrats for inspiration to win 2027 local elections",
+   "kaynak_sayisi": 6,
+   "kaynaklar": [
+    "darlingtonandstocktontimes.co.uk",
+    "enfieldindependent.co.uk",
+    "maldonandburnhamstandard.co.uk",
+    "romfordrecorder.co.uk",
+    "thetottenhamindependent.co.uk",
+    "yorkpress.co.uk"
+   ],
+   "ilk": "2026-12-27T13:15+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [],
+   "puan": 13,
+   "linkler": [
+    {
+     "kaynak": "darlingtonandstocktontimes.co.uk",
+     "baslik": "Labour looking to US Democrats for inspiration to win 2027 local elections",
+     "link": "https://www.darlingtonandstocktontimes.co.uk/news/national/26848541.labour-looking-us-democrats-inspiration-win-2027-local-elections/",
+     "zaman": "2026-12-27T13:15+00:00"
+    },
+    {
+     "kaynak": "yorkpress.co.uk",
+     "baslik": "Labour looking to US Democrats for inspiration to win 2027 local elections",
+     "link": "https://www.yorkpress.co.uk/news/national/26848541.labour-looking-us-democrats-inspiration-win-2027-local-elections/",
+     "zaman": "2026-12-27T14:30+00:00"
+    },
+    {
+     "kaynak": "enfieldindependent.co.uk",
+     "baslik": "Labour looking to US Democrats for inspiration to win 2027 local elections",
+     "link": "https://www.enfieldindependent.co.uk/news/national/26848541.labour-looking-us-democrats-inspiration-win-2027-local-elections/",
+     "zaman": "2026-12-27T14:30+00:00"
+    },
+    {
+     "kaynak": "maldonandburnhamstandard.co.uk",
+     "baslik": "Labour looking to US Democrats for inspiration to win 2027 local elections",
+     "link": "https://www.maldonandburnhamstandard.co.uk/news/national/26848541.labour-looking-us-democrats-inspiration-win-2027-local-elections/",
+     "zaman": "2026-12-27T14:30+00:00"
+    },
+    {
+     "kaynak": "thetottenhamindependent.co.uk",
+     "baslik": "Labour looking to US Democrats for inspiration to win 2027 local elections",
+     "link": "https://www.thetottenhamindependent.co.uk/news/national/26848541.labour-looking-us-democrats-inspiration-win-2027-local-elections/",
+     "zaman": "2026-12-27T14:30+00:00"
+    },
+    {
+     "kaynak": "romfordrecorder.co.uk",
+     "baslik": "Labour looking to US Democrats for inspiration to win 2027 local elections",
+     "link": "https://www.romfordrecorder.co.uk/news/national/26848541.labour-looking-us-democrats-inspiration-win-2027-local-elections/",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "At least 14 elderly people killed in retirement home fire in Brazil",
    "kaynak_sayisi": 6,
    "kaynaklar": [
@@ -944,17 +1191,11 @@
     "wsbradio.com",
     "wwaytv3.com"
    ],
-   "ilk": "2026-12-26T11:15+00:00",
+   "ilk": "2026-12-26T15:45+00:00",
    "son": "2026-12-27T04:46+00:00",
    "hikaye": [],
    "puan": 12,
    "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Israeli fire kills at least four people in Gaza, and other Mideast news",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanhYNmVoWjRDUFJFQ0dtNElFZFRjM3ZzenNiN1RwN2NwWXpFb3B5UXpYY19WLS1iYlNpVGRzOGVTWG1Hbm5mbDhzTk9ZeHIxdzFvY2VrNlpYWDdBTzBERU05NlVnMFVLVmhITC1vTU55UEpGV1NnbnVmUE95eG40R2s1aXBBWTlpajlsbk8zM2RLWmdWaFJlbVlWd0lyNFlwQkZaN2JULU9XQmh2bDZJTEhSVQ?oc=5",
-     "zaman": "2026-12-26T11:15+00:00"
-    },
     {
      "kaynak": "AP News",
      "baslik": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
@@ -996,122 +1237,6 @@
      "baslik": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOElUcVgycVgwM3BzTjNJMmstUUVoWW9HTmdPYjVHbmw2OEFYWFhwX2pVREpNcmozSHZTOGplb3Z6a25qMHdfX0RzdHhJT21IYkhRYzhvdjROQTBWTmhRRFFGVUZycGlhQVRkeHpsT3hHMG16R3FVaUlGNVdfUVhpaTEtZW5IamVlWGdlckJNWU5qVTlra1NkcjZ3OEJxTTJxUlg5NG82bklkb1dmN3BOS2V3?oc=5",
      "zaman": "2026-12-27T04:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Nigeria Boko Haram Kills 56 Chadian Soldiers In Five - Hour Clash Near Niger Border",
-   "kaynak_sayisi": 6,
-   "kaynaklar": [
-    "AP News",
-    "Anadolu (EN)",
-    "CBS News",
-    "Euronews",
-    "Euronews.com",
-    "naija247news.com"
-   ],
-   "ilk": "2026-12-26T10:16+00:00",
-   "son": "2026-12-27T02:00+00:00",
-   "hikaye": [],
-   "puan": 12,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeF9GdmtLYUpONlBfUkVMb05raUZsQjRNMmZrTWRCdVhsRHVIcHhPQWc3dFpFZmtNNWdsemlxWG5DN01lVnZYOTk5QWk2VzFyWXZGQ3d2SW9kRFo5LWx2cEt5TEh2Z1E5dnZmc251RTd6d3FRMmhCaDdZVHMzM2k2MVRlRVZoM3ZkVXdidDhnMmJQUHlvQlE?oc=5",
-     "zaman": "2026-12-26T10:16+00:00"
-    },
-    {
-     "kaynak": "CBS News",
-     "baslik": "Boko Haram attack kills 56 Chadian soldiers, army says; some 200 militia members also died",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wb3pRSkNpTHRJdnAwUmNBU0pmSFBoVUZhZmFWWE9MMUZOSllKZlJHVFhHbUxqdFluQ3dSLTROVXpuVFFSZlJsa1l3QjMwVFlvTjluLTUwdk9PQ2dBd0hEdjd3?oc=5",
-     "zaman": "2026-12-26T12:16+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Boko Haram attack killed 56 Chadian soldiers, 145 wounded",
-     "link": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
-     "zaman": "2026-12-26T13:16+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
-     "link": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
-     "zaman": "2026-12-26T13:31+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "56 Chadian soldiers killed, 145 wounded in Boko Haram attack near Niger border",
-     "link": "https://www.aa.com.tr/en/africa/56-chadian-soldiers-killed-145-wounded-in-boko-haram-attack-near-niger-border/4172027",
-     "zaman": "2026-12-26T18:46+00:00"
-    },
-    {
-     "kaynak": "Euronews.com",
-     "baslik": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUjdMMnJna1hVQWFfSk5NSEZscS1ab01BU3l6dVdFWmY5NFFWN2RTRWRxVmY4Vm5Hck1YNGx4aUl5bW1uUTVlaXdYSHFOOWoyZVZMaC1RbGNtZXhOZ2ZZNU1SWk9aQldFOU1PNHNhVXhUZFBBelB4Y3VOa2ZqNjVRc3RRZ0t1dXl6emFjNVNzWThHTjRuMDlB?oc=5",
-     "zaman": "2026-12-27T00:15+00:00"
-    },
-    {
-     "kaynak": "naija247news.com",
-     "baslik": "Nigeria Boko Haram Kills 56 Chadian Soldiers In Five - Hour Clash Near Niger Border",
-     "link": "https://naija247news.com/nigerias-boko-haram-kills-56-chadian-soldiers-in-five-hour-clash-near-niger-border/",
-     "zaman": "2026-12-27T02:00+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Russia hits Kyiv with missiles after Christmas truce ends , killing 1 - Las Vegas Sun News",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "AP News",
-    "Bloomberg.com",
-    "NPR",
-    "cheknews.ca",
-    "lasvegassun.com"
-   ],
-   "ilk": "2026-12-26T10:46+00:00",
-   "son": "2026-12-27T06:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna",
-    "siber-saldirilar"
-   ],
-   "puan": 11.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Russia hits Kyiv after Christmas truce ends. Finland probes suspected Russian airspace breach",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
-     "zaman": "2026-12-26T10:46+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Russia Attacks Kyiv After Truce Ends, Finland Airspace Violated",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZTR2dVljQndMNHJuZUJBSVFsQ1NldmFlUDlXWEdJMWsyaktyTGdDTzI2THZfY3Ewa0drSzNTaWgxLUdrR09XbFNmMmUyREM5Qi1zVmhKNS1iVlRQSmNPeFNWY3huWEJVb2FpbnJLSzZjNzVFQ0k4cmxnZWQ2cU94ZWhTTDR2MzlVNDFNUmVSeVVnZW1NQl9oMEl3b0hIRFY3ODZCRzZ3WTRlazJTNWY0?oc=5",
-     "zaman": "2026-12-26T11:31+00:00"
-    },
-    {
-     "kaynak": "NPR",
-     "baslik": "Russia hits Kyiv with missiles after Christmas truce ends",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU0xXT0hQS0NWNm92bW5ndl94MDM1MHZZT2lXN1BNYkI2NFNyNVdtdjN1WU9CRFUzM0hmaG5xcHVEcTFhUllGRnNwbENqZDYyNnJUOGlQb1FiTmFHR2lvWEg4anRFYkxxdUsyODU1Y0dHR29lRWlDNUhqamxIUFhnSk1ReTMzMXpabVp3X0lTMVNjR0FrRGJveFNtVWhMYzQ5LXc?oc=5",
-     "zaman": "2026-12-26T14:31+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
-     "zaman": "2026-12-26T15:16+00:00"
-    },
-    {
-     "kaynak": "cheknews.ca",
-     "baslik": "Russia hits Kyiv with missiles after Christmas truce ends , killing 1",
-     "link": "https://cheknews.ca/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1-1371447/",
-     "zaman": "2026-12-27T01:45+00:00"
-    },
-    {
-     "kaynak": "lasvegassun.com",
-     "baslik": "Russia hits Kyiv with missiles after Christmas truce ends , killing 1 - Las Vegas Sun News",
-     "link": "https://lasvegassun.com/news/2026/dec/26/russia-hits-kyiv-with-missiles-after-christmas-tru/",
-     "zaman": "2026-12-27T06:45+00:00"
     }
    ]
   },
@@ -1295,6 +1420,97 @@
      "baslik": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
      "zaman": "2026-12-27T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Four  violating  oil tankers explode after hitting mines in Hormuz Strait , Iran says",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Investing.com",
+    "The Times of Israel",
+    "sundayworld.co.za"
+   ],
+   "ilk": "2026-12-26T20:16+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [
+    "abd-iran-savasi",
+    "petrol-akaryakit"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Four tankers catch fire after hitting mines in Hormuz, Iran’s military claims",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR3Bycl9GZ1B5bWxqdjFIWWF3cmFyOHdQcGFaVDh2ek83X1BRejFiU2k1cG5VOHlJbjZLbHFkU2lqbkhqQ3pvNHoybXV4aFIzNFNHQnNBRzV1MW42M1FFWlN0RDRSU1lZaVpGaUt5eWVpNk5Ka1dpczFNTFlGX3VLNHBPOVdVNE1QUG5razNLbkpScUpySk9FQ0JQY2trLXpUQ3hIZFlJOEJfbE5wRjg0eTRLUE53QzZhMjNUczNB?oc=5",
+     "zaman": "2026-12-26T20:16+00:00"
+    },
+    {
+     "kaynak": "Investing.com",
+     "baslik": "Iranian military says four tankers catch fire after hitting mines near Strait",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ2JUMGs0NUlnR1dMUHZ5NkR5T3N6Z1E5Nk44TzVaR1F1QVQ5V0ZVY01fS3N1ZUZMSTd1R0JIelE1MXdBMkJHQWc5N0JsMGVLTHBabzZidkFJV19Hd193MjJkem93RW4zX0hnVXRmajhXS2R2aDBqRHhlWWttaklZenVjU000LWxXSjk1ZUZnc2lzU1VKNDBFZ2hRSTBRa3Y1azVMZGZweWhRbGJlS3hRRTE5QTNIQQ?oc=5",
+     "zaman": "2026-12-27T03:31+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Iran says 2 oil tankers catch fire after striking sea mine near Strait of Hormuz",
+     "link": "https://www.aa.com.tr/en/middle-east/iran-says-2-oil-tankers-catch-fire-after-striking-sea-mine-near-strait-of-hormuz/4172207",
+     "zaman": "2026-12-27T07:31+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Iran says 4 oil tankers hit naval mines near Strait of Hormuz",
+     "link": "https://www.aa.com.tr/en/middle-east/iran-says-4-oil-tankers-hit-naval-mines-near-strait-of-hormuz/4172207",
+     "zaman": "2026-12-27T12:31+00:00"
+    },
+    {
+     "kaynak": "sundayworld.co.za",
+     "baslik": "Four  violating  oil tankers explode after hitting mines in Hormuz Strait , Iran says",
+     "link": "https://sundayworld.co.za/news/four-violating-oil-tankers-explode-after-hitting-mines-in-hormuz-strait-iran-says/",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Iran boosts military spending as war squeezes finances",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Reuters",
+    "dailyadvertiser.com.au",
+    "freemalaysiatoday.com",
+    "theadvocate.com.au"
+   ],
+   "ilk": "2026-12-27T12:01+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Iran prioritises military spending as war squeezes finances",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkxWY0NoRERBWTNEMUtzVVRWZjZJTXVQMUJaZDdyR1psYWZLdGJobUV4T1o0NURUelk1Q3Q0dkYwTFo3SXZYMWU4UFV3NDE5SXptLVRrWFA2TkNWZHBXZnhyT2FIZVh3QXR1Rk1hWUtnU29DTFlKNjM4Vml4SUVGcVRIUGp5cGpBV3dydGdvWlpSdW9NM0pXUjdxWXZ1cGZjRHhtdTZRV19CQUtZWGQ4?oc=5",
+     "zaman": "2026-12-27T12:01+00:00"
+    },
+    {
+     "kaynak": "freemalaysiatoday.com",
+     "baslik": "Iran prioritises military spending as war squeezes finances",
+     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/27/iran-prioritises-military-spending-as-war-squeezes-finances",
+     "zaman": "2026-12-27T14:30+00:00"
+    },
+    {
+     "kaynak": "theadvocate.com.au",
+     "baslik": "Iran boosts military spending as war squeezes finances",
+     "link": "https://www.theadvocate.com.au/story/9414327/iran-boosts-military-spending-as-war-squeezes-finances/",
+     "zaman": "2026-12-27T14:30+00:00"
+    },
+    {
+     "kaynak": "dailyadvertiser.com.au",
+     "baslik": "Iran boosts military spending as war squeezes finances",
+     "link": "https://www.dailyadvertiser.com.au/story/9414327/iran-boosts-military-spending-as-war-squeezes-finances/",
+     "zaman": "2026-12-27T14:30+00:00"
     }
    ]
   },
@@ -1496,59 +1712,6 @@
    ]
   },
   {
-   "baslik": "Ebola death toll surpasses 7,000 in DR Congo",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "Al Jazeera",
-    "DW",
-    "Reuters",
-    "The Times of Israel",
-    "© Sebastien Kitsa Musayi, AP"
-   ],
-   "ilk": "2026-12-26T10:16+00:00",
-   "son": "2026-12-26T12:01+00:00",
-   "hikaye": [],
-   "puan": 10,
-   "linkler": [
-    {
-     "kaynak": "© Sebastien Kitsa Musayi, AP",
-     "baslik": "Ebola death toll tops 7,000 in record outbreak, government data shows",
-     "link": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
-     "zaman": "2026-12-26T10:16+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Congo says Ebola outbreak death toll tops 7,000",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5",
-     "zaman": "2026-12-26T10:31+00:00"
-    },
-    {
-     "kaynak": "DW",
-     "baslik": "Congo: Ebola outbreak death toll tops 7,000",
-     "link": "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-26T10:48+00:00"
-    },
-    {
-     "kaynak": "DW",
-     "baslik": "DR Congo: Ebola outbreak death toll tops 7,000",
-     "link": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-26T10:48+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Death toll from Ebola outbreak in Democratic Republic of Congo tops 7,000, government data shows",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPazZKdlFUQXZQRHJzU3RXQXloZEJibFg5Y3hLOWMtcXN4ZEZzVVNHQkNSUE1JM3R0Tko0bzBQSTF4VmZZcmJRXzFQVm45N0R6cEEzQkxBWGFSWjdCXzY4VWxsd1RDaUNjTmZOVVRyLUpZT0JqVjNTM2xvdTlQNmU3SFUxVG5uSFRUakV5RG1ScGpzU1JfVmZya19iVk9vcmRJbmNqd3Rkb08waXFrckVROFFQeFhoZ052QUFSZkh6UDJOVFp6Z3Y2Q0pPVmZ3Y0ZCdDdGQlpwSQ?oc=5",
-     "zaman": "2026-12-26T11:46+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Ebola death toll surpasses 7,000 in DR Congo",
-     "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
-     "zaman": "2026-12-26T12:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "US and China extend trade truce by 6 months to July 10",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -1676,42 +1839,128 @@
    ]
   },
   {
-   "baslik": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "baslik": "At least nine killed in crowd crush outside stadium ahead of concert in Cameroon",
    "kaynak_sayisi": 4,
    "kaynaklar": [
     "BBC World",
-    "CNN",
-    "NPR World",
-    "The Times of Israel"
+    "Euronews",
+    "France 24",
+    "© Noumbissi Moyo Kevin Audran, AFP"
    ],
-   "ilk": "2026-12-26T11:15+00:00",
-   "son": "2026-12-27T14:01+00:00",
+   "ilk": "2026-12-27T04:16+00:00",
+   "son": "2026-12-27T14:45+00:00",
    "hikaye": [],
    "puan": 9,
    "linkler": [
     {
-     "kaynak": "CNN",
-     "baslik": "Boko Haram attack kills 56 Chadian soldiers, army says, one of the deadliest attacks by the jihadists",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTDNzRVc0Ml9Lc1ZmcG1uRnJaQ3h1b2pMaU5NbVNHSGVzZF9PUlh2Q1ZGNjc1ZEN5bVczUFBiT2tpOVZyVnkxdllldUtsMDJ1MTRBODV1ODJPWjV5NW5TVWswazdvUG1IWndJTkZGRzZ4ODhWekNOcURYUWVmcjlrNzNIdVIwN1l6RDNqRGpfSQ?oc=5",
-     "zaman": "2026-12-26T11:15+00:00"
-    },
-    {
-     "kaynak": "NPR World",
-     "baslik": "Boko Haram attack kills dozens of Chadian soldiers",
-     "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-     "zaman": "2026-12-26T11:46+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Islamist Boko Haram attack kills 56 soldiers in Chad",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeUZIQzNQdGd6LTN6RHhaaE9wRUxGWTlZQzFfd0k1S3lOcUF4MmVwbE1tak9ESWhCZTNfbkVKbmdReXdZSGFPRi1sQUVQUkxKc2U3ZDFYc0RiN1VRU2x2Tl9yTlF4NjVpbmYxaVVTYUNZbjJrOHlqZmtyX0wzdFJMUDl2OXJickQ0YzVF0gGQAUFVX3lxTE9LN3ZrMXY2LV9vUUdOUXhON0lSaFQ3LWRaR3YzWWwyNXVUOUo5eEFseXBRTTdzUGRKZGVxS3dXVEp6M3RRaGN6QWNQYkVCdjl5bTJFaUx3ZnBTR2JoVDNJLTlINHRBaWNvOGV1aXVPazZsdlVDWWtLejhCbjdENVI5eDVfSkpRZ2NoUnRFTkhyMw?oc=5",
-     "zaman": "2026-12-26T12:01+00:00"
+     "kaynak": "BBC World",
+     "baslik": "People killed in crush at Cameroon stadium before Tiakola concert",
+     "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-27T04:16+00:00"
     },
     {
      "kaynak": "BBC World",
-     "baslik": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-     "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+     "baslik": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+     "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-27T07:31+00:00"
+    },
+    {
+     "kaynak": "© Noumbissi Moyo Kevin Audran, AFP",
+     "baslik": "At least nine killed in stadium crush before French rapper's Cameroon concert",
+     "link": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
+     "zaman": "2026-12-27T10:31+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "At least nine killed in stadium crush before French rapper's Cameroon concert",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNjIySHpaUi1nT3dscU9adjQwVzlYNlFLSjF6Z2VBbTZ3ZDE3cUk1MkNoN2dHOXZMdzdvWi1zTDVTLXVUWXNBT294MDJnYTdjeS1YcWJ5S2hsVTV5NWJIeHZxb1lsVmh4RnYxdXZVakhDU01PMkVHR3VLanltcjVaUGRJZ1VvMkJrSi1DWTN4TENLTEVJVUhnZEFnNEVJQ0owbXYyVmxmZkhaWGtBOTlmMk5IWWdfeDF1S25TbUVlMk1uR0p0bi0w?oc=5",
      "zaman": "2026-12-27T14:01+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "At least nine killed in crowd crush outside stadium ahead of concert in Cameroon",
+     "link": "https://www.euronews.com/2026/12/27/at-least-nine-killed-in-crowd-crush-outside-stadium-ahead-of-concert-in-cameroon",
+     "zaman": "2026-12-27T14:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Cuban president says will not surrender in face of US aggression",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "France 24",
+    "enca.com",
+    "geo.tv",
+    "straitstimes.com"
+   ],
+   "ilk": "2026-12-27T04:00+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [],
+   "puan": 9,
+   "linkler": [
+    {
+     "kaynak": "straitstimes.com",
+     "baslik": "Cuba says it will not surrender to US aggression",
+     "link": "https://www.straitstimes.com/world/cuban-president-says-country-will-not-surrender-in-face-of-us-aggression",
+     "zaman": "2026-12-27T04:00+00:00"
+    },
+    {
+     "kaynak": "geo.tv",
+     "baslik": "Cuban president says will not  surrender  in face of US aggression",
+     "link": "https://www.geo.tv/latest/696666-cuban-president-says-will-not-surrender-in-face-of-us-aggression",
+     "zaman": "2026-12-27T08:00+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "US warship spotted off Cuba, Cuban president promeses he will not surrender",
+     "link": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
+     "zaman": "2026-12-27T13:31+00:00"
+    },
+    {
+     "kaynak": "enca.com",
+     "baslik": "Cuban president says will not surrender in face of US aggression",
+     "link": "https://www.enca.com/opinion/cuban-president-says-will-not-surrender-face-us-aggression",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Pope Leo condemns wars , injustice in Christmas address",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "africaleader.com",
+    "cincinnatisun.com",
+    "northkoreatimes.com",
+    "philippinetimes.com"
+   ],
+   "ilk": "2026-12-27T13:15+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [],
+   "puan": 9,
+   "linkler": [
+    {
+     "kaynak": "northkoreatimes.com",
+     "baslik": "Pope Leo condemns wars , injustice in Christmas address",
+     "link": "http://www.northkoreatimes.com/news/279525160/pope-leo-condemns-wars-injustice-in-christmas-address",
+     "zaman": "2026-12-27T13:15+00:00"
+    },
+    {
+     "kaynak": "africaleader.com",
+     "baslik": "Pope Leo condemns wars , injustice in Christmas address",
+     "link": "http://www.africaleader.com/news/279525160/pope-leo-condemns-wars-injustice-in-christmas-address",
+     "zaman": "2026-12-27T14:30+00:00"
+    },
+    {
+     "kaynak": "philippinetimes.com",
+     "baslik": "Pope Leo condemns wars , injustice in Christmas address",
+     "link": "http://www.philippinetimes.com/news/279525160/pope-leo-condemns-wars-injustice-in-christmas-address",
+     "zaman": "2026-12-27T14:30+00:00"
+    },
+    {
+     "kaynak": "cincinnatisun.com",
+     "baslik": "Pope Leo condemns wars , injustice in Christmas address",
+     "link": "http://www.cincinnatisun.com/news/279525160/pope-leo-condemns-wars-injustice-in-christmas-address",
+     "zaman": "2026-12-27T14:30+00:00"
     }
    ]
   },
@@ -1805,48 +2054,6 @@
      "baslik": "1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends",
      "link": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
      "zaman": "2026-12-27T13:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Iran says 4 oil tankers hit naval mines near Strait of Hormuz",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Investing.com",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-26T20:16+00:00",
-   "son": "2026-12-27T12:31+00:00",
-   "hikaye": [
-    "abd-iran-savasi",
-    "petrol-akaryakit"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Four tankers catch fire after hitting mines in Hormuz, Iran’s military claims",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR3Bycl9GZ1B5bWxqdjFIWWF3cmFyOHdQcGFaVDh2ek83X1BRejFiU2k1cG5VOHlJbjZLbHFkU2lqbkhqQ3pvNHoybXV4aFIzNFNHQnNBRzV1MW42M1FFWlN0RDRSU1lZaVpGaUt5eWVpNk5Ka1dpczFNTFlGX3VLNHBPOVdVNE1QUG5razNLbkpScUpySk9FQ0JQY2trLXpUQ3hIZFlJOEJfbE5wRjg0eTRLUE53QzZhMjNUczNB?oc=5",
-     "zaman": "2026-12-26T20:16+00:00"
-    },
-    {
-     "kaynak": "Investing.com",
-     "baslik": "Iranian military says four tankers catch fire after hitting mines near Strait",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ2JUMGs0NUlnR1dMUHZ5NkR5T3N6Z1E5Nk44TzVaR1F1QVQ5V0ZVY01fS3N1ZUZMSTd1R0JIelE1MXdBMkJHQWc5N0JsMGVLTHBabzZidkFJV19Hd193MjJkem93RW4zX0hnVXRmajhXS2R2aDBqRHhlWWttaklZenVjU000LWxXSjk1ZUZnc2lzU1VKNDBFZ2hRSTBRa3Y1azVMZGZweWhRbGJlS3hRRTE5QTNIQQ?oc=5",
-     "zaman": "2026-12-27T03:31+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Iran says 2 oil tankers catch fire after striking sea mine near Strait of Hormuz",
-     "link": "https://www.aa.com.tr/en/middle-east/iran-says-2-oil-tankers-catch-fire-after-striking-sea-mine-near-strait-of-hormuz/4172207",
-     "zaman": "2026-12-27T07:31+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Iran says 4 oil tankers hit naval mines near Strait of Hormuz",
-     "link": "https://www.aa.com.tr/en/middle-east/iran-says-4-oil-tankers-hit-naval-mines-near-strait-of-hormuz/4172207",
-     "zaman": "2026-12-27T12:31+00:00"
     }
    ]
   },
@@ -2172,42 +2379,82 @@
    ]
   },
   {
-   "baslik": "Bangladesh’s ousted leader Hasina to return home Monday as tensions rise",
+   "baslik": "Boko Haram attack kills dozens of Chadian soldiers",
    "kaynak_sayisi": 4,
    "kaynaklar": [
-    "AP News",
-    "Al Jazeera",
-    "France 24",
-    "© Salahuddin Ahmed / AFP"
+    "CBS News",
+    "NPR",
+    "NPR World",
+    "The Times of Israel"
    ],
-   "ilk": "2026-12-26T10:01+00:00",
-   "son": "2026-12-26T14:43+00:00",
+   "ilk": "2026-12-26T11:46+00:00",
+   "son": "2026-12-26T21:46+00:00",
    "hikaye": [],
    "puan": 8,
    "linkler": [
     {
-     "kaynak": "France 24",
-     "baslik": "Ex PM Hasina to return to Bangladesh on Monday",
-     "link": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
-     "zaman": "2026-12-26T10:01+00:00"
+     "kaynak": "NPR World",
+     "baslik": "Boko Haram attack kills dozens of Chadian soldiers",
+     "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+     "zaman": "2026-12-26T11:46+00:00"
     },
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
-     "link": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
-     "zaman": "2026-12-26T11:01+00:00"
+     "kaynak": "The Times of Israel",
+     "baslik": "Islamist Boko Haram attack kills 56 soldiers in Chad",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeUZIQzNQdGd6LTN6RHhaaE9wRUxGWTlZQzFfd0k1S3lOcUF4MmVwbE1tak9ESWhCZTNfbkVKbmdReXdZSGFPRi1sQUVQUkxKc2U3ZDFYc0RiN1VRU2x2Tl9yTlF4NjVpbmYxaVVTYUNZbjJrOHlqZmtyX0wzdFJMUDl2OXJickQ0YzVF0gGQAUFVX3lxTE9LN3ZrMXY2LV9vUUdOUXhON0lSaFQ3LWRaR3YzWWwyNXVUOUo5eEFseXBRTTdzUGRKZGVxS3dXVEp6M3RRaGN6QWNQYkVCdjl5bTJFaUx3ZnBTR2JoVDNJLTlINHRBaWNvOGV1aXVPazZsdlVDWWtLejhCbjdENVI5eDVfSkpRZ2NoUnRFTkhyMw?oc=5",
+     "zaman": "2026-12-26T12:01+00:00"
     },
     {
-     "kaynak": "© Salahuddin Ahmed / AFP",
-     "baslik": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
-     "link": "https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile",
-     "zaman": "2026-12-26T12:31+00:00"
+     "kaynak": "CBS News",
+     "baslik": "Boko Haram attack kills 56 Chadian soldiers, army says; some 200 militia members also died",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wb3pRSkNpTHRJdnAwUmNBU0pmSFBoVUZhZmFWWE9MMUZOSllKZlJHVFhHbUxqdFluQ3dSLTROVXpuVFFSZlJsa1l3QjMwVFlvTjluLTUwdk9PQ2dBd0hEdjd3?oc=5",
+     "zaman": "2026-12-26T12:16+00:00"
     },
     {
-     "kaynak": "AP News",
-     "baslik": "Bangladesh’s ousted leader Hasina to return home Monday as tensions rise",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObU52clE0eDVTQnRMYzB5cmhuVW9XU0xQdGtaMnFnbC13ZWhyQUNpUm1hMnFwcmJkQVJOZmdVSnN2V0NOMVdlcGVRaWhobWxaQUF2a2hyeTFHQ05wYXhHU2xzSy12M29FZjVqcDNRZzg0dWE3WWpqTXNDVGlwZXBKZVMxZ2JyZHlyby1pN1ZUSWlrZDVWazhxc1pDOEV6MUY3ZDNtWXZB?oc=5",
-     "zaman": "2026-12-26T14:43+00:00"
+     "kaynak": "NPR",
+     "baslik": "Boko Haram attack kills dozens of Chadian soldiers",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmpQZ0laZzVJNGhpRk5Mc3RxMU5SM0czSS1DSFZFd1BSa19USXR6eEtfQlh2ZXRLQm9SQXo2dEJ2UVVId2pRX3E0MzRKaXZFUjRKSDZNdmM5Rnh0Ny1nZ29VMXN3U3NaSkx4ajJFLXp4dFZoc3ViRVdmVEZuLVE2YWxZMDdiTjB6dXdKeVdQTWRxdzJtYkZ1bw?oc=5",
+     "zaman": "2026-12-26T21:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Guardian World",
+    "Reuters",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "ilk": "2026-12-26T11:46+00:00",
+   "son": "2026-12-26T14:01+00:00",
+   "hikaye": [],
+   "puan": 8,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWlpPY2NjTjI1OXlKR0Rack5HWmVaUVhIajhkNWNabkQ1Ull3dmdQUnFFZTI3SHQxanExZ3dqaVR1amo3WkhDcWVUM0NVbGYtTEwwT19zWlF0TU9PNGpGYm01T2x3SHlsX29vUmcydnlUSW1KQjZuZEpqVDFUX2daRmV1NHRCNjhxQk5VZk9QcVQyTV9KYzFGcUFRbzJhWVNmS0NOaFJ3WEFBNUVpcVNrZ25hbUVfTlBDaGNuQ3k0dER3cDltbWZCT2FDMUxCZTg?oc=5",
+     "zaman": "2026-12-26T11:46+00:00"
+    },
+    {
+     "kaynak": "The New York Times",
+     "baslik": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWDUtc2kwZXF0Tzh6dlFXOEhNTFJaZ3NrdmVpYjhPWFVMbVFYZHVfT2RLSUJJSUFXY1hObFVuOGxmS0x0TDlnR1ozbVhJTFlBd3NlaEFJaHlublJNWFdGcWsxSXp0bm5ocTB2SlZlcXdfay14MGp1dFpmcmp4MVNrRC1LSHRMUHdnTW9TdUoxcENqRTF2U01NblVR?oc=5",
+     "zaman": "2026-12-26T12:16+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
+     "link": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+     "zaman": "2026-12-26T12:58+00:00"
+    },
+    {
+     "kaynak": "The Guardian",
+     "baslik": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTEF4RzVQLTdTVFR3aWVKQzJEb1FoN0NOVHYyNDlmRkphOWVma1kyd3p0cUZuUzJWN0NJUE5sVFJENlZMRUUyUnczMGkzeWlBREtqSkVrazBGYTdYRE4zREhGTG9aT1lYbmpocmpMeEZHbGd6ejRmX0p4ejlSOEMta2JSMHRIc25DRG9GMHliS1l3eGlQNHhYNTZTSi1TblNkM3RhS3kyb0tPQ2FRQURWMkZVRnVoM0lobi1qLVV4RVJMU2pIZGJzejBjVTBINGV0WldzQXF3dw?oc=5",
+     "zaman": "2026-12-26T14:01+00:00"
     }
    ]
   },
@@ -2317,41 +2564,6 @@
    ]
   },
   {
-   "baslik": "World News : Russia pounds Kyiv with missiles as Christmas ceasefire expires",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Guardian World",
-    "Reuters",
-    "gdnonline.com"
-   ],
-   "ilk": "2026-12-26T14:39+00:00",
-   "son": "2026-12-27T01:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-     "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-     "zaman": "2026-12-26T14:39+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
-     "zaman": "2026-12-26T15:31+00:00"
-    },
-    {
-     "kaynak": "gdnonline.com",
-     "baslik": "World News : Russia pounds Kyiv with missiles as Christmas ceasefire expires",
-     "link": "https://www.gdnonline.com:443/Details/1416969",
-     "zaman": "2026-12-27T01:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Polish army says airspace breached by Russian drone",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2388,29 +2600,62 @@
    ]
   },
   {
+   "baslik": "Depremin yaşandığı Muradiye afet bölgesi ilan edildi",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "BirGün Gazetesi",
+    "Cumhuriyet",
+    "Sözcü Gazetesi"
+   ],
+   "ilk": "2026-12-27T11:31+00:00",
+   "son": "2026-12-27T14:45+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Sözcü Gazetesi",
+     "baslik": "Van'ın Muradiye ilçesi afet bölgesi ilan edildi",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU3Ruc1V0S0ZaRmJ2bnZjazkwa1dIeHhzM0puNE1aMXJlbk53N1hrTlUyWlNCWmFTZkN2R0x3Vk1FUkJKUjZxYmx4b25pTVdGUDVZWWY4OTc2bG9JcWkwQkF5NlJ3Y1ZQOGJXSXNpblJ3WGJ5RE02b1czdm1UcTJnYnNEM2FQaVVSMXo5bjBrRDdBVFNDWmhDSDd3Ni01emlVV2ZUeUdnZDAtTW9S?oc=5",
+     "zaman": "2026-12-27T11:31+00:00"
+    },
+    {
+     "kaynak": "Cumhuriyet",
+     "baslik": "Son dakika... Depremin vurduğu Muradiye için yeni karar: Afet bölgesi ilan edildi",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWW96bmZpNzlDYTBvOFY5Y0tnVDc5Q0hsc1dNOU4wMlZCOUVIQ0phUWQ3NEphNGlRZnJaTDA2aFc1TV9rLVFrWjNiOXVYeWwwMktVcWNZMHF6ZkVYYmZJNjY5eHJTLXdqNEI5eEhTQnpVVmNzWXY0aEtPcm01OGlWQmVjUzdYSTlDMUFBb0NzUm00dDBVX1MzVWpMeDdKSU1xSDdoQVBDWUZPTDBPQlItdlZFdTdMM3lmQXd1V3lOUGc?oc=5",
+     "zaman": "2026-12-27T12:01+00:00"
+    },
+    {
+     "kaynak": "BirGün Gazetesi",
+     "baslik": "Depremin yaşandığı Muradiye afet bölgesi ilan edildi",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcHM1TXFvd0VHNHN1LWN5X2dkYmdLQ3FmajBPSmppekJXUTZyZFBxM0stSFEwVWxEcVFyYVV6YUpqeDNZMmdldUxaNktJRVNCbE13TFAwM0xhV3g0SFRCSVRlWnRWM3VNeUJMaHVvWi1TUHBCTXBjU3hUNVZwZUpWMHpxbmxSTWVWR2FOemlJWXN3UQ?oc=5",
+     "zaman": "2026-12-27T14:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Tracking the US warship spotted off Cuba",
    "kaynak_sayisi": 3,
    "kaynaklar": [
     "Al Jazeera",
-    "France 24",
-    "© Scott Sanfilippo via Reuters"
+    "CNBC Top",
+    "CNBC World"
    ],
-   "ilk": "2026-12-26T11:15+00:00",
+   "ilk": "2026-12-26T17:01+00:00",
    "son": "2026-12-27T14:31+00:00",
    "hikaye": [],
    "puan": 7,
    "linkler": [
     {
-     "kaynak": "© Scott Sanfilippo via Reuters",
-     "baslik": "US warship spotted off the coast of Cuba amid mounting tensions",
-     "link": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
-     "zaman": "2026-12-26T11:15+00:00"
+     "kaynak": "CNBC Top",
+     "baslik": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+     "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+     "zaman": "2026-12-26T17:01+00:00"
     },
     {
-     "kaynak": "France 24",
-     "baslik": "US warship spotted off Cuban coast",
-     "link": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
-     "zaman": "2026-12-26T11:15+00:00"
+     "kaynak": "CNBC World",
+     "baslik": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+     "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+     "zaman": "2026-12-26T17:01+00:00"
     },
     {
      "kaynak": "Al Jazeera",
@@ -2421,74 +2666,68 @@
    ]
   },
   {
-   "baslik": "At least nine killed in stadium crush before French rapper's Cameroon concert",
+   "baslik": "Air Force tankers land in Florida ; Trump weighs action against Cuba",
    "kaynak_sayisi": 3,
    "kaynaklar": [
-    "BBC World",
-    "France 24",
-    "© Noumbissi Moyo Kevin Audran, AFP"
+    "Anadolu (EN)",
+    "Bloomberg.com",
+    "thegardenisland.com"
    ],
-   "ilk": "2026-12-27T04:16+00:00",
-   "son": "2026-12-27T14:01+00:00",
+   "ilk": "2026-12-26T17:01+00:00",
+   "son": "2026-12-27T14:30+00:00",
    "hikaye": [],
    "puan": 7,
    "linkler": [
     {
-     "kaynak": "BBC World",
-     "baslik": "People killed in crush at Cameroon stadium before Tiakola concert",
-     "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-27T04:16+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYkFQYUNSNEYyXzhnVHZTUVpNLXBIU2RKbi10UHRsWHZxSE44bWFlYUVlOG5iYkJaa1MwN1NYdUo5cnl0V0dGcW5KMjZyYVVaWWQtazZ2emFNb1h1czQtNkU1OHVCNk9CTmNXWjlmcEUwcUlpbWRaVnprWHd3RFJ2M21pRDFwNjZNSkdoRldoVjZXcEl0TkxDVEZJbmJsc0g0LS1iaFozS0g3N0FuOF9RUUwtYw?oc=5",
+     "zaman": "2026-12-26T17:01+00:00"
     },
     {
-     "kaynak": "BBC World",
-     "baslik": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-     "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-27T07:31+00:00"
+     "kaynak": "Anadolu (EN)",
+     "baslik": "US Air Force tankers land in Florida as tensions rise over Cuba",
+     "link": "https://www.aa.com.tr/en/americas/us-air-force-tankers-land-in-florida-as-tensions-rise-over-cuba/4172064",
+     "zaman": "2026-12-26T20:01+00:00"
     },
     {
-     "kaynak": "© Noumbissi Moyo Kevin Audran, AFP",
-     "baslik": "At least nine killed in stadium crush before French rapper's Cameroon concert",
-     "link": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
-     "zaman": "2026-12-27T10:31+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "At least nine killed in stadium crush before French rapper's Cameroon concert",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNjIySHpaUi1nT3dscU9adjQwVzlYNlFLSjF6Z2VBbTZ3ZDE3cUk1MkNoN2dHOXZMdzdvWi1zTDVTLXVUWXNBT294MDJnYTdjeS1YcWJ5S2hsVTV5NWJIeHZxb1lsVmh4RnYxdXZVakhDU01PMkVHR3VLanltcjVaUGRJZ1VvMkJrSi1DWTN4TENLTEVJVUhnZEFnNEVJQ0owbXYyVmxmZkhaWGtBOTlmMk5IWWdfeDF1S25TbUVlMk1uR0p0bi0w?oc=5",
-     "zaman": "2026-12-27T14:01+00:00"
+     "kaynak": "thegardenisland.com",
+     "baslik": "Air Force tankers land in Florida ; Trump weighs action against Cuba",
+     "link": "https://www.thegardenisland.com/2026/12/27/hawaii-news/air-force-tankers-land-in-florida-trump-weighs-action-against-cuba/",
+     "zaman": "2026-12-27T14:30+00:00"
     }
    ]
   },
   {
-   "baslik": "US warship spotted off Cuba, Cuban president promeses he will not surrender",
+   "baslik": "UK travel company collapses into liquidation after 23 years",
    "kaynak_sayisi": 3,
    "kaynaklar": [
-    "France 24",
-    "geo.tv",
-    "straitstimes.com"
+    "cravenherald.co.uk",
+    "maldonandburnhamstandard.co.uk",
+    "yourlocalguardian.co.uk"
    ],
-   "ilk": "2026-12-27T04:00+00:00",
-   "son": "2026-12-27T13:31+00:00",
+   "ilk": "2026-12-27T13:45+00:00",
+   "son": "2026-12-27T14:30+00:00",
    "hikaye": [],
    "puan": 7,
    "linkler": [
     {
-     "kaynak": "straitstimes.com",
-     "baslik": "Cuba says it will not surrender to US aggression",
-     "link": "https://www.straitstimes.com/world/cuban-president-says-country-will-not-surrender-in-face-of-us-aggression",
-     "zaman": "2026-12-27T04:00+00:00"
+     "kaynak": "yourlocalguardian.co.uk",
+     "baslik": "UK travel company collapses into liquidation after 23 years",
+     "link": "https://www.yourlocalguardian.co.uk/news/national/uk-today/26848657.uk-travel-company-collapses-liquidation-23-years/",
+     "zaman": "2026-12-27T13:45+00:00"
     },
     {
-     "kaynak": "geo.tv",
-     "baslik": "Cuban president says will not  surrender  in face of US aggression",
-     "link": "https://www.geo.tv/latest/696666-cuban-president-says-will-not-surrender-in-face-of-us-aggression",
-     "zaman": "2026-12-27T08:00+00:00"
+     "kaynak": "maldonandburnhamstandard.co.uk",
+     "baslik": "UK travel company collapses into liquidation after 23 years | Maldon and Burnham Standard",
+     "link": "https://www.maldonandburnhamstandard.co.uk/news/national/uk-today/26848657.uk-travel-company-collapses-liquidation-23-years/",
+     "zaman": "2026-12-27T14:30+00:00"
     },
     {
-     "kaynak": "France 24",
-     "baslik": "US warship spotted off Cuba, Cuban president promeses he will not surrender",
-     "link": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
-     "zaman": "2026-12-27T13:31+00:00"
+     "kaynak": "cravenherald.co.uk",
+     "baslik": "UK travel company collapses into liquidation after 23 years",
+     "link": "https://www.cravenherald.co.uk/news/national/uk-today/26848657.uk-travel-company-collapses-liquidation-23-years/",
+     "zaman": "2026-12-27T14:30+00:00"
     }
    ]
   },
@@ -2687,6 +2926,174 @@
      "baslik": "Pakistan acted as backchannel between US , Taliban in case of missing Afghan - American",
      "link": "https://www.thehindubusinessline.com/news/world/pakistan-acted-as-backchannel-between-us-taliban-in-case-of-missing-afghan-american/article71861424.ece",
      "zaman": "2026-12-27T08:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Prediction : A $25 , 000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "The Motley Fool",
+    "fool.com"
+   ],
+   "ilk": "2026-12-26T20:45+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "The Motley Fool",
+     "baslik": "Prediction: A $3,000 Investment in Nvidia Made Today Will Be Worth This Much 12 Months From Now",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdmNWcjBtNEJudHNRX01BSldHTW92a0JKSXFTV1NjMnJJd3FPclJFZEI4akFmRFc4NXBEb3JKM0hkaDNYX2V5a3ZHZzNucl9QXzJpeUZxWHNYYXlYMDM4SVVmRGQ0NzRvVFl4Wk1lQjFVdkxkMVZ0eTVLN04zb29vTW9YOERHUGtQaFJTU1BKRXZrWmhuVW9jV0Flb1JscVpaZXNUNDNLOVpWeUwtZW95RU9QNC1yRFBhSzNRbWt6cGVfZTlOWjFrSVdOeG5BN05IVkFfTWZ3?oc=5",
+     "zaman": "2026-12-26T20:45+00:00"
+    },
+    {
+     "kaynak": "fool.com",
+     "baslik": "Prediction : A $25 , 000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027",
+     "link": "https://www.fool.com/investing/2026/12/27/a-25-000-investment-in-nvidia-made-now-will-be-worth-this-much-by-the-end-of-2027/",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "South Korea , China hit by series of cyberattacks during Christmas holidays",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "moneycontrol.com",
+    "prokerala.com"
+   ],
+   "ilk": "2026-12-27T06:45+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "moneycontrol.com",
+     "baslik": "The Christmas cyberattacks : What happened in China and South Korea over 72 hours",
+     "link": "https://www.moneycontrol.com/world/the-christmas-cyberattacks-what-happened-in-china-and-south-korea-over-72-hours-article-14111819.html",
+     "zaman": "2026-12-27T06:45+00:00"
+    },
+    {
+     "kaynak": "prokerala.com",
+     "baslik": "South Korea , China hit by series of cyberattacks during Christmas holidays",
+     "link": "https://www.prokerala.com/news/articles/a1854207.html",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russia says it struck cargo vessel near Ukraine Odesa",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Reuters",
+    "freemalaysiatoday.com"
+   ],
+   "ilk": "2026-12-27T07:45+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Russia says it struck cargo vessel near Ukraine's Odesa",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2hsNVJlclpFZ25JdXZaa01xRmI4WFBRZVg5S3ZFQXhwMXliRWJsWE4wSE1fTTlMUVRhSEtJdWc0MEc0SjR1VmVVZ0Mxbkg4bGdIVFJKY3JsczhpMVQ0R2VJUExwQllRQzVBTGdvZ29LVVI4MXBIZENEdFZTQVhTRWFuNDFicTVzUzlSQl9ncUE4RDRUaEo4QXAyRm0?oc=5",
+     "zaman": "2026-12-27T07:45+00:00"
+    },
+    {
+     "kaynak": "freemalaysiatoday.com",
+     "baslik": "Russia says it struck cargo vessel near Ukraine Odesa",
+     "link": "https://www.freemalaysiatoday.com/category/world/2026/12/27/russia-says-it-struck-cargo-vessel-near-ukraine-s-odesa",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "There were dark clouds over Australia economy this year . Will the sun finally break through in 2027 ? | Australian economy",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Guardian World",
+    "theguardian.com"
+   ],
+   "ilk": "2026-12-27T14:00+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
+     "link": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
+     "zaman": "2026-12-27T14:00+00:00"
+    },
+    {
+     "kaynak": "theguardian.com",
+     "baslik": "There were dark clouds over Australia economy this year . Will the sun finally break through in 2027 ? | Australian economy",
+     "link": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Can we just not ? A manifesto on defeating the AI apocalypse with laziness",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "aol.co.uk",
+    "theguardian.com"
+   ],
+   "ilk": "2026-12-27T14:30+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "aol.co.uk",
+     "baslik": "Can we just not ? A manifesto on defeating the AI apocalypse with laziness",
+     "link": "https://www.aol.co.uk/articles/just-not-manifesto-defeating-ai-140053000.html",
+     "zaman": "2026-12-27T14:30+00:00"
+    },
+    {
+     "kaynak": "theguardian.com",
+     "baslik": "Can we just not ? A manifesto on defeating the AI apocalypse with laziness",
+     "link": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "The price of oil and gas saw wild fluctuations in 2026",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "ksmu.org",
+    "redriverradio.org"
+   ],
+   "ilk": "2026-12-27T14:30+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "redriverradio.org",
+     "baslik": "The price of oil and gas saw wild fluctuations in 2026",
+     "link": "https://www.redriverradio.org/2026-12-27/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
+     "zaman": "2026-12-27T14:30+00:00"
+    },
+    {
+     "kaynak": "ksmu.org",
+     "baslik": "The price of oil and gas saw wild fluctuations in 2026",
+     "link": "https://www.ksmu.org/2026-12-27/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
+     "zaman": "2026-12-27T14:30+00:00"
     }
    ]
   },
@@ -3203,63 +3610,6 @@
    ]
   },
   {
-   "baslik": "The controversial Rosebank oil field in Britain highlights a global energy tension",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-27T08:31+00:00",
-   "son": "2026-12-27T08:31+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "The controversial Rosebank oil field in Britain highlights a global energy tension",
-     "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
-     "zaman": "2026-12-27T08:31+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "The controversial Rosebank oil field in Britain highlights a global energy tension",
-     "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
-     "zaman": "2026-12-27T08:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-27T08:31+00:00",
-   "son": "2026-12-27T08:31+00:00",
-   "hikaye": [
-    "yz-ekonomisi",
-    "siber-saldirilar"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-     "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
-     "zaman": "2026-12-27T08:31+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-     "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
-     "zaman": "2026-12-27T08:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Hezbollah top military commander killed in Israeli air strike - International",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3752,39 +4102,6 @@
    ]
   },
   {
-   "baslik": "Boko Haram attack kills dozens of Chadian soldiers",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "NPR",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-26T14:43+00:00",
-   "son": "2026-12-26T21:46+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "A Boko Haram raid kills 56 Chadian soldiers",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeF9GdmtLYUpONlBfUkVMb05raUZsQjRNMmZrTWRCdVhsRHVIcHhPQWc3dFpFZmtNNWdsemlxWG5DN01lVnZYOTk5QWk2VzFyWXZGQ3d2SW9kRFo5LWx2cEt5TEh2Z1E5dnZmc251RTd6d3FRMmhCaDdZVHMzM2k2MVRlRVZoM3ZkVXdidDhnMmJQUHlvQlE?oc=5",
-     "zaman": "2026-12-26T14:43+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Boko Haram attack on Chadian military patrol kills 56 soldiers, army says",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVdzd3BpS2hyYmNhUjBtU1RNX2lpS1VfLURwTFZGOE5ET0RsZllhRmdSUTRqQjFtTXRreVpzWkpwT0h1SVFRM1BOM2l6LWpkTVQ1NWJ6OWJ5Q2w4ZlhXa0RfaDNqNV9DMkF5LXJmY3Zycll5d2ZXdmZJZG5NMW9EcmhFMTUxMXZPQTVhWFh0NTQ3czAwbkpBbngxUjNNd0I2d0JuZm9mNU1kNEJWZkp6R3RzSlpuTDFqMXc?oc=5",
-     "zaman": "2026-12-26T16:16+00:00"
-    },
-    {
-     "kaynak": "NPR",
-     "baslik": "Boko Haram attack kills dozens of Chadian soldiers",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmpQZ0laZzVJNGhpRk5Mc3RxMU5SM0czSS1DSFZFd1BSa19USXR6eEtfQlh2ZXRLQm9SQXo2dEJ2UVVId2pRX3E0MzRKaXZFUjRKSDZNdmM5Rnh0Ny1nZ29VMXN3U3NaSkx4ajJFLXp4dFZoc3ViRVdmVEZuLVE2YWxZMDdiTjB6dXdKeVdQTWRxdzJtYkZ1bw?oc=5",
-     "zaman": "2026-12-26T21:46+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Hull City 1-1 Liverpool (Premier Lig)",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3956,74 +4273,92 @@
    ]
   },
   {
-   "baslik": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
+   "baslik": "Ebola death toll in DR Congo exceeds 7,000",
    "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Guardian World",
-    "Reuters",
-    "The Guardian"
+    "Al Jazeera",
+    "Anadolu (EN)",
+    "The Times of Israel"
    ],
    "ilk": "2026-12-26T11:46+00:00",
-   "son": "2026-12-26T14:01+00:00",
+   "son": "2026-12-26T19:01+00:00",
    "hikaye": [],
    "puan": 6,
    "linkler": [
     {
-     "kaynak": "Reuters",
-     "baslik": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWlpPY2NjTjI1OXlKR0Rack5HWmVaUVhIajhkNWNabkQ1Ull3dmdQUnFFZTI3SHQxanExZ3dqaVR1amo3WkhDcWVUM0NVbGYtTEwwT19zWlF0TU9PNGpGYm01T2x3SHlsX29vUmcydnlUSW1KQjZuZEpqVDFUX2daRmV1NHRCNjhxQk5VZk9QcVQyTV9KYzFGcUFRbzJhWVNmS0NOaFJ3WEFBNUVpcVNrZ25hbUVfTlBDaGNuQ3k0dER3cDltbWZCT2FDMUxCZTg?oc=5",
+     "kaynak": "The Times of Israel",
+     "baslik": "Death toll from Ebola outbreak in Democratic Republic of Congo tops 7,000, government data shows",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPazZKdlFUQXZQRHJzU3RXQXloZEJibFg5Y3hLOWMtcXN4ZEZzVVNHQkNSUE1JM3R0Tko0bzBQSTF4VmZZcmJRXzFQVm45N0R6cEEzQkxBWGFSWjdCXzY4VWxsd1RDaUNjTmZOVVRyLUpZT0JqVjNTM2xvdTlQNmU3SFUxVG5uSFRUakV5RG1ScGpzU1JfVmZya19iVk9vcmRJbmNqd3Rkb08waXFrckVROFFQeFhoZ052QUFSZkh6UDJOVFp6Z3Y2Q0pPVmZ3Y0ZCdDdGQlpwSQ?oc=5",
      "zaman": "2026-12-26T11:46+00:00"
     },
     {
-     "kaynak": "Guardian World",
-     "baslik": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
-     "link": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
-     "zaman": "2026-12-26T12:58+00:00"
+     "kaynak": "Al Jazeera",
+     "baslik": "Ebola death toll surpasses 7,000 in DR Congo",
+     "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+     "zaman": "2026-12-26T12:01+00:00"
     },
     {
-     "kaynak": "The Guardian",
-     "baslik": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTEF4RzVQLTdTVFR3aWVKQzJEb1FoN0NOVHYyNDlmRkphOWVma1kyd3p0cUZuUzJWN0NJUE5sVFJENlZMRUUyUnczMGkzeWlBREtqSkVrazBGYTdYRE4zREhGTG9aT1lYbmpocmpMeEZHbGd6ejRmX0p4ejlSOEMta2JSMHRIc25DRG9GMHliS1l3eGlQNHhYNTZTSi1TblNkM3RhS3kyb0tPQ2FRQURWMkZVRnVoM0lobi1qLVV4RVJMU2pIZGJzejBjVTBINGV0WldzQXF3dw?oc=5",
-     "zaman": "2026-12-26T14:01+00:00"
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Ebola death toll in DR Congo exceeds 7,000",
+     "link": "https://www.aa.com.tr/en/africa/ebola-death-toll-in-dr-congo-exceeds-7-000/4172038",
+     "zaman": "2026-12-26T19:01+00:00"
     }
    ]
   },
   {
-   "baslik": "Son dakika... Uludağ'da telesiyej arızası: Çok sayıda kişi mahsur kaldı...",
-   "kaynak_sayisi": 3,
+   "baslik": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Cumhuriyet",
-    "NTV Haber",
-    "Sözcü Gazetesi"
+    "CNBC Top",
+    "CNBC World"
    ],
-   "ilk": "2026-12-26T10:16+00:00",
-   "son": "2026-12-26T12:31+00:00",
-   "hikaye": [],
-   "puan": 6,
+   "ilk": "2026-12-27T08:31+00:00",
+   "son": "2026-12-27T08:31+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 5.5,
    "linkler": [
     {
-     "kaynak": "Sözcü Gazetesi",
-     "baslik": "Son dakika... Uludağ'da 72 kişi telesiyejde mahsur kaldı",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWlJfYnpCNE9tWEprVzk4bGdQVllrN0dLejM5bjNOWGNlb0xWeWJaZjFZc2lFTkZIU0lsc0dodzMzMjRnaWtSYUZkNld2T0VJWU9pUDBvYjh3Q0gyM3d3enF0bU4xY2JiSkxTUTdKeWo3c0h6SmFtQ19Ub1RjUkhob3pmcDlPUURtTmZUSk95RdIBlAFBVV95cUxQdllHbG9OZkdQdml5UktsamdZM0lMRFA1OHNpWHBxU0JIeWdMaVdCbE5veG1VOUdtMGlqWEx1VHFFQUdkOENLaHJRQldnUzF4YWRyaTJiLXhpMEFzQnpPVHBsZEpMcG1OX3RGc2hNeERDaHdHakJJbU1xUHVLaWZGa1NoSWphSFFoSXlnSEtLQlExNWh5?oc=5",
-     "zaman": "2026-12-26T10:16+00:00"
+     "kaynak": "CNBC Top",
+     "baslik": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+     "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+     "zaman": "2026-12-27T08:31+00:00"
     },
     {
-     "kaynak": "NTV Haber",
-     "baslik": "Uludağ'da telesiyej arızası: Çok sayıda kişi mahsur kaldı",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaUVTeDU4VVhJb25KUnF5VG9TZ2Fod1BlbWUzajJmbWxGNi1fQUd4VnJZelV2c05QdG9YYVI4NFBOanR4N29iSnlLb191RUlnNWdiNVBpLVZfYkxZdEM1cElkVzEwaEFOYmVTOHFJX3Rfa0ZwRHdKYmpxQTJMNVpFSXZFQ3FmUzNVUjJCbXJEcV9Gd0FIMEU1VFFscWJMdVVLdG840gGoAUFVX3lxTE44RUMtU2E5X1hTeXZoUWdBTE5yVjkwZnhPWFlDd0ZFVXh4YVVKcDhPM05BRTh4b1ZLZ3ZrSmxMZGwydHJQMm5QaHN0Y1BwLUtncFR4bjd2SXc1LXpsUDFYZ253V0hReWlHRGgwQTVKam1rZk9jbmhWZXFtaF9KNzNIN2p3WGdCWDhGVS04OS1zd3l5RkpLVVcwSjg5Z3U5RHFhYmhvZWJCeg?oc=5",
-     "zaman": "2026-12-26T10:31+00:00"
+     "kaynak": "CNBC World",
+     "baslik": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+     "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+     "zaman": "2026-12-27T08:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-27T08:31+00:00",
+   "son": "2026-12-27T08:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi",
+    "siber-saldirilar"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+     "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+     "zaman": "2026-12-27T08:31+00:00"
     },
     {
-     "kaynak": "Cumhuriyet",
-     "baslik": "Son dakika... Uludağ'da 72 kişi mahsur kaldı: Kurtarma çalışmaları sürüyor",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX2lucXN6TDZ0NHY4QzV0aGNkYnhZYk1DeG5aTzdIbEhSdUNlN3c0RlNKM0l1dVU2VG85M2FCVmRkSkNEeUxLdnhZWFU1cnNlbmtNN3Z1SkU4aW4zLXhnbW1uYUdHc1dydjNxek5IRUowNlF0NU82aC10RW10ZTBETUZMZEdLTW5IVFZlemhoeVpCQmlVbmxSVjNjYXBLVkRKcGhKaHFRQU03R2d6dkZHMkZITkZ0VUk?oc=5",
-     "zaman": "2026-12-26T11:15+00:00"
-    },
-    {
-     "kaynak": "Sözcü Gazetesi",
-     "baslik": "Son dakika... Uludağ'da telesiyej arızası: Çok sayıda kişi mahsur kaldı...",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWlJfYnpCNE9tWEprVzk4bGdQVllrN0dLejM5bjNOWGNlb0xWeWJaZjFZc2lFTkZIU0lsc0dodzMzMjRnaWtSYUZkNld2T0VJWU9pUDBvYjh3Q0gyM3d3enF0bU4xY2JiSkxTUTdKeWo3c0h6SmFtQ19Ub1RjUkhob3pmcDlPUURtTmZUSk95RdIBlAFBVV95cUxQdllHbG9OZkdQdml5UktsamdZM0lMRFA1OHNpWHBxU0JIeWdMaVdCbE5veG1VOUdtMGlqWEx1VHFFQUdkOENLaHJRQldnUzF4YWRyaTJiLXhpMEFzQnpPVHBsZEpMcG1OX3RGc2hNeERDaHdHakJJbU1xUHVLaWZGa1NoSWphSFFoSXlnSEtLQlExNWh5?oc=5",
-     "zaman": "2026-12-26T12:31+00:00"
+     "kaynak": "CNBC World",
+     "baslik": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+     "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+     "zaman": "2026-12-27T08:31+00:00"
     }
    ]
   },
@@ -4487,6 +4822,35 @@
    ]
   },
   {
+   "baslik": "Trump to sign chip export bill but keep say on chip sales",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC World",
+    "shanghaisun.com"
+   ],
+   "ilk": "2026-12-26T11:31+00:00",
+   "son": "2026-12-27T01:45+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Trump leaves open whether he’ll sign AI chip export control bill",
+     "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+     "zaman": "2026-12-26T11:31+00:00"
+    },
+    {
+     "kaynak": "shanghaisun.com",
+     "baslik": "Trump to sign chip export bill but keep say on chip sales",
+     "link": "http://www.shanghaisun.com/news/279525153/trump-to-sign-chip-export-bill-but-keep-say-on-chip-sales",
+     "zaman": "2026-12-27T01:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4511,34 +4875,6 @@
      "baslik": "Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says",
      "link": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/",
      "zaman": "2026-12-26T23:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Study finds AI chatbots abandon safe medical advice when users push back",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Medical Xpress",
-    "TechCrunch"
-   ],
-   "ilk": "2026-12-26T10:16+00:00",
-   "son": "2026-12-26T21:46+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Medical Xpress",
-     "baslik": "AI chatbots abandon safe medical advice when facing patient resistance",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNUpJaXpaY0xHMGI2aVcyLTNuazI3U1VQSmkzV3VzOUJKRjN5WmFXQzZTejdHWURrdURMMzhJS3hNcUR0VENKNk5UcXU1aHRMSmdodW1TMzN6Z1BPbWM5LXZvWndMNHJKbzdhV0NqSWVHYnVGcl9mcUk0UE82RndMQ2xR?oc=5",
-     "zaman": "2026-12-26T10:16+00:00"
-    },
-    {
-     "kaynak": "TechCrunch",
-     "baslik": "Study finds AI chatbots abandon safe medical advice when users push back",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXNiYXJfNU13bms4cFZxMzd4RGFDd0tMNmdJZm16dlBwVUl0OTVyaGNMbUY1Y0tiZGdlNGhFLUpwcU10UjRjazdWOVJ1X1ZnVzRJS1ZyWnF4OFZEbnYtZWdzdlIxeEtFUHlTVWpjcTdvamdfTzNQMTZxQS1rRklQTzU1VnF5RDRHX0xTSHpzaUVFM1JxdWt1WmpBRWR5Qk9GTEhzdTUxRXBXd3M?oc=5",
-     "zaman": "2026-12-26T21:46+00:00"
     }
    ]
   },
@@ -4960,63 +5296,6 @@
    ]
   },
   {
-   "baslik": "Iran designates Australian navy as terrorist organisation in political retaliation",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "7NEWS",
-    "The Guardian"
-   ],
-   "ilk": "2026-12-26T10:16+00:00",
-   "son": "2026-12-26T13:01+00:00",
-   "hikaye": [
-    "abd-iran-savasi",
-    "abd-tarifeler"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "7NEWS",
-     "baslik": "Iran declares Australian navy a ‘terrorist organisation’ as war of words escalates",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYnRWWHNyX1JhMXhkVXk1X2lZeE5XVkl4Tm5GQjlmY2pabW9NVkxVQkxha3hLZnhXSGVKQmFHT1pJcHFieEZXY0l0RHBXYWF5b0FjeC15b3BnRi1GUEt3eHoyUU1XNXZ4N1BhcDVSdjV3S21fWjVYOXdaM3R2bk1QWlpVaHBzM2JLRERtMDYweDVUR3E1RFpwUHJPSF9DRkJJVDlXWWc5amNWd0hTUDdnNV9KUzVQTzdybkVaOUh0Znp0dldtS3RkbQ?oc=5",
-     "zaman": "2026-12-26T10:16+00:00"
-    },
-    {
-     "kaynak": "The Guardian",
-     "baslik": "Iran designates Australian navy as terrorist organisation in political retaliation",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUVNLc3lFNzNoU0FSbTNNWUpoMDFZWkhDSngzbEVkRkJkZDNrc09JVFgyUkg0c3lSQTlJOWVQaU0zd2YwcTZTMlRvQUE0S2hjN2pKMDBSOXExSFVxdF94SWhWNUZjUDA2bFNZT2VNUF93MmswMjZLS0ZGV04yMDZYUEpuVjAtUU1icV95d2o0cWJqUzktY1BXYk1vN3RRbFVBbmxHc3hBNDdDVXB4cTNYUUZjcFVfaFdQeTJmM3ZHOE9TQ1hseGlobktxb3FVdEp4MExsOFl3dnYwVHJS?oc=5",
-     "zaman": "2026-12-26T13:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "5 of Ukraine's biggest military innovations of 2026",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Kyiv Independent",
-    "The Kyiv Independent"
-   ],
-   "ilk": "2026-12-26T10:46+00:00",
-   "son": "2026-12-26T13:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "5 of Ukraine's biggest military innovations of 2026",
-     "link": "https://kyivindependent.com/5-of-ukraines-biggest-military-innovations-of-2026/",
-     "zaman": "2026-12-26T10:46+00:00"
-    },
-    {
-     "kaynak": "The Kyiv Independent",
-     "baslik": "5 of Ukraine's biggest military innovations of 2026",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX1pnempsT2M4Nmx4eHdLTjhCMFd2ZnFqT1E5ajhlUS1FVXN5TUxVcHZnQWpMSlNsUGdOYnV6cTRVX1l1bG9DVFdDNjFXS2VkSHJLRXBoelhZcmFYZ1ZMZ0Zvc253TmJCUlF0ajBhZWdBRlZ3N0JLbGZoWDQ0VEJxbW96dUdUZw?oc=5",
-     "zaman": "2026-12-26T13:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "If AI is so good, why is no one using it? | Eduardo Porter",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5045,31 +5324,190 @@
    ]
   },
   {
-   "baslik": "Trump leaves open whether he’ll sign AI chip export control bill",
+   "baslik": "Eisenkot to hold emergency meeting after night of violent protests in Israel",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "CNBC World",
-    "Gizmodo"
+    "Guardian World",
+    "irishtimes.com"
    ],
-   "ilk": "2026-12-26T10:46+00:00",
-   "son": "2026-12-26T11:31+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 5.5,
+   "ilk": "2026-12-27T09:45+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [],
+   "puan": 5,
    "linkler": [
     {
-     "kaynak": "Gizmodo",
-     "baslik": "Trump Says He’ll Sign Chip Export Bill. China Warns of ‘Countermeasures’",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVmp0Z1hOLVhVRkVpU3lGbkZNQTVvdUtWUXh3V0FUYmJNRUVJVVV4cGxJSC0zdzFmaXVxdk5fQ2Q0a1MySFBLRUVDeWFmOHNHQUczbHNsSmpyNjVkblBkUWFLSmlKSlIteHRtNWtkWHpOaXh6bEVEQ2JZVzlmbkdrNXJ6NDR1V0p1UFkxakl2RTFqOF9HNFdoQmdFYmpxa0RV?oc=5",
-     "zaman": "2026-12-26T10:46+00:00"
+     "kaynak": "Guardian World",
+     "baslik": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
+     "link": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+     "zaman": "2026-12-27T09:45+00:00"
     },
     {
-     "kaynak": "CNBC World",
-     "baslik": "Trump leaves open whether he’ll sign AI chip export control bill",
-     "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-     "zaman": "2026-12-26T11:31+00:00"
+     "kaynak": "irishtimes.com",
+     "baslik": "Eisenkot to hold emergency meeting after night of violent protests in Israel",
+     "link": "https://www.irishtimes.com/world/middle-east/2026/12/27/eisenkot-to-hold-emergency-meeting-after-night-of-violent-protests-in-israel/",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "China completes US trade barrier probes , holds back findings - Asia & Pacific",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Reuters",
+    "thejakartapost.com"
+   ],
+   "ilk": "2026-12-27T10:45+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "China completes US trade barrier probes, holds back findings",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
+     "zaman": "2026-12-27T10:45+00:00"
+    },
+    {
+     "kaynak": "thejakartapost.com",
+     "baslik": "China completes US trade barrier probes , holds back findings - Asia & Pacific",
+     "link": "http://www.thejakartapost.com/world/2026/12/27/china-completes-us-trade-barrier-probes-holds-back-findings",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Serbia votes in presidential election as students remove parts of Vucic power structure",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "lancasteronline.com"
+   ],
+   "ilk": "2026-12-27T12:31+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Serbia votes in presidential election as students remove parts of Vucic’s power structure",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
+     "zaman": "2026-12-27T12:31+00:00"
+    },
+    {
+     "kaynak": "lancasteronline.com",
+     "baslik": "Serbia votes in presidential election as students remove parts of Vucic power structure",
+     "link": "https://lancasteronline.com/news/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure/article_cb24b40b-f98f-5bb8-b8d0-77c7950e7c44.html",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Funeral of Hezbollah commander killed in Israeli strike is taking place – Ya Libnan",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC World",
+    "yalibnan.com"
+   ],
+   "ilk": "2026-12-27T13:01+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-27T13:01+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-27T13:31+00:00"
+    },
+    {
+     "kaynak": "yalibnan.com",
+     "baslik": "Funeral of Hezbollah commander killed in Israeli strike is taking place – Ya Libnan",
+     "link": "https://yalibnan.com/2026/12/27/funeral-of-hezbollah-commander-killed-in-israeli-strike-is-taking-place/",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Apple urges iPhone and iPad owners to update security fix",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "whtimes.co.uk",
+    "yorkpress.co.uk"
+   ],
+   "ilk": "2026-12-27T13:15+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "whtimes.co.uk",
+     "baslik": "Apple urges iPhone and iPad owners to update security fix",
+     "link": "https://www.whtimes.co.uk/news/26848499.apple-urges-iphone-ipad-owners-update-security-fix/",
+     "zaman": "2026-12-27T13:15+00:00"
+    },
+    {
+     "kaynak": "yorkpress.co.uk",
+     "baslik": "Apple urges iPhone and iPad owners to update security fix",
+     "link": "https://www.yorkpress.co.uk/news/26848091.apple-urges-iphone-ipad-owners-update-security-fix/",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Pope calls for  awakening of conscience  at Christmas",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "2lt.com.au",
+    "afghanistannews.net"
+   ],
+   "ilk": "2026-12-27T13:15+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "2lt.com.au",
+     "baslik": "Pope calls for  awakening of conscience  at Christmas",
+     "link": "https://www.2lt.com.au/pope-calls-for-awakening-of-conscience-at-christmas/",
+     "zaman": "2026-12-27T13:15+00:00"
+    },
+    {
+     "kaynak": "afghanistannews.net",
+     "baslik": "Pope calls for  awakening of conscience  at Christmas",
+     "link": "http://www.afghanistannews.net/news/279525160/pope-calls-for-awakening-of-conscience-at-christmas",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Expert reveals 89p product you can use on carpet stains",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "maldonandburnhamstandard.co.uk",
+    "yorkpress.co.uk"
+   ],
+   "ilk": "2026-12-27T14:30+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "maldonandburnhamstandard.co.uk",
+     "baslik": "Expert reveals 89p product you can use on carpet stains | Maldon and Burnham Standard",
+     "link": "https://www.maldonandburnhamstandard.co.uk/news/national/uk-today/26848565.expert-reveals-89p-product-can-use-carpet-stains/",
+     "zaman": "2026-12-27T14:30+00:00"
+    },
+    {
+     "kaynak": "yorkpress.co.uk",
+     "baslik": "Expert reveals 89p product you can use on carpet stains",
+     "link": "https://www.yorkpress.co.uk/news/national/uk-today/26848565.expert-reveals-89p-product-can-use-carpet-stains/",
+     "zaman": "2026-12-27T14:30+00:00"
     }
    ]
   },
@@ -5122,32 +5560,6 @@
      "baslik": "How Germany’s far-right party is winning power",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zV1FXcXlYbXZveU5LRDBUVEdxanhQQVdNbnpyWVdiY1l0UURpejJTaWVTNXBCVy1sMnhPRE1jZUFIZ3U1V0dHZjBNTDlCS2JsTWc5Z0xka0JnUGRIMGRTdzYySlQ0Y1pRNGY1V0Z2RVl2ZGw3dmxkMUlSWmdzZw?oc=5",
      "zaman": "2026-12-27T14:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Deniz Baysal'ın annesi Canan İve son yolculuğuna uğurlandı",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Cumhuriyet",
-    "Hürriyet"
-   ],
-   "ilk": "2026-12-26T11:15+00:00",
-   "son": "2026-12-27T14:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Cumhuriyet",
-     "baslik": "Oyuncu Deniz Baysal'ın annesi Canan İve hayatını kaybetti",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdE9oVzdOckI1VENBZnVUeG1YQlpsblNpdE5VbkVYVzQ4Y3RWRDd6aEV5ekdoSTcweUVWSExhcWxLbm95elpmMU9lY2JLdFNDaENLWmEzX2xmSUZpUG5ROTNlZUc1dWJfVVdodDRqZXZTNVZ3dUZPNENGc25PWllRdnZYV3pMOExmMDlSX0xtNWliRjNaNGw4ZkVHdl96V2dvY0l3?oc=5",
-     "zaman": "2026-12-26T11:15+00:00"
-    },
-    {
-     "kaynak": "Hürriyet",
-     "baslik": "Deniz Baysal'ın annesi Canan İve son yolculuğuna uğurlandı",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPXzE2Z3BvN2dwT1lEVUlWdk1TSjFkVll3b0JLVlprd183dDhZRTRYdHRIWU4xZWlTbEJBb3FVN0RCdnJLT1h4S0VBMHJxNjY0aUJTNjV0YTkwampEbHViTDlTOF9RdjUtVkN4ZWQ3Q2RNNkxpM3V3aHlUQUtQVFE0aEVDdjhpSVlCSi1BLVgxVEtPOUZ0RUMzQXkzeGxHdi1mSXVLSDRROWlPRFNt?oc=5",
-     "zaman": "2026-12-27T14:01+00:00"
     }
    ]
   },
@@ -5346,6 +5758,32 @@
    ]
   },
   {
+   "baslik": "Indian state promises security for Sheikh Hasina's planned Bangladesh return",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC World",
+    "Reuters"
+   ],
+   "ilk": "2026-12-26T16:31+00:00",
+   "son": "2026-12-27T13:16+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+     "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-26T16:31+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Indian state promises security for Sheikh Hasina's planned Bangladesh return",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5",
+     "zaman": "2026-12-27T13:16+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Bosses are slamming schools for sending Gen Z to work with zero understanding of ‘workplace-appropriate behaviors’—and young workers actually agree",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5446,32 +5884,6 @@
      "baslik": "Iraq names new navy, air defense commanders",
      "link": "https://www.aa.com.tr/en/middle-east/iraq-names-new-navy-air-defense-commanders/4172486",
      "zaman": "2026-12-27T13:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Eisenkot vows a  firm hand  after violent anti - government protests , and other Mideast news",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "wsls.com"
-   ],
-   "ilk": "2026-12-27T10:15+00:00",
-   "son": "2026-12-27T13:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5",
-     "zaman": "2026-12-27T10:15+00:00"
-    },
-    {
-     "kaynak": "wsls.com",
-     "baslik": "Eisenkot vows a  firm hand  after violent anti - government protests , and other Mideast news",
-     "link": "https://www.wsls.com/news/world/2026/12/27/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/",
-     "zaman": "2026-12-27T13:15+00:00"
     }
    ]
   },
@@ -5599,32 +6011,6 @@
      "kaynak": "Al Jazeera",
      "baslik": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
      "link": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
-     "zaman": "2026-12-27T12:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Son dakika... Depremin vurduğu Muradiye için yeni karar: Afet bölgesi ilan edildi",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Cumhuriyet",
-    "Sözcü Gazetesi"
-   ],
-   "ilk": "2026-12-27T11:31+00:00",
-   "son": "2026-12-27T12:01+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Sözcü Gazetesi",
-     "baslik": "Van'ın Muradiye ilçesi afet bölgesi ilan edildi",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU3Ruc1V0S0ZaRmJ2bnZjazkwa1dIeHhzM0puNE1aMXJlbk53N1hrTlUyWlNCWmFTZkN2R0x3Vk1FUkJKUjZxYmx4b25pTVdGUDVZWWY4OTc2bG9JcWkwQkF5NlJ3Y1ZQOGJXSXNpblJ3WGJ5RE02b1czdm1UcTJnYnNEM2FQaVVSMXo5bjBrRDdBVFNDWmhDSDd3Ni01emlVV2ZUeUdnZDAtTW9S?oc=5",
-     "zaman": "2026-12-27T11:31+00:00"
-    },
-    {
-     "kaynak": "Cumhuriyet",
-     "baslik": "Son dakika... Depremin vurduğu Muradiye için yeni karar: Afet bölgesi ilan edildi",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWW96bmZpNzlDYTBvOFY5Y0tnVDc5Q0hsc1dNOU4wMlZCOUVIQ0phUWQ3NEphNGlRZnJaTDA2aFc1TV9rLVFrWjNiOXVYeWwwMktVcWNZMHF6ZkVYYmZJNjY5eHJTLXdqNEI5eEhTQnpVVmNzWXY0aEtPcm01OGlWQmVjUzdYSTlDMUFBb0NzUm00dDBVX1MzVWpMeDdKSU1xSDdoQVBDWUZPTDBPQlItdlZFdTdMM3lmQXd1V3lOUGc?oc=5",
      "zaman": "2026-12-27T12:01+00:00"
     }
    ]
@@ -5911,6 +6297,282 @@
    ]
   },
   {
+   "baslik": "40 % Want A Presidential Candidate In 2028 Who Doesnt Use AI » Pirate Cove",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "thepiratescove.us"
+   ],
+   "ilk": "2026-12-27T14:30+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "thepiratescove.us",
+     "baslik": "40 % Want A Presidential Candidate In 2028 Who Doesnt Use AI » Pirate Cove",
+     "link": "https://www.thepiratescove.us/2026/12/27/40-want-a-presidential-candidate-in-2028-who-doesnt-use-ai/",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Afghanistan ships lead , zinc ore consignment to Iran",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "afghanistannews.net"
+   ],
+   "ilk": "2026-12-27T14:30+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "afghanistannews.net",
+     "baslik": "Afghanistan ships lead , zinc ore consignment to Iran",
+     "link": "http://www.afghanistannews.net/news/279527683/afghanistan-ships-lead-zinc-ore-consignment-to-iran",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Iranian official warns of US  conspiracies  to sow discord between Iran , Iraq",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "sundayworld.co.za"
+   ],
+   "ilk": "2026-12-27T14:30+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "sundayworld.co.za",
+     "baslik": "Iranian official warns of US  conspiracies  to sow discord between Iran , Iraq",
+     "link": "https://sundayworld.co.za/news/iranian-official-warns-of-us-conspiracies-to-sow-discord-between-iran-iraq/",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "1 Artificial Intelligence ( AI ) Stock That Could Be Worth More Than Nvidia 5 Years From Now",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "fool.com"
+   ],
+   "ilk": "2026-12-27T14:30+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "fool.com",
+     "baslik": "1 Artificial Intelligence ( AI ) Stock That Could Be Worth More Than Nvidia 5 Years From Now",
+     "link": "https://www.fool.com/investing/2026/12/27/1-artificial-intelligence-ai-stock-that-could-be-worth-more-than-nvidia-5-years-from-now/",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Eisenkot weighs next steps on Iran following Trump talks",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "jewishpress.com"
+   ],
+   "ilk": "2026-12-27T14:30+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "jewishpress.com",
+     "baslik": "Eisenkot weighs next steps on Iran following Trump talks",
+     "link": "https://jewishpress.com/eisenkot-weighs-next-steps-on-iran-following-trump-talks/",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Modi trade agreements will boost jobs and economic growth , says Bommai",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "thehindu.com"
+   ],
+   "ilk": "2026-12-27T14:30+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "thehindu.com",
+     "baslik": "Modi trade agreements will boost jobs and economic growth , says Bommai",
+     "link": "https://www.thehindu.com/news/national/karnataka/modis-trade-agreements-will-boost-jobs-and-economic-growth-says-bommai/article71859805.ece",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "How AI helps identify canola - killing clubroot strains in days instead of months",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "cbc.ca"
+   ],
+   "ilk": "2026-12-27T14:30+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "cbc.ca",
+     "baslik": "How AI helps identify canola - killing clubroot strains in days instead of months",
+     "link": "https://www.cbc.ca/news/canada/edmonton/clubroot-canola-9.7430677",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "China industrial profits plunge in November amid weak local demand",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "prokerala.com"
+   ],
+   "ilk": "2026-12-27T14:30+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "prokerala.com",
+     "baslik": "China industrial profits plunge in November amid weak local demand",
+     "link": "https://www.prokerala.com/news/articles/a1854203.html",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "What Is the Best AI Segment to Invest in for 2027 : Chips , Cloud Computing , AI Models , or AI Apps ?",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "fool.com"
+   ],
+   "ilk": "2026-12-27T14:30+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [
+    "rusya-ukrayna",
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "fool.com",
+     "baslik": "What Is the Best AI Segment to Invest in for 2027 : Chips , Cloud Computing , AI Models , or AI Apps ?",
+     "link": "https://www.fool.com/investing/2026/12/27/best-ai-segment-invest-in-2027-chips-cloud-computing-ai-models-or-ai-apps/",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Activities of Iran atomic organisation not to stop : nuclear chief",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "prokerala.com"
+   ],
+   "ilk": "2026-12-27T14:30+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "prokerala.com",
+     "baslik": "Activities of Iran atomic organisation not to stop : nuclear chief",
+     "link": "https://www.prokerala.com/news/articles/a1854215.html",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Japan , South Korea and Europe push back against US chip export controls",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "sundayworld.co.za"
+   ],
+   "ilk": "2026-12-27T14:30+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "sundayworld.co.za",
+     "baslik": "Japan , South Korea and Europe push back against US chip export controls",
+     "link": "https://sundayworld.co.za/business/japan-south-korea-and-europe-push-back-against-us-chip-export-controls/",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Wall Street Says Nvidia Will Be Worth $5 . 1 Trillion by the End of 2027 . Here Why That Prediction Could Be Too Low .",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "fool.com"
+   ],
+   "ilk": "2026-12-27T14:30+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "fool.com",
+     "baslik": "Wall Street Says Nvidia Will Be Worth $5 . 1 Trillion by the End of 2027 . Here Why That Prediction Could Be Too Low .",
+     "link": "https://www.fool.com/investing/2026/12/27/wall-street-nvidia-worth-usd5-1-trillion-by-end-2027-why-prediction-too-low/",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Should You Buy Nvidia Stock Right Now ? | The Motley Fool",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "fool.com"
+   ],
+   "ilk": "2026-12-27T14:30+00:00",
+   "son": "2026-12-27T14:30+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "fool.com",
+     "baslik": "Should You Buy Nvidia Stock Right Now ? | The Motley Fool",
+     "link": "https://www.fool.com/investing/2026/12/27/should-you-buy-nvidia-stock-right-now/",
+     "zaman": "2026-12-27T14:30+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Houthis attack power transmission station in Jeddah: Saudi-led coalition",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -6007,6 +6669,33 @@
    ]
   },
   {
+   "baslik": "ICBCUBS CSI Rare Metals Industry Index ETF (159671.SZ) | Stock Price & Latest News",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-27T09:15+00:00",
+   "son": "2026-12-27T14:01+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "WisdomTree Strategic Metals and Rare Earths Miners UCITS USD Acc ETF (RARE.S) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95S2VlM25aVlpCUWVOQ0dxZmRYZG5yRUl4MWpXUDdNX0NlZmtTbGNnbHZzT0lYeHdZajk4bWVXUkM5bW94WW5qRU85T1ZKVk45cXV5Z0ZUekU?oc=5",
+     "zaman": "2026-12-27T09:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "ICBCUBS CSI Rare Metals Industry Index ETF (159671.SZ) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmQmxwS1BtVkFKZWFBRUY2bTBPWkhaZ29SVUo3azlBM3BkY2h2cTRDQ0oxQ0daQkpkeFFvSmJjTkFucW1hdlBhbnZtRUhJaWphTFUyeGJsbzBIbkJk?oc=5",
+     "zaman": "2026-12-27T14:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "AI Doubt: When Diplomats Have to Prove the Real Is Real",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -6023,27 +6712,6 @@
      "kaynak": "The Times of Israel",
      "baslik": "AI Doubt: When Diplomats Have to Prove the Real Is Real",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOanRJNjcyYjVOV01mR3NTbkZ3RnE3QXJPczdobGt0V3I0aWgtZFY4VUVwMmRkT0lXeGZKNGMtdklfb3dRX2NPWVZYUXBBWk9SQXBnaWxLQVc4UFVfdnZGOWpySFVPMzhlMjBEU1dDZC0zdGJhZkpxV2s4Y2liblFROFotNnliaUkzN0t1d01vajA?oc=5",
-     "zaman": "2026-12-27T14:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "ICBCUBS CSI Rare Metals Industry Index ETF (159671.SZ) | Stock Price & Latest News",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-27T14:01+00:00",
-   "son": "2026-12-27T14:01+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "ICBCUBS CSI Rare Metals Industry Index ETF (159671.SZ) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmQmxwS1BtVkFKZWFBRUY2bTBPWkhaZ29SVUo3azlBM3BkY2h2cTRDQ0oxQ0daQkpkeFFvSmJjTkFucW1hdlBhbnZtRUhJaWphTFUyeGJsbzBIbkJk?oc=5",
      "zaman": "2026-12-27T14:01+00:00"
     }
    ]
@@ -6087,27 +6755,6 @@
      "baslik": "Russian soldier who defected to Ukraine reveals why Putin's troops keep fighting despite heavy casualties",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQkZ2b19xcXp5SVVRYmtYTGxDLUtRT2RMNGhVcFRPNHZabUZ1aG5GT0VuSHQ3cVc2bEN1VUdvNk5hcXRXaW9BYXpSeGRYUVF6VDVuUy1iRy1DNU1zS2pvLXF0NGRyV1lDeVdOUUhSenUzaVpwMGE2akZEN3Jmc014b2tJZEQ1RXJwVjZWZlh1dXlnbmE0SkZ5VnVqSWdNdjBLN0tHYngwMW9hTk55MGhGT0tDWmdRNWI0akdpa0k5NGZaU1nSAcgBQVVfeXFMT2ZKT3BaYmxGbllkSW5PdlZDV1dkMjRCTlIxVEZxdl8xRTdySEV0dzNtRWJzZHd2Z01tYmRiLWVZUTYwYmNoR1ItUDRrTWNwMWx1b3F0bzNybVNYZnY5OTlZQm5YbVhYMGtRWlJDYXlxRmRTVmlMUF9jUS1hbU5rT2x4S2RGVm5mVTZIQ0kybVVYWm1DNnRqa2V4MGNzRkNjQkxYWlc5Z3JEaDRVM012aEVxYXF2T0U2d09Ga0cxcmF0aFRsbTNWNTU?oc=5",
      "zaman": "2026-12-27T14:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Guardian World"
-   ],
-   "ilk": "2026-12-27T14:00+00:00",
-   "son": "2026-12-27T14:00+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
-     "link": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
-     "zaman": "2026-12-27T14:00+00:00"
     }
    ]
   },
@@ -6213,502 +6860,6 @@
      "baslik": "Turkey could rebuild Syria's air defenses, Israeli researchers warn",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91S1hRam5Fb0VsNDZQb0xhNVZKem5qemdTSHhmZV9iSlJuR25RSWgxMDlWaWdUN21reGZYZ1NHdGJ2TmE4dUtqZFFZdklTazVOWS1iSVlhUy1sMWtP?oc=5",
      "zaman": "2026-12-27T13:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Poland finds signs of possible explosion at suspected Russian drone crash site",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-27T13:31+00:00",
-   "son": "2026-12-27T13:31+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Poland finds signs of possible explosion at suspected Russian drone crash site",
-     "link": "https://www.aa.com.tr/en/europe/poland-finds-signs-of-possible-explosion-at-suspected-russian-drone-crash-site/4172492",
-     "zaman": "2026-12-27T13:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-27T13:31+00:00",
-   "son": "2026-12-27T13:31+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw?oc=5",
-     "zaman": "2026-12-27T13:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Blue Jackets have short turnaround to prepare for Connor McDavid, Oilers",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Reuters"
-   ],
-   "ilk": "2026-12-27T13:16+00:00",
-   "son": "2026-12-27T13:16+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Blue Jackets have short turnaround to prepare for Connor McDavid, Oilers",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTXpSY0R3eEMxX0Z6ZldZcVB4aDduS1BqQkE5c1BLVmwyejhkeml6bHdnT1E3dXJlbmJtNm80dndpNEZ2TTlGUU1UeEhaLTFSWXpLRzBEdnNJb1lmeVd5RU9uakZvSXp0cWlRUHZHZVBSNkF6SkxiZkltS0V4QVVlNG1YYWhDOC1OWXFhWkdyYWxJd2dIX19tVVFWaVU2MGJESGJ3dDN0dTBuMVE5QXh1UE4zYUhvTFU?oc=5",
-     "zaman": "2026-12-27T13:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "How Ukraine Is Fighting Russia Around the World",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "The New York Times"
-   ],
-   "ilk": "2026-12-27T13:16+00:00",
-   "son": "2026-12-27T13:16+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "The New York Times",
-     "baslik": "How Ukraine Is Fighting Russia Around the World",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcjY5YWl2UXNUWmc5Tzhkb19LM3k2QmF3TEc4ZmpYTWFBeVl3SWF4REZNRjk0OEJTTkp5T3hvdHV3MXNhVUlTUDNWbXA0enhwN1U1bFpYY3VMV1BjNFAyX2gwYU5uNFhRMGxkVDNJc2hqSWNHQzVsVGV0cTFSajBJVm5pcw?oc=5",
-     "zaman": "2026-12-27T13:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Iran Regime Turns 300 Nights of Street Gatherings Into a Security Strategy Against Another Uprising",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "irannewsupdate.com"
-   ],
-   "ilk": "2026-12-27T13:15+00:00",
-   "son": "2026-12-27T13:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "irannewsupdate.com",
-     "baslik": "Iran Regime Turns 300 Nights of Street Gatherings Into a Security Strategy Against Another Uprising",
-     "link": "https://irannewsupdate.com/news/infightings/irans-regime-turns-300-nights-of-street-gatherings-into-a-security-strategy-against-another-uprising/",
-     "zaman": "2026-12-27T13:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Iran Resistance Units Carry Out 100 Activities Across 25 Cities , Rejecting Both Shah and Mullahs",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "irannewsupdate.com"
-   ],
-   "ilk": "2026-12-27T13:15+00:00",
-   "son": "2026-12-27T13:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "irannewsupdate.com",
-     "baslik": "Iran Resistance Units Carry Out 100 Activities Across 25 Cities , Rejecting Both Shah and Mullahs",
-     "link": "https://irannewsupdate.com/news/iranian-opposition/irans-resistance-units-carry-out-100-activities-across-25-cities-rejecting-both-shah-and-mullahs/",
-     "zaman": "2026-12-27T13:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Suspected Russian drone crashes, explodes in Moldova near border with Ukraine amid overnight attack",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-27T13:01+00:00",
-   "son": "2026-12-27T13:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Suspected Russian drone crashes, explodes in Moldova near border with Ukraine amid overnight attack",
-     "link": "https://kyivindependent.com/suspected-russian-drone-crashes-explodes-in-moldova-near-border-with-ukraine-amid-overnight-attack/",
-     "zaman": "2026-12-27T13:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Europe lost the AI race - can quantum be its second chance?",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Euronews"
-   ],
-   "ilk": "2026-12-27T12:45+00:00",
-   "son": "2026-12-27T12:45+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Europe lost the AI race - can quantum be its second chance?",
-     "link": "https://www.euronews.com/2026/12/26/europe-lost-the-ai-race-can-quantum-be-its-second-chance",
-     "zaman": "2026-12-27T12:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Putin says Russia ready to restore Europe ties, hopes for Ukraine peace",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-27T12:45+00:00",
-   "son": "2026-12-27T12:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Putin says Russia ready to restore Europe ties, hopes for Ukraine peace",
-     "link": "https://www.aa.com.tr/en/eurasia/putin-says-russia-ready-to-restore-europe-ties-hopes-for-ukraine-peace/4172467",
-     "zaman": "2026-12-27T12:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Sachapara Gautam Bharatbhai, Oxford Industries Ltd: Profile and Biography",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-27T12:45+00:00",
-   "son": "2026-12-27T12:45+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Sachapara Gautam Bharatbhai, Oxford Industries Ltd: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80dVgyU3N1RVRkcEJPdkdmaEFKRFY0aGwxRGxCRm5aOGtrQmlVTlFNWlBpNUw5TUQwNFdBTFJCZ3JaSFVDN2c2Qmlmb21ma2RMRFZpdUprc2RLU092UWc?oc=5",
-     "zaman": "2026-12-27T12:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Atatürk'ün Ankara’ya gelişinin 107. yılında Özgür Özel'den mesaj",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Cumhuriyet"
-   ],
-   "ilk": "2026-12-27T12:45+00:00",
-   "son": "2026-12-27T12:45+00:00",
-   "hikaye": [
-    "turkiye-abd-savunma"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Cumhuriyet",
-     "baslik": "Atatürk'ün Ankara’ya gelişinin 107. yılında Özgür Özel'den mesaj",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1NKdWdZYVVZdVJQVWNmajNIT1o0Zy16STdiVzhHdVA0NncwOFJXanVtd195TWRGX2ZKNC1IQzk2UGlXOUJidENPNURRWmtRcThJX3c4ZERvWmRYMVpqcWF1eEJwMzlBeE1WVHpTS1pZV2Y3OGdwUC1yY29tS2FfWHlwcVRRSHJRYll6bUFjVHRESERKV0tBaHZfZW9oSVJETG81b0NkaHNxUG5aVVE?oc=5",
-     "zaman": "2026-12-27T12:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "The Hill"
-   ],
-   "ilk": "2026-12-27T12:45+00:00",
-   "son": "2026-12-27T12:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "The Hill",
-     "baslik": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNmxSLU1OMHQ3dUl4cGItVnZIRVJOR1poVTlrdHF6SElXUHk1b1lFS21rb19ldWpBbHczVGN4dkdidXdKMEd3c0lhcUpWS0JIaVV1cHl0bW52b0tmZWpUNjZLRVB1Q2ZWQ1o5bURteWhNUFR1WDhSeEw3SkYyQ0l5dHBya1AtbHhUN1J0QVBn0gGTAUFVX3lxTE9vaEN1WUNBaHcweDN2RW9nczViYzVFRDJhbF9fNDZISmstUEdOYkhwNlJVdl9nVnhfYklMSUhsaU55dnRxM256WkxSRW9pNmxlRHdKZ3VoU2ZHUTBFRUEzRmJpTTcwRm9Rd181cDA5WmpfdVU4T0tEYU5KaVVLNE9IcVBqRnFmc2FBTzdCcy1lOFdQYw?oc=5",
-     "zaman": "2026-12-27T12:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "North Korea’s leader attends opening of ski resort with daughter in tow",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Al Jazeera"
-   ],
-   "ilk": "2026-12-27T12:45+00:00",
-   "son": "2026-12-27T12:45+00:00",
-   "hikaye": [
-    "kore-yarimadasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "North Korea’s leader attends opening of ski resort with daughter in tow",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUmN6OXJqRkc0dHpHeXJrdS03VVpGdm9uSTA3SDBwQnQ2aXVoWTB0ZmlUX1dzOEc4S1A2SWI1RjV0ZzNZeVZUZmNJZ1ZzUEd3b3d0RFBUZER4VkxxNTh3TmxDSG1GNTl0UUx2MFMzN2dDNG5CYlNPWmFGRUFWeWgydl9tSU9mMTNmNXVYNkM2akczLXFERkRBMjFNdjhMY0NpcVVrZm1PUEczd3dQLU9qbVVB0gG3AUFVX3lxTFAtTjZsd0VTQjRZME5wQUZUS3B3SnJZNVpCTllBN3MzQURDLTJZSXFaWmVRSzdXVXFsYkhDdFN1Y2NNRFhqWlBQWk1ESlV5UmRZdWVRb05wbWx4bUJwY0g5X1A1OThFVENFa1U5RjR6b0RTNWFXbENLY29xbHYtYm9CZHdoclphcTJJN3dWaDRfVmJlU0NES3paM0Y5MDI2RFlKY1pxWC0xRzY0dUZRMEozV05FbFVwQQ?oc=5",
-     "zaman": "2026-12-27T12:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ukraine is building drone links to cut its reliance on Starlink",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Quartz"
-   ],
-   "ilk": "2026-12-27T12:45+00:00",
-   "son": "2026-12-27T12:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Quartz",
-     "baslik": "Ukraine is building drone links to cut its reliance on Starlink",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWTRJUXp2OVhvaVQwWFlsYXlFQ0swQldTZnF4VzRnR05nUE9SOGRET2t5RVVxNmtXaktDUklWNE16SXp3Y0VYSU9RakpadkdRRWZoYlluYzZiVGVFQi1EYTg2Z2VYTzZQN1U3SExjWjIwWHVMd3BXNGdZSmM0TXZDb0xINA?oc=5",
-     "zaman": "2026-12-27T12:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Bizarre Details Released for OpenAI Wedding of Experimental AI Agents",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Slashdot"
-   ],
-   "ilk": "2026-12-27T12:45+00:00",
-   "son": "2026-12-27T12:45+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Slashdot",
-     "baslik": "Bizarre Details Released for OpenAI Wedding of Experimental AI Agents",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWldjRWpKSTctR2kyTTNMcHd4NER5LV8zeE9Pa2tjNkxIdzhLcEVmLUxmSTBkcVFibjRlRDJuUjU4MnhmaEFSU1Jldld1b0ZrWXZuUnk4ZFhxOWhSWjZiZ3c0YnNBemI5Wm9qWjhBMjFLQ1F6MkFzUU0wd0NOcERld01SQmVqaVk1ak9ObUFwNjdZdFN2UjEwUjZNUlRoZG5xWkJLQUw2VmxRNFo5WkswRGlZNA?oc=5",
-     "zaman": "2026-12-27T12:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Guardian World"
-   ],
-   "ilk": "2026-12-27T12:44+00:00",
-   "son": "2026-12-27T12:44+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-     "link": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
-     "zaman": "2026-12-27T12:44+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Thai delivery riders demand minimum pay rate as fuel costs soar",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Nikkei Asia"
-   ],
-   "ilk": "2026-12-27T12:31+00:00",
-   "son": "2026-12-27T12:31+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Nikkei Asia",
-     "baslik": "Thai delivery riders demand minimum pay rate as fuel costs soar",
-     "link": "https://asia.nikkei.com/business/transportation/thai-delivery-riders-demand-minimum-pay-rate-as-fuel-costs-soar",
-     "zaman": "2026-12-27T12:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Robert Ravenberg, Overlook Industries Inc: Profile and Biography",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-26T13:31+00:00",
-   "son": "2026-12-27T12:15+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Robert Mingoia, Reflange Inc: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kTDlFQ1VyRF9aeWpuTl83cml2cGJnNlJYclZHSWJ4U2ZqQ3Noa01LZDlVbVNibzdob1owMzhqdEhaM2ZEZkNRVTFQTUZDZUNCRmpIblhjalNkSzBOcnc?oc=5",
-     "zaman": "2026-12-26T13:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Robert Ravenberg, Overlook Industries Inc: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NbGJYaHhlTXNidWZ4S1YxMzY5ZkRpWUhGRWdKQVFlMnBFZXpBYUhaRW1ZMFlaQnQyeE9TNW1nM0k3dVR2QlRKVUE0ODFXQkl0dmx3Y0oyZ19iNEV1MkE?oc=5",
-     "zaman": "2026-12-27T12:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Karthikeyan R, Puravankara Ltd: Profile and Biography",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-26T17:31+00:00",
-   "son": "2026-12-27T12:15+00:00",
-   "hikaye": [
-    "turkiye-abd-savunma"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Renu Purushottam, Mstc Ltd: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QYkJLUExtQlBYTzBTRXB0bUJVZ1h5M2NTQ1gzRVl6OTF4ZW9lSS0zVFVfc1RqQV92MFh6WWhMV3IzUVMzNkxwV3pkZW12cU1mSWFiYTdBcXh5a1lvTEE?oc=5",
-     "zaman": "2026-12-26T17:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Karthikeyan R, Puravankara Ltd: Profile and Biography",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jYUx5MVpUN20tWjR5Rk83UjNGc1BfYlh5R05ZWHFCLUxTUkI5M0Ztc3RBNmtYdVR1RDhtQXJxZEZ4d1ozOGFVcW5hU095dGk4cnhxX1hjZU11Sm5pTGc?oc=5",
-     "zaman": "2026-12-27T12:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "CNBC Top"
-   ],
-   "ilk": "2026-12-27T12:15+00:00",
-   "son": "2026-12-27T12:15+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
-     "link": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
-     "zaman": "2026-12-27T12:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Prosecutors release new details after suspected Russian drone crashes in Poland",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Euronews"
-   ],
-   "ilk": "2026-12-27T12:15+00:00",
-   "son": "2026-12-27T12:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Prosecutors release new details after suspected Russian drone crashes in Poland",
-     "link": "https://www.euronews.com/2026/12/27/prosecutors-release-new-details-after-suspected-russian-drone-crashes-in-poland",
-     "zaman": "2026-12-27T12:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Taiwan Lamination Industries Inc",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-27T12:15+00:00",
-   "son": "2026-12-27T12:15+00:00",
-   "hikaye": [
-    "tayvan-siyaset",
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Taiwan Lamination Industries Inc",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LRFQ5VEp1dExmS3BlQ29SQ213ZEVSVHY1NjRKeVRtXzNWVVI0dGIzcl9Ic2pGS0RaZmczVlNfaHR5LXBmZVBYOVRjSm1vQWdM?oc=5",
-     "zaman": "2026-12-27T12:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Netanyahu is ‘frustrated’, seeks to ‘set Tel Aviv ablaze’, Israeli minister says",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "Anadolu (EN)"
-   ],
-   "ilk": "2026-12-27T12:01+00:00",
-   "son": "2026-12-27T12:01+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Netanyahu is ‘frustrated’, seeks to ‘set Tel Aviv ablaze’, Israeli minister says",
-     "link": "https://www.aa.com.tr/en/middle-east/netanyahu-is-frustrated-seeks-to-set-tel-aviv-ablaze-israeli-minister-says/4172437",
-     "zaman": "2026-12-27T12:01+00:00"
     }
    ]
   }
