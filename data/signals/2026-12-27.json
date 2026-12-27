@@ -134,7 +134,123 @@
     "Al Jazeera (26.12)"
    ],
    "dosya": true
+  },
+  {
+   "id": "sirbistan-cumhurbaskanligi-secimi",
+   "ogle": true,
+   "class": "KIRMIZI ÇİZGİ",
+   "risk": "avrupa",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Sırbistan 27.12'de erken cumhurbaşkanlığı seçimine gidiyor (üç aday; sandıklar 20:00'de kapanıyor). Seçim, öğrenci hareketinin parlamento seçimini kazanmasının ardından ve ölümcül fabrika patlamalarının gölgesinde yapılıyor.",
+   "rationale": "kırmızı çizgi — olasılık yok (seçim kazananı/oy oranı). Sonuç açıklanınca akşam turu süreç sorusu (ör. yeni hükümet/yeni cumhurbaşkanının yemin takvimi) açılıp açılamayacağına bakabilir; kişi ve kazanan sorusu açılmaz.",
+   "sources": [
+    "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+    "https://english.news.cn/20261227/4779d93f7ae44b8690cbc20c3135d6e4/c.html",
+    "https://n1info.rs/english/news/campaign-silence-begins-at-midnight-ahead-of-serbias-presidential-election/"
+   ]
+  },
+  {
+   "id": "ukrayna-enerji-gece-saldirisi",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "rusya-ukrayna",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-W46-2": [
+     5,
+     5
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Rusya'nın 26–27.12 gecesi enerji altyapısına saldırısı Kiev ve altı bölgede (Kiev, Vinnitsa, Dnipropetrovsk, Jitomir, Zaporijya, Hmelnitski) elektrik kesintisine yol açtı (Ukrayna Enerji Bakanlığı).",
+   "rationale": "Mevcut eğilimi doğruluyor; 31.12 ateşkes sorusu zaten %5, LR≈1 → sayı oynamaz. Haber kapısı 2 → Zayıf Sinyal Defteri.",
+   "sources": [
+    "https://en.lb.ua/news/2026/12/27/56428_russian_attacks_cause_power_cuts.html",
+    "https://en.interfax.com.ua/news/general/1256804.html",
+    "https://ua.news/en/war-vs-rf/cherez-nichnu-ataku-rf-ie-znestrumlennia-u-kiievi-ta-shesti-oblastiakh"
+   ],
+   "yonlendirme": "zayıf sinyal"
+  },
+  {
+   "id": "kuba-abd-askeri-hareketlilik",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "AFP uçuş kayıtları incelemesine göre ABD askerî uçaklarının Küba çevresindeki hareketliliği artıyor; ABD büyükelçisi BBC'ye rejimi zayıf gördüğünü söyledi; Díaz-Canel diyaloğa açık ama teslim olmayacaklarını yineledi; ABD'li iki partili milletvekilleri askerî müdahalenin hukuki dayanağını sorguladı.",
+   "rationale": "Sicilde Küba sorusu yok; şiddetin kendisi soru olamaz, sonuç sorusu (uçuş kısıtlaması/sefer iptali) için somut adım beklenir → izleme maddesi sürüyor (bitiş 28.12). Haber kapısı 4 → mevcut Dosya maddesine eklendi (Küba maddesi güncellendi).",
+   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması, 27.12 öğle)",
+   "yonlendirme": "Günün Dosyası 3. madde (güncelleme)",
+   "sources": [
+    "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
+    "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+    "https://www.straitstimes.com/world/cuban-president-says-country-will-not-surrender-in-face-of-us-aggression",
+    "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba",
+    "https://aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says"
+   ],
+   "dosya": true
+  },
+  {
+   "id": "cin-odeme-yz-siber",
+   "ogle": true,
+   "class": "İZLEME",
+   "risk": "siber-saldirilar",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Caixin'e göre yapay zekâ destekli saldırılar 50'den fazla Çinli ödeme kuruluşunun banka bağlantılarını hedef aldı, milyonlarca yuan saptırıldı (Reuters Caixin'i aktarıyor).",
+   "rationale": "Tek kaynak zinciri (Reuters ve diğerleri Caixin'i aktarıyor) → olasılık oynatmaz; izleme listesine alındı (bitiş 29.12). Doğrulanırsa emsal adayı (YZ ile finansal altyapıya toplu saldırı) — 'tekrar eder mi' sorusu düşünülebilir.",
+   "sources": [
+    "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
+    "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html"
+   ],
+   "yonlendirme": "izleme"
   }
  ],
- "zayif_sinyal_notu": "Coinbase'den kurumsal nakit çalınması (Bloomberg, Reuters; haber kapısı 3), Pakistan'ın Al Jazeera bürosunu kapatması (Guardian, Reuters, ToI, France24; 3), Çin sanayi kârlarında %14,8 artış (Bloomberg, Reuters), SK Hynix HBM4E seri üretimi (Bloomberg, Reuters), Zelenski'nin yılbaşı öncesi büyük Rus saldırısı uyarısı (BBC, Kyiv Independent), Kongo'da Ebola ölümleri 7.000'i aştı (önceki günden), Çad'da Boko Haram saldırısı (kırmızı çizgi: şiddetin kendisi) — sicil oynatmadı, Dosya'ya alınmadı."
+ "zayif_sinyal_notu": "Coinbase'den kurumsal nakit çalınması (Bloomberg, Reuters; haber kapısı 3), Pakistan'ın Al Jazeera bürosunu kapatması (Guardian, Reuters, ToI, France24; 3), Çin sanayi kârlarında %14,8 artış (Bloomberg, Reuters), SK Hynix HBM4E seri üretimi (Bloomberg, Reuters), Zelenski'nin yılbaşı öncesi büyük Rus saldırısı uyarısı (BBC, Kyiv Independent), Kongo'da Ebola ölümleri 7.000'i aştı (önceki günden), Çad'da Boko Haram saldırısı (kırmızı çizgi: şiddetin kendisi) — sicil oynatmadı, Dosya'ya alınmadı.",
+ "ogle": {
+  "ogle": true,
+  "pencere": "27.12 04:00 → 12:45 TSİ",
+  "ozet": "Ana akış adayı yok (günün ana akışı sabah Beyrut; yeni olay ≥1,4 değil). Küba'da ABD askerî hareketliliği → Dosya'nın Küba maddesi güncellendi (editör DÜZELT → uygulandı). Sırbistan cumhurbaşkanlığı seçimi kırmızı çizgi, olasılık yok. Ukrayna'da gece enerji saldırısı zayıf sinyal. Çinli ödeme kuruluşlarına YZ destekli saldırı tek kaynak zinciri → izleme (29.12). Sicil güncellemesi yok. Resmî Gazete (EPDK 2027 tarifeleri, 1 Ocak yürürlük; hane için doğrudan zam yok) ve Hasina'nın 28.12 dönüşü yeni olay değil. Ses ve İz 07.12'de kapandığı için PILOT listesine satır eklenmedi. WebFetch yine izin bekledi; doğrulama akış kümeleri + WebSearch."
+ }
 }
