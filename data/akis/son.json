@@ -1,13 +1,18 @@
 {
- "guncelleme": "2026-12-27T14:15+00:00",
+ "guncelleme": "2026-12-27T14:31+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2077,
+ "kume_sayisi": 2078,
  "hatali_akislar": {
-  "France 24": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>",
-  "Times of Israel": "HTTP Error 429: Too Many Requests",
-  "GDELT": "HTTP Error 429: Too Many Requests"
+  "Times of Israel": "HTTP Error 503: Service Unavailable",
+  "Middle East Eye": "HTTP Error 503: Service Unavailable",
+  "Google News: Reuters": "HTTP Error 503: Service Unavailable",
+  "Google News: AP": "HTTP Error 503: Service Unavailable",
+  "Google News: Bloomberg": "HTTP Error 503: Service Unavailable",
+  "Google News TR": "HTTP Error 503: Service Unavailable",
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 241,
+ "iki_kaynakli": 239,
  "kumeler": [
   {
    "baslik": "Iraq raises security alert after militia threat near US Embassy in Baghdad",
@@ -228,33 +233,27 @@
    ]
   },
   {
-   "baslik": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba - Las Vegas Sun News",
-   "kaynak_sayisi": 13,
+   "baslik": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba – KTBB News , Weather , Talk",
+   "kaynak_sayisi": 14,
    "kaynaklar": [
     "AP News",
     "Bloomberg.com",
     "Politico",
     "koco.com",
+    "ktbb.com",
     "lasvegassun.com",
     "leadertelegram.com",
     "sitkasentinel.com",
     "the-messenger.com",
     "wbaltv.com",
     "wlrn.org",
-    "wmtw.com",
-    "wpbf.com"
+    "wmtw.com"
    ],
    "ilk": "2026-12-26T23:01+00:00",
-   "son": "2026-12-27T06:45+00:00",
+   "son": "2026-12-27T13:45+00:00",
    "hikaye": [],
-   "puan": 26,
+   "puan": 29,
    "linkler": [
-    {
-     "kaynak": "wlrn.org",
-     "baslik": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba",
-     "link": "https://www.wlrn.org/americas/2026-12-26/dominican-republic-seizes-70-000-gallons-of-diesel-from-ship-headed-to-cuba",
-     "zaman": "2026-12-27T02:00+00:00"
-    },
     {
      "kaynak": "wmtw.com",
      "baslik": "70 , 000 gallons of diesel seized from ship headed to Cuba",
@@ -296,6 +295,12 @@
      "baslik": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba - Las Vegas Sun News",
      "link": "https://lasvegassun.com/news/2026/dec/26/dominican-republic-seizes-70000-gallons-of-diesel/",
      "zaman": "2026-12-27T06:45+00:00"
+    },
+    {
+     "kaynak": "ktbb.com",
+     "baslik": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba – KTBB News , Weather , Talk",
+     "link": "https://ktbb.com/post/?p=1571052",
+     "zaman": "2026-12-27T13:45+00:00"
     }
    ]
   },
@@ -510,6 +515,69 @@
    ]
   },
   {
+   "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
+   "kaynak_sayisi": 7,
+   "kaynaklar": [
+    "AP News",
+    "bordertelegraph.com",
+    "breakingnews.ie",
+    "hackneygazette.co.uk",
+    "thepeterboroughexaminer.com",
+    "wbaltv.com",
+    "whtimes.co.uk"
+   ],
+   "ilk": "2026-12-27T13:15+00:00",
+   "son": "2026-12-27T14:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 16.5,
+   "linkler": [
+    {
+     "kaynak": "thepeterboroughexaminer.com",
+     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
+     "link": "https://www.thepeterboroughexaminer.com/news/world/europe/drone-that-crashed-in-southeastern-poland-was-likely-russian-polish-minister-says/article_a69c6695-e5a3-5c46-9cfc-c57539a12064.html",
+     "zaman": "2026-12-27T13:15+00:00"
+    },
+    {
+     "kaynak": "wbaltv.com",
+     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
+     "link": "https://www.wbaltv.com/article/russia-drone-crash-southeastern-poland/74797767",
+     "zaman": "2026-12-27T13:15+00:00"
+    },
+    {
+     "kaynak": "bordertelegraph.com",
+     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes",
+     "link": "https://www.bordertelegraph.com/news/national/26848682.russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes/",
+     "zaman": "2026-12-27T13:15+00:00"
+    },
+    {
+     "kaynak": "whtimes.co.uk",
+     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes",
+     "link": "https://www.whtimes.co.uk/news/national/26848682.russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes/",
+     "zaman": "2026-12-27T13:15+00:00"
+    },
+    {
+     "kaynak": "breakingnews.ie",
+     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes",
+     "link": "https://www.breakingnews.ie/world/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-1533439903.html",
+     "zaman": "2026-12-27T13:15+00:00"
+    },
+    {
+     "kaynak": "hackneygazette.co.uk",
+     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes",
+     "link": "https://www.hackneygazette.co.uk/news/national/26848682.russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes/",
+     "zaman": "2026-12-27T13:45+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
+     "zaman": "2026-12-27T14:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Iraq puts security forces on alert after militia threat",
    "kaynak_sayisi": 8,
    "kaynaklar": [
@@ -629,62 +697,6 @@
      "kaynak": "WSJ",
      "baslik": "China Industrial Profit Growth Slows in November",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeDBGeE1BYjJpYTNvVDJINldiWHZhbndjWUZtd0xEc0VGc1BsMXRhaXh2a0liMjkzdlFrQmpxX1VDdlpha3JvbzJpamxrMjlnNUVkbEZrOUcwNTFGSk9laENGTkNIVUZJQi1ibThIX2VKX0dJZUtyeE0yeFppYXZTbnh2cmtiSnQ0MGdVeTRVMA?oc=5",
-     "zaman": "2026-12-27T14:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
-   "kaynak_sayisi": 6,
-   "kaynaklar": [
-    "AP News",
-    "bordertelegraph.com",
-    "breakingnews.ie",
-    "thepeterboroughexaminer.com",
-    "wbaltv.com",
-    "whtimes.co.uk"
-   ],
-   "ilk": "2026-12-27T13:15+00:00",
-   "son": "2026-12-27T14:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 14.5,
-   "linkler": [
-    {
-     "kaynak": "thepeterboroughexaminer.com",
-     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
-     "link": "https://www.thepeterboroughexaminer.com/news/world/europe/drone-that-crashed-in-southeastern-poland-was-likely-russian-polish-minister-says/article_a69c6695-e5a3-5c46-9cfc-c57539a12064.html",
-     "zaman": "2026-12-27T13:15+00:00"
-    },
-    {
-     "kaynak": "wbaltv.com",
-     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
-     "link": "https://www.wbaltv.com/article/russia-drone-crash-southeastern-poland/74797767",
-     "zaman": "2026-12-27T13:15+00:00"
-    },
-    {
-     "kaynak": "bordertelegraph.com",
-     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes",
-     "link": "https://www.bordertelegraph.com/news/national/26848682.russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes/",
-     "zaman": "2026-12-27T13:15+00:00"
-    },
-    {
-     "kaynak": "whtimes.co.uk",
-     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes",
-     "link": "https://www.whtimes.co.uk/news/national/26848682.russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes/",
-     "zaman": "2026-12-27T13:15+00:00"
-    },
-    {
-     "kaynak": "breakingnews.ie",
-     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes",
-     "link": "https://www.breakingnews.ie/world/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-1533439903.html",
-     "zaman": "2026-12-27T13:15+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
      "zaman": "2026-12-27T14:15+00:00"
     }
    ]
@@ -2376,6 +2388,39 @@
    ]
   },
   {
+   "baslik": "Tracking the US warship spotted off Cuba",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Al Jazeera",
+    "France 24",
+    "© Scott Sanfilippo via Reuters"
+   ],
+   "ilk": "2026-12-26T11:15+00:00",
+   "son": "2026-12-27T14:31+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "© Scott Sanfilippo via Reuters",
+     "baslik": "US warship spotted off the coast of Cuba amid mounting tensions",
+     "link": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
+     "zaman": "2026-12-26T11:15+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "US warship spotted off Cuban coast",
+     "link": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
+     "zaman": "2026-12-26T11:15+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Tracking the US warship spotted off Cuba",
+     "link": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
+     "zaman": "2026-12-27T14:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "At least nine killed in stadium crush before French rapper's Cameroon concert",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3215,34 +3260,6 @@
    ]
   },
   {
-   "baslik": "Iran-backed Iraq militia says it attacked US base in Kuwait",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Reuters"
-   ],
-   "ilk": "2026-12-27T07:45+00:00",
-   "son": "2026-12-27T08:16+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5",
-     "zaman": "2026-12-27T07:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Iran-backed Iraq militia says it attacked US base in Kuwait",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
-     "zaman": "2026-12-27T08:16+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Hezbollah top military commander killed in Israeli air strike - International",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -4007,6 +4024,34 @@
      "baslik": "Son dakika... Uludağ'da telesiyej arızası: Çok sayıda kişi mahsur kaldı...",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWlJfYnpCNE9tWEprVzk4bGdQVllrN0dLejM5bjNOWGNlb0xWeWJaZjFZc2lFTkZIU0lsc0dodzMzMjRnaWtSYUZkNld2T0VJWU9pUDBvYjh3Q0gyM3d3enF0bU4xY2JiSkxTUTdKeWo3c0h6SmFtQ19Ub1RjUkhob3pmcDlPUURtTmZUSk95RdIBlAFBVV95cUxQdllHbG9OZkdQdml5UktsamdZM0lMRFA1OHNpWHBxU0JIeWdMaVdCbE5veG1VOUdtMGlqWEx1VHFFQUdkOENLaHJRQldnUzF4YWRyaTJiLXhpMEFzQnpPVHBsZEpMcG1OX3RGc2hNeERDaHdHakJJbU1xUHVLaWZGa1NoSWphSFFoSXlnSEtLQlExNWh5?oc=5",
      "zaman": "2026-12-26T12:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Reuters"
+   ],
+   "ilk": "2026-12-27T07:45+00:00",
+   "son": "2026-12-27T08:16+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5",
+     "zaman": "2026-12-27T07:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+     "zaman": "2026-12-27T08:16+00:00"
     }
    ]
   },
@@ -5845,80 +5890,23 @@
    ]
   },
   {
-   "baslik": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
-   "kaynak_sayisi": 2,
+   "baslik": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "AP News",
-    "Al Jazeera"
+    "CNBC Top"
    ],
-   "ilk": "2026-12-26T16:01+00:00",
-   "son": "2026-12-27T08:16+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-27T14:31+00:00",
+   "son": "2026-12-27T14:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-     "zaman": "2026-12-26T16:01+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaG5Jcnl5UzBNQXJTdHNqeXlGMTExZHQ5WXZ4M19hT19XVXkzbFFxdU1EOHlpRzFoRUo3VWhuTXNWVmFFUUYySDBkZW9tYjJIZUJfRTBlX28xZXlSMjRESkFfOWtCZ3JRZEFSOThtUmdqQWNIdHRCakRIUkNIRGxiczVNci1ySGxoZlpHbktWYmZtY2EzT0ZmdXZ5N1hiY1BKS1JYQlczeGVrY0xSREQtQWln?oc=5",
-     "zaman": "2026-12-27T08:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Euronews",
-    "Naval News"
-   ],
-   "ilk": "2026-12-27T04:31+00:00",
-   "son": "2026-12-27T08:16+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Japan approves a record €77.3 billion defence budget",
-     "link": "https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget",
-     "zaman": "2026-12-27T04:31+00:00"
-    },
-    {
-     "kaynak": "Naval News",
-     "baslik": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWDRuVnpSakdDMXhKdjBjWG9aLXREUm14TlpjLS1FWm5xQ0p3MHVDdlFaOUVFcEkwcnpBOThMYmdOYU1FNkF6MlRfcURiakkxNlRFc3Y2R2RUX21vNmt5WGxWdFFRZHh2SDd0alN3WGNxdEZfOEp3TmJNcTVFZDdpem1YQlZWMDZhdTFXS1FLMk1MenIzTHZNQg?oc=5",
-     "zaman": "2026-12-27T08:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Hizbullah duyurdu: Üst düzey komutan İsrail saldırısında öldürüldü",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Cumhuriyet",
-    "Habertürk"
-   ],
-   "ilk": "2026-12-27T07:31+00:00",
-   "son": "2026-12-27T08:16+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Habertürk",
-     "baslik": "İsrail, üst düzey bir Hizbullah yetkilisini hedef aldı",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeUROTlRZTjZpNVpKT1Vod1lPODdwM2RHbnFZMmtsaWUxS2tDeTdjMG1sNFV1NDloUmEwUHhrcERMTHd1SXdkLUViYkwwd3FtUFQ3Z20wbl95YXdaUzZZcnluVDAwam9uR1ZzeUlMdjBST28xLVhINC1UamcyVVF2YnhLaXYzYUIyVnlFeXFTUF82UnBMSWNDSw?oc=5",
-     "zaman": "2026-12-27T07:31+00:00"
-    },
-    {
-     "kaynak": "Cumhuriyet",
-     "baslik": "Hizbullah duyurdu: Üst düzey komutan İsrail saldırısında öldürüldü",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZzFIYTlLU0xPcGJkTnEwa2pOXzFhRmlqZ2pZQUwzc3FtMmNpTGN1S0pfcVBLejEtQ01nNEhwSVhiZEFhSjB2YldpOWFtX0VZQzVZMDVOVXRFOWswdkFwaEtLaXJyenVhSjVjVUdSTHR2MXJGZHNLdUktVkYzZUJBcG5fTTdBVXZaaHB2c0NESFJRcmFlVjNIaVdqbk5BOW1Fb0hxTGk3TWxkVmUtSFE?oc=5",
-     "zaman": "2026-12-27T08:16+00:00"
+     "kaynak": "CNBC Top",
+     "baslik": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+     "link": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+     "zaman": "2026-12-27T14:31+00:00"
     }
    ]
   },
@@ -6700,6 +6688,27 @@
      "baslik": "Taiwan Lamination Industries Inc",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LRFQ5VEp1dExmS3BlQ29SQ213ZEVSVHY1NjRKeVRtXzNWVVI0dGIzcl9Ic2pGS0RaZmczVlNfaHR5LXBmZVBYOVRjSm1vQWdM?oc=5",
      "zaman": "2026-12-27T12:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Netanyahu is ‘frustrated’, seeks to ‘set Tel Aviv ablaze’, Israeli minister says",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-27T12:01+00:00",
+   "son": "2026-12-27T12:01+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Netanyahu is ‘frustrated’, seeks to ‘set Tel Aviv ablaze’, Israeli minister says",
+     "link": "https://www.aa.com.tr/en/middle-east/netanyahu-is-frustrated-seeks-to-set-tel-aviv-ablaze-israeli-minister-says/4172437",
+     "zaman": "2026-12-27T12:01+00:00"
     }
    ]
   }
