@@ -1,18 +1,14 @@
 {
- "guncelleme": "2026-12-27T11:46+00:00",
+ "guncelleme": "2026-12-27T12:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2059,
+ "kume_sayisi": 2060,
  "hatali_akislar": {
-  "Times of Israel": "HTTP Error 503: Service Unavailable",
-  "Middle East Eye": "HTTP Error 503: Service Unavailable",
-  "Google News: Reuters": "HTTP Error 503: Service Unavailable",
-  "Google News: AP": "HTTP Error 503: Service Unavailable",
-  "Google News: Bloomberg": "HTTP Error 503: Service Unavailable",
-  "Google News TR": "HTTP Error 503: Service Unavailable",
-  "Google News World": "HTTP Error 503: Service Unavailable",
-  "Google News Business": "HTTP Error 503: Service Unavailable"
+  "Middle East Eye": "HTTP Error 429: Too Many Requests",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 247,
+ "iki_kaynakli": 243,
  "kumeler": [
   {
    "baslik": "Iraq raises security alert after militia threat near US Embassy in Baghdad",
@@ -723,19 +719,13 @@
     "© Daniel Yovkov, Hans Lucas via AFP",
     "© Gleb Garanich, Reuters"
    ],
-   "ilk": "2026-12-26T06:16+00:00",
+   "ilk": "2026-12-26T07:01+00:00",
    "son": "2026-12-26T09:01+00:00",
    "hikaye": [
     "rusya-ukrayna"
    ],
    "puan": 13.5,
    "linkler": [
-    {
-     "kaynak": "© Gleb Garanich, Reuters",
-     "baslik": "Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends",
-     "link": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
-     "zaman": "2026-12-26T06:16+00:00"
-    },
     {
      "kaynak": "Euronews",
      "baslik": "Russian missiles target Kyiv after Christmas truce ends",
@@ -1019,60 +1009,6 @@
      "baslik": "Ebola death toll surpasses 7,000 in DR Congo",
      "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
      "zaman": "2026-12-26T12:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Boko Haram attack kills dozens of Chadian soldiers",
-   "kaynak_sayisi": 6,
-   "kaynaklar": [
-    "CNN",
-    "DW",
-    "Guardian World",
-    "NPR World",
-    "Reuters",
-    "© Joris Bolomey, AFP"
-   ],
-   "ilk": "2026-12-26T06:31+00:00",
-   "son": "2026-12-26T11:46+00:00",
-   "hikaye": [],
-   "puan": 12,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
-     "zaman": "2026-12-26T06:31+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-     "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-     "zaman": "2026-12-26T07:15+00:00"
-    },
-    {
-     "kaynak": "© Joris Bolomey, AFP",
-     "baslik": "Boko Haram attack kills more than 50 Chadian soldiers",
-     "link": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
-     "zaman": "2026-12-26T07:31+00:00"
-    },
-    {
-     "kaynak": "DW",
-     "baslik": "Boko Haram attack kills 56 Chadian soldiers, army says",
-     "link": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-26T09:45+00:00"
-    },
-    {
-     "kaynak": "CNN",
-     "baslik": "Boko Haram attack kills 56 Chadian soldiers, army says, one of the deadliest attacks by the jihadists",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTDNzRVc0Ml9Lc1ZmcG1uRnJaQ3h1b2pMaU5NbVNHSGVzZF9PUlh2Q1ZGNjc1ZEN5bVczUFBiT2tpOVZyVnkxdllldUtsMDJ1MTRBODV1ODJPWjV5NW5TVWswazdvUG1IWndJTkZGRzZ4ODhWekNOcURYUWVmcjlrNzNIdVIwN1l6RDNqRGpfSQ?oc=5",
-     "zaman": "2026-12-26T11:15+00:00"
-    },
-    {
-     "kaynak": "NPR World",
-     "baslik": "Boko Haram attack kills dozens of Chadian soldiers",
-     "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-     "zaman": "2026-12-26T11:46+00:00"
     }
    ]
   },
@@ -1524,55 +1460,49 @@
    ]
   },
   {
-   "baslik": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
+   "baslik": "Boko Haram attack kills dozens of Chadian soldiers",
    "kaynak_sayisi": 5,
    "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)",
-    "Euronews",
-    "Euronews.com",
-    "© Cesar Munoz, AP"
+    "CNN",
+    "DW",
+    "Guardian World",
+    "NPR World",
+    "© Joris Bolomey, AFP"
    ],
-   "ilk": "2026-12-26T06:31+00:00",
-   "son": "2026-12-26T17:01+00:00",
+   "ilk": "2026-12-26T07:15+00:00",
+   "son": "2026-12-26T11:46+00:00",
    "hikaye": [],
    "puan": 10,
    "linkler": [
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Landslides kill at least 17 people in northern Ecuador",
-     "link": "https://www.aa.com.tr/en/americas/landslides-kill-at-least-17-people-in-northern-ecuador/4171481",
-     "zaman": "2026-12-26T06:31+00:00"
+     "kaynak": "Guardian World",
+     "baslik": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+     "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+     "zaman": "2026-12-26T07:15+00:00"
     },
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "17 people killed in landslides and floods in Ecuador",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
-     "zaman": "2026-12-26T06:45+00:00"
+     "kaynak": "© Joris Bolomey, AFP",
+     "baslik": "Boko Haram attack kills more than 50 Chadian soldiers",
+     "link": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
+     "zaman": "2026-12-26T07:31+00:00"
     },
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "At least 17 dead in Ecuador after El Nino-linked floods and landslides",
-     "link": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
-     "zaman": "2026-12-26T07:45+00:00"
+     "kaynak": "DW",
+     "baslik": "Boko Haram attack kills 56 Chadian soldiers, army says",
+     "link": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-26T09:45+00:00"
     },
     {
-     "kaynak": "© Cesar Munoz, AP",
-     "baslik": "El Nino-linked landslides kill at least 17 in Ecuador",
-     "link": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
-     "zaman": "2026-12-26T08:45+00:00"
+     "kaynak": "CNN",
+     "baslik": "Boko Haram attack kills 56 Chadian soldiers, army says, one of the deadliest attacks by the jihadists",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTDNzRVc0Ml9Lc1ZmcG1uRnJaQ3h1b2pMaU5NbVNHSGVzZF9PUlh2Q1ZGNjc1ZEN5bVczUFBiT2tpOVZyVnkxdllldUtsMDJ1MTRBODV1ODJPWjV5NW5TVWswazdvUG1IWndJTkZGRzZ4ODhWekNOcURYUWVmcjlrNzNIdVIwN1l6RDNqRGpfSQ?oc=5",
+     "zaman": "2026-12-26T11:15+00:00"
     },
     {
-     "kaynak": "Euronews",
-     "baslik": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
-     "link": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
-     "zaman": "2026-12-26T11:31+00:00"
-    },
-    {
-     "kaynak": "Euronews.com",
-     "baslik": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdlB6dElVYXRTa2VRNFB6RFVUd25LZUNja3dXZGdKWHZSVU1oNzNtaXl3bFItUEg1UE01a2drS0NiUERSZm1MQWFBVUh3NXR2NzRQVmt1M0JTc0ExR3JxRGM5Nl9oSFRmeWlkdWdFQW4tbTZWcElPRWlIb1lwa2hoMmhrb3lEM1NLUWp0aDlyTjBoNGc2Y3BvV2tlUDFINDFicWc0aGFzZEtQQQ?oc=5",
-     "zaman": "2026-12-26T17:01+00:00"
+     "kaynak": "NPR World",
+     "baslik": "Boko Haram attack kills dozens of Chadian soldiers",
+     "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+     "zaman": "2026-12-26T11:46+00:00"
     }
    ]
   },
@@ -2168,6 +2098,52 @@
    ]
   },
   {
+   "baslik": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Al Jazeera",
+    "Euronews",
+    "Euronews.com",
+    "© Cesar Munoz, AP"
+   ],
+   "ilk": "2026-12-26T06:45+00:00",
+   "son": "2026-12-26T17:01+00:00",
+   "hikaye": [],
+   "puan": 8,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "17 people killed in landslides and floods in Ecuador",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+     "zaman": "2026-12-26T06:45+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "At least 17 dead in Ecuador after El Nino-linked floods and landslides",
+     "link": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
+     "zaman": "2026-12-26T07:45+00:00"
+    },
+    {
+     "kaynak": "© Cesar Munoz, AP",
+     "baslik": "El Nino-linked landslides kill at least 17 in Ecuador",
+     "link": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
+     "zaman": "2026-12-26T08:45+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
+     "link": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
+     "zaman": "2026-12-26T11:31+00:00"
+    },
+    {
+     "kaynak": "Euronews.com",
+     "baslik": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdlB6dElVYXRTa2VRNFB6RFVUd25LZUNja3dXZGdKWHZSVU1oNzNtaXl3bFItUEg1UE01a2drS0NiUERSZm1MQWFBVUh3NXR2NzRQVmt1M0JTc0ExR3JxRGM5Nl9oSFRmeWlkdWdFQW4tbTZWcElPRWlIb1lwa2hoMmhrb3lEM1NLUWp0aDlyTjBoNGc2Y3BvV2tlUDFINDFicWc0aGFzZEtQQQ?oc=5",
+     "zaman": "2026-12-26T17:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -2416,41 +2392,6 @@
    ]
   },
   {
-   "baslik": "World News : Russia pounds Kyiv with missiles as Christmas ceasefire expires",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Guardian World",
-    "Reuters",
-    "gdnonline.com"
-   ],
-   "ilk": "2026-12-26T14:39+00:00",
-   "son": "2026-12-27T01:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-     "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-     "zaman": "2026-12-26T14:39+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
-     "zaman": "2026-12-26T15:31+00:00"
-    },
-    {
-     "kaynak": "gdnonline.com",
-     "baslik": "World News : Russia pounds Kyiv with missiles as Christmas ceasefire expires",
-     "link": "https://www.gdnonline.com:443/Details/1416969",
-     "zaman": "2026-12-27T01:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Polish army says airspace breached by Russian drone",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2523,41 +2464,6 @@
    ]
   },
   {
-   "baslik": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "France 24",
-    "Kyiv Independent",
-    "Reuters"
-   ],
-   "ilk": "2026-12-26T08:15+00:00",
-   "son": "2026-12-26T17:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends",
-     "link": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
-     "zaman": "2026-12-26T08:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
-     "zaman": "2026-12-26T12:01+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-     "link": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
-     "zaman": "2026-12-26T17:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Aftermath of Russian attack on Ukraine after Christmas truce ends",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2589,76 +2495,6 @@
      "baslik": "Aftermath of Russian attack on Ukraine after Christmas truce ends",
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQenNJRk44cHVtdG9EdmVMOWtsQVhKN3FmbS1DajBHcjlzVU5mS2h3TVRtZFpVdkhMbFAwclhwN2ViWUNlNG95VDQ2WmMteGZEejR6NFZHVWExYnV5WlJRcEY5MUc4Z2NzTW04aC1TNDZSMGpxY1V4ZUlvWkNRZDdCOGdrRjU2RXp4alNuRG5WOFFnSmdhdnF2QWFic0pReFQxakZiOHpYdmZadl9IZ0RyZjg0MmJNUGlET3BYSXN3OUo?oc=5",
      "zaman": "2026-12-26T16:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Russia attacks leave Kyiv apartments damaged after Christmas ceasefire",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "BBC World",
-    "CBS News",
-    "Reuters"
-   ],
-   "ilk": "2026-12-26T06:16+00:00",
-   "son": "2026-12-26T14:43+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-26T06:16+00:00"
-    },
-    {
-     "kaynak": "CBS News",
-     "baslik": "Russian attacks leave parts of Kyiv without water after Christmas ceasefire ends, mayor says",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdlVrZWRrNkdHNklsa3lwb1pGdzZValJNb1YycEVZNzdLMDJCNTZUYmVVLWVITXNlZ0RtY1VrczE0VjJka2pKZ09QMDFnOG1MVHloZ0kzS0o4X0RqNFRwVXJ6dGJDWlBGVzQ5d1hIR3c2T28xekJuUUVTTEQ3ZzEwVW50RQ?oc=5",
-     "zaman": "2026-12-26T08:31+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Russia attacks leave Kyiv apartments damaged after Christmas ceasefire",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13c1ZXR1k2OVJCTW1QWU1nWkkyd2FNTGtXYmNCdDZwYm9QZUpUWEFUbDc5NW44clNPREZNQ0FKTGNJRnpBcXVyd2piLVFwM1ZyYzZ2VnMtTUJ6U3QxRXFYajhXUzJmUDg?oc=5",
-     "zaman": "2026-12-26T14:43+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-26T06:16+00:00",
-   "son": "2026-12-26T13:16+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-     "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-     "zaman": "2026-12-26T06:16+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-     "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-     "zaman": "2026-12-26T06:16+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RY2Z1QkZDeDAwQkFDTWlZUlpXQTJXSzBwMnFzRTQ3LVpDUGZHZVJzdmMtMWpYMmZJaU5FTEFqcTBSOGZWOVBsaG8xYjd1VVR3RjNYNXRMRGpJZTBGTk95Mk0zdVlYVWNTbHA1VWlOZXFjTDJlLU5r0gF8QVVfeXFMT3lNYXJOdmNzd0VpT0t0SnBCN3dhZWJKbjdBNl90dldHblpfTURWajB5dVBkYnZHb29OSHpYNDNwTTdoSUY2Q2w1RUZQakgzOElRUHZhczlSOUFDWmxmeW5IUFBkamY0QWdybHJUZ0daUHQyaHJJcDA1TE1iMw?oc=5",
-     "zaman": "2026-12-26T13:16+00:00"
     }
    ]
   },
@@ -4534,34 +4370,6 @@
    ]
   },
   {
-   "baslik": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Fox News",
-    "New York Post"
-   ],
-   "ilk": "2026-12-26T06:45+00:00",
-   "son": "2026-12-27T02:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Fox News",
-     "baslik": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQXQyMTF6NktEM2NBZWF6cjZPV01ZUFkyUHBSNUJZVEVBbGxzR0dqaTE1ZEprMXRWaW9MX2dvZXdQcG1lMDF4Q0wySGtvMTNxS3JqaWJkTFNmYUtnamMtRGZpaGdYZTQyMmkxSmJtVjd1SEdYNjFIZUlfbUt3TFdVb0llSlJ6bmlqVy1qQ3o4UXpVSDFIS3NQNU0taFZ0UEdnWnY3VWhfVXFmeHNIZWJiS0Y3MHVWd9IBuwFBVV95cUxOX0ZmNk9EY3BWX0xCS1V1U2FmREV6eFJaT0dfbVlzWmdxbkszNHFuajVhVnh4VmRON1BrTWpTSjFsWHdkQ1FjTm1TcW4tMEVHR2lUSktlbVpFSl9VRm5pQjlEd1kyVmZZeWNQSXRCbHAxdmt1X2N4czYyS3VqS19VWURFdUVlZ1JLLVV6SmhWR2xsMFdCVU1qRVJfXzBvQ2tENnNQNkFmd3hzVkRKQ2E3SXdESEJ6OEhLQXE4?oc=5",
-     "zaman": "2026-12-26T06:45+00:00"
-    },
-    {
-     "kaynak": "New York Post",
-     "baslik": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQci1pWHBsT0V3ODNMRUh6S0RLeTN2UlM5N05wVWdWMi1aaFVWeXd0emlWUEw3QnhsanlHWmhIU2NqNlc0WkZrOGJvWmFKcnltbjlZSUVqRGlydkRNUExnYTNCZXNIRDAwaU5fNDl4eXJwRkVuTkYwd284QVlFMmh0dVc2dDZjSF9HYWZJcEZSTkJGSC03dXU1ZHFn?oc=5",
-     "zaman": "2026-12-27T02:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4910,6 +4718,46 @@
    ]
   },
   {
+   "baslik": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "France 24"
+   ],
+   "ilk": "2026-12-26T07:01+00:00",
+   "son": "2026-12-26T17:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Russia, Ukraine report renewed strikes following end of Christmas ceasefire",
+     "link": "https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-report-renewed-strikes-following-end-of-christmas-ceasefire/4171494",
+     "zaman": "2026-12-26T07:01+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "1 killed in Kyiv as Russia, Ukraine report renewed strikes after Christmas ceasefire",
+     "link": "https://www.aa.com.tr/en/russia-ukraine-war/1-killed-in-kyiv-as-russia-ukraine-report-renewed-strikes-after-christmas-ceasefire/4171494",
+     "zaman": "2026-12-26T07:45+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "2 killed as Russia, Ukraine report renewed strikes after Christmas ceasefire",
+     "link": "https://www.aa.com.tr/en/russia-ukraine-war/2-killed-as-russia-ukraine-report-renewed-strikes-after-christmas-ceasefire/4171494",
+     "zaman": "2026-12-26T12:01+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+     "link": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+     "zaman": "2026-12-26T17:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Finland reports new suspected Russian plane violation after protest over downed missile",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4968,6 +4816,40 @@
      "baslik": "Ukraine war live: Russian strikes on Kyiv leave more than 3,000 residential buildings without heat",
      "link": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
      "zaman": "2026-12-26T15:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Kyiv Independent",
+    "Reuters"
+   ],
+   "ilk": "2026-12-26T08:15+00:00",
+   "son": "2026-12-26T15:31+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends",
+     "link": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+     "zaman": "2026-12-26T08:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+     "zaman": "2026-12-26T12:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+     "zaman": "2026-12-26T15:31+00:00"
     }
    ]
   },
@@ -5053,6 +4935,34 @@
      "baslik": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
      "zaman": "2026-12-26T14:43+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CBS News",
+    "Guardian World"
+   ],
+   "ilk": "2026-12-26T08:31+00:00",
+   "son": "2026-12-26T14:39+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "CBS News",
+     "baslik": "Russian attacks leave parts of Kyiv without water after Christmas ceasefire ends, mayor says",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdlVrZWRrNkdHNklsa3lwb1pGdzZValJNb1YycEVZNzdLMDJCNTZUYmVVLWVITXNlZ0RtY1VrczE0VjJka2pKZ09QMDFnOG1MVHloZ0kzS0o4X0RqNFRwVXJ6dGJDWlBGVzQ5d1hIR3c2T28xekJuUUVTTEQ3ZzEwVW50RQ?oc=5",
+     "zaman": "2026-12-26T08:31+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+     "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+     "zaman": "2026-12-26T14:39+00:00"
     }
    ]
   },
@@ -5317,14 +5227,14 @@
    ]
   },
   {
-   "baslik": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+   "baslik": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
    "kaynak_sayisi": 2,
    "kaynaklar": [
     "Al Jazeera",
     "Reuters"
    ],
    "ilk": "2026-12-27T10:01+00:00",
-   "son": "2026-12-27T11:46+00:00",
+   "son": "2026-12-27T12:01+00:00",
    "hikaye": [],
    "puan": 5,
    "linkler": [
@@ -5345,6 +5255,38 @@
      "baslik": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
      "zaman": "2026-12-27T11:46+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+     "link": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+     "zaman": "2026-12-27T12:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Son dakika... Depremin vurduğu Muradiye için yeni karar: Afet bölgesi ilan edildi",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Cumhuriyet",
+    "Sözcü Gazetesi"
+   ],
+   "ilk": "2026-12-27T11:31+00:00",
+   "son": "2026-12-27T12:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Sözcü Gazetesi",
+     "baslik": "Van'ın Muradiye ilçesi afet bölgesi ilan edildi",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU3Ruc1V0S0ZaRmJ2bnZjazkwa1dIeHhzM0puNE1aMXJlbk53N1hrTlUyWlNCWmFTZkN2R0x3Vk1FUkJKUjZxYmx4b25pTVdGUDVZWWY4OTc2bG9JcWkwQkF5NlJ3Y1ZQOGJXSXNpblJ3WGJ5RE02b1czdm1UcTJnYnNEM2FQaVVSMXo5bjBrRDdBVFNDWmhDSDd3Ni01emlVV2ZUeUdnZDAtTW9S?oc=5",
+     "zaman": "2026-12-27T11:31+00:00"
+    },
+    {
+     "kaynak": "Cumhuriyet",
+     "baslik": "Son dakika... Depremin vurduğu Muradiye için yeni karar: Afet bölgesi ilan edildi",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWW96bmZpNzlDYTBvOFY5Y0tnVDc5Q0hsc1dNOU4wMlZCOUVIQ0phUWQ3NEphNGlRZnJaTDA2aFc1TV9rLVFrWjNiOXVYeWwwMktVcWNZMHF6ZkVYYmZJNjY5eHJTLXdqNEI5eEhTQnpVVmNzWXY0aEtPcm01OGlWQmVjUzdYSTlDMUFBb0NzUm00dDBVX1MzVWpMeDdKSU1xSDdoQVBDWUZPTDBPQlItdlZFdTdMM3lmQXd1V3lOUGc?oc=5",
+     "zaman": "2026-12-27T12:01+00:00"
     }
    ]
   },
@@ -5959,32 +5901,6 @@
    ]
   },
   {
-   "baslik": "Kadir İnanır'ın miras davasında adı geçen Soner Arıca'dan açıklama: 'Kimseye vekâlet vermedim'",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNN Türk",
-    "Cumhuriyet"
-   ],
-   "ilk": "2026-12-26T06:45+00:00",
-   "son": "2026-12-27T07:16+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "CNN Türk",
-     "baslik": "Kadir İnanır'ın miras tartışması! Soner Arıca'dan ilk açıklama",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMEVUUlljaDR6WXI4VkEyUVRlTmVONUNnVVVGMGc3WVg4el9MZWRVMmxXa0dKSi1oanl0TGVIV2lSTXBwZkFwQi1IWkZaVHZPN2NMNmczdnhhRVRvMUVNcFItT05KakFpak1fY1RBSEF6ZGU4V0hVWXhnR1pJTGJRM3VOV2tOMm43Uk1sUXgwWDJFUU9DTWdsR2JEVm8?oc=5",
-     "zaman": "2026-12-26T06:45+00:00"
-    },
-    {
-     "kaynak": "Cumhuriyet",
-     "baslik": "Kadir İnanır'ın miras davasında adı geçen Soner Arıca'dan açıklama: 'Kimseye vekâlet vermedim'",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ19BS2VTNV92V2N2R0lxYU9wZ2tLZVlRX1k2OG5lZkdWTDFzU0FZaWx5bGFEMVctdEZjdjNNZ2NoTjJTdnpZWWNzdTBxam9iR3ltUFN5VldOSjhZejBFRFJEcWFNaUVrNDZjOGduYmNQVmdXSXBiUnl0V0NaQU9OaXgzSV9ibUpXanRsUVg5a294WTVSd1BZbTc1YkNIN0pWc2oxVW4yY01WeXZvSE1BSUNKeXdDVXlzYUJJN1N3V3huUVNSY3RSRTZlS0NYVmVaN0VN?oc=5",
-     "zaman": "2026-12-27T07:16+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "IDF issues evacuation warning for building in eastern Lebanon",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -6253,6 +6169,90 @@
      "baslik": "Caleb Wilson finishes with 8 points, 4 rebounds in return to Bulls’ lineup vs. Pistons",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT2dIdmo1VWNqYWhuTWNsSUYtYWQxRmppMHluNU9BTGZXczNuby0yZlJINlJ5Nl8xSlBhZHBTTFVsVVhYUzlmVFVLc09YVWNpQUREYTIwMXVvd3hHRzdXYnBnWFp2ZDdyWnFlS3VHTV9xdHpwZk5EUlZwMGpPbVA4ZGVoUktMQQ?oc=5",
      "zaman": "2026-12-27T06:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Netanyahu is ‘frustrated’, seeks to ‘set Tel Aviv ablaze’, Israeli minister says",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-27T12:01+00:00",
+   "son": "2026-12-27T12:01+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Netanyahu is ‘frustrated’, seeks to ‘set Tel Aviv ablaze’, Israeli minister says",
+     "link": "https://www.aa.com.tr/en/middle-east/netanyahu-is-frustrated-seeks-to-set-tel-aviv-ablaze-israeli-minister-says/4172437",
+     "zaman": "2026-12-27T12:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Iran prioritises military spending as war squeezes finances",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-27T12:01+00:00",
+   "son": "2026-12-27T12:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Iran prioritises military spending as war squeezes finances",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkxWY0NoRERBWTNEMUtzVVRWZjZJTXVQMUJaZDdyR1psYWZLdGJobUV4T1o0NURUelk1Q3Q0dkYwTFo3SXZYMWU4UFV3NDE5SXptLVRrWFA2TkNWZHBXZnhyT2FIZVh3QXR1Rk1hWUtnU29DTFlKNjM4Vml4SUVGcVRIUGp5cGpBV3dydGdvWlpSdW9NM0pXUjdxWXZ1cGZjRHhtdTZRV19CQUtZWGQ4?oc=5",
+     "zaman": "2026-12-27T12:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Kunhui Yang, Shanghai Broadband Technology: Profile and Biography",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-27T12:01+00:00",
+   "son": "2026-12-27T12:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Kunhui Yang, Shanghai Broadband Technology: Profile and Biography",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yU21SZl9XRGVpMVR3YUdRbXUwTHFzY0lLeHpsS3ZIeVRZVkVqdFk1VHpqRm8xeDk2cXFLT041R2FzRFpWejRneWFVbWp4WHYybVJYckxlc2NvS0NBeEE?oc=5",
+     "zaman": "2026-12-27T12:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Türkiye'ye beklenenden erken geldi: 'Yeni bir pandemi beklemiyoruz'",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Sözcü Gazetesi"
+   ],
+   "ilk": "2026-12-27T12:01+00:00",
+   "son": "2026-12-27T12:01+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Sözcü Gazetesi",
+     "baslik": "Türkiye'ye beklenenden erken geldi: 'Yeni bir pandemi beklemiyoruz'",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNXowcmdQeXYwNDYxeHhic21RUmt4ZG1fd0x1RXZXdU1MS0dMNEFUeHFqMTFGSEVLOHR4X1UwV09CZTZfeC1FM0Q3Qmhpc2RvZGdKcVlnU3pwS05wbkdFbzM0RURUT1JsRjRQWVd4SXMydUd2Y29UZ291SFFibXdsOEwzUFhTS1N3NndHa2VRQzFMRl9meEJSc0hKWE03QQ?oc=5",
+     "zaman": "2026-12-27T12:01+00:00"
     }
    ]
   },
@@ -6687,7 +6687,7 @@
    "kaynaklar": [
     "Reuters"
    ],
-   "ilk": "2026-12-27T05:15+00:00",
+   "ilk": "2026-12-27T00:15+00:00",
    "son": "2026-12-27T09:46+00:00",
    "hikaye": [
     "siber-saldirilar"
@@ -6696,9 +6696,15 @@
    "linkler": [
     {
      "kaynak": "Reuters",
-     "baslik": "Virtus Silvant Growth Opportunities ETF (VGRO.N) | Stock Price & Latest News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0aHMxNy1xcVcydWlGRC1tcktITHdsb3hfRVFnSS1qN29oRDc1Wm1TNjB2eVdNajBXWFdSLVF3TVlyYzBHLXZWbFlLbUNpazVnaXp3RVJ5dHg?oc=5",
-     "zaman": "2026-12-27T05:15+00:00"
+     "baslik": "Defiance Robotics Actuators ETF (AT) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnZzdoUUZLdHVCekdHSXc1ZGcwUEs4X0FsWW5VRUtCeGQ3cDJHSHg1UUkzOTR1Um5qS0E3U2o4MXdMRm45T2QzUVJkTHJrYUxvdVc1UlVrZGZSYmNtNXc?oc=5",
+     "zaman": "2026-12-27T00:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "iShares Global Consumer Staples ETF (KXI.N) | Stock Price & Latest News",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yX01hREhPR21Pa1M0OWhLYUdKRGY3blNDa2pLc2x3VkYtWlBYUUNOMHJvZDdDU1FfaW10U0lIWmpwSUdpOGVTdlB2Sl9EVlpZSW5jdWRsOA?oc=5",
+     "zaman": "2026-12-27T00:15+00:00"
     },
     {
      "kaynak": "Reuters",
@@ -6816,48 +6822,6 @@
      "kaynak": "CNBC World",
      "baslik": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
      "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-     "zaman": "2026-12-27T09:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "CNBC World"
-   ],
-   "ilk": "2026-12-27T09:31+00:00",
-   "son": "2026-12-27T09:31+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
-     "link": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
-     "zaman": "2026-12-27T09:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "LinkedIn founder warns of ‘cybersecurity apocalypse’ in 2027",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "The Hill"
-   ],
-   "ilk": "2026-12-27T09:31+00:00",
-   "son": "2026-12-27T09:31+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "The Hill",
-     "baslik": "LinkedIn founder warns of ‘cybersecurity apocalypse’ in 2027",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUUQ5WGZUUEY4R3RYNi1YdnJVYkZGZHNkbERFLWVKMG1pNmV4cmVHNWluVG01cjZaeWljeFdRUjlFaVVITndOVV9wc1N5LVM3bXNmMHljcXVNLXIxU2M5Ymhfa2RmazIyNklYR3lMbm9HNkFVQS1RcHcxeFNDOG45REhqNlVITUV2RHhWNl9WeVlfd9IBlwFBVV95cUxPNTFPLWNTNGlSTHRTX25kQ0EtamExZEZPZElIUDl0d1pPYjVpUFdCcFFuUlBsaDMteGhMTUoyNXNVU3I2V1RaWmpsOE9vcm1sbzY0ZVh5eVhod2tyYzY3NEdRREhHUUVwcWZiUUlWNGVLNWEtWjd3Q2wwVXNoZ0RhN19heWlyRHFhUTdDakJULWZKSTRqbnhz?oc=5",
      "zaman": "2026-12-27T09:31+00:00"
     }
    ]
