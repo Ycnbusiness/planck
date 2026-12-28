@@ -31,7 +31,15 @@
     1.26
    ],
    "claude_notu": "Aston Villa'da Onana ve Goretzka sakat, João Gomes cezalı; Leeds'te kaptan Ampadu cezalı. Villa ligde 12 maçtır yenilmiyor.",
-   "sonuc": null
+   "sonuc": [
+    2,
+    0
+   ],
+   "brier_motor": 0.6176,
+   "brier_planck": 0.6584,
+   "gerceklesen": "ev",
+   "p_gerceklesen_planck": 34,
+   "p_gerceklesen_motor": 36
   },
   {
    "lig": "Premier League",
@@ -59,7 +67,15 @@
     1.66
    ],
    "claude_notu": null,
-   "sonuc": null
+   "sonuc": [
+    0,
+    4
+   ],
+   "brier_motor": 0.2678,
+   "brier_planck": 0.2678,
+   "gerceklesen": "deplasman",
+   "p_gerceklesen_planck": 58,
+   "p_gerceklesen_motor": 58
   },
   {
    "lig": "Premier League",
@@ -87,7 +103,15 @@
     1.03
    ],
    "claude_notu": "Hull'da McBurnie sakat; Liverpool'da Araujo cezalı, Gravenberch ve Bradley yok, Van Dijk şüpheli. Hull iç sahada sekiz maçtır yenilmiyor.",
-   "sonuc": null
+   "sonuc": [
+    1,
+    1
+   ],
+   "brier_motor": 0.74,
+   "brier_planck": 0.7358,
+   "gerceklesen": "beraberlik",
+   "p_gerceklesen_planck": 30,
+   "p_gerceklesen_motor": 30
   },
   {
    "lig": "Premier League",
@@ -115,7 +139,15 @@
     1.56
    ],
    "claude_notu": "Newcastle'da Wissa cezalı, Livramento ve kaleci Jaouen yok, Burn ve Dedic şüpheli; Manchester City'de yalnız Kovačić eksik.",
-   "sonuc": null
+   "sonuc": [
+    1,
+    2
+   ],
+   "brier_motor": 0.6066,
+   "brier_planck": 0.5282,
+   "gerceklesen": "deplasman",
+   "p_gerceklesen_planck": 41,
+   "p_gerceklesen_motor": 37
   },
   {
    "lig": "Premier League",
@@ -143,7 +175,59 @@
     2.18
    ],
    "claude_notu": "Crystal Palace'ta Mateta ve Chilwell yok, Mitchell ve Benítez şüpheli; Arsenal'de Saka'nın dönüşü beklenmiyor.",
-   "sonuc": null
+   "sonuc": [
+    1,
+    1
+   ],
+   "brier_motor": 1.0286,
+   "brier_planck": 1.0466,
+   "gerceklesen": "beraberlik",
+   "p_gerceklesen_planck": 21,
+   "p_gerceklesen_motor": 21
   }
- ]
+ ],
+ "results": {
+  "puanlandi": "2026-12-28",
+  "mac_sayisi": 5,
+  "toplam_mac": 5,
+  "bekleyen": [],
+  "ort_brier_motor": 0.6521,
+  "ort_brier_planck": 0.6474,
+  "avrupa": {
+   "mac": 5,
+   "motor": 0.6521,
+   "planck": 0.6474
+  },
+  "beraberlik": {
+   "mac": 2,
+   "motor": 0.8843,
+   "planck": 0.8912
+  },
+  "claude_ayarli": {
+   "mac": 4,
+   "motor": 0.7482,
+   "planck": 0.7422
+  },
+  "en_isabetli": {
+   "mac": "Fulham–Brighton",
+   "skor": [
+    0,
+    4
+   ],
+   "brier_planck": 0.2678
+  },
+  "en_buyuk_surpriz": {
+   "mac": "Crystal Palace–Arsenal",
+   "skor": [
+    1,
+    1
+   ],
+   "gerceklesen": "beraberlik",
+   "p_planck": 21,
+   "p_motor": 21
+  },
+  "referans": "Her sonuca %33 vermek 0.667; lig ortalaması oranları 0.639–0.660 (sports/EGITIM.md).",
+  "kaynak": "data/sports/sonuclar/2026-12-28-premierleague.json",
+  "kismi": false
+ }
 }

@@ -319,7 +319,15 @@
     0.81
    ],
    "claude_notu": "Trabzonspor perşembe günü Belgrad'da Konferans Ligi maçı oynadı; Fabinho cezalı, Salah ve Okay sakat.",
-   "sonuc": null
+   "sonuc": [
+    0,
+    1
+   ],
+   "brier_motor": 1.0754,
+   "brier_planck": 0.9842,
+   "gerceklesen": "deplasman",
+   "p_gerceklesen_planck": 20,
+   "p_gerceklesen_motor": 17
   },
   {
    "lig": "Serie A",
@@ -539,18 +547,16 @@
   }
  ],
  "results": {
-  "puanlandi": "2026-12-21",
-  "mac_sayisi": 14,
+  "puanlandi": "2026-12-28",
+  "mac_sayisi": 15,
   "toplam_mac": 15,
-  "bekleyen": [
-   "Trabzonspor–Kocaelispor"
-  ],
-  "ort_brier_motor": 0.5918,
-  "ort_brier_planck": 0.5809,
+  "bekleyen": [],
+  "ort_brier_motor": 0.6241,
+  "ort_brier_planck": 0.6078,
   "superlig": {
-   "mac": 8,
-   "motor": 0.6284,
-   "planck": 0.6235
+   "mac": 9,
+   "motor": 0.6781,
+   "planck": 0.6636
   },
   "avrupa": {
    "mac": 6,
@@ -563,9 +569,9 @@
    "planck": 0.9328
   },
   "claude_ayarli": {
-   "mac": 5,
-   "motor": 0.7573,
-   "planck": 0.7266
+   "mac": 6,
+   "motor": 0.8103,
+   "planck": 0.7695
   },
   "en_isabetli": {
    "mac": "Arsenal–Manchester United",
@@ -587,6 +593,6 @@
   },
   "referans": "Her sonuca %33 vermek 0.667; lig ortalaması oranları 0.639–0.660 (sports/EGITIM.md).",
   "kaynak": "data/sports/sonuclar/2026-12-21-*.json",
-  "kismi": true
+  "kismi": false
  }
 }
