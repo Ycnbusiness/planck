@@ -1,9 +1,15 @@
 {
- "guncelleme": "2026-12-28T08:46+00:00",
+ "guncelleme": "2026-12-28T09:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2012,
- "hatali_akislar": {},
- "iki_kaynakli": 254,
+ "kume_sayisi": 2007,
+ "hatali_akislar": {
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Middle East Eye": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
+ },
+ "iki_kaynakli": 253,
  "kumeler": [
   {
    "baslik": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
@@ -300,20 +306,20 @@
    "baslik": "Trump abandons pledge to sign chip bill , leaving China export curbs to take effect",
    "kaynak_sayisi": 19,
    "kaynaklar": [
-    "CNBC World",
     "abc3340.com",
     "abcnews4.com",
     "bakersfieldnow.com",
+    "channel3000.com",
     "fox11online.com",
     "foxbaltimore.com",
     "foxsanantonio.com",
     "katu.com",
     "komonews.com",
     "krcgtv.com",
-    "mexicostar.com",
-    "midmichigannow.com"
+    "midmichigannow.com",
+    "myfox28columbus.com"
    ],
-   "ilk": "2026-12-27T15:15+00:00",
+   "ilk": "2026-12-27T22:45+00:00",
    "son": "2026-12-28T04:15+00:00",
    "hikaye": [
     "abd-cin-teknoloji",
@@ -321,6 +327,12 @@
    ],
    "puan": 40.5,
    "linkler": [
+    {
+     "kaynak": "abc3340.com",
+     "baslik": "Trump abandons pledge to sign chip bill , leaving China export curbs to take effect",
+     "link": "https://abc3340.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
+     "zaman": "2026-12-28T03:30+00:00"
+    },
     {
      "kaynak": "midmichigannow.com",
      "baslik": "Trump abandons pledge to sign chip bill , leaving China export curbs to take effect",
@@ -358,12 +370,6 @@
      "zaman": "2026-12-28T04:15+00:00"
     },
     {
-     "kaynak": "mexicostar.com",
-     "baslik": "Citing pressure of  damaging ties with China , Trump refuses to sign AI Chip export control bill , allows it to take effect",
-     "link": "http://www.mexicostar.com/news/279528613/citing-pressure-of-damaging-ties-with-china-trump-refuses-to-sign-ai-chip-export-control-bill-allows-it-to-take-effect",
-     "zaman": "2026-12-28T04:15+00:00"
-    },
-    {
      "kaynak": "wchstv.com",
      "baslik": "Trump abandons pledge to sign chip bill , leaving China export curbs to take effect",
      "link": "https://wchstv.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
@@ -373,27 +379,27 @@
   },
   {
    "baslik": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-   "kaynak_sayisi": 19,
+   "kaynak_sayisi": 17,
    "kaynaklar": [
     "AP News",
     "CBS News",
     "The Hill",
     "basingstokegazette.co.uk",
-    "bicesteradvertiser.net",
     "dumbartonreporter.co.uk",
     "dunmowbroadcast.co.uk",
     "eastlondonadvertiser.co.uk",
     "harwichandmanningtreestandard.co.uk",
     "inquirer.com",
     "kdhnews.com",
-    "keighleynews.co.uk"
+    "keighleynews.co.uk",
+    "kktv.com"
    ],
    "ilk": "2026-12-27T15:45+00:00",
    "son": "2026-12-28T00:00+00:00",
    "hikaye": [
     "rusya-ukrayna"
    ],
-   "puan": 39.5,
+   "puan": 35.5,
    "linkler": [
     {
      "kaynak": "dumbartonreporter.co.uk",
@@ -446,7 +452,7 @@
    ]
   },
   {
-   "baslik": "Live: US military launches a precision strike against Cuba, Trump announces",
+   "baslik": "Live: US launches precision strike on Cuba, Trump announces",
    "kaynak_sayisi": 17,
    "kaynaklar": [
     "Al Jazeera",
@@ -463,16 +469,10 @@
     "geo.tv"
    ],
    "ilk": "2026-12-28T07:28+00:00",
-   "son": "2026-12-28T08:46+00:00",
+   "son": "2026-12-28T09:01+00:00",
    "hikaye": [],
    "puan": 35,
    "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump Says US Launched ‘Precision Strike’ on Sites in Cuba",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcGpBdEZKOHNrT3U1NzBBWnRubUZvZkVSakFFQmxLdW1OaENlTGhILXI2TzFlVy03b1loUHl1MExxOExxU2ZTUFMzTUJIWkd0Ri0wQkVyMnBjSzRaMDdqS00zQVJqYndjVkllVXNDT2MwRHpYQkJNRFRTMm04aVd4WHVfZlBHUEtVTm1XbHMwMm1sQnoxeGNTZndEX1FKYWxfdU9iVjkxQk12OXJuUGZ1V3lB?oc=5",
-     "zaman": "2026-12-28T07:46+00:00"
-    },
     {
      "kaynak": "brisbanetimes.com.au",
      "baslik": "US action in Cuba LIVE updates : Trump says military launches precision strike in Havana",
@@ -514,81 +514,12 @@
      "baslik": "Live: US military launches a precision strike against Cuba, Trump announces",
      "link": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
      "zaman": "2026-12-28T08:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trump says he wont sign chip export control bill , but will allow it to become law",
-   "kaynak_sayisi": 15,
-   "kaynaklar": [
-    "Euronews",
-    "euronews.com",
-    "ewn.co.za",
-    "fox2detroit.com",
-    "fox32chicago.com",
-    "israelnationalnews.com",
-    "kcci.com",
-    "kmbc.com",
-    "ksbw.com",
-    "straitstimes.com",
-    "telecom.economictimes.indiatimes.com",
-    "thepaper24-7.com"
-   ],
-   "ilk": "2026-12-27T22:45+00:00",
-   "son": "2026-12-28T08:15+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 32.5,
-   "linkler": [
-    {
-     "kaynak": "telecom.economictimes.indiatimes.com",
-     "baslik": "Trump Chip Export Control Bill : Trump Wont Sign Chip Export Control Bill but Will Let It Become Law , ETTelecom",
-     "link": "https://telecom.economictimes.indiatimes.com/news/policy/trump-says-he-wont-sign-chip-export-control-bill-but-will-allow-it-to-become-law/137095071",
-     "zaman": "2026-12-28T05:45+00:00"
     },
     {
-     "kaynak": "thepaper24-7.com",
-     "baslik": "Trump Wont Sign AI Chip Export Bill but Lets It Become Law",
-     "link": "https://thepaper24-7.com/2026/12/trump-wont-sign-chip-export-bill/",
-     "zaman": "2026-12-28T05:45+00:00"
-    },
-    {
-     "kaynak": "fox32chicago.com",
-     "baslik": "Trump says he wont sign new chip export bill , but he wont veto it either",
-     "link": "https://www.fox32chicago.com/news/trump-says-he-wont-sign-new-chip-export-bill-he-wont-veto-either",
-     "zaman": "2026-12-28T05:45+00:00"
-    },
-    {
-     "kaynak": "israelnationalnews.com",
-     "baslik": "Trump refuses to sign chip export bill but lets it become law",
-     "link": "https://www.israelnationalnews.com/news/439729",
-     "zaman": "2026-12-28T05:45+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Trump refuses to sign chip export controls but lets them become law",
-     "link": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
-     "zaman": "2026-12-28T05:46+00:00"
-    },
-    {
-     "kaynak": "fox2detroit.com",
-     "baslik": "Trump says he wont sign new chip export bill , but he wont veto it either",
-     "link": "https://www.fox2detroit.com/news/trump-says-he-wont-sign-new-chip-export-bill-he-wont-veto-either",
-     "zaman": "2026-12-28T07:00+00:00"
-    },
-    {
-     "kaynak": "euronews.com",
-     "baslik": "Trump refuses to sign chip export controls but lets them become law",
-     "link": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
-     "zaman": "2026-12-28T07:45+00:00"
-    },
-    {
-     "kaynak": "ewn.co.za",
-     "baslik": "Trump says he wont sign chip export control bill , but will allow it to become law",
-     "link": "https://www.ewn.co.za/2026/12/28/trump-says-he-wont-sign-chip-export-control-bill-but-will-allow-it-to-become-law",
-     "zaman": "2026-12-28T08:15+00:00"
+     "kaynak": "© Adalberto Roque, AFP",
+     "baslik": "Live: US launches precision strike on Cuba, Trump announces",
+     "link": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+     "zaman": "2026-12-28T09:01+00:00"
     }
    ]
   },
@@ -665,6 +596,81 @@
    ]
   },
   {
+   "baslik": "Trump refuses to sign chip export controls but lets them become law",
+   "kaynak_sayisi": 14,
+   "kaynaklar": [
+    "Euronews",
+    "euronews.com",
+    "fox2detroit.com",
+    "fox32chicago.com",
+    "israelnationalnews.com",
+    "kcci.com",
+    "kmbc.com",
+    "ksbw.com",
+    "straitstimes.com",
+    "telecom.economictimes.indiatimes.com",
+    "thepaper24-7.com",
+    "wdsu.com"
+   ],
+   "ilk": "2026-12-27T22:45+00:00",
+   "son": "2026-12-28T07:45+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 30.5,
+   "linkler": [
+    {
+     "kaynak": "ksbw.com",
+     "baslik": "Trump wont sign chips export control bill",
+     "link": "https://www.ksbw.com/article/trump-chips-export-control-bill-china/74799377",
+     "zaman": "2026-12-28T00:30+00:00"
+    },
+    {
+     "kaynak": "telecom.economictimes.indiatimes.com",
+     "baslik": "Trump Chip Export Control Bill : Trump Wont Sign Chip Export Control Bill but Will Let It Become Law , ETTelecom",
+     "link": "https://telecom.economictimes.indiatimes.com/news/policy/trump-says-he-wont-sign-chip-export-control-bill-but-will-allow-it-to-become-law/137095071",
+     "zaman": "2026-12-28T05:45+00:00"
+    },
+    {
+     "kaynak": "thepaper24-7.com",
+     "baslik": "Trump Wont Sign AI Chip Export Bill but Lets It Become Law",
+     "link": "https://thepaper24-7.com/2026/12/trump-wont-sign-chip-export-bill/",
+     "zaman": "2026-12-28T05:45+00:00"
+    },
+    {
+     "kaynak": "fox32chicago.com",
+     "baslik": "Trump says he wont sign new chip export bill , but he wont veto it either",
+     "link": "https://www.fox32chicago.com/news/trump-says-he-wont-sign-new-chip-export-bill-he-wont-veto-either",
+     "zaman": "2026-12-28T05:45+00:00"
+    },
+    {
+     "kaynak": "israelnationalnews.com",
+     "baslik": "Trump refuses to sign chip export bill but lets it become law",
+     "link": "https://www.israelnationalnews.com/news/439729",
+     "zaman": "2026-12-28T05:45+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Trump refuses to sign chip export controls but lets them become law",
+     "link": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
+     "zaman": "2026-12-28T05:46+00:00"
+    },
+    {
+     "kaynak": "fox2detroit.com",
+     "baslik": "Trump says he wont sign new chip export bill , but he wont veto it either",
+     "link": "https://www.fox2detroit.com/news/trump-says-he-wont-sign-new-chip-export-bill-he-wont-veto-either",
+     "zaman": "2026-12-28T07:00+00:00"
+    },
+    {
+     "kaynak": "euronews.com",
+     "baslik": "Trump refuses to sign chip export controls but lets them become law",
+     "link": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
+     "zaman": "2026-12-28T07:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Trump says he wont sign chips export control bill but it will become law without him – Sentinel and Enterprise",
    "kaynak_sayisi": 14,
    "kaynaklar": [
@@ -735,6 +741,78 @@
      "baslik": "Trump says he wont sign chips export control bill but it will become law without him – Sentinel and Enterprise",
      "link": "https://www.sentinelandenterprise.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him/",
      "zaman": "2026-12-28T05:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Israel kills Hezbollah military chief in major attack in Lebanon",
+   "kaynak_sayisi": 13,
+   "kaynaklar": [
+    "NPR",
+    "NPR World",
+    "delawarepublic.org",
+    "ghanamma.com",
+    "houstonpublicmedia.org",
+    "kwbu.org",
+    "news.wfsu.org",
+    "wbaa.org",
+    "wcbe.org",
+    "wmuk.org",
+    "wsiu.org",
+    "wuft.org"
+   ],
+   "ilk": "2026-12-27T16:00+00:00",
+   "son": "2026-12-28T09:01+00:00",
+   "hikaye": [],
+   "puan": 27,
+   "linkler": [
+    {
+     "kaynak": "ghanamma.com",
+     "baslik": "Israel kills Hezbollah military chief in major attack in Lebanon – Ghanamma . com",
+     "link": "https://www.ghanamma.com/2026/12/27/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon-2/",
+     "zaman": "2026-12-27T16:00+00:00"
+    },
+    {
+     "kaynak": "houstonpublicmedia.org",
+     "baslik": "Israel kills Hezbollah military chief in major attack in Lebanon",
+     "link": "https://www.houstonpublicmedia.org/npr/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon/",
+     "zaman": "2026-12-27T17:15+00:00"
+    },
+    {
+     "kaynak": "wmuk.org",
+     "baslik": "Israel kills Hezbollah military chief in major attack in Lebanon",
+     "link": "https://www.wmuk.org/npr-news/2026-12-27/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+     "zaman": "2026-12-27T17:15+00:00"
+    },
+    {
+     "kaynak": "wuft.org",
+     "baslik": "Israel kills Hezbollah military chief in major attack in Lebanon",
+     "link": "https://www.wuft.org/2026-12-27/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+     "zaman": "2026-12-27T17:15+00:00"
+    },
+    {
+     "kaynak": "NPR",
+     "baslik": "Israel kills Hezbollah military chief in major attack in Lebanon",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGRnQnRjLWhvWU5fWDBRaGZnUlI3T21QaFVaMW9adEZITzBmY2thY1BuM1U4XzZjNWc3TTk3RmZiMHJzeWtBSzdZVGYwLXprUmRlbkE1T2p1OWhBaW5OYlJIbUliLWdWWTR0Y0FCVnd0OU93QV8wQ0tJSlBWQXFTaTZTa2NtSTZTOG5WVDQwSGk4RDBhMkFjb3RVSnF6WUViel9XamEzUktCTW8?oc=5",
+     "zaman": "2026-12-27T18:15+00:00"
+    },
+    {
+     "kaynak": "news.wfsu.org",
+     "baslik": "Israel kills Hezbollah military chief in major attack in Lebanon",
+     "link": "https://news.wfsu.org/npr-news/2026-12-27/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+     "zaman": "2026-12-27T20:00+00:00"
+    },
+    {
+     "kaynak": "wvasfm.org",
+     "baslik": "Israel kills Hezbollah military chief in major attack in Lebanon",
+     "link": "https://www.wvasfm.org/2026-12-27/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+     "zaman": "2026-12-27T20:00+00:00"
+    },
+    {
+     "kaynak": "NPR World",
+     "baslik": "Israel kills Hezbollah military chief in major attack in Lebanon",
+     "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+     "zaman": "2026-12-28T09:01+00:00"
     }
    ]
   },
@@ -957,78 +1035,6 @@
    ]
   },
   {
-   "baslik": "Israel kills Hezbollah military chief in major attack in Lebanon",
-   "kaynak_sayisi": 12,
-   "kaynaklar": [
-    "NPR",
-    "delawarepublic.org",
-    "ghanamma.com",
-    "houstonpublicmedia.org",
-    "kwbu.org",
-    "news.wfsu.org",
-    "wbaa.org",
-    "wcbe.org",
-    "wmuk.org",
-    "wsiu.org",
-    "wuft.org",
-    "wvasfm.org"
-   ],
-   "ilk": "2026-12-27T16:00+00:00",
-   "son": "2026-12-27T20:00+00:00",
-   "hikaye": [],
-   "puan": 24,
-   "linkler": [
-    {
-     "kaynak": "wcbe.org",
-     "baslik": "Israel kills Hezbollah military chief in major attack in Lebanon",
-     "link": "https://www.wcbe.org/npr-news/2026-12-27/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-     "zaman": "2026-12-27T16:00+00:00"
-    },
-    {
-     "kaynak": "ghanamma.com",
-     "baslik": "Israel kills Hezbollah military chief in major attack in Lebanon – Ghanamma . com",
-     "link": "https://www.ghanamma.com/2026/12/27/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon-2/",
-     "zaman": "2026-12-27T16:00+00:00"
-    },
-    {
-     "kaynak": "houstonpublicmedia.org",
-     "baslik": "Israel kills Hezbollah military chief in major attack in Lebanon",
-     "link": "https://www.houstonpublicmedia.org/npr/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon/",
-     "zaman": "2026-12-27T17:15+00:00"
-    },
-    {
-     "kaynak": "wmuk.org",
-     "baslik": "Israel kills Hezbollah military chief in major attack in Lebanon",
-     "link": "https://www.wmuk.org/npr-news/2026-12-27/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-     "zaman": "2026-12-27T17:15+00:00"
-    },
-    {
-     "kaynak": "wuft.org",
-     "baslik": "Israel kills Hezbollah military chief in major attack in Lebanon",
-     "link": "https://www.wuft.org/2026-12-27/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-     "zaman": "2026-12-27T17:15+00:00"
-    },
-    {
-     "kaynak": "NPR",
-     "baslik": "Israel kills Hezbollah military chief in major attack in Lebanon",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGRnQnRjLWhvWU5fWDBRaGZnUlI3T21QaFVaMW9adEZITzBmY2thY1BuM1U4XzZjNWc3TTk3RmZiMHJzeWtBSzdZVGYwLXprUmRlbkE1T2p1OWhBaW5OYlJIbUliLWdWWTR0Y0FCVnd0OU93QV8wQ0tJSlBWQXFTaTZTa2NtSTZTOG5WVDQwSGk4RDBhMkFjb3RVSnF6WUViel9XamEzUktCTW8?oc=5",
-     "zaman": "2026-12-27T18:15+00:00"
-    },
-    {
-     "kaynak": "news.wfsu.org",
-     "baslik": "Israel kills Hezbollah military chief in major attack in Lebanon",
-     "link": "https://news.wfsu.org/npr-news/2026-12-27/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-     "zaman": "2026-12-27T20:00+00:00"
-    },
-    {
-     "kaynak": "wvasfm.org",
-     "baslik": "Israel kills Hezbollah military chief in major attack in Lebanon",
-     "link": "https://www.wvasfm.org/2026-12-27/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-     "zaman": "2026-12-27T20:00+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Democrats and Republicans warn against attack on Cuba",
    "kaynak_sayisi": 11,
    "kaynaklar": [
@@ -1095,147 +1101,6 @@
      "kaynak": "cphpost.dk",
      "baslik": "Democrats and Republicans warn against attack on Cuba",
      "link": "https://cphpost.dk/2026-12-28/global/democrats-and-republicans-warn-against-attack-on-cuba/",
-     "zaman": "2026-12-28T08:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Israel Eisenkot vows a  firm hand  after violent anti - government protests , and other Mideast news",
-   "kaynak_sayisi": 10,
-   "kaynaklar": [
-    "AP News",
-    "The Washington Post",
-    "dailyadvance.com",
-    "erienewsnow.com",
-    "goskagit.com",
-    "hngnews.com",
-    "idahostatejournal.com",
-    "manilatimes.net",
-    "sitkasentinel.com",
-    "thestokesnews.com"
-   ],
-   "ilk": "2026-12-27T15:45+00:00",
-   "son": "2026-12-28T07:45+00:00",
-   "hikaye": [],
-   "puan": 21,
-   "linkler": [
-    {
-     "kaynak": "manilatimes.net",
-     "baslik": "Eisenkot pledges tough action following violent protests ; other Mideast news",
-     "link": "https://www.manilatimes.net/2026/12/27/world/eisenkot-pledges-tough-action-following-violent-protests-other-mideast-news/2497900",
-     "zaman": "2026-12-27T16:00+00:00"
-    },
-    {
-     "kaynak": "sitkasentinel.com",
-     "baslik": "Eisenkot vows a  firm hand  after violent anti - government protests , and other Mideast news",
-     "link": "http://www.sitkasentinel.com/stories/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news,195750",
-     "zaman": "2026-12-27T16:00+00:00"
-    },
-    {
-     "kaynak": "The Washington Post",
-     "baslik": "Israel’s Eisenkot vows ‘firm hand’ after violent anti-government protests",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRUF4Nm93TkVISk9rMTdvQkw5VklJTjdTeHJfbmd0UXRtN3A2b1g1N1pva3RHYmpESDI4eWhyN1MwMk9GRUYwbGhkUW5PakEwd3hoNHh6Z2lDQllEZllOS2F6dlREUlZ2ejBDZGdDVEdpc2RuaXJDbnB6c0owSy00a2s2Zk1oN1ItdlBwaTJxYUY0bmFicHhZN0RkcUpyRmFmRVhfU2hya0hsQjVYalFZ?oc=5",
-     "zaman": "2026-12-27T20:53+00:00"
-    },
-    {
-     "kaynak": "idahostatejournal.com",
-     "baslik": "Israel Eisenkot vows a  firm hand  after violent anti - government protests , and other Mideast news",
-     "link": "http://www.idahostatejournal.com/news/israels-eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/article_384bebce-3334-5dbe-b948-d3acd626a4b3.html",
-     "zaman": "2026-12-28T00:00+00:00"
-    },
-    {
-     "kaynak": "goskagit.com",
-     "baslik": "Israel Eisenkot vows a  firm hand  after violent anti - government protests , and other Mideast news",
-     "link": "http://www.goskagit.com/news/world/israels-eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/article_d89df977-622c-502f-a433-8d69d52059f9.html",
-     "zaman": "2026-12-28T00:00+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Israel's Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5",
-     "zaman": "2026-12-28T03:31+00:00"
-    },
-    {
-     "kaynak": "dailyadvance.com",
-     "baslik": "Israel Eisenkot vows a  firm hand  after violent anti - government protests , and other Mideast news",
-     "link": "http://www.dailyadvance.com/news/world/israels-eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/article_3bd6529f-5b11-5625-b715-046a43333f3b.html",
-     "zaman": "2026-12-28T04:15+00:00"
-    },
-    {
-     "kaynak": "thestokesnews.com",
-     "baslik": "Israel Eisenkot vows a  firm hand  after violent anti - government protests , and other Mideast news",
-     "link": "https://www.thestokesnews.com/ap/national/israels-eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/article_92de3860-e191-55aa-bfac-20f13a68943d.html",
-     "zaman": "2026-12-28T07:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trump says he wont sign tech export bill but it will become law ⋆ Electronics Weekly",
-   "kaynak_sayisi": 8,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "channel3000.com",
-    "dailyadvertiser.com.au",
-    "electronicsweekly.com",
-    "newcastleherald.com.au",
-    "siliconangle.com",
-    "singletonargus.com.au",
-    "theadvocate.com.au"
-   ],
-   "ilk": "2026-12-27T22:31+00:00",
-   "son": "2026-12-28T08:15+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 18.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDA4TGhRNGtXcEhCYjhaOEFOVUtTRXBjYTBqQk9UQlZzRjBjNWhFbjlrbWlPWDZob3NQU2tfUHlOMmgyNjZWUlczU29XclFkczNzcHAzT1V2T2hQQ1ZjejI5UmJjUkhLSGZYU05vVDhDNFpncHVZS3JKOEFnbFZtT2txS2xobTJQcU96Nm1iWEh3RlNPZVZ1VVB2TFpJZ1BCREV0S0FLUnZraG5URk5vNkZValpyUQ?oc=5",
-     "zaman": "2026-12-27T23:46+00:00"
-    },
-    {
-     "kaynak": "dailyadvertiser.com.au",
-     "baslik": "Trump to allow China AI chip export bill to become law",
-     "link": "https://www.dailyadvertiser.com.au/story/9414400/trump-to-allow-china-ai-chip-export-bill-to-become-law/",
-     "zaman": "2026-12-28T00:00+00:00"
-    },
-    {
-     "kaynak": "theadvocate.com.au",
-     "baslik": "Trump to allow China AI chip export bill to become law",
-     "link": "https://www.theadvocate.com.au/story/9414400/trump-to-allow-china-ai-chip-export-bill-to-become-law/",
-     "zaman": "2026-12-28T00:00+00:00"
-    },
-    {
-     "kaynak": "channel3000.com",
-     "baslik": "Trump says he wont sign chip export bill , but will allow it to take effect | News",
-     "link": "https://www.channel3000.com/news/trump-says-he-won-t-sign-chip-export-bill-but-will-allow-it-to-take/article_4f5d5c52-9e7e-5d0f-a392-50be7ab03605.html",
-     "zaman": "2026-12-28T00:00+00:00"
-    },
-    {
-     "kaynak": "newcastleherald.com.au",
-     "baslik": "Trump to allow China AI chip export bill to become law",
-     "link": "https://www.newcastleherald.com.au/story/9414400/trump-to-allow-china-ai-chip-export-bill-to-become-law/",
-     "zaman": "2026-12-28T00:00+00:00"
-    },
-    {
-     "kaynak": "singletonargus.com.au",
-     "baslik": "Trump to allow China AI chip export bill to become law",
-     "link": "https://www.singletonargus.com.au/story/9414400/trump-to-allow-china-ai-chip-export-bill-to-become-law/",
-     "zaman": "2026-12-28T00:00+00:00"
-    },
-    {
-     "kaynak": "siliconangle.com",
-     "baslik": "Trump flip - flops on chip export bill , says he wont sign it after all , but will allow it to become law",
-     "link": "https://siliconangle.com/2026/12/27/trump-flip-flops-on-chip-export-bill-says-he-wont-sign-it-after-all-but-will-allow-it-to-become-law/",
-     "zaman": "2026-12-28T03:30+00:00"
-    },
-    {
-     "kaynak": "electronicsweekly.com",
-     "baslik": "Trump says he wont sign tech export bill but it will become law ⋆ Electronics Weekly",
-     "link": "https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/",
      "zaman": "2026-12-28T08:15+00:00"
     }
    ]
@@ -1377,6 +1242,74 @@
      "baslik": "Bernie Sanders Calls For AI Regulation And Cooperation With China | NewsTalk WMEQ",
      "link": "https://wmeq.iheart.com/content/2026-12-27-bernie-sanders-calls-for-ai-regulation-and-cooperation-with-china/",
      "zaman": "2026-12-28T00:00+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Israel Eisenkot vows a  firm hand  after violent anti - government protests , and other Mideast news",
+   "kaynak_sayisi": 8,
+   "kaynaklar": [
+    "AP News",
+    "The Washington Post",
+    "dailyadvance.com",
+    "goskagit.com",
+    "idahostatejournal.com",
+    "manilatimes.net",
+    "sitkasentinel.com",
+    "thestokesnews.com"
+   ],
+   "ilk": "2026-12-27T16:00+00:00",
+   "son": "2026-12-28T07:45+00:00",
+   "hikaye": [],
+   "puan": 17,
+   "linkler": [
+    {
+     "kaynak": "manilatimes.net",
+     "baslik": "Eisenkot pledges tough action following violent protests ; other Mideast news",
+     "link": "https://www.manilatimes.net/2026/12/27/world/eisenkot-pledges-tough-action-following-violent-protests-other-mideast-news/2497900",
+     "zaman": "2026-12-27T16:00+00:00"
+    },
+    {
+     "kaynak": "sitkasentinel.com",
+     "baslik": "Eisenkot vows a  firm hand  after violent anti - government protests , and other Mideast news",
+     "link": "http://www.sitkasentinel.com/stories/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news,195750",
+     "zaman": "2026-12-27T16:00+00:00"
+    },
+    {
+     "kaynak": "The Washington Post",
+     "baslik": "Israel’s Eisenkot vows ‘firm hand’ after violent anti-government protests",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRUF4Nm93TkVISk9rMTdvQkw5VklJTjdTeHJfbmd0UXRtN3A2b1g1N1pva3RHYmpESDI4eWhyN1MwMk9GRUYwbGhkUW5PakEwd3hoNHh6Z2lDQllEZllOS2F6dlREUlZ2ejBDZGdDVEdpc2RuaXJDbnB6c0owSy00a2s2Zk1oN1ItdlBwaTJxYUY0bmFicHhZN0RkcUpyRmFmRVhfU2hya0hsQjVYalFZ?oc=5",
+     "zaman": "2026-12-27T20:53+00:00"
+    },
+    {
+     "kaynak": "idahostatejournal.com",
+     "baslik": "Israel Eisenkot vows a  firm hand  after violent anti - government protests , and other Mideast news",
+     "link": "http://www.idahostatejournal.com/news/israels-eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/article_384bebce-3334-5dbe-b948-d3acd626a4b3.html",
+     "zaman": "2026-12-28T00:00+00:00"
+    },
+    {
+     "kaynak": "goskagit.com",
+     "baslik": "Israel Eisenkot vows a  firm hand  after violent anti - government protests , and other Mideast news",
+     "link": "http://www.goskagit.com/news/world/israels-eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/article_d89df977-622c-502f-a433-8d69d52059f9.html",
+     "zaman": "2026-12-28T00:00+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Israel's Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5",
+     "zaman": "2026-12-28T03:31+00:00"
+    },
+    {
+     "kaynak": "dailyadvance.com",
+     "baslik": "Israel Eisenkot vows a  firm hand  after violent anti - government protests , and other Mideast news",
+     "link": "http://www.dailyadvance.com/news/world/israels-eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/article_3bd6529f-5b11-5625-b715-046a43333f3b.html",
+     "zaman": "2026-12-28T04:15+00:00"
+    },
+    {
+     "kaynak": "thestokesnews.com",
+     "baslik": "Israel Eisenkot vows a  firm hand  after violent anti - government protests , and other Mideast news",
+     "link": "https://www.thestokesnews.com/ap/national/israels-eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/article_92de3860-e191-55aa-bfac-20f13a68943d.html",
+     "zaman": "2026-12-28T07:45+00:00"
     }
    ]
   },
@@ -2258,6 +2191,12 @@
    "linkler": [
     {
      "kaynak": "Bloomberg.com",
+     "baslik": "Trump Won't Sign Chip Bill, Signals It'll Become Law, More",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcjVZSFlLOHVkQUNUZjhIbi00bWR3Nm9ZZ2xmUlJ4U1MzVlRydjBJR1hGZWZGbkIyZWt5WjFqbjBQTWs0cVVNLUFRWlNaR1p2QlFMeDR6N0N3N0JkSmV2RzMweEVvd0JSb0xKc2ZMbW80eF9HNkppbUIwSk9CcHROUE8xWHFVSzhNSUpha0JDQk41cTcxRnJMUjhKTFBzMlhRdGxyVFRVU0lfdw?oc=5",
+     "zaman": "2026-12-27T22:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
      "baslik": "Trump to Let Chip Bill Become Law, Schmitt Backs Cuba Sanctions, More",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRUN0WDBUUndsdWE5MFlXTXR0UXNUckpTVUxfVl9DQmc3T3BfY1I2cEtxaDVnU2tqUEVHMXVFMTdpeGYxS1Y0N3B2V3hycHZMbkhYajlqN2h1YWdMb21aWnpGV1NRZ1FjbUp5eXZNSzFyQzVuNmNiZDZXcEhVRE5LYV9fSVBqN2Y0R2tzMjcyRllWQVQ2OHplUVBLSlpJSHRjUWhsc3k5OWJUemJlZ2s0?oc=5",
      "zaman": "2026-12-27T23:15+00:00"
@@ -2267,18 +2206,6 @@
      "baslik": "Trump won't sign China AI chip bill but will let it become law",
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
      "zaman": "2026-12-27T23:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump to Allow Chip Bill to Become Law, Cuba Tensions, More",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd0lYQzQzUkVCdHRTbHhSR243c0xtQ28zYjBEVkVYMlBaejZLVXphTlNmSTg1RWtTOU1aa2hCWlAtVTZ1RHlOdVRGYXJzeXVlaUh1SVdab0g4TkRydEJ1UV9STWV1eFd1NkFzdnFvNVdFRnFtM0duWDRNbkdtV0RUalp4Njk4ZUhidXJjYkdTRVNUZjZHa2FKeXNMeFlFRnJRTzJfcGVFYzI?oc=5",
-     "zaman": "2026-12-28T01:16+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump Signals Chip Bill to Become Law, US Pressure on Cuba, More",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORlRsRTNEZC1JQ3hjRlZxcVVMY3VOeWFTN0pIN0FodU9JYmEzc2Z3Mm8xa2NkWk9qa1hOMW96bHA2VE1KU0w5dWRhMXhySEV3eUktcVZjb3NSMENSLUQxcGxWZnJLeVc3cUowV2NfNkdaamdtVGIxSTltQ29YMnR3M052OUNza1JZLUdlN0pJdnVpaTNvUEdjb0w1c3pTdHh1SE1WbkktVUdqOURGYXlz?oc=5",
-     "zaman": "2026-12-28T02:01+00:00"
     },
     {
      "kaynak": "Reuters",
@@ -2303,67 +2230,6 @@
      "baslik": "Trump will not sign China AI chip bill but will let it become law - Americas",
      "link": "http://www.thejakartapost.com/world/2026/12/28/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
      "zaman": "2026-12-28T08:00+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "4029tv.com",
-    "AP News",
-    "goskagit.com",
-    "toronto.citynews.ca",
-    "wral.com"
-   ],
-   "ilk": "2026-12-27T15:31+00:00",
-   "son": "2026-12-28T07:00+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 12.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "UK’s biggest cellphone company Vodafone says digital business hit by a cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjR4RTlSQ2N5SDlwcjc3dHMtQkd6QTBudG1pQ2FRWWVDcV8zaVJDNUwwdndQRDVyQ2Z3bXVZaXBFTm1NeHk4TXNOaWlMS0VPeG5aQ3lkNW1sU0M1Vl9ZNlBjVENMcUxVajI5QnpDTXVmUXU1Z0h0d0lCSUN1bW5wcjNuU3QzM3FkcTBLYWMtUlpHdw?oc=5",
-     "zaman": "2026-12-27T15:31+00:00"
-    },
-    {
-     "kaynak": "wral.com",
-     "baslik": "UK biggest cellphone company Vodafone says digital business hit by a cyberattack",
-     "link": "https://www.wral.com/news/ap/cc2fa-uks-biggest-cellphone-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-     "zaman": "2026-12-27T15:45+00:00"
-    },
-    {
-     "kaynak": "goskagit.com",
-     "baslik": "UK biggest cellphone company Vodafone says digital business hit by a cyberattack",
-     "link": "http://www.goskagit.com/news/world/uks-biggest-cellphone-company-vodafone-says-digital-business-hit-by-a-cyberattack/article_73b2057e-49eb-55c3-bc75-e03cc64a0db3.html",
-     "zaman": "2026-12-27T16:00+00:00"
-    },
-    {
-     "kaynak": "4029tv.com",
-     "baslik": "UK biggest cellphone company Vodafone says digital business hit by a cyberattack",
-     "link": "https://www.4029tv.com/article/uk-vodafone-digital-business-cyberattack/74798359",
-     "zaman": "2026-12-27T17:00+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjR4RTlSQ2N5SDlwcjc3dHMtQkd6QTBudG1pQ2FRWWVDcV8zaVJDNUwwdndQRDVyQ2Z3bXVZaXBFTm1NeHk4TXNOaWlMS0VPeG5aQ3lkNW1sU0M1Vl9ZNlBjVENMcUxVajI5QnpDTXVmUXU1Z0h0d0lCSUN1bW5wcjNuU3QzM3FkcTBLYWMtUlpHdw?oc=5",
-     "zaman": "2026-12-27T17:01+00:00"
-    },
-    {
-     "kaynak": "goskagit.com",
-     "baslik": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
-     "link": "http://www.goskagit.com/news/world/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/article_73b2057e-49eb-55c3-bc75-e03cc64a0db3.html",
-     "zaman": "2026-12-27T17:15+00:00"
-    },
-    {
-     "kaynak": "toronto.citynews.ca",
-     "baslik": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
-     "link": "https://toronto.citynews.ca/2026/12/27/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-     "zaman": "2026-12-28T07:00+00:00"
     }
    ]
   },
@@ -2464,6 +2330,74 @@
      "baslik": "Trump says he will not sign bill that puts tight limits on AI chip exports",
      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-28T02:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump Signals Chip Bill to Become Law, US Pressure on Cuba, More",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "Bloomberg.com",
+    "dailyadvertiser.com.au",
+    "newcastleherald.com.au",
+    "singletonargus.com.au",
+    "theadvocate.com.au"
+   ],
+   "ilk": "2026-12-27T22:31+00:00",
+   "son": "2026-12-28T02:01+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 11.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Trump Signals He’ll Allow China Chip Restrictions to Take Effect",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDA4TGhRNGtXcEhCYjhaOEFOVUtTRXBjYTBqQk9UQlZzRjBjNWhFbjlrbWlPWDZob3NQU2tfUHlOMmgyNjZWUlczU29XclFkczNzcHAzT1V2T2hQQ1ZjejI5UmJjUkhLSGZYU05vVDhDNFpncHVZS3JKOEFnbFZtT2txS2xobTJQcU96Nm1iWEh3RlNPZVZ1VVB2TFpJZ1BCREV0S0FLUnZraG5URk5vNkZValpyUQ?oc=5",
+     "zaman": "2026-12-27T22:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDA4TGhRNGtXcEhCYjhaOEFOVUtTRXBjYTBqQk9UQlZzRjBjNWhFbjlrbWlPWDZob3NQU2tfUHlOMmgyNjZWUlczU29XclFkczNzcHAzT1V2T2hQQ1ZjejI5UmJjUkhLSGZYU05vVDhDNFpncHVZS3JKOEFnbFZtT2txS2xobTJQcU96Nm1iWEh3RlNPZVZ1VVB2TFpJZ1BCREV0S0FLUnZraG5URk5vNkZValpyUQ?oc=5",
+     "zaman": "2026-12-27T23:46+00:00"
+    },
+    {
+     "kaynak": "dailyadvertiser.com.au",
+     "baslik": "Trump to allow China AI chip export bill to become law",
+     "link": "https://www.dailyadvertiser.com.au/story/9414400/trump-to-allow-china-ai-chip-export-bill-to-become-law/",
+     "zaman": "2026-12-28T00:00+00:00"
+    },
+    {
+     "kaynak": "theadvocate.com.au",
+     "baslik": "Trump to allow China AI chip export bill to become law",
+     "link": "https://www.theadvocate.com.au/story/9414400/trump-to-allow-china-ai-chip-export-bill-to-become-law/",
+     "zaman": "2026-12-28T00:00+00:00"
+    },
+    {
+     "kaynak": "newcastleherald.com.au",
+     "baslik": "Trump to allow China AI chip export bill to become law",
+     "link": "https://www.newcastleherald.com.au/story/9414400/trump-to-allow-china-ai-chip-export-bill-to-become-law/",
+     "zaman": "2026-12-28T00:00+00:00"
+    },
+    {
+     "kaynak": "singletonargus.com.au",
+     "baslik": "Trump to allow China AI chip export bill to become law",
+     "link": "https://www.singletonargus.com.au/story/9414400/trump-to-allow-china-ai-chip-export-bill-to-become-law/",
+     "zaman": "2026-12-28T00:00+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Trump to Allow Chip Bill to Become Law, Cuba Tensions, More",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd0lYQzQzUkVCdHRTbHhSR243c0xtQ28zYjBEVkVYMlBaejZLVXphTlNmSTg1RWtTOU1aa2hCWlAtVTZ1RHlOdVRGYXJzeXVlaUh1SVdab0g4TkRydEJ1UV9STWV1eFd1NkFzdnFvNVdFRnFtM0duWDRNbkdtV0RUalp4Njk4ZUhidXJjYkdTRVNUZjZHa2FKeXNMeFlFRnJRTzJfcGVFYzI?oc=5",
+     "zaman": "2026-12-28T01:16+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Trump Signals Chip Bill to Become Law, US Pressure on Cuba, More",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORlRsRTNEZC1JQ3hjRlZxcVVMY3VOeWFTN0pIN0FodU9JYmEzc2Z3Mm8xa2NkWk9qa1hOMW96bHA2VE1KU0w5dWRhMXhySEV3eUktcVZjb3NSMENSLUQxcGxWZnJLeVc3cUowV2NfNkdaamdtVGIxSTltQ29YMnR3M052OUNza1JZLUdlN0pJdnVpaTNvUEdjb0w1c3pTdHh1SE1WbkktVUdqOURGYXlz?oc=5",
+     "zaman": "2026-12-28T02:01+00:00"
     }
    ]
   },
@@ -2668,53 +2602,6 @@
    ]
   },
   {
-   "baslik": "Boko Haram attack kills 56 Chadian soldiers, army says; some 200 militia members also died",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "CBS News",
-    "Euronews",
-    "Euronews.com",
-    "NPR",
-    "NPR World"
-   ],
-   "ilk": "2026-12-27T15:15+00:00",
-   "son": "2026-12-28T04:01+00:00",
-   "hikaye": [],
-   "puan": 11,
-   "linkler": [
-    {
-     "kaynak": "NPR World",
-     "baslik": "Boko Haram attack kills dozens of Chadian soldiers",
-     "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-     "zaman": "2026-12-27T15:15+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
-     "link": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
-     "zaman": "2026-12-27T16:46+00:00"
-    },
-    {
-     "kaynak": "NPR",
-     "baslik": "Boko Haram attack kills dozens of Chadian soldiers",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmpQZ0laZzVJNGhpRk5Mc3RxMU5SM0czSS1DSFZFd1BSa19USXR6eEtfQlh2ZXRLQm9SQXo2dEJ2UVVId2pRX3E0MzRKaXZFUjRKSDZNdmM5Rnh0Ny1nZ29VMXN3U3NaSkx4ajJFLXp4dFZoc3ViRVdmVEZuLVE2YWxZMDdiTjB6dXdKeVdQTWRxdzJtYkZ1bw?oc=5",
-     "zaman": "2026-12-27T22:01+00:00"
-    },
-    {
-     "kaynak": "Euronews.com",
-     "baslik": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUjdMMnJna1hVQWFfSk5NSEZscS1ab01BU3l6dVdFWmY5NFFWN2RTRWRxVmY4Vm5Hck1YNGx4aUl5bW1uUTVlaXdYSHFOOWoyZVZMaC1RbGNtZXhOZ2ZZNU1SWk9aQldFOU1PNHNhVXhUZFBBelB4Y3VOa2ZqNjVRc3RRZ0t1dXl6emFjNVNzWThHTjRuMDlB?oc=5",
-     "zaman": "2026-12-27T23:31+00:00"
-    },
-    {
-     "kaynak": "CBS News",
-     "baslik": "Boko Haram attack kills 56 Chadian soldiers, army says; some 200 militia members also died",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wb3pRSkNpTHRJdnAwUmNBU0pmSFBoVUZhZmFWWE9MMUZOSllKZlJHVFhHbUxqdFluQ3dSLTROVXpuVFFSZlJsa1l3QjMwVFlvTjluLTUwdk9PQ2dBd0hEdjd3?oc=5",
-     "zaman": "2026-12-28T04:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Indian stock markets open flat amid weak Asian cues , elevated crude prices and year - end volatility",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -2838,6 +2725,54 @@
      "baslik": "Stocks falter on chip worries amid AI stock value doubt",
      "link": "https://www.bordermail.com.au/story/9414726/stocks-falter-on-chip-worries-amid-ai-stock-value-doubt/",
      "zaman": "2026-12-28T08:00+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "4029tv.com",
+    "AP News",
+    "goskagit.com",
+    "toronto.citynews.ca"
+   ],
+   "ilk": "2026-12-27T16:00+00:00",
+   "son": "2026-12-28T07:00+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "goskagit.com",
+     "baslik": "UK biggest cellphone company Vodafone says digital business hit by a cyberattack",
+     "link": "http://www.goskagit.com/news/world/uks-biggest-cellphone-company-vodafone-says-digital-business-hit-by-a-cyberattack/article_73b2057e-49eb-55c3-bc75-e03cc64a0db3.html",
+     "zaman": "2026-12-27T16:00+00:00"
+    },
+    {
+     "kaynak": "4029tv.com",
+     "baslik": "UK biggest cellphone company Vodafone says digital business hit by a cyberattack",
+     "link": "https://www.4029tv.com/article/uk-vodafone-digital-business-cyberattack/74798359",
+     "zaman": "2026-12-27T17:00+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjR4RTlSQ2N5SDlwcjc3dHMtQkd6QTBudG1pQ2FRWWVDcV8zaVJDNUwwdndQRDVyQ2Z3bXVZaXBFTm1NeHk4TXNOaWlMS0VPeG5aQ3lkNW1sU0M1Vl9ZNlBjVENMcUxVajI5QnpDTXVmUXU1Z0h0d0lCSUN1bW5wcjNuU3QzM3FkcTBLYWMtUlpHdw?oc=5",
+     "zaman": "2026-12-27T17:01+00:00"
+    },
+    {
+     "kaynak": "goskagit.com",
+     "baslik": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
+     "link": "http://www.goskagit.com/news/world/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/article_73b2057e-49eb-55c3-bc75-e03cc64a0db3.html",
+     "zaman": "2026-12-27T17:15+00:00"
+    },
+    {
+     "kaynak": "toronto.citynews.ca",
+     "baslik": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
+     "link": "https://toronto.citynews.ca/2026/12/27/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+     "zaman": "2026-12-28T07:00+00:00"
     }
    ]
   },
@@ -3278,46 +3213,6 @@
    ]
   },
   {
-   "baslik": "UK travel company plunges into liquidation after 25 years",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "echo-news.co.uk",
-    "express.co.uk",
-    "harwichandmanningtreestandard.co.uk",
-    "wharfedaleobserver.co.uk"
-   ],
-   "ilk": "2026-12-27T15:45+00:00",
-   "son": "2026-12-28T07:00+00:00",
-   "hikaye": [],
-   "puan": 9,
-   "linkler": [
-    {
-     "kaynak": "echo-news.co.uk",
-     "baslik": "UK travel company collapses into liquidation after 23 years",
-     "link": "https://www.echo-news.co.uk/news/26848762.uk-travel-company-collapses-liquidation-23-years/",
-     "zaman": "2026-12-27T15:45+00:00"
-    },
-    {
-     "kaynak": "harwichandmanningtreestandard.co.uk",
-     "baslik": "UK travel company collapses into liquidation after 23 years | Harwich and Manningtree Standard",
-     "link": "https://www.harwichandmanningtreestandard.co.uk/news/national/uk-today/26848657.uk-travel-company-collapses-liquidation-23-years/",
-     "zaman": "2026-12-27T16:00+00:00"
-    },
-    {
-     "kaynak": "wharfedaleobserver.co.uk",
-     "baslik": "UK travel company collapses into liquidation after 23 years",
-     "link": "https://www.wharfedaleobserver.co.uk/news/national/uk-today/26848657.uk-travel-company-collapses-liquidation-23-years/",
-     "zaman": "2026-12-27T16:00+00:00"
-    },
-    {
-     "kaynak": "express.co.uk",
-     "baslik": "UK travel company plunges into liquidation after 25 years",
-     "link": "https://www.express.co.uk/news/uk/2277393/uk-travel-company-liquidation-25",
-     "zaman": "2026-12-28T07:00+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Why is Sheikh Hasina planned return to Bangladesh contentious ?",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -3394,6 +3289,81 @@
      "baslik": "Hezbollah confirms death of military chief in Israeli strike",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQUUwLThJM2lPSjFDbV9qUGtHdVFTVE5BbU1fZlY1QmRCdERSc3dYb1FLNHhJNVVMMEk1RDZCNnJsMDV1c2RjTnhpbVFfSXk4Q2RkYW9lU2pfdVphSS0zeGtZbWlVdHRndWM3WWpvR0JwWmtULVFNdzV3aUVYamp1MFhEUVJERFh0TUFWSlBCbW80aDlScXcwaTRSMWdKRkRDbGIzdjRwelVHdw?oc=5",
      "zaman": "2026-12-28T04:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Boko Haram attack kills 56 Chadian soldiers, army says; some 200 militia members also died",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "CBS News",
+    "Euronews",
+    "Euronews.com",
+    "NPR"
+   ],
+   "ilk": "2026-12-27T16:46+00:00",
+   "son": "2026-12-28T04:01+00:00",
+   "hikaye": [],
+   "puan": 9,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
+     "link": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
+     "zaman": "2026-12-27T16:46+00:00"
+    },
+    {
+     "kaynak": "NPR",
+     "baslik": "Boko Haram attack kills dozens of Chadian soldiers",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmpQZ0laZzVJNGhpRk5Mc3RxMU5SM0czSS1DSFZFd1BSa19USXR6eEtfQlh2ZXRLQm9SQXo2dEJ2UVVId2pRX3E0MzRKaXZFUjRKSDZNdmM5Rnh0Ny1nZ29VMXN3U3NaSkx4ajJFLXp4dFZoc3ViRVdmVEZuLVE2YWxZMDdiTjB6dXdKeVdQTWRxdzJtYkZ1bw?oc=5",
+     "zaman": "2026-12-27T22:01+00:00"
+    },
+    {
+     "kaynak": "Euronews.com",
+     "baslik": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUjdMMnJna1hVQWFfSk5NSEZscS1ab01BU3l6dVdFWmY5NFFWN2RTRWRxVmY4Vm5Hck1YNGx4aUl5bW1uUTVlaXdYSHFOOWoyZVZMaC1RbGNtZXhOZ2ZZNU1SWk9aQldFOU1PNHNhVXhUZFBBelB4Y3VOa2ZqNjVRc3RRZ0t1dXl6emFjNVNzWThHTjRuMDlB?oc=5",
+     "zaman": "2026-12-27T23:31+00:00"
+    },
+    {
+     "kaynak": "CBS News",
+     "baslik": "Boko Haram attack kills 56 Chadian soldiers, army says; some 200 militia members also died",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wb3pRSkNpTHRJdnAwUmNBU0pmSFBoVUZhZmFWWE9MMUZOSllKZlJHVFhHbUxqdFluQ3dSLTROVXpuVFFSZlJsa1l3QjMwVFlvTjluLTUwdk9PQ2dBd0hEdjd3?oc=5",
+     "zaman": "2026-12-28T04:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "The New York Times",
+    "inquirer.com",
+    "smh.com.au"
+   ],
+   "ilk": "2026-12-28T00:00+00:00",
+   "son": "2026-12-28T09:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "inquirer.com",
+     "baslik": "OpenAI CEO Sam Altman is adding prepare amenities to his house . Should we be worried ?",
+     "link": "https://www.inquirer.com/wires/nyt/sam-altman-openai-ceo-chatgpt-house-napa-prepper-disaster-amenities-20261227.html",
+     "zaman": "2026-12-28T00:00+00:00"
+    },
+    {
+     "kaynak": "smh.com.au",
+     "baslik": "Open AI boss is adding prepper amenities to his house . Should we be worried ?",
+     "link": "https://www.smh.com.au/world/north-america/open-ai-s-boss-is-adding-prepper-amenities-to-his-house-should-we-be-worried-20261228-p61oyc.html",
+     "zaman": "2026-12-28T05:45+00:00"
+    },
+    {
+     "kaynak": "The New York Times",
+     "baslik": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVFF3OUdrZG5CV3VIdmMzWjZKVmtkNDB2NjBwb2ZrQl9Cc3M4Y1hMUC1HeVQwdkNKSXQwY0dqT2lWcXcwQmNZNHpPOVRlMFlublRqMkZxVHFYT3RIZWtJZ3UxeXZOLWVTSWFGUUU5SVdzQW9mMy1uNjVDeXRvLXZkME4yNGljd20yYlMwT1pNMzBEaVNST3c?oc=5",
+     "zaman": "2026-12-28T09:01+00:00"
     }
    ]
   },
@@ -4027,58 +3997,6 @@
    ]
   },
   {
-   "baslik": "Israel central bank chief to step down nearly two years early",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "933thedrive.com",
-    "Reuters",
-    "The Times of Israel",
-    "lufkindailynews.com"
-   ],
-   "ilk": "2026-12-27T15:45+00:00",
-   "son": "2026-12-27T19:45+00:00",
-   "hikaye": [],
-   "puan": 8,
-   "linkler": [
-    {
-     "kaynak": "933thedrive.com",
-     "baslik": "Israel central bank governor says he will step down early in March",
-     "link": "https://www.933thedrive.com/2026/12/27/israels-bank-governor-amir-yaron-resigns-statement/",
-     "zaman": "2026-12-27T15:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Israel's central bank governor says he will step down early in March",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
-     "zaman": "2026-12-27T16:21+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Israel's central bank governor to step down early in March after eight years",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
-     "zaman": "2026-12-27T17:01+00:00"
-    },
-    {
-     "kaynak": "lufkindailynews.com",
-     "baslik": "Israel central bank governor to step down early in March after eight years",
-     "link": "https://lufkindailynews.com/news_reuters/business/israels-central-bank-governor-to-step-down-early-in-march-after-eight-years/article_7f3f847c-0a54-5688-98fe-f0b41024e31d.html",
-     "zaman": "2026-12-27T17:15+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Bank of Israel Governor Amir Yaron announces he will step down",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHhQcDhGZUEyd3RJWnJodm1vVjhJSUp5dC1Nc2JQTERRamo0QzlVV1V5aGw5TkM0QXdqQVgtZ010c1cxejU5RXI4TXk5cENsV3A0ZTNBbXJkZ1pPSEZpN0U3V2F3R0pNbkN2akoxajVSY2RNcVlGZER6VlVVb3dFTlFjM2w3Z3lRQ1p3LWU4NFdxSlJUSzlEMGh5MWVyNlFJOXRiZUJtTVVsYnha?oc=5",
-     "zaman": "2026-12-27T17:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Israel central bank chief to step down nearly two years early",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
-     "zaman": "2026-12-27T19:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Finland confirms downed object was Russian cruise missile",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -4260,37 +4178,47 @@
    ]
   },
   {
-   "baslik": "Kyiv hit by Russian missiles as ceasefire ends",
+   "baslik": "Deadly stampede occurs ahead of French rapper Tiakola’s concert in Cameroon",
    "kaynak_sayisi": 3,
    "kaynaklar": [
-    "floridastatesman.com",
-    "jamaicantimes.com",
-    "russiaherald.com"
+    "AP News",
+    "Anadolu (EN)",
+    "NBC News"
    ],
-   "ilk": "2026-12-27T15:45+00:00",
-   "son": "2026-12-27T17:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 7.5,
+   "ilk": "2026-12-27T17:31+00:00",
+   "son": "2026-12-28T09:01+00:00",
+   "hikaye": [],
+   "puan": 7,
    "linkler": [
     {
-     "kaynak": "jamaicantimes.com",
-     "baslik": "Kyiv hit by Russian missiles as ceasefire ends",
-     "link": "http://www.jamaicantimes.com/news/279526571/kyiv-hit-by-russian-missiles-as-ceasefire-ends",
-     "zaman": "2026-12-27T15:45+00:00"
+     "kaynak": "AP News",
+     "baslik": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon, authorities say",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVW5FaU16ZGNmVmFxbm9DOUFtbk5wYnBmWEQ0TTluWVIzNGgzamdXcFlyTEpBSkdaSElhOHF3NHFGMHlrbzVIekowandJNDNGd3dJZjhmbFl1ckhiSFh1UjUtUG41V1lVbm1YZGVrTm9zS2Y2b09UMkJKUmcyX2dsX2ZuQnhFRGRHQ0lNOGJVbFBZY3VxY2hsQnR6c1NyanU3eDB4NXc2S1lraEtXdXVVSnlqOVQ?oc=5",
+     "zaman": "2026-12-27T17:31+00:00"
     },
     {
-     "kaynak": "russiaherald.com",
-     "baslik": "Kyiv hit by Russian missiles as ceasefire ends",
-     "link": "http://www.russiaherald.com/news/279526571/kyiv-hit-by-russian-missiles-as-ceasefire-ends",
-     "zaman": "2026-12-27T15:45+00:00"
+     "kaynak": "NBC News",
+     "baslik": "At least 21 killed in stampede ahead of French rapper Tiakola’s concert in Cameroon, authorities say",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFdzMDFWdDdnMlFXYTFhMlN2QjZNQk9xZUhDbnFaOGR1NEEzQ2luQllGWFFERlpEWmRkOGU3ODlLWVZoZWxjVldWbVNpQVdMTVpMNlZLZ25mV1dUV3d5Y0pvWFF1OU1IbXp5TmpCT010X0dvcEtHVXhMWlkyMVA0dFFiR3pHVjRmdHZ0cldiSHlxc0hZUFNHeWI0dUczWG52ZXotbw?oc=5",
+     "zaman": "2026-12-27T18:15+00:00"
     },
     {
-     "kaynak": "floridastatesman.com",
-     "baslik": "Kyiv hit by Russian missiles as ceasefire ends",
-     "link": "http://www.floridastatesman.com/news/279526571/kyiv-hit-by-russian-missiles-as-ceasefire-ends",
-     "zaman": "2026-12-27T17:15+00:00"
+     "kaynak": "Anadolu (EN)",
+     "baslik": "At least 21 killed, 31 injured in Cameroon concert stampede",
+     "link": "https://www.aa.com.tr/en/africa/at-least-21-killed-31-injured-in-cameroon-concert-stampede/4172691",
+     "zaman": "2026-12-27T19:15+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "A stampede ahead of French rapper Tiakola’s concert in Cameroon kills at least 21 people",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVW5FaU16ZGNmVmFxbm9DOUFtbk5wYnBmWEQ0TTluWVIzNGgzamdXcFlyTEpBSkdaSElhOHF3NHFGMHlrbzVIekowandJNDNGd3dJZjhmbFl1ckhiSFh1UjUtUG41V1lVbm1YZGVrTm9zS2Y2b09UMkJKUmcyX2dsX2ZuQnhFRGRHQ0lNOGJVbFBZY3VxY2hsQnR6c1NyanU3eDB4NXc2S1lraEtXdXVVSnlqOVQ?oc=5",
+     "zaman": "2026-12-27T21:01+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Deadly stampede occurs ahead of French rapper Tiakola’s concert in Cameroon",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMlA3eHBaUGJQdE50UE5ld1FOZ0xsMDVrUUtCVzcwTHktc2hlaW1sQWdfYm5GTVlFbzVfWFRMeGoyYWt0RjlHU2ZIcFRIY0tHWVByRWY5cXZLQXgzMndJc1JheDE1Tm1KUVpBdmdlbnpKNDJYTDczVFMyT3VJekdQM25DeEdJdGQ0NVd4TEMwV3BFcDBON01pNkg3NGllSEJFbTZiUGp4YmV5cUxraDdhd3BpUU1NNmdXdWIydDZzV3VHLVVJM2dXV3E2dkw?oc=5",
+     "zaman": "2026-12-28T09:01+00:00"
     }
    ]
   },
@@ -4709,6 +4637,39 @@
    ]
   },
   {
+   "baslik": "UK travel company plunges into liquidation after 25 years",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "express.co.uk",
+    "harwichandmanningtreestandard.co.uk",
+    "wharfedaleobserver.co.uk"
+   ],
+   "ilk": "2026-12-27T16:00+00:00",
+   "son": "2026-12-28T07:00+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "harwichandmanningtreestandard.co.uk",
+     "baslik": "UK travel company collapses into liquidation after 23 years | Harwich and Manningtree Standard",
+     "link": "https://www.harwichandmanningtreestandard.co.uk/news/national/uk-today/26848657.uk-travel-company-collapses-liquidation-23-years/",
+     "zaman": "2026-12-27T16:00+00:00"
+    },
+    {
+     "kaynak": "wharfedaleobserver.co.uk",
+     "baslik": "UK travel company collapses into liquidation after 23 years",
+     "link": "https://www.wharfedaleobserver.co.uk/news/national/uk-today/26848657.uk-travel-company-collapses-liquidation-23-years/",
+     "zaman": "2026-12-27T16:00+00:00"
+    },
+    {
+     "kaynak": "express.co.uk",
+     "baslik": "UK travel company plunges into liquidation after 25 years",
+     "link": "https://www.express.co.uk/news/uk/2277393/uk-travel-company-liquidation-25",
+     "zaman": "2026-12-28T07:00+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Bangladesh’s ousted Prime Minister Sheikh Hasina vows return despite death sentence",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -4876,6 +4837,34 @@
      "baslik": "New York family killed in crash while driving son home from jail after his charges were dropped",
      "link": "https://www.starbeacon.com/region/new-york-family-killed-in-crash-while-driving-son-home-from-jail-after-his-charges/article_319f7aeb-0831-59b0-8bf8-ee474dfc3f0b.html",
      "zaman": "2026-12-28T03:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Prof. Medaim Yanık vefat etti",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Haber 7",
+    "Habertürk"
+   ],
+   "ilk": "2026-12-28T08:46+00:00",
+   "son": "2026-12-28T09:01+00:00",
+   "hikaye": [
+    "turkiye-abd-savunma"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Haber 7",
+     "baslik": "Prof. Dr. Medaim Yanık vefat etti! Başkan Erdoğan'dan taziye mesajı",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeWdHaDREM2pmb293YzZNbGU3aHZKR0dkeGUtSko0cUFDUWp6bWFwbDJlRG0yUmUyWnNYZVg4SnJrbUQtT3dvN2Jrb3BuZHZqRG1fOFRfTHE2bE5yZW52QzVCVlYwVG14WS1VclFXMWhpZ001dDJEak4xSDNtQ05XdlpITDJDZDBSZFl2MDAtWU10NVRVSGp4NENKbkQ4V0p1U0FqS3JTVHjSAbMBQVVfeXFMUHZJTU9LZ1QyTWpsWnduX3ZfU1RPVjhVRmVLTHloQmQxeGJCNk5Qai1XVWVMWHJyV29BSTlzSXdMV1hxSXdocGtvbkk1S0ExbU5ZbU13S0RUM3FUZWFrbTdxak1LRERxQjg1THIxZVBLTjFaaUxWLTRiQklmMm5yOVFWRkhjQUVod2c0dGdYQ1BoeTZMbkhhak85bFdmUXU0THgwcE1XWEtUMGxVbVlSOHRBcmc?oc=5",
+     "zaman": "2026-12-28T08:46+00:00"
+    },
+    {
+     "kaynak": "Habertürk",
+     "baslik": "Prof. Medaim Yanık vefat etti",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vaDBDQWdCbHp5Y3lpVjUxcE5SRG95d0dYYTVhN2w1OEh1VXF3MGtWc0l3amFXVkhLVDhPdWdJeGVWSEFlWW5GcmtuUFgzNTE3ZGxHNjAwMmhXLWZTdDhlcVJ4LVhsSzd5Wm9mUC1tS1U0cGhVN2UtMQ?oc=5",
+     "zaman": "2026-12-28T09:01+00:00"
     }
    ]
   },
@@ -5150,13 +5139,41 @@
    ]
   },
   {
+   "baslik": "Trump says he wont sign chip export control bill , but will allow it to become law",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "electronicsweekly.com",
+    "ewn.co.za"
+   ],
+   "ilk": "2026-12-28T08:15+00:00",
+   "son": "2026-12-28T08:15+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "electronicsweekly.com",
+     "baslik": "Trump says he wont sign tech export bill but it will become law ⋆ Electronics Weekly",
+     "link": "https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/",
+     "zaman": "2026-12-28T08:15+00:00"
+    },
+    {
+     "kaynak": "ewn.co.za",
+     "baslik": "Trump says he wont sign chip export control bill , but will allow it to become law",
+     "link": "https://www.ewn.co.za/2026/12/28/trump-says-he-wont-sign-chip-export-control-bill-but-will-allow-it-to-become-law",
+     "zaman": "2026-12-28T08:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Russian strikes kill at least 13 people across Ukraine",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "pajhwok.com",
-    "© Anton Shtuka, AFP"
+    "Al Jazeera",
+    "pajhwok.com"
    ],
-   "ilk": "2026-12-27T21:15+00:00",
+   "ilk": "2026-12-27T17:01+00:00",
    "son": "2026-12-28T08:00+00:00",
    "hikaye": [
     "rusya-ukrayna"
@@ -5164,10 +5181,16 @@
    "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "© Anton Shtuka, AFP",
-     "baslik": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
-     "link": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
-     "zaman": "2026-12-27T21:15+00:00"
+     "kaynak": "Al Jazeera",
+     "baslik": "Russian attacks kill at least 12 across Ukraine",
+     "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+     "zaman": "2026-12-27T17:01+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Russian attacks kill at least 13 across Ukraine",
+     "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+     "zaman": "2026-12-27T19:15+00:00"
     },
     {
      "kaynak": "pajhwok.com",
@@ -5591,34 +5614,6 @@
      "kaynak": "thehindubusinessline.com",
      "baslik": "Russian LNG tankers rushe to make it to EU before looming ban",
      "link": "https://www.thehindubusinessline.com/markets/commodities/russian-lng-tankers-rushe-to-make-it-to-eu-before-looming-ban/article71863848.ece",
-     "zaman": "2026-12-28T05:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Open AI boss is adding prepper amenities to his house . Should we be worried ?",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "inquirer.com",
-    "smh.com.au"
-   ],
-   "ilk": "2026-12-28T00:00+00:00",
-   "son": "2026-12-28T05:45+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "inquirer.com",
-     "baslik": "OpenAI CEO Sam Altman is adding prepare amenities to his house . Should we be worried ?",
-     "link": "https://www.inquirer.com/wires/nyt/sam-altman-openai-ceo-chatgpt-house-napa-prepper-disaster-amenities-20261227.html",
-     "zaman": "2026-12-28T00:00+00:00"
-    },
-    {
-     "kaynak": "smh.com.au",
-     "baslik": "Open AI boss is adding prepper amenities to his house . Should we be worried ?",
-     "link": "https://www.smh.com.au/world/north-america/open-ai-s-boss-is-adding-prepper-amenities-to-his-house-should-we-be-worried-20261228-p61oyc.html",
      "zaman": "2026-12-28T05:45+00:00"
     }
    ]
@@ -6416,41 +6411,47 @@
    ]
   },
   {
-   "baslik": "A stampede ahead of French rapper Tiakola’s concert in Cameroon kills at least 21 people",
+   "baslik": "Israel central bank chief to step down nearly two years early",
    "kaynak_sayisi": 3,
    "kaynaklar": [
-    "AP News",
-    "Anadolu (EN)",
-    "NBC News"
+    "Reuters",
+    "The Times of Israel",
+    "lufkindailynews.com"
    ],
-   "ilk": "2026-12-27T17:31+00:00",
-   "son": "2026-12-27T21:01+00:00",
+   "ilk": "2026-12-27T16:21+00:00",
+   "son": "2026-12-27T19:45+00:00",
    "hikaye": [],
    "puan": 6,
    "linkler": [
     {
-     "kaynak": "AP News",
-     "baslik": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon, authorities say",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVW5FaU16ZGNmVmFxbm9DOUFtbk5wYnBmWEQ0TTluWVIzNGgzamdXcFlyTEpBSkdaSElhOHF3NHFGMHlrbzVIekowandJNDNGd3dJZjhmbFl1ckhiSFh1UjUtUG41V1lVbm1YZGVrTm9zS2Y2b09UMkJKUmcyX2dsX2ZuQnhFRGRHQ0lNOGJVbFBZY3VxY2hsQnR6c1NyanU3eDB4NXc2S1lraEtXdXVVSnlqOVQ?oc=5",
-     "zaman": "2026-12-27T17:31+00:00"
+     "kaynak": "Reuters",
+     "baslik": "Israel's central bank governor says he will step down early in March",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+     "zaman": "2026-12-27T16:21+00:00"
     },
     {
-     "kaynak": "NBC News",
-     "baslik": "At least 21 killed in stampede ahead of French rapper Tiakola’s concert in Cameroon, authorities say",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFdzMDFWdDdnMlFXYTFhMlN2QjZNQk9xZUhDbnFaOGR1NEEzQ2luQllGWFFERlpEWmRkOGU3ODlLWVZoZWxjVldWbVNpQVdMTVpMNlZLZ25mV1dUV3d5Y0pvWFF1OU1IbXp5TmpCT010X0dvcEtHVXhMWlkyMVA0dFFiR3pHVjRmdHZ0cldiSHlxc0hZUFNHeWI0dUczWG52ZXotbw?oc=5",
-     "zaman": "2026-12-27T18:15+00:00"
+     "kaynak": "Reuters",
+     "baslik": "Israel's central bank governor to step down early in March after eight years",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+     "zaman": "2026-12-27T17:01+00:00"
     },
     {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "At least 21 killed, 31 injured in Cameroon concert stampede",
-     "link": "https://www.aa.com.tr/en/africa/at-least-21-killed-31-injured-in-cameroon-concert-stampede/4172691",
-     "zaman": "2026-12-27T19:15+00:00"
+     "kaynak": "lufkindailynews.com",
+     "baslik": "Israel central bank governor to step down early in March after eight years",
+     "link": "https://lufkindailynews.com/news_reuters/business/israels-central-bank-governor-to-step-down-early-in-march-after-eight-years/article_7f3f847c-0a54-5688-98fe-f0b41024e31d.html",
+     "zaman": "2026-12-27T17:15+00:00"
     },
     {
-     "kaynak": "AP News",
-     "baslik": "A stampede ahead of French rapper Tiakola’s concert in Cameroon kills at least 21 people",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVW5FaU16ZGNmVmFxbm9DOUFtbk5wYnBmWEQ0TTluWVIzNGgzamdXcFlyTEpBSkdaSElhOHF3NHFGMHlrbzVIekowandJNDNGd3dJZjhmbFl1ckhiSFh1UjUtUG41V1lVbm1YZGVrTm9zS2Y2b09UMkJKUmcyX2dsX2ZuQnhFRGRHQ0lNOGJVbFBZY3VxY2hsQnR6c1NyanU3eDB4NXc2S1lraEtXdXVVSnlqOVQ?oc=5",
-     "zaman": "2026-12-27T21:01+00:00"
+     "kaynak": "The Times of Israel",
+     "baslik": "Bank of Israel Governor Amir Yaron announces he will step down",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHhQcDhGZUEyd3RJWnJodm1vVjhJSUp5dC1Nc2JQTERRamo0QzlVV1V5aGw5TkM0QXdqQVgtZ010c1cxejU5RXI4TXk5cENsV3A0ZTNBbXJkZ1pPSEZpN0U3V2F3R0pNbkN2akoxajVSY2RNcVlGZER6VlVVb3dFTlFjM2w3Z3lRQ1p3LWU4NFdxSlJUSzlEMGh5MWVyNlFJOXRiZUJtTVVsYnha?oc=5",
+     "zaman": "2026-12-27T17:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Israel central bank chief to step down nearly two years early",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+     "zaman": "2026-12-27T19:45+00:00"
     }
    ]
   },
@@ -6550,72 +6551,6 @@
      "baslik": "Buffett's children remain in control at Berkshire... for now",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQkJZandMWEsxZmJHREhLYk9Tbi1hYnktdk9TcnZCXzdvN1RPV21NTGk3d2hFY1ltTWtLWUZHSzdTUkVGZE5UZ2RwX0l3VVRrajhhblN0LVlyeGdhNlI4QXpRUVBHLXV2UmRlYnVRTll2T2VIQ2ZFQm1FN09RU0lkeUdneXdoOS00aXQtcjMyVHotQkpRc1J2ZdIBngFBVV95cUxNZ29vd19RbGM3UUJ0eVRvSW9pcDl6UXhlN01HeWxOS0RYVXIxMU5pMTVYckZZRWhxTDRjWUM1QVU2S09mRll3UXAtVDZXSkNaZndrRF84cHVWQk5sUC0yblg5Uy1sdU4ySUlneW9HQ1BaOWFpUi1sdnlFYTM1UGQ2Q0ZWVVQ3dENTdV9xMVpDMEZQU1dOQVhmUUhNSnpQZw?oc=5",
      "zaman": "2026-12-27T17:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Photos : Felled trees , oceans at risk mark climate tragedy in 2026",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "mercurynews.com",
-    "reporterherald.com",
-    "standardspeaker.com"
-   ],
-   "ilk": "2026-12-27T15:45+00:00",
-   "son": "2026-12-27T17:00+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "reporterherald.com",
-     "baslik": "Photos : Felled trees , oceans at risk mark climate tragedy in 2026",
-     "link": "https://www.reporterherald.com/2026/12/27/climate-tragedy-photo-gallery/",
-     "zaman": "2026-12-27T15:45+00:00"
-    },
-    {
-     "kaynak": "standardspeaker.com",
-     "baslik": "Photos : Felled trees , oceans at risk mark climate tragedy in 2026",
-     "link": "https://www.standardspeaker.com/2026/12/27/climate-tragedy-photo-gallery/",
-     "zaman": "2026-12-27T16:00+00:00"
-    },
-    {
-     "kaynak": "mercurynews.com",
-     "baslik": "Photos : Felled trees , oceans at risk mark climate tragedy in 2026",
-     "link": "https://www.mercurynews.com/2026/12/27/climate-tragedy-photo-gallery/",
-     "zaman": "2026-12-27T17:00+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Serbia votes in presidential election as students remove parts of Vucic power structure",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "hngnews.com",
-    "mankatofreepress.com",
-    "reflector.com"
-   ],
-   "ilk": "2026-12-27T15:45+00:00",
-   "son": "2026-12-27T15:45+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "hngnews.com",
-     "baslik": "Serbia votes in presidential election as students remove parts of Vucic power structure",
-     "link": "http://www.hngnews.com/nation_world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure/article_d7d6167d-02e7-59b9-bfcd-b24febca9516.html",
-     "zaman": "2026-12-27T15:45+00:00"
-    },
-    {
-     "kaynak": "mankatofreepress.com",
-     "baslik": "Serbia votes in presidential election as students remove parts of Vucic power structure",
-     "link": "https://www.mankatofreepress.com/news/state_national_news/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure/article_cf02e24f-4141-550f-b6b4-cf3f39aaf9e4.html",
-     "zaman": "2026-12-27T15:45+00:00"
-    },
-    {
-     "kaynak": "reflector.com",
-     "baslik": "Serbia votes in presidential election as students remove parts of Vucic power structure",
-     "link": "http://www.reflector.com/news/national/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure/article_427473c7-7a10-5b3b-9ef1-f9473e5324aa.html",
-     "zaman": "2026-12-27T15:45+00:00"
     }
    ]
   },
@@ -6928,40 +6863,6 @@
    ]
   },
   {
-   "baslik": "Russian attacks kill at least 13 across Ukraine",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-27T15:31+00:00",
-   "son": "2026-12-27T19:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Russian attacks across Ukraine kill 4, injure 25 as Moscow targets energy infrastructure in Kyiv",
-     "link": "https://kyivindependent.com/russian-attacks-across-ukraine-kill-4-injure-25-as-moscow-targets-energy-infrastructure-in-kyiv/",
-     "zaman": "2026-12-27T15:31+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Russian attacks kill at least 12 across Ukraine",
-     "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-     "zaman": "2026-12-27T17:01+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Russian attacks kill at least 13 across Ukraine",
-     "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-     "zaman": "2026-12-27T19:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Drone strike hits Iranian Kurdish opposition group camp in Iraq, sources say",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -7018,6 +6919,34 @@
    ]
   },
   {
+   "baslik": "Kyiv hit by Russian missiles as ceasefire ends",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "floridastatesman.com",
+    "jamaicantimes.com"
+   ],
+   "ilk": "2026-12-27T15:45+00:00",
+   "son": "2026-12-27T17:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "jamaicantimes.com",
+     "baslik": "Kyiv hit by Russian missiles as ceasefire ends",
+     "link": "http://www.jamaicantimes.com/news/279526571/kyiv-hit-by-russian-missiles-as-ceasefire-ends",
+     "zaman": "2026-12-27T15:45+00:00"
+    },
+    {
+     "kaynak": "floridastatesman.com",
+     "baslik": "Kyiv hit by Russian missiles as ceasefire ends",
+     "link": "http://www.floridastatesman.com/news/279526571/kyiv-hit-by-russian-missiles-as-ceasefire-ends",
+     "zaman": "2026-12-27T17:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Iraq appoints new military commanders amid tensions with Shia militia",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -7046,28 +6975,28 @@
    ]
   },
   {
-   "baslik": "Sudan's war reaches Ethiopian border as nearly 5,000 flee Gallabat",
+   "baslik": "12 anonymous executives predict the events that will shake up sports and media in 2027",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Middle East Eye",
-    "middleeasteye.net"
+    "CNBC Top",
+    "CNBC World"
    ],
-   "ilk": "2026-12-27T15:45+00:00",
-   "son": "2026-12-28T08:46+00:00",
+   "ilk": "2026-12-27T16:31+00:00",
+   "son": "2026-12-28T09:01+00:00",
    "hikaye": [],
    "puan": 5,
    "linkler": [
     {
-     "kaynak": "middleeasteye.net",
-     "baslik": "Sudan war reaches Ethiopian border as nearly 5 , 000 flee Gallabat",
-     "link": "https://www.middleeasteye.net/news/sudans-war-reaches-ethiopian-border-nearly-5000-flee-gallabat",
-     "zaman": "2026-12-27T15:45+00:00"
+     "kaynak": "CNBC World",
+     "baslik": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+     "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+     "zaman": "2026-12-27T16:31+00:00"
     },
     {
-     "kaynak": "Middle East Eye",
-     "baslik": "Sudan's war reaches Ethiopian border as nearly 5,000 flee Gallabat",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQWI3bjhDVERzdlJqZUR2bzNwRXk5MWJRcXBEYXhneWpyVWVHUWlZOWZhQ0VCcVNMOXhwYXF3WDV4VGpGWGg1dVlCNFdINlhMSEFnM2ZZRDkybHRPb09wV2lhbV9UMU80S1pIRmpxRk1DTEJaV05sSy1OVU8tcmJPcTdrNUlHT2NoOHBETzJ5QlNBQkNlRlBTYTZMWWo?oc=5",
-     "zaman": "2026-12-28T08:46+00:00"
+     "kaynak": "CNBC Top",
+     "baslik": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+     "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+     "zaman": "2026-12-28T09:01+00:00"
     }
    ]
   },
@@ -7178,6 +7107,32 @@
      "baslik": "Copper faces a $332 billion mining investment gap even as prices slide",
      "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
      "zaman": "2026-12-28T08:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "US strikes Cuba drone facility, Trump says",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "DW",
+    "Kyiv Independent"
+   ],
+   "ilk": "2026-12-28T07:46+00:00",
+   "son": "2026-12-28T08:42+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "Trump says US has attacked Cuba, threatens further strikes",
+     "link": "https://kyivindependent.com/trump-says-us-has-attacked-cuba-threatens-further-strikes/",
+     "zaman": "2026-12-28T07:46+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "US strikes Cuba drone facility, Trump says",
+     "link": "https://www.dw.com/en/us-strikes-cuba-drone-facility-trump-says/live-80303551?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-28T08:42+00:00"
     }
    ]
   },
