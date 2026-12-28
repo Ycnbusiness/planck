@@ -153,7 +153,7 @@ Takvim formatları olay şişirmez; sessiz gün sessiz kalır.
   - Ölçüm: 19.12'de Reel ve carousel görüntüleme/erişim ortalaması, önceki iki haftayla (23.11–04.12) kıyas: carousel ort. 126→66, Reel ort. ~190, Dosya ~88→60.
 - 11:00'den itibaren — "Olay ve Cevap" gönderileri, önem sırasıyla, en az 2 saat arayla (11:00, 13:00, 15:00, 17:00, 19:00…). Sıra `data/kuyruk/YYYY-MM-DD.json`. **Kuyruk dosyası zaten varsa (27.12, Yusuf):** içindeki `"kaynak": "yusuf-istek"` öğeleri silinmez ve saatleri korunur; tarama kendi öğelerini onların arkasına (2 saat arayla) ekler.
 - 21:00 — "Günün Dosyası" carousel'i (kapak + olay başına 1 sayfa + kapanış; olay yoksa yayın yok).
-- Kırmızı alarm kuyruğu beklemez, hemen çıkar.
+- Kırmızı alarm kuyruğu beklemez, hemen çıkar. (28.12.2026, Yusuf: Kırmızı Alarm saatte bir çalışır, 2 saatlik pencereyle tarar; öğle taraması kırmızıyı 18:00'e koymaz, flaş oturumunu hemen uyandırır. Bulut görevlerinin talimatlarına yeni künye ve kaynak kuralı yazıldı.)
 
 ### Formatlar
 - **Olay ve Cevap v2 (Yusuf onayı 19.11.2026, HEMEN GEÇERLİ; betik: `node news/olaycevap2.js spec.json çıktı/`, örnek: posts/ornek/olaycevap2/spec.json)** — 5 sayfa:
