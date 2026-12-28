@@ -1,0 +1,217 @@
+{
+ "tarih": "2026-12-28",
+ "referans_seans": "25.12.2026 kapanışı (BloombergHT, 18:30 TSİ); 25.12 ABD piyasaları kapalı; 28.12 ABD açık, TR sabah verisi henüz yok",
+ "fiyatlar": {
+  "usdtry_tcmb": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "TCMB today.xml okunamadı (PROVENANCE_REQUIRED: erişim izni yok)"
+  },
+  "usdtry_piyasa": {
+   "deger": 51.63,
+   "kaynak": "https://www.bloomberght.com/piyasa-ozeti-25-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798963",
+   "saat": "25.12.2026 18:30 TSİ",
+   "not": "metin; tablo alış 51,6123 / satış 51,6427 (18:29:24); serbest piyasa, TCMB değil"
+  },
+  "eurtry_piyasa": {
+   "deger": 55.28,
+   "kaynak": "https://www.bloomberght.com/piyasa-ozeti-25-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798963",
+   "saat": "25.12.2026 18:30 TSİ",
+   "not": "metin; tablo alış 55,2490 / satış 55,3781 saati 17:09:36, saat çelişkisi var"
+  },
+  "bist100_kapanis": {
+   "deger": 11073.51,
+   "kaynak": "https://www.bloomberght.com/piyasa-ozeti-25-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798963",
+   "saat": "25.12.2026 18:30 TSİ",
+   "not": "%-0,19; gün aralığı 11.049,35–11.129,64"
+  },
+  "gram_altin_tl": {
+   "deger": 6035.03,
+   "kaynak": "https://www.bloomberght.com/piyasa-ozeti-25-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798963",
+   "saat": "25.12.2026 (saat belirtilmemiş)",
+   "not": "Kapalı Çarşı %-0,01; Foreks ticker 6.068,22 ve Endeks24 ticker 5.997,21 farklı saatlerden, kullanılmadı"
+  },
+  "ons_altin_usd": {
+   "deger": 3639,
+   "kaynak": "https://www.bloomberght.com/piyasa-ozeti-25-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798963",
+   "saat": "25.12.2026 18:30 TSİ",
+   "not": "metin; tablo alış 3.635,52 / satış 3.643,30; %+0,39"
+  },
+  "brent_usd": {
+   "deger": 90.8,
+   "kaynak": "https://www.bloomberght.com/piyasa-ozeti-25-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798963",
+   "saat": "25.12.2026 18:30 TSİ",
+   "not": "yalnız gövde metni"
+  },
+  "bitcoin_usd": {
+   "deger": 49288,
+   "kaynak": "https://www.bloomberght.com/piyasa-ozeti-25-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798963",
+   "saat": "25.12.2026 (saat belirtilmemiş)",
+   "not": "yalnız gövde metni"
+  },
+  "abd_2y": {
+   "deger": 4.81,
+   "kaynak": "https://www.advisorperspectives.com/dshort/updates/2026/12/18/treasury-yields-snapshot-december-18-2026",
+   "saat": "18.12.2026 kapanışı",
+   "not": "BAYAT (10 gün); motor girdisi değil"
+  },
+  "abd_10y": {
+   "deger": 4.98,
+   "kaynak": "https://www.advisorperspectives.com/dshort/updates/2026/12/18/treasury-yields-snapshot-december-18-2026",
+   "saat": "18.12.2026 kapanışı",
+   "not": "BAYAT (10 gün); motor girdisi değil"
+  },
+  "tr_2y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "kaynaklı güncel değer bulunamadı (tradingeconomics okunamadı: erişim izni yok)"
+  },
+  "tr_10y": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "kaynaklı güncel değer bulunamadı (tradingeconomics okunamadı: erişim izni yok)"
+  }
+ },
+ "piyasa_fiyatlamasi": {
+  "fed_ocak_2027_cme": {
+   "deger": {
+    "artirim_25bp_yaklasik": 85
+   },
+   "kaynak": "https://kalkine.com/news/general-news/why-the-feds-january-decision-is-dominating-traders-minds",
+   "saat": "18.12.2026 sabahı (makale 07:22 PST)",
+   "bayat": true,
+   "neden": "CME sayfası olasılık tablosu yüklemiyor; değer ikincil haberden, 10 gün eski; motor girdisi DEĞİL. Ocak FOMC 26-27 Ocak 2027. Fed aralığı %4,00-4,25 (Aralık'ta 25bp artırım)"
+  },
+  "fed_mart_2027_cme": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "CME tablosu okunamadı; haberde Mart olasılığı yok"
+  },
+  "fed_ocak_2027_kalshi": {
+   "deger": {
+    "artirim_25bp_yaklasik": 70
+   },
+   "kaynak": "https://kalkine.com/news/general-news/why-the-feds-january-decision-is-dominating-traders-minds",
+   "saat": "18.12.2026",
+   "bayat": true,
+   "neden": "Kalshi sayfası okunamadı (izin); ikincil haber, 10 gün eski; motor girdisi DEĞİL"
+  },
+  "fed_mart_2027_kalshi": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "Kalshi sayfası okunamadı (erişim izni yok)"
+  },
+  "tcmb_sonraki_ppk": {
+   "tarih": "2027-01-21 14:00",
+   "kaynak": "https://www.endeks24.com/veri-gunu/2027-01-21-ppk",
+   "politika_faizi": 36.0,
+   "beklenti": null,
+   "neden": "sayfada anket beklentisi yok; yeni anket/swap haberi bulunamadı. Son kaynaklı: BloombergHT anketi 10.12 (ilk indirim 15 kurum Mart, 1 kurum Şubat 2027). Sonraki PPK 18 Mart 2027"
+  },
+  "polymarket_kalshi_fed_resesyon_brent": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "sayfalar okunamadı; kaydedilmedi"
+  }
+ },
+ "oynaklik": {
+  "gerceklesen_30g_usdtry": {
+   "deger": 2.0,
+   "etiket": "gerçekleşen",
+   "kaynak": "data/quant/gunluk/*.json kapanış serisi (BloombergHT kaynaklı) + https://www.bloomberght.com/piyasa-ozeti-25-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798963",
+   "saat": "25.12.2026 18:30 TSİ",
+   "not": "2026-12-01→25.12, 17 getiri, takvim günü ölçekli, yıllıklandırılmış %; gün aralıkları eşit değil, yaklaşık"
+  },
+  "gerceklesen_30g_altin": {
+   "deger": 26.7,
+   "etiket": "gerçekleşen",
+   "kaynak": "data/quant/gunluk/*.json kapanış serisi (BloombergHT kaynaklı) + https://www.bloomberght.com/piyasa-ozeti-25-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798963",
+   "saat": "25.12.2026 18:30 TSİ",
+   "not": "2026-12-01→25.12, 16 getiri, takvim günü ölçekli, yıllıklandırılmış %; gün aralıkları eşit değil, yaklaşık"
+  },
+  "gerceklesen_30g_brent": {
+   "deger": 41.8,
+   "etiket": "gerçekleşen",
+   "kaynak": "data/quant/gunluk/*.json kapanış serisi (BloombergHT kaynaklı) + https://www.bloomberght.com/piyasa-ozeti-25-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798963",
+   "saat": "25.12.2026 18:30 TSİ",
+   "not": "2026-12-01→25.12, 17 getiri, takvim günü ölçekli, yıllıklandırılmış %; gün aralıkları eşit değil, yaklaşık"
+  },
+  "gerceklesen_30g_bist100": {
+   "deger": 19.1,
+   "etiket": "gerçekleşen",
+   "kaynak": "data/quant/gunluk/*.json kapanış serisi (BloombergHT kaynaklı) + https://www.bloomberght.com/piyasa-ozeti-25-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798963",
+   "saat": "25.12.2026 18:30 TSİ",
+   "not": "2026-12-01→25.12, 17 getiri, takvim günü ölçekli, yıllıklandırılmış %; gün aralıkları eşit değil, yaklaşık"
+  },
+  "ima_edilen_altin": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "GVZ güncel değeri bulunamadı"
+  },
+  "ima_edilen_brent": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "OVX güncel değeri bulunamadı"
+  },
+  "ima_edilen_bist": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "kaynak bulunamadı"
+  },
+  "ima_edilen_usdtry": {
+   "deger": null,
+   "kaynak": null,
+   "saat": null,
+   "neden": "kaynak bulunamadı"
+  }
+ },
+ "takvim_7g": [
+  {
+   "tarih": "2026-12-28",
+   "olay": "TR Ekonomik Güven Endeksi (önceki 98,4) 10:00; ABD Dallas Fed İmalat (önceki 6,8); ABD 2y/5y tahvil ihalesi",
+   "kaynak": "https://www.foreks.com/haber/detay/6b28ffa97db2bb6f7a2a7f32/FRKS/tr/ekonomik-veri-takvimi-28-aralik-2026-pazartesi-21-12-26/"
+  },
+  {
+   "tarih": "2026-12-30",
+   "olay": "FOMC toplantı tutanakları 14:00 EST (19:00 GMT); İspanya öncü enflasyon",
+   "kaynak": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+  },
+  {
+   "tarih": "2026-12-31",
+   "olay": "Çin NBS PMI; ABD işsizlik başvuruları; birçok piyasa kapalı",
+   "kaynak": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+  },
+  {
+   "tarih": "2027-01-01",
+   "olay": "Yeni Yıl, küresel piyasalar kapalı",
+   "kaynak": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+  },
+  {
+   "tarih": "2027-01-05",
+   "olay": "TR Aralık TÜFE (q-tr-tufe-30 vadesi); tarih sicilden, resmi takvim teyit edilmedi",
+   "kaynak": "data/sorular.json"
+  },
+  {
+   "tarih": "2027-01-21",
+   "olay": "TCMB PPK 14:00 (faiz %36,00)",
+   "kaynak": "https://www.endeks24.com/veri-gunu/2027-01-21-ppk"
+  },
+  {
+   "tarih": "2027-01-27",
+   "olay": "FOMC kararı (26-27 Ocak)",
+   "kaynak": "https://kalkine.com/news/general-news/why-the-feds-january-decision-is-dominating-traders-minds"
+  },
+  {
+   "_not": "ABD istihdam (NFP) ve ABD TÜFE bu 7 günde takvimde görünmedi (NFP muhtemelen 8 Ocak civarı, teyitsiz, kaydedilmedi); OPEC+ tarihi bulunamadı"
+  }
+ ]
+}
