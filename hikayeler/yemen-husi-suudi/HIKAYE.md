@@ -32,6 +32,7 @@ _Doldurulacak._
 | 2026-12-20 | Suudi Arabistan / Husiler | Sana'ya Suudi hava saldırıları (Husilere göre 7–10 ölü); Husiler Cizan sanayi limanında iskeleye saldırdı | karşılıklı tırmanma | bedelli | orta | Euronews, MEE, Reuters, AA |
 | 26.12.2026 | Suudi makamları | Riyad bölgesinde önlenen, Husilere atfedilen füzenin parçaları iki kadını öldürdü; havalimanında durdurma yok | gerilim ↑ | bedelli (can kaybı) | orta | Reuters, AP, AA |
 | 2026-12-26 | Suudi makamları | Riyad bölgesinde önlenen, Husilere atfedilen füzenin parçaları iki kadını öldürdü; havalimanlarında resmî durdurma yok | − | yüksek | orta | AA, US News/AP, Reuters |
+| 2026-12-27 | Husiler / Suudi koalisyonu | Husiler bir Suudi santraline saldırı iddia etti; koalisyon üç İHA düşürdü; Husi TV Suudi saldırısında 18 ölü bildirdi | tırmanma | bedelli | orta | Reuters, AA, MEE |
 
 ## Denge
 (09.12, ayrı Güç Okuma) Durdurmama ağır basıyor: karar veren açık kalmaktan kazanıyor. Bunu bozabilecek olan, Husilerin kulelerden havalimanına dönmesi.

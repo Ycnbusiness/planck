@@ -66,6 +66,7 @@ Kasım'da iki hat birlikte ilerledi: masada ABD arabuluculuğunda Abu Dabi gör�
 | 2026-12-25 | Finlandiya Cumhurbaşkanı Stubb | 23.12'de düşürülen cismin büyük olasılıkla patlayıcılı Rus Kh-101 seyir füzesi olduğunu açıkladı; kasıtlı olduğuna dair neden görmediğini söyledi | − | orta | orta | Euronews, AP, AA |
 | 2026-12-25 | Finlandiya | Düşürülen cismin büyük olasılıkla Rus seyir füzesi olduğunu açıkladıktan sonra Rus askerî hava aracının yeni bir hava sahası ihlalinden şüphelendiğini bildirdi | 4. madde ↑ | orta | orta | AP, CTV, UPI, RFE/RL |
 | 2026-12-25 | Rusya | Noel ateşkesi biter bitmez Kiev'e füze saldırısı; iki ölü, karşılıklı ihlal suçlamaları | ateşkes ↓ | yüksek (saldırı) | orta | AP, Euronews, RFE/RL |
+| 2026-12-27 | Ukrayna / Rusya | Noel ateşkesi bitti; Rus saldırılarında en az 12 ölü; Ukrayna ilk kez yalnız yerli balistik ve seyir füzeleriyle Rusya'yı vurduğunu açıkladı | tırmanma | bedelli | orta | AP, Al Jazeera, Kyiv Independent, Reuters, DW, BBC, CNN |
 
 ## Denge
 Olumsuz ağır basıyor. Bedelli sinyallerin tamamı (büyük saldırılar, altyapı hedefleri, savaşın Baltık ve Akdeniz'e taşması) tırmanma yönünde; olumlu sinyaller (Abu Dabi, Şenzhen) düşük bedelli ve sonuçsuz. Esir takası tek somut adım.

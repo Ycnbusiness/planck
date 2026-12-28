@@ -1,0 +1,196 @@
+{
+ "date": "2026-12-28",
+ "scan_window": "27.12 07:00 → 28.12 07:00 TSİ",
+ "yontem": "Yöntem v2.2",
+ "hakem": {
+  "vadesi_gelen": [],
+  "kapanan": []
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 1,
+  "yesil": 4,
+  "not": "2031 endekslerinde değişim yok. Ana akış bugün Küba (yusuf-istek, 11:00 Reel / 12:00 carousel; günde en fazla 1 kuralı nedeniyle tarama yeni ana akış eklemedi). Yeni soru: pk-2026-12-28-sirbistan-ab-kume %16 (Story). Güncellemeler: Finlandiya 4. madde 25→18, Suudi havalimanı 22→16, THY Suudi 14→10. Görev metni v1 (pekibiz.js, |Δ|×bağ×etki, eski künye) diyor; TARAMA.md güncel kuralları uygulandı. WebFetch izin hatası (PROVENANCE_REQUIRED); olgular akış kümelerindeki bağımsız yayıncı başlıkları ve WebSearch ile doğrulandı. Editör (ayrı alt çalıştırma): Dosya DÜZELT → uygulandı, Story DÜZELT → uygulandı."
+ },
+ "events": [
+  {
+   "id": "sirbistan-cumhurbaskanligi-secimi",
+   "class": "SARI",
+   "risk": "avrupa",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-28-sirbistan-ab-kume": [
+     null,
+     16
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.69,
+   "K": 2,
+   "onem": 1.38,
+   "turkiye_bagi": 0,
+   "etki": 2,
+   "event": "27.12 erken cumhurbaşkanlığı seçiminde anketör tahminleri öğrenci hareketinin adayı Radomir Saičić'i önde gösterdi; Saičić zafer ilan etti, resmî sonuç bekleniyor.",
+   "rationale": "Yeni süreç sorusu S=0,69 (asgari) × K2 (AB genişlemesi, kurumlar) = 1,38 → Story (0,4–1,4) + Dosya. Ana akış bugün Küba (yusuf-istek, günde en fazla 1). 2031 Avrupa endeksi Δ0.",
+   "sources": [
+    "Reuters (Google News): Serbia's Saicic set to win presidential vote - pollster (27.12)",
+    "https://www.dw.com/en/serbia-student-list-s-radomir-saicic-set-to-win-presidential-election/a-80299723",
+    "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election",
+    "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+    "https://www.bbc.com/turkce/articles/c65yyvdr8rp8o",
+    "AP / PBS: Serbia's student movement says its candidate Radomir Saicic won the presidential election (27.12)",
+    "Anadolu (EN): Low voter turnout marks Serbia's snap presidential election (27.12)",
+    "https://www.euronews.com/my-europe/2026/07/06/european-commission-renews-pressure-to-open-new-accession-cluster-with-serbia",
+    "https://www.intellinews.com/eu-bid-to-advance-serbia-s-membership-talks-stalls-453270/"
+   ],
+   "klasor": "posts/2026-12-28-sirbistan-secim-story",
+   "hikaye": "sirbistan-siyaset"
+  },
+  {
+   "id": "ukrayna-yerli-fuze-rus-saldirilari",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "Noel ateşkesi bitti; Rus saldırılarında en az 12 ölü. Zelenski, Rusya'nın ilk kez yalnız yerli balistik ve seyir füzeleriyle vurulduğunu açıkladı (iddia).",
+   "rationale": "Haber kapısı 4, sicilde oynayan soru yok → Dosya.",
+   "sources": [
+    "AP / CBS: Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions (27.12)",
+    "https://kyivindependent.com (Russian attacks kill at least 13 across Ukraine, 27.12)",
+    "Al Jazeera: Russian attacks kill at least 13 across Ukraine (27.12)",
+    "Reuters / DW: Ukraine strikes Russia with domestic ballistic missiles for first time (27.12)",
+    "CNN: Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says (27.12)",
+    "BBC: Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles (28.12)"
+   ],
+   "klasor": "posts/2026-12-28-gunun-dosyasi",
+   "hikaye": "rusya-ukrayna"
+  },
+  {
+   "id": "finlandiya-kh101-dogrulama",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-25-finlandiya-madde4": [
+     25,
+     18
+    ]
+   },
+   "S": 0.42,
+   "K": 1,
+   "onem": 0.42,
+   "turkiye_bagi": 1,
+   "event": "Finlandiya düşürülen cismin Rus Kh-101 seyir füzesi olduğunu doğruladı; 4. madde talebi yok.",
+   "rationale": "Süre etkisi (talep genelde ilk 48 saatte) + LR 0,66 (Motor yeniden hesabı): 25→18. S 0,42 × K1 → Dosya.",
+   "sources": [
+    "https://www.aa.com.tr/en/europe/finland-confirms-missile-that-violated-its-airspace-was-russian-kh-101-cruise-missile/41",
+    "https://kyivindependent.com/finland-confirms-russian-kh-101-cruise-missile-violated-national-airspace/",
+    "https://www.nzherald.co.nz/world/finland-confirms-downed-object-was-russian-cruise-missile/224TZ2CJLZAUHC3XD4VWECNZGM/"
+   ],
+   "klasor": "posts/2026-12-28-gunun-dosyasi",
+   "hikaye": "rusya-nato-deniz"
+  },
+  {
+   "id": "abd-cip-yasasi-imzasiz",
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-26-cin-cip-karsilik": [
+     40,
+     40
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "ABD Başkanı Çin'e yapay zekâ çipi ihracatını sınırlayan yasayı imzalamayacağını ama yasalaşmasını engellemeyeceğini söyledi; ticaret ateşkesi 23.12'de altı ay uzatılmıştı.",
+   "rationale": "Yasalaşma karşılık olasılığını artırır, uzatılan ateşkes azaltır; net Δ0 → Dosya.",
+   "sources": [
+    "AP (Daily News / Daily Gazette): Trump says he won't sign chips export control bill but it can become law without him (27.12) https://www.dailynews.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him",
+    "Bloomberg: Trump: Won't Block Chip Bill (28.12)",
+    "Arab News / Yahoo: Trump will not sign China AI chip bill but will let it become law (27.12)",
+    "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-and-china-extend-trade-truce-by-6-months-t",
+    "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+   ],
+   "klasor": "posts/2026-12-28-gunun-dosyasi",
+   "hikaye": "abd-cin-teknoloji"
+  },
+  {
+   "id": "husi-suudi-enerji-tesisi",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-06-suudi-havalimani": [
+     22,
+     16
+    ],
+    "pb-2026-12-06-thy-suudi": [
+     14,
+     10
+    ]
+   },
+   "S": 0.1,
+   "K": 3,
+   "onem": 0.29,
+   "turkiye_bagi": 1,
+   "event": "Husiler bir Suudi enerji tesisine saldırı iddia etti; koalisyon üç İHA düşürdü.",
+   "rationale": "Olay LR 1,1 (S 0,10 × K3 = 0,29); düşüş esas olarak süre etkisi (3 gün kaldı) → Dosya.",
+   "sources": [
+    "Reuters: Houthis claim responsibility for attack on Saudi power station (27.12)",
+    "Anadolu (EN): Houthis claim attack on Saudi power station (27.12)",
+    "Middle East Eye: Houthis claim responsibility for attack on Saudi power station (27.12)",
+    "Anadolu (EN) / MEE: Saudi-led coalition says it intercepted three Houthi drones (27.12)",
+    "BBC / Reuters: Two women killed in Riyadh by shrapnel from intercepted Houthi missile (27.12)",
+    "AP: Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed (27.12)"
+   ],
+   "klasor": "posts/2026-12-28-gunun-dosyasi",
+   "hikaye": "yemen-husi-suudi"
+  }
+ ],
+ "zayif": [
+  {
+   "id": "hurmuz-tanker-hasab",
+   "event": "27.12 Hasab açığında bir tanker bilinmeyen cisimle vuruldu (UKMTO; Reuters, AA, MEE). Aralık'taki bir dizi benzer olaydan biri; yenilik 0.",
+   "sorular": {
+    "on-enerji-hurmuz-gecis": [
+     11,
+     11
+    ]
+   }
+  },
+  {
+   "id": "abd-iran-dogrudan-gorusme",
+   "event": "İranlı üst düzey yetkili ABD'nin doğrudan görüşme istediğini söyledi (Reuters, MEE); Vance–Bessent mektubu iddiası (ToI, APA), yanıt yok. pk-2026-11-18-abd-iran-ateskes %6 değişmedi.",
+   "sorular": {}
+  },
+  {
+   "id": "kuba-guncelleme",
+   "event": "ABD'de iki partiden milletvekilleri Küba'ya saldırıya karşı uyardı (AP, Reuters, The Hill); CARICOM arabuluculuk önerdi. Küba gönderisi (11:00/12:00) yayın öncesi güncellenebilir; pk-2026-12-28-abd-kuba-saldiri %30 değişmedi.",
+   "sorular": {}
+  }
+ ]
+}

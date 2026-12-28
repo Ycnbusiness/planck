@@ -26,6 +26,7 @@ Ukrayna–Rusya savaşı Kasım'da NATO sınırına ve ortak denizlere taştı. 
 | 2026-12-23 | Finlandiya Hava Kuvvetleri | Doğu sınırından giren muhtemel İHA'yı Pihtipudas yakınında Hornet'lerle düşürdü; ordu cismin Rusya'dan geldiğini söyledi | NATO hava sahası gerilimi ↑ | bedelli (atış) | orta | AP, Bloomberg, Euronews, Yle |
 | 2026-12-25 | Finlandiya | 23.12'deki füzenin ardından 25.12'de yeni bir Rus hava sahası ihlalinden şüphelendiğini bildirdi | − | orta | orta | CTV, UPI, RFE/RL |
 | 27.12.2026 | Polonya | Başbakan, büyük olasılıkla Rus dronunun Hrubieszow yakınında hava sahasını ihlal ettiğini açıkladı; Baltık'ta Rus keşif uçağı önlendi | gerilim | bedelsiz (açıklama) | zayıf | AA, Kyiv Independent, Reuters/France24 |
+| 2026-12-27 | Finlandiya | hava sahasını ihlal eden cismin Rus Kh-101 seyir füzesi olduğunu doğruladı; 4. madde talebi yok | tırmanmayı sınırlama | bedelsiz | zayıf | AA, Kyiv Independent, NZ Herald |
 
 ## Denge
 05.12 (Ukrayna üzerinde önleme sorusu, %15): Polonya önerdi ama yalnız seçenek analizi istedi (düşük bedel); Almanya ve NATO Genel Sekreteri uzlaşı yok diyor; ABD Başkanı kararı Polonya'ya bıraktı; Kremlin karşılık uyarısı. Denge: eylemsizlik ağır basıyor.

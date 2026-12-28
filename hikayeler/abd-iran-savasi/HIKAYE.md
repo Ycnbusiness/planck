@@ -82,6 +82,7 @@ ABD ile İran arasındaki savaş Nisan 2026 ateşkesine rağmen düşük yoğunl
 | 25.12.2026 | bilinmiyor | Suudi Körfez kıyısında Cübeyl açığında tanker bilinmeyen mermiyle vuruldu, mürettebat tahliye | saldırı alanı Suudi kıyısına genişledi | — | zayıf | UKMTO via AA, Kuwait Times |
 | 2026-12-24 | UKMTO | Suudi Arabistan Cübeyl açığında bir tanker bilinmeyen bir mermiyle vuruldu, mürettebat tahliye edildi | − | yüksek (resmî bildirim) | orta | AA, Kuwait Times, Oman Observer |
 | 27.12.2026 | Irak / Ketaib Hizbullah | Büyükelçilik çevresi için tahliye uyarısı; Irak güvenlik güçleri en yüksek alarmda | tırmanma | bedelsiz (tehdit) | zayıf | Reuters, AA, Al Jazeera, NYT |
+| 2026-12-27 | UKMTO / ABD / İran | Hasab açığında bir tanker bilinmeyen cisimle vuruldu (Aralık'taki bir dizi olaydan biri); İranlı yetkili ABD'nin doğrudan görüşme istediğini söyledi | karışık | bedelsiz | zayıf | Reuters, AA, MEE, ToI |
 
 ## Denge
 Olumsuz sinyaller ağır basıyor: iki taraf da sahada bedelli adımlar atıyor (saldırılar), olumlu sinyaller yalnız sözlü (10 Kasım 'savaş bitti' beyanı). Ateşkes sorusu 18→10'a indi (03.12); iki taraf da sahada bedelli adımlar atıyor, arabuluculukta yeni tarih yok. Bu yön, arabulucudan tarih gelene kadar değişmez görünüyor.
