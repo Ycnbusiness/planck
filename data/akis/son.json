@@ -1,11 +1,14 @@
 {
- "guncelleme": "2026-12-28T10:46+00:00",
+ "guncelleme": "2026-12-28T11:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2018,
+ "kume_sayisi": 2017,
  "hatali_akislar": {
+  "Middle East Eye": "HTTP Error 429: Too Many Requests",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 248,
+ "iki_kaynakli": 251,
  "kumeler": [
   {
    "baslik": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
@@ -304,6 +307,7 @@
    "baslik": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
    "kaynak_sayisi": 22,
    "kaynaklar": [
+    "Anadolu (EN)",
     "NPR World",
     "ghanamma.com",
     "iowapublicradio.org",
@@ -314,8 +318,7 @@
     "kpbs.org",
     "kpcw.org",
     "krcu.org",
-    "krvs.org",
-    "kuaf.com"
+    "krvs.org"
    ],
    "ilk": "2026-12-27T21:15+00:00",
    "son": "2026-12-28T00:30+00:00",
@@ -1036,31 +1039,24 @@
   },
   {
    "baslik": "Democrats and Republicans warn against attack on Cuba",
-   "kaynak_sayisi": 11,
+   "kaynak_sayisi": 10,
    "kaynaklar": [
-    "Anadolu (EN)",
-    "Reuters",
     "bordermail.com.au",
     "centralwesterndaily.com.au",
     "cphpost.dk",
     "dailyadvertiser.com.au",
     "dailyliberal.com.au",
     "kelo.com",
+    "odt.co.nz",
     "singletonargus.com.au",
     "taylorvilledailynews.com",
     "theadvocate.com.au"
    ],
-   "ilk": "2026-12-27T19:15+00:00",
+   "ilk": "2026-12-27T22:45+00:00",
    "son": "2026-12-28T08:15+00:00",
    "hikaye": [],
-   "puan": 23,
+   "puan": 21,
    "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Black US lawmakers warn Trump against attack on Cuba, call it ‘illegal’",
-     "link": "https://www.aa.com.tr/en/americas/black-us-lawmakers-warn-trump-against-attack-on-cuba-call-it-illegal-/4172818",
-     "zaman": "2026-12-27T23:46+00:00"
-    },
     {
      "kaynak": "dailyadvertiser.com.au",
      "baslik": "Democrats , Republicans warn against US attack on Cuba",
@@ -1071,6 +1067,12 @@
      "kaynak": "singletonargus.com.au",
      "baslik": "Democrats , Republicans warn against US attack on Cuba",
      "link": "https://www.singletonargus.com.au/story/9414355/democrats-republicans-warn-against-us-attack-on-cuba/",
+     "zaman": "2026-12-28T00:00+00:00"
+    },
+    {
+     "kaynak": "odt.co.nz",
+     "baslik": "Lawmakers warn Trump against attack on Cuba as US warship sits off coast",
+     "link": "https://www.odt.co.nz/news/world/lawmakers-warn-trump-against-attack-on-cuba-as-us-warship-sits-off-coast-xkkufz46",
      "zaman": "2026-12-28T00:00+00:00"
     },
     {
@@ -2803,6 +2805,48 @@
    ]
   },
   {
+   "baslik": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "CBS News",
+    "The Hill",
+    "inquirer.com",
+    "© Anton Shtuka, AFP"
+   ],
+   "ilk": "2026-12-27T21:15+00:00",
+   "son": "2026-12-28T09:46+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "© Anton Shtuka, AFP",
+     "baslik": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+     "link": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+     "zaman": "2026-12-27T21:15+00:00"
+    },
+    {
+     "kaynak": "CBS News",
+     "baslik": "Russian attacks kill 10 in Ukraine amid drone incursions and crashes in neighboring countries",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdUM4cnFFRVhTQ24yUnlHY2gzZnpBQlBkSHVyck9aTl9xZDdibU0tN0xGUXBBU0MzSFBuTy1YN2hURkh6ZG1YWmR5S0pVZktHWGNwUFlWQ0xkU0lfRWZKZ3RzRnlXRUpWN2ZiVDRGVDVYeW1JNElZc3R4MnE1Zllva0RZTElRVTBwSUJCbEd2Wk14SlVManROUQ?oc=5",
+     "zaman": "2026-12-27T22:16+00:00"
+    },
+    {
+     "kaynak": "inquirer.com",
+     "baslik": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+     "link": "https://www.inquirer.com/news/nation-world/russia-ukraine-war-drones-moldova-finland-ukrainian-made-ballistic-missile-20261227.html",
+     "zaman": "2026-12-28T00:00+00:00"
+    },
+    {
+     "kaynak": "The Hill",
+     "baslik": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5enh3eklSazBBc1FtRUxTZ2k4VUpvREU1cXJTdEpUR2RNZ0QyUExUZFRJQ05lOWZCaDhsdzBQWFJRV3l2aXJ1QlZ1WlVIbW52d0lUSGg0WkJOX0RMTG82aWFGOU05RGVCN0h0TXByTmQyZVZxZnp3UjA1ekJPTkXSAYQBQVVfeXFMT3IzZWxUcHRHSnBKVEl0TXpxMDQ5OW90RFJ6c0RTSDVPMl9MSFFTSUM1RFNfcE5ReFYtSG9hQVVwc1BEbXZBSUxBbzB2MmFsejV3aWtVdHFKalJMNDRBeTBWbGFoR1NtT1g3aTZveFhrMmNIdmdRa0E0MkdNNzNYU0E1OVZL?oc=5",
+     "zaman": "2026-12-28T09:46+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "World reacts to US military strikes on Cuba announced by Trump",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -3590,41 +3634,6 @@
    ]
   },
   {
-   "baslik": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "The Hill",
-    "pajhwok.com",
-    "© Anton Shtuka, AFP"
-   ],
-   "ilk": "2026-12-27T21:15+00:00",
-   "son": "2026-12-28T09:46+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "© Anton Shtuka, AFP",
-     "baslik": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
-     "link": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
-     "zaman": "2026-12-27T21:15+00:00"
-    },
-    {
-     "kaynak": "pajhwok.com",
-     "baslik": "Russian strikes kill at least 13 people across Ukraine",
-     "link": "https://pajhwok.com/2026/12/28/russian-strikes-kill-at-least-13-people-across-ukraine/",
-     "zaman": "2026-12-28T08:00+00:00"
-    },
-    {
-     "kaynak": "The Hill",
-     "baslik": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5enh3eklSazBBc1FtRUxTZ2k4VUpvREU1cXJTdEpUR2RNZ0QyUExUZFRJQ05lOWZCaDhsdzBQWFJRV3l2aXJ1QlZ1WlVIbW52d0lUSGg0WkJOX0RMTG82aWFGOU05RGVCN0h0TXByTmQyZVZxZnp3UjA1ekJPTkXSAYQBQVVfeXFMT3IzZWxUcHRHSnBKVEl0TXpxMDQ5OW90RFJ6c0RTSDVPMl9MSFFTSUM1RFNfcE5ReFYtSG9hQVVwc1BEbXZBSUxBbzB2MmFsejV3aWtVdHFKalJMNDRBeTBWbGFoR1NtT1g3aTZveFhrMmNIdmdRa0E0MkdNNzNYU0E1OVZL?oc=5",
-     "zaman": "2026-12-28T09:46+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -4101,41 +4110,6 @@
      "baslik": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5",
      "zaman": "2026-12-28T03:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Al Jazeera",
-    "CBS News",
-    "inquirer.com"
-   ],
-   "ilk": "2026-12-27T19:15+00:00",
-   "son": "2026-12-28T00:00+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Russian attacks kill at least 13 across Ukraine",
-     "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-     "zaman": "2026-12-27T19:15+00:00"
-    },
-    {
-     "kaynak": "CBS News",
-     "baslik": "Russian attacks kill 10 in Ukraine amid drone incursions and crashes in neighboring countries",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdUM4cnFFRVhTQ24yUnlHY2gzZnpBQlBkSHVyck9aTl9xZDdibU0tN0xGUXBBU0MzSFBuTy1YN2hURkh6ZG1YWmR5S0pVZktHWGNwUFlWQ0xkU0lfRWZKZ3RzRnlXRUpWN2ZiVDRGVDVYeW1JNElZc3R4MnE1Zllva0RZTElRVTBwSUJCbEd2Wk14SlVManROUQ?oc=5",
-     "zaman": "2026-12-27T22:16+00:00"
-    },
-    {
-     "kaynak": "inquirer.com",
-     "baslik": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-     "link": "https://www.inquirer.com/news/nation-world/russia-ukraine-war-drones-moldova-finland-ukrainian-made-ballistic-missile-20261227.html",
-     "zaman": "2026-12-28T00:00+00:00"
     }
    ]
   },
@@ -4945,6 +4919,34 @@
    ]
   },
   {
+   "baslik": "Iran condemns Israel’s killing of Hezbollah commander as ‘terrorist act’",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Middle East Eye",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-27T20:45+00:00",
+   "son": "2026-12-28T11:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Iran condemns Israel's 'terrorist' killing of Hezbollah commander",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQVY2VDhxYUQ2WFhpVzJWNlNCQUZacHJNVkZ6eVAtYWlrVWtmZEJ5TWlYLXlLdHM5VHZ6am1tekZKZl9nbWJZZks0ZXY0VUgxcVEzLWRfd0VBUVRSUjcwNVdQTnRNS19NRDBxWjdFX05hT3R0cTRkNEUtOTMxdWpxVElHRnYwREZ0WGFtbFJhYW5iaXVSQkpvYnVsNTBycW5qTXB1elZXMTZ5X2hOTzhpcjZ2UjZYdlU?oc=5",
+     "zaman": "2026-12-27T20:45+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Iran condemns Israel’s killing of Hezbollah commander as ‘terrorist act’",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZlRqS0xnUWRxeklvNlNhNmxHNjREQlpOODRMNi1Fb2JZTU5PdDhYWEQ3UU1yTGktSGpXT2JjSmxOVVhsVVV6T29nTy1kLTRYZWN4S25qNjJYOWViTlVZU3ZHcVZqNmdWMXZMU1AwazhPYV94ZnJFWFNTbmpod3pORVVJczFaWEhEa2ZfZFF3Nmk1NHpTME5UdmkzVkRHS3VteGRmOEszWGxIQ21wcVMwSzNqRFIyZw?oc=5",
+     "zaman": "2026-12-28T11:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "US Strikes Cuba, Trump Chip Export Bill, More",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5139,6 +5141,34 @@
      "baslik": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb1h4RDlyVW9KZjdyblBCbTgxbENhblBORHI1cjNCeXV2WnFjRzNaOUpIaENqVXA4b1J6S0NSR3htZGdOTkNWZ185YUwyUEtQclFvU1J3N0xIQ0FteWN3bHplWldrdjBFSURrSkFRNTBMUmVJRmFoTGxCNkMwSGNRY1JoMjc3dEVIdDZkWlBqSlZ6SjVHZWVnWkpXRHRnM1lpRVhIM3F0QWh3VmpNN2xxRQ?oc=5",
      "zaman": "2026-12-28T10:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "pajhwok.com"
+   ],
+   "ilk": "2026-12-28T08:00+00:00",
+   "son": "2026-12-28T10:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "pajhwok.com",
+     "baslik": "Russian strikes kill at least 13 people across Ukraine",
+     "link": "https://pajhwok.com/2026/12/28/russian-strikes-kill-at-least-13-people-across-ukraine/",
+     "zaman": "2026-12-28T08:00+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5",
+     "zaman": "2026-12-28T10:01+00:00"
     }
    ]
   },
@@ -5971,34 +6001,6 @@
    ]
   },
   {
-   "baslik": "Indian shares open lower dragged by lenders",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Reuters",
-    "focustaiwan.tw"
-   ],
-   "ilk": "2026-12-28T04:15+00:00",
-   "son": "2026-12-28T04:46+00:00",
-   "hikaye": [
-    "tayvan-siyaset"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "focustaiwan.tw",
-     "baslik": "Taiwan shares open lower - Focus Taiwan",
-     "link": "https://focustaiwan.tw/business/202612280001",
-     "zaman": "2026-12-28T04:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Indian shares open lower dragged by lenders",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdW90N1pPeWVHdHZWaTE2dWVmdE51UjdKamI0T1pHcUEzaUdQdnF3bm92Mm1KeTZiUmZSRWs5MFJjWEY3NjRrQlBtU3JVOWUxZ2hPSEJhQUVUb1VlQ2dYTlpBU3U1QUp3VnNwbHhFZ0JTVU9NR05FRHZNM3l5N2hoTVRlbk02eUVhd2tueURJLWx1UzBON0E?oc=5",
-     "zaman": "2026-12-28T04:46+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "US Lawmakers Warn Against Potential Military Action on Cuba Amid Rising Tensions",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -6197,39 +6199,6 @@
    ]
   },
   {
-   "baslik": "At least 6 killed as boat capsizes off Ecuador coast as heavy rains linked to El Niño lash region",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "wellandtribune.ca",
-    "winknews.com"
-   ],
-   "ilk": "2026-12-27T19:15+00:00",
-   "son": "2026-12-28T00:00+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "At least 6 killed as boat capsizes off Ecuador's coast as heavy rains linked to El Niño lash region",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdWc2M1JoMHVxc28yNnUzcVJTMHVqaGZicUNiWEFXZndKWllzNEc3R3RjRWtBMGs1ZXFkSjNHRTl5Q2NGQUNIMDdWcVd5WXhnRVZQTi1BallnRW1NZjFwLVFKQkpkNVpoQVEtN2MxbngzWExvdjN0aWN3T3dxTS1kbW1UVlFtQVpjSmE3elFPSy12MUpDWGRna3Bn?oc=5",
-     "zaman": "2026-12-27T19:15+00:00"
-    },
-    {
-     "kaynak": "winknews.com",
-     "baslik": "At least 6 killed as boat capsizes off Ecuador coast as heavy rains linked to El Niño lash region",
-     "link": "https://www.winknews.com/news/international/at-least-6-killed-as-boat-capsizes-off-ecuadors-coast-as-heavy-rains-linked-to/article_8135a7c2-cd8d-5190-ad35-52142899d9f7.html",
-     "zaman": "2026-12-27T20:00+00:00"
-    },
-    {
-     "kaynak": "wellandtribune.ca",
-     "baslik": "At least 6 killed as boat capsizes off Ecuador coast as heavy rains linked to El Niño lash region",
-     "link": "https://www.wellandtribune.ca/news/world/americas/at-least-6-killed-as-boat-capsizes-off-ecuador-s-coast-as-heavy-rains-linked-to-el-ni-o-lash-region/article_c07f2dc9-abe1-5db5-b761-c0cfe3808e7d.html",
-     "zaman": "2026-12-28T00:00+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Serbia elects president in shadow of deadly blast",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -6370,6 +6339,34 @@
      "baslik": "Serbia's Saicic set to win presidential vote",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5",
      "zaman": "2026-12-27T22:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Indian shares open lower dragged by lenders",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Reuters",
+    "focustaiwan.tw"
+   ],
+   "ilk": "2026-12-28T04:15+00:00",
+   "son": "2026-12-28T04:46+00:00",
+   "hikaye": [
+    "tayvan-siyaset"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "focustaiwan.tw",
+     "baslik": "Taiwan shares open lower - Focus Taiwan",
+     "link": "https://focustaiwan.tw/business/202612280001",
+     "zaman": "2026-12-28T04:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Indian shares open lower dragged by lenders",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdW90N1pPeWVHdHZWaTE2dWVmdE51UjdKamI0T1pHcUEzaUdQdnF3bm92Mm1KeTZiUmZSRWs5MFJjWEY3NjRrQlBtU3JVOWUxZ2hPSEJhQUVUb1VlQ2dYTlpBU3U1QUp3VnNwbHhFZ0JTVU9NR05FRHZNM3l5N2hoTVRlbk02eUVhd2tueURJLWx1UzBON0E?oc=5",
+     "zaman": "2026-12-28T04:46+00:00"
     }
    ]
   },
@@ -6694,34 +6691,6 @@
    ]
   },
   {
-   "baslik": "Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC World",
-    "Kyiv Independent"
-   ],
-   "ilk": "2026-12-27T19:01+00:00",
-   "son": "2026-12-27T23:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-27T19:01+00:00"
-    },
-    {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says",
-     "link": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/",
-     "zaman": "2026-12-27T23:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -6914,6 +6883,84 @@
      "baslik": "Secret Air Force study finds US vulnerable to a China war and unprepared for Trump’s Iran foray: report",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTVpERVJuNG9aNDdOLUhqLUxGY29Kc2tHellweEhJS0U1OUlZMUVqa0VncS1MalhSQjN2azN2M2hvbXhnUk8xSUF0bGVnbllPcHdObmRmejdIaDFlaGVfOWt5dHVtQmRUTm1JdXFoX0pXUWpBSjVGNExHUEsxVm5sQ2JqdGtJd1dETTFFMHlHcHhfS3RFTG9zdjkwcWhTRGxLN2F4RF9pOFgzdms1SkpLR1F3?oc=5",
      "zaman": "2026-12-27T19:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ticaret Bakanlığı'ndan AVM'lere \"cuma namazı\" genelgesi",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BirGün Gazetesi",
+    "NTV Haber"
+   ],
+   "ilk": "2026-12-28T06:31+00:00",
+   "son": "2026-12-28T11:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "NTV Haber",
+     "baslik": "AVM'lere Cuma namazı uyarısı",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUkpLWWVxUGJfbTVIVWFWTEtQdHpOaTE0Z094cnRRcEx2cko5UEx6LThXLTU5SkhQSzNRY2RwVDFQc3lKR1plVzNYR3dEU2lGYmVBNzJrNlZDMlM1aDdLMEJLcjVWclA2WFFtSEQwMWNRSzJkOFlpMHd2dWF1TTl1engxZGN1UTkySmJQcmpFQzlMN1pFaWtjMHVsN3A3YzZlYllV?oc=5",
+     "zaman": "2026-12-28T06:31+00:00"
+    },
+    {
+     "kaynak": "BirGün Gazetesi",
+     "baslik": "Ticaret Bakanlığı'ndan AVM'lere \"cuma namazı\" genelgesi",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU1pPTEZzbXdCMTNrVkNnTWpqbzM0Nl9pQXd6Y3NhaFk1Y08wYXNGMkZuUkVraXV6RGhOTWIyd1E0UWtLN3dNdHNkNF8zY1JrTDhWWm1qbzFzdXlsNjdUM3Ayd3lvN2xzdlpHZUFKU3k1T25TRlc5a1NaQmJKTDh6T1VVMDFFVTZjZ0tBdDgzTFM5MXc?oc=5",
+     "zaman": "2026-12-28T11:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Haberi alan nüfus müdürlüğüne akın etti, randevular tamamen doldu",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Son Dakika",
+    "Sözcü Gazetesi"
+   ],
+   "ilk": "2026-12-28T07:16+00:00",
+   "son": "2026-12-28T11:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Sözcü Gazetesi",
+     "baslik": "Duyan nüfus müdürlüğüne koştu, randevular tamamen doldu",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOckRUYkNwb0w0NTBUYlRJWUdyUFZISFduczVzRExsaXBjLVlNZ1VjaEJPMEpxekROT1FCUU44YVZPVXRLVjNINmZSUGp0YVpReFRhM3ZEVGZDeGNXTDBMaWZHSmRyUjd2SGliaU1hZEVaN3RfcGJ1MTViS1JwTEE1YWx5Zy1xakVPRzNhQVpudC0?oc=5",
+     "zaman": "2026-12-28T07:16+00:00"
+    },
+    {
+     "kaynak": "Son Dakika",
+     "baslik": "Haberi alan nüfus müdürlüğüne akın etti, randevular tamamen doldu",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSktPUVJWaERTT2JicEI2MFl2MW5CRURsdDFOMndsaHluRktoaDNmOGFqczhHWTZhR04xb3EzdmNpNWwwbGJUc3J3SFhKUnA1RVJuS3ZtaU5ROFZVUFhzdUFtNXo2WnozZU1rMnJiYXpKTVFlTnhTU3EzVXVRazRxZElFR25RNUZmUXpUaS1taU3SAY4BQVVfeXFMT2ZVbzZqZDFPM3htdzRmVWlSRUdoczdrUVBWVEZBd3F1N0xiN0RYQ1ZFU3RWS1RnNmR1OFYtcUlxUURHUnRTdkNoSnh5Zi1sNnpBZjNhUDBjdk1CNml1NTZQSXBrV3ptTVM0djVVa3RYdkppVGZZbXBVQTRoVk9YTEpFUFNzZ1BXalNDMTZVQQ?oc=5",
+     "zaman": "2026-12-28T11:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Son dakika: Muradiye, afet bölgesi ilan edildi - Güncel Haberler",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BirGün Gazetesi",
+    "Habertürk"
+   ],
+   "ilk": "2026-12-28T09:01+00:00",
+   "son": "2026-12-28T11:01+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "BirGün Gazetesi",
+     "baslik": "Depremin yaşandığı Muradiye afet bölgesi ilan edildi",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcHM1TXFvd0VHNHN1LWN5X2dkYmdLQ3FmajBPSmppekJXUTZyZFBxM0stSFEwVWxEcVFyYVV6YUpqeDNZMmdldUxaNktJRVNCbE13TFAwM0xhV3g0SFRCSVRlWnRWM3VNeUJMaHVvWi1TUHBCTXBjU3hUNVZwZUpWMHpxbmxSTWVWR2FOemlJWXN3UQ?oc=5",
+     "zaman": "2026-12-28T09:01+00:00"
+    },
+    {
+     "kaynak": "Habertürk",
+     "baslik": "Son dakika: Muradiye, afet bölgesi ilan edildi - Güncel Haberler",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaUJJekVxMEowRmJaal9PNG5kRnBhdlBBMml2UXB1ZTJLYjhSSG5ZaGQyVkxpZ2ZSZHFkSXZCZWlYSGc3T1A2NVVqYXVITS1UMzROVnlBUGdvUmFDVUFFQ0drbERQU3dxUndRSkxmNmVjWXZwaEp5YnRUNndaM3J5VzN3RjJTRFhrbFpJVXB3?oc=5",
+     "zaman": "2026-12-28T11:01+00:00"
     }
    ]
   },
@@ -7718,58 +7765,6 @@
      "baslik": "Atilla Taş kızıyla son konuşmasını anlattı: Keşke o telefonu kapatmasaydım",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRi1lOS1PYk1DeVNIRHE1a1Q0cnR5cWZoWG04M243OHlJYm85Y3VzUXNwMG5UOUxDVEtubV9UMGNPRDRmMlRhbHNJdExwWWJwM1M0SHJJallyZjEwMzVSSEVtZ3ZlM1VaRFZKT2hjMDN5dElhUHZoSTIzWTJNMzJXdlpyZm9jeWI1Rm5mZjZqeEEzV2dCTVpxWng0VFhzNUdhQ1otbW93VTNXaExmeUhuSmNkT2szaDZSNWEyb3dTVXI0Zw?oc=5",
      "zaman": "2026-12-28T07:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Student movement - backed Saicic wins Serbian presidency , vows to be president for all",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Euronews",
-    "euronews.com"
-   ],
-   "ilk": "2026-12-28T05:01+00:00",
-   "son": "2026-12-28T07:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "Student movement-backed Saicic wins Serbian presidency, vows to be president for all",
-     "link": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
-     "zaman": "2026-12-28T05:01+00:00"
-    },
-    {
-     "kaynak": "euronews.com",
-     "baslik": "Student movement - backed Saicic wins Serbian presidency , vows to be president for all",
-     "link": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
-     "zaman": "2026-12-28T07:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Elections and Political Battles That Could Shake Markets in 2027",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Euronews",
-    "bgnes.com"
-   ],
-   "ilk": "2026-12-28T05:16+00:00",
-   "son": "2026-12-28T07:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Euronews",
-     "baslik": "The elections and political battles that could shake markets in 2027",
-     "link": "https://www.euronews.com/2026/12/28/the-elections-and-political-battles-that-could-shake-markets-in-2027",
-     "zaman": "2026-12-28T05:16+00:00"
-    },
-    {
-     "kaynak": "bgnes.com",
-     "baslik": "Elections and Political Battles That Could Shake Markets in 2027",
-     "link": "http://www.bgnes.com/economy/elections-and-political-battles-that-could-shake-markets-in-2027",
-     "zaman": "2026-12-28T07:45+00:00"
     }
    ]
   }
