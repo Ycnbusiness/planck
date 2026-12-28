@@ -1,7 +1,7 @@
 {
  "brand": "Planck Quant",
  "handle": "@planck.quant",
- "updated": "2026-12-21T09:00:00+03:00",
+ "updated": "2026-12-28T09:00:00+03:00",
  "snapshot": {
   "_not": "7 Aralık 2026 sabahı. Güncellenen: TCMB anketi (1/16), Fed fiyatlaması, Nasdaq/S&P (3 Aralık kapanışı), VIX (2 Aralık), BIST, gram altın, Bitcoin (4 Aralık). Kaynaklı güncel değeri bulunamayan girdiler (Dolar/TL oynaklığı, ons altın, Brent OVX, GVZ, ABD 10 yıllık, Aralık TÜFE beklentisi) eski değerinde bırakıldı; bu sorular yeniden hesaplanmadı.",
   "tcmb_politika_faizi": 36.0,
@@ -18,24 +18,24 @@
    "kaynak": "ForInvest Haber Anketi, 17 katılımcı, 1 Aralık (16 sabit, 1 indirim)"
   },
   "tcmb_enflasyon_raporu": "2026-11-12",
-  "usdtry": 51.3092,
-  "eurtry": 55.0234,
+  "usdtry": 51.63,
+  "eurtry": 55.28,
   "tcmb_anket_usdtry_12ay": 61.89,
   "tcmb_anket_usdtry_yil_sonu": 51.68,
   "usdtry_vol": 10,
-  "bist100": 10891.46,
+  "bist100": 11073.51,
   "bist100_haftalik": null,
-  "gram_altin_tl": 6059.9,
-  "ons_altin_usd": 3668.82,
+  "gram_altin_tl": 6035.03,
+  "ons_altin_usd": 3639.0,
   "altin_zirve_usd": 5417,
   "altin_zirve_tarih": "Ocak 2026 sonu",
   "gvz": 34.7,
-  "brent_usd": 88.69,
-  "wti_usd": 83.26,
+  "brent_usd": 90.8,
+  "wti_usd": 80.63,
   "wti_ytd_degisim": 64,
   "ovx": 45.5,
   "brent_fwd_6ay": null,
-  "bitcoin_usd": 45344,
+  "bitcoin_usd": 49288,
   "us10y": 5.07,
   "us2y": 4.85,
   "us3m": 3.9,
@@ -58,10 +58,10 @@
   "abd_issizlik_3ay_ort": 4.17,
   "abd_issizlik_12ay_dip": 4.0,
   "resesyon_taban_12ay": 15,
-  "sp500": 7405.98,
+  "sp500": 7431.1,
   "sp500_haftalik": -2.7,
   "sp500_zirveden_dusus": 5.7,
-  "nasdaq": 24063.38,
+  "nasdaq": 25187.15,
   "nasdaq_haftalik": -3.4,
   "nasdaq_zirve": 27244.28,
   "nasdaq_zirve_not": "22 Eylül 2026 rekor kapanış (belgelenen); 6 Ekim'de yeni rekor bildirildi, seviye doğrulanamadı",
@@ -85,7 +85,8 @@
    "30 Kasım: yalnız fedwatch_aralik_artirim 99,9 işlendi (motor 100'de kaldı). BIST, kur, altın, Brent, VIX, OVX, GVZ, anketler güncellenemedi; motor ve ayarlar 23 Kasım ile aynı.",
    "7 Aralık: Kasım TÜFE (aylık %1,11, yıllık %30,08; iki kaynak) işlendi ama tr-tufe-30 motoru yeniden hesaplanmadı: Aralık aylık TÜFE beklentisi bulunamadı. Aralık'ta yıllık oranın %30'un altında kalması için Aralık aylık artışı yaklaşık %0,83'ün altında olmalı (Aralık 2025: %0,89). Dolar/TL, Brent, ons altın girdileri eski değerinde.",
    "14 Aralık: Kasım TÜFE gerçekleşti, tr-tufe-30 motoru yalnız Aralık aylık artışına (%0,79 anket beklentisi, eşik ≈%0,83) göre kuruldu; tek aylık sd=%0,42 iki aylık %0,6/√2 varsayımı. OVX ve GVZ alanlarına ima edilen oynaklık yerine GERÇEKLEŞEN yıllık oynaklık yazıldı (Brent %44,6 n=10; altın %28,6 n=10; kısa örneklem, 11.12 kapanışı). Nasdaq 24.063,38 ve VIX 20,57 9 Aralık kapanışı (11 Aralık düşüşü verisi okunamadı). Dolar/TL oynaklığı %10 varsayımı korundu.",
-   "21 Aralık: Açılış taraması 17.12 kapanışı (18.12 kapanışı kaynaklı bulunamadı). Yalnız Brent ve altın motoru yeniden hesaplandı (oynaklık: gerçekleşen %45,5 ve %34,7). Dolar/TL, TÜFE, resesyon ve Nasdaq girdileri güncellenemedi; bu sorular değişmedi, Claude ayarları aynı bırakıldı."
+   "21 Aralık: Açılış taraması 17.12 kapanışı (18.12 kapanışı kaynaklı bulunamadı). Yalnız Brent ve altın motoru yeniden hesaplandı (oynaklık: gerçekleşen %45,5 ve %34,7). Dolar/TL, TÜFE, resesyon ve Nasdaq girdileri güncellenemedi; bu sorular değişmedi, Claude ayarları aynı bırakıldı.",
+   "28 Aralık: Açılış taraması quant.json'u güncellememişti; girdiler web'den toplandı. Brent 24.12 kapanışı (90,80), Nasdaq/S&P 24.12 kapanışı, ons altın/gram altın/BIST/Dolar/TL 25.12 kapanışı (Bloomberg HT). Aralık aylık TÜFE beklentisi ForInvest medyanı %0,70 (25.12, 12 ekonomist; TCMB anketi %0,79 idi); eşik ≈%0,83. VIX bugünkü sayı bulunamadı (kaynak 'iki ayın en düşüğü' diyor), 20,57 korundu; Nasdaq oynaklığı zaten %24 tabanında. OVX/GVZ (gerçekleşen oynaklık %45,5 / %34,7), Dolar/TL oynaklığı, TCMB anketi (12 ay 61,89), işsizlik ve getiri verileri yenilenemedi; eski değerinde."
   ],
   "bist100_gunluk": 0.04,
   "brent_gunluk": 1.39,
@@ -107,7 +108,7 @@
   "abd_istihdam_kasim": -6000,
   "abd_istihdam_kasim_beklenti": 86000,
   "abd_issizlik_kasim": 4.0,
-  "tr_tufe_aralik_aylik_beklenti": 0.79,
+  "tr_tufe_aralik_aylik_beklenti": 0.7,
   "tr_tufe_1ay_tahmin_hatasi_sd": 0.42
  },
  "bands": {
@@ -151,26 +152,26 @@
   {
    "id": "tr-tufe-30",
    "q": "2026 Yıl Sonu Enflasyonu %30'un Altında Kalır mı?",
-   "p": 46,
+   "p": 54,
    "deadline": "2027-01-05",
    "impact": "Yüksek",
-   "why": "Kasım TÜFE'si %1,11 ile yıllık %30,08 oldu; Aralık'ta yıllık oranın %30'un altında kalması için aylık artış yaklaşık %0,83'ün altında olmalı, TCMB Aralık anketi %0,79 bekliyor. Yıl sonu enflasyon beklentisi %30,04'ten %29,93'e indi.",
-   "motor": 54,
+   "why": "Aralık aylık TÜFE için ForInvest anketinin medyanı %0,70 (12 ekonomist, 25 Aralık; yıllık %29,84); TCMB anketi %0,79 idi. Yıllık oranın %30'un altında kalması için Aralık aylık artışı yaklaşık %0,83'ün altında olmalı; TÜİK verisi 4 Ocak'ta açıklanacak.",
+   "motor": 62,
    "adj": -8,
-   "adj_why": "Eşik ile beklenti arasındaki fark 0,04 puan; tek aylık tahmin hatası bunun çok üstünde. Gıda ve enerji baskısı ile geçen yılın Aralık'ı (%0,89) ayarı aşağıda tutuyor.",
-   "motor_not": "gereken Kas+Ara < %1.95, anket ima %1.98, sd %0.6"
+   "adj_why": "Beklenti ile eşik arasındaki fark 0,13 puana açıldı, ancak tek aylık tahmin hatası (sd 0,42) hâlâ bundan büyük; gıda ve enerji baskısı ile geçen yılın Aralık'ı (%0,89) ayarı aşağıda tutuyor.",
+   "motor_not": "gereken Aralık aylık < %0.83, anket beklentisi %0.70, sd %0.42"
   },
   {
    "id": "usdtry-60",
    "q": "Dolar/TL 12 Ay İçinde 60'ı Aşar mı?",
-   "p": 62,
+   "p": 63,
    "deadline": "2027-11-08",
    "impact": "Yüksek",
-   "why": "TCMB Aralık anketinde 12 ay sonrası kur beklentisi 60,77'den 61,89'a çıktı; kur 51,21. 60 seviyesi artık beklentinin altında.",
-   "motor": 72,
+   "why": "Kur 51,63 (25 Aralık, serbest piyasa); TCMB Aralık anketinde 12 ay sonrası beklenti 61,89. 60 seviyesi anket beklentisinin altında.",
+   "motor": 73,
    "adj": -10,
    "adj_why": "Yönetilen kur rejiminde anket beklentileri gerçekleşenin üzerinde kaldı; ayar aşağıda. Oynaklık girdisi (%10) hâlâ varsayım, motor bu yüzden geniş bantlı.",
-   "motor_not": "S=50.469, K=60, anket 12 ay=60.77 (μ=0.186), σ=%10"
+   "motor_not": "S=51.63, K=60, anket 12 ay=61.89 (μ=0.181), σ=%10"
   },
   {
    "id": "fed-artirim",
@@ -202,38 +203,38 @@
   {
    "id": "brent-110",
    "q": "Brent Petrol 6 Ay İçinde 110 Doları Görür mü?",
-   "p": 42,
+   "p": 47,
    "deadline": "2027-05-08",
    "impact": "Çok yüksek",
-   "why": "Brent 17 Aralık kapanışında 88,69 dolar (11 Aralık: 84,24). 110 seviyesi %24 uzakta; oynaklık girdisi son 17 günün gerçekleşen değeri (%45,5).",
-   "motor": 50,
+   "why": "Brent 24 Aralık'ta 90,80 dolardan kapandı (17 Aralık: 88,69). 110 seviyesi %21 uzakta; oynaklık girdisi gerçekleşen %45,5 olarak korundu.",
+   "motor": 55,
    "adj": -8,
-   "adj_why": "Motor oynaklığı kapanmış ima edilen değer yerine son 10 günün gerçekleşen oynaklığından (%44,6) alıyor. Spot düşünce vadeli eğrinin geriye dönüklük payı daraldı; ayar −15'ten −8'e çekildi.",
-   "motor_not": "S=88.69, K=110, σ=OVX %45.5, μ=0.00, T=0,5"
+   "adj_why": "Motor oynaklığı gerçekleşen değerden alıyor; spot 2 dolar yükseldi, ayar −8 sabit.",
+   "motor_not": "S=90.8, K=110, σ=OVX %45.5, μ=0.00, T=0,5"
   },
   {
    "id": "altin-4500",
    "q": "Ons Altın 12 Ay İçinde 4.500 Doları Aşar mı?",
-   "p": 44,
+   "p": 42,
    "deadline": "2027-11-08",
    "impact": "Orta",
-   "why": "Ons altın 17 Aralık'ta 3.669 dolar; 4.500 seviyesi %23 uzakta. Oynaklık girdisi gerçekleşen %34,7 (önceki %28,6).",
-   "motor": 56,
+   "why": "Ons altın 25 Aralık'ta 3.639 dolar (17 Aralık: 3.669). 4.500 seviyesi %24 uzakta; oynaklık girdisi %34,7 olarak korundu, fiyat düştüğü için motor 2 puan geriledi.",
+   "motor": 54,
    "adj": -12,
    "adj_why": "Fiyat bir haftada pek değişmedi; motorun oynaklık kaynağı değişti. Yüksek faiz ve güçlü dolar ayarı aşağıda tutuyor.",
-   "motor_not": "S=3668.82, K=4500, σ=GVZ %34.7, μ=0, T=1"
+   "motor_not": "S=3639.0, K=4500, σ=GVZ %34.7, μ=0, T=1"
   },
   {
    "id": "nasdaq-25",
    "q": "Nasdaq 12 Ay İçinde Zirvesinden %25 Düşer mi?",
-   "p": 45,
+   "p": 33,
    "deadline": "2027-11-08",
    "impact": "Yüksek",
-   "why": "Nasdaq 24.063 (9 Aralık kapanışı); zirvenin %25 altı 20.433. Fed'in Aralık artırımı ve ek artırım sinyali sonrası endeks bir önceki ölçüme göre geride.",
-   "motor": 50,
+   "why": "Nasdaq 24 Aralık'ta 25.187 puandan kapandı (9 Aralık: 24.063); zirvenin %25 altı 20.433. Endeks son güncel ölçüme göre 1.124 puan yukarıda.",
+   "motor": 38,
    "adj": -5,
-   "adj_why": "11 Aralık'taki düşüş verisi okunamadı, girdi 9 Aralık kapanışı. Yeni bilgi gelince yeniden hesaplanacak.",
-   "motor_not": "S=24773.02, K=0,75×27244.28=20433, σ=max(1.07×VIX 18.36, 24)=%24.0, μ=0, T=1"
+   "adj_why": "Girdi bu hafta güncellendi; oynaklık %24 tabanında. Fed'in ek artırım olasılığı ve yapay zekâ yatırım döngüsü ayarı −5'te tutuyor.",
+   "motor_not": "S=25187.15, K=0,75×27244.28=20433, σ=max(1.07×VIX 20.57, 24)=%24.0, μ=0, T=1"
   }
  ],
  "resolved": [

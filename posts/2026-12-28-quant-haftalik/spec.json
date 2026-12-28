@@ -1,0 +1,88 @@
+{
+ "range": "21–28 ARALIK 2026",
+ "title": "Nasdaq Sorusu %45'ten %33'e Düştü",
+ "lede": "Nasdaq sorusu 12 puan düştü, TÜFE sorusu 8 puan, Brent sorusu 5 puan yükseldi. Diğer beş tahmin yerinde ya da 2 puan içinde.",
+ "baseLabel": "21 Aralık 2026 kaydına göre",
+ "order": [
+  [
+   "tcmb-aralik",
+   "tr-tufe-30",
+   "usdtry-60",
+   "fed-artirim"
+  ],
+  [
+   "abd-resesyon",
+   "brent-110",
+   "altin-4500",
+   "nasdaq-25"
+  ]
+ ],
+ "groups": [
+  "Türkiye ve Fed",
+  "Küresel Riskler ve Piyasalar"
+ ],
+ "tableNote": "Δ: 21 Aralık kaydına göre, puan",
+ "changedTitle": "Üç Soru Oynadı.",
+ "changed": [
+  {
+   "id": "nasdaq-25",
+   "text": "Motor %50 → %38 (−12), Claude −5 sabit. Nasdaq 24 Aralık'ta 25.187 puandan kapandı (önceki girdi 9 Aralık: 24.063); zirvenin %25 altındaki 20.433 seviyesi uzaklaştı."
+  },
+  {
+   "id": "tr-tufe-30",
+   "text": "Motor %54 → %62 (+8), Claude −8 sabit. ForInvest anketinde Aralık aylık TÜFE medyanı %0,70 (TCMB anketi %0,79); eşik yaklaşık %0,83. Veri 4 Ocak'ta açıklanacak."
+  },
+  {
+   "id": "brent-110",
+   "text": "Motor %50 → %55 (+5), Claude −8 sabit. Brent 24 Aralık'ta 90,80 dolardan kapandı (17 Aralık: 88,69); oynaklık girdisi %45,5."
+  }
+ ],
+ "note": "Girdiler 24–25 Aralık kapanışı; oynaklık girdileri güncellenemedi.",
+ "quiet": [
+  "Dolar/TL 51,31'den 51,63'e çıktı (25 Aralık); soru %62'den %63'e yerinde.",
+  "BIST 100 25 Aralık'ta 11.073,51'de kapandı (17 Aralık: 10.891,46).",
+  "Ons altın 3.669 dolardan 3.639 dolara indi (25 Aralık); soru %44'ten %42'ye geriledi.",
+  "Resesyon sorusu %33'te yerinde; işsizlik ve getiri eğrisi girdileri bu hafta yenilenemedi."
+ ],
+ "cal": [
+  [
+   "30 Aralık",
+   "Fed FOMC tutanakları",
+   "Aralık artırım kararına ait"
+  ],
+  [
+   "4 Ocak",
+   "TÜİK Aralık TÜFE",
+   "10:00 · ForInvest medyanı aylık %0,70"
+  ],
+  [
+   "4 Ocak",
+   "Quant Karnesi (Fed ve TCMB soruları)",
+   ""
+  ],
+  [
+   "21 Ocak",
+   "TCMB PPK kararı",
+   "14:00"
+  ],
+  [
+   "27 Ocak",
+   "Fed FOMC karar günü",
+   "Kalshi"
+  ]
+ ],
+ "calNote": "ABD TÜFE, ABD istihdam ve OPEC+ tarihleri kaynaklı doğrulanamadı",
+ "closingTitle": "Altı Tahmin Açık, İkisi Kapandı.",
+ "closingText": "Fed sorusu EVET, TCMB sorusu HAYIR sonuçlandı; Brier puanları 4 Ocak Quant Karnesi'nde yayımlanır. Açık altı tahminden üçü bu hafta oynadı, üçü yerinde kaldı.",
+ "method": [
+  [
+   "Motor",
+   "Veriden kurallı hesap: piyasa fiyatlaması, anketler, oynaklık ve eşikler. Aynı veriyle aynı sonuç."
+  ],
+  [
+   "Claude ayarı",
+   "Motorun göremediği bağlam; puan olarak yazılır ve gerekçesi verilir. Sınır ±15 puan."
+  ]
+ ],
+ "closing": "Sizce Aralık TÜFE'si yıllık %30'un altında gelir mi?"
+}
