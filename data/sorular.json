@@ -5005,9 +5005,13 @@
    "motor": 30.0,
    "p": 30,
    "ilk_p": 30,
-   "durum": "acik",
-   "sonuc": null,
-   "kapanis": null,
+   "durum": "kapandi",
+   "sonuc": 1,
+   "kapanis": {
+    "t": "2026-12-28",
+    "kaynak": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+    "not": "28.12 02:00 ET (Havana) ABD F-35'leri Havana limanında drone depolarını/tersaneyi vurdu; Trump (Truth Social), Hegseth ve Rubio doğruladı; ABC News ikinci kaynak. Soru aynı gün %30 ile açılmıştı, sayı yayımlanmadan kapandı."
+   },
    "gecmis": [
     {
      "t": "2026-12-28",
@@ -5035,8 +5039,8 @@
     "Güvenlik: saldırı olursa Dışişleri bölge için hızlı duyuru yapar — yukarı"
    ],
    "on_otopsi": "Yanılırsak en olası sebep: saldırının olmaması ya da bakanlığın yalnız büyükelçilik üzerinden bilgilendirme yapması.",
-   "motor": 20.0,
-   "p": 20,
+   "motor": 55.0,
+   "p": 40,
    "ilk_p": 20,
    "durum": "acik",
    "sonuc": null,
@@ -5047,6 +5051,18 @@
      "p": 20,
      "motor": 20.0,
      "neden": "açılış"
+    },
+    {
+     "t": "2026-12-28",
+     "p": 45,
+     "motor": 55.0,
+     "neden": "Motor yeniden hesabı: saldırı gerçekleşti (28.12, CBS/ABC); tabandaki saldırı halinde uyarı olasılığı ~%55 → Motor 55; Claude −10 (ABD sınırlı operasyon, yeni saldırı planlanmıyor diyor; Türkiye'nin Küba'daki vatandaş sayısı az)."
+    },
+    {
+     "t": "2026-12-28",
+     "p": 40,
+     "motor": 55.0,
+     "neden": "Editör DÜZELT: üç hesabın medyanı (dış 50 · iç 40 · karşı 40) = 40; Motor 55, Claude −15 (sınırlı operasyon beyanı, az vatandaş)."
     }
    ],
    "bagli": [

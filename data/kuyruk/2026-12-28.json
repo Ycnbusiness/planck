@@ -6,9 +6,9 @@
   "dosya": "reel.mp4",
   "baslik": "ABD 31 Ocak'a kadar Küba'yı vurur mu? Yeni soru %30 (Reel)",
   "onem": 4.5,
-  "durum": "hazir",
+  "durum": "gecersiz",
   "kaynak": "yusuf-istek",
-  "not": "Yusuf 27.12 17:23 onayladı (👍). 27.12 akşam hazırlandı. Yayın öncesi: (1) ayrı editör alt çalıştırması; (2) gece saldırı olduysa soru kapanır/gönderi yeniden yazılır; (3) yeni gelişme varsa 1. sayfa ve caption güncellenir. | Tarama 28.12: gece yeni saldırı yok; ABD'de iki partiden milletvekilleri saldırıya karşı uyardı (AP, Reuters, The Hill), CARICOM arabuluculuk önerdi (CARICOM/AP başlıkları), Küba teslim olmayacağını yineledi. Soru %30 değişmedi; 1. sayfa/caption'a Kongre uyarısı eklenebilir.",
+  "not": "Yusuf 27.12 17:23 onayladı (👍). 27.12 akşam hazırlandı. Yayın öncesi: (1) ayrı editör alt çalıştırması; (2) gece saldırı olduysa soru kapanır/gönderi yeniden yazılır; (3) yeni gelişme varsa 1. sayfa ve caption güncellenir. | Tarama 28.12: gece yeni saldırı yok; ABD'de iki partiden milletvekilleri saldırıya karşı uyardı (AP, Reuters, The Hill), CARICOM arabuluculuk önerdi (CARICOM/AP başlıkları), Küba teslim olmayacağını yineledi. Soru %30 değişmedi; 1. sayfa/caption'a Kongre uyarısı eklenebilir. | ÖĞLE 28.12: ABD ~10:00 TSİ Havana'yı vurdu; gönderi saldırı öncesi metin (%30). yayin-log'a göre planlıydı: yayına girdiyse açıklamanın başına 'Düzeltme:' notu (soru saldırıdan önce açıldı, gönderi saldırıdan sonra çıktı, soru 'oldu' kapandı), silinmez; girmediyse plan iptal. Yusuf'a iki bildirim gitti.",
   "editor": "bekliyor"
  },
  {
@@ -17,9 +17,10 @@
   "klasor": "posts/2026-12-28-kuba-abd",
   "baslik": "ABD, Küba çevresinde askerî yığınağı hızlandırdı · saldırı Ocak %30 · Peki biz? Dışişleri seyahat uyarısı %20",
   "onem": 4.5,
-  "durum": "hazir",
+  "durum": "gecersiz",
   "kaynak": "yusuf-istek",
-  "editor": "bekliyor"
+  "editor": "bekliyor",
+  "not": " | ÖĞLE 28.12: ABD ~10:00 TSİ Havana'yı vurdu; gönderi saldırı öncesi metin (%30). yayin-log'a göre planlıydı: yayına girdiyse açıklamanın başına 'Düzeltme:' notu (soru saldırıdan önce açıldı, gönderi saldırıdan sonra çıktı, soru 'oldu' kapandı), silinmez; girmediyse plan iptal. Yusuf'a iki bildirim gitti."
  },
  {
   "saat": "14:00",
@@ -43,5 +44,17 @@
   "durum": "hazir",
   "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması, 28.12 sabah)",
   "not": "Finlandiya maddesinde B katmanı (Reuters/AP/AFP/BBC) kaynak yok (AA, Kyiv Independent, NZ Herald); akşam turu B katmanı arar, bulamazsa madde çıkar. 7 sayfa, taşma yok."
+ },
+ {
+  "saat": "18:00",
+  "tur": "olay-cevap",
+  "klasor": "posts/2026-12-28-kuba-saldiri",
+  "baslik": "ABD, Havana'da askerî hedefleri vurdu · Peki biz? Dışişleri Küba seyahat uyarısı %40",
+  "onem": 9.84,
+  "durum": "hazir",
+  "onemli": true,
+  "kaynak": "ogle-taramasi",
+  "editor": "YAYINLA (ayrı editör alt çalıştırması, 28.12 öğle; DÜZELT ×2 → YAYINLA)",
+  "not": "ÖNEMLİ · KIRMIZI. Editör hükmü: YAYINLA — 1. tur DÜZELT: sayı üç hesabın medyanına (%40), künye '(kapandı)' hatası, AFP kaynağa eklendi/SBS çıktı, tarih '28 Aralık sabaha karşı', karne dili ('oldu' kapandı, puanlanacak), senaryo dalları birbirini dışlayacak biçimde, Venezuela emsali, CARICOM/Meksika satırı, K=3 (S 3,28, önem 9,84), motor etiketi, hikâye+Güç Okuma taslağı (hikayeler/abd-kuba). 2. tur DÜZELT: 02.png taşma. 3. bakış YAYINLA. Kırmızı istisnası: günün ikinci ana içeriği. Reel yok (bu çalıştırmada Reel hattı yok), yalnız carousel. Emsal sorusu ('ikinci saldırı') açık soru tavanı 81>70 nedeniyle açılmadı. Güç Okuma üretici taslağı; akşam turu ayrı çalıştırmayla gözden geçirir. Yayın öncesi: yeni saldırı/karşılık olduysa 1. sayfa ve dallar güncellenir; Dışişleri uyarı yayımladıysa soru kapanır."
  }
 ]

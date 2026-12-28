@@ -7,10 +7,10 @@
   "kapanan": []
  },
  "summary": {
-  "kirmizi": 0,
+  "kirmizi": 1,
   "sari": 1,
   "yesil": 4,
-  "not": "2031 endekslerinde değişim yok. Ana akış bugün Küba (yusuf-istek, 11:00 Reel / 12:00 carousel; günde en fazla 1 kuralı nedeniyle tarama yeni ana akış eklemedi). Yeni soru: pk-2026-12-28-sirbistan-ab-kume %16 (Story). Güncellemeler: Finlandiya 4. madde 25→18, Suudi havalimanı 22→16, THY Suudi 14→10. Görev metni v1 (pekibiz.js, |Δ|×bağ×etki, eski künye) diyor; TARAMA.md güncel kuralları uygulandı. WebFetch izin hatası (PROVENANCE_REQUIRED); olgular akış kümelerindeki bağımsız yayıncı başlıkları ve WebSearch ile doğrulandı. Editör (ayrı alt çalıştırma): Dosya DÜZELT → uygulandı, Story DÜZELT → uygulandı."
+  "not": "2031 endekslerinde değişim yok. Ana akış bugün Küba (yusuf-istek, 11:00 Reel / 12:00 carousel; günde en fazla 1 kuralı nedeniyle tarama yeni ana akış eklemedi). Yeni soru: pk-2026-12-28-sirbistan-ab-kume %16 (Story). Güncellemeler: Finlandiya 4. madde 25→18, Suudi havalimanı 22→16, THY Suudi 14→10. Görev metni v1 (pekibiz.js, |Δ|×bağ×etki, eski künye) diyor; TARAMA.md güncel kuralları uygulandı. WebFetch izin hatası (PROVENANCE_REQUIRED); olgular akış kümelerindeki bağımsız yayıncı başlıkları ve WebSearch ile doğrulandı. Editör (ayrı alt çalıştırma): Dosya DÜZELT → uygulandı, Story DÜZELT → uygulandı. | ÖĞLE (12:10 TSİ): ABD 28.12 ~10:00 TSİ Havana'yı vurdu → pk-2026-12-28-abd-kuba-saldiri EVET kapandı; pb-2026-12-28-disisleri-kuba 20→40; 18:00 olay-cevap posts/2026-12-28-kuba-saldiri (editör: DÜZELT×2 → YAYINLA). 11:00/12:00 Küba gönderileri geçersiz. Hasina kırmızı çizgi/izleme; Hürmüz üç tanker iddiası zayıf sinyal."
  },
  "events": [
   {
@@ -169,6 +169,57 @@
    ],
    "klasor": "posts/2026-12-28-gunun-dosyasi",
    "hikaye": "yemen-husi-suudi"
+  },
+  {
+   "id": "abd-kuba-havana-saldirisi",
+   "ogle": true,
+   "class": "KIRMIZI",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-28-abd-kuba-saldiri": [
+     30,
+     "kapandı: evet"
+    ],
+    "pb-2026-12-28-disisleri-kuba": [
+     20,
+     40
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 2,
+    "acik_uc": 2,
+    "puan": 6
+   },
+   "S": 3.28,
+   "K": 3,
+   "onem": 9.84,
+   "turkiye_bagi": 1,
+   "event": "28.12 Havana saatiyle ~02:00 (≈10:00 TSİ, sabah taramasından sonra) ABD F-35'leri Havana limanında drone depolarını/tersaneyi vurdu; ABD Başkanı, Savunma Bakanı ve Dışişleri Bakanı doğruladı. Yetkililere göre sınırlı operasyon, yeni saldırı planlanmıyor; Küba Dışişleri Bakanı askerî saldırganlık dedi. Kayıp bilgisi yok.",
+   "rationale": "Bugün %30 ile açılan saldırı sorusu evet kapandı (belirleyici, S 2,30) + Dışişleri seyahat uyarısı Motor yeniden hesabıyla 20→40 (≈0,98) = 3,28 × K3 (seyahat) = 9,84 → kırmızı, ana akış 18:00 (kırmızı istisnası, günün ikinci ana içeriği). Sabahki Küba Reel/carousel (11:00/12:00) saldırıdan sonra eski metinle planlıydı → geçersiz, düzeltme notu gerekir; Yusuf'a bildirildi. Emsal sorusu ('ikinci saldırı') açık soru tavanı (81>70) nedeniyle açılmadı. Reel üretilmedi, yalnız carousel.",
+   "sources": [
+    "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+    "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+    "AFP (editörün yeniden araması; malaymail aktarımı): https://www.malaymail.com/news/world/2026/12/28/us-bombs-cuba-trump-says-strike-on-havana-port-destroyed-attack-drones-warns-against-retaliation/248750",
+    "https://www.sbs.com.au/news/article/unites-states-launches-attack-on-cuba-trump-says/eouos9jun",
+    "https://www.cubaheadlines.com/articles/349315"
+   ],
+   "klasor": "posts/2026-12-28-kuba-saldiri",
+   "hikaye": "abd-kuba",
+   "onemli": true
+  },
+  {
+   "id": "hasina-donus",
+   "ogle": true,
+   "class": "KIRMIZI ÇİZGİ",
+   "sorular": {},
+   "event": "Bangladeş'in eski başbakanı Hasina 28.12'de ülkeye döneceğini açıkladı; Dakka varışta tutuklanacağını söylüyor (AA, ANI). Dönüş gerçekleşti mi teyit yok.",
+   "rationale": "kırmızı çizgi — olasılık yok (adı geçen kişinin hukuki durumu). İzlemeye alındı.",
+   "sources": [
+    "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888",
+    "https://www.aninews.in/news/world/asia/sheikh-hasina-to-return-to-bangladesh-on-december-28-says-awami-league20261225185159/"
+   ]
   }
  ],
  "zayif": [
@@ -191,6 +242,17 @@
    "id": "kuba-guncelleme",
    "event": "ABD'de iki partiden milletvekilleri Küba'ya saldırıya karşı uyardı (AP, Reuters, The Hill); CARICOM arabuluculuk önerdi. Küba gönderisi (11:00/12:00) yayın öncesi güncellenebilir; pk-2026-12-28-abd-kuba-saldiri %30 değişmedi.",
    "sorular": {}
+  },
+  {
+   "id": "hurmuz-uc-tanker-mayin",
+   "ogle": true,
+   "event": "İran ordusu/DMO Hürmüz'ün doğusunda üç tankerin mayına çarpıp yandığını iddia etti (Shafaq, Saudi Gazette, Arab News İran açıklamasını aktarıyor); bağımsız teyit (UKMTO/armatör) yok. Aralık'taki seri olayların devamı.",
+   "sorular": {
+    "on-enerji-hurmuz-gecis": [
+     11,
+     11
+    ]
+   }
   }
  ]
 }
