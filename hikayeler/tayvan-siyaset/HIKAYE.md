@@ -17,6 +17,7 @@ Alan: jeopolitik · Açılış: 2026-11-23 · Durum: süren · Geriye dönük do
 | Tarih | Kim | Ne (kendi cümlemizle) | Yön | Bedel | Ağırlık | Kaynak |
 |---|---|---|---|---|---|---|
 | 2026-11-28 | Seçmen | DPP Taichung'u geri aldı; KMT Taipei'yi korudu | ± | yüksek | orta | Focus Taiwan, Taipei Times, Al Jazeera |
+| 28.12 | ABD Başkanı | Tayvan'ı Çin'in parçası olarak nitelendirdi; Taipei reddetti | Pekin lehine söylem | bedelsiz | orta | Al Jazeera, AA, Reuters |
 
 ## Denge
 Karışık: iktidarın güçlenmesi Pekin'in baskı sinyallerini artırabilir; muhalefetin başkenti koruması dengeyi korur.

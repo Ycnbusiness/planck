@@ -10,7 +10,7 @@
   "kirmizi": 1,
   "sari": 1,
   "yesil": 4,
-  "not": "2031 endekslerinde değişim yok. Ana akış bugün Küba (yusuf-istek, 11:00 Reel / 12:00 carousel; günde en fazla 1 kuralı nedeniyle tarama yeni ana akış eklemedi). Yeni soru: pk-2026-12-28-sirbistan-ab-kume %16 (Story). Güncellemeler: Finlandiya 4. madde 25→18, Suudi havalimanı 22→16, THY Suudi 14→10. Görev metni v1 (pekibiz.js, |Δ|×bağ×etki, eski künye) diyor; TARAMA.md güncel kuralları uygulandı. WebFetch izin hatası (PROVENANCE_REQUIRED); olgular akış kümelerindeki bağımsız yayıncı başlıkları ve WebSearch ile doğrulandı. Editör (ayrı alt çalıştırma): Dosya DÜZELT → uygulandı, Story DÜZELT → uygulandı. | ÖĞLE (12:10 TSİ): ABD 28.12 ~10:00 TSİ Havana'yı vurdu → pk-2026-12-28-abd-kuba-saldiri EVET kapandı; pb-2026-12-28-disisleri-kuba 20→40; 18:00 olay-cevap posts/2026-12-28-kuba-saldiri (editör: DÜZELT×2 → YAYINLA). 11:00/12:00 Küba gönderileri geçersiz. Hasina kırmızı çizgi/izleme; Hürmüz üç tanker iddiası zayıf sinyal."
+  "not": "2031 endekslerinde değişim yok. Ana akış bugün Küba (yusuf-istek, 11:00 Reel / 12:00 carousel; günde en fazla 1 kuralı nedeniyle tarama yeni ana akış eklemedi). Yeni soru: pk-2026-12-28-sirbistan-ab-kume %16 (Story). Güncellemeler: Finlandiya 4. madde 25→18, Suudi havalimanı 22→16, THY Suudi 14→10. Görev metni v1 (pekibiz.js, |Δ|×bağ×etki, eski künye) diyor; TARAMA.md güncel kuralları uygulandı. WebFetch izin hatası (PROVENANCE_REQUIRED); olgular akış kümelerindeki bağımsız yayıncı başlıkları ve WebSearch ile doğrulandı. Editör (ayrı alt çalıştırma): Dosya DÜZELT → uygulandı, Story DÜZELT → uygulandı. | ÖĞLE (12:10 TSİ): ABD 28.12 ~10:00 TSİ Havana'yı vurdu → pk-2026-12-28-abd-kuba-saldiri EVET kapandı; pb-2026-12-28-disisleri-kuba 20→40; 18:00 olay-cevap posts/2026-12-28-kuba-saldiri (editör: DÜZELT×2 → YAYINLA). 11:00/12:00 Küba gönderileri geçersiz. Hasina kırmızı çizgi/izleme; Hürmüz üç tanker iddiası zayıf sinyal. | AKŞAM (20:15 TSİ): Dosya 6 maddeye çıktı (ABD–Tayvan yeni; Megaspeed, Sırbistan erken resmî sayım, Kiev kesintisi güncelleme). Sicilde Δ yok; yeni Peki Biz? sorusu yok. Küba: ABD Başkanı yeni saldırı beklenmediğini söyledi (Bloomberg) — ana içerik zaten 14:00 kuyrukta."
  },
  "events": [
   {
@@ -220,6 +220,64 @@
     "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888",
     "https://www.aninews.in/news/world/asia/sheikh-hasina-to-return-to-bangladesh-on-december-28-says-awami-league20261225185159/"
    ]
+  },
+  {
+   "id": "abd-tayvan-cin-parcasi",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "tayvan",
+   "delta": 0,
+   "sorular": {
+    "on-tayvan-adli-tatbikat": [
+     55,
+     55
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 5
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "ABD Başkanı sosyal medya paylaşımında Tayvan'ı Çin'in parçası olarak nitelendirdi; Taipei 'hatalı' diyerek reddetti.",
+   "rationale": "Haber kapısı 5; tatbikat sorusunda yön belirsiz (LR≈1) → Δ0, Dosya.",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china",
+    "https://www.aa.com.tr/en/asia-pacific/taiwan-rejects-trumps-remarks-referring-to-island-as-part-of-china/4173388",
+    "Reuters: Trump calls Taiwan part of China in social media post (28.12)"
+   ],
+   "klasor": "posts/2026-12-28-gunun-dosyasi",
+   "hikaye": "tayvan-siyaset"
+  },
+  {
+   "id": "singapur-megaspeed-suclama",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-26-cin-cip-karsilik": [
+     40,
+     40
+    ]
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Singapur, Nvidia sunucularının yasa dışı aktarımı iddiasıyla Megaspeed'e suç duyurusunda bulundu (~162 milyon $).",
+   "rationale": "24.12'de beklenen adım (yenilik düşük); çip maddesine eklendi.",
+   "sources": [
+    "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+    "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+    "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
+   ],
+   "klasor": "posts/2026-12-28-gunun-dosyasi",
+   "hikaye": "abd-cin-teknoloji"
   }
  ],
  "zayif": [
@@ -247,6 +305,23 @@
    "id": "hurmuz-uc-tanker-mayin",
    "ogle": true,
    "event": "İran ordusu/DMO Hürmüz'ün doğusunda üç tankerin mayına çarpıp yandığını iddia etti (Shafaq, Saudi Gazette, Arab News İran açıklamasını aktarıyor); bağımsız teyit (UKMTO/armatör) yok. Aralık'taki seri olayların devamı.",
+   "sorular": {
+    "on-enerji-hurmuz-gecis": [
+     11,
+     11
+    ]
+   }
+  },
+  {
+   "id": "fico-putin-moskova",
+   "aksam": true,
+   "event": "Slovakya Başbakanı Moskova'da Putin'le görüştü, AB yaptırımlarını ve Rus gazı yasağını eleştirdi (AP, Reuters, Euronews, Kyiv Independent). Haber kapısı 3.",
+   "sorular": {}
+  },
+  {
+   "id": "hurmuz-tanker-28-12",
+   "aksam": true,
+   "event": "UKMTO: Hürmüz'de bir tanker cisimle vuruldu, mürettebat güvende — yalnız Big News Network ağı; bağımsız ikinci kaynak yok.",
    "sorular": {
     "on-enerji-hurmuz-gecis": [
      11,
