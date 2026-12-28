@@ -1,11 +1,12 @@
 {
- "guncelleme": "2026-12-28T04:15+00:00",
+ "guncelleme": "2026-12-28T04:31+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2058,
+ "kume_sayisi": 2056,
  "hatali_akislar": {
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 249,
+ "iki_kaynakli": 246,
  "kumeler": [
   {
    "baslik": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
@@ -227,7 +228,7 @@
   },
   {
    "baslik": "Polls close in Serbia’s presidential election in the wake of deadly factory blasts",
-   "kaynak_sayisi": 21,
+   "kaynak_sayisi": 20,
    "kaynaklar": [
     "CNN",
     "NPR",
@@ -236,16 +237,16 @@
     "asiaone.com",
     "brandonsun.com",
     "dailyadvance.com",
-    "dailygazette.com",
     "ghanamma.com",
     "houstonpublicmedia.org",
     "idahostatejournal.com",
-    "kgou.org"
+    "kgou.org",
+    "kpbs.org"
    ],
    "ilk": "2026-12-27T07:00+00:00",
    "son": "2026-12-27T19:45+00:00",
    "hikaye": [],
-   "puan": 42,
+   "puan": 40,
    "linkler": [
     {
      "kaynak": "the-messenger.com",
@@ -2143,6 +2144,59 @@
    ]
   },
   {
+   "baslik": "Israeli strike kills senior Hezbollah commander",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "Euronews",
+    "bendigoadvertiser.com.au",
+    "bordermail.com.au",
+    "dailymirror.lk",
+    "taipeitimes.com"
+   ],
+   "ilk": "2026-12-27T07:16+00:00",
+   "son": "2026-12-27T17:00+00:00",
+   "hikaye": [],
+   "puan": 10,
+   "linkler": [
+    {
+     "kaynak": "Euronews",
+     "baslik": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
+     "link": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
+     "zaman": "2026-12-27T07:16+00:00"
+    },
+    {
+     "kaynak": "dailymirror.lk",
+     "baslik": "Hezbollah top military commander killed in Israeli air strike - International",
+     "link": "https://www.dailymirror.lk/international/Hezbollahs-top-military-commander-killed-in-Israeli-air-strike/107-358075",
+     "zaman": "2026-12-27T08:00+00:00"
+    },
+    {
+     "kaynak": "bordermail.com.au",
+     "baslik": "Israeli military strike kills Hezbollah commander",
+     "link": "https://www.bordermail.com.au/story/9414179/israeli-military-strike-kills-hezbollah-commander/",
+     "zaman": "2026-12-27T08:00+00:00"
+    },
+    {
+     "kaynak": "bendigoadvertiser.com.au",
+     "baslik": "Israeli military strike kills Hezbollah commander",
+     "link": "https://www.bendigoadvertiser.com.au/story/9414179/israeli-military-strike-kills-hezbollah-commander/",
+     "zaman": "2026-12-27T08:45+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
+     "link": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
+     "zaman": "2026-12-27T16:46+00:00"
+    },
+    {
+     "kaynak": "taipeitimes.com",
+     "baslik": "Israeli strike kills senior Hezbollah commander",
+     "link": "https://www.taipeitimes.com/News/world/archives/2026/12/28/2003870218",
+     "zaman": "2026-12-27T17:00+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Serbia votes in presidential election as students remove parts of Vucic power structure",
    "kaynak_sayisi": 5,
    "kaynaklar": [
@@ -2645,46 +2699,6 @@
    ]
   },
   {
-   "baslik": "Israeli strike kills senior Hezbollah commander",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Reuters",
-    "bendigoadvertiser.com.au",
-    "bordermail.com.au",
-    "taipeitimes.com"
-   ],
-   "ilk": "2026-12-27T08:00+00:00",
-   "son": "2026-12-27T17:00+00:00",
-   "hikaye": [],
-   "puan": 8,
-   "linkler": [
-    {
-     "kaynak": "bordermail.com.au",
-     "baslik": "Israeli military strike kills Hezbollah commander",
-     "link": "https://www.bordermail.com.au/story/9414179/israeli-military-strike-kills-hezbollah-commander/",
-     "zaman": "2026-12-27T08:00+00:00"
-    },
-    {
-     "kaynak": "bendigoadvertiser.com.au",
-     "baslik": "Israeli military strike kills Hezbollah commander",
-     "link": "https://www.bendigoadvertiser.com.au/story/9414179/israeli-military-strike-kills-hezbollah-commander/",
-     "zaman": "2026-12-27T08:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-     "zaman": "2026-12-27T10:01+00:00"
-    },
-    {
-     "kaynak": "taipeitimes.com",
-     "baslik": "Israeli strike kills senior Hezbollah commander",
-     "link": "https://www.taipeitimes.com/News/world/archives/2026/12/28/2003870218",
-     "zaman": "2026-12-27T17:00+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Pope Leo condemns wars , injustice in Christmas address",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -2721,46 +2735,6 @@
      "baslik": "Pope Leo condemns wars , injustice in Christmas address",
      "link": "http://www.cincinnatisun.com/news/279525160/pope-leo-condemns-wars-injustice-in-christmas-address",
      "zaman": "2026-12-27T14:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Hezbollah top military commander killed in Israeli air strike - International",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Euronews",
-    "dailymirror.lk",
-    "english.aawsat.com"
-   ],
-   "ilk": "2026-12-27T06:46+00:00",
-   "son": "2026-12-27T08:00+00:00",
-   "hikaye": [],
-   "puan": 8,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Hezbollah confirms senior military commander killed in Israeli airstrike south of Beirut",
-     "link": "https://www.aa.com.tr/en/middle-east/hezbollah-confirms-senior-military-commander-killed-in-israeli-airstrike-south-of-beirut/4172162",
-     "zaman": "2026-12-27T06:46+00:00"
-    },
-    {
-     "kaynak": "english.aawsat.com",
-     "baslik": "Hezbollah Confirms Israel Killed the Group Military Commander",
-     "link": "https://english.aawsat.com/arab-world/5357263-hezbollah-confirms-israel-killed-group%E2%80%99s-military-commander",
-     "zaman": "2026-12-27T07:00+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
-     "link": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
-     "zaman": "2026-12-27T07:16+00:00"
-    },
-    {
-     "kaynak": "dailymirror.lk",
-     "baslik": "Hezbollah top military commander killed in Israeli air strike - International",
-     "link": "https://www.dailymirror.lk/international/Hezbollahs-top-military-commander-killed-in-Israeli-air-strike/107-358075",
-     "zaman": "2026-12-27T08:00+00:00"
     }
    ]
   },
@@ -3198,6 +3172,39 @@
    ]
   },
   {
+   "baslik": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "BBC",
+    "BBC World",
+    "DW"
+   ],
+   "ilk": "2026-12-27T17:10+00:00",
+   "son": "2026-12-28T04:31+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "DW",
+     "baslik": "Cameroon: Many killed in Tiakola concert crush",
+     "link": "https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-27T17:10+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+     "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-28T02:31+00:00"
+    },
+    {
+     "kaynak": "BBC",
+     "baslik": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rY1dqbjlfTlE5WjJ5NFhiWVFlSWRWd2ZvdUV0NXZDNnFvWExCQkJpc0JGWnBxb3hKYkJHS0E2ZGpLSEpFZkVPOWNCLTZ4TF9xS3hRN0Z0Mzc1cW8?oc=5",
+     "zaman": "2026-12-28T04:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3226,39 +3233,6 @@
      "kaynak": "CNBC World",
      "baslik": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
      "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
-     "zaman": "2026-12-28T04:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Hezbollah confirms death of military chief in Israeli strike",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "The Times of Israel",
-    "article.wn.com",
-    "cyprus-mail.com"
-   ],
-   "ilk": "2026-12-27T16:00+00:00",
-   "son": "2026-12-28T04:15+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "cyprus-mail.com",
-     "baslik": "Hezbollah buries military chief killed in Israeli strike",
-     "link": "https://cyprus-mail.com/2026/12/27/hezbollah-buries-military-chief-killed-in-israeli-strike",
-     "zaman": "2026-12-27T16:00+00:00"
-    },
-    {
-     "kaynak": "article.wn.com",
-     "baslik": "Hezbollah confirms death of military chief in Israeli strike",
-     "link": "https://article.wn.com/view/2026/12/27/Hezbollah_confirms_death_of_military_chief_in_Israeli_strike/",
-     "zaman": "2026-12-27T16:00+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Hezbollah confirms death of military chief in Israeli strike",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQUUwLThJM2lPSjFDbV9qUGtHdVFTVE5BbU1fZlY1QmRCdERSc3dYb1FLNHhJNVVMMEk1RDZCNnJsMDV1c2RjTnhpbVFfSXk4Q2RkYW9lU2pfdVphSS0zeGtZbWlVdHRndWM3WWpvR0JwWmtULVFNdzV3aUVYamp1MFhEUVJERFh0TUFWSlBCbW80aDlScXcwaTRSMWdKRkRDbGIzdjRwelVHdw?oc=5",
      "zaman": "2026-12-28T04:15+00:00"
     }
    ]
@@ -3713,39 +3687,6 @@
      "baslik": "Avengers : Doomsday  propels second biggest Christmas box office weekend",
      "link": "https://www.wgauradio.com/news/business/avengers-doomsday/ROCDEUITDY7DXMAM73FKV5NFPM/",
      "zaman": "2026-12-27T22:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "ABC News - Breaking News, Latest News and Videos",
-    "Al Jazeera",
-    "Reuters"
-   ],
-   "ilk": "2026-12-27T16:21+00:00",
-   "son": "2026-12-27T22:16+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Ebola death toll surpasses 7,000 in DR Congo",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTF80bGljSnJMOS1WVi1vNi1aa0dWQkpsTFhCZ2FQUlZfMWJyM3BxU0pnblZldXlvbExwdTBvcWVodHdSSjJHTGRtSjNGRkdNSnBtWUNRMEJXamJsalhrUGh4SFBTQlRrcnY4UVdqMjFWY0tYaWJpVmxBT3d4S3ZwOHhGYjhkeEtzVUVYanRB0gGTAUFVX3lxTFBVdUFxVkhnVHhKcVc4cVhZRlMtaW15dlB3ejdCMVFCY0dkUUN5amM3T1dDVXpEZVpGZjZySHM4RVgya2VleTFReGZuVmhRSmFmOHNHTS1URE8xWVJiQjE4Zm5SY2RMVkp3elIyemlaSU9xMkNJUnBKa2VtSFNmT0dBanRVdENFRVRVSmdCZDVsbGZWVQ?oc=5",
-     "zaman": "2026-12-27T16:21+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Congo says Ebola outbreak death toll tops 7,000",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5",
-     "zaman": "2026-12-27T20:45+00:00"
-    },
-    {
-     "kaynak": "ABC News - Breaking News, Latest News and Videos",
-     "baslik": "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNanBfWWlKT0hqWkNQRXpsaEZCSmZSbUlGQnVsWUdJRlU4WUpEOGZiWmx1U1JXanhHVDA3OU40bUwxYjN0QXZHWTVBQUx1SU96anlPVlZ5QlhqSl9QZDRnM0lZVllBN2ptOEdzZ0t3eVZ1NjV3WVBEOUlTUUpLZEFFN2t2RG1OdnlkdDU1aE5uLS0yVUVtNUpUSVZfV2FDOWpSOFY0SlgzZmhuYnVZ0gGyAUFVX3lxTE15SWYxS1Q4TTZnYl80Qzd6YUhfSFltWDdoVUlrQ0VTU2VJSXpiZmNtbzNIUjFUTlc2MjBGaWUwZGJGNTBFbTlySV84YjRiX25uakFyWDNlYVRVZTJzR0pEN25WZ1BCeklCOWtsZl9fbE9zb0xBVlJGMmRNLVVKeW1xLW5GbHlLdVVEMXR1RW1ERDhMdzZqOTRRcm5ZUnVXQmJhNEwwQzFXcFkwUlVUTXd3aHc?oc=5",
-     "zaman": "2026-12-27T22:16+00:00"
     }
    ]
   },
@@ -4695,6 +4636,39 @@
      "baslik": "Kim Jong Un Daughter Seen Skiing Down Slope at Newly Opened North Korean Resort – Ghanamma . com",
      "link": "https://www.ghanamma.com/2026/12/27/kim-jong-uns-daughter-seen-skiing-down-slope-at-newly-opened-north-korean-resort-2/",
      "zaman": "2026-12-27T22:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "ABC News - Breaking News, Latest News and Videos",
+    "Al Jazeera",
+    "Reuters"
+   ],
+   "ilk": "2026-12-27T16:21+00:00",
+   "son": "2026-12-27T22:16+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Ebola death toll surpasses 7,000 in DR Congo",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTF80bGljSnJMOS1WVi1vNi1aa0dWQkpsTFhCZ2FQUlZfMWJyM3BxU0pnblZldXlvbExwdTBvcWVodHdSSjJHTGRtSjNGRkdNSnBtWUNRMEJXamJsalhrUGh4SFBTQlRrcnY4UVdqMjFWY0tYaWJpVmxBT3d4S3ZwOHhGYjhkeEtzVUVYanRB0gGTAUFVX3lxTFBVdUFxVkhnVHhKcVc4cVhZRlMtaW15dlB3ejdCMVFCY0dkUUN5amM3T1dDVXpEZVpGZjZySHM4RVgya2VleTFReGZuVmhRSmFmOHNHTS1URE8xWVJiQjE4Zm5SY2RMVkp3elIyemlaSU9xMkNJUnBKa2VtSFNmT0dBanRVdENFRVRVSmdCZDVsbGZWVQ?oc=5",
+     "zaman": "2026-12-27T16:21+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Congo says Ebola outbreak death toll tops 7,000",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5",
+     "zaman": "2026-12-27T20:45+00:00"
+    },
+    {
+     "kaynak": "ABC News - Breaking News, Latest News and Videos",
+     "baslik": "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNanBfWWlKT0hqWkNQRXpsaEZCSmZSbUlGQnVsWUdJRlU4WUpEOGZiWmx1U1JXanhHVDA3OU40bUwxYjN0QXZHWTVBQUx1SU96anlPVlZ5QlhqSl9QZDRnM0lZVllBN2ptOEdzZ0t3eVZ1NjV3WVBEOUlTUUpLZEFFN2t2RG1OdnlkdDU1aE5uLS0yVUVtNUpUSVZfV2FDOWpSOFY0SlgzZmhuYnVZ0gGyAUFVX3lxTE15SWYxS1Q4TTZnYl80Qzd6YUhfSFltWDdoVUlrQ0VTU2VJSXpiZmNtbzNIUjFUTlc2MjBGaWUwZGJGNTBFbTlySV84YjRiX25uakFyWDNlYVRVZTJzR0pEN25WZ1BCeklCOWtsZl9fbE9zb0xBVlJGMmRNLVVKeW1xLW5GbHlLdVVEMXR1RW1ERDhMdzZqOTRRcm5ZUnVXQmJhNEwwQzFXcFkwUlVUTXd3aHc?oc=5",
+     "zaman": "2026-12-27T22:16+00:00"
     }
    ]
   },
@@ -6115,30 +6089,66 @@
    ]
   },
   {
-   "baslik": "Iranian , Cuban FMs discuss U . S . threats amid rising tensions",
+   "baslik": "Japanese education minister resigns over fundraising scandal, second cabinet exit",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "bignewsnetwork.com",
-    "english.news.cn"
+    "Nikkei Asia",
+    "Reuters"
    ],
-   "ilk": "2026-12-27T07:00+00:00",
-   "son": "2026-12-27T07:00+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 5.5,
+   "ilk": "2026-12-28T01:01+00:00",
+   "son": "2026-12-28T04:31+00:00",
+   "hikaye": [],
+   "puan": 5,
    "linkler": [
     {
-     "kaynak": "english.news.cn",
-     "baslik": "Iranian , Cuban FMs discuss U . S . threats amid rising tensions - Xinhua",
-     "link": "https://english.news.cn/20261227/7e25a9455cdb447db3986165fc514552/c.html",
-     "zaman": "2026-12-27T07:00+00:00"
+     "kaynak": "Nikkei Asia",
+     "baslik": "Japan education minister Seki resigns over political fundraising scandal",
+     "link": "https://asia.nikkei.com/politics/japan-education-minister-seki-resigns-over-political-fundraising-scandal",
+     "zaman": "2026-12-28T01:01+00:00"
     },
     {
-     "kaynak": "bignewsnetwork.com",
-     "baslik": "Iranian , Cuban FMs discuss U . S . threats amid rising tensions",
-     "link": "http://www.bignewsnetwork.com/news/279527403/iranian-cuban-fms-discuss-us-threats-amid-rising-tensions",
-     "zaman": "2026-12-27T07:00+00:00"
+     "kaynak": "Reuters",
+     "baslik": "Japanese education minister resigns over fundraising scandal",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVZ3SlAyT0RmY25jRndDMlhibUxkV1ZFdUp2aUdwa09KcW1uQzJLVHFWbmVSOWFiNVJtOW1EdVNCZnpPUlhicmtwR1Y1NlJ0WmZST2xuNW9FRTQ0RDFiRW1ZSkdUSW1naEVVdkFmNGVJaTJ3Sk5CUnl2VTNVRVRodDJpbllpdEJaUUZ6d2pwMFJMUkRXU1hGZkxn?oc=5",
+     "zaman": "2026-12-28T02:31+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Japanese education minister resigns over fundraising scandal, second cabinet exit",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVZ3SlAyT0RmY25jRndDMlhibUxkV1ZFdUp2aUdwa09KcW1uQzJLVHFWbmVSOWFiNVJtOW1EdVNCZnpPUlhicmtwR1Y1NlJ0WmZST2xuNW9FRTQ0RDFiRW1ZSkdUSW1naEVVdkFmNGVJaTJ3Sk5CUnl2VTNVRVRodDJpbllpdEJaUUZ6d2pwMFJMUkRXU1hGZkxn?oc=5",
+     "zaman": "2026-12-28T04:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Hezbollah confirms death of military chief in Israeli strike",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "The Times of Israel",
+    "article.wn.com"
+   ],
+   "ilk": "2026-12-27T09:15+00:00",
+   "son": "2026-12-28T04:15+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Eisenkot, Liberman hail killing of Hezbollah military chief after IDF confirms his death",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS29oMDFWNU5TekpFLVo0YWluZUpkMFJnZlNRMnBnVGFZYU5LenhJbzZuVjBTWWxvX0NqZzFKdjBTRkRMa0YyQjNjZ2YyWWRpV1FJWlpyX1A1RGtiVUFrV2ZoM0gzd3RHVEpyNFMzWTNTWUprRVFsMUlZc3FZb0k4WGVJdDZWLXUzN1FqRFMzWEM3dlRodTRSbHFONXNPZWVkQ0dwOVpudWxHc2tSX29qV2QxVUVnWnFqYVk4ZjcxRHJGckNOMFh0OUFUdkVYQQ?oc=5",
+     "zaman": "2026-12-27T09:15+00:00"
+    },
+    {
+     "kaynak": "article.wn.com",
+     "baslik": "Hezbollah confirms death of military chief in Israeli strike",
+     "link": "https://article.wn.com/view/2026/12/27/Hezbollah_confirms_death_of_military_chief_in_Israeli_strike/",
+     "zaman": "2026-12-27T16:00+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Hezbollah confirms death of military chief in Israeli strike",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQUUwLThJM2lPSjFDbV9qUGtHdVFTVE5BbU1fZlY1QmRCdERSc3dYb1FLNHhJNVVMMEk1RDZCNnJsMDV1c2RjTnhpbVFfSXk4Q2RkYW9lU2pfdVphSS0zeGtZbWlVdHRndWM3WWpvR0JwWmtULVFNdzV3aUVYamp1MFhEUVJERFh0TUFWSlBCbW80aDlScXcwaTRSMWdKRkRDbGIzdjRwelVHdw?oc=5",
+     "zaman": "2026-12-28T04:15+00:00"
     }
    ]
   },
@@ -6216,6 +6226,38 @@
      "kaynak": "The Guardian",
      "baslik": "Deadlock, denial and disowning war: how international law was undermined in 2026",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM0czYkQ1dlN3X25hM3l1WE4xZm1kRUljbVllZHhZYkh2TV9uSDlHVnF3RFVQOW4tTTlWSnpKVGVYdV9KRTRYUUJjQWxqOENjNFIzaTF5bWY1X0plYmpZbkJ4S3FwaEFZRl9XaDhhdUVrMGM3dXFMSkxUNnJIenRJaHptUEkta2IyOUxaN0k5WXotRVA2OExpV0wxRTl4QQ?oc=5",
+     "zaman": "2026-12-28T03:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Hundreds mourn Hezbollah commander killed in Israeli strike",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Reuters",
+    "cyprus-mail.com"
+   ],
+   "ilk": "2026-12-27T10:01+00:00",
+   "son": "2026-12-28T03:46+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+     "zaman": "2026-12-27T10:01+00:00"
+    },
+    {
+     "kaynak": "cyprus-mail.com",
+     "baslik": "Hezbollah buries military chief killed in Israeli strike",
+     "link": "https://cyprus-mail.com/2026/12/27/hezbollah-buries-military-chief-killed-in-israeli-strike",
+     "zaman": "2026-12-27T16:00+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Hundreds mourn Hezbollah commander killed in Israeli strike",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaZkRha2d2YkdLTXpaMnl1MHVDQzBldGNPNVF5Z0hrTWRPOGlFODhyRzZSZDFaLWIwVU5tRk91dGxDYzRLemFKNGtOYUZvYndLYW1ZYjJLNmlyUGRYNkJNUThZemR4Vms?oc=5",
      "zaman": "2026-12-28T03:46+00:00"
     }
    ]
@@ -6405,58 +6447,6 @@
      "baslik": "With Wembanyama out with sprained ankle, Harper, Castle lead Spurs past Hawks, 132-96",
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcW42ZExQaE1hdlJwQkdzSEdpbmZpZUs5QS13S3R4cUJwS3BxSnJQVG5VdmFHcjR3aGlmb1BSSzVkZlRXWVk3a0VHLWEyQlQ1WGFkTE1sNWFxME02Mk1pbC1kWGZOd2FhZ215c2Z2ZHFQWEtIaEx6N0duQkpUQlhJcXdsZw?oc=5",
      "zaman": "2026-12-28T02:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC World",
-    "DW"
-   ],
-   "ilk": "2026-12-27T17:10+00:00",
-   "son": "2026-12-28T02:31+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "DW",
-     "baslik": "Cameroon: Many killed in Tiakola concert crush",
-     "link": "https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-27T17:10+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-     "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-28T02:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Japanese education minister resigns over fundraising scandal",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Nikkei Asia",
-    "Reuters"
-   ],
-   "ilk": "2026-12-28T01:01+00:00",
-   "son": "2026-12-28T02:31+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Nikkei Asia",
-     "baslik": "Japan education minister Seki resigns over political fundraising scandal",
-     "link": "https://asia.nikkei.com/politics/japan-education-minister-seki-resigns-over-political-fundraising-scandal",
-     "zaman": "2026-12-28T01:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Japanese education minister resigns over fundraising scandal",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVZ3SlAyT0RmY25jRndDMlhibUxkV1ZFdUp2aUdwa09KcW1uQzJLVHFWbmVSOWFiNVJtOW1EdVNCZnpPUlhicmtwR1Y1NlJ0WmZST2xuNW9FRTQ0RDFiRW1ZSkdUSW1naEVVdkFmNGVJaTJ3Sk5CUnl2VTNVRVRodDJpbllpdEJaUUZ6d2pwMFJMUkRXU1hGZkxn?oc=5",
-     "zaman": "2026-12-28T02:31+00:00"
     }
    ]
   },
@@ -7109,28 +7099,89 @@
    ]
   },
   {
-   "baslik": "The Best \"Magnificent Seven\" Stocks to Buy With $1,000 Right Now",
-   "kaynak_sayisi": 2,
+   "baslik": "Trump Won't Block Chip Bill, Megaspeed Charged in Singapore, More",
+   "kaynak_sayisi": 1,
    "kaynaklar": [
-    "The Motley Fool",
-    "fool.com"
+    "Bloomberg.com"
    ],
-   "ilk": "2026-12-27T16:00+00:00",
-   "son": "2026-12-27T22:16+00:00",
-   "hikaye": [],
-   "puan": 5,
+   "ilk": "2026-12-28T00:16+00:00",
+   "son": "2026-12-28T04:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 4.5,
    "linkler": [
     {
-     "kaynak": "fool.com",
-     "baslik": "The 3 Best Healthcare Stocks to Buy With $500 Right Now",
-     "link": "https://www.fool.com/investing/2026/12/27/best-stocks-to-buy-with-500-right-now-lilly-abbvie-intuitive-surgical/",
-     "zaman": "2026-12-27T16:00+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Trump: Won't Block Chip Bill, Fox: Trump Cites Cuba Threats, More",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTlUyalVfZE9XN1d3M0ZXQ3NVUGM2LUlNZXZKWGRkWXVidlJ3VnRSbWZxTFZ6WUhLOGt3U0ZNTWFmTlFnY2czM2FUYWNibkNyUjQ4b1JJUDBBc3RpblpCWnp0V2lNbG5QQmhrMTdXT1pOVUNwc0ZUVlFHZG4zM0ZJNlNLX2xaQzBNWTJ2X3ktNDFaU1hMX0FsZWVDS21nZHc0NW81TW5VWGdYdw?oc=5",
+     "zaman": "2026-12-28T00:16+00:00"
     },
     {
-     "kaynak": "The Motley Fool",
-     "baslik": "The Best \"Magnificent Seven\" Stocks to Buy With $1,000 Right Now",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTl9GWnlkT3hLZlpXeGlUbUcwSGhyVUx1dXdnNGo4a1NOZUpIWnoxUXFOdFJmb1lHb0lncVFoTWFDRlE5RjRpdUNHSFlfSUQ1SkRXb2IwOHJNUWtHTGJKdFVqb0dYV2RDUTJkZ3ZSbGtqdE1hUnhpWW04UUYyb1JFd1VFZFlxckJRMFZfeWc5SFRzZlBZYmhsX2dCR05oc0sxQ3FvOFJn?oc=5",
-     "zaman": "2026-12-27T22:16+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Trump: Won't Block Chip Bill, Singapore Charges Megaspeed, More",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM3I2Mnpzc0lraW91TjhlemxDYnRtSV9VdUc0bnlQRXJib2RMeHozUFowUVEySWxGbWt3YXl3ajBpX2h3aWtfYzFxbktST1dNZEtSajBjbU1ZakljYjRlb0ZXdXNhNHVQMXdNZ0s3djBrb2FOcnJJUXMxQWxUdE9rUF9ScG85VGpmR3Y3cUtVMVA0SEt3SkZpUEJCNzhoWUpFYTFneEMyRVRSd0lK?oc=5",
+     "zaman": "2026-12-28T03:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Trump to Let Chip Bill Take Effect, Singapore Charges Megaspeed, More",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaDFma0pTME51MUJ1MUxoaHk5THFSNkdnaGJ0b1pYb012NUxIYzZxdzJNOW4zeW4yd1ZiLW1KaFA2UXdCemZQa0t2S2FMdHVMRktaR3FmR2pCQ25EUlRHeldod1NHMWR6akJxUWtJR1NhMU81eVBMckFqZUlTS0FONzhPbWlVcFNGemQyOUI5dVdZZ0FkM1ZpVkJ3ekJ4T28zM005T28yMUw0SFRyaVNB?oc=5",
+     "zaman": "2026-12-28T03:46+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Trump Won't Block Chip Bill, Megaspeed Charged in Singapore, More",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT3hFWWtPUGZ3R1FfdUN6ZWcwRXBZeXpzeFdPTlk0alRJS3JBUW5kQjFwNmdyaUtHaEhMX0poWXltN0NydUlUc3lLV0dYQVFUd0twNnd2NEl5WGlmdXVjMkxXQ09KZnhlNVN1Q1RCVlVNV3U5T1FxWFFmNm1EMmFBb2pOcEl6anY4Ykp0djB6WnM2Z0J0d212WmFKQ2pDejR6cVdJc2ZwOGVOUQ?oc=5",
+     "zaman": "2026-12-28T04:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Gold drops over 1% as Fed rate-hike bets, firm dollar weigh",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-28T03:01+00:00",
+   "son": "2026-12-28T04:31+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Gold slips as firm dollar, Fed rate-hike bets weigh",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
+     "zaman": "2026-12-28T03:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Gold drops over 1% as Fed rate-hike bets, firm dollar weigh",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
+     "zaman": "2026-12-28T04:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump calls Taiwan part of China in social media post",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Reuters"
+   ],
+   "ilk": "2026-12-28T04:31+00:00",
+   "son": "2026-12-28T04:31+00:00",
+   "hikaye": [
+    "tayvan-siyaset"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Trump calls Taiwan part of China in social media post",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5",
+     "zaman": "2026-12-28T04:31+00:00"
     }
    ]
   },
@@ -7216,27 +7267,6 @@
      "kaynak": "Euronews",
      "baslik": "Kazakhstan's 1 GW Data Center Valley project moves forward amid energy and environmental concerns",
      "link": "https://www.euronews.com/2026/12/27/kazakhstans-1-gw-data-center-valley-project-moves-forward-amid-energy-and-environmental-co",
-     "zaman": "2026-12-28T04:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Europe’s ‘Made in Europe’ Rules Could Put Morocco’s Industrial Boom at Risk",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-28T04:15+00:00",
-   "son": "2026-12-28T04:15+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Europe’s ‘Made in Europe’ Rules Could Put Morocco’s Industrial Boom at Risk",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaXFCTG83bW1NV0tCS1dDUjc5cEtrUkZmTjh2ekprVTgwMjhfR0NTTC14dWFrZGk4N0NFS1U5cUkwLU9PQy10WHJmUGxpbVRhYmlkU0FubzdnOU1qWkRfNzNzTFY3SGZ5Z0hMd3llZXRZanprRExaYjJCZGZ2TTg5TGR6ZDV5VHVDa2dHOHM4YzNaVVdlZlBON0NjZXlodVpoS2ZtS19BRQ?oc=5",
      "zaman": "2026-12-28T04:15+00:00"
     }
    ]
