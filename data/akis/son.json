@@ -1,18 +1,11 @@
 {
- "guncelleme": "2026-12-28T12:01+00:00",
+ "guncelleme": "2026-12-28T12:16+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2002,
+ "kume_sayisi": 2028,
  "hatali_akislar": {
-  "Times of Israel": "HTTP Error 503: Service Unavailable",
-  "Middle East Eye": "HTTP Error 503: Service Unavailable",
-  "Google News: Reuters": "HTTP Error 503: Service Unavailable",
-  "Google News: AP": "HTTP Error 503: Service Unavailable",
-  "Google News: Bloomberg": "HTTP Error 503: Service Unavailable",
-  "Google News TR": "HTTP Error 503: Service Unavailable",
-  "Google News World": "HTTP Error 503: Service Unavailable",
-  "Google News Business": "HTTP Error 503: Service Unavailable"
+  "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 254,
+ "iki_kaynakli": 247,
  "kumeler": [
   {
    "baslik": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
@@ -236,14 +229,86 @@
    ]
   },
   {
-   "baslik": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+   "baslik": "Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
    "kaynak_sayisi": 22,
    "kaynaklar": [
+    "Al Jazeera",
+    "France 24",
+    "PBS",
+    "bournemouthecho.co.uk",
+    "cotswoldjournal.co.uk",
+    "countypress.co.uk",
+    "dailyadvance.com",
+    "dunmowbroadcast.co.uk",
+    "gazetteandherald.co.uk",
+    "guardian-series.co.uk",
+    "hillingdontimes.co.uk",
+    "idahostatejournal.com"
+   ],
+   "ilk": "2026-12-27T22:45+00:00",
+   "son": "2026-12-28T12:16+00:00",
+   "hikaye": [],
+   "puan": 45,
+   "linkler": [
+    {
+     "kaynak": "PBS",
+     "baslik": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS0lJaHY2bjBBbjdqQkdVMXU5UXBnSHpkaTd5SXhRcV9LSE45YjdLNENZZndIZDhYcnktak5DbGpRRTlOQXhHZDI3OW15b1BJTGIyYlp5bm5kU0hNRkkxUDNZQUtxTFg4bk00WUZjWThZR2FkZHk0SU9Ta0RUenRQWEhyWTRxZjFWWXhESVRWSm1qNWg2THMzOW5kOW5FNTZlNWViT1MzQm5iZ2VXSWVjemFJUGI0UGhhZGtoUjkxYTU?oc=5",
+     "zaman": "2026-12-28T01:45+00:00"
+    },
+    {
+     "kaynak": "bournemouthecho.co.uk",
+     "baslik": "Student movement declares Radomir Saicic winner of Serbian presidential election",
+     "link": "https://www.bournemouthecho.co.uk/news/national/26848993.student-movement-declares-radomir-saicic-winner-serbian-presidential-election/",
+     "zaman": "2026-12-28T03:30+00:00"
+    },
+    {
+     "kaynak": "irvinetimes.com",
+     "baslik": "Student movement declares Radomir Saicic winner of Serbian presidential election",
+     "link": "https://www.irvinetimes.com/news/national/26848993.student-movement-declares-radomir-saicic-winner-serbian-presidential-election/",
+     "zaman": "2026-12-28T03:30+00:00"
+    },
+    {
+     "kaynak": "dunmowbroadcast.co.uk",
+     "baslik": "Student movement declares Radomir Saicic winner of Serbian presidential election",
+     "link": "https://www.dunmowbroadcast.co.uk/news/national/26848993.student-movement-declares-radomir-saicic-winner-serbian-presidential-election/",
+     "zaman": "2026-12-28T04:15+00:00"
+    },
+    {
+     "kaynak": "dailyadvance.com",
+     "baslik": "Serbia student movement says its candidate Radomir Saicic won the presidential election",
+     "link": "http://www.dailyadvance.com/news/world/serbias-student-movement-says-its-candidate-radomir-saicic-won-the-presidential-election/article_264cc0c3-489e-533a-aea1-d48389eef68d.html",
+     "zaman": "2026-12-28T04:15+00:00"
+    },
+    {
+     "kaynak": "idahostatejournal.com",
+     "baslik": "Serbia student movement says its candidate Radomir Saicic won the presidential election",
+     "link": "http://www.idahostatejournal.com/news/national/serbias-student-movement-says-its-candidate-radomir-saicic-won-the-presidential-election/article_4cac150b-7066-5593-bc79-6696cfac4714.html",
+     "zaman": "2026-12-28T09:45+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+     "link": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+     "zaman": "2026-12-28T12:16+00:00"
+    },
+    {
+     "kaynak": "© Marko Drobnjakovic, AP",
+     "baslik": "Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+     "link": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+     "zaman": "2026-12-28T12:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+   "kaynak_sayisi": 21,
+   "kaynaklar": [
     "Anadolu (EN)",
+    "NPR World",
     "ghanamma.com",
     "iowapublicradio.org",
     "kansaspublicradio.org",
-    "kgou.org",
     "klcc.org",
     "knpr.org",
     "kpbs.org",
@@ -253,16 +318,10 @@
     "kuaf.com"
    ],
    "ilk": "2026-12-27T22:45+00:00",
-   "son": "2026-12-28T00:30+00:00",
+   "son": "2026-12-28T12:16+00:00",
    "hikaye": [],
-   "puan": 44,
+   "puan": 43,
    "linkler": [
-    {
-     "kaynak": "ghanamma.com",
-     "baslik": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle – Ghanamma . com",
-     "link": "https://www.ghanamma.com/2026/12/27/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle-5/",
-     "zaman": "2026-12-28T00:00+00:00"
-    },
     {
      "kaynak": "knpr.org",
      "baslik": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
@@ -304,84 +363,18 @@
      "baslik": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
      "link": "https://kansaspublicradio.org/npr-news/2026-12-27/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
      "zaman": "2026-12-28T00:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Serbia student movement says its candidate Radomir Saicic won the presidential election",
-   "kaynak_sayisi": 21,
-   "kaynaklar": [
-    "AP News",
-    "Anadolu (EN)",
-    "PBS",
-    "bournemouthecho.co.uk",
-    "cotswoldjournal.co.uk",
-    "countypress.co.uk",
-    "dailyadvance.com",
-    "dunmowbroadcast.co.uk",
-    "gazetteandherald.co.uk",
-    "guardian-series.co.uk",
-    "hillingdontimes.co.uk",
-    "idahostatejournal.com"
-   ],
-   "ilk": "2026-12-27T21:31+00:00",
-   "son": "2026-12-28T09:45+00:00",
-   "hikaye": [],
-   "puan": 43,
-   "linkler": [
-    {
-     "kaynak": "redditchadvertiser.co.uk",
-     "baslik": "Student movement declares Radomir Saicic winner of Serbian presidential election",
-     "link": "https://www.redditchadvertiser.co.uk/news/national/26848993.student-movement-declares-radomir-saicic-winner-serbian-presidential-election/",
-     "zaman": "2026-12-28T00:30+00:00"
     },
     {
-     "kaynak": "cotswoldjournal.co.uk",
-     "baslik": "Student movement declares Radomir Saicic winner of Serbian presidential election",
-     "link": "https://www.cotswoldjournal.co.uk/news/national/26848993.student-movement-declares-radomir-saicic-winner-serbian-presidential-election/",
-     "zaman": "2026-12-28T00:30+00:00"
-    },
-    {
-     "kaynak": "PBS",
-     "baslik": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS0lJaHY2bjBBbjdqQkdVMXU5UXBnSHpkaTd5SXhRcV9LSE45YjdLNENZZndIZDhYcnktak5DbGpRRTlOQXhHZDI3OW15b1BJTGIyYlp5bm5kU0hNRkkxUDNZQUtxTFg4bk00WUZjWThZR2FkZHk0SU9Ta0RUenRQWEhyWTRxZjFWWXhESVRWSm1qNWg2THMzOW5kOW5FNTZlNWViT1MzQm5iZ2VXSWVjemFJUGI0UGhhZGtoUjkxYTU?oc=5",
-     "zaman": "2026-12-28T01:45+00:00"
-    },
-    {
-     "kaynak": "bournemouthecho.co.uk",
-     "baslik": "Student movement declares Radomir Saicic winner of Serbian presidential election",
-     "link": "https://www.bournemouthecho.co.uk/news/national/26848993.student-movement-declares-radomir-saicic-winner-serbian-presidential-election/",
-     "zaman": "2026-12-28T03:30+00:00"
-    },
-    {
-     "kaynak": "irvinetimes.com",
-     "baslik": "Student movement declares Radomir Saicic winner of Serbian presidential election",
-     "link": "https://www.irvinetimes.com/news/national/26848993.student-movement-declares-radomir-saicic-winner-serbian-presidential-election/",
-     "zaman": "2026-12-28T03:30+00:00"
-    },
-    {
-     "kaynak": "dunmowbroadcast.co.uk",
-     "baslik": "Student movement declares Radomir Saicic winner of Serbian presidential election",
-     "link": "https://www.dunmowbroadcast.co.uk/news/national/26848993.student-movement-declares-radomir-saicic-winner-serbian-presidential-election/",
-     "zaman": "2026-12-28T04:15+00:00"
-    },
-    {
-     "kaynak": "dailyadvance.com",
-     "baslik": "Serbia student movement says its candidate Radomir Saicic won the presidential election",
-     "link": "http://www.dailyadvance.com/news/world/serbias-student-movement-says-its-candidate-radomir-saicic-won-the-presidential-election/article_264cc0c3-489e-533a-aea1-d48389eef68d.html",
-     "zaman": "2026-12-28T04:15+00:00"
-    },
-    {
-     "kaynak": "idahostatejournal.com",
-     "baslik": "Serbia student movement says its candidate Radomir Saicic won the presidential election",
-     "link": "http://www.idahostatejournal.com/news/national/serbias-student-movement-says-its-candidate-radomir-saicic-won-the-presidential-election/article_4cac150b-7066-5593-bc79-6696cfac4714.html",
-     "zaman": "2026-12-28T09:45+00:00"
+     "kaynak": "NPR World",
+     "baslik": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+     "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+     "zaman": "2026-12-28T12:16+00:00"
     }
    ]
   },
   {
    "baslik": "Trump abandons pledge to sign chip bill , leaving China export curbs to take effect",
-   "kaynak_sayisi": 19,
+   "kaynak_sayisi": 20,
    "kaynaklar": [
     "abc3340.com",
     "abcnews4.com",
@@ -393,8 +386,8 @@
     "katu.com",
     "komonews.com",
     "krcgtv.com",
-    "midmichigannow.com",
-    "myfox28columbus.com"
+    "mexicostar.com",
+    "midmichigannow.com"
    ],
    "ilk": "2026-12-27T22:45+00:00",
    "son": "2026-12-28T04:15+00:00",
@@ -402,14 +395,8 @@
     "abd-cin-teknoloji",
     "yz-ekonomisi"
    ],
-   "puan": 39.5,
+   "puan": 41.5,
    "linkler": [
-    {
-     "kaynak": "abc3340.com",
-     "baslik": "Trump abandons pledge to sign chip bill , leaving China export curbs to take effect",
-     "link": "https://abc3340.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
-     "zaman": "2026-12-28T03:30+00:00"
-    },
     {
      "kaynak": "midmichigannow.com",
      "baslik": "Trump abandons pledge to sign chip bill , leaving China export curbs to take effect",
@@ -444,6 +431,12 @@
      "kaynak": "katu.com",
      "baslik": "Trump abandons pledge to sign chip bill , leaving China export curbs to take effect",
      "link": "https://katu.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
+     "zaman": "2026-12-28T04:15+00:00"
+    },
+    {
+     "kaynak": "mexicostar.com",
+     "baslik": "Citing pressure of  damaging ties with China , Trump refuses to sign AI Chip export control bill , allows it to take effect",
+     "link": "http://www.mexicostar.com/news/279528613/citing-pressure-of-damaging-ties-with-china-trump-refuses-to-sign-ai-chip-export-control-bill-allows-it-to-take-effect",
      "zaman": "2026-12-28T04:15+00:00"
     },
     {
@@ -674,6 +667,80 @@
    ]
   },
   {
+   "baslik": "Trump says he wont sign chips export control bill but it will become law without him – Sentinel and Enterprise",
+   "kaynak_sayisi": 15,
+   "kaynaklar": [
+    "AP News",
+    "Anadolu (EN)",
+    "CNBC Top",
+    "CNBC World",
+    "aol.com",
+    "arabnews.com",
+    "breitbart.com",
+    "dailyadvance.com",
+    "dailynews.com",
+    "goskagit.com",
+    "idahostatejournal.com",
+    "kelo.com"
+   ],
+   "ilk": "2026-12-27T22:45+00:00",
+   "son": "2026-12-28T05:45+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 31.5,
+   "linkler": [
+    {
+     "kaynak": "idahostatejournal.com",
+     "baslik": "Trump says he wont sign chips export control bill but it will become law without him",
+     "link": "http://www.idahostatejournal.com/news/national/trump-says-he-won-t-sign-chips-export-control-bill-but-it-will-become-law/article_71095872-932a-539c-8f48-bdb8ca57b2da.html",
+     "zaman": "2026-12-28T00:00+00:00"
+    },
+    {
+     "kaynak": "post-gazette.com",
+     "baslik": "Trump says he wont sign chips export control bill but it can become law without him",
+     "link": "https://www.post-gazette.com/nation-world/trump-export-controls-computer-chips-law-4XKK6CDEIU5Y63UU4U5FQOI4XU/",
+     "zaman": "2026-12-28T00:00+00:00"
+    },
+    {
+     "kaynak": "arabnews.com",
+     "baslik": "Arab News | Trump says he wont sign chips export control bill but it can become law without him",
+     "link": "https://www.arabnews.com/world/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him-3017990",
+     "zaman": "2026-12-28T00:00+00:00"
+    },
+    {
+     "kaynak": "goskagit.com",
+     "baslik": "Trump says he wont sign chips export control bill but it will become law without him | National News",
+     "link": "http://www.goskagit.com/news/nation/trump-says-he-won-t-sign-chips-export-control-bill-but-it-will-become-law/article_36956953-cb8d-5123-96bc-ad378ed0f440.html",
+     "zaman": "2026-12-28T00:00+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Trump says he won’t sign chips export control bill but it will become law without him",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5",
+     "zaman": "2026-12-28T00:16+00:00"
+    },
+    {
+     "kaynak": "breitbart.com",
+     "baslik": "Trump says he wont sign chips export control bill but it will become law without him",
+     "link": "https://www.breitbart.com/news/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/",
+     "zaman": "2026-12-28T03:30+00:00"
+    },
+    {
+     "kaynak": "dailyadvance.com",
+     "baslik": "Trump says he wont sign chips export control bill but it will become law without him | National & World",
+     "link": "http://www.dailyadvance.com/news/national/trump-says-he-won-t-sign-chips-export-control-bill-but-it-will-become-law/article_bc068a94-db5b-5a9a-a86c-ac48ba9f7a49.html",
+     "zaman": "2026-12-28T04:15+00:00"
+    },
+    {
+     "kaynak": "sentinelandenterprise.com",
+     "baslik": "Trump says he wont sign chips export control bill but it will become law without him – Sentinel and Enterprise",
+     "link": "https://www.sentinelandenterprise.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him/",
+     "zaman": "2026-12-28T05:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Donald Trump says US has launched  precision strike  against Cuba",
    "kaynak_sayisi": 15,
    "kaynaklar": [
@@ -820,81 +887,6 @@
    ]
   },
   {
-   "baslik": "Trump refuses to sign chip export controls but lets them become law",
-   "kaynak_sayisi": 14,
-   "kaynaklar": [
-    "Euronews",
-    "euronews.com",
-    "fox2detroit.com",
-    "fox32chicago.com",
-    "israelnationalnews.com",
-    "kcci.com",
-    "kmbc.com",
-    "ksbw.com",
-    "straitstimes.com",
-    "telecom.economictimes.indiatimes.com",
-    "thepaper24-7.com",
-    "wdsu.com"
-   ],
-   "ilk": "2026-12-27T22:45+00:00",
-   "son": "2026-12-28T07:45+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 30.5,
-   "linkler": [
-    {
-     "kaynak": "ksbw.com",
-     "baslik": "Trump wont sign chips export control bill",
-     "link": "https://www.ksbw.com/article/trump-chips-export-control-bill-china/74799377",
-     "zaman": "2026-12-28T00:30+00:00"
-    },
-    {
-     "kaynak": "telecom.economictimes.indiatimes.com",
-     "baslik": "Trump Chip Export Control Bill : Trump Wont Sign Chip Export Control Bill but Will Let It Become Law , ETTelecom",
-     "link": "https://telecom.economictimes.indiatimes.com/news/policy/trump-says-he-wont-sign-chip-export-control-bill-but-will-allow-it-to-become-law/137095071",
-     "zaman": "2026-12-28T05:45+00:00"
-    },
-    {
-     "kaynak": "thepaper24-7.com",
-     "baslik": "Trump Wont Sign AI Chip Export Bill but Lets It Become Law",
-     "link": "https://thepaper24-7.com/2026/12/trump-wont-sign-chip-export-bill/",
-     "zaman": "2026-12-28T05:45+00:00"
-    },
-    {
-     "kaynak": "fox32chicago.com",
-     "baslik": "Trump says he wont sign new chip export bill , but he wont veto it either",
-     "link": "https://www.fox32chicago.com/news/trump-says-he-wont-sign-new-chip-export-bill-he-wont-veto-either",
-     "zaman": "2026-12-28T05:45+00:00"
-    },
-    {
-     "kaynak": "israelnationalnews.com",
-     "baslik": "Trump refuses to sign chip export bill but lets it become law",
-     "link": "https://www.israelnationalnews.com/news/439729",
-     "zaman": "2026-12-28T05:45+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Trump refuses to sign chip export controls but lets them become law",
-     "link": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
-     "zaman": "2026-12-28T05:46+00:00"
-    },
-    {
-     "kaynak": "fox2detroit.com",
-     "baslik": "Trump says he wont sign new chip export bill , but he wont veto it either",
-     "link": "https://www.fox2detroit.com/news/trump-says-he-wont-sign-new-chip-export-bill-he-wont-veto-either",
-     "zaman": "2026-12-28T07:00+00:00"
-    },
-    {
-     "kaynak": "euronews.com",
-     "baslik": "Trump refuses to sign chip export controls but lets them become law",
-     "link": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
-     "zaman": "2026-12-28T07:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Democrats Lay Groundwork For Trump Investigations | News Radio 105 . 5 WERC",
    "kaynak_sayisi": 15,
    "kaynaklar": [
@@ -967,76 +959,76 @@
    ]
   },
   {
-   "baslik": "Trump says he wont sign chips export control bill but it will become law without him – Sentinel and Enterprise",
-   "kaynak_sayisi": 14,
+   "baslik": "Trump lets chip export control bill targeting China become law without signing - Philippine Canadian Inquirer Nationwide Filipino Newspaper",
+   "kaynak_sayisi": 11,
    "kaynaklar": [
-    "AP News",
-    "Yahoo",
-    "aol.com",
-    "arabnews.com",
-    "breitbart.com",
-    "dailyadvance.com",
-    "dailygazette.com",
-    "dailynews.com",
-    "goskagit.com",
-    "idahostatejournal.com",
-    "post-gazette.com",
-    "sentinelandenterprise.com"
+    "Bloomberg.com",
+    "Nikkei Asia",
+    "asia.nikkei.com",
+    "canadianinquirer.net",
+    "dailyadvertiser.com.au",
+    "newcastleherald.com.au",
+    "siliconangle.com",
+    "singletonargus.com.au",
+    "telecom.economictimes.indiatimes.com",
+    "theadvocate.com.au",
+    "thepaper24-7.com"
    ],
-   "ilk": "2026-12-27T22:01+00:00",
-   "son": "2026-12-28T05:45+00:00",
+   "ilk": "2026-12-27T23:46+00:00",
+   "son": "2026-12-28T08:00+00:00",
    "hikaye": [
-    "abd-cin-teknoloji"
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
    ],
-   "puan": 29.5,
+   "puan": 24.5,
    "linkler": [
     {
-     "kaynak": "idahostatejournal.com",
-     "baslik": "Trump says he wont sign chips export control bill but it will become law without him",
-     "link": "http://www.idahostatejournal.com/news/national/trump-says-he-won-t-sign-chips-export-control-bill-but-it-will-become-law/article_71095872-932a-539c-8f48-bdb8ca57b2da.html",
+     "kaynak": "newcastleherald.com.au",
+     "baslik": "Trump to allow China AI chip export bill to become law",
+     "link": "https://www.newcastleherald.com.au/story/9414400/trump-to-allow-china-ai-chip-export-bill-to-become-law/",
      "zaman": "2026-12-28T00:00+00:00"
     },
     {
-     "kaynak": "post-gazette.com",
-     "baslik": "Trump says he wont sign chips export control bill but it can become law without him",
-     "link": "https://www.post-gazette.com/nation-world/trump-export-controls-computer-chips-law-4XKK6CDEIU5Y63UU4U5FQOI4XU/",
+     "kaynak": "singletonargus.com.au",
+     "baslik": "Trump to allow China AI chip export bill to become law",
+     "link": "https://www.singletonargus.com.au/story/9414400/trump-to-allow-china-ai-chip-export-bill-to-become-law/",
      "zaman": "2026-12-28T00:00+00:00"
     },
     {
-     "kaynak": "arabnews.com",
-     "baslik": "Arab News | Trump says he wont sign chips export control bill but it can become law without him",
-     "link": "https://www.arabnews.com/world/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him-3017990",
-     "zaman": "2026-12-28T00:00+00:00"
+     "kaynak": "Nikkei Asia",
+     "baslik": "Trump says he will let China chip curb bill become law without signing it",
+     "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-he-will-let-china-chip-curb-bill-become-law-without-signing-it",
+     "zaman": "2026-12-28T01:16+00:00"
     },
     {
-     "kaynak": "goskagit.com",
-     "baslik": "Trump says he wont sign chips export control bill but it will become law without him | National News",
-     "link": "http://www.goskagit.com/news/nation/trump-says-he-won-t-sign-chips-export-control-bill-but-it-will-become-law/article_36956953-cb8d-5123-96bc-ad378ed0f440.html",
-     "zaman": "2026-12-28T00:00+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Trump says he won’t sign chips export control bill but it will become law without him",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5",
-     "zaman": "2026-12-28T00:16+00:00"
-    },
-    {
-     "kaynak": "breitbart.com",
-     "baslik": "Trump says he wont sign chips export control bill but it will become law without him",
-     "link": "https://www.breitbart.com/news/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/",
+     "kaynak": "siliconangle.com",
+     "baslik": "Trump flip - flops on chip export bill , says he wont sign it after all , but will allow it to become law",
+     "link": "https://siliconangle.com/2026/12/27/trump-flip-flops-on-chip-export-bill-says-he-wont-sign-it-after-all-but-will-allow-it-to-become-law/",
      "zaman": "2026-12-28T03:30+00:00"
     },
     {
-     "kaynak": "dailyadvance.com",
-     "baslik": "Trump says he wont sign chips export control bill but it will become law without him | National & World",
-     "link": "http://www.dailyadvance.com/news/national/trump-says-he-won-t-sign-chips-export-control-bill-but-it-will-become-law/article_bc068a94-db5b-5a9a-a86c-ac48ba9f7a49.html",
+     "kaynak": "asia.nikkei.com",
+     "baslik": "Trump says he will let China chip curb bill become law without signing it",
+     "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-he-will-let-china-chip-curb-bill-become-law-without-signing-it",
      "zaman": "2026-12-28T04:15+00:00"
     },
     {
-     "kaynak": "sentinelandenterprise.com",
-     "baslik": "Trump says he wont sign chips export control bill but it will become law without him – Sentinel and Enterprise",
-     "link": "https://www.sentinelandenterprise.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him/",
+     "kaynak": "telecom.economictimes.indiatimes.com",
+     "baslik": "Trump Chip Export Control Bill : Trump Wont Sign Chip Export Control Bill but Will Let It Become Law , ETTelecom",
+     "link": "https://telecom.economictimes.indiatimes.com/news/policy/trump-says-he-wont-sign-chip-export-control-bill-but-will-allow-it-to-become-law/137095071",
      "zaman": "2026-12-28T05:45+00:00"
+    },
+    {
+     "kaynak": "thepaper24-7.com",
+     "baslik": "Trump Wont Sign AI Chip Export Bill but Lets It Become Law",
+     "link": "https://thepaper24-7.com/2026/12/trump-wont-sign-chip-export-bill/",
+     "zaman": "2026-12-28T05:45+00:00"
+    },
+    {
+     "kaynak": "canadianinquirer.net",
+     "baslik": "Trump lets chip export control bill targeting China become law without signing - Philippine Canadian Inquirer Nationwide Filipino Newspaper",
+     "link": "https://canadianinquirer.net/2026/12/28/trump-lets-chip-export-control-bill-targeting-china-become-law-without-signing/",
+     "zaman": "2026-12-28T08:00+00:00"
     }
    ]
   },
@@ -1184,10 +1176,81 @@
    ]
   },
   {
-   "baslik": "Democrats and Republicans warn against attack on Cuba",
-   "kaynak_sayisi": 10,
+   "baslik": "Trump says he wont sign new chip export bill , but he wont veto it either",
+   "kaynak_sayisi": 9,
    "kaynaklar": [
-    "bordermail.com.au",
+    "DW",
+    "fox2detroit.com",
+    "fox32chicago.com",
+    "kcci.com",
+    "kmbc.com",
+    "ksbw.com",
+    "therightscoop.com",
+    "wdsu.com",
+    "wgal.com"
+   ],
+   "ilk": "2026-12-28T00:00+00:00",
+   "son": "2026-12-28T07:00+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 20.5,
+   "linkler": [
+    {
+     "kaynak": "wgal.com",
+     "baslik": "Trump wont sign chips export control bill",
+     "link": "https://www.wgal.com/article/trump-chips-export-control-bill-china/74799377",
+     "zaman": "2026-12-28T00:00+00:00"
+    },
+    {
+     "kaynak": "kcci.com",
+     "baslik": "Trump wont sign chips export control bill",
+     "link": "https://www.kcci.com/article/trump-chips-export-control-bill-china/74799377",
+     "zaman": "2026-12-28T00:00+00:00"
+    },
+    {
+     "kaynak": "kmbc.com",
+     "baslik": "Trump wont sign chips export control bill",
+     "link": "https://www.kmbc.com/article/trump-chips-export-control-bill-china/74799377",
+     "zaman": "2026-12-28T00:00+00:00"
+    },
+    {
+     "kaynak": "wdsu.com",
+     "baslik": "Trump wont sign chips export control bill",
+     "link": "https://www.wdsu.com/article/trump-chips-export-control-bill-china/74799377",
+     "zaman": "2026-12-28T00:30+00:00"
+    },
+    {
+     "kaynak": "ksbw.com",
+     "baslik": "Trump wont sign chips export control bill",
+     "link": "https://www.ksbw.com/article/trump-chips-export-control-bill-china/74799377",
+     "zaman": "2026-12-28T00:30+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "US: Trump rejects export controls bill on AI chips, but allows passage",
+     "link": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-28T04:52+00:00"
+    },
+    {
+     "kaynak": "fox32chicago.com",
+     "baslik": "Trump says he wont sign new chip export bill , but he wont veto it either",
+     "link": "https://www.fox32chicago.com/news/trump-says-he-wont-sign-new-chip-export-bill-he-wont-veto-either",
+     "zaman": "2026-12-28T05:45+00:00"
+    },
+    {
+     "kaynak": "fox2detroit.com",
+     "baslik": "Trump says he wont sign new chip export bill , but he wont veto it either",
+     "link": "https://www.fox2detroit.com/news/trump-says-he-wont-sign-new-chip-export-bill-he-wont-veto-either",
+     "zaman": "2026-12-28T07:00+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Democrats and Republicans warn against attack on Cuba",
+   "kaynak_sayisi": 9,
+   "kaynaklar": [
     "centralwesterndaily.com.au",
     "cphpost.dk",
     "dailyadvertiser.com.au",
@@ -1201,7 +1264,7 @@
    "ilk": "2026-12-27T22:45+00:00",
    "son": "2026-12-28T08:15+00:00",
    "hikaye": [],
-   "puan": 21,
+   "puan": 19,
    "linkler": [
     {
      "kaynak": "dailyadvertiser.com.au",
@@ -1320,76 +1383,6 @@
      "baslik": "Asian shares and US futures slip , while oil prices rise as a tumultuous year winds down",
      "link": "https://www.aol.com/articles/asian-shares-us-futures-slip-051340000.html",
      "zaman": "2026-12-28T09:00+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trump lets chip export control bill targeting China become law without signing - Philippine Canadian Inquirer Nationwide Filipino Newspaper",
-   "kaynak_sayisi": 8,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "CNBC Top",
-    "CNBC World",
-    "Nikkei Asia",
-    "Reuters",
-    "asia.nikkei.com",
-    "canadianinquirer.net",
-    "kelo.com"
-   ],
-   "ilk": "2026-12-27T21:46+00:00",
-   "son": "2026-12-28T08:00+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 18.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Trump says he will let export-control bill become law without his signature",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
-     "zaman": "2026-12-27T21:46+00:00"
-    },
-    {
-     "kaynak": "kelo.com",
-     "baslik": "Trump says he will let export - control bill become law without his signature",
-     "link": "https://kelo.com/2026/12/27/trump-says-he-will-let-export-control-bill-become-law-without-his-signature/",
-     "zaman": "2026-12-27T22:45+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Trump says he will let export-control bill become law without his signature",
-     "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-     "zaman": "2026-12-27T22:46+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Trump says he will let export-control bill become law without his signature",
-     "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-     "zaman": "2026-12-27T22:46+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Trump says he will let US chip export controls bill become law without his signature",
-     "link": "https://www.aa.com.tr/en/americas/trump-says-he-will-let-us-chip-export-controls-bill-become-law-without-his-signature/4172806",
-     "zaman": "2026-12-27T23:01+00:00"
-    },
-    {
-     "kaynak": "Nikkei Asia",
-     "baslik": "Trump says he will let China chip curb bill become law without signing it",
-     "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-he-will-let-china-chip-curb-bill-become-law-without-signing-it",
-     "zaman": "2026-12-28T01:16+00:00"
-    },
-    {
-     "kaynak": "asia.nikkei.com",
-     "baslik": "Trump says he will let China chip curb bill become law without signing it",
-     "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-he-will-let-china-chip-curb-bill-become-law-without-signing-it",
-     "zaman": "2026-12-28T04:15+00:00"
-    },
-    {
-     "kaynak": "canadianinquirer.net",
-     "baslik": "Trump lets chip export control bill targeting China become law without signing - Philippine Canadian Inquirer Nationwide Filipino Newspaper",
-     "link": "https://canadianinquirer.net/2026/12/28/trump-lets-chip-export-control-bill-targeting-china-become-law-without-signing/",
-     "zaman": "2026-12-28T08:00+00:00"
     }
    ]
   },
@@ -1658,69 +1651,6 @@
      "baslik": "Sydneysider Ardern enjoying the good life and hard work",
      "link": "https://www.greatlakesadvocate.com.au/story/9414348/sydneysider-ardern-enjoying-the-good-life-and-hard-work/",
      "zaman": "2026-12-28T00:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Bernie Sanders Calls For AI Regulation And Cooperation With China | NewsTalk WMEQ",
-   "kaynak_sayisi": 7,
-   "kaynaklar": [
-    "1360kktx.iheart.com",
-    "570wkbn.iheart.com",
-    "kfbk.iheart.com",
-    "knrs.iheart.com",
-    "wmeq.iheart.com",
-    "woc1420.iheart.com",
-    "wtkg.iheart.com"
-   ],
-   "ilk": "2026-12-27T22:45+00:00",
-   "son": "2026-12-28T00:00+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 15.5,
-   "linkler": [
-    {
-     "kaynak": "kfbk.iheart.com",
-     "baslik": "Bernie Sanders Calls For AI Regulation And Cooperation With China",
-     "link": "https://kfbk.iheart.com/content/2026-12-27-bernie-sanders-calls-for-ai-regulation-and-cooperation-with-china/",
-     "zaman": "2026-12-27T22:45+00:00"
-    },
-    {
-     "kaynak": "wtkg.iheart.com",
-     "baslik": "Bernie Sanders Calls For AI Regulation And Cooperation With China",
-     "link": "https://wtkg.iheart.com/content/2026-12-27-bernie-sanders-calls-for-ai-regulation-and-cooperation-with-china/",
-     "zaman": "2026-12-27T22:45+00:00"
-    },
-    {
-     "kaynak": "570wkbn.iheart.com",
-     "baslik": "Bernie Sanders Calls For AI Regulation And Cooperation With China",
-     "link": "https://570wkbn.iheart.com/content/2026-12-27-bernie-sanders-calls-for-ai-regulation-and-cooperation-with-china/",
-     "zaman": "2026-12-27T22:45+00:00"
-    },
-    {
-     "kaynak": "knrs.iheart.com",
-     "baslik": "Bernie Sanders Calls For AI Regulation And Cooperation With China | Talk Radio 105 . 9",
-     "link": "https://knrs.iheart.com/content/2026-12-27-bernie-sanders-calls-for-ai-regulation-and-cooperation-with-china/",
-     "zaman": "2026-12-27T22:45+00:00"
-    },
-    {
-     "kaynak": "1360kktx.iheart.com",
-     "baslik": "Bernie Sanders Calls For AI Regulation And Cooperation With China",
-     "link": "https://1360kktx.iheart.com/content/2026-12-27-bernie-sanders-calls-for-ai-regulation-and-cooperation-with-china/",
-     "zaman": "2026-12-27T22:45+00:00"
-    },
-    {
-     "kaynak": "woc1420.iheart.com",
-     "baslik": "Bernie Sanders Calls For AI Regulation And Cooperation With China",
-     "link": "https://woc1420.iheart.com/content/2026-12-27-bernie-sanders-calls-for-ai-regulation-and-cooperation-with-china/",
-     "zaman": "2026-12-27T22:45+00:00"
-    },
-    {
-     "kaynak": "wmeq.iheart.com",
-     "baslik": "Bernie Sanders Calls For AI Regulation And Cooperation With China | NewsTalk WMEQ",
-     "link": "https://wmeq.iheart.com/content/2026-12-27-bernie-sanders-calls-for-ai-regulation-and-cooperation-with-china/",
-     "zaman": "2026-12-28T00:00+00:00"
     }
    ]
   },
@@ -2026,63 +1956,6 @@
    ]
   },
   {
-   "baslik": "Tanker hit by projectile in Strait of Hormuz , UKMTO reports crew safe",
-   "kaynak_sayisi": 6,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Middle East Eye",
-    "Reuters",
-    "en.apa.az",
-    "greekherald.com",
-    "laosnews.net"
-   ],
-   "ilk": "2026-12-27T21:46+00:00",
-   "son": "2026-12-28T11:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi",
-    "tayvan-siyaset"
-   ],
-   "puan": 14.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPek92Mkx0aHluQzlVbGlLdEpDQ19OUndzdWdwU1J2dFBPU190am1BT0FMaDFHaFo5YnNQaWcwbEtvcEhqOW9EWWZsM0d6UEJDV3pmbkM2R1NaNkluaElRaHprV0Y2SHR5dFZZMXdyWjh4VThWRUtUa29fa2xuVVBibVZJbXR0LWo1aU54Mlk5Ty13aWxiVGdDb08yNDFVbkxvaE5vbVVwYk9CQUh5Mno0cDQ4ay1FNHRF?oc=5",
-     "zaman": "2026-12-27T21:46+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Tanker struck by unknown projectile near Oman in Strait of Hormuz: UKMTO",
-     "link": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-near-oman-in-strait-of-hormuz-ukmto/4172797",
-     "zaman": "2026-12-27T22:01+00:00"
-    },
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR1JHZXhnZjJKUE5neFQ1Z2c0Q0x4MGlLcEhhRzNkVWxxWTBjUXd6S3pzNmViRElFNy03dy1SanU4M3FPbzY0T3BDeGFVa3pUUjM2dVphODh6TUY4a0JPS3RFZzVxTmpmYnVaai1neEllWTBkT085RFhxazJpeGNNLV82Zl9HTkR4MDlCZ0htcDNhbEVRcG81cC1Ocm9uSEJHU0hDemVNSTducXFIN1ZkYVdTTQ?oc=5",
-     "zaman": "2026-12-27T22:16+00:00"
-    },
-    {
-     "kaynak": "en.apa.az",
-     "baslik": "Tanker hit by unidentified projectile in Strait of Hormuz , UKMTO says",
-     "link": "https://en.apa.az/asia/tanker-hit-by-unidentified-projectile-in-strait-of-hormuz-ukmto-says-544779",
-     "zaman": "2026-12-27T22:45+00:00"
-    },
-    {
-     "kaynak": "greekherald.com",
-     "baslik": "Tanker hit by projectile in Strait of Hormuz , UKMTO reports crew safe",
-     "link": "http://www.greekherald.com/news/279529383/tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-reports-crew-safe",
-     "zaman": "2026-12-28T11:15+00:00"
-    },
-    {
-     "kaynak": "laosnews.net",
-     "baslik": "Tanker hit by projectile in Strait of Hormuz , UKMTO reports crew safe",
-     "link": "http://www.laosnews.net/news/279529383/tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-reports-crew-safe",
-     "zaman": "2026-12-28T11:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Trump will not sign China AI chip bill , but will let it become law",
    "kaynak_sayisi": 6,
    "kaynaklar": [
@@ -2093,7 +1966,7 @@
     "thestar.com.my",
     "timeslive.co.za"
    ],
-   "ilk": "2026-12-27T22:31+00:00",
+   "ilk": "2026-12-27T23:15+00:00",
    "son": "2026-12-28T09:30+00:00",
    "hikaye": [
     "abd-cin-teknoloji",
@@ -2102,22 +1975,22 @@
    "puan": 14.5,
    "linkler": [
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump Won't Sign Chip Bill, Signals It'll Become Law, More",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcjVZSFlLOHVkQUNUZjhIbi00bWR3Nm9ZZ2xmUlJ4U1MzVlRydjBJR1hGZWZGbkIyZWt5WjFqbjBQTWs0cVVNLUFRWlNaR1p2QlFMeDR6N0N3N0JkSmV2RzMweEVvd0JSb0xKc2ZMbW80eF9HNkppbUIwSk9CcHROUE8xWHFVSzhNSUpha0JDQk41cTcxRnJMUjhKTFBzMlhRdGxyVFRVU0lfdw?oc=5",
-     "zaman": "2026-12-27T22:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump to Let Chip Bill Become Law, Schmitt Backs Cuba Sanctions, More",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRUN0WDBUUndsdWE5MFlXTXR0UXNUckpTVUxfVl9DQmc3T3BfY1I2cEtxaDVnU2tqUEVHMXVFMTdpeGYxS1Y0N3B2V3hycHZMbkhYajlqN2h1YWdMb21aWnpGV1NRZ1FjbUp5eXZNSzFyQzVuNmNiZDZXcEhVRE5LYV9fSVBqN2Y0R2tzMjcyRllWQVQ2OHplUVBLSlpJSHRjUWhsc3k5OWJUemJlZ2s0?oc=5",
-     "zaman": "2026-12-27T23:15+00:00"
-    },
-    {
      "kaynak": "Reuters",
      "baslik": "Trump won't sign China AI chip bill but will let it become law",
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
      "zaman": "2026-12-27T23:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Trump to Allow Chip Bill to Become Law, Cuba Tensions, More",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd0lYQzQzUkVCdHRTbHhSR243c0xtQ28zYjBEVkVYMlBaejZLVXphTlNmSTg1RWtTOU1aa2hCWlAtVTZ1RHlOdVRGYXJzeXVlaUh1SVdab0g4TkRydEJ1UV9STWV1eFd1NkFzdnFvNVdFRnFtM0duWDRNbkdtV0RUalp4Njk4ZUhidXJjYkdTRVNUZjZHa2FKeXNMeFlFRnJRTzJfcGVFYzI?oc=5",
+     "zaman": "2026-12-28T01:16+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Trump Signals Chip Bill to Become Law, US Pressure on Cuba, More",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORlRsRTNEZC1JQ3hjRlZxcVVMY3VOeWFTN0pIN0FodU9JYmEzc2Z3Mm8xa2NkWk9qa1hOMW96bHA2VE1KU0w5dWRhMXhySEV3eUktcVZjb3NSMENSLUQxcGxWZnJLeVc3cUowV2NfNkdaamdtVGIxSTltQ29YMnR3M052OUNza1JZLUdlN0pJdnVpaTNvUEdjb0w1c3pTdHh1SE1WbkktVUdqOURGYXlz?oc=5",
+     "zaman": "2026-12-28T02:01+00:00"
     },
     {
      "kaynak": "Reuters",
@@ -2148,6 +2021,62 @@
      "baslik": "Trump will not sign China AI chip bill , but will let it become law",
      "link": "https://www.timeslive.co.za/news/world/2026-12-28-trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law/",
      "zaman": "2026-12-28T09:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump says he wont sign chip export control bill , but will allow it to become law",
+   "kaynak_sayisi": 6,
+   "kaynaklar": [
+    "Euronews",
+    "bnnbloomberg.ca",
+    "electronicsweekly.com",
+    "euronews.com",
+    "ewn.co.za",
+    "israelnationalnews.com"
+   ],
+   "ilk": "2026-12-28T00:00+00:00",
+   "son": "2026-12-28T08:15+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 14.5,
+   "linkler": [
+    {
+     "kaynak": "bnnbloomberg.ca",
+     "baslik": "Donald Trump passes on signing chip export bill into law",
+     "link": "https://www.bnnbloomberg.ca/business/politics/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/",
+     "zaman": "2026-12-28T00:00+00:00"
+    },
+    {
+     "kaynak": "israelnationalnews.com",
+     "baslik": "Trump refuses to sign chip export bill but lets it become law",
+     "link": "https://www.israelnationalnews.com/news/439729",
+     "zaman": "2026-12-28T05:45+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Trump refuses to sign chip export controls but lets them become law",
+     "link": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
+     "zaman": "2026-12-28T05:46+00:00"
+    },
+    {
+     "kaynak": "euronews.com",
+     "baslik": "Trump refuses to sign chip export controls but lets them become law",
+     "link": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
+     "zaman": "2026-12-28T07:45+00:00"
+    },
+    {
+     "kaynak": "electronicsweekly.com",
+     "baslik": "Trump says he wont sign tech export bill but it will become law ⋆ Electronics Weekly",
+     "link": "https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/",
+     "zaman": "2026-12-28T08:15+00:00"
+    },
+    {
+     "kaynak": "ewn.co.za",
+     "baslik": "Trump says he wont sign chip export control bill , but will allow it to become law",
+     "link": "https://www.ewn.co.za/2026/12/28/trump-says-he-wont-sign-chip-export-control-bill-but-will-allow-it-to-become-law",
+     "zaman": "2026-12-28T08:15+00:00"
     }
    ]
   },
@@ -2204,6 +2133,60 @@
      "baslik": "How Iran Deadliest Protests In Decades Unfolded",
      "link": "http://www.israelherald.com/news/279528606/how-iran-deadliest-protests-in-decades-unfolded",
      "zaman": "2026-12-28T05:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Here’s what to know about the US military strikes on Cuba",
+   "kaynak_sayisi": 6,
+   "kaynaklar": [
+    "AP News",
+    "BBC World",
+    "Reuters",
+    "bbc.co.uk",
+    "ksevradio.com",
+    "wlky.com"
+   ],
+   "ilk": "2026-12-28T09:15+00:00",
+   "son": "2026-12-28T12:16+00:00",
+   "hikaye": [],
+   "puan": 13,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "Why has the US struck Cuba and what do we know so far?",
+     "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-28T09:15+00:00"
+    },
+    {
+     "kaynak": "bbc.co.uk",
+     "baslik": "Why has the US struck Cuba and what do we know so far ?",
+     "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+     "zaman": "2026-12-28T09:30+00:00"
+    },
+    {
+     "kaynak": "wlky.com",
+     "baslik": "What we know about the U . S . strikes on Cuba",
+     "link": "https://www.wlky.com/article/what-we-know-us-strikes-cuba/74801348",
+     "zaman": "2026-12-28T11:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "US strikes on Cuba: What we know so far",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWktidWwyWUhfU0ZING5zRGpfSDN1SmM5aDRVZmVhVFpzeUxUM3dMNVVlYTJHTWFsaElSa3ZzcWh2dHBPT1Y2dk5MWWkzUU9pWDBUeUhmeVM2ZFdTZU1CVG1OX1RzbE5VMWZkQ25FVlVNZ2ZIUmRURHB1enpZOVpydExkeUtnTmdkZXhZbmxLWQ?oc=5",
+     "zaman": "2026-12-28T11:16+00:00"
+    },
+    {
+     "kaynak": "ksevradio.com",
+     "baslik": "Factbox - US strikes on Cuba : What we know so far",
+     "link": "https://ksevradio.com/factbox-us-strikes-on-cuba-what-we-know-so-far/",
+     "zaman": "2026-12-28T11:30+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Here’s what to know about the US military strikes on Cuba",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83ejFoMjFPRFR3MUxlM09DV1Izc3JLM24zNGRXdG1RNzFKTzJqWWNXQ0VBaFdzR1IyTlk2dTI0WHM3ZXNVN0NvdlhpakZvVFZsRnprSFhaN25QV21NYi1ac0pLWlRUTXFRTU5Cbw?oc=5",
+     "zaman": "2026-12-28T12:16+00:00"
     }
    ]
   },
@@ -2585,167 +2568,51 @@
    ]
   },
   {
-   "baslik": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "baslik": "Bernie Sanders Calls For AI Regulation And Cooperation With China | NewsTalk WMEQ",
    "kaynak_sayisi": 5,
    "kaynaklar": [
-    "Axios",
-    "BBC Business",
-    "BBC World",
-    "bbc.co.uk",
-    "© SAUL LOEB, AFP"
+    "570wkbn.iheart.com",
+    "kfbk.iheart.com",
+    "knrs.iheart.com",
+    "wmeq.iheart.com",
+    "wtkg.iheart.com"
    ],
-   "ilk": "2026-12-27T22:16+00:00",
-   "son": "2026-12-28T02:31+00:00",
+   "ilk": "2026-12-27T22:45+00:00",
+   "son": "2026-12-28T00:00+00:00",
    "hikaye": [
-    "abd-cin-teknoloji",
     "yz-ekonomisi"
    ],
    "puan": 11.5,
    "linkler": [
     {
-     "kaynak": "BBC Business",
-     "baslik": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-     "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-27T22:16+00:00"
-    },
-    {
-     "kaynak": "bbc.co.uk",
-     "baslik": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-     "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+     "kaynak": "kfbk.iheart.com",
+     "baslik": "Bernie Sanders Calls For AI Regulation And Cooperation With China",
+     "link": "https://kfbk.iheart.com/content/2026-12-27-bernie-sanders-calls-for-ai-regulation-and-cooperation-with-china/",
      "zaman": "2026-12-27T22:45+00:00"
     },
     {
-     "kaynak": "© SAUL LOEB, AFP",
-     "baslik": "Trump says he will not sign bill tightening AI chip export restrictions",
-     "link": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
-     "zaman": "2026-12-27T23:01+00:00"
+     "kaynak": "wtkg.iheart.com",
+     "baslik": "Bernie Sanders Calls For AI Regulation And Cooperation With China",
+     "link": "https://wtkg.iheart.com/content/2026-12-27-bernie-sanders-calls-for-ai-regulation-and-cooperation-with-china/",
+     "zaman": "2026-12-27T22:45+00:00"
     },
     {
-     "kaynak": "Axios",
-     "baslik": "Trump reverses course, says he will not sign chip export bill",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wY1JEb09JaEJUZEVFeUFPOW9UVEN5RVM2V2cwb05uV2Y1eFBYWDNycXdkdzRIQU1pMENIR2h4d1VydFBDTXVBNnhwSGF4V2NHNkVjRDEydmxKbzJFaVdrenZiMmFqTjdYeHRmUC1QZw?oc=5",
-     "zaman": "2026-12-27T23:01+00:00"
+     "kaynak": "570wkbn.iheart.com",
+     "baslik": "Bernie Sanders Calls For AI Regulation And Cooperation With China",
+     "link": "https://570wkbn.iheart.com/content/2026-12-27-bernie-sanders-calls-for-ai-regulation-and-cooperation-with-china/",
+     "zaman": "2026-12-27T22:45+00:00"
     },
     {
-     "kaynak": "BBC World",
-     "baslik": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-     "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-28T02:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trump Signals Chip Bill to Become Law, US Pressure on Cuba, More",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "dailyadvertiser.com.au",
-    "newcastleherald.com.au",
-    "singletonargus.com.au",
-    "theadvocate.com.au"
-   ],
-   "ilk": "2026-12-27T22:31+00:00",
-   "son": "2026-12-28T02:01+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 11.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump Signals He’ll Allow China Chip Restrictions to Take Effect",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDA4TGhRNGtXcEhCYjhaOEFOVUtTRXBjYTBqQk9UQlZzRjBjNWhFbjlrbWlPWDZob3NQU2tfUHlOMmgyNjZWUlczU29XclFkczNzcHAzT1V2T2hQQ1ZjejI5UmJjUkhLSGZYU05vVDhDNFpncHVZS3JKOEFnbFZtT2txS2xobTJQcU96Nm1iWEh3RlNPZVZ1VVB2TFpJZ1BCREV0S0FLUnZraG5URk5vNkZValpyUQ?oc=5",
-     "zaman": "2026-12-27T22:31+00:00"
+     "kaynak": "knrs.iheart.com",
+     "baslik": "Bernie Sanders Calls For AI Regulation And Cooperation With China | Talk Radio 105 . 9",
+     "link": "https://knrs.iheart.com/content/2026-12-27-bernie-sanders-calls-for-ai-regulation-and-cooperation-with-china/",
+     "zaman": "2026-12-27T22:45+00:00"
     },
     {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDA4TGhRNGtXcEhCYjhaOEFOVUtTRXBjYTBqQk9UQlZzRjBjNWhFbjlrbWlPWDZob3NQU2tfUHlOMmgyNjZWUlczU29XclFkczNzcHAzT1V2T2hQQ1ZjejI5UmJjUkhLSGZYU05vVDhDNFpncHVZS3JKOEFnbFZtT2txS2xobTJQcU96Nm1iWEh3RlNPZVZ1VVB2TFpJZ1BCREV0S0FLUnZraG5URk5vNkZValpyUQ?oc=5",
-     "zaman": "2026-12-27T23:46+00:00"
-    },
-    {
-     "kaynak": "dailyadvertiser.com.au",
-     "baslik": "Trump to allow China AI chip export bill to become law",
-     "link": "https://www.dailyadvertiser.com.au/story/9414400/trump-to-allow-china-ai-chip-export-bill-to-become-law/",
+     "kaynak": "wmeq.iheart.com",
+     "baslik": "Bernie Sanders Calls For AI Regulation And Cooperation With China | NewsTalk WMEQ",
+     "link": "https://wmeq.iheart.com/content/2026-12-27-bernie-sanders-calls-for-ai-regulation-and-cooperation-with-china/",
      "zaman": "2026-12-28T00:00+00:00"
-    },
-    {
-     "kaynak": "theadvocate.com.au",
-     "baslik": "Trump to allow China AI chip export bill to become law",
-     "link": "https://www.theadvocate.com.au/story/9414400/trump-to-allow-china-ai-chip-export-bill-to-become-law/",
-     "zaman": "2026-12-28T00:00+00:00"
-    },
-    {
-     "kaynak": "newcastleherald.com.au",
-     "baslik": "Trump to allow China AI chip export bill to become law",
-     "link": "https://www.newcastleherald.com.au/story/9414400/trump-to-allow-china-ai-chip-export-bill-to-become-law/",
-     "zaman": "2026-12-28T00:00+00:00"
-    },
-    {
-     "kaynak": "singletonargus.com.au",
-     "baslik": "Trump to allow China AI chip export bill to become law",
-     "link": "https://www.singletonargus.com.au/story/9414400/trump-to-allow-china-ai-chip-export-bill-to-become-law/",
-     "zaman": "2026-12-28T00:00+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump to Allow Chip Bill to Become Law, Cuba Tensions, More",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd0lYQzQzUkVCdHRTbHhSR243c0xtQ28zYjBEVkVYMlBaejZLVXphTlNmSTg1RWtTOU1aa2hCWlAtVTZ1RHlOdVRGYXJzeXVlaUh1SVdab0g4TkRydEJ1UV9STWV1eFd1NkFzdnFvNVdFRnFtM0duWDRNbkdtV0RUalp4Njk4ZUhidXJjYkdTRVNUZjZHa2FKeXNMeFlFRnJRTzJfcGVFYzI?oc=5",
-     "zaman": "2026-12-28T01:16+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Trump Signals Chip Bill to Become Law, US Pressure on Cuba, More",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORlRsRTNEZC1JQ3hjRlZxcVVMY3VOeWFTN0pIN0FodU9JYmEzc2Z3Mm8xa2NkWk9qa1hOMW96bHA2VE1KU0w5dWRhMXhySEV3eUktcVZjb3NSMENSLUQxcGxWZnJLeVc3cUowV2NfNkdaamdtVGIxSTltQ29YMnR3M052OUNza1JZLUdlN0pJdnVpaTNvUEdjb0w1c3pTdHh1SE1WbkktVUdqOURGYXlz?oc=5",
-     "zaman": "2026-12-28T02:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Factbox - US strikes on Cuba : What we know so far",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "BBC World",
-    "Reuters",
-    "bbc.co.uk",
-    "ksevradio.com",
-    "wlky.com"
-   ],
-   "ilk": "2026-12-28T09:15+00:00",
-   "son": "2026-12-28T11:30+00:00",
-   "hikaye": [],
-   "puan": 11,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "Why has the US struck Cuba and what do we know so far?",
-     "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-28T09:15+00:00"
-    },
-    {
-     "kaynak": "bbc.co.uk",
-     "baslik": "Why has the US struck Cuba and what do we know so far ?",
-     "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-     "zaman": "2026-12-28T09:30+00:00"
-    },
-    {
-     "kaynak": "wlky.com",
-     "baslik": "What we know about the U . S . strikes on Cuba",
-     "link": "https://www.wlky.com/article/what-we-know-us-strikes-cuba/74801348",
-     "zaman": "2026-12-28T11:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "US strikes on Cuba: What we know so far",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWktidWwyWUhfU0ZING5zRGpfSDN1SmM5aDRVZmVhVFpzeUxUM3dMNVVlYTJHTWFsaElSa3ZzcWh2dHBPT1Y2dk5MWWkzUU9pWDBUeUhmeVM2ZFdTZU1CVG1OX1RzbE5VMWZkQ25FVlVNZ2ZIUmRURHB1enpZOVpydExkeUtnTmdkZXhZbmxLWQ?oc=5",
-     "zaman": "2026-12-28T11:16+00:00"
-    },
-    {
-     "kaynak": "ksevradio.com",
-     "baslik": "Factbox - US strikes on Cuba : What we know so far",
-     "link": "https://ksevradio.com/factbox-us-strikes-on-cuba-what-we-know-so-far/",
-     "zaman": "2026-12-28T11:30+00:00"
     }
    ]
   },
@@ -2799,59 +2666,6 @@
      "baslik": "President Trump says US has launched strikes on Cuba targeting drone and missile threats",
      "link": "https://www.fox5ny.com/news/us-launches-strikes-cuba",
      "zaman": "2026-12-28T11:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "Al Jazeera",
-    "France 24",
-    "Reuters",
-    "bdnews24.com",
-    "channelnewsasia.com"
-   ],
-   "ilk": "2026-12-27T22:01+00:00",
-   "son": "2026-12-28T10:01+00:00",
-   "hikaye": [],
-   "puan": 11,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Serbia's Saicic set to win presidential vote",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5",
-     "zaman": "2026-12-27T22:01+00:00"
-    },
-    {
-     "kaynak": "channelnewsasia.com",
-     "baslik": "Serbia Saicic set to win presidential vote - pollster",
-     "link": "https://www.channelnewsasia.com/world/serbia-presidential-vote-saicic-set-win-6738621",
-     "zaman": "2026-12-28T00:00+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Serbia’s Saicic set to win presidential vote",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
-     "zaman": "2026-12-28T01:01+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Serbia's Saicic wins presidential vote",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEXzFfYkRHZmtiSTJvYkFsMTNheXVUYlpRRXRvdV9IdUJnSUVPazhOSUtUbDdjMVZTejlGREJma2RqZTBnd2owUVpMU1lFN2dIb203OEU2Vmkxa0N3LUZqUFAwTjIyZ2M?oc=5",
-     "zaman": "2026-12-28T05:01+00:00"
-    },
-    {
-     "kaynak": "bdnews24.com",
-     "baslik": "Serbia Saicic wins presidential vote",
-     "link": "https://bdnews24.com/world/europe/7gq5zvoro5",
-     "zaman": "2026-12-28T09:00+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
-     "link": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
-     "zaman": "2026-12-28T10:01+00:00"
     }
    ]
   },
@@ -3003,53 +2817,6 @@
    ]
   },
   {
-   "baslik": "Avengers : Doomsday  fights off newcomers  Jumanji  and  Werwulf  at the box office | Business",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "click2houston.com",
-    "nbcnews.com",
-    "nbcnewyork.com",
-    "nbcwashington.com",
-    "thestokesnews.com"
-   ],
-   "ilk": "2026-12-27T22:45+00:00",
-   "son": "2026-12-28T07:45+00:00",
-   "hikaye": [],
-   "puan": 11,
-   "linkler": [
-    {
-     "kaynak": "click2houston.com",
-     "baslik": "Avengers : Doomsday  fights off newcomers  Jumanji  and  Werwulf  at the box office",
-     "link": "https://www.click2houston.com/business/2026/12/27/avengers-doomsday-fights-off-newcomers-jumanji-and-werwulf-at-the-box-office/",
-     "zaman": "2026-12-27T22:45+00:00"
-    },
-    {
-     "kaynak": "nbcnews.com",
-     "baslik": "Avengers : Doomsday  fights off newcomers  Jumanji  and  Werwulf  at the box office",
-     "link": "https://www.nbcnews.com/pop-culture/movies/avengers-doomsday-fights-newcomers-jumanji-werwulf-box-office-rcna616689",
-     "zaman": "2026-12-28T03:30+00:00"
-    },
-    {
-     "kaynak": "nbcnewyork.com",
-     "baslik": "Avengers : Doomsday  fights off  Jumanji ,  Werwulf  at box office – NBC New York",
-     "link": "https://www.nbcnewyork.com/entertainment/entertainment-news/avengers-doomsday-jumanji-werwulf-box-office/6589005/",
-     "zaman": "2026-12-28T04:15+00:00"
-    },
-    {
-     "kaynak": "nbcwashington.com",
-     "baslik": "Avengers : Doomsday  fights off  Jumanji ,  Werwulf  at box office – NBC4 Washington",
-     "link": "https://www.nbcwashington.com/entertainment/entertainment-news/avengers-doomsday-jumanji-werwulf-box-office/4200329/",
-     "zaman": "2026-12-28T04:15+00:00"
-    },
-    {
-     "kaynak": "thestokesnews.com",
-     "baslik": "Avengers : Doomsday  fights off newcomers  Jumanji  and  Werwulf  at the box office | Business",
-     "link": "https://www.thestokesnews.com/ap/business/avengers-doomsday-fights-off-newcomers-jumanji-and-werwulf-at-the-box-office/article_2d8bc408-873b-512a-8e59-abc2727acab1.html",
-     "zaman": "2026-12-28T07:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Israel Eisenkot vows a  firm hand  after violent anti - government protests , and other Mideast news",
    "kaynak_sayisi": 5,
    "kaynaklar": [
@@ -3150,6 +2917,90 @@
    ]
   },
   {
+   "baslik": "Houthis say 18 killed in strike on Taiz, Yemen government denies blame",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Middle East Eye",
+    "Reuters",
+    "al-monitor.com",
+    "channelnewsasia.com"
+   ],
+   "ilk": "2026-12-27T23:31+00:00",
+   "son": "2026-12-28T12:16+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
+     "zaman": "2026-12-27T23:31+00:00"
+    },
+    {
+     "kaynak": "channelnewsasia.com",
+     "baslik": "Houthis say 18 killed in strike on Taiz , Yemen government denies blame",
+     "link": "https://www.channelnewsasia.com/world/houthi-kill-strike-yemen-taiz-6738556",
+     "zaman": "2026-12-28T00:00+00:00"
+    },
+    {
+     "kaynak": "al-monitor.com",
+     "baslik": "Houthis , Yemeni government forces exchange blame over deadly Taiz market strike",
+     "link": "https://www.al-monitor.com/originals/2026/12/houthis-yemeni-government-forces-exchange-blame-over-deadly-taiz-market-strike",
+     "zaman": "2026-12-28T00:30+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Houthis say 18 killed in strike on Taiz, Yemen government denies blame",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeU5JTEp3T2M5SlRHRG5FZXFZVXNCRVBHRXl2NkwzMkVZb0VmTzlseERReTZlLUMwbXFISnFGTGRpdk1QaDJzZGxQUGlETWVRVlEyVGllRmExS0gyN3BoTzV4Q2RKUl9od29WYWdYNjJfTkR4QUJldDlQR051ZzdGNi1DVUloYzJuQ2FZVHNGTDNQcmFsVF9lWXBIV0xBdGUtVEFTSGpCb2FjeXRBWmVER2lFU1RUaGdLV01Fcw?oc=5",
+     "zaman": "2026-12-28T12:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Coinbase Hit as Hackers Take ‘Small Amount’ of Corporate Cash",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Bloomberg.com",
+    "New York Post",
+    "Reuters",
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-28T06:46+00:00",
+   "son": "2026-12-28T12:16+00:00",
+   "hikaye": [
+    "siber-saldirilar"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Coinbase says hackers exploited bug to steal corporate cash",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5",
+     "zaman": "2026-12-28T06:46+00:00"
+    },
+    {
+     "kaynak": "New York Post",
+     "baslik": "Hackers exploit Coinbase platform bug to steal ‘small amount’ of corporate cash, exchange says",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPamR0THlXSk1PdWpScFBkS3dqMkRkeUxxelVQSGFiaFVEZ2VTZ3hWckNRRks3M3Jjd0xDYU5CZkJRTmpSYzlXMml0SWRIZnBUdDRMU3NoUjhKcEpfQzJfYXowT0Y4YjVUSC1WVVRneFpfQUVXeGU0RXVFLS16U2VZdmUtaUE0QVRtSHJQeS1WZzZSbGlCNURRcmJOQ19rZEVHUnBZNXBUZzBoYkJOVlhwdXZNLU52M0xrOThMREFKWHpkUQ?oc=5",
+     "zaman": "2026-12-28T07:16+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Coinbase Hit as Hackers Take ‘Small Amount’ of Corporate Cash",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHZSS2VKQzBtQndRc2ZnR3QzWnFyQ0lHNFAxV3gzcW9hZlF1LXJCMEx6UEgzSTJhYWJXLWZBSXR5YklhMnYtUEpEM00tWWZKdjRaakg1SkFIQ0xsOFQ4RTU5UnZuTDUwWUhkSnVBTl9ZMzhBTGdpWU9yUVA4UF9iNlU1NzNWdkVHVlhjRUd4ejkydUtBSlIxUHJqd0w3bzVmX2pjRXlFZG1HbDNDTTFr?oc=5",
+     "zaman": "2026-12-28T07:31+00:00"
+    },
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Coinbase Hit as Hackers Take ‘Small Amount’ of Corporate Cash",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVVwN2VubHRXLUdyWmxxY050eUZlWVVRajlpbzZlZDRjNkp4NVhGRXNnelBZZ2Z5aW9kaVJUaEVZaVRuSEQyOE8xanZBT1lGcU1jbG5LeXVBWnQ2ekQ4MmVLSk5FNW5SUjc1bFV1bjg0Rlp1STQxbkoyd05pbGlubEZvTlJ1X2RkbmlXdWFodXRmbEJCSU5ycWIxdHY0aU0?oc=5",
+     "zaman": "2026-12-28T12:16+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "What to know about how new US chip export curbs would impact China and the world",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -3230,50 +3081,6 @@
      "baslik": "Russia wont agree to a permanent ceasefire with Ukraine , warns Kremlin , as strikes continue",
      "link": "https://www.lbc.co.uk/article/russia-permanent-ceasefire-ukraine-5HjdpyF_2/",
      "zaman": "2026-12-28T11:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "World War III : Trump Warns China Chip Bill Could Trigger Taiwan Conflict After Congress Passes It",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Axios",
-    "freepressjournal.in",
-    "ibtimes.co.uk",
-    "moneycontrol.com"
-   ],
-   "ilk": "2026-12-27T22:31+00:00",
-   "son": "2026-12-28T09:30+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi",
-    "tayvan-siyaset"
-   ],
-   "puan": 10.5,
-   "linkler": [
-    {
-     "kaynak": "Axios",
-     "baslik": "Exclusive: Trump warns chip bill could lead to World War III",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJR2pDNEdLOGNzbnRBSEpuQUlDcll0Um1STGxaMnpkemZUazJOWXdScER2bzl2WHBPMmZtQlJQS3JyQlVfMWozMmhjWEdxRjJxdm1JWmpLVjQ5eTkxVnczNGlkOHAzYWcwUUM1bw?oc=5",
-     "zaman": "2026-12-27T22:31+00:00"
-    },
-    {
-     "kaynak": "freepressjournal.in",
-     "baslik": "Trump Chip Bill : White House Warns Congress Export Curbs On China Could Trigger World War 3",
-     "link": "https://www.freepressjournal.in/tech/trump-chip-bill-white-house-warns-congress-export-curbs-on-china-could-trigger-world-war-3",
-     "zaman": "2026-12-28T07:00+00:00"
-    },
-    {
-     "kaynak": "moneycontrol.com",
-     "baslik": "Trump calls Taiwan part of China , warns US AI chip curbs could spark  World War III",
-     "link": "https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html",
-     "zaman": "2026-12-28T07:00+00:00"
-    },
-    {
-     "kaynak": "ibtimes.co.uk",
-     "baslik": "World War III : Trump Warns China Chip Bill Could Trigger Taiwan Conflict After Congress Passes It",
-     "link": "https://www.ibtimes.co.uk/trump-china-ai-chip-controls-taiwan-tensions-1841196",
-     "zaman": "2026-12-28T09:30+00:00"
     }
    ]
   },
@@ -3704,6 +3511,169 @@
    ]
   },
   {
+   "baslik": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Axios",
+    "BBC World",
+    "bbc.co.uk",
+    "© SAUL LOEB, AFP"
+   ],
+   "ilk": "2026-12-27T22:45+00:00",
+   "son": "2026-12-28T02:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 9.5,
+   "linkler": [
+    {
+     "kaynak": "bbc.co.uk",
+     "baslik": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+     "zaman": "2026-12-27T22:45+00:00"
+    },
+    {
+     "kaynak": "© SAUL LOEB, AFP",
+     "baslik": "Trump says he will not sign bill tightening AI chip export restrictions",
+     "link": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
+     "zaman": "2026-12-27T23:01+00:00"
+    },
+    {
+     "kaynak": "Axios",
+     "baslik": "Trump reverses course, says he will not sign chip export bill",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wY1JEb09JaEJUZEVFeUFPOW9UVEN5RVM2V2cwb05uV2Y1eFBYWDNycXdkdzRIQU1pMENIR2h4d1VydFBDTXVBNnhwSGF4V2NHNkVjRDEydmxKbzJFaVdrenZiMmFqTjdYeHRmUC1QZw?oc=5",
+     "zaman": "2026-12-27T23:01+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-28T02:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Euronews",
+    "aol.co.uk",
+    "horseedmedia.net",
+    "riotimesonline.com"
+   ],
+   "ilk": "2026-12-28T00:00+00:00",
+   "son": "2026-12-28T12:16+00:00",
+   "hikaye": [],
+   "puan": 9,
+   "linkler": [
+    {
+     "kaynak": "riotimesonline.com",
+     "baslik": "Sudan Calls Ethiopia an Aggressor State",
+     "link": "https://www.riotimesonline.com/sudan-declares-ethiopia-aggressor-state/",
+     "zaman": "2026-12-28T00:00+00:00"
+    },
+    {
+     "kaynak": "aol.co.uk",
+     "baslik": "Sudan declares Ethiopia  aggressor state , calls for emergency UN meeting",
+     "link": "https://www.aol.co.uk/articles/sudan-declares-ethiopia-aggressor-state-070334000.html",
+     "zaman": "2026-12-28T07:45+00:00"
+    },
+    {
+     "kaynak": "horseedmedia.net",
+     "baslik": "Sudan declares Ethiopia an  aggressor state  and recalls ambassador",
+     "link": "https://horseedmedia.net/en/sudan-ethiopia-aggressor-state-ambassador/429448/",
+     "zaman": "2026-12-28T08:00+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+     "link": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
+     "zaman": "2026-12-28T12:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ousted Bangladesh Prime Minister Sheikh Hasina says she was turned back from border crossing",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "AP News",
+    "Anadolu (EN)",
+    "Guardian World",
+    "© Adnan Abidi, Reuters"
+   ],
+   "ilk": "2026-12-28T08:16+00:00",
+   "son": "2026-12-28T12:16+00:00",
+   "hikaye": [],
+   "puan": 9,
+   "linkler": [
+    {
+     "kaynak": "© Adnan Abidi, Reuters",
+     "baslik": "Ousted PM Hasina says she was denied entry into Bangladesh",
+     "link": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home",
+     "zaman": "2026-12-28T08:16+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Sheikh Hasina denied entry into Bangladesh at border with India: Security sources",
+     "link": "https://www.aa.com.tr/en/asia-pacific/sheikh-hasina-denied-entry-into-bangladesh-at-border-with-india-security-sources/4173016",
+     "zaman": "2026-12-28T08:16+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+     "link": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+     "zaman": "2026-12-28T08:24+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Ousted Bangladesh Prime Minister Sheikh Hasina says she was turned back from border crossing",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWtzWm9tUGk0Y0xicExrclh6Q1dXNEZZLWliRm1iZlN1TVFGZVl4S0psYV9IemxxRlpKb3hid09nU2lFdjBHV3QtWXNlWF9jcTlDV2d1eFlUemREUFJidmNtV2NqekgtOHpxejJ6bnY4dTZheXB1ZzhXLVlMSEMySGFoNHgwVjBzcWxwaGJ3NnA4cm1wOElrc1lhVjNNUQ?oc=5",
+     "zaman": "2026-12-28T12:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Serbia presidential election : Saicic wins amid boycott",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Al Jazeera",
+    "bordermail.com.au",
+    "channelnewsasia.com",
+    "straitstimes.com"
+   ],
+   "ilk": "2026-12-27T22:45+00:00",
+   "son": "2026-12-28T11:30+00:00",
+   "hikaye": [],
+   "puan": 9,
+   "linkler": [
+    {
+     "kaynak": "bordermail.com.au",
+     "baslik": "Serbia Saicic tipped to win presidential election",
+     "link": "https://www.bordermail.com.au/story/9414352/serbias-saicic-tipped-to-win-presidential-election/",
+     "zaman": "2026-12-27T22:45+00:00"
+    },
+    {
+     "kaynak": "channelnewsasia.com",
+     "baslik": "Serbia Saicic set to win presidential vote - pollster",
+     "link": "https://www.channelnewsasia.com/world/serbia-presidential-vote-saicic-set-win-6738621",
+     "zaman": "2026-12-28T00:00+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Serbia’s Saicic set to win presidential vote",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+     "zaman": "2026-12-28T01:01+00:00"
+    },
+    {
+     "kaynak": "straitstimes.com",
+     "baslik": "Serbia presidential election : Saicic wins amid boycott",
+     "link": "https://www.straitstimes.com/world/europe/landslide-win-in-serbias-presidential-vote-underlines-student-movements-ascendancy",
+     "zaman": "2026-12-28T11:30+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Trump says 32 precision bombs dropped on Cuba , Havana calls strike",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -3882,42 +3852,113 @@
    ]
   },
   {
-   "baslik": "Sudan declares Ethiopia an  aggressor state  and recalls ambassador",
+   "baslik": "Avengers : Doomsday  fights off newcomers  Jumanji  and  Werwulf  at the box office | Business",
    "kaynak_sayisi": 4,
    "kaynaklar": [
-    "Al Jazeera",
-    "aol.co.uk",
-    "horseedmedia.net",
-    "riotimesonline.com"
+    "nbcnews.com",
+    "nbcnewyork.com",
+    "nbcwashington.com",
+    "thestokesnews.com"
    ],
-   "ilk": "2026-12-27T22:01+00:00",
-   "son": "2026-12-28T08:00+00:00",
+   "ilk": "2026-12-28T03:30+00:00",
+   "son": "2026-12-28T07:45+00:00",
    "hikaye": [],
    "puan": 9,
    "linkler": [
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "Sudan declares Ethiopia an aggressor state as thousands flee Gallabat",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQjNkeWJDSGtBZmplSXdjLVk2el9VOXFna0YxTXExNE5NR2ZRbjJST2hyYWIzTEZwN3hzYi1sVjlJY3JMZzVkZkRfYk5TSTM4NnhrRE1Cb2RNb0NwQV9MTEVYbnRERElyUmdROVFFUHF2VFdrQS1GLUhKeXpXTHpCVGVJc0tTTVFLdWNZMzdROEQ2WUZYQi1ISzI0X1YwZzFWUW1YZzdWemVXV1hMZEg4TUJn0gG3AUFVX3lxTE5Qa2pGaV95MXZyNjJWR043SlVsV1RuQ2UxR1FMZXc2ckl1T0FWdmxaMHBXaUpjRWI4ZFdHem1DOGMtaWNFREFhUkt1QUVTUlRMaGxLUUhMczBvNXZIZzZkMnZMeDNpejZoZ2ZRNGNFdzhuNnBPSWp1VklLUEVfMjhHSVhGU3VLYmFWVng0MWQ2MnVVRXBlTnRiVkF3Y19udDF2Yy1NdENHRTJXaVBVaHN0dFhrOTg3QQ?oc=5",
-     "zaman": "2026-12-27T22:01+00:00"
+     "kaynak": "nbcnews.com",
+     "baslik": "Avengers : Doomsday  fights off newcomers  Jumanji  and  Werwulf  at the box office",
+     "link": "https://www.nbcnews.com/pop-culture/movies/avengers-doomsday-fights-newcomers-jumanji-werwulf-box-office-rcna616689",
+     "zaman": "2026-12-28T03:30+00:00"
     },
     {
-     "kaynak": "riotimesonline.com",
-     "baslik": "Sudan Calls Ethiopia an Aggressor State",
-     "link": "https://www.riotimesonline.com/sudan-declares-ethiopia-aggressor-state/",
+     "kaynak": "nbcnewyork.com",
+     "baslik": "Avengers : Doomsday  fights off  Jumanji ,  Werwulf  at box office – NBC New York",
+     "link": "https://www.nbcnewyork.com/entertainment/entertainment-news/avengers-doomsday-jumanji-werwulf-box-office/6589005/",
+     "zaman": "2026-12-28T04:15+00:00"
+    },
+    {
+     "kaynak": "nbcwashington.com",
+     "baslik": "Avengers : Doomsday  fights off  Jumanji ,  Werwulf  at box office – NBC4 Washington",
+     "link": "https://www.nbcwashington.com/entertainment/entertainment-news/avengers-doomsday-jumanji-werwulf-box-office/4200329/",
+     "zaman": "2026-12-28T04:15+00:00"
+    },
+    {
+     "kaynak": "thestokesnews.com",
+     "baslik": "Avengers : Doomsday  fights off newcomers  Jumanji  and  Werwulf  at the box office | Business",
+     "link": "https://www.thestokesnews.com/ap/business/avengers-doomsday-fights-off-newcomers-jumanji-and-werwulf-at-the-box-office/article_2d8bc408-873b-512a-8e59-abc2727acab1.html",
+     "zaman": "2026-12-28T07:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "The Hill",
+    "inquirer.com",
+    "© Anton Shtuka, AFP"
+   ],
+   "ilk": "2026-12-28T00:00+00:00",
+   "son": "2026-12-28T12:16+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "inquirer.com",
+     "baslik": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+     "link": "https://www.inquirer.com/news/nation-world/russia-ukraine-war-drones-moldova-finland-ukrainian-made-ballistic-missile-20261227.html",
      "zaman": "2026-12-28T00:00+00:00"
     },
     {
-     "kaynak": "aol.co.uk",
-     "baslik": "Sudan declares Ethiopia  aggressor state , calls for emergency UN meeting",
-     "link": "https://www.aol.co.uk/articles/sudan-declares-ethiopia-aggressor-state-070334000.html",
-     "zaman": "2026-12-28T07:45+00:00"
+     "kaynak": "The Hill",
+     "baslik": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5enh3eklSazBBc1FtRUxTZ2k4VUpvREU1cXJTdEpUR2RNZ0QyUExUZFRJQ05lOWZCaDhsdzBQWFJRV3l2aXJ1QlZ1WlVIbW52d0lUSGg0WkJOX0RMTG82aWFGOU05RGVCN0h0TXByTmQyZVZxZnp3UjA1ekJPTkXSAYQBQVVfeXFMT3IzZWxUcHRHSnBKVEl0TXpxMDQ5OW90RFJ6c0RTSDVPMl9MSFFTSUM1RFNfcE5ReFYtSG9hQVVwc1BEbXZBSUxBbzB2MmFsejV3aWtVdHFKalJMNDRBeTBWbGFoR1NtT1g3aTZveFhrMmNIdmdRa0E0MkdNNzNYU0E1OVZL?oc=5",
+     "zaman": "2026-12-28T09:46+00:00"
     },
     {
-     "kaynak": "horseedmedia.net",
-     "baslik": "Sudan declares Ethiopia an  aggressor state  and recalls ambassador",
-     "link": "https://horseedmedia.net/en/sudan-ethiopia-aggressor-state-ambassador/429448/",
-     "zaman": "2026-12-28T08:00+00:00"
+     "kaynak": "© Anton Shtuka, AFP",
+     "baslik": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+     "link": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+     "zaman": "2026-12-28T12:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Tanker hit by projectile in Strait of Hormuz , UKMTO reports crew safe",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "en.apa.az",
+    "greekherald.com",
+    "laosnews.net"
+   ],
+   "ilk": "2026-12-27T22:45+00:00",
+   "son": "2026-12-28T11:15+00:00",
+   "hikaye": [
+    "abd-iran-savasi",
+    "tayvan-siyaset"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "en.apa.az",
+     "baslik": "Tanker hit by unidentified projectile in Strait of Hormuz , UKMTO says",
+     "link": "https://en.apa.az/asia/tanker-hit-by-unidentified-projectile-in-strait-of-hormuz-ukmto-says-544779",
+     "zaman": "2026-12-27T22:45+00:00"
+    },
+    {
+     "kaynak": "greekherald.com",
+     "baslik": "Tanker hit by projectile in Strait of Hormuz , UKMTO reports crew safe",
+     "link": "http://www.greekherald.com/news/279529383/tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-reports-crew-safe",
+     "zaman": "2026-12-28T11:15+00:00"
+    },
+    {
+     "kaynak": "laosnews.net",
+     "baslik": "Tanker hit by projectile in Strait of Hormuz , UKMTO reports crew safe",
+     "link": "http://www.laosnews.net/news/279529383/tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-reports-crew-safe",
+     "zaman": "2026-12-28T11:15+00:00"
     }
    ]
   },
@@ -4099,72 +4140,39 @@
    ]
   },
   {
-   "baslik": "Asian stocks sink as Trump to allow US chip bill to become law",
+   "baslik": "World War III : Trump Warns China Chip Bill Could Trigger Taiwan Conflict After Congress Passes It",
    "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Yahoo Finance",
-    "electronicsweekly.com",
-    "ewn.co.za"
+    "freepressjournal.in",
+    "ibtimes.co.uk",
+    "moneycontrol.com"
    ],
-   "ilk": "2026-12-28T08:15+00:00",
-   "son": "2026-12-28T10:16+00:00",
+   "ilk": "2026-12-28T07:00+00:00",
+   "son": "2026-12-28T09:30+00:00",
    "hikaye": [
-    "abd-cin-teknoloji"
+    "abd-cin-teknoloji",
+    "yz-ekonomisi",
+    "tayvan-siyaset"
    ],
    "puan": 8.5,
    "linkler": [
     {
-     "kaynak": "electronicsweekly.com",
-     "baslik": "Trump says he wont sign tech export bill but it will become law ⋆ Electronics Weekly",
-     "link": "https://www.electronicsweekly.com/news/business/trump-says-hell-sign-chip-export-bill-2026-12/",
-     "zaman": "2026-12-28T08:15+00:00"
+     "kaynak": "freepressjournal.in",
+     "baslik": "Trump Chip Bill : White House Warns Congress Export Curbs On China Could Trigger World War 3",
+     "link": "https://www.freepressjournal.in/tech/trump-chip-bill-white-house-warns-congress-export-curbs-on-china-could-trigger-world-war-3",
+     "zaman": "2026-12-28T07:00+00:00"
     },
     {
-     "kaynak": "ewn.co.za",
-     "baslik": "Trump says he wont sign chip export control bill , but will allow it to become law",
-     "link": "https://www.ewn.co.za/2026/12/28/trump-says-he-wont-sign-chip-export-control-bill-but-will-allow-it-to-become-law",
-     "zaman": "2026-12-28T08:15+00:00"
+     "kaynak": "moneycontrol.com",
+     "baslik": "Trump calls Taiwan part of China , warns US AI chip curbs could spark  World War III",
+     "link": "https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html",
+     "zaman": "2026-12-28T07:00+00:00"
     },
     {
-     "kaynak": "Yahoo Finance",
-     "baslik": "Asian stocks sink as Trump to allow US chip bill to become law",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLWpBUnZCR3N2bUhPSEtmN3dDMExSOGtjYWNsWDI3dW5yQkhxUVhXWXcySkhRZDhhYmNMQS1MWXFnOEJ0ZnA2M1U3UzdITEJ2Yy16NGpvaVZPZ0Q0dUVZRVNkbEgtUk5wRjV6ZnBNYzVLc3RjZEZ4amJIVDFXTVFkVWhlalhSYWV3MjZsYlRMQUNhdy04MkNVNkhnanlMOVdIWDhv?oc=5",
-     "zaman": "2026-12-28T10:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CBS News",
-    "The Hill",
-    "inquirer.com"
-   ],
-   "ilk": "2026-12-27T22:16+00:00",
-   "son": "2026-12-28T09:46+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "CBS News",
-     "baslik": "Russian attacks kill 10 in Ukraine amid drone incursions and crashes in neighboring countries",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdUM4cnFFRVhTQ24yUnlHY2gzZnpBQlBkSHVyck9aTl9xZDdibU0tN0xGUXBBU0MzSFBuTy1YN2hURkh6ZG1YWmR5S0pVZktHWGNwUFlWQ0xkU0lfRWZKZ3RzRnlXRUpWN2ZiVDRGVDVYeW1JNElZc3R4MnE1Zllva0RZTElRVTBwSUJCbEd2Wk14SlVManROUQ?oc=5",
-     "zaman": "2026-12-27T22:16+00:00"
-    },
-    {
-     "kaynak": "inquirer.com",
-     "baslik": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-     "link": "https://www.inquirer.com/news/nation-world/russia-ukraine-war-drones-moldova-finland-ukrainian-made-ballistic-missile-20261227.html",
-     "zaman": "2026-12-28T00:00+00:00"
-    },
-    {
-     "kaynak": "The Hill",
-     "baslik": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5enh3eklSazBBc1FtRUxTZ2k4VUpvREU1cXJTdEpUR2RNZ0QyUExUZFRJQ05lOWZCaDhsdzBQWFJRV3l2aXJ1QlZ1WlVIbW52d0lUSGg0WkJOX0RMTG82aWFGOU05RGVCN0h0TXByTmQyZVZxZnp3UjA1ekJPTkXSAYQBQVVfeXFMT3IzZWxUcHRHSnBKVEl0TXpxMDQ5OW90RFJ6c0RTSDVPMl9MSFFTSUM1RFNfcE5ReFYtSG9hQVVwc1BEbXZBSUxBbzB2MmFsejV3aWtVdHFKalJMNDRBeTBWbGFoR1NtT1g3aTZveFhrMmNIdmdRa0E0MkdNNzNYU0E1OVZL?oc=5",
-     "zaman": "2026-12-28T09:46+00:00"
+     "kaynak": "ibtimes.co.uk",
+     "baslik": "World War III : Trump Warns China Chip Bill Could Trigger Taiwan Conflict After Congress Passes It",
+     "link": "https://www.ibtimes.co.uk/trump-china-ai-chip-controls-taiwan-tensions-1841196",
+     "zaman": "2026-12-28T09:30+00:00"
     }
    ]
   },
@@ -4312,41 +4320,6 @@
      "baslik": "Trump calls Fed US’ ‘biggest and most dangerous enemy’ over interest rates",
      "link": "https://www.aa.com.tr/en/economy/trump-calls-fed-us-biggest-and-most-dangerous-enemy-over-interest-rates/4172999",
      "zaman": "2026-12-28T08:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Coinbase Hit as Hackers Take ‘Small Amount’ of Corporate Cash",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "New York Post",
-    "Reuters"
-   ],
-   "ilk": "2026-12-28T06:46+00:00",
-   "son": "2026-12-28T07:31+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Coinbase says hackers exploited bug to steal corporate cash",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5",
-     "zaman": "2026-12-28T06:46+00:00"
-    },
-    {
-     "kaynak": "New York Post",
-     "baslik": "Hackers exploit Coinbase platform bug to steal ‘small amount’ of corporate cash, exchange says",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPamR0THlXSk1PdWpScFBkS3dqMkRkeUxxelVQSGFiaFVEZ2VTZ3hWckNRRks3M3Jjd0xDYU5CZkJRTmpSYzlXMml0SWRIZnBUdDRMU3NoUjhKcEpfQzJfYXowT0Y4YjVUSC1WVVRneFpfQUVXeGU0RXVFLS16U2VZdmUtaUE0QVRtSHJQeS1WZzZSbGlCNURRcmJOQ19rZEVHUnBZNXBUZzBoYkJOVlhwdXZNLU52M0xrOThMREFKWHpkUQ?oc=5",
-     "zaman": "2026-12-28T07:16+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Coinbase Hit as Hackers Take ‘Small Amount’ of Corporate Cash",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHZSS2VKQzBtQndRc2ZnR3QzWnFyQ0lHNFAxV3gzcW9hZlF1LXJCMEx6UEgzSTJhYWJXLWZBSXR5YklhMnYtUEpEM00tWWZKdjRaakg1SkFIQ0xsOFQ4RTU5UnZuTDUwWUhkSnVBTl9ZMzhBTGdpWU9yUVA4UF9iNlU1NzNWdkVHVlhjRUd4ejkydUtBSlIxUHJqd0w3bzVmX2pjRXlFZG1HbDNDTTFr?oc=5",
-     "zaman": "2026-12-28T07:31+00:00"
     }
    ]
   },
@@ -4567,41 +4540,6 @@
    ]
   },
   {
-   "baslik": "Houthis , Yemeni government forces exchange blame over deadly Taiz market strike",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Reuters",
-    "al-monitor.com",
-    "channelnewsasia.com"
-   ],
-   "ilk": "2026-12-27T23:31+00:00",
-   "son": "2026-12-28T00:30+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 7.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
-     "zaman": "2026-12-27T23:31+00:00"
-    },
-    {
-     "kaynak": "channelnewsasia.com",
-     "baslik": "Houthis say 18 killed in strike on Taiz , Yemen government denies blame",
-     "link": "https://www.channelnewsasia.com/world/houthi-kill-strike-yemen-taiz-6738556",
-     "zaman": "2026-12-28T00:00+00:00"
-    },
-    {
-     "kaynak": "al-monitor.com",
-     "baslik": "Houthis , Yemeni government forces exchange blame over deadly Taiz market strike",
-     "link": "https://www.al-monitor.com/originals/2026/12/houthis-yemeni-government-forces-exchange-blame-over-deadly-taiz-market-strike",
-     "zaman": "2026-12-28T00:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Yeni Parti'den fon raporu: 'Ekonomiye maliyeti en az 270 milyar dolar'",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -4742,6 +4680,39 @@
      "baslik": "Malaysia’s king says ministers to resume duties until parliament is dissolved",
      "link": "https://www.aa.com.tr/en/asia-pacific/malaysia-s-king-says-ministers-to-resume-duties-until-parliament-is-dissolved/4173346",
      "zaman": "2026-12-28T10:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "France 24",
+    "Reuters",
+    "bdnews24.com"
+   ],
+   "ilk": "2026-12-28T05:01+00:00",
+   "son": "2026-12-28T10:01+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Serbia's Saicic wins presidential vote",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEXzFfYkRHZmtiSTJvYkFsMTNheXVUYlpRRXRvdV9IdUJnSUVPazhOSUtUbDdjMVZTejlGREJma2RqZTBnd2owUVpMU1lFN2dIb203OEU2Vmkxa0N3LUZqUFAwTjIyZ2M?oc=5",
+     "zaman": "2026-12-28T05:01+00:00"
+    },
+    {
+     "kaynak": "bdnews24.com",
+     "baslik": "Serbia Saicic wins presidential vote",
+     "link": "https://bdnews24.com/world/europe/7gq5zvoro5",
+     "zaman": "2026-12-28T09:00+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
+     "link": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
+     "zaman": "2026-12-28T10:01+00:00"
     }
    ]
   },
@@ -5022,39 +4993,6 @@
    ]
   },
   {
-   "baslik": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Guardian World",
-    "© Adnan Abidi, Reuters"
-   ],
-   "ilk": "2026-12-28T08:16+00:00",
-   "son": "2026-12-28T08:24+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "© Adnan Abidi, Reuters",
-     "baslik": "Ousted PM Hasina says she was denied entry into Bangladesh",
-     "link": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home",
-     "zaman": "2026-12-28T08:16+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Sheikh Hasina denied entry into Bangladesh at border with India: Security sources",
-     "link": "https://www.aa.com.tr/en/asia-pacific/sheikh-hasina-denied-entry-into-bangladesh-at-border-with-india-security-sources/4173016",
-     "zaman": "2026-12-28T08:16+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-     "link": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-     "zaman": "2026-12-28T08:24+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Maple Leafs fire head coach Jim Hiller ; Gerard Gallant named interim",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -5189,6 +5127,124 @@
      "baslik": "Bangladesh’s ousted Prime Minister Sheikh Hasina vows return despite death sentence",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWtzWm9tUGk0Y0xicExrclh6Q1dXNEZZLWliRm1iZlN1TVFGZVl4S0psYV9IemxxRlpKb3hid09nU2lFdjBHV3QtWXNlWF9jcTlDV2d1eFlUemREUFJidmNtV2NqekgtOHpxejJ6bnY4dTZheXB1ZzhXLVlMSEMySGFoNHgwVjBzcWxwaGJ3NnA4cm1wOElrc1lhVjNNUQ?oc=5",
      "zaman": "2026-12-28T06:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "whec.com"
+   ],
+   "ilk": "2026-12-28T03:30+00:00",
+   "son": "2026-12-28T12:16+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "whec.com",
+     "baslik": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+     "link": "https://www.whec.com/ap-top-news/debris-from-intercepted-missile-kills-2-women-in-saudi-capital-as-houthis-are-blamed/",
+     "zaman": "2026-12-28T03:30+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
+     "zaman": "2026-12-28T12:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russian strikes on Ukraine kill 4 and bring new blackouts in the capital, Kyiv",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "pajhwok.com"
+   ],
+   "ilk": "2026-12-28T08:00+00:00",
+   "son": "2026-12-28T12:16+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "pajhwok.com",
+     "baslik": "Russian strikes kill at least 13 people across Ukraine",
+     "link": "https://pajhwok.com/2026/12/28/russian-strikes-kill-at-least-13-people-across-ukraine/",
+     "zaman": "2026-12-28T08:00+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5",
+     "zaman": "2026-12-28T10:01+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Russian strikes on Ukraine kill 4 and bring new blackouts in the capital, Kyiv",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5",
+     "zaman": "2026-12-28T12:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Iran condemns Israel's 'terrorist' killing of Hezbollah commander",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Middle East Eye",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-28T11:01+00:00",
+   "son": "2026-12-28T12:16+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Iran condemns Israel’s killing of Hezbollah commander as ‘terrorist act’",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZlRqS0xnUWRxeklvNlNhNmxHNjREQlpOODRMNi1Fb2JZTU5PdDhYWEQ3UU1yTGktSGpXT2JjSmxOVVhsVVV6T29nTy1kLTRYZWN4S25qNjJYOWViTlVZU3ZHcVZqNmdWMXZMU1AwazhPYV94ZnJFWFNTbmpod3pORVVJczFaWEhEa2ZfZFF3Nmk1NHpTME5UdmkzVkRHS3VteGRmOEszWGxIQ21wcVMwSzNqRFIyZw?oc=5",
+     "zaman": "2026-12-28T11:01+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Iran condemns Israel's 'terrorist' killing of Hezbollah commander",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQVY2VDhxYUQ2WFhpVzJWNlNCQUZacHJNVkZ6eVAtYWlrVWtmZEJ5TWlYLXlLdHM5VHZ6am1tekZKZl9nbWJZZks0ZXY0VUgxcVEzLWRfd0VBUVRSUjcwNVdQTnRNS19NRDBxWjdFX05hT3R0cTRkNEUtOTMxdWpxVElHRnYwREZ0WGFtbFJhYW5iaXVSQkpvYnVsNTBycW5qTXB1elZXMTZ5X2hOTzhpcjZ2UjZYdlU?oc=5",
+     "zaman": "2026-12-28T12:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Finland confirms it shot down Russian Kh-101 cruise missile",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Kyiv Independent",
+    "straitstimes.com"
+   ],
+   "ilk": "2026-12-28T11:30+00:00",
+   "son": "2026-12-28T12:16+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "straitstimes.com",
+     "baslik": "Finland investigates Russian missile shot down in airspace",
+     "link": "https://www.straitstimes.com/world/europe/presidents-of-finland-ukraine-discuss-russian-cruise-missile-incident",
+     "zaman": "2026-12-28T11:30+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "Finland confirms it shot down Russian Kh-101 cruise missile",
+     "link": "https://kyivindependent.com/finland-confirms-russian-kh-101-cruise-missile-violated-national-airspace/",
+     "zaman": "2026-12-28T12:16+00:00"
     }
    ]
   },
@@ -5509,34 +5565,6 @@
    ]
   },
   {
-   "baslik": "Iran condemns Israel’s killing of Hezbollah commander as ‘terrorist act’",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "The Times of Israel",
-    "© Anwar Amro, AFP"
-   ],
-   "ilk": "2026-12-27T21:46+00:00",
-   "son": "2026-12-28T11:01+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "© Anwar Amro, AFP",
-     "baslik": "Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’ on region",
-     "link": "https://www.france24.com/en/middle-east/20261227-hezbollah-says-commander-s-killing-by-israel-will-have-dangerous-consequences",
-     "zaman": "2026-12-27T21:46+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Iran condemns Israel’s killing of Hezbollah commander as ‘terrorist act’",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZlRqS0xnUWRxeklvNlNhNmxHNjREQlpOODRMNi1Fb2JZTU5PdDhYWEQ3UU1yTGktSGpXT2JjSmxOVVhsVVV6T29nTy1kLTRYZWN4S25qNjJYOWViTlVZU3ZHcVZqNmdWMXZMU1AwazhPYV94ZnJFWFNTbmpod3pORVVJczFaWEhEa2ZfZFF3Nmk1NHpTME5UdmkzVkRHS3VteGRmOEszWGxIQ21wcVMwSzNqRFIyZw?oc=5",
-     "zaman": "2026-12-28T11:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Presidents of Finland, Ukraine discuss Russian cruise missile incident",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5561,34 +5589,6 @@
      "baslik": "Presidents of Finland, Ukraine discuss Russian cruise missile incident",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
      "zaman": "2026-12-28T11:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "US Strikes Cuba, Trump Chip Export Bill, More",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "bnnbloomberg.ca"
-   ],
-   "ilk": "2026-12-28T00:00+00:00",
-   "son": "2026-12-28T10:46+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "bnnbloomberg.ca",
-     "baslik": "Donald Trump passes on signing chip export bill into law",
-     "link": "https://www.bnnbloomberg.ca/business/politics/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/",
-     "zaman": "2026-12-28T00:00+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "US Strikes Cuba, Trump Chip Export Bill, More",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTDRrUlNXR1pvV0JlMzE1dlZUUDhsSTROUmxHWnVMQ1VRb0RROTg3X09EWVFOWUp0OGJSZDRkaVZiQkZkbXBBaW1iQlhuTlh2VzJHU0hoWWdUbEpBZktTWlZoMGZtVFR2M3Rhc1oxMlZTZ29nakVQZXp3ekpneERXVVhoMFVQcF8wdENsXzMyODBEZlNyLVE?oc=5",
-     "zaman": "2026-12-28T10:46+00:00"
     }
    ]
   },
@@ -5731,34 +5731,6 @@
      "baslik": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
      "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
      "zaman": "2026-12-28T10:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "pajhwok.com"
-   ],
-   "ilk": "2026-12-28T08:00+00:00",
-   "son": "2026-12-28T10:01+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "pajhwok.com",
-     "baslik": "Russian strikes kill at least 13 people across Ukraine",
-     "link": "https://pajhwok.com/2026/12/28/russian-strikes-kill-at-least-13-people-across-ukraine/",
-     "zaman": "2026-12-28T08:00+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5",
-     "zaman": "2026-12-28T10:01+00:00"
     }
    ]
   },
@@ -6304,145 +6276,6 @@
    ]
   },
   {
-   "baslik": "Saudi-led coalition intercepts two Houthi drones over Saudi Arabia",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Middle East Eye"
-   ],
-   "ilk": "2026-12-27T23:01+00:00",
-   "son": "2026-12-28T06:01+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Saudi-led coalition says it intercepted 3 Houthi drones targeting kingdom",
-     "link": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-3-houthi-drones-targeting-kingdom/4172810",
-     "zaman": "2026-12-27T23:01+00:00"
-    },
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Saudi-led coalition says it intercepted three Houthi drones launched at Saudi Arabia",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdHIwME96Wi1pb1JJTmRYT0VtSWtyNDVlMmxMQm5ndDJPcDUtZzhtektESHpaV05wMXJnWC1EN3ZmSUlRR24xQkxfb1VDN3UyWUptbzV4UXkzV0t1Rkl6MnV2U3dXc0FwRTA3QjZmTmFVUmRlNVhIRGhsd2JwZ0xPT1gtUXAtZmlwb25Cb0t5dnNhT192T0VZcGNqV3JjZVdVR2h5aGpuZldZYUx5UGY3VzY1TUd1bmktcmNna2otY0REU0E?oc=5",
-     "zaman": "2026-12-27T23:31+00:00"
-    },
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Saudi-led coalition intercepts two Houthi drones over Saudi Arabia",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNGFlY2IycGFrTmxQMUZjbV85aEhLRjBHeGFOQjhGVHdHbXdfLVVsNTJxQW5scmxFUG1qRTRUWndFTTkya3JmME1aZlJNeU5idFBoLVFTRHhBclBMTm1YT3hnVVpOR1lOSzZFd1E1TmlmbjBza0UxRWozU3NSamNZMlRUdFd6bDZGOTVfQkY3OFJCZWxRS05BQnN0QVprMFFrc0hWRnFWc0hQZ0pIX0pKVkxGS3o4dEEyMjhENkdabno?oc=5",
-     "zaman": "2026-12-28T06:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "We have a chance to free Cuba : Trump fuels speculation over military action",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Guardian World",
-    "The Guardian",
-    "orissapost.com"
-   ],
-   "ilk": "2026-12-27T21:47+00:00",
-   "son": "2026-12-28T05:45+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "‘We have a chance to free Cuba’, Trump says amid warnings from US lawmakers",
-     "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-     "zaman": "2026-12-27T21:47+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
-     "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-     "zaman": "2026-12-27T21:47+00:00"
-    },
-    {
-     "kaynak": "The Guardian",
-     "baslik": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWHphd0d2X2I4Vm1pOEVYenRKcTJrdEduRU8wWEpJVVg5b1dSdlk5bC13WVVOWDhmc3YyN0FYS0FqWl8tVDIxdjNocE1FcS1jc21pSUZjSzh5WmJtNDZOVlpvY3JDMFI2X0d3dGlIcExMSDhzRlFHSVpteU12X3pObTlYdG1KZGVtZllZc1NDRUg?oc=5",
-     "zaman": "2026-12-27T23:15+00:00"
-    },
-    {
-     "kaynak": "orissapost.com",
-     "baslik": "We have a chance to free Cuba : Trump fuels speculation over military action",
-     "link": "https://www.orissapost.com/we-have-a-chance-to-free-cuba-trump-fuels-speculation-over-military-action/",
-     "zaman": "2026-12-28T05:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Boko Haram attack kills 56 Chadian soldiers, army says; some 200 militia members also died",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CBS News",
-    "Euronews.com",
-    "NPR"
-   ],
-   "ilk": "2026-12-27T22:01+00:00",
-   "son": "2026-12-28T04:01+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "NPR",
-     "baslik": "Boko Haram attack kills dozens of Chadian soldiers",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmpQZ0laZzVJNGhpRk5Mc3RxMU5SM0czSS1DSFZFd1BSa19USXR6eEtfQlh2ZXRLQm9SQXo2dEJ2UVVId2pRX3E0MzRKaXZFUjRKSDZNdmM5Rnh0Ny1nZ29VMXN3U3NaSkx4ajJFLXp4dFZoc3ViRVdmVEZuLVE2YWxZMDdiTjB6dXdKeVdQTWRxdzJtYkZ1bw?oc=5",
-     "zaman": "2026-12-27T22:01+00:00"
-    },
-    {
-     "kaynak": "Euronews.com",
-     "baslik": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUjdMMnJna1hVQWFfSk5NSEZscS1ab01BU3l6dVdFWmY5NFFWN2RTRWRxVmY4Vm5Hck1YNGx4aUl5bW1uUTVlaXdYSHFOOWoyZVZMaC1RbGNtZXhOZ2ZZNU1SWk9aQldFOU1PNHNhVXhUZFBBelB4Y3VOa2ZqNjVRc3RRZ0t1dXl6emFjNVNzWThHTjRuMDlB?oc=5",
-     "zaman": "2026-12-27T23:31+00:00"
-    },
-    {
-     "kaynak": "CBS News",
-     "baslik": "Boko Haram attack kills 56 Chadian soldiers, army says; some 200 militia members also died",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wb3pRSkNpTHRJdnAwUmNBU0pmSFBoVUZhZmFWWE9MMUZOSllKZlJHVFhHbUxqdFluQ3dSLTROVXpuVFFSZlJsa1l3QjMwVFlvTjluLTUwdk9PQ2dBd0hEdjd3?oc=5",
-     "zaman": "2026-12-28T04:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "New York family killed in crash while driving son home from jail after his charges were dropped",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "Guardian World",
-    "starbeacon.com"
-   ],
-   "ilk": "2026-12-27T22:16+00:00",
-   "son": "2026-12-28T03:30+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "New York family killed in crash while driving son home from jail after his charges were dropped",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa05qM0Y5UnU4VHpORlZFVDkzNVZFQWxZbmxGTkFTZUwwY0l1d1JYbkMtVk5hWkZGWk15SjR5TkxCcjNycXpiTUlaeXJUcUd3dnhVWXpHMEc1VUM4cmhlR3hhMUVocnFLUnp1T1FGZHlUR3ZEOXV1SjZsdmRZRDE3aDIzbWk1cUFZc3E1c0hwdDFDcWp6WWlN?oc=5",
-     "zaman": "2026-12-27T22:16+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "US family killed in crash while driving wrongfully accused son home from jail",
-     "link": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
-     "zaman": "2026-12-27T22:50+00:00"
-    },
-    {
-     "kaynak": "starbeacon.com",
-     "baslik": "New York family killed in crash while driving son home from jail after his charges were dropped",
-     "link": "https://www.starbeacon.com/region/new-york-family-killed-in-crash-while-driving-son-home-from-jail-after-his-charges/article_319f7aeb-0831-59b0-8bf8-ee474dfc3f0b.html",
-     "zaman": "2026-12-28T03:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -6505,6 +6338,40 @@
      "baslik": "Serbia elects president in shadow of deadly blast",
      "link": "https://www.dailyadvertiser.com.au/story/9414352/serbia-elects-president-in-shadow-of-deadly-blast/",
      "zaman": "2026-12-28T00:00+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Saudi-led coalition intercepts two Houthi drones over Saudi Arabia",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Middle East Eye"
+   ],
+   "ilk": "2026-12-27T23:01+00:00",
+   "son": "2026-12-28T06:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Saudi-led coalition says it intercepted 3 Houthi drones targeting kingdom",
+     "link": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-3-houthi-drones-targeting-kingdom/4172810",
+     "zaman": "2026-12-27T23:01+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Saudi-led coalition says it intercepted three Houthi drones launched at Saudi Arabia",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdHIwME96Wi1pb1JJTmRYT0VtSWtyNDVlMmxMQm5ndDJPcDUtZzhtektESHpaV05wMXJnWC1EN3ZmSUlRR24xQkxfb1VDN3UyWUptbzV4UXkzV0t1Rkl6MnV2U3dXc0FwRTA3QjZmTmFVUmRlNVhIRGhsd2JwZ0xPT1gtUXAtZmlwb25Cb0t5dnNhT192T0VZcGNqV3JjZVdVR2h5aGpuZldZYUx5UGY3VzY1TUd1bmktcmNna2otY0REU0E?oc=5",
+     "zaman": "2026-12-27T23:31+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Saudi-led coalition intercepts two Houthi drones over Saudi Arabia",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNGFlY2IycGFrTmxQMUZjbV85aEhLRjBHeGFOQjhGVHdHbXdfLVVsNTJxQW5scmxFUG1qRTRUWndFTTkya3JmME1aZlJNeU5idFBoLVFTRHhBclBMTm1YT3hnVVpOR1lOSzZFd1E1TmlmbjBza0UxRWozU3NSamNZMlRUdFd6bDZGOTVfQkY3OFJCZWxRS05BQnN0QVprMFFrc0hWRnFWc0hQZ0pIX0pKVkxGS3o4dEEyMjhENkdabno?oc=5",
+     "zaman": "2026-12-28T06:01+00:00"
     }
    ]
   },
@@ -6724,19 +6591,13 @@
     "Reuters",
     "channelnewsasia.com"
    ],
-   "ilk": "2026-12-27T22:16+00:00",
+   "ilk": "2026-12-28T00:00+00:00",
    "son": "2026-12-28T03:46+00:00",
    "hikaye": [
     "rusya-ukrayna"
    ],
    "puan": 5.5,
    "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Russian drone strikes on Ukraine's Kyiv kill one, four dead in other regions",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0?oc=5",
-     "zaman": "2026-12-27T22:16+00:00"
-    },
     {
      "kaynak": "channelnewsasia.com",
      "baslik": "Russian drone strikes on Ukraine Kyiv kill one , three dead in other regions",
@@ -6748,34 +6609,6 @@
      "baslik": "Russian drone strikes on Ukraine kill one in Kyiv and six elsewhere",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0?oc=5",
      "zaman": "2026-12-28T03:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Google rolls out safeguards to stop Gemini from being used to break cryptography",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Reuters",
-    "siliconangle.com"
-   ],
-   "ilk": "2026-12-27T21:46+00:00",
-   "son": "2026-12-28T03:30+00:00",
-   "hikaye": [
-    "kripto"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Google rolls out Gemini safeguards to curb cryptography risks",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjF2RVdsdlg0TVhHUHo1cmt3aWZzQzkzOEl5U2NEd0V6MXhZdFd0bFk4akVBUElNOUhRaFJVUGQ5ajBwUHVFcGFMNEFRbmhPZ1U5UDl1dXFRUGQ4ZGxOaGRMMXdjOUNaVjNGRzhpdThES0dvdERWOEtnX1pFX09IVmlnRE83di1PMGNQNmFGcXNwQU9hVnJGbmJPSGRTQTJ4ZGxXb20tV21HWDBYZEFucg?oc=5",
-     "zaman": "2026-12-27T21:46+00:00"
-    },
-    {
-     "kaynak": "siliconangle.com",
-     "baslik": "Google rolls out safeguards to stop Gemini from being used to break cryptography",
-     "link": "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography/",
-     "zaman": "2026-12-28T03:30+00:00"
     }
    ]
   },
@@ -6892,34 +6725,6 @@
    ]
   },
   {
-   "baslik": "Simple steps that can help block cyberattacks",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "WBAL-TV",
-    "WISN"
-   ],
-   "ilk": "2026-12-27T21:46+00:00",
-   "son": "2026-12-28T00:41+00:00",
-   "hikaye": [
-    "siber-saldirilar"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "WBAL-TV",
-     "baslik": "Simple steps that can help block cyberattacks",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ3AtTFZBWU5RRmgtRkRXZnMtRmsxamprckdMbVVoTnoxQ2NZdXFIUDhtODN0WnNvU1g1T1hCa0tjc3hDczB5RGhzaDNPT0NOUktUZzRVckxnSjZSWVNGREZrbG1EeXhIUWxrUVVhdXZSQXBTQlZ1X05QSlltQTl0TEVka1lrWjB6TWxjd2tzNmp3Zw?oc=5",
-     "zaman": "2026-12-27T21:46+00:00"
-    },
-    {
-     "kaynak": "WISN",
-     "baslik": "Simple steps that can help block cyberattacks",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONDhfUTNVVzZPeVhQalZEc2NDdUtFMGtWTGVPNUtOSWRHTjktV2NTMU4tVlMtMkVxR1NKbkI1VGg0MEYwNFdhaHNuZ2RwS3htZXBTRHUtQXlxQkxLMGVvX00wTWszeXA3M3hOT1MtWEVQMTJ1LTMwU25OY2N1aDNsYWFCbGpXZU1JMW1CT1REZw?oc=5",
-     "zaman": "2026-12-28T00:41+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -6948,30 +6753,112 @@
    ]
   },
   {
-   "baslik": "Kim Jong Un Daughter Seen Skiing Down Slope at Newly Opened North Korean Resort – Ghanamma . com",
+   "baslik": "Sırbistan'da cumhurbaşkanı seçimi: Öğrenci hareketi zafer ilan etti",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "The Independent",
-    "ghanamma.com"
+    "BBC Türkçe",
+    "Cumhuriyet"
    ],
-   "ilk": "2026-12-27T22:01+00:00",
-   "son": "2026-12-27T22:45+00:00",
-   "hikaye": [
-    "kore-yarimadasi"
-   ],
-   "puan": 5.5,
+   "ilk": "2026-12-27T22:46+00:00",
+   "son": "2026-12-28T12:16+00:00",
+   "hikaye": [],
+   "puan": 5,
    "linkler": [
     {
-     "kaynak": "The Independent",
-     "baslik": "Kim Jong Un’s daughter seen skiing down a slope at newly opened North Korean resort",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHgyYnpNbVpIOTNIOWdna0VFcEtGQVllZGEtWmN5ZE5ud3l0c3V2NTV1U1U3MW1IeklNQ2I0MmdSUlpKZkgtRF9XTlhQMDU2WFV2dGdNWnFSWVI1LXpxSW44dy0xUENzMDYtWndaakthU0wwTkh5T05BaWIwSHNWMXJjX0w1endnRjl1RFFtQ25IN25aYmk5eTJ2cUV3Mkx5MVZBNA?oc=5",
-     "zaman": "2026-12-27T22:01+00:00"
+     "kaynak": "Cumhuriyet",
+     "baslik": "Sırbistan'da cumhurbaşkanlığı seçimi: Öğrenci Listesi'nin adayı Saicic, zaferini ilan etti",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQmhoMzJIS1RHR09BR0l4dUdZdXE0VjNHUXI5QXhxazE4cHlHbGo1WkRpbnFGN1c3UUU5aWhYQWJPS0hScWZ2cUhselptNDBOdDZBV3BkYzdmM0VjQWhCR2VyZmluaXN5Q2VWeVc2V0xtUHE0SnVBbDVIZy1Lc3RXdWtFdEk0RzdGOXZHSzc4MnlYSVZnM2s4UHlvNHZxbC1zSG9VeDQ1SzllWXJWdE1La2xERHlERGFNaGYwYXhKN1BaN3czcmtnUWhVaVM?oc=5",
+     "zaman": "2026-12-27T22:46+00:00"
     },
     {
-     "kaynak": "ghanamma.com",
-     "baslik": "Kim Jong Un Daughter Seen Skiing Down Slope at Newly Opened North Korean Resort – Ghanamma . com",
-     "link": "https://www.ghanamma.com/2026/12/27/kim-jong-uns-daughter-seen-skiing-down-slope-at-newly-opened-north-korean-resort-2/",
-     "zaman": "2026-12-27T22:45+00:00"
+     "kaynak": "BBC Türkçe",
+     "baslik": "Sırbistan'da cumhurbaşkanı seçimi: Öğrenci hareketi zafer ilan etti",
+     "link": "https://www.bbc.com/turkce/articles/c65yyvdr8rp8o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-28T12:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "A third stampede in Nigeria in 2 days kills 12 people",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Al Jazeera"
+   ],
+   "ilk": "2026-12-28T02:01+00:00",
+   "son": "2026-12-28T12:16+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Third Christmas stampede in Nigeria kills 12",
+     "link": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
+     "zaman": "2026-12-28T02:01+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "A third stampede in Nigeria in 2 days kills 12 people",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOREpmTGh4QTd2NUlSZVhzUzBvSlJuRGh6SWhXY3pyOUppV240TXl1RWJja3lrNTJpRUdfZDYxcnhMU3lzUXBHeS1OVUxURU9NbHFIV0ljdW5NRjg3VGotblNDeEFWMVR3eGc3Z1NBWGxFTzNhRk1qZ2pHS2x6d3JGS2FXVFB5UHNqbUtkQVY0MWhRVVFicEx0X25FVQ?oc=5",
+     "zaman": "2026-12-28T12:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Latest News & Updates: Breaking News, Headlines Today",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-28T05:16+00:00",
+   "son": "2026-12-28T12:16+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "Associated Press News: Breaking News | Latest News Today",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ZVzB2REFnMHM0b2dEQTJLbWZHWE90aHh6M2JiUWM0WHFBdVZId1B2MUdQSFBSa1IydDc0U2w5SC11bGNuVW9QY3Rldw?oc=5",
+     "zaman": "2026-12-28T05:16+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Europe News | Breaking European News Today",
+     "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8zbFZLTmlvQV92TXBRZ1JoakZqWFA1NGJTWGxTTGVvVmJWNVhnNmItd0VuOGpmb0Z4eUZ5REhnWURuelU?oc=5",
+     "zaman": "2026-12-28T10:46+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Latest News & Updates: Breaking News, Headlines Today",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBkeEZvV003dEo3ZTdqbzkxTDNYTVJvcUljb2lvaTg5RW5mT09ZTmJURmlPSnFHUnhtNXN4YVhWME53M2lCaDkw?oc=5",
+     "zaman": "2026-12-28T12:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "ABD Başkanı Trump, Küba'ya saldırı düzenlediklerini duyurdu",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu Ajansı",
+    "BBC Türkçe"
+   ],
+   "ilk": "2026-12-28T07:46+00:00",
+   "son": "2026-12-28T12:16+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "BBC Türkçe",
+     "baslik": "Trump, Küba'ya 'nokta atış' saldırı düzenlendiğini duyurdu",
+     "link": "https://www.bbc.com/turkce/articles/cr4gg75nxpyeo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-28T07:46+00:00"
+    },
+    {
+     "kaynak": "Anadolu Ajansı",
+     "baslik": "ABD Başkanı Trump, Küba'ya saldırı düzenlediklerini duyurdu",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMlJNcHlPVUpHMzFWcUFOSFlnekZqTkFIeERJV2djbnl4aThuWVZjeHZSdnNyYXlUTy1tUWRoZE5BdnRPMU8xSmJ5RWY5dXE5eGQ3ZFV4Um96NG9uTnYtdFU5S21XTUdfSEU5ZmROaVVVblN3Q3ZMOWJHOGFOS3RsVEtSaGx1WWxlNGNTcXZ4M01YbmFRdjBZMklTNnk?oc=5",
+     "zaman": "2026-12-28T12:16+00:00"
     }
    ]
   },
@@ -7120,32 +7007,6 @@
      "baslik": "Live: President Díaz-Canel says Cuba will do everything possible to avoid a military escalation",
      "link": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
      "zaman": "2026-12-28T11:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Serbia presidential election : Saicic wins amid boycott",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "bordermail.com.au",
-    "straitstimes.com"
-   ],
-   "ilk": "2026-12-27T22:45+00:00",
-   "son": "2026-12-28T11:30+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "bordermail.com.au",
-     "baslik": "Serbia Saicic tipped to win presidential election",
-     "link": "https://www.bordermail.com.au/story/9414352/serbias-saicic-tipped-to-win-presidential-election/",
-     "zaman": "2026-12-27T22:45+00:00"
-    },
-    {
-     "kaynak": "straitstimes.com",
-     "baslik": "Serbia presidential election : Saicic wins amid boycott",
-     "link": "https://www.straitstimes.com/world/europe/landslide-win-in-serbias-presidential-vote-underlines-student-movements-ascendancy",
-     "zaman": "2026-12-28T11:30+00:00"
     }
    ]
   },
@@ -7552,32 +7413,6 @@
    ]
   },
   {
-   "baslik": "Tuzla'daki Aslan Park'ta tepki çeken görüntülerin ardından hayvanlar nakledilecek",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC",
-    "BBC Türkçe"
-   ],
-   "ilk": "2026-12-27T22:01+00:00",
-   "son": "2026-12-28T10:46+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "BBC",
-     "baslik": "Aslan Park'ta tepki çeken görüntülerin ardından ceza ve önlem",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJNVFOR19WR1BiZnFxcC1wUFRHc1ZfTlBtUkNpQUlvSlB5LVBsVEwyR01FVjlFTVk0R0N0S0JUeEdRbHNBNlJUY2hZUUhTTDZTSTRUVm1mMXhjZmwzVXfSAWNBVV95cUxPbFRqWHZjOGR3c201RTJTLWZBRHpHZlR3VFN6Qmd6VmZEZW9rOEVkcVUyMDl3TU81WUo0YzFZT1JsYzNyZWpwOHJqZmtpSDR1dEZ2dzl2TWtWdGxBb3Rwbl9ZcTg?oc=5",
-     "zaman": "2026-12-27T22:01+00:00"
-    },
-    {
-     "kaynak": "BBC Türkçe",
-     "baslik": "Tuzla'daki Aslan Park'ta tepki çeken görüntülerin ardından hayvanlar nakledilecek",
-     "link": "https://www.bbc.com/turkce/articles/cmlyy4ndlq15o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-28T10:46+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -7944,6 +7779,84 @@
      "baslik": "Bouba/kiki etkisi ve sesin şekli: Dil bilimcileri büyüleyen test",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mam56VnFqWnNiZnlXdjQ3XzZxcTY2bVhkOXFDSFExNEp1VnBxUVZtal9xSmppVmczbWZENFhITG1oYWpJMkw5T2xJdHlsTTFBYnBQR1NWQWRSVmdQSEHSAWNBVV95cUxQZHFrNGp1ZWxyaEpFRWlBVnVETjBZcWF1WHBDTUdnbVJfN05XWGNJUjE5d0VOOFhWN0RRT3hXU0VReC01ZkFhZ2ppZklndjhZQ05mVUtEdTBkSWJvbHJYbDJsVW8?oc=5",
      "zaman": "2026-12-28T08:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ex PM Hasina to return to Bangladesh",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg.com",
+    "France 24"
+   ],
+   "ilk": "2026-12-27T23:15+00:00",
+   "son": "2026-12-28T08:46+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Bangladesh Calls in Army as Violence Flares, Hasina Vows Return",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZFVIU2xlSGZrM2RJc2FtcnNHYXZQMEM5MHdHbTdwUzZtZWdSMk1iQlJQQUUwX21lRWEtdndvOWNCOVlTWUtVckFxSDhLMHNtS2pxcTZYbnIwb2hKS2xMTzlyNURSOEV1UkRYRDR1LWZ5X2hjQTdFc1BLZTlYSGVSaEFDLWZXWnIySzl0ZGFYR3hMa3R3QkE5ejhXYk1POHFPemZjX2lKSkxOeVk2MkV5SDU4NA?oc=5",
+     "zaman": "2026-12-27T23:15+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "Ex PM Hasina to return to Bangladesh",
+     "link": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
+     "zaman": "2026-12-28T08:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Copper faces a $332 billion mining investment gap even as prices slide",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-28T08:46+00:00",
+   "son": "2026-12-28T08:46+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Copper faces a $332 billion mining investment gap even as prices slide",
+     "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+     "zaman": "2026-12-28T08:46+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Copper faces a $332 billion mining investment gap even as prices slide",
+     "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+     "zaman": "2026-12-28T08:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Japan executes man who stabbed 19 people in a care home",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC World",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-28T02:45+00:00",
+   "son": "2026-12-28T08:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Japan Executes Man Over Mass Killing of 19 at Care Home",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcmVLaVVPSDRIWmVwaWRvUVBCM3JVc1p5MXhsSThqbklTVnJFaVJhQW5ZbUpacm1KUm5zajJ0d25IOEJEbGR6ZGcyTGFIYUtvMU00TUoycGVyYzJ5V2pIVmZhU2JqRnc1U0ZQa3pwdEwzaFMxYXRCRnNCX3ViRVBEemk3ODBXUk45OFNwck5MOURPQndxY3U1aUdBeE5hUlk?oc=5",
+     "zaman": "2026-12-28T02:45+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Japan executes man who stabbed 19 people in a care home",
+     "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-28T08:31+00:00"
     }
    ]
   }
