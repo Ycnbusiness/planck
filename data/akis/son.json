@@ -1,11 +1,15 @@
 {
- "guncelleme": "2026-12-28T00:16+00:00",
+ "guncelleme": "2026-12-28T00:31+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2016,
+ "kume_sayisi": 2023,
  "hatali_akislar": {
-  "Google News Business": "HTTP Error 429: Too Many Requests"
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News TR": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 250,
+ "iki_kaynakli": 249,
  "kumeler": [
   {
    "baslik": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
@@ -226,35 +230,27 @@
    ]
   },
   {
-   "baslik": "Israel strikes Hezbollah commander near Beirut in closest attack since June ceasefire",
-   "kaynak_sayisi": 22,
+   "baslik": "Hezbollah commander killed near Beirut",
+   "kaynak_sayisi": 23,
    "kaynaklar": [
     "13wham.com",
-    "Al Jazeera",
+    "France 24",
     "abc6onyourside.com",
     "abcnews4.com",
+    "breitbart.com",
     "cbs12.com",
     "cbs6albany.com",
     "fox8tv.com",
     "foxreno.com",
     "kfdm.com",
     "komonews.com",
-    "ktxs.com",
-    "midmichigannow.com"
+    "ktxs.com"
    ],
-   "ilk": "2026-12-27T03:16+00:00",
-   "son": "2026-12-27T08:00+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 45.5,
+   "ilk": "2026-12-27T03:30+00:00",
+   "son": "2026-12-27T13:46+00:00",
+   "hikaye": [],
+   "puan": 46,
    "linkler": [
-    {
-     "kaynak": "abcnews4.com",
-     "baslik": "Israel strikes Hezbollah commander near Beirut in closest attack since June ceasefire",
-     "link": "https://abcnews4.com/news/nation-world/israel-strikes-hezbollah-commander-near-beirut-in-closest-attack-since-june-ceasefire",
-     "zaman": "2026-12-27T04:00+00:00"
-    },
     {
      "kaynak": "nebraska.tv",
      "baslik": "Israel strikes Hezbollah commander near Beirut in closest attack since June ceasefire",
@@ -296,6 +292,12 @@
      "baslik": "Israel strikes Hezbollah commander near Beirut in closest attack since June ceasefire",
      "link": "https://cbs6albany.com/news/nation-world/israel-strikes-hezbollah-commander-near-beirut-in-closest-attack-since-june-ceasefire",
      "zaman": "2026-12-27T08:00+00:00"
+    },
+    {
+     "kaynak": "France 24",
+     "baslik": "Hezbollah commander killed near Beirut",
+     "link": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
+     "zaman": "2026-12-27T13:46+00:00"
     }
    ]
   },
@@ -1197,62 +1199,6 @@
    ]
   },
   {
-   "baslik": "China Industrial Profit Growth Slows in November",
-   "kaynak_sayisi": 6,
-   "kaynaklar": [
-    "Reuters",
-    "WSJ",
-    "asiaone.com",
-    "bendigoadvertiser.com.au",
-    "examiner.com.au",
-    "thecourier.com.au"
-   ],
-   "ilk": "2026-12-27T03:16+00:00",
-   "son": "2026-12-27T14:15+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 13.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5",
-     "zaman": "2026-12-27T03:16+00:00"
-    },
-    {
-     "kaynak": "examiner.com.au",
-     "baslik": "China industrial profit growth slows as demand stalls",
-     "link": "https://www.examiner.com.au/story/9414257/chinas-industrial-profit-growth-slows-as-demand-stalls/",
-     "zaman": "2026-12-27T04:00+00:00"
-    },
-    {
-     "kaynak": "bendigoadvertiser.com.au",
-     "baslik": "China industrial profit growth slows as demand stalls",
-     "link": "https://www.bendigoadvertiser.com.au/story/9414257/chinas-industrial-profit-growth-slows-as-demand-stalls/",
-     "zaman": "2026-12-27T04:00+00:00"
-    },
-    {
-     "kaynak": "thecourier.com.au",
-     "baslik": "China industrial profit growth slows as demand stalls",
-     "link": "https://www.thecourier.com.au/story/9414257/chinas-industrial-profit-growth-slows-as-demand-stalls/",
-     "zaman": "2026-12-27T06:45+00:00"
-    },
-    {
-     "kaynak": "asiaone.com",
-     "baslik": "China industrial profit growth slows to 3 - month low in November as demand stays weak",
-     "link": "https://www.asiaone.com/china/chinas-industrial-profit-growth-slows-3-month-low-november-demand-stays-weak",
-     "zaman": "2026-12-27T08:00+00:00"
-    },
-    {
-     "kaynak": "WSJ",
-     "baslik": "China Industrial Profit Growth Slows in November",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeDBGeE1BYjJpYTNvVDJINldiWHZhbndjWUZtd0xEc0VGc1BsMXRhaXh2a0liMjkzdlFrQmpxX1VDdlpha3JvbzJpamxrMjlnNUVkbEZrOUcwNTFGSk9laENGTkNIVUZJQi1ibThIX2VKX0dJZUtyeE0yeFppYXZTbnh2cmtiSnQ0MGdVeTRVMA?oc=5",
-     "zaman": "2026-12-27T14:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Dominican Republic seizes more than 70K gallons of diesel bound for Cuba amid rising US pressure",
    "kaynak_sayisi": 6,
    "kaynaklar": [
@@ -1754,69 +1700,51 @@
    ]
   },
   {
-   "baslik": "Israeli strike kills Hezbollah’s chief of staff near Beirut",
+   "baslik": "China Industrial Profit Growth Slows in November",
    "kaynak_sayisi": 5,
    "kaynaklar": [
-    "Al Jazeera",
-    "DW",
-    "aljazeera.com",
-    "breitbart.com",
-    "gulfnews.com"
+    "WSJ",
+    "asiaone.com",
+    "bendigoadvertiser.com.au",
+    "examiner.com.au",
+    "thecourier.com.au"
    ],
-   "ilk": "2026-12-27T03:30+00:00",
-   "son": "2026-12-27T10:15+00:00",
+   "ilk": "2026-12-27T04:00+00:00",
+   "son": "2026-12-27T14:15+00:00",
    "hikaye": [
-    "abd-iran-savasi"
+    "abd-tarifeler"
    ],
    "puan": 11.5,
    "linkler": [
     {
-     "kaynak": "breitbart.com",
-     "baslik": "Israel Strikes Hezbollah Chief Near Beirut Believed Killed",
-     "link": "https://www.breitbart.com/politics/2026/12/26/srael-strikes-hezbollah-military-chief-near-beirut-third-successive-commander-believed-killed/",
-     "zaman": "2026-12-27T03:30+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
-     "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
-     "zaman": "2026-12-27T03:45+00:00"
-    },
-    {
-     "kaynak": "gulfnews.com",
-     "baslik": "Israel Targets Hezbollah Chief of Staff in Beirut Amid Rising Tensions",
-     "link": "https://gulfnews.com/world/mena/israel-strikes-hezbollah-chief-of-staff-near-beirut-in-latest-attack-1.500797088",
+     "kaynak": "examiner.com.au",
+     "baslik": "China industrial profit growth slows as demand stalls",
+     "link": "https://www.examiner.com.au/story/9414257/chinas-industrial-profit-growth-slows-as-demand-stalls/",
      "zaman": "2026-12-27T04:00+00:00"
     },
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-     "zaman": "2026-12-27T05:01+00:00"
+     "kaynak": "bendigoadvertiser.com.au",
+     "baslik": "China industrial profit growth slows as demand stalls",
+     "link": "https://www.bendigoadvertiser.com.au/story/9414257/chinas-industrial-profit-growth-slows-as-demand-stalls/",
+     "zaman": "2026-12-27T04:00+00:00"
     },
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
-     "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
-     "zaman": "2026-12-27T05:15+00:00"
-    },
-    {
-     "kaynak": "DW",
-     "baslik": "Israel kills Hezbollah chief of staff in strike south of Beirut",
-     "link": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-27T06:17+00:00"
-    },
-    {
-     "kaynak": "aljazeera.com",
-     "baslik": "Targeted Israeli strike kills Hezbollah chief of staff near Beirut | Israel attacks Lebanon News",
-     "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+     "kaynak": "thecourier.com.au",
+     "baslik": "China industrial profit growth slows as demand stalls",
+     "link": "https://www.thecourier.com.au/story/9414257/chinas-industrial-profit-growth-slows-as-demand-stalls/",
      "zaman": "2026-12-27T06:45+00:00"
     },
     {
-     "kaynak": "Al Jazeera",
-     "baslik": "Israeli strike kills Hezbollah’s chief of staff near Beirut",
-     "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
-     "zaman": "2026-12-27T10:15+00:00"
+     "kaynak": "asiaone.com",
+     "baslik": "China industrial profit growth slows to 3 - month low in November as demand stays weak",
+     "link": "https://www.asiaone.com/china/chinas-industrial-profit-growth-slows-3-month-low-november-demand-stays-weak",
+     "zaman": "2026-12-27T08:00+00:00"
+    },
+    {
+     "kaynak": "WSJ",
+     "baslik": "China Industrial Profit Growth Slows in November",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeDBGeE1BYjJpYTNvVDJINldiWHZhbndjWUZtd0xEc0VGc1BsMXRhaXh2a0liMjkzdlFrQmpxX1VDdlpha3JvbzJpamxrMjlnNUVkbEZrOUcwNTFGSk9laENGTkNIVUZJQi1ibThIX2VKX0dJZUtyeE0yeFppYXZTbnh2cmtiSnQ0MGdVeTRVMA?oc=5",
+     "zaman": "2026-12-27T14:15+00:00"
     }
    ]
   },
@@ -1970,6 +1898,49 @@
      "baslik": "Israel central bank chief to step down nearly two years early",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
      "zaman": "2026-12-27T19:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "BBC Business",
+    "CNBC Top",
+    "CNBC World",
+    "Nikkei Asia"
+   ],
+   "ilk": "2026-12-27T05:01+00:00",
+   "son": "2026-12-28T00:31+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji",
+    "yz-ekonomisi"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "BBC Business",
+     "baslik": "US and China agree to extend trade truce by six months",
+     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-27T05:01+00:00"
+    },
+    {
+     "kaynak": "Nikkei Asia",
+     "baslik": "US and China extend trade truce by 6 months to July 10",
+     "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-and-china-extend-trade-truce-by-6-months-to-july-10",
+     "zaman": "2026-12-27T07:45+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+     "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+     "zaman": "2026-12-27T23:15+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+     "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+     "zaman": "2026-12-28T00:31+00:00"
     }
    ]
   },
@@ -2327,6 +2298,59 @@
    ]
   },
   {
+   "baslik": "IDF kills Hezbollah’s latest military chief in first Beirut-area strike since June",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "Al Jazeera",
+    "The Times of Israel",
+    "kesq.com",
+    "localnews8.com",
+    "themunicheye.com"
+   ],
+   "ilk": "2026-12-27T03:30+00:00",
+   "son": "2026-12-27T06:46+00:00",
+   "hikaye": [],
+   "puan": 10,
+   "linkler": [
+    {
+     "kaynak": "themunicheye.com",
+     "baslik": "Israel says it targeted Hezbollah top military commander in Beirut strike",
+     "link": "https://themunicheye.com/breaking-news/israel-says-it-targeted-hezbollah-s-top-military-commander-in-beirut-strike-1227",
+     "zaman": "2026-12-27T03:30+00:00"
+    },
+    {
+     "kaynak": "localnews8.com",
+     "baslik": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June - LocalNews8 . com",
+     "link": "https://localnews8.com/news/national-world/cnn-world/2026/12/26/israel-says-it-targeted-hezbollah-military-chief-in-first-strike-near-beirut-since-june/",
+     "zaman": "2026-12-27T03:30+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+     "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+     "zaman": "2026-12-27T03:45+00:00"
+    },
+    {
+     "kaynak": "kesq.com",
+     "baslik": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June",
+     "link": "https://kesq.com/news/national-world/cnn-world/2026/12/26/israel-says-it-targeted-hezbollah-military-chief-in-first-strike-near-beirut-since-june/",
+     "zaman": "2026-12-27T04:00+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "IDF kills Hezbollah’s latest military chief in first Beirut strike since June",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONkZqWS0tSW9ha3RxMkIxV3pHTUdaR0J5MlF1cFhYcm0zWkNHdnFiX09ES29ZRVgxYU1OVkNERm52RTNZaVdRZmtjVnFpcEtQM0M2c0l0ZkUxbk5oTDB3MFdLN0JCMHlObU5TVHhocng1MV9hYnFpcnlDSXN2WEdtcG01LWVZWEhBOUxyb24zNkswVWZvRDVpcEQycDVuNVlaT3g2ZTdERGdMSUd1RUx6cDE1ZUh4Z1XSAbwBQVVfeXFMT2J1eV9lNUs4UGVIZkgxSkVZWFdzR1pPQmUxUHk2cDBlUXFMTFp2NmN4ZUlYX2NQQWllZ0t3OEZyUmNfdXo0bE5jZkF6NlFCZzFyaVpIVnAyNGlxZnNyMEVPRmhNTmdnQTF5bWJTUlgxT2dPNlBlRDJoVWVpZ3lidTNPUmtHT1pqZF9oYUJIOVM1R1NaeDYyLV8xYkFtMFQxSEFMemtqQXZFaWpfLXBJV1NjeWJPY2EyVC1YdHQ?oc=5",
+     "zaman": "2026-12-27T05:15+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "IDF kills Hezbollah’s latest military chief in first Beirut-area strike since June",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONkZqWS0tSW9ha3RxMkIxV3pHTUdaR0J5MlF1cFhYcm0zWkNHdnFiX09ES29ZRVgxYU1OVkNERm52RTNZaVdRZmtjVnFpcEtQM0M2c0l0ZkUxbk5oTDB3MFdLN0JCMHlObU5TVHhocng1MV9hYnFpcnlDSXN2WEdtcG01LWVZWEhBOUxyb24zNkswVWZvRDVpcEQycDVuNVlaT3g2ZTdERGdMSUd1RUx6cDE1ZUh4Z1XSAbwBQVVfeXFMT2J1eV9lNUs4UGVIZkgxSkVZWFdzR1pPQmUxUHk2cDBlUXFMTFp2NmN4ZUlYX2NQQWllZ0t3OEZyUmNfdXo0bE5jZkF6NlFCZzFyaVpIVnAyNGlxZnNyMEVPRmhNTmdnQTF5bWJTUlgxT2dPNlBlRDJoVWVpZ3lidTNPUmtHT1pqZF9oYUJIOVM1R1NaeDYyLV8xYkFtMFQxSEFMemtqQXZFaWpfLXBJV1NjeWJPY2EyVC1YdHQ?oc=5",
+     "zaman": "2026-12-27T06:46+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -2377,6 +2401,60 @@
      "baslik": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
      "link": "http://www.goskagit.com/news/world/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/article_73b2057e-49eb-55c3-bc75-e03cc64a0db3.html",
      "zaman": "2026-12-27T17:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Israeli strike kills Hezbollah’s chief of staff near Beirut",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Al Jazeera",
+    "DW",
+    "aljazeera.com",
+    "gulfnews.com"
+   ],
+   "ilk": "2026-12-27T04:00+00:00",
+   "son": "2026-12-27T10:15+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 9.5,
+   "linkler": [
+    {
+     "kaynak": "gulfnews.com",
+     "baslik": "Israel Targets Hezbollah Chief of Staff in Beirut Amid Rising Tensions",
+     "link": "https://gulfnews.com/world/mena/israel-strikes-hezbollah-chief-of-staff-near-beirut-in-latest-attack-1.500797088",
+     "zaman": "2026-12-27T04:00+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+     "zaman": "2026-12-27T05:01+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+     "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+     "zaman": "2026-12-27T05:15+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "Israel kills Hezbollah chief of staff in strike south of Beirut",
+     "link": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-27T06:17+00:00"
+    },
+    {
+     "kaynak": "aljazeera.com",
+     "baslik": "Targeted Israeli strike kills Hezbollah chief of staff near Beirut | Israel attacks Lebanon News",
+     "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+     "zaman": "2026-12-27T06:45+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Israeli strike kills Hezbollah’s chief of staff near Beirut",
+     "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+     "zaman": "2026-12-27T10:15+00:00"
     }
    ]
   },
@@ -2758,42 +2836,6 @@
      "baslik": "Houthis say 18 killed in strike on Taiz , Yemen government denies blame",
      "link": "https://www.channelnewsasia.com/world/houthi-kill-strike-yemen-taiz-6738556",
      "zaman": "2026-12-28T00:00+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "BBC Business",
-    "CNBC Top",
-    "Nikkei Asia"
-   ],
-   "ilk": "2026-12-27T05:01+00:00",
-   "son": "2026-12-27T23:15+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "yz-ekonomisi"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "BBC Business",
-     "baslik": "US and China agree to extend trade truce by six months",
-     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-27T05:01+00:00"
-    },
-    {
-     "kaynak": "Nikkei Asia",
-     "baslik": "US and China extend trade truce by 6 months to July 10",
-     "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-and-china-extend-trade-truce-by-6-months-to-july-10",
-     "zaman": "2026-12-27T07:45+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-     "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-     "zaman": "2026-12-27T23:15+00:00"
     }
    ]
   },
@@ -3310,52 +3352,6 @@
      "baslik": "China economic transformation opens new opportunities for Brazil beyond commodities , says expert",
      "link": "http://www.asiabulletin.com/news/279527430/china-economic-transformation-opens-new-opportunities-for-brazil-beyond-commodities-says-expert",
      "zaman": "2026-12-27T08:00+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "IDF kills Hezbollah’s latest military chief in first Beirut-area strike since June",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "The Times of Israel",
-    "kesq.com",
-    "localnews8.com",
-    "themunicheye.com"
-   ],
-   "ilk": "2026-12-27T03:30+00:00",
-   "son": "2026-12-27T06:46+00:00",
-   "hikaye": [],
-   "puan": 8,
-   "linkler": [
-    {
-     "kaynak": "themunicheye.com",
-     "baslik": "Israel says it targeted Hezbollah top military commander in Beirut strike",
-     "link": "https://themunicheye.com/breaking-news/israel-says-it-targeted-hezbollah-s-top-military-commander-in-beirut-strike-1227",
-     "zaman": "2026-12-27T03:30+00:00"
-    },
-    {
-     "kaynak": "localnews8.com",
-     "baslik": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June - LocalNews8 . com",
-     "link": "https://localnews8.com/news/national-world/cnn-world/2026/12/26/israel-says-it-targeted-hezbollah-military-chief-in-first-strike-near-beirut-since-june/",
-     "zaman": "2026-12-27T03:30+00:00"
-    },
-    {
-     "kaynak": "kesq.com",
-     "baslik": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June",
-     "link": "https://kesq.com/news/national-world/cnn-world/2026/12/26/israel-says-it-targeted-hezbollah-military-chief-in-first-strike-near-beirut-since-june/",
-     "zaman": "2026-12-27T04:00+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "IDF kills Hezbollah’s latest military chief in first Beirut strike since June",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONkZqWS0tSW9ha3RxMkIxV3pHTUdaR0J5MlF1cFhYcm0zWkNHdnFiX09ES29ZRVgxYU1OVkNERm52RTNZaVdRZmtjVnFpcEtQM0M2c0l0ZkUxbk5oTDB3MFdLN0JCMHlObU5TVHhocng1MV9hYnFpcnlDSXN2WEdtcG01LWVZWEhBOUxyb24zNkswVWZvRDVpcEQycDVuNVlaT3g2ZTdERGdMSUd1RUx6cDE1ZUh4Z1XSAbwBQVVfeXFMT2J1eV9lNUs4UGVIZkgxSkVZWFdzR1pPQmUxUHk2cDBlUXFMTFp2NmN4ZUlYX2NQQWllZ0t3OEZyUmNfdXo0bE5jZkF6NlFCZzFyaVpIVnAyNGlxZnNyMEVPRmhNTmdnQTF5bWJTUlgxT2dPNlBlRDJoVWVpZ3lidTNPUmtHT1pqZF9oYUJIOVM1R1NaeDYyLV8xYkFtMFQxSEFMemtqQXZFaWpfLXBJV1NjeWJPY2EyVC1YdHQ?oc=5",
-     "zaman": "2026-12-27T05:15+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "IDF kills Hezbollah’s latest military chief in first Beirut-area strike since June",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONkZqWS0tSW9ha3RxMkIxV3pHTUdaR0J5MlF1cFhYcm0zWkNHdnFiX09ES29ZRVgxYU1OVkNERm52RTNZaVdRZmtjVnFpcEtQM0M2c0l0ZkUxbk5oTDB3MFdLN0JCMHlObU5TVHhocng1MV9hYnFpcnlDSXN2WEdtcG01LWVZWEhBOUxyb24zNkswVWZvRDVpcEQycDVuNVlaT3g2ZTdERGdMSUd1RUx6cDE1ZUh4Z1XSAbwBQVVfeXFMT2J1eV9lNUs4UGVIZkgxSkVZWFdzR1pPQmUxUHk2cDBlUXFMTFp2NmN4ZUlYX2NQQWllZ0t3OEZyUmNfdXo0bE5jZkF6NlFCZzFyaVpIVnAyNGlxZnNyMEVPRmhNTmdnQTF5bWJTUlgxT2dPNlBlRDJoVWVpZ3lidTNPUmtHT1pqZF9oYUJIOVM1R1NaeDYyLV8xYkFtMFQxSEFMemtqQXZFaWpfLXBJV1NjeWJPY2EyVC1YdHQ?oc=5",
-     "zaman": "2026-12-27T06:46+00:00"
     }
    ]
   },
@@ -3928,39 +3924,6 @@
      "baslik": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
      "link": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
      "zaman": "2026-12-27T23:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Police say 31 cops injured at right-wing riots in Tel Aviv; 29 arrested",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Middle East Eye",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-27T03:16+00:00",
-   "son": "2026-12-27T23:15+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Israeli police say 29 people arrested in anti-government protests, 31 officers injured",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOclo2Ry1LUmpwSTl1dS14MEdvd21LMngxZ3ZSZDloLUNXQ2l6LWxrdnViS0ctb2J2N0QzbTIxbjR2cnpMZmdnVjdYMTZMNnk1VUtFQ2pPWHNkazEwNHQ4a0ZJc1hqQ19HNDZmSVlEeEdxMExpb18zTWhYZkNHV3FKWllxMDhEOExpdXg4ZWlWTUxuNE44cldGUHBvT25KVndJUk9xcVpOZ0RGNE95WXpSQTM4dWprSXY5TUxRVy1ocw?oc=5",
-     "zaman": "2026-12-27T03:16+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "13 Israeli police officers injured, 10 protesters arrested during anti-government rally in Tel Aviv",
-     "link": "https://www.aa.com.tr/en/middle-east/13-israeli-police-officers-injured-10-protesters-arrested-during-anti-government-rally-in-tel-aviv/4172179",
-     "zaman": "2026-12-27T07:01+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Police say 31 cops injured at right-wing riots in Tel Aviv; 29 arrested",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV0tfM1EzeEZzY21meUxCTTNkb2RlVnUtal9ZN0pGOGR2eFhxWERfU2xNZVZBUXZfdFlKdVluS1RFSmZXV3RFMW1BMFhub2xVNW1qWWlidzg5RjlMNXVnUG1uNUJsZ3dqMFhaTVdXZmxRS3c1WThCUHpBeEVhbVFFU2NaYkFGUTdmUFB5Slh1R3FtNWFuT0xVSk5YRk95TlE1UjItYmF3cGNhUzh6VENrNk1BcHV1MXc?oc=5",
-     "zaman": "2026-12-27T23:15+00:00"
     }
    ]
   },
@@ -4726,19 +4689,13 @@
     "Fenerbahce.org",
     "TRT Haber"
    ],
-   "ilk": "2026-12-27T03:16+00:00",
+   "ilk": "2026-12-27T19:45+00:00",
    "son": "2026-12-27T20:31+00:00",
    "hikaye": [
     "turkiye-ekonomi"
    ],
    "puan": 6.5,
    "linkler": [
-    {
-     "kaynak": "Fenerbahce.org",
-     "baslik": "Fenerbahçe Tarfin, Halkbank Kadınlar Türkiye Kupası finalinde parkeye çıkıyor",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSHMyMnFnaVFFVngzWFJJMDdjdm9CR1g5RllkaGxPdXVnMGJEMUtPSGFaRVZROUdBdER3TnZSUzBEMWl2Q1Nnc3JMalQzREhCS3NmNEpaTEoxX1FaTWFOZjZ1anVqSjVQM1gxVmJSdnJDZ1lsdUJWc0VXYlFnMndBSXV1VlBZcGVWT2F2OUtkTDF4bndlYnpiUUJjbXdORUQzOVhtaDhwS0FjaFM4WjVsOGpnU0kxVkpBN2dtUE9FR294cHpLb3NjajN2akFfQ0tlcFE?oc=5",
-     "zaman": "2026-12-27T03:16+00:00"
-    },
     {
      "kaynak": "Fenerbahce.org",
      "baslik": "Halkbank Kadınlar Türkiye Kupası Finali Ertelendi",
@@ -5485,39 +5442,6 @@
    ]
   },
   {
-   "baslik": "Cuba open to dialogue with US but will not abandon sovereignty , revolution : President Diaz - Canel",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "economictimes.indiatimes.com",
-    "haitisun.com",
-    "timesofoman.com"
-   ],
-   "ilk": "2026-12-27T03:30+00:00",
-   "son": "2026-12-27T04:30+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "timesofoman.com",
-     "baslik": "Cuba open to dialogue with US but will not abandon sovereignty , revolution : President Diaz - Canel",
-     "link": "https://timesofoman.com/article/180855-cuba-open-to-dialogue-with-us-but-will-not-abandon-sovereignty-revolution-president-diaz-canel",
-     "zaman": "2026-12-27T03:30+00:00"
-    },
-    {
-     "kaynak": "economictimes.indiatimes.com",
-     "baslik": "Cuba will not surrender : President Diaz - Canel offers US dialogue but rules out giving up sovereignty",
-     "link": "https://economictimes.indiatimes.com/news/international/world-news/cuba-will-not-surrender-president-diaz-canel-offers-us-dialogue-but-rules-out-giving-up-sovereignty/articleshow/137073478.cms",
-     "zaman": "2026-12-27T03:30+00:00"
-    },
-    {
-     "kaynak": "haitisun.com",
-     "baslik": "Cuba open to dialogue with US but will not abandon sovereignty , revolution : President Diaz - Canel",
-     "link": "http://www.haitisun.com/news/279527133/cuba-open-to-dialogue-with-us-but-will-not-abandon-sovereignty-revolution-president-diaz-canel",
-     "zaman": "2026-12-27T04:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "CANLI | Galatasaray Çağdaş Faktoring - Fenerbahçe Tarfin! (Halkbank Kadınlar Türkiye Kupası finali)",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5776,19 +5700,13 @@
     "Kyiv Independent",
     "The Kyiv Independent"
    ],
-   "ilk": "2026-12-27T03:16+00:00",
+   "ilk": "2026-12-27T06:01+00:00",
    "son": "2026-12-27T14:01+00:00",
    "hikaye": [
     "rusya-ukrayna"
    ],
    "puan": 5.5,
    "linkler": [
-    {
-     "kaynak": "The Kyiv Independent",
-     "baslik": "Ukrainian FP-7 missile reportedly strikes Russian electronics manufacturing plant in Bryansk Oblast",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb1RDaFhaYUs2SWw4UDZOWUVYLXJTeDlkamFaaWV4T3pyYXIzUHBRMVdBTjFXSy1SekFkRjVqYVEzakRxTE9Xb2pOUU5maVZ3aEtnUlZWV3NoYzVkcTFQRjlWRkhNQndKRndobnk2c1FWY1NlR2ZlYWpuQlRkTldSeDg5Y3QySlIyaXdaTGs2cGJ2NnVzX3dabW5NNUpxTFJTUXBCMjVTNDVnWXl6TjlKX3dHNjRxRVRYclZqeDU4Y0tLRXlNSExR?oc=5",
-     "zaman": "2026-12-27T03:16+00:00"
-    },
     {
      "kaynak": "Kyiv Independent",
      "baslik": "Ukrainian FP-7 missile reportedly used in strike on Russian electronics manufacturing plant in Bryansk Oblast",
@@ -6262,6 +6180,32 @@
      "baslik": "Kazakhstan 1 GW Data Center Valley project moves forward amid energy and environmental concerns",
      "link": "https://www.euronews.com/2026/12/27/kazakhstans-1-gw-data-center-valley-project-moves-forward-amid-energy-and-environmental-co",
      "zaman": "2026-12-27T06:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Japan’s megabanks are betting billions on India’s credit boom",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-27T04:31+00:00",
+   "son": "2026-12-28T00:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Japan’s megabanks are betting billions on India’s credit boom",
+     "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+     "zaman": "2026-12-27T04:31+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Japan’s megabanks are betting billions on India’s credit boom",
+     "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+     "zaman": "2026-12-28T00:31+00:00"
     }
    ]
   },
@@ -7076,6 +7020,90 @@
    ]
   },
   {
+   "baslik": "Trump calls Federal Reserve the US’ ‘biggest and most dangerous enemy’",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Anadolu (EN)"
+   ],
+   "ilk": "2026-12-28T00:31+00:00",
+   "son": "2026-12-28T00:31+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Trump calls Federal Reserve the US’ ‘biggest and most dangerous enemy’",
+     "link": "https://www.aa.com.tr/en/americas/trump-calls-federal-reserve-the-us-biggest-and-most-dangerous-enemy-/4172828",
+     "zaman": "2026-12-28T00:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Turkey shielded Hamas chief from Israeli plot in Netanyahu's final weeks, report says",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Middle East Eye"
+   ],
+   "ilk": "2026-12-28T00:31+00:00",
+   "son": "2026-12-28T00:31+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Turkey shielded Hamas chief from Israeli plot in Netanyahu's final weeks, report says",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdlpVY1VnbVgteWVKUTJqSEZHLWt6RjR2M09jZGs4VHpLeFIzZUJoQXR5dzM4Z1dpU09VdGU0M2EyVXRDazBGLTZxb2Ixd3RHTnpFUktGZFNTTUY4R29Ed1M0S1NWQlNkMGdlel9YYmJ3dkNuUjRmU3h4blc3dU1HOTN3R21waUJIdWJkaUhEZ2x5YlRvUTc3WTgzdG5iQjgxTFNBeGpId2tpSlpGSEJB?oc=5",
+     "zaman": "2026-12-28T00:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Nissan seeks Toyota, Honda investment as Japan auto industry faces shake-up",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Nikkei Asia"
+   ],
+   "ilk": "2026-12-28T00:31+00:00",
+   "son": "2026-12-28T00:31+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Nikkei Asia",
+     "baslik": "Nissan seeks Toyota, Honda investment as Japan auto industry faces shake-up",
+     "link": "https://asia.nikkei.com/business/automobiles/nissan-seeks-toyota-honda-investment-as-japan-auto-industry-faces-shake-up",
+     "zaman": "2026-12-28T00:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Japan’s Factory Output Ekes Out Gains as AI Uncertainty Gathers",
+   "kaynak_sayisi": 1,
+   "kaynaklar": [
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-28T00:31+00:00",
+   "son": "2026-12-28T00:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 4.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Japan’s Factory Output Ekes Out Gains as AI Uncertainty Gathers",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXFDVHQwWHdWbFJ2Q1REb3lmSmUzQVZodU0xQXJZc0lrZVA1bFhRa2FTWUZHeF9wdUpYWjNZZ09KRDF2VHlhSl9HeFJreVdkRDhLQzJDN1pwbXpNLVhzU21rM0JQUjNCTzlwWTFHQWYtbldWNTVNQ1ZEYWtNSmlZLTV5a1BIOUx2SXdaTGxRWlVrRUVlOHBlX0N2d1JHUFNSTExhZEVVSlZLcVVYZHdKbkFWNA?oc=5",
+     "zaman": "2026-12-28T00:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Iran war live: Tehran to boost defence spending, claims to down US drone",
    "kaynak_sayisi": 1,
    "kaynaklar": [
@@ -7324,70 +7352,6 @@
      "kaynak": "newser.com",
      "baslik": "Study Finds Air War on Iran Was Deeply Flawed",
      "link": "https://www.newser.com/story/402339/study-finds-air-war-on-iran-was-deeply-flawed.html",
-     "zaman": "2026-12-28T00:00+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Taiwan Semiconductor Stock Has Done the Same Thing Every January Since 2021 . History Says What to Expect in 2027 .",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "fool.com"
-   ],
-   "ilk": "2026-12-28T00:00+00:00",
-   "son": "2026-12-28T00:00+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji",
-    "tayvan-siyaset"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "fool.com",
-     "baslik": "Taiwan Semiconductor Stock Has Done the Same Thing Every January Since 2021 . History Says What to Expect in 2027 .",
-     "link": "https://www.fool.com/investing/2026/12/27/taiwan-semiconductor-stock-has-done-the-same-thing-every-january-since-2021-history-says-what-to-expect-in-2027/",
-     "zaman": "2026-12-28T00:00+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "COMMS KNOCKED OUT : Secret Study Finds Iran Disabled US Military Communications At Start Of War",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "theyeshivaworld.com"
-   ],
-   "ilk": "2026-12-28T00:00+00:00",
-   "son": "2026-12-28T00:00+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "theyeshivaworld.com",
-     "baslik": "COMMS KNOCKED OUT : Secret Study Finds Iran Disabled US Military Communications At Start Of War",
-     "link": "https://www.theyeshivaworld.com/news/israel-news/2641989/comms-knocked-out-secret-study-finds-iran-disabled-us-military-communications-at-start-of-war.html",
-     "zaman": "2026-12-28T00:00+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Joni Ernst Links GOP Midterm Losses to Iran War and Diesel Costs",
-   "kaynak_sayisi": 1,
-   "kaynaklar": [
-    "radaronline.com"
-   ],
-   "ilk": "2026-12-28T00:00+00:00",
-   "son": "2026-12-28T00:00+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 4.5,
-   "linkler": [
-    {
-     "kaynak": "radaronline.com",
-     "baslik": "Joni Ernst Links GOP Midterm Losses to Iran War and Diesel Costs",
-     "link": "https://radaronline.com/p/joni-ernst-blames-donald-trumps-iran-war-fuel-costs-crushing-midterm-defeat/",
      "zaman": "2026-12-28T00:00+00:00"
     }
    ]
