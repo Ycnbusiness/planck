@@ -75,3 +75,13 @@ Okuma kuralı: önce 'erişilen' (Instagram kaç kişiye gösterdi), sonra 'geç
 
 - 28.12 sabah ham okuma (ızgara oynatma sayısı): 27.12 OLAY Reel'i (Beyrut, 29 sn) ~21 saatte **105**; 26.12 olay Reel'i **147**. Sunucu Reel'leri: 25.12: 44 · 24.12: 49 · 23.12: 74 · 22.12: 50 · 21.12: 52 · 20.12: 143.
   İkinci olay gözlemi de sunucu bandının (44–74) üstünde; 26.12'deki sıçrama tek seferlik değil. 'Sunucu formatı 21.12'den sonra dağıtılmıyor' adayı iki gözlemle güçlendi. Format kararı Yusuf'ta (KARAR 26.12'den beri açık); ElevenLabs hesabı da ödeme bekliyor, o yüzden olay Reel'i varsayılan olarak sürüyor.
+
+### 29.12 akşam okuması (ızgara oynatma, 20:50)
+| Reel | Biçim | Oynatma |
+|---|---|---|
+| 29.12 Küba kopuş | olay | 72 (~10 sa) |
+| 28.12 Küba–ABD | olay | 192 |
+| 27.12 Beyrut | olay | 122 |
+| 26.12 yedek | olay | 151 |
+| 21–25.12 | sunucu | 48 · 49 · 74 · 53 |
+Olay Reel'leri dört gündür sunucu bandının (44–74) üstünde; 29.12 henüz erken. Karar Yusuf'ta.

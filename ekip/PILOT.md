@@ -62,6 +62,8 @@ Yayın turları (sabah 08:00, akşam 20:40) her çalışmada bu dosyayı okur, o
 - [x] 14.12 · Pilot raporu v1 yazıldı (ekip/PILOT-RAPORU.md, son bölüm). - [x] 07.12 · Pilot raporu taslak v0 + Anayasa v3 öneri listesi: `ekip/PILOT-RAPORU.md` (Yusuf'a gönderildi; 14.12'de son hafta verisiyle v1). Eski madde: Pilot raporu + Anayasa v3 taslağı → Yusuf
 - [x] 15.12 · Süreç soruları kapısı açıldı: `ekip/SUREC-KAPISI.md` (4 maddelik kapı testi, geçer/geçmez örnekleri, işleyiş). Eski madde: 15 Aralık: süreç soruları kapısı açılır (Anayasa §9)
 
+- [x] 29.12 akşam · Reel ölçümü güncellendi (ekip/DENEY-KANCA-19-12.md): olay Reel'leri 26–28.12'de 151/122/192, 29.12 erken 72; sunucu bandı 48–74. Format kararı için güncel tablo.
+
 ## Başarı ölçütleri
 | Ölçüt | Hedef | Tutmazsa |
 |---|---|---|
