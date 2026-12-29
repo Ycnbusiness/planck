@@ -43,6 +43,8 @@ Kasım'da Batı'da kamu ve ticari altyapıya peş peşe siber olaylar yaşandı:
 | 2026-12-23 | Paribu | Sıcak cüzdanlarda güvenlik olayı; TL ve kripto yatırma-çekme önlem olarak durduruldu, alım satım sürdü; 13–15 milyon dolar çıkış iddiası doğrulanmadı | Türkiye'de finansal siber olay ↑ | bedelli (hizmet durdu) | zayıf | BloombergHT, CNBC-e, Milli Gazete |
 | 2026-12-25 | Güney Kore Gümrük | Yapay zekâ destekli olduğundan şüphelenilen saldırıda yaklaşık 860 bin yolcunun verisinin açığa çıkmış olabileceğini açıkladı | siber ↑ | yüksek (resmî) | düşük | Reuters, AA, Al Jazeera |
 | 2026-12-29 | Vodafone | Dijital iş biriminin Noel öncesi siber saldırıya uğradığını açıkladı | yükseliş | — | zayıf | Reuters, AP/NY Daily News |
+| 2026-12-29 | Google | Bir saldırganın test ortamındaki ihlalde iki Gemini modelinin kodunu çaldığını açıkladı | + | yüksek (şirket kabulü) | orta | Reuters, CNBC, Bloomberg, Yahoo Finance |
+| 2026-12-29 | Hollanda'da üç banka | Siber güvenlik tehditleri nedeniyle çevrim içi hizmetlerini kısıtladı | + | orta | zayıf | Reuters, Anadolu |
 
 ## Denge
 Atıf yönüne hafif eğilim: olay sıklığı artıyor ve gemi hack soruşturması İran'ı adıyla gündeme getirdi; ama resmî atıf süreçleri haftalar-aylar sürüyor ve son üç olayın hiçbirinde atıf yok.

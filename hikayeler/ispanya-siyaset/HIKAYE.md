@@ -21,6 +21,7 @@ Başbakan, Kongre'nin iki konut kararnamesini reddetmesi üzerine 5 Ekim'de erke
 | 2026-11-29 | Seçmen | Sayımın %99'unda PP birinci, Vox 52 sandalyeyle üçüncü; Vox 33'ten 52 sandalyeye çıktı; PP ile Vox'un toplamı 176 eşiğinin açıkça üstünde (ACN'ye göre UPN dahil 187; PP sayısı kaynaklarda 132–135) | + | yüksek (sandık sonucu) | belirleyici | AP (PBS), ABC Australia (AP/Reuters), Catalan News (ACN) |
 | 2026-11-29 | Başbakan Sánchez | Yenilgiyi kabul etti ve PP liderini kutladı | + | orta (engelleme kampanyası beklenmiyor) | orta | AP (PBS), EFE (ABC) |
 | 2026-11-29 | PP lideri | Herkes için yönetmeye çalışacaklarını söyledi; Vox'un hükümetteki rolü pazarlık konusu, ortaklık mı dışarıdan destek mi belirsiz | ± | düşük | orta: hız pazarlığa bağlı | AP (PBS), ABC Australia, Reuters (Al Jazeera) |
+| 2026-12-29 | Kral | İstişareleri tamamlayıp PP lideri Feijóo'yu başbakan adayı gösterdi; oylama tarihi açıklanmadı | + | orta (süreç adımı) | zayıf-orta | AP, Reuters, Bloomberg, DW, Euronews, Anadolu |
 
 ## Denge
 Sandık sonucu tabanı değiştirdi: PP ile Vox'un toplamı 176 eşiğinin açıkça üstünde, Sánchez yenilgiyi kabul etti; engelleyici azınlık kalmadı. Olumlu sinyaller ağır basıyor. Tek fren, iki partinin ortaklık biçimi (kabine mi, dışarıdan destek mi) üzerindeki pazarlık ve Aralık sonu–yılbaşı takvimi. Güvenoyu %42 → %80 (motor yenilemesi); birden fazla partili kabine %48 (açılış).

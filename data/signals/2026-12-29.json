@@ -11,7 +11,8 @@
   "sari": 2,
   "yesil": 3,
   "not": "2031 endekslerinde değişim yok. Ana akış: Küba diplomatik kopuş (hikâye abd-kuba 2. gün; konu sınırı içinde), günlük taban kuralıyla Olay ve Cevap (S×K 1,22; haber puanı 5, günün en yükseği) + Reel. Story: Putin–Finlandiya füze kabulü (0,76). Dosya: 4 madde. Sicil: pb-2026-12-28-disisleri-kuba 40→50, pk-2026-12-25-finlandiya-madde4 18→13. Görev metni v1 (pekibiz.js) diyor; dünkü gibi TARAMA.md güncel kuralları (olaycevap2.js, S×K) uygulandı. WebFetch yine PROVENANCE_REQUIRED verdi; olgular akış kümelerinde (son.json 03:31 UTC) bağımsız yayıncı başlıklarıyla doğrulandı, metin başlık düzeyindeki olgularla sınırlı tutuldu (kayıp sayısı, piyasa rakamı yazılmadı). Elenen: Kiev saldırıları (dünkü Dosya'da), çip yasası imzasız yasalaşma (dünkü Dosya'da), Wall Street düşüşü (tek dağıtım ağı), Fed açıklaması (lider yorumu), Standard Chartered kesintisi (siber değil). Editör (ayrı alt çalıştırma): üç aday DÜZELT → uygulandı (Küba: iki ABD açıklaması birlikte, doğrulanmamış gerekçe çıkarıldı, CNBC eklendi, 'tuttu' dili çıkarıldı; Finlandiya: künye sicille eşlendi, Helsinki cümlesi düzeltildi; Dosya: Vodafone Peki Biz? zorlama bağı kaldırıldı, ters taraf eklendi).",
-  "ogle": "Öğle taraması (29.12 04:00–12:40 TSİ): kırmızı yok. Hürmüz Bu Samra/Hint denizci → Günün Dosyası 5. madde (sayı değişmedi, editör YAYINLA). Trump–İran beyanları → zayıf sinyal. Küba sorusunu kapatan Dışişleri uyarısı yok. Sırbistan seçim zaferi ilanı 27.12'den (yeni değil; kırmızı çizgi, olasılık yok). Ana akış adayı yok."
+  "ogle": "Öğle taraması (29.12 04:00–12:40 TSİ): kırmızı yok. Hürmüz Bu Samra/Hint denizci → Günün Dosyası 5. madde (sayı değişmedi, editör YAYINLA). Trump–İran beyanları → zayıf sinyal. Küba sorusunu kapatan Dışişleri uyarısı yok. Sırbistan seçim zaferi ilanı 27.12'den (yeni değil; kırmızı çizgi, olasılık yok). Ana akış adayı yok.",
+  "aksam": "Akşam taraması (29.12 08:00–20:05 TSİ): kırmızı yok, ana akış adayı yok. Dosya'ya 3 madde: Google Gemini kod hırsızlığı (olasılık yok), Feijóo görevlendirmesi (pk-2026-11-28-ispanya-guvenoyu 80→84, LR 1,3), Hollanda'da üç banka çevrim içi hizmet kısıtladı (olasılık yok). Irak açığı tanker olayı → zayıf sinyal (Hürmüz %11 değişmedi). 2031 endekslerinde değişim yok. WebFetch yine PROVENANCE_REQUIRED; olgular akış kümelerinde bağımsız yayıncı başlıklarıyla doğrulandı, metin başlık düzeyinde tutuldu. Elenen: Tesla kapı kolu soruşturması (haber kapısı 3), Tusk uyarısı (lider yorumu), Polonya drone iddiası (tek yayıncı), ABD 10 yıllık faiz %5 (tek yayıncı), Türkiye akaryakıt ÖTV planı (tek yayıncı, Bloomberg)."
  },
  "events": [
   {
@@ -210,6 +211,115 @@
    "sources": [
     "https://www.mfa.gov.tr/kuba-seyahat-edecek-turk-vatandaslarinin-dikkatine.tr.mfa"
    ]
+  },
+  {
+   "id": "google-gemini-kod",
+   "class": "YEŞİL",
+   "risk": "siber",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 5
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "etki": 2,
+   "event": "Google, saldırganın test ortamındaki ihlalde iki Gemini modelinin kodunu çaldığını açıkladı.",
+   "rationale": "Açık soru yok; olasılıksız Dosya maddesi.",
+   "sources": [
+    "Reuters (Google News, 29.12)",
+    "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+    "Bloomberg (Google News, 29.12)",
+    "Yahoo Finance (Google News, 29.12)"
+   ],
+   "cikti": "Dosya"
+  },
+  {
+   "id": "ispanya-feijoo-gorev",
+   "class": "YEŞİL",
+   "risk": "avrupa",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-11-28-ispanya-guvenoyu": [
+     80,
+     84
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0.26,
+   "K": 1,
+   "onem": 0.26,
+   "turkiye_bagi": 0,
+   "etki": 1,
+   "event": "Kral Felipe istişarelerin ardından Feijóo'yu başbakan adayı gösterdi.",
+   "rationale": "Beklenen süreç adımı; oylama tarihi ve Vox desteği açık. LR 1,3.",
+   "sources": [
+    "AP (Google News)",
+    "Reuters (Google News)",
+    "https://www.euronews.com/2026/12/29/spains-king-felipe-vi-asks-conservative-leader-feijoo-to-form-government",
+    "https://www.aa.com.tr/en/europe/spanish-king-nominates-conservative-leader-feijoo-for-prime-minister/4174836",
+    "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036"
+   ],
+   "cikti": "Dosya"
+  },
+  {
+   "id": "hollanda-banka-siber",
+   "class": "YEŞİL",
+   "risk": "siber",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "etki": 2,
+   "event": "Hollanda'da üç banka siber güvenlik tehditleri nedeniyle çevrim içi hizmetleri kısıtladı.",
+   "rationale": "Aynı gün siber kümesi (Vodafone, Google) içinde; olasılıksız Dosya.",
+   "sources": [
+    "Reuters (Google News, 29.12)",
+    "https://www.aa.com.tr/en/europe/3-dutch-banks-restrict-online-services-amid-cybersecurity-threats/4174911"
+   ],
+   "cikti": "Dosya"
+  },
+  {
+   "id": "irak-fav-tanker",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "on-enerji-hurmuz-gecis": [
+     11,
+     11
+    ]
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "etki": 2,
+   "event": "UKMTO: Irak'ın Fav açıklarında tanker yakınında mermi patladı; Hürmüz'de bir tanker daha saldırıya uğradı.",
+   "rationale": "Seri devam; sayı değişmedi → zayıf sinyal.",
+   "sources": [
+    "https://www.aa.com.tr/en/middle-east/projectile-explodes-near-tanker-off-iraq-s-al-faw-ukmto/4174684",
+    "Reuters (Google News): Tanker attacked off Iraq, another in Hormuz, UKMTO says (29.12)"
+   ],
+   "cikti": null
   }
  ]
 }
