@@ -18,3 +18,8 @@ Chrome uzantısıyla, Instagram web'de gönderi/Reel planlama adımları. Her tu
 10. Reel ızgarası izlenmeleri: `instagram.com/planck.news/reels/` → `a[href*="/reel/"]` innerText.
 
 Dosya sınırları: video ≤10 MB (aşarsa `-crf 25`), açıklama ≤2200 karakter.
+
+## Ek (29.12)
+- Yeni çerçeve boyutu 1568x693: kırpma düğmesi (541,605); menüde 2. seçenek (562,528) = Reel'de 9:16, carousel'de 4:5. Çerçeve 1568x648'de (564,560) → (584,483).
+- Story (Meta Business Suite): video "Medya işleniyor"da takılabiliyor (28.12). Story'nin story.png yedeği yalnız soru + sayı taşıyorsa doğrudan PNG ile planla; saat/dakika alanına tıkla, ArrowUp/ArrowDown ile ayarla, sağ alttaki mavi "Planla". Başarı: adres /latest/content_calendar'a döner, focus_time planlanan anın UTC karşılığıdır.
+- Yayınlanmış gönderiye düzeltme notu (Yusuf onayıyla): gönderi sayfası → "Diğer seçenekler" → Düzenle → imleci metnin başına koyup ClipboardEvent ile yapıştır (execCommand çalışmıyor) → sayacın arttığını gör → "Bitti" düğmesine GERÇEK tıklama (find ref). Kontrol: /p/<kod>/?v=2 sayfasında og:description.
