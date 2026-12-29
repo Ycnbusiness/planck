@@ -10,7 +10,8 @@
   "kirmizi": 0,
   "sari": 2,
   "yesil": 3,
-  "not": "2031 endekslerinde değişim yok. Ana akış: Küba diplomatik kopuş (hikâye abd-kuba 2. gün; konu sınırı içinde), günlük taban kuralıyla Olay ve Cevap (S×K 1,22; haber puanı 5, günün en yükseği) + Reel. Story: Putin–Finlandiya füze kabulü (0,76). Dosya: 4 madde. Sicil: pb-2026-12-28-disisleri-kuba 40→50, pk-2026-12-25-finlandiya-madde4 18→13. Görev metni v1 (pekibiz.js) diyor; dünkü gibi TARAMA.md güncel kuralları (olaycevap2.js, S×K) uygulandı. WebFetch yine PROVENANCE_REQUIRED verdi; olgular akış kümelerinde (son.json 03:31 UTC) bağımsız yayıncı başlıklarıyla doğrulandı, metin başlık düzeyindeki olgularla sınırlı tutuldu (kayıp sayısı, piyasa rakamı yazılmadı). Elenen: Kiev saldırıları (dünkü Dosya'da), çip yasası imzasız yasalaşma (dünkü Dosya'da), Wall Street düşüşü (tek dağıtım ağı), Fed açıklaması (lider yorumu), Standard Chartered kesintisi (siber değil). Editör (ayrı alt çalıştırma): üç aday DÜZELT → uygulandı (Küba: iki ABD açıklaması birlikte, doğrulanmamış gerekçe çıkarıldı, CNBC eklendi, 'tuttu' dili çıkarıldı; Finlandiya: künye sicille eşlendi, Helsinki cümlesi düzeltildi; Dosya: Vodafone Peki Biz? zorlama bağı kaldırıldı, ters taraf eklendi)."
+  "not": "2031 endekslerinde değişim yok. Ana akış: Küba diplomatik kopuş (hikâye abd-kuba 2. gün; konu sınırı içinde), günlük taban kuralıyla Olay ve Cevap (S×K 1,22; haber puanı 5, günün en yükseği) + Reel. Story: Putin–Finlandiya füze kabulü (0,76). Dosya: 4 madde. Sicil: pb-2026-12-28-disisleri-kuba 40→50, pk-2026-12-25-finlandiya-madde4 18→13. Görev metni v1 (pekibiz.js) diyor; dünkü gibi TARAMA.md güncel kuralları (olaycevap2.js, S×K) uygulandı. WebFetch yine PROVENANCE_REQUIRED verdi; olgular akış kümelerinde (son.json 03:31 UTC) bağımsız yayıncı başlıklarıyla doğrulandı, metin başlık düzeyindeki olgularla sınırlı tutuldu (kayıp sayısı, piyasa rakamı yazılmadı). Elenen: Kiev saldırıları (dünkü Dosya'da), çip yasası imzasız yasalaşma (dünkü Dosya'da), Wall Street düşüşü (tek dağıtım ağı), Fed açıklaması (lider yorumu), Standard Chartered kesintisi (siber değil). Editör (ayrı alt çalıştırma): üç aday DÜZELT → uygulandı (Küba: iki ABD açıklaması birlikte, doğrulanmamış gerekçe çıkarıldı, CNBC eklendi, 'tuttu' dili çıkarıldı; Finlandiya: künye sicille eşlendi, Helsinki cümlesi düzeltildi; Dosya: Vodafone Peki Biz? zorlama bağı kaldırıldı, ters taraf eklendi).",
+  "ogle": "Öğle taraması (29.12 04:00–12:40 TSİ): kırmızı yok. Hürmüz Bu Samra/Hint denizci → Günün Dosyası 5. madde (sayı değişmedi, editör YAYINLA). Trump–İran beyanları → zayıf sinyal. Küba sorusunu kapatan Dışişleri uyarısı yok. Sırbistan seçim zaferi ilanı 27.12'den (yeni değil; kırmızı çizgi, olasılık yok). Ana akış adayı yok."
  },
  "events": [
   {
@@ -143,6 +144,72 @@
     "https://kyivindependent.com/slovak-pm-fico-meets-putin-in-moscow-criticizes-eu-plans-to-ban-russian-gas/"
    ],
    "cikti": "Dosya"
+  },
+  {
+   "id": "hurmuz-bu-samra-lng",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {
+    "on-enerji-hurmuz-gecis": [
+     11,
+     11
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "Katar LNG gemisi Bu Samra Hürmüz geçişinde kimliği belirsiz cisimlerle vuruldu (Nakilat: mürettebat yaralanmadı); Antigua ve Barbuda bayraklı gemiye drone saldırısında bir Hint denizci öldü; IRGC üç tanker mayına çarptı iddiası (doğrulanmadı).",
+   "rationale": "Geçiş riskini doğrulayan zayıf aşağı kanıt ile ABD eşlikli geçiş artışı (UANI) dengeleniyor; net LR≈1 → sayı oynamadı, zayıf sinyal defterine yazıldı. Haber kapısı 4 → Günün Dosyası 5. maddesi. Kırmızı değil: boğaz kapanması yok, Aralık serisinin devamı. Editör (ayrı alt çalıştırma): DÜZELT → uygulandı → YAYINLA.",
+   "yonlendirme": "Dosya",
+   "sources": [
+    "https://www.arabtimesonline.com/news/three-tankers-hit-by-iranian-mines-qatar-lng-vessel-damaged/",
+    "https://www.aa.com.tr/en/middle-east/qatari-lng-tanker-struck-by-unidentified-objects-in-strait-of-hormuz-crew-unharmed/4174141",
+    "Reuters + Anadolu: Indian seafarer killed after drone attack on Antigua and Barbuda-flagged vessel (29.12)",
+    "https://www.iranintl.com/en/202612299619"
+   ]
+  },
+  {
+   "id": "trump-iran-son-donem",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {},
+   "event": "Trump İran savaşının 'son döneminde' olunduğunu ve Hürmüz'ün ABD kontrolünde olduğunu söyledi; İran müzakere için yaptırımların ve deniz ablukasının kaldırılmasını şart koştu (CNBC, Reuters başlıkları).",
+   "rationale": "Lider beyanı ve bilinen pozisyonun tekrarı; bedelsiz sinyal, LR<1,2. Yayın yok, zayıf sinyal.",
+   "yonlendirme": "zayıf sinyal",
+   "sources": [
+    "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+    "Reuters: Iran Sets Sanctions and Naval Blockade as Conditions for US Negotiations (29.12)"
+   ]
+  },
+  {
+   "id": "kuba-ogle-kontrol",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-12-28-disisleri-kuba": [
+     50,
+     50
+    ]
+   },
+   "event": "Öğle kontrolü: T.C. Dışişleri'nin Küba için yeni bir uyarısı bulunamadı (mfa.gov.tr Küba sayfası tarihsiz giriş koşulları sayfası; kriter dışı). 04:00 sonrası yeni ABD saldırısı haberi yok; tepkiler ve BMGK toplantısı sabah taramasında.",
+   "rationale": "Planlı 13:00 Küba gönderisinin sorusunu kapatan olay yok; gönderi geçerli.",
+   "yonlendirme": "yok",
+   "sources": [
+    "https://www.mfa.gov.tr/kuba-seyahat-edecek-turk-vatandaslarinin-dikkatine.tr.mfa"
+   ]
   }
  ]
 }
