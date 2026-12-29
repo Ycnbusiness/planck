@@ -20,6 +20,8 @@ _Doldurulacak._
 | 27.12 | iki partiden Kongre üyeleri | onaysız saldırıya karşı uyardı | − | bedelsiz | hafif | AP, Reuters |
 | 28.12 02:00 Havana | ABD Başkanı, Savunma Bakanı | F-35'lerle Havana limanında drone depoları/tersane vuruldu; sınırlı operasyon, yeni saldırı planlanmıyor; Küba karşılık verirse daha ağırı uyarısı | + (tırmanma) / − (ikinci tur) | bedelli (fiilî saldırı) | belirleyici | CBS, ABC, AFP |
 | 28.12 | Küba Dışişleri Bakanı | saldırıyı askerî saldırganlık sayıp meşru müdafaa hakkını vurguladı | ± | bedelsiz | hafif | AFP, CubaHeadlines |
+| 2026-12-29 | Küba hükümeti | ABD ile diplomatik ilişkileri kesti | tırmanma | yüksek (kanal kapandı) | orta | CKOM/CP, Big News Network |
+| 2026-12-29 | ABD Başkanı / FAA | 'İşimiz bitmedi' açıklaması; ABD uçaklarına Küba hava sahası yasağı, havayolu iptalleri | tırmanma | orta (sivil uçuş maliyeti) | orta | NPR, Bloomberg, Fox |
 
 ## Denge
 28.12 (öğle taraması, üretici taslağı; akşam turunda ayrı Güç Okuma çalıştırması gözden geçirir): Uyarı yönündeki sinyal bedelli ve güçlü (fiilî saldırı), ancak ABD'nin 'sınırlı, yeni saldırı yok' beyanı ve Türkiye'nin Küba'daki vatandaş sayısının azlığı uyarıyı geciktirebilir. Denge: hafifçe olumlu, ikinci turun gelip gelmemesine bağlı. Sayı: Motor 55, Claude −15 → %40 (üç hesabın medyanı).

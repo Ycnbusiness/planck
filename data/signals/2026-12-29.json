@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-29",
+ "scan_window": "28.12 07:00 → 29.12 07:00 TSİ",
+ "yontem": "Yöntem v2.2",
+ "hakem": {
+  "vadesi_gelen": [],
+  "kapanan": []
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 2,
+  "yesil": 3,
+  "not": "2031 endekslerinde değişim yok. Ana akış: Küba diplomatik kopuş (hikâye abd-kuba 2. gün; konu sınırı içinde), günlük taban kuralıyla Olay ve Cevap (S×K 1,22; haber puanı 5, günün en yükseği) + Reel. Story: Putin–Finlandiya füze kabulü (0,76). Dosya: 4 madde. Sicil: pb-2026-12-28-disisleri-kuba 40→50, pk-2026-12-25-finlandiya-madde4 18→13. Görev metni v1 (pekibiz.js) diyor; dünkü gibi TARAMA.md güncel kuralları (olaycevap2.js, S×K) uygulandı. WebFetch yine PROVENANCE_REQUIRED verdi; olgular akış kümelerinde (son.json 03:31 UTC) bağımsız yayıncı başlıklarıyla doğrulandı, metin başlık düzeyindeki olgularla sınırlı tutuldu (kayıp sayısı, piyasa rakamı yazılmadı). Elenen: Kiev saldırıları (dünkü Dosya'da), çip yasası imzasız yasalaşma (dünkü Dosya'da), Wall Street düşüşü (tek dağıtım ağı), Fed açıklaması (lider yorumu), Standard Chartered kesintisi (siber değil). Editör (ayrı alt çalıştırma): üç aday DÜZELT → uygulandı (Küba: iki ABD açıklaması birlikte, doğrulanmamış gerekçe çıkarıldı, CNBC eklendi, 'tuttu' dili çıkarıldı; Finlandiya: künye sicille eşlendi, Helsinki cümlesi düzeltildi; Dosya: Vodafone Peki Biz? zorlama bağı kaldırıldı, ters taraf eklendi)."
+ },
+ "events": [
+  {
+   "id": "kuba-diplomatik-kopus",
+   "class": "SARI",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-12-28-disisleri-kuba": [
+     40,
+     50
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.41,
+   "K": 3,
+   "onem": 1.22,
+   "turkiye_bagi": 1,
+   "etki": 3,
+   "event": "Küba, Havana deniz tersanesine ABD saldırısının ardından ABD ile diplomatik ilişkilerini kesti; ABD Başkanı 'işimiz bitmedi' dedi; FAA ABD uçaklarına Küba hava sahasını yasakladı, havayolları seferleri iptal etti; BMGK acil toplantı.",
+   "rationale": "Dünkü senaryodaki 'ikinci tur' izinin (FAA yasağı) gerçekleşmesi ve diplomatik kanalın kapanması, Dışişleri uyarısı ihtimalini artırıyor; tahliye yok, vatandaş sayısı az. LR 1,5 → %50. Günlük taban: en yüksek haber puanı → Olay ve Cevap.",
+   "sources": [
+    "NPR (kjzz.org/wlrn.org): Trump says 'we're not finished' after U.S. strikes Cuba (28.12) https://www.kjzz.org/npr-top-stories/2026-12-28/trump-says-were-not-finished-after-u-s-strikes-cuba",
+    "Bloomberg (Google News): Trump Says 'We're Not Finished' After US Strikes (28.12)",
+    "PA (southwalesargus.co.uk): Donald Trump says 'we're not finished' https://www.southwalesargus.co.uk/news/national/26850173.donald-trump-says-were-not-finished-us-attack-cuba/",
+    "https://www.ckom.com/2026/12/28/cuba-severs-diplomatic-ties-with-u-s-after-strikes-on-havana-naval-shipyard/",
+    "https://www.channelnewsasia.com/world/un-security-council-emergency-meeting-cuba-6740361",
+    "https://www.fox5ny.com/news/faa-bans-us-aircraft-from-cuban-airspace-airlines-cancel-flights",
+    "American Airlines suspends Cuba flights through New Year (akış kümesi, 3 yayıncı)",
+    "CNBC (Google News): American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA (28.12)",
+    "The Times of Israel (akış): Trump says no more attacks on Cuba planned (28.12)"
+   ],
+   "cikti": "posts/2026-12-29-kuba-kopus"
+  },
+  {
+   "id": "putin-finlandiya-fuze-kabul",
+   "class": "SARI",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-25-finlandiya-madde4": [
+     18,
+     13
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0.38,
+   "K": 2,
+   "onem": 0.76,
+   "turkiye_bagi": 0,
+   "etki": 2,
+   "event": "Putin, Stubb ile telefon görüşmesinde geçen hafta Finlandiya'da düşürülen füzenin Rus füzesi olduğunu ve kasıtsız arızayla girdiğini söyledi.",
+   "rationale": "Kabul ve kasıt yok açıklaması 4. madde gerekçesini zayıflatıyor. LR 0,7.",
+   "sources": [
+    "AP (Google News): Putin admits Russian missile crossed into Finland last week in an 'unintentional' incident (28.12)",
+    "https://www.aa.com.tr/en/world/putin-admits-russian-missile-was-shot-down-over-finland-in-call-with-finnish-president/4174084",
+    "The Washington Post (Google News): Putin tells Finland's president a malfunction sent missile into Finnish territory (28.12)"
+   ],
+   "cikti": "posts/2026-12-29-finlandiya-story + Dosya"
+  },
+  {
+   "id": "cxmt-liste-cikis",
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-26-cin-cip-karsilik": [
+     40,
+     40
+    ]
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "etki": 2,
+   "event": "Pentagon CXMT'yi Çin askerî şirketler listesinden çıkardı.",
+   "rationale": "Çip yasasıyla ters yönde; endeks Δ0.",
+   "sources": [
+    "Reuters (Google News): US removes CXMT from Pentagon's list (28.12)",
+    "Yahoo Finance (Google News): Micron, SK Hynix slide as US removes major Chinese chipmaker (28.12)",
+    "https://www.iclarified.com/104790/pentagon-removes-memory-chipmaker-cxmt-from-chinese-military-companies-list"
+   ],
+   "cikti": "Dosya"
+  },
+  {
+   "id": "vodafone-siber",
+   "class": "YEŞİL",
+   "risk": "siber",
+   "delta": 0,
+   "sorular": {},
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "etki": 2,
+   "event": "Vodafone dijital iş biriminin Noel öncesi siber saldırıya uğradığını açıkladı.",
+   "rationale": "Eğilimi doğrulayan gelişme; endeks Δ0.",
+   "sources": [
+    "Reuters (Google News): Vodafone says it was hit by cyberattack before Christmas (28.12)",
+    "https://www.nydailynews.com/2026/12/28/uk-vodafone-cyberattack/"
+   ],
+   "cikti": "Dosya"
+  },
+  {
+   "id": "fico-putin",
+   "class": "YEŞİL",
+   "risk": "avrupa",
+   "delta": 0,
+   "sorular": {},
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "etki": 2,
+   "event": "Slovakya Başbakanı Fico Moskova'da Putin'le görüştü, AB yaptırımlarını ve Rus gazı yasağını eleştirdi.",
+   "rationale": "Avrupa parçalanma eğilimini doğrular; Δ0.",
+   "sources": [
+    "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow",
+    "https://kyivindependent.com/slovak-pm-fico-meets-putin-in-moscow-criticizes-eu-plans-to-ban-russian-gas/"
+   ],
+   "cikti": "Dosya"
+  }
+ ]
+}

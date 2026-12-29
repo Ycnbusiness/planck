@@ -46,6 +46,7 @@ ABD, Kasım'da Çin'e uzaktan hesaplama erişimini kısıtlayan yeni bir çip ku
 | 2026-12-25 | Çin | Yasa yürürlüğe girerse küresel tedarik zincirinde kaos uyarısı ve karşı önlem tehdidi | misilleme ↑ | düşük (söz) | orta | BBC, Al Jazeera, SCMP, Axios |
 | 2026-12-27 | ABD Başkanı | Çin'e yapay zekâ çipi ihracatını sınırlayan yasayı imzalamayacağını ama yasalaşmasına engel olmayacağını söyledi; 23.12'de ticaret ateşkesi 6 ay uzatılmıştı | ayrışma yukarı / ateşkes dengeliyor | bedelli | orta | AP, Bloomberg, Nikkei Asia, CNBC |
 | 28.12 | Singapur savcılığı | Megaspeed'e Nvidia sunucu aktarımı suçlaması | kontrolleri sıkılaştırma | bedelli | orta | BBC, CNBC, Reuters |
+| 2026-12-29 | Pentagon | CXMT'yi Çin askerî şirketler listesinden çıkardı | yumuşama | düşük | zayıf | Reuters, Yahoo Finance |
 
 ## Denge
 Kısıtlama yönü güçleniyor (bedelli kural + kaçakçılık bulgusu), ama Başkan'ın ticaret ateşkesine verdiği önem genel yasağı frenliyor: H200 askıya alma %29.

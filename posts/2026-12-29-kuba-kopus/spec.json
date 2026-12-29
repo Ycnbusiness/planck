@@ -1,0 +1,94 @@
+{
+ "date": "29 ARALIK 2026",
+ "tag": "Küba · ABD",
+ "haber": {
+  "title": "Küba, ABD ile diplomatik ilişkilerini kesti",
+  "text": "Havana limanındaki askerî tersaneye yönelik ABD saldırısının ardından Küba, Washington ile diplomatik ilişkilerini kestiğini açıkladı. ABD Başkanı bir yandan yeni saldırı planlanmadığını söyledi, öte yandan işlerinin bitmediğini belirtti ve Küba'yı karşılık vermemesi konusunda uyardı. ABD Federal Havacılık İdaresi Amerikan uçaklarının Küba hava sahasına girmesini yasakladı, havayolları seferlerini iptal etti. BM Güvenlik Konseyi acil toplantıya çağrıldı.",
+  "kaynak": "NPR · BLOOMBERG · CNA · CNBC"
+ },
+ "neden": {
+  "text": "Dünkü saldırı Washington tarafından tek seferlik bir darbe olarak sunulmuştu. Bir gün sonra iki taraf da geri adım atmadı: Havana diplomatik kanalı kapattı, Washington yeni adım ihtimalini açık bıraktı. Hava sahası yasağı, bölgedeki sivil uçuşların da etkilendiği bir döneme girildiğini gösteriyor.",
+  "taraflar": [
+   [
+    "Beyaz Saray",
+    "Drone programından doğan bir tehdide karşı hareket ettiğini söylüyor; yeni saldırı planlanmadığını ama işin bitmediğini belirtti."
+   ],
+   [
+    "Küba hükümeti",
+    "Saldırıyı egemenliğe yönelik saldırganlık sayıyor, tehdit iddiasını reddediyor ve diplomatik ilişkileri kesti."
+   ],
+   [
+    "ABD Kongresi",
+    "Demokratlar yönetimin gerekçesine ikna olmadıklarını söylüyor ve yeni Kongre toplanınca yetkiyi sınırlamaya çalışacaklarını açıkladı."
+   ],
+   [
+    "Diğer ülkeler",
+    "Kanada, Brezilya, Meksika ve AB itidal çağrısı yaptı; Çin ve İran saldırıyı kınadı."
+   ]
+  ]
+ },
+ "senaryolar": {
+  "baslik": "Ocak sonuna kadar ne olur?",
+  "dallar": [
+   {
+    "ad": "Gerginlik sürer, saldırı tekrarlanmaz",
+    "p": 50,
+    "kosul": "Küba karşılık vermez, ABD sözlü tehditle yetinir; ilişkiler kopuk kalır.",
+    "olursa": "Yakıt kısıtlaması ve uçuş yasağı sürer; adadaki elektrik ve yakıt sıkıntısı derinleşir ama yeni çatışma olmaz.",
+    "emsal": "Haziran 2025'te İran'a yönelik tek gecelik ABD saldırısı ikinci bir dalgaya dönüşmedi.",
+    "iz": "Güvenlik Konseyi toplantısında bir karar taslağının oylanıp oylanmadığı."
+   },
+   {
+    "ad": "İkinci saldırı dalgası",
+    "p": 35,
+    "kosul": "ABD yeni hedefler seçer ya da Küba'dan gelen bir adımı gerekçe gösterir.",
+    "olursa": "Karayipler'de hava ve deniz trafiği daha geniş kısıtlanır; bölge turizmi ve uçuşlar uzun süre etkilenir.",
+    "emsal": "Venezuela'da sınırlı saldırılar Ocak 2026'da çok daha geniş bir operasyona dönüştü.",
+    "iz": "Bölgeye yeni uçak gemisi ya da bombardıman uçağı sevkiyatı."
+   },
+   {
+    "ad": "Arabulucuyla masaya dönülür",
+    "p": 15,
+    "kosul": "Yeni saldırı olmaz ve bir arabulucu ülke iki tarafla resmî görüşme kanalı açtığını duyurur.",
+    "olursa": "Askerî baskı azalır, uçuş yasağı gevşeyebilir.",
+    "emsal": "Ekim 1962'de kriz iki tarafın geri adımıyla görüşmede kapandı.",
+    "iz": "Meksika ya da Karayip Topluluğu'ndan resmî arabuluculuk açıklaması."
+   }
+  ]
+ },
+ "uzman": {
+  "baslik": "İki uzman bu kopuşu nasıl okur?",
+  "mercekler": [
+   {
+    "kim": "Uluslararası ilişkiler uzmanı",
+    "bakar": "Diplomatik ilişkilerin kesilmesine ve Güvenlik Konseyi'ndeki saflara.",
+    "bekler": "Kopuş, iki tarafın doğrudan konuşma kanalını kapattığı için yanlış hesap riskini artırır. Konsey'de bağlayıcı bir karar çıkması beklenmez; asıl önem arabulucu rolüne kimin talip olacağıdır.",
+    "izler": "Konsey toplantısının ardından bir arabulucu ülkenin resmî açıklaması."
+   },
+   {
+    "kim": "Havacılık ve turizm ekonomisti",
+    "bakar": "Hava sahası yasağına ve havayollarının iptal sürelerine.",
+    "bekler": "Yasak uzarsa Karayipler'e giden uçuşlar daha uzun rotalara kayar, bilet ve sigorta maliyeti artar. Halk için yük, adaya gelen turist gelirinin düşmesi ve yakıt sıkıntısının birleşmesidir.",
+    "izler": "Havayollarının iptalleri yılbaşı sonrasına uzatıp uzatmadığı."
+   }
+  ],
+  "ayrisma": "Biri diplomatik kanal kapandığı için tırmanma riskine, diğeri yasağın sivil hayata maliyetine bakıyor. Ocak'ın seyrini ABD'nin ikinci bir saldırı yapıp yapmayacağı belirleyecek."
+ },
+ "olasilik": {
+  "q": "T.C. Dışişleri Bakanlığı 31 Ocak 2027'ye kadar Küba için seyahat uyarısı ya da 'gitmeyin' duyurusu yayımlar mı? (31.01.2027)",
+  "motor": 55,
+  "ayar": -5,
+  "ayar_neden": "Diplomatik kopuş, hava sahası yasağı ve ABD'nin işin bitmediği açıklaması sayıyı yukarı itti. Biraz aşağı çektik çünkü şu ana kadar yabancılar için bir tahliye duyurusu yok ve ABD yeni saldırı planlanmadığını söylüyor.",
+  "p": 50,
+  "frekans": "Bakanlık genellikle çatışma büyüdüğünde ya da uçuşlar kesildiğinde uyarı yayımlıyor; bu kez iki koşulun ilk işaretleri görülüyor.",
+  "aralik": "dış 55 · iç 50 · karşı 45",
+  "motor_etiket": "MOTOR · GEÇMİŞ VERİ"
+ },
+ "karne": {
+  "konu": "Dün 'ABD 31 Ocak'a kadar Küba'yı vurur mu?' sorusunu %30 ile açmıştık; saldırı aynı gün geldi ve soru 'oldu' olarak kapandı. Dünkü 'ikinci tur' dalında iz olarak verdiğimiz uçuş yasağı geldi; ama o dalın koşulu olan Küba karşılığı gelmedi. Dalları yeni duruma göre yeniden kurduk.",
+  "genel": "23 soru kapandı. Az örnek: 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "Bu sayı dün %40'tı; diplomatik kopuş ve uçuş yasağından sonra yeniden hesapladık. Soru kaydı: pb-2026-12-28-disisleri-kuba.",
+  "eylem": "Ocak'ta Küba'ya ya da Karayipler'e yolculuğunuz varsa havayolunuzdan iptal ve rota değişikliği bilgisini bugün isteyin; aktarmalı biletlerde ABD üzerinden geçen bacakları kontrol edin. Küba'daysanız Havana Büyükelçiliği'ne kayıt olun ve duyurularını takip edin."
+ },
+ "question": "Sizce diplomatik kopuş gerilimi düşürür mü, yoksa ikinci bir saldırının yolunu mu açar?"
+}

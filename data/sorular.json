@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "sorular": [
   {
    "id": "risk-catisma",
@@ -4859,7 +4859,7 @@
    ],
    "on_otopsi": "Yanılırsak en olası sebep: incelemede füzenin Finlandiya'yı hedef aldığına dair bir bulgu çıkması ya da yeni bir ihlal yaşanması.",
    "motor": 20.0,
-   "p": 18,
+   "p": 13,
    "ilk_p": 20,
    "durum": "acik",
    "sonuc": null,
@@ -4882,6 +4882,12 @@
      "p": 18,
      "motor": 20.0,
      "neden": "28.12: Finlandiya düşürülen cismin Rus Kh-101 seyir füzesi olduğunu doğruladı (AA, Kyiv Independent, NZ Herald); doğrulamaya rağmen 4. madde talebi yok. Taban notu talebin ilk 48 saatte geldiğini söylüyor; olaydan beş gün sonra hâlâ talep yok. Süre etkisi + LR 0,66: 25→18."
+    },
+    {
+     "t": "2026-12-29",
+     "p": 13,
+     "motor": 20.0,
+     "neden": "29.12: Putin füzenin Rus füzesi olduğunu ve kasıtsız arızayla girdiğini Stubb'a söyledi (AP, Anadolu, Washington Post). LR 0,7."
     }
    ],
    "bagli": [
@@ -5040,7 +5046,7 @@
    ],
    "on_otopsi": "Yanılırsak en olası sebep: saldırının olmaması ya da bakanlığın yalnız büyükelçilik üzerinden bilgilendirme yapması.",
    "motor": 55.0,
-   "p": 40,
+   "p": 50,
    "ilk_p": 20,
    "durum": "acik",
    "sonuc": null,
@@ -5063,6 +5069,18 @@
      "p": 40,
      "motor": 55.0,
      "neden": "Editör DÜZELT: üç hesabın medyanı (dış 50 · iç 40 · karşı 40) = 40; Motor 55, Claude −15 (sınırlı operasyon beyanı, az vatandaş)."
+    },
+    {
+     "t": "2026-12-29",
+     "p": 50,
+     "motor": 55.0,
+     "neden": "29.12: Küba ABD ile diplomatik ilişkileri kesti, ABD Başkanı 'bitmedi' dedi, FAA Küba hava sahası yasağı, havayolu iptalleri (NPR, Bloomberg, CNA, Fox). LR 1,5. Motor 55, Claude −5."
+    },
+    {
+     "t": "2026-12-29",
+     "p": 50,
+     "motor": 55.0,
+     "neden": "29.12 editör düzeltmesi: gerekçede 'vatandaş sayısı az' çıkarıldı; ABD 'yeni saldırı planlanmıyor' ve 'bitmedi' birlikte. Kaynak eklendi: CNBC (FAA yasağı sonrası AA seferleri durdurdu)."
     }
    ],
    "bagli": [
