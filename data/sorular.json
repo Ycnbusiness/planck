@@ -3840,9 +3840,13 @@
    "motor": 55.0,
    "p": 62,
    "ilk_p": 25,
-   "durum": "acik",
-   "sonuc": null,
-   "kapanis": null,
+   "durum": "kapandi",
+   "sonuc": 1,
+   "kapanis": {
+    "t": "2026-12-30",
+    "kaynak": "https://abcnews.com/US/wireStory/turkey-russian-400s-left-country-clearing-key-hurdle-139255175",
+    "not": "30.12 10:46 TSİ: MSB S-400 sistemlerinin ülkeden ayrıldığını resmen açıkladı, Güler Hegseth'e mektupla bildirdi (AP/ABC, Reuters/investing.com, AA/Hürriyet). Kriter: resmî kurumun Türkiye dışına taşınma bildirimi. Öğle taraması (tahmini üreten çalıştırma değil)."
+   },
    "gecmis": [
     {
      "t": "2026-12-02",
@@ -3912,8 +3916,8 @@
     "Uluslararası ilişkiler: Washington'ın Türkiye'yi NATO'nun güney kanadında (İran savaşı, Kafkasya) yeniden kazanma isteği güçlü — yukarı"
    ],
    "on_otopsi": "Yanılırsak en olası sebep: Beyaz Saray'ın S-400'ün fiilen depolanmasını yeterli sayıp Ocak'tan önce feragat bildirimini yayımlaması.",
-   "motor": 12.0,
-   "p": 30,
+   "motor": 27.0,
+   "p": 27,
    "ilk_p": 15,
    "durum": "acik",
    "sonuc": null,
@@ -3948,6 +3952,12 @@
      "p": 30,
      "motor": 12.0,
      "neden": "25.12: Reuters'ın fiziksel devir haberi (ABD'li yetkili kaynak) ABD tarafının süreci izlediğini gösteriyor; Kongre'ye sertifika ve 90 günlük bekleme hâlâ şart. LR 1,2: 26→30."
+    },
+    {
+     "t": "2026-12-30",
+     "p": 27,
+     "motor": 27.0,
+     "neden": "30.12 öğle: MSB S-400'lerin ülkeden ayrıldığını açıkladı (AP, Reuters, AA). Ön koşul yerine geldi ama yaptırım kaldırma CAATSA §216/§236 uyarınca Kongre'ye bildirim + 30 günlük inceleme istiyor (CRS IN12710); 28.02 için bildirimin Ocak sonuna kadar gitmesi gerek, varış yeri açıklanmadı, Ocak'ta Kongre muhalefete geçiyor. Üç geçiş: dış 27 · iç 10 · karşı 30 → medyan 27 (aralık 20, belirsizlik yüksek). Motor altı değil (motor 12→27 yeniden hesap: dış görünüm emsal kaldırma süreleri)."
     }
    ],
    "bagli": [
@@ -5181,6 +5191,72 @@
    ],
    "bagli": [
     "risk-catisma"
+   ]
+  },
+  {
+   "id": "pk-2026-12-30-f35-sertifika",
+   "kanal": "news",
+   "tur": "surec",
+   "q": "ABD yönetimi 30 Mart 2027'ye kadar Kongre'ye Türkiye'nin S-400'e artık sahip olmadığını sertifikalayan resmî bildirimi gönderir mi?",
+   "acilis": "2026-12-30",
+   "deadline": "2027-03-30",
+   "kriter": "30 Aralık 2026 – 30 Mart 2027 (ABD Doğu saati 23:59) arasında ABD Dışişleri ve/veya Savunma Bakanlığı'nın FY2020 NDAA §1245 kapsamında (Türkiye'nin S-400 sahipliğinin sona erdiği, yeniden almama güvencesi ve yeni Rus alımı olmadığı) sertifikayı Kongre'ye gönderdiği Beyaz Saray, Dışişleri, Pentagon ya da ilgili Kongre komitesinin resmî açıklamasıyla teyit edilirse EVET. İsimsiz kaynaklı haber, sözlü vaat ya da Türk tarafının açıklaması tek başına sayılmaz.",
+   "kaynak_cozum": "ABD Dışişleri/Pentagon/Kongre komitesi resmî açıklaması + Reuters/AP",
+   "taban": "Referans sınıfı: yönetimin istekli olduğu ve olgusal tetiğin gerçekleştiği yasal sertifika/bildirimler (Sudan'ın terör listesinden çıkarılması 2020: duyurudan 7 gün; Küba 2025: günler) haftalar içinde çıkıyor; doğrulama şartlı olanlar aylarca sarkıyor. Motor %50 (dış görünüm). Claude −10: varış yeri açıklanmadı ve 'sahipliğin bitmesi' kanıtı isteniyor, Dışişleri daha önce yasal şartların karşılanmadığını yazdı, sertifika sessizce gönderilip resmî teyit gecikebilir. Üç geçiş: dış 50 · iç 33 · karşı 40 → medyan 40 (aralık 17, belirsizlik yüksek).",
+   "mercekler": [
+    "Siyaset bilimi (kurumlar): sertifika Kongre onayı istemeyen idari bir işlem ve Beyaz Saray istekli — yukarı",
+    "Uluslararası ilişkiler: varış yeri ve Rusya onayı belirsiz; Washington 'depolama değil devir' kanıtı isteyecek — aşağı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: Dışişleri'nin varış yerini doğrulayamaması ya da sertifikanın gizli gönderilip resmî açıklamanın Nisan'a kalması.",
+   "motor": 50,
+   "p": 40,
+   "ilk_p": 40,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-12-30",
+     "p": 40,
+     "motor": 50,
+     "neden": "açılış · üç geçiş medyanı; Claude ayarı Motor altı: varış yeri doğrulanmadı, Dışişleri'nin önceki 'şartlar karşılanmadı' yazısı · Yayından önce editör düzeltmesi: ufuk ≤90 gün için son tarih 31.03→30.03 (sayı değişmedi)."
+    }
+   ],
+   "bagli": [
+    "pk-2026-12-02-caatsa-ssb-kalkar"
+   ]
+  },
+  {
+   "id": "pk-2026-12-30-yz-model-hirsizlik",
+   "kanal": "news",
+   "tur": "emsal",
+   "q": "Google dışında büyük bir yapay zekâ şirketi 30 Mart 2027'ye kadar bir modelinin kodunun ya da ağırlıklarının dışarıdan çalındığını resmen açıklar mı?",
+   "acilis": "2026-12-30",
+   "deadline": "2027-03-30",
+   "kriter": "30 Aralık 2026 – 30 Mart 2027 (ABD Doğu saati 23:59) arasında OpenAI, Anthropic, Meta, Microsoft, xAI, Amazon, Mistral, DeepSeek, Alibaba ya da benzeri öncü model geliştiren bir şirket (Google/Alphabet hariç), şirket dışından bir saldırganın bir modelinin kaynak kodunu ya da ağırlıklarını çaldığını resmî açıklama, borsa bildirimi ya da düzenleyici başvurusuyla kabul ederse EVET. Yalnız damıtma (API üzerinden çıktı toplama) girişimleri, iç kaynaklı sızıntı iddiaları ve isimsiz kaynaklı haberler sayılmaz. Saldırganın kimliği ya da soruşturma sonucu soru konusu değildir.",
+   "kaynak_cozum": "Şirket resmî açıklaması / SEC 8-K + Reuters/AP",
+   "taban": "Referans sınıfı: öncü yapay zekâ şirketlerinin model kodu/ağırlığı hırsızlığını resmen kabul ettiği olaylar. 2023–2026'da bilinen tek resmî kabul Alphabet'in 29.12.2026 bildirimi (OpenAI'nin 2023 iç forum ihlali model koduna ulaşmadı). Yaklaşık 3 yılda 1 → 90 günde ~%8; SEC'in önemli siber olay bildirim kuralı ve artan saldırı yoğunluğuyla Motor %10. Claude +5: Google'ın blogu başka yapay zekâ şirketlerine yönelik çok sayıda kod sızdırma girişimine işaret ediyor ve aynı ekip ya da yöntem başka hedeflerde de denenmiş olabilir. Çıkar beyanı: soruyu yazan Claude'un üreticisi Anthropic bu sorunun kapsamındaki şirketlerden biridir. Tek geçiş (Dosya düzeyi).",
+   "mercekler": [
+    "Bilgisayar bilimi (saldırı yüzeyi): çalışan kimlik bilgisi ve bulut test ortamları her öncü laboratuvarda var; aynı saldırı türü tekrarlanabilir — yukarı",
+    "Kriminoloji/olay serileri: ağırlık ya da kod hırsızlığının resmen kabulü nadir; şirketler önemlilik eşiğinin altında kalan olayları açıklamaz — aşağı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: başka bir şirketin benzer bir ihlali yaşayıp önemli saymadığı için açıklamaması (bu durumda 'hayır' doğru kapanır ama gerçeği yansıtmaz) ya da Google saldırganının birden çok şirketi hedef aldığının ortaya çıkması.",
+   "motor": 10,
+   "p": 15,
+   "ilk_p": 15,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-12-30",
+     "p": 15,
+     "motor": 10,
+     "neden": "açılış (Gemini kod hırsızlığı emsali; EDITOR 16a/19a)"
+    }
+   ],
+   "bagli": [
+    "risk-siber"
    ]
   }
  ]

@@ -255,6 +255,141 @@
     "PBS (akış kümesi)"
    ],
    "cikti": "posts/2026-12-30-gunun-dosyasi"
+  },
+  {
+   "id": "s400-ulkeden-ayrildi",
+   "ogle": true,
+   "class": "SARI",
+   "risk": "jeopolitik",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-02-s400-resmi-devir": [
+     62,
+     "kapandı EVET"
+    ],
+    "pk-2026-12-02-caatsa-ssb-kalkar": [
+     30,
+     27
+    ],
+    "pk-2026-12-30-f35-sertifika": [
+     null,
+     40
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 3.14,
+   "K": 2,
+   "onem": 6.3,
+   "turkiye_bagi": 3,
+   "etki": 2,
+   "event": "30.12 10:46 TSİ: MSB S-400 sistemlerinin ülkeden ayrıldığını açıkladı; Güler Hegseth'e mektupla bildirdi; varış yeri açıklanmadı, ayrıntı 31.12 brifinginde.",
+   "rationale": "S-400 devir sorusu kriteri karşılandı (EVET kapatıldı, son sayı %62). CAATSA üç geçiş medyanı %27 (dış 27 · iç 10 · karşı 30; CAATSA §216 30 günlük Kongre incelemesi, takvim dar). Yeni soru: §1245 sertifikası 30.03.2027'ye kadar %40 (dış 50 · iç 33 · karşı 40; Motor 50, Claude −10). S = 2,30 (kapanış, belirleyici) + 0,15 + 0,69 → ×K2 ≈ 6,3. Kırmızı değil (bugünkü planlı gönderilerin sorusu değil). Olay ve Cevap taslağı (posts/2026-12-30-s400-ayrildi/) üretildi; editör 1. tur DÜZELT: bugün Husi Olay ve Cevap'ı olduğundan (EDITOR m.21, Anayasa §10.5) 18:00 yok, Dosya maddesi; Dosya'ya eklendi; editör 2. tur REDDET (S-400 kartında 'Neden Önemli' alanına gömülü ikinci soru düzeltilmemişti; iki tur sınırı). Sabah onaylı Dosya geri yüklendi. Yayın yok; olay 31.12 sabah taramasına (MSB brifingiyle birlikte) devredildi.",
+   "editor": [
+    "1. tur DÜZELT (ana akış → Dosya)",
+    "2. tur REDDET (gömülü ikinci soru)"
+   ],
+   "sources": [
+    "AP/ABC https://abcnews.com/US/wireStory/turkey-russian-400s-left-country-clearing-key-hurdle-139255175",
+    "AA/Hürriyet https://www.hurriyet.com.tr/gundem/son-dakika-msb-duyurdu-s-400ler-ulkemizden-ayrildi-43431572",
+    "Türkiye Today https://www.turkiyetoday.com/nation/turkiye-removes-s-400-systems-notifies-us-in-writing-3235546",
+    "Gazete Oksijen https://gazeteoksijen.com/turkiye/msb-s-400-hava-savunma-sistemleri-ulkemizden-ayrildi-301198",
+    "Reuters (investing.com) https://www.investing.com/news/stock-market-news/turkey-says-its-russian-s400-defence-systems-have-left-the-country-5107142",
+    "The National https://www.thenationalnews.com/news/mena/2026/12/30/turkey-says-russian-s-400-defence-systems-have-left-country/",
+    "CRS IN12710 https://www.everycrsreport.com/reports/IN12710.html"
+   ],
+   "cikti": "posts/2026-12-30-s400-ayrildi (yayınlanmadı)"
+  },
+  {
+   "id": "gemini-kod-hirsizligi",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "siber",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-30-yz-model-hirsizlik": [
+     null,
+     15
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 5
+   },
+   "S": 0.69,
+   "K": 2,
+   "onem": 1.38,
+   "turkiye_bagi": 0,
+   "etki": 2,
+   "event": "Alphabet 29.12 SEC 8-K'de bir dış saldırganın 24–25 Aralık'ta çalışan kimlik bilgisiyle bulut test ortamına girip Gemini 4 Hydrogen ve Carbon modellerinin kod kopyalarını aldığını açıkladı; ağırlıklar konusunda açıklama yok.",
+   "rationale": "Sabah penceresinde (29.12 akşamı) kaçırılmıştı. Emsal (19a): yeni soru 'Google dışında büyük bir YZ şirketi 30.03.2027'ye kadar model kodu/ağırlık hırsızlığını resmen açıklar mı?' %15 (Motor 10, +5), çıkar beyanıyla. Dosya maddesi olarak eklendi; editör 1. tur DÜZELT uygulandı, 2. tur bu maddeyi geçirdi ama Dosya bütün olarak (S-400 kartı yüzünden) REDDET aldı; sabah sürümü geri yüklendi, madde yayınlanmadı.",
+   "sources": [
+    "Alphabet 8-K https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
+    "https://gizmodo.com/two-of-googles-most-powerful-ai-models-were-hacked-over-christmas-2000858369",
+    "https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html",
+    "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach"
+   ]
+  },
+  {
+   "id": "fransa-meclis-siber",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "siber",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "event": "29–30.12 gecesi Fransa Ulusal Meclisi ve yasama seçimleri siteleri tahrip edilip erişilemez oldu; French Breaches'e göre muhtemel fail, saatler önce 81 milyon kayıtlık kadastro verisi hırsızlığını üstlenen hacker.",
+   "rationale": "Haber kapısı 3 → zayıf sinyal. Veri sızıntısı doğrulanmadı.",
+   "sources": [
+    "https://lcp.fr/actualites/le-site-internet-de-l-assemblee-nationale-victime-d-une-cyberattaque-447444",
+    "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-le-site-de-lassemblee-nationale-et-des-elections-legislatives-pirates-par-des-hackeurs-9fd71974-041c-11f2-a857-f1736a6d7287"
+   ]
+  },
+  {
+   "id": "cizan-rafineri-tanker",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-11-15-kizildeniz-turk-gemi": [
+     13,
+     13
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
+   "event": "UKMTO: 30.12'de Cizan'daki Aramco rafinerisinde bir tanker kimliği belirsiz bir cisimle vuruldu; hasar ve yaralı yok. Suudi sivil savunması Cizan uyarısını kaldırdı.",
+   "rationale": "Husi–Suudi serisinin devamı; Türk gemisi değil, LR <1,2 → zayıf sinyal. Bugünkü Husi carousel'i (13:00) geçersizleşmiyor.",
+   "sources": [
+    "Business Recorder (Reuters) https://brecorder.com/news/40455982/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery",
+    "Gulf News canlı (UKMTO) https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
+   ]
   }
- ]
+ ],
+ "ogle": {
+  "tarama": "30.12 04:00 → 12:30 TSİ",
+  "not": "Kırmızı yok. Ana akış adayı S-400 (önem 6,3) editörde Dosya'ya indi, 2. turda REDDET; sabah onaylı Dosya korunuyor. Kuyruğa yeni öğe eklenmedi. Elenen: Hollanda bankaları (29.12, sabah penceresi; NIBC hizmeti açıldı), Claude Desktop veri toplama tartışması (çıkar çatışması), Finlandiya füzesi Putin kabulü (28.12, eski), Leverkusen bina çökmesi (yerel)."
+ }
 }
