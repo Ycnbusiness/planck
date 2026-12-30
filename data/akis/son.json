@@ -1,11 +1,13 @@
 {
- "guncelleme": "2026-12-30T02:31+00:00",
+ "guncelleme": "2026-12-30T02:46+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2095,
+ "kume_sayisi": 2094,
  "hatali_akislar": {
+  "Middle East Eye": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 269,
+ "iki_kaynakli": 271,
  "kumeler": [
   {
    "baslik": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire",
@@ -83,26 +85,32 @@
   },
   {
    "baslik": "Mongolia enthrones an 11-year-old boy as the country's spiritual leader, drawing China's criticism",
-   "kaynak_sayisi": 25,
+   "kaynak_sayisi": 23,
    "kaynaklar": [
-    "Anadolu (EN)",
     "NPR",
     "NPR World",
     "PBS",
     "apr.org",
-    "article.wn.com",
     "ghanamma.com",
     "houstonpublicmedia.org",
     "kacu.org",
     "kansaspublicradio.org",
     "kawc.org",
-    "kazu.org"
+    "kazu.org",
+    "knau.org",
+    "kuow.org"
    ],
-   "ilk": "2026-12-29T15:01+00:00",
+   "ilk": "2026-12-29T17:46+00:00",
    "son": "2026-12-29T21:46+00:00",
    "hikaye": [],
-   "puan": 51,
+   "puan": 47,
    "linkler": [
+    {
+     "kaynak": "wnyc.org",
+     "baslik": "Mongolia enthrones 11 - year - old boy as new spiritual leader , drawing China criticism",
+     "link": "https://wnyc.org/npr/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+     "zaman": "2026-12-29T19:30+00:00"
+    },
     {
      "kaynak": "ghanamma.com",
      "baslik": "Mongolia enthrones 11 - year - old boy as new spiritual leader , drawing China criticism – Ghanamma . com",
@@ -125,12 +133,6 @@
      "kaynak": "houstonpublicmedia.org",
      "baslik": "Mongolia enthrones 11 - year - old boy as new spiritual leader , drawing China criticism",
      "link": "https://www.houstonpublicmedia.org/npr/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism/",
-     "zaman": "2026-12-29T21:15+00:00"
-    },
-    {
-     "kaynak": "article.wn.com",
-     "baslik": "Mongolia enthrones 11 - year - old as top Buddhist leader , drawing China ire",
-     "link": "https://article.wn.com/view/2026/12/29/Mongolia_enthrones_11yearold_as_top_Buddhist_leader_drawing_/",
      "zaman": "2026-12-29T21:15+00:00"
     },
     {
@@ -591,6 +593,81 @@
      "baslik": "Ambitious , not delusional : Australia big AI gamble",
      "link": "https://www.inverelltimes.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble/",
      "zaman": "2026-12-29T21:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Google System Breached by Hacker Who Stole AI Model Code",
+   "kaynak_sayisi": 13,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Bloomberg",
+    "Bloomberg.com",
+    "CNBC Top",
+    "CNBC World",
+    "Reuters",
+    "Yahoo Finance",
+    "abc.net.au",
+    "canoncitydailyrecord.com",
+    "dailyherald.com",
+    "livemint.com",
+    "lufkindailynews.com"
+   ],
+   "ilk": "2026-12-29T15:46+00:00",
+   "son": "2026-12-30T02:01+00:00",
+   "hikaye": [
+    "yz-ekonomisi",
+    "siber-saldirilar"
+   ],
+   "puan": 28.5,
+   "linkler": [
+    {
+     "kaynak": "lufkindailynews.com",
+     "baslik": "Google says hacker stole code of two Gemini AI models in data breach",
+     "link": "https://lufkindailynews.com/news_reuters/business/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach/article_37104ce0-5d51-569b-811f-927a7a14f900.html",
+     "zaman": "2026-12-29T21:15+00:00"
+    },
+    {
+     "kaynak": "canoncitydailyrecord.com",
+     "baslik": "Google system breached by hacker who stole Gemini AI code",
+     "link": "https://www.canoncitydailyrecord.com/2026/12/29/google-system-breached-by-hacker-who-stole-gemini-ai-code/",
+     "zaman": "2026-12-29T21:15+00:00"
+    },
+    {
+     "kaynak": "abc.net.au",
+     "baslik": "Google says hacker stole code of two Gemini AI models in data breach",
+     "link": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
+     "zaman": "2026-12-29T21:15+00:00"
+    },
+    {
+     "kaynak": "dailyherald.com",
+     "baslik": "Google system breached by hacker who stole Gemini AI code",
+     "link": "https://www.dailyherald.com/2026/12/29/google-system-breached-by-hacker-who-stole-gemini-ai-code/",
+     "zaman": "2026-12-29T21:15+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Google says attacker stole code of Gemini AI models in cyber breach",
+     "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+     "zaman": "2026-12-29T21:46+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Google System Breached by Hacker Who Stole Gemini AI Model Code",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
+     "zaman": "2026-12-29T23:16+00:00"
+    },
+    {
+     "kaynak": "reporterherald.com",
+     "baslik": "Google system breached by hacker who stole Gemini AI code",
+     "link": "https://www.reporterherald.com/2026/12/29/google-system-breached-by-hacker-who-stole-gemini-ai-code/",
+     "zaman": "2026-12-30T01:00+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Google System Breached by Hacker Who Stole AI Model Code",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
+     "zaman": "2026-12-30T02:01+00:00"
     }
    ]
   },
@@ -1095,6 +1172,76 @@
    ]
   },
   {
+   "baslik": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+   "kaynak_sayisi": 8,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com",
+    "CNBC",
+    "CNBC Top",
+    "CNBC World",
+    "Guardian Business",
+    "nbcnews.com",
+    "theguardian.com"
+   ],
+   "ilk": "2026-12-29T16:31+00:00",
+   "son": "2026-12-30T02:46+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 18.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Musk, Altman, Zuckerberg, Amodei to Testify at House AI Hearing",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN01NTVlFQWp2WGdYV1MtZ0FFWGRMV2lRVTMxTjB5b1ctS0hjaFlLbnFoLVFsbVpxdjRDaWZDX3FMS0pUUTJRUGdMdDU2ZERocmY0NUVzVG10cXkxSzl6X3hVbzVHUDM3d0ZnRWQxaDhGN1h5V2hpc25HdzdxZ1pWZ09VM0k1TWtTeTJnWHFXRXZfWk5nOG56VGIzeTBoYVNvcHRwUm1ZbDFsX3VU?oc=5",
+     "zaman": "2026-12-29T16:31+00:00"
+    },
+    {
+     "kaynak": "Guardian Business",
+     "baslik": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+     "link": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+     "zaman": "2026-12-29T18:11+00:00"
+    },
+    {
+     "kaynak": "theguardian.com",
+     "baslik": "Musk , Zuckerberg , Altman , Amodei to face US congressional hearing on AI",
+     "link": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+     "zaman": "2026-12-29T18:45+00:00"
+    },
+    {
+     "kaynak": "CNBC",
+     "baslik": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUy05TDJTQVpKMlllSmJKNVdKd01KQ1d2RTQ4ZjN6M1RjQktXQ3FmYWRzclJoQ1pmT0hHbDV0eDRfenFQS1RSaTVSMzczcDNpaGNKekVJelB3SDZENXJpNWFEcnNpeHVJNG1ORHNlbWNGT2pIUWNOMWlBMnhMUWJmT0VNRWRYaG9RU2lTMTdZWdIBlAFBVV95cUxOZzFDUWh6NEZuS3p3a0V1b1hrb3gzRy1NX1ZsOHBnYnBkSHRjMTl4b2pNZ3dJREItODRIbFI3blJ2YW9QVnhpSTZmSC1zYWY1MUxpaXJDVTgyUjhHczJnb3hoQmtpNGNHY1JySnJaRy1fVDdNN1VmNlZtbWtFV0NndkcxVXljSzFwaExMa3BLenJNOFhZ?oc=5",
+     "zaman": "2026-12-29T21:46+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Watch Musk, Altman, Amodei to Face House in Unprecedented AI Hearing",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV0RYRlQtRnA4LVozZ3lhdGFDanVYUWxUZXdmMFdaTVpzYW9pMEtxcHN5TEtEUTdKcjRpaTlOX3ItTmJBRHF0YkQtM0dyNDV4UW84bHNld0Jtd21zRkZtU0FJSjdvbXhlMzVnR2VmVXl2c0MxRFJueFlFUGlIOFBSaTdDOXFxTmMyUmFmMlY5czQ2VkN5OWVCdUJocTdQa3BtZF80?oc=5",
+     "zaman": "2026-12-29T22:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Musk, Altman, Zuckerberg, Amodei to Testify at House AI Hearing",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN01NTVlFQWp2WGdYV1MtZ0FFWGRMV2lRVTMxTjB5b1ctS0hjaFlLbnFoLVFsbVpxdjRDaWZDX3FMS0pUUTJRUGdMdDU2ZERocmY0NUVzVG10cXkxSzl6X3hVbzVHUDM3d0ZnRWQxaDhGN1h5V2hpc25HdzdxZ1pWZ09VM0k1TWtTeTJnWHFXRXZfWk5nOG56VGIzeTBoYVNvcHRwUm1ZbDFsX3VU?oc=5",
+     "zaman": "2026-12-29T23:16+00:00"
+    },
+    {
+     "kaynak": "nbcnews.com",
+     "baslik": "Musk , Altman , Zuckerberg , Amodei to testify at House AI hearing",
+     "link": "https://www.nbcnews.com/business/rcna616915",
+     "zaman": "2026-12-30T01:00+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+     "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+     "zaman": "2026-12-30T02:46+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "8 , 000 - year - old cave art under threat from mining boom in Turkey",
    "kaynak_sayisi": 8,
    "kaynaklar": [
@@ -1160,146 +1307,6 @@
      "kaynak": "aspenpublicradio.org",
      "baslik": "8 , 000 - year - old cave art under threat from mining boom in Turkey",
      "link": "https://www.aspenpublicradio.org/2026-12-29/8-000-year-old-cave-art-under-threat-from-mining-boom-in-turkey",
-     "zaman": "2026-12-30T01:00+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Google says attacker stole code of Gemini AI models in cyber breach",
-   "kaynak_sayisi": 8,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "CNBC Top",
-    "CNBC World",
-    "Guardian World",
-    "Reuters",
-    "abc.net.au",
-    "livemint.com",
-    "lufkindailynews.com"
-   ],
-   "ilk": "2026-12-29T15:01+00:00",
-   "son": "2026-12-29T21:46+00:00",
-   "hikaye": [
-    "yz-ekonomisi",
-    "siber-saldirilar"
-   ],
-   "puan": 18.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Google reports cyber-attack on two of its AI Gemini models",
-     "link": "https://www.theguardian.com/technology/2026/dec/29/google-cyberattack-ai-gemini-models",
-     "zaman": "2026-12-29T15:44+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Google says attacker stole code of Gemini AI models in cyber breach",
-     "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-     "zaman": "2026-12-29T16:46+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Google says attacker stole code from 2 Gemini AI models in cyberattack",
-     "link": "https://www.aa.com.tr/en/world/google-says-attacker-stole-code-from-2-gemini-ai-models-in-cyberattack/4174971",
-     "zaman": "2026-12-29T17:20+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Google says hacker stole code of two Gemini AI models in data breach",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-     "zaman": "2026-12-29T17:46+00:00"
-    },
-    {
-     "kaynak": "livemint.com",
-     "baslik": "Google says hacker stole code of two Gemini AI models in data breach",
-     "link": "https://www.livemint.com/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-11798570446119.html",
-     "zaman": "2026-12-29T19:30+00:00"
-    },
-    {
-     "kaynak": "lufkindailynews.com",
-     "baslik": "Google says hacker stole code of two Gemini AI models in data breach",
-     "link": "https://lufkindailynews.com/news_reuters/business/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach/article_37104ce0-5d51-569b-811f-927a7a14f900.html",
-     "zaman": "2026-12-29T21:15+00:00"
-    },
-    {
-     "kaynak": "abc.net.au",
-     "baslik": "Google says hacker stole code of two Gemini AI models in data breach",
-     "link": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
-     "zaman": "2026-12-29T21:15+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Google says attacker stole code of Gemini AI models in cyber breach",
-     "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-     "zaman": "2026-12-29T21:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Musk , Altman , Zuckerberg , Amodei to testify at House AI hearing",
-   "kaynak_sayisi": 7,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com",
-    "CNBC",
-    "CNBC Top",
-    "Guardian Business",
-    "nbcnews.com",
-    "theguardian.com"
-   ],
-   "ilk": "2026-12-29T16:31+00:00",
-   "son": "2026-12-30T01:00+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 16.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-     "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-     "zaman": "2026-12-29T16:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Musk, Altman, Zuckerberg, Amodei to Testify at House AI Hearing",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN01NTVlFQWp2WGdYV1MtZ0FFWGRMV2lRVTMxTjB5b1ctS0hjaFlLbnFoLVFsbVpxdjRDaWZDX3FMS0pUUTJRUGdMdDU2ZERocmY0NUVzVG10cXkxSzl6X3hVbzVHUDM3d0ZnRWQxaDhGN1h5V2hpc25HdzdxZ1pWZ09VM0k1TWtTeTJnWHFXRXZfWk5nOG56VGIzeTBoYVNvcHRwUm1ZbDFsX3VU?oc=5",
-     "zaman": "2026-12-29T16:31+00:00"
-    },
-    {
-     "kaynak": "Guardian Business",
-     "baslik": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
-     "link": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
-     "zaman": "2026-12-29T18:11+00:00"
-    },
-    {
-     "kaynak": "theguardian.com",
-     "baslik": "Musk , Zuckerberg , Altman , Amodei to face US congressional hearing on AI",
-     "link": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
-     "zaman": "2026-12-29T18:45+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUy05TDJTQVpKMlllSmJKNVdKd01KQ1d2RTQ4ZjN6M1RjQktXQ3FmYWRzclJoQ1pmT0hHbDV0eDRfenFQS1RSaTVSMzczcDNpaGNKekVJelB3SDZENXJpNWFEcnNpeHVJNG1ORHNlbWNGT2pIUWNOMWlBMnhMUWJmT0VNRWRYaG9RU2lTMTdZWdIBlAFBVV95cUxOZzFDUWh6NEZuS3p3a0V1b1hrb3gzRy1NX1ZsOHBnYnBkSHRjMTl4b2pNZ3dJREItODRIbFI3blJ2YW9QVnhpSTZmSC1zYWY1MUxpaXJDVTgyUjhHczJnb3hoQmtpNGNHY1JySnJaRy1fVDdNN1VmNlZtbWtFV0NndkcxVXljSzFwaExMa3BLenJNOFhZ?oc=5",
-     "zaman": "2026-12-29T21:46+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Watch Musk, Altman, Amodei to Face House in Unprecedented AI Hearing",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV0RYRlQtRnA4LVozZ3lhdGFDanVYUWxUZXdmMFdaTVpzYW9pMEtxcHN5TEtEUTdKcjRpaTlOX3ItTmJBRHF0YkQtM0dyNDV4UW84bHNld0Jtd21zRkZtU0FJSjdvbXhlMzVnR2VmVXl2c0MxRFJueFlFUGlIOFBSaTdDOXFxTmMyUmFmMlY5czQ2VkN5OWVCdUJocTdQa3BtZF80?oc=5",
-     "zaman": "2026-12-29T22:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Musk, Altman, Zuckerberg, Amodei to Testify at House AI Hearing",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN01NTVlFQWp2WGdYV1MtZ0FFWGRMV2lRVTMxTjB5b1ctS0hjaFlLbnFoLVFsbVpxdjRDaWZDX3FMS0pUUTJRUGdMdDU2ZERocmY0NUVzVG10cXkxSzl6X3hVbzVHUDM3d0ZnRWQxaDhGN1h5V2hpc25HdzdxZ1pWZ09VM0k1TWtTeTJnWHFXRXZfWk5nOG56VGIzeTBoYVNvcHRwUm1ZbDFsX3VU?oc=5",
-     "zaman": "2026-12-29T23:16+00:00"
-    },
-    {
-     "kaynak": "nbcnews.com",
-     "baslik": "Musk , Altman , Zuckerberg , Amodei to testify at House AI hearing",
-     "link": "https://www.nbcnews.com/business/rcna616915",
      "zaman": "2026-12-30T01:00+00:00"
     }
    ]
@@ -1615,75 +1622,6 @@
      "baslik": "Waltz Defends U . S . Strikes On Cuba At U . N . | Newsradio 92 . 7 WBEX",
      "link": "https://wbex.iheart.com/content/2026-12-29-waltz-defends-us-strikes-on-cuba-at-un/",
      "zaman": "2026-12-29T21:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Google System Breached by Hacker Who Stole AI Model Code",
-   "kaynak_sayisi": 6,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com",
-    "Yahoo Finance",
-    "canoncitydailyrecord.com",
-    "dailyherald.com",
-    "reporterherald.com"
-   ],
-   "ilk": "2026-12-29T15:46+00:00",
-   "son": "2026-12-30T02:01+00:00",
-   "hikaye": [
-    "yz-ekonomisi",
-    "siber-saldirilar"
-   ],
-   "puan": 14.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Google System Breached by Hacker Who Stole Gemini AI Model Code",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
-     "zaman": "2026-12-29T15:46+00:00"
-    },
-    {
-     "kaynak": "Yahoo Finance",
-     "baslik": "Google says hacker stole code from 2 Gemini AI models",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTzRsTm5lVkp1SndjclNLMDdsUEl2aHF6TWstaFJIN1dDQnFQSXMtbUtkVFpua3lNdHhscjV0bGhzQUFKMGhzSk1hbTdsUmVncGNvWjZTY3IxY3RkSFFETmRQUEhkVm44MENZU2RYa1gtcWJLWnJBUEhsSmdjU2NhU0pCX2VjNHBLMzVJVjNNaHpWSlA0SFMzWGZJcUZydFFJNzVEemI0NTdid0hSaW5KeHRxVQ?oc=5",
-     "zaman": "2026-12-29T15:46+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Google System Breached by Hacker Who Stole Gemini AI Code",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
-     "zaman": "2026-12-29T20:16+00:00"
-    },
-    {
-     "kaynak": "canoncitydailyrecord.com",
-     "baslik": "Google system breached by hacker who stole Gemini AI code",
-     "link": "https://www.canoncitydailyrecord.com/2026/12/29/google-system-breached-by-hacker-who-stole-gemini-ai-code/",
-     "zaman": "2026-12-29T21:15+00:00"
-    },
-    {
-     "kaynak": "dailyherald.com",
-     "baslik": "Google system breached by hacker who stole Gemini AI code",
-     "link": "https://www.dailyherald.com/2026/12/29/google-system-breached-by-hacker-who-stole-gemini-ai-code/",
-     "zaman": "2026-12-29T21:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Google System Breached by Hacker Who Stole Gemini AI Model Code",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
-     "zaman": "2026-12-29T23:16+00:00"
-    },
-    {
-     "kaynak": "reporterherald.com",
-     "baslik": "Google system breached by hacker who stole Gemini AI code",
-     "link": "https://www.reporterherald.com/2026/12/29/google-system-breached-by-hacker-who-stole-gemini-ai-code/",
-     "zaman": "2026-12-30T01:00+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Google System Breached by Hacker Who Stole AI Model Code",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
-     "zaman": "2026-12-30T02:01+00:00"
     }
    ]
   },
@@ -3422,46 +3360,6 @@
    ]
   },
   {
-   "baslik": "Agnelli , Chiellini - backed Gamma Waves invests in US women volleyball league",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Reuters",
-    "kwsn.com",
-    "wdsm710.com",
-    "whbl.com"
-   ],
-   "ilk": "2026-12-29T15:01+00:00",
-   "son": "2026-12-29T18:45+00:00",
-   "hikaye": [],
-   "puan": 8,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Agnelli, Chiellini-backed Gamma Waves invests in US women's volleyball league",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVFNjSGM1bDFEOHZBdHhfLXZQWHJzRUotVUFFTi0tRXBIV0lHaGFMcTBrZ2JNdGJZdXludnpCN2E0TExaNHdUcFJDOXFsT1pkakQ5MzNpUDhjeWpQYWVScE9nam12RzVRNFNwT291ODhsYTVWNm9rRDV3VE1VRm00UUJkMm5ESFVFXzNoalRVSEZia1BoaF9aVUpTbzUzbS1Td21QMTRjekdBcjJhektuUm9mOTA0UQ?oc=5",
-     "zaman": "2026-12-29T15:01+00:00"
-    },
-    {
-     "kaynak": "whbl.com",
-     "baslik": "Agnelli , Chiellini - backed Gamma Waves invests in US women volleyball league",
-     "link": "https://whbl.com/2026/12/29/agnelli-chiellini-backed-gamma-waves-invests-in-us-womens-volleyball-league/",
-     "zaman": "2026-12-29T16:45+00:00"
-    },
-    {
-     "kaynak": "kwsn.com",
-     "baslik": "Agnelli , Chiellini - backed Gamma Waves invests in US women volleyball league",
-     "link": "https://kwsn.com/2026/12/29/agnelli-chiellini-backed-gamma-waves-invests-in-us-womens-volleyball-league/",
-     "zaman": "2026-12-29T16:45+00:00"
-    },
-    {
-     "kaynak": "wdsm710.com",
-     "baslik": "Agnelli , Chiellini - backed Gamma Waves invests in US women volleyball league",
-     "link": "https://wdsm710.com/2026/12/29/agnelli-chiellini-backed-gamma-waves-invests-in-us-womens-volleyball-league/",
-     "zaman": "2026-12-29T18:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Huawei  Signals of Change : How to Keep a Crowd Connected – Thailand Business News",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -3923,74 +3821,86 @@
    ]
   },
   {
-   "baslik": "Report: Warriors acquire Anthony Davis, send Draymond Green to Wizards",
-   "kaynak_sayisi": 3,
+   "baslik": "Inside the Trump circle’s scramble for the spoils of Venezuela",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "AP News",
-    "Anadolu (EN)",
-    "Reuters"
+    "Reuters",
+    "news24.com"
    ],
-   "ilk": "2026-12-29T19:01+00:00",
-   "son": "2026-12-29T20:45+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "ilk": "2026-12-29T16:45+00:00",
+   "son": "2026-12-30T02:46+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "AP News",
-     "baslik": "Anthony Davis going to Warriors, Draymond Green to Wizards in blockbuster trade, AP source says",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGlUU2pmVngxVF9mS09ONnJ2S1pldVRGQkdZMzNIek1KMV9Kb281NUM3azFNZXN4ZW00MHJlLVM5SVExMXMxbFk5Ql9SRFN3VzQtelIxSTNCZExvdG5tN1daYUk2ZlpkZ1lXQ3VaY1RIRDktSXNxVkprUEdaNW9JS2s3Z2dVMnEtQURBaW5YR3Atdmx4d19Oc3BjX2VOQjRMSi1GbWNB?oc=5",
-     "zaman": "2026-12-29T19:01+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Warriors acquire Anthony Davis in blockbuster deal, send Draymond Green to Wizards",
-     "link": "https://www.aa.com.tr/en/americas/warriors-acquire-anthony-davis-in-blockbuster-deal-send-draymond-green-to-wizards/4175077",
-     "zaman": "2026-12-29T20:31+00:00"
+     "kaynak": "news24.com",
+     "baslik": "Special report | Inside the Trump circle scramble for the spoils of Venezuela – news24",
+     "link": "https://www.news24.com/business/climate-future/energy/special-report-inside-the-trump-circles-scramble-for-the-spoils-of-venezuela-20261229/",
+     "zaman": "2026-12-29T16:45+00:00"
     },
     {
      "kaynak": "Reuters",
-     "baslik": "Report: Warriors acquire Anthony Davis, send Draymond Green to Wizards",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVS1uNWx5ZDB6Ymh2MUtfS3Znb1RuNTdoYXV1VlJFTl9OMzllTmlJRFNhdE1rN1FQb3N5MHdjZm9rRVNrN0FjN3NZODNqWkNQYUs3ZTFUai1ySHU5d3JHYlMtTGxRYlhzTnpoeG5hLUVzUDJoQmc4M3hycnJ1RVI3VFktckNRQTV6eGhQTTl3amhKMHVKcHhHa01URHVYZlR5NVViOW83TDZsdFZMZnFvMjZyYw?oc=5",
-     "zaman": "2026-12-29T20:45+00:00"
+     "baslik": "Inside the Trump circle’s scramble for the spoils of Venezuela",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVmVvdjlzVFNDMEluVHd1d0VvczFfLWNfdGxoRGFZTHNSemxXdndkUmxHc2hGdXUxQVNJWk1HQUExTWN0RUNfTnhYV1BuclhQV2txQXd3V3VxcFZybWxCOHFGdE1aQnF4MnlBQVpFY3hxazFxZ0hPczRPMUoyUG1ETVZ5Z0toQnMtazNBTWtLUGRVTXhZRV9zeXliZEN2WEU?oc=5",
+     "zaman": "2026-12-30T02:46+00:00"
     }
    ]
   },
   {
-   "baslik": "US arrests Venezuelan businessman with Maduro ties on money laundering charges",
-   "kaynak_sayisi": 3,
+   "baslik": "We asked military experts what to expect from Russia's war in Ukraine in 2027 — here is their outlook",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "Reuters",
-    "arabnews.com",
-    "news.az"
+    "Kyiv Independent",
+    "The Kyiv Independent"
    ],
-   "ilk": "2026-12-29T17:46+00:00",
-   "son": "2026-12-29T20:31+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "ilk": "2026-12-29T18:01+00:00",
+   "son": "2026-12-30T02:46+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
+     "kaynak": "Kyiv Independent",
+     "baslik": "We asked military experts what to expect from Russia's war in Ukraine in 2027 —  here is their outlook",
+     "link": "https://kyivindependent.com/we-asked-military-experts-what-to-expect-from-russias-war-in-ukraine-in-2027-here-is-their-outlook/",
+     "zaman": "2026-12-29T18:01+00:00"
+    },
+    {
+     "kaynak": "The Kyiv Independent",
+     "baslik": "We asked military experts what to expect from Russia's war in Ukraine in 2027 — here is their outlook",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHZoRFZuNGdFeXFWd1BmV3hxZTNNRVdaOXFNeUFlZ0ZXZXZLaG8zYUNic1V0NnRvT01LUmJJUUNqOW8xVWdid2FWNWQ2OUltd2tNbHdXUnVGaVdvMzVUMTg4emxTQnplMlJIUkZEMUt0MUtfbmd5VTFoZUUzeE9mbE0zTlBVU3k5NnpBWFZJN05iV0hldWYwaDI4WlV4SmttWG1kbmpSWGhIRTI1bzc3TG0xNl9RTkw1WmJINURnR213MHFJU2c?oc=5",
+     "zaman": "2026-12-30T02:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Saudi civil defence lifts danger warning in Jazan after Houthi threats",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Middle East Eye",
+    "Reuters"
+   ],
+   "ilk": "2026-12-29T20:45+00:00",
+   "son": "2026-12-30T02:46+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Saudi civil defence issues, then lifts emergency alert for Jazan",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPam10V1AwQ1ZIYjZTdWViUndsdVhXQnEzMlRkMDhpWFVYZUFpRVExalFhWE9sX182WGhLdzE2bGZxVFNiQ0VHQmpZb0tqMzVCWVhKV2ZQMHFqMHdRVkhiMkp5LTJxSHVfbWJlcXBmWU1qcFFKUEdPSFpWYmZmRWtwUnRwTGRQSms0NHpmWW9NcGkxbzBqSzJZMkZFektEYVNIZHFydklzTTFNVS12cDBiSHkweHpDNkk?oc=5",
+     "zaman": "2026-12-29T20:45+00:00"
+    },
+    {
      "kaynak": "Reuters",
-     "baslik": "US arrests Venezuelan businessman with Maduro ties on money laundering charges, Justice Department says",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSGJEal94ZVRRdWlMd3p2aHlzTmJ0aHZCTWFhLVN4RjUtZzdMbFNKOHFUU2pNRklDWjI1TUlIRzJjdXA4ajBReDBzYk5fQnNqVDB2N1d4N3puOVJ0eWNfSWFfbkMtNUJ3RWswQ3BDLXFuUHV2YU5VRVdBdmFONDRpSUdudkxES18xb1FpQWx4T0VGeGJQbFI3RlBlbVJhaTE4eVk1NFFFa19iU3U3eHYwTnF2QTMwSGYy?oc=5",
-     "zaman": "2026-12-29T17:46+00:00"
-    },
-    {
-     "kaynak": "arabnews.com",
-     "baslik": "Arab News | US arrests Venezuelan businessman with Maduro ties on money laundering charges , Justice Department says",
-     "link": "https://www.arabnews.com/world/us-arrests-venezuelan-businessman-with-maduro-ties-on-money-laundering-charges-justice-department-says-3018192",
-     "zaman": "2026-12-29T18:15+00:00"
-    },
-    {
-     "kaynak": "news.az",
-     "baslik": "Maduro - linked businessman arrested in US on money laundering charges",
-     "link": "https://news.az/news/maduro-linked-businessman-arrested-in-us-on-money-laundering-charges",
-     "zaman": "2026-12-29T18:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "US arrests Venezuelan businessman with Maduro ties on money laundering charges",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSGJEal94ZVRRdWlMd3p2aHlzTmJ0aHZCTWFhLVN4RjUtZzdMbFNKOHFUU2pNRklDWjI1TUlIRzJjdXA4ajBReDBzYk5fQnNqVDB2N1d4N3puOVJ0eWNfSWFfbkMtNUJ3RWswQ3BDLXFuUHV2YU5VRVdBdmFONDRpSUdudkxES18xb1FpQWx4T0VGeGJQbFI3RlBlbVJhaTE4eVk1NFFFa19iU3U3eHYwTnF2QTMwSGYy?oc=5",
-     "zaman": "2026-12-29T20:31+00:00"
+     "baslik": "Saudi civil defence lifts danger warning in Jazan after Houthi threats",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
+     "zaman": "2026-12-30T02:46+00:00"
     }
    ]
   },
@@ -5463,29 +5373,73 @@
    ]
   },
   {
-   "baslik": "Gold falls as dollar firms, traders eye Fed minutes",
-   "kaynak_sayisi": 2,
+   "baslik": "Report: Warriors acquire Anthony Davis, send Draymond Green to Wizards",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
-    "CNBC",
+    "AP News",
+    "Anadolu (EN)",
     "Reuters"
    ],
-   "ilk": "2026-12-29T18:31+00:00",
-   "son": "2026-12-29T20:31+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 6.5,
+   "ilk": "2026-12-29T19:01+00:00",
+   "son": "2026-12-29T20:45+00:00",
+   "hikaye": [],
+   "puan": 6,
    "linkler": [
     {
-     "kaynak": "CNBC",
-     "baslik": "Gold falls as dollar firms, traders eye Fed minutes",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOREtQU3M2Y0pvSzBRekoyRk5KclBkOVdDejI2cjN5OFhCUkZvSml6ck5mSFpGTDQza2ViM2gtZUpEMXlpOXo5WUQ2MzBnOWlzbUNxTzJEdHA5b0dFYmE3NV8wU3lTa3JoOTlRZWlOS1dsZ3k5bVg5WXlGSXhlbTdFSU9R0gGHAUFVX3lxTE16TnYzV3luRVB2aWtyQ2hLMnF4UGEwWVZ5Rjd2MTZvelQ4eDFBVGR2Q0R6VE1YT3hLQm9jZDVveDUzSGduNnN5MUFhS3ZkN2kwRVlMa0RfbVI3VjVYMWUtcjZvOVptVTN1bVQ4ZVFselVyeEY4cUplT1NfOVotdUlGWUZQUFdJSQ?oc=5",
-     "zaman": "2026-12-29T18:31+00:00"
+     "kaynak": "AP News",
+     "baslik": "Anthony Davis going to Warriors, Draymond Green to Wizards in blockbuster trade, AP source says",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGlUU2pmVngxVF9mS09ONnJ2S1pldVRGQkdZMzNIek1KMV9Kb281NUM3azFNZXN4ZW00MHJlLVM5SVExMXMxbFk5Ql9SRFN3VzQtelIxSTNCZExvdG5tN1daYUk2ZlpkZ1lXQ3VaY1RIRDktSXNxVkprUEdaNW9JS2s3Z2dVMnEtQURBaW5YR3Atdmx4d19Oc3BjX2VOQjRMSi1GbWNB?oc=5",
+     "zaman": "2026-12-29T19:01+00:00"
+    },
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Warriors acquire Anthony Davis in blockbuster deal, send Draymond Green to Wizards",
+     "link": "https://www.aa.com.tr/en/americas/warriors-acquire-anthony-davis-in-blockbuster-deal-send-draymond-green-to-wizards/4175077",
+     "zaman": "2026-12-29T20:31+00:00"
     },
     {
      "kaynak": "Reuters",
-     "baslik": "Gold falls as dollar firms, traders eye Fed minutes",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
+     "baslik": "Report: Warriors acquire Anthony Davis, send Draymond Green to Wizards",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVS1uNWx5ZDB6Ymh2MUtfS3Znb1RuNTdoYXV1VlJFTl9OMzllTmlJRFNhdE1rN1FQb3N5MHdjZm9rRVNrN0FjN3NZODNqWkNQYUs3ZTFUai1ySHU5d3JHYlMtTGxRYlhzTnpoeG5hLUVzUDJoQmc4M3hycnJ1RVI3VFktckNRQTV6eGhQTTl3amhKMHVKcHhHa01URHVYZlR5NVViOW83TDZsdFZMZnFvMjZyYw?oc=5",
+     "zaman": "2026-12-29T20:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "US arrests Venezuelan businessman with Maduro ties on money laundering charges",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Reuters",
+    "arabnews.com",
+    "news.az"
+   ],
+   "ilk": "2026-12-29T17:46+00:00",
+   "son": "2026-12-29T20:31+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "US arrests Venezuelan businessman with Maduro ties on money laundering charges, Justice Department says",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSGJEal94ZVRRdWlMd3p2aHlzTmJ0aHZCTWFhLVN4RjUtZzdMbFNKOHFUU2pNRklDWjI1TUlIRzJjdXA4ajBReDBzYk5fQnNqVDB2N1d4N3puOVJ0eWNfSWFfbkMtNUJ3RWswQ3BDLXFuUHV2YU5VRVdBdmFONDRpSUdudkxES18xb1FpQWx4T0VGeGJQbFI3RlBlbVJhaTE4eVk1NFFFa19iU3U3eHYwTnF2QTMwSGYy?oc=5",
+     "zaman": "2026-12-29T17:46+00:00"
+    },
+    {
+     "kaynak": "arabnews.com",
+     "baslik": "Arab News | US arrests Venezuelan businessman with Maduro ties on money laundering charges , Justice Department says",
+     "link": "https://www.arabnews.com/world/us-arrests-venezuelan-businessman-with-maduro-ties-on-money-laundering-charges-justice-department-says-3018192",
+     "zaman": "2026-12-29T18:15+00:00"
+    },
+    {
+     "kaynak": "news.az",
+     "baslik": "Maduro - linked businessman arrested in US on money laundering charges",
+     "link": "https://news.az/news/maduro-linked-businessman-arrested-in-us-on-money-laundering-charges",
+     "zaman": "2026-12-29T18:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "US arrests Venezuelan businessman with Maduro ties on money laundering charges",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSGJEal94ZVRRdWlMd3p2aHlzTmJ0aHZCTWFhLVN4RjUtZzdMbFNKOHFUU2pNRklDWjI1TUlIRzJjdXA4ajBReDBzYk5fQnNqVDB2N1d4N3puOVJ0eWNfSWFfbkMtNUJ3RWswQ3BDLXFuUHV2YU5VRVdBdmFONDRpSUdudkxES18xb1FpQWx4T0VGeGJQbFI3RlBlbVJhaTE4eVk1NFFFa19iU3U3eHYwTnF2QTMwSGYy?oc=5",
      "zaman": "2026-12-29T20:31+00:00"
     }
    ]
@@ -5623,6 +5577,39 @@
    ]
   },
   {
+   "baslik": "Agnelli , Chiellini - backed Gamma Waves invests in US women volleyball league",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "kwsn.com",
+    "wdsm710.com",
+    "whbl.com"
+   ],
+   "ilk": "2026-12-29T16:45+00:00",
+   "son": "2026-12-29T18:45+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "whbl.com",
+     "baslik": "Agnelli , Chiellini - backed Gamma Waves invests in US women volleyball league",
+     "link": "https://whbl.com/2026/12/29/agnelli-chiellini-backed-gamma-waves-invests-in-us-womens-volleyball-league/",
+     "zaman": "2026-12-29T16:45+00:00"
+    },
+    {
+     "kaynak": "kwsn.com",
+     "baslik": "Agnelli , Chiellini - backed Gamma Waves invests in US women volleyball league",
+     "link": "https://kwsn.com/2026/12/29/agnelli-chiellini-backed-gamma-waves-invests-in-us-womens-volleyball-league/",
+     "zaman": "2026-12-29T16:45+00:00"
+    },
+    {
+     "kaynak": "wdsm710.com",
+     "baslik": "Agnelli , Chiellini - backed Gamma Waves invests in US women volleyball league",
+     "link": "https://wdsm710.com/2026/12/29/agnelli-chiellini-backed-gamma-waves-invests-in-us-womens-volleyball-league/",
+     "zaman": "2026-12-29T18:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Sooth Releases 2027 ELI Report on Consumer Spending : NYSE Content Update",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -5718,6 +5705,34 @@
      "baslik": "Nasello : The recipes that made my year",
      "link": "https://www.brainerddispatch.com/lifestyle/nasello-the-recipes-that-made-my-year",
      "zaman": "2026-12-29T16:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Gold falls as dollar firms, traders eye Fed minutes",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC",
+    "Reuters"
+   ],
+   "ilk": "2026-12-29T18:31+00:00",
+   "son": "2026-12-29T20:31+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC",
+     "baslik": "Gold falls as dollar firms, traders eye Fed minutes",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOREtQU3M2Y0pvSzBRekoyRk5KclBkOVdDejI2cjN5OFhCUkZvSml6ck5mSFpGTDQza2ViM2gtZUpEMXlpOXo5WUQ2MzBnOWlzbUNxTzJEdHA5b0dFYmE3NV8wU3lTa3JoOTlRZWlOS1dsZ3k5bVg5WXlGSXhlbTdFSU9R0gGHAUFVX3lxTE16TnYzV3luRVB2aWtyQ2hLMnF4UGEwWVZ5Rjd2MTZvelQ4eDFBVGR2Q0R6VE1YT3hLQm9jZDVveDUzSGduNnN5MUFhS3ZkN2kwRVlMa0RfbVI3VjVYMWUtcjZvOVptVTN1bVQ4ZVFselVyeEY4cUplT1NfOVotdUlGWUZQUFdJSQ?oc=5",
+     "zaman": "2026-12-29T18:31+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Gold falls as dollar firms, traders eye Fed minutes",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
+     "zaman": "2026-12-29T20:31+00:00"
     }
    ]
   },
@@ -6317,34 +6332,6 @@
    ]
   },
   {
-   "baslik": "Putin’s rare admission raises new questions over Russian missile incursion",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "DW.com",
-    "NBC News"
-   ],
-   "ilk": "2026-12-29T15:01+00:00",
-   "son": "2026-12-29T16:46+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "DW.com",
-     "baslik": "Putin 'apologizes' to Finland for Russian missile incursion",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPckFZM25qN3N3LTZmcXlTZl9lZGRFZm1SbXVaX0lRS2hTSTR5UXZlQWNRUk4tQlpvR3lscXdRZVhrcEd0czBZWW1YYVhkTl9TVk85NTEyTnFqSnVXWWhYQ3Y3LVlMUkZVRDd3Q2RIQ3NyLUNUcXRqc0pkbnc1LTM1bk1BY21NZk5uZFdsWTBiS2xzclBK0gGUAUFVX3lxTFAzYkZvTXBIbWUtc2dFd0tZMDkxQmVsQVVIa3h0bVJfcGJzeUZGdWNoWDl4alJ2ZUExTGlmWjk5ZUhZakdWNUJTNHRrNEVwYkJuQW5icHBSc2FVVXVfdWtzYXZKcFpZZUszSjl4MlF5Z0c1eXNkVDVHZmdqUmRaNnpIbEMtbExkY1cwS1l3WFFUamxxRFo?oc=5",
-     "zaman": "2026-12-29T15:01+00:00"
-    },
-    {
-     "kaynak": "NBC News",
-     "baslik": "Putin’s rare admission raises new questions over Russian missile incursion",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdV96WkppNjRlSlB2Zmx6V01GS1RTbEMyTDRhYVRYUVRUakw3QW9wYW9oSTF4TnJXd082TG4yTUdiS2ZJbVB4NU0yenVydGdBeUxFR2sxeGh6V2RTa2oxMlRhTjBFX3g4bkVRU2dXdjktQWJrZU1oZG1aUzkxOFF0b29iMXpRcXhzaklXcWQtS2NRYlExMUdHdjVXMWJqdUVudkx1b0NGeFotQ1JGUkR6QTd3?oc=5",
-     "zaman": "2026-12-29T16:46+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "'Yapay zeka kontrolsüz büyüyor!' Cumhurbaşkanı Erdoğan: Dünya bugün bir hakikat krizi ile karşı karşıya",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -6430,34 +6417,6 @@
    ]
   },
   {
-   "baslik": "Anthropic removes Claude Desktop data collection tool following privacy concerns",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "CNBC Top"
-   ],
-   "ilk": "2026-12-29T15:01+00:00",
-   "son": "2026-12-29T15:31+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Anthropic ends Claude data collection test from desktops after privacy backlash",
-     "link": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
-     "zaman": "2026-12-29T15:01+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Anthropic removes Claude Desktop data collection tool following privacy concerns",
-     "link": "https://www.aa.com.tr/en/world/anthropic-removes-claude-desktop-data-collection-tool-following-privacy-concerns/4174884",
-     "zaman": "2026-12-29T15:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Spanish King Nominates Feijóo as Prime Minister Candidate",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -6482,6 +6441,58 @@
      "baslik": "Spanish King Nominates Feijóo as Prime Minister Candidate",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSkk0clBQcWttQ3lOX25XS19JZmNsMTNrT2NBZjNEaU05Tk51TndJaGhFYjBPUW1iNXZfMlJqcTFGeko4ZmE0TmR0UjNUZkVNaXQybm50Vm14TTZlczlRM0hmNkRuWG5ZQkdmZ2tBRUF0THNscVl2WjVZRFVZNlpTdmt4Z0prajBReHdZT0wtUjR0cHk1SUM0Y05FR0YzemUzel83MFFQaXlfeS1MdF9ndzI0WUQ3Zw?oc=5",
      "zaman": "2026-12-29T15:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Island hotspot hikes tourist tax by up to 567% amid overtourism crisis",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Fox News",
+    "New York Post"
+   ],
+   "ilk": "2026-12-29T19:31+00:00",
+   "son": "2026-12-30T02:46+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Fox News",
+     "baslik": "Popular island hikes tourist tax by up to 567% as locals feel 'crushed by overtourism'",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV184cWJUbDhvbXhBSXBKTlNibEJURXhjeHdtMkJHYzBGLW4xaWhwMjEyaTg0RXdCMC1iZmN3eVhYOEg1NGJmZGE0NnkzV1U4dXkxWXFYSXBxbnVfVXczd0dteWlINnRBMzJEekRpeFlzYi1LQ19WTUFnUUZjWTAwMTRkSEQ1NWpxMHg3RWNFeG5ONHlQUWpJbng3bmZvdFNoQnlxOdIBqgFBVV95cUxNTF9UNWJFVDh0Y2RsV1pCTzk2cldzbTRKc3RNdTB2dXBPUlJFR2FRMTZmZHZYM3RkU2tuVjZGMjZTOHNmeU41VWhTdDNXeTRDdTdtbW05cXJILUxkTnAxVEV6a2FFSjg4REdXamsxSDhCdFpjZi1SOEFHUDM4RDc3eXV1U29MMm95a21pUW8zZl84TmtyRng2U3lTeUU1Q0JTc0dXNDdCcUVXZw?oc=5",
+     "zaman": "2026-12-29T19:31+00:00"
+    },
+    {
+     "kaynak": "New York Post",
+     "baslik": "Island hotspot hikes tourist tax by up to 567% amid overtourism crisis",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYlpaY2xOMFRtSzd4bFVBWmQxNEN0aXRRcVNPTEVDVUs3Z2RsOUF0X1ZVMmExR1RaWDhTWkRON1hVekd0YVFueFVfcWM0TDVpb050NlhZcnVJZU42RFk3TkZOTEFkU3N0bEJtbnhtNkdIV1QxS1Q1c0Nnc0NCaXBidllEaWdRZGZtRUJULXAzVWRKT2QxMkhBZzcwSkFjXzVjUzUweDZDdUtGSjA4WVFv?oc=5",
+     "zaman": "2026-12-30T02:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Micron Stock Hasn’t Had an Up Day Since Earnings. Buy the Dip at 3.6 Times Forward Earnings?",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "24/7 Wall St.",
+    "Yahoo Finance"
+   ],
+   "ilk": "2026-12-29T21:16+00:00",
+   "son": "2026-12-30T02:46+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "24/7 Wall St.",
+     "baslik": "Micron Stock Hasn't Had an Up Day Since Earnings. Buy the Dip at 3.6 Times Forward Earnings?",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZlRNUVBDNzVtVHJFU056R05hTWYzOWlhYzdLcjRWSVp3ck5GNlBEanp6UkhHcU1jSTFtOVVUanR6RmZ5Q0pfc28ySFd4WGpjdmlIZ19KUVBSaVE0M2VneGFnV1FONXFXSE1XQnE5YlVxNl9EVkpoT2gzTTlxSGRSY1Q3V2kzaXpsQ2M3eEY2R2JXQTd5eXEybDVDbkJ3MTdpdWxzcExYRVRwaEZ2b05QcExjaUNZVUpuT1M1NFBybHVrOWRvYURPMFlRRnR4QQ?oc=5",
+     "zaman": "2026-12-29T21:16+00:00"
+    },
+    {
+     "kaynak": "Yahoo Finance",
+     "baslik": "Micron Stock Hasn’t Had an Up Day Since Earnings. Buy the Dip at 3.6 Times Forward Earnings?",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFNUMWwyN0JJQXVYeFlkSWNzX2hVQi11dWRzVXRySmd1V1hiUm1kazNmN3g0ZG9jcElhYWd5RnN6X2ZTSkdTYVRwa0otaHhnTWJHM0I3QUlHOVo5NzY3MEtMa0pHRk9RTU5sd0l2dV9ac2hGbkgybFdzQjJpR1VmVHBqMGV6OUJkOFJYTU5pZ3AxZw?oc=5",
+     "zaman": "2026-12-30T02:46+00:00"
     }
    ]
   },
@@ -7352,58 +7363,6 @@
      "baslik": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmJpTmZxQ1RnVV9YN0N1SW5ZaGY0Q0EtUDZueFBocjIzbmoxTHN6YTdfLXVYSDRqVVFKSGw3VUtGNUdqYlJhaEtKZ21oTzlGVTFLa28wWFJQWTNIdWF1SDhhNUlSYlpSTENEMzdSaloxYmtsZnVaT1Q5clBDVXpSZlN0dDNfNFVuMVdLZmRDaUtrN2N3TlJTUHdYZnVKeGZFNi00VVM5WGFkMVk?oc=5",
      "zaman": "2026-12-30T00:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-30T00:46+00:00",
-   "son": "2026-12-30T00:46+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
-     "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-     "zaman": "2026-12-30T00:46+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
-     "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-     "zaman": "2026-12-30T00:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Bloomberg Podcast Spotlight",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-29T16:16+00:00",
-   "son": "2026-12-30T00:31+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Bloomberg Podcast Spotlight",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96QW1BemYwdU5CLW1wd3NrM1ZjWXpVUXJhRWJFcXZ0N2g3MGtZRUxiMWxVanNpSTlMaTNCSE9NZ3hzaWxMNkRkdnNGUDZ2eUt2?oc=5",
-     "zaman": "2026-12-29T16:16+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Bloomberg Podcast Spotlight",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xUVNCUkNIVXFmRUZtQnEzVEJXaVdVZUZEZWxBYmxhdXpYNGE0WTA2d29OaElKWWwyakFKMDVTNXdTU3hzdWR4Y3dfd28xdlE?oc=5",
-     "zaman": "2026-12-30T00:31+00:00"
     }
    ]
   }
