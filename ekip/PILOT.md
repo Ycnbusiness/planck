@@ -64,6 +64,8 @@ Yayın turları (sabah 08:00, akşam 20:40) her çalışmada bu dosyayı okur, o
 
 - [x] 29.12 akşam · Reel ölçümü güncellendi (ekip/DENEY-KANCA-19-12.md): olay Reel'leri 26–28.12'de 151/122/192, 29.12 erken 72; sunucu bandı 48–74. Format kararı için güncel tablo.
 
+- [x] 30.12 · INSTAGRAM-PLANLAMA.md'ye tek seferlik JS bloğu eklendi (açıklama yapıştırma + AI/FB/planla kutuları tek çağrıda); sabah Reel + carousel ~6 dakikada planlandı.
+
 ## Başarı ölçütleri
 | Ölçüt | Hedef | Tutmazsa |
 |---|---|---|
