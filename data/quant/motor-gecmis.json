@@ -1559,5 +1559,47 @@
   "motor": null,
   "kaynak_turu": null,
   "not": "hesaplanmadı: güncel Nasdaq/VIX girdisi toplanamadı"
+ },
+ {
+  "tarih": "2026-12-30",
+  "soru": "q-nasdaq-25",
+  "motor": 41,
+  "kaynak_turu": "oynaklik",
+  "not": "S=24936.33 (29.12), K=0,75×27244,28=20433, σ=max(1,07×VIX 15,55 [doğrulanmamış]; 24)=%24,0, μ=0, T=1; zirve data/quant.json'dan"
+ },
+ {
+  "tarih": "2026-12-30",
+  "soru": "q-tr-tufe-30",
+  "motor": 62,
+  "kaynak_turu": "resmi-tahmin",
+  "not": "gereken Aralık aylık < %0.83, anket beklentisi %0.70, sd %0.42; yeni anket/ForInvest verisi yok (TCMB 0,79, ForInvest medyan 0,70 kullanımı quant.json'da)"
+ },
+ {
+  "tarih": "2026-12-30",
+  "soru": "q-brent-110",
+  "motor": 44,
+  "kaynak_turu": "oynaklik",
+  "not": "S=90,8 (24.12 uzlaşma), K=110, σ=gerçekleşen 30g %41,8 (OVX yok), T=130 gün; yeni Brent fiyatı yok"
+ },
+ {
+  "tarih": "2026-12-30",
+  "soru": "q-altin-4500",
+  "motor": 39,
+  "kaynak_turu": "oynaklik",
+  "not": "S=3639 (25.12), K=4500, σ=gerçekleşen 30g %26,7 (GVZ yok), T=314 gün; yeni ons altın fiyatı yok"
+ },
+ {
+  "tarih": "2026-12-30",
+  "soru": "q-usdtry-60",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: ima edilen oynaklık ve güncel anket yok"
+ },
+ {
+  "tarih": "2026-12-30",
+  "soru": "q-abd-resesyon",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: güncel işsizlik/2y getiri kaynaklı değil"
  }
 ]
