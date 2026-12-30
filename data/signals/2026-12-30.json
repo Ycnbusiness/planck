@@ -95,7 +95,7 @@
    "onem": 0.0,
    "turkiye_bagi": 1,
    "etki": 2,
-   "event": "30–31 Aralık'ta 1.400 esir takası açıklandı; yılbaşı tatil ateşkesi öncesi Rusya Kiev ve Zaporijya'yı vurdu, Zelenskiy büyük saldırı uyardı.",
+   "event": "30–31 Aralık'ta 1.400 esir takası açıklandı; yılbaşı tatil ateşkesi öncesi Rusya Kiev ve Zaporijya'yı vurdu, Zelenskiy büyük saldırı uyardı. 30.12 akşam: ilk aşamada 350'şer esir değiştirildi (Kyiv Independent, Arab News/Moskova: ABD arabuluculuğu).",
    "rationale": "Takvimdeki ikinci tatil ateşkesi ve takas önceden biliniyordu; genel ateşkes sorusunu oynatmıyor (LR 1,0). Dosya maddesi (günlük taban + bağlam).",
    "sources": [
     "Reuters: Russia, Ukraine to exchange 1,400 prisoners of war on December 30 to 31",
@@ -103,7 +103,9 @@
     "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
     "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
     "AP: Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
-    "Al Jazeera / Euronews: Zelenskyy warns Russia planning massive attack before New Year truce"
+    "Al Jazeera / Euronews: Zelenskyy warns Russia planning massive attack before New Year truce",
+    "https://kyivindependent.com/ukraine-russia-swap-350-pows-each-in-first-stage-of-new-years-exchange/",
+    "https://www.arabnews.com/world/russia-ukraine-swap-350-pows-each-in-us-brokered-exchange-moscow-3018307"
    ],
    "cikti": "posts/2026-12-30-gunun-dosyasi"
   },
@@ -386,10 +388,128 @@
     "Business Recorder (Reuters) https://brecorder.com/news/40455982/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery",
     "Gulf News canlı (UKMTO) https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
    ]
+  },
+  {
+   "id": "amerikalar-kalkani-kuba-bildiri",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-12-28-disisleri-kuba": [
+     50,
+     50
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.0,
+   "K": 1,
+   "onem": 0.0,
+   "turkiye_bagi": 1,
+   "etki": 2,
+   "event": "ABD ve Amerikalar Kalkanı'ndaki 14 ülke Küba hakkında ortak bildiri imzaladı; Latin Amerika liderleri saldırıları övdü; Papa XIV. Leo diyalog çağrısı yaptı.",
+   "rationale": "Seyahat uyarısı sorusunu oynatmıyor (LR 1,0). Sabahki Küba maddesi güncellendi.",
+   "sources": [
+    "https://www.aa.com.tr/en/americas/us-14-shield-of-the-americas-nations-sign-joint-declaration-on-cuba/4175480",
+    "Sinclair/local21news: Latin American leaders praise Trump Cuba strikes (30.12)",
+    "Euronews: Pope calls for urgent US-Cuba talks (30.12)",
+    "Global News: Pope calls for urgent U.S.-Cuba talks (30.12)"
+   ],
+   "cikti": "posts/2026-12-30-gunun-dosyasi"
+  },
+  {
+   "id": "iran-guney-kore-hurmuz",
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {
+    "on-enerji-hurmuz-gecis": [
+     10,
+     10
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.0,
+   "K": 1,
+   "onem": 0.0,
+   "turkiye_bagi": 1,
+   "etki": 2,
+   "event": "İran, Güney Kore'yi Hürmüz yakınındaki deniz görevini genişletme kararı nedeniyle uyardı.",
+   "rationale": "Geçiş sorusuna yeni bilgi yok (LR 1,0). Dosya maddesi.",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz",
+    "Middle East Eye: Iran warns South Korea over decision to expand naval mission near Hormuz (30.12)"
+   ],
+   "cikti": "posts/2026-12-30-gunun-dosyasi"
+  },
+  {
+   "id": "irak-milis-gerilim",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.0,
+   "K": 1,
+   "onem": 0.0,
+   "turkiye_bagi": 1,
+   "etki": 2,
+   "event": "Irak, başbakanın İran destekli milisle silah denetimi krizi görüşmelerinde ilerleme açıkladı; gerilim yatıştı.",
+   "rationale": "Sicilde soru yok; haber kapısı 4, olasılıksız Dosya maddesi.",
+   "sources": [
+    "AP: Iraqi government and powerful Iran-backed militia ease tensions over weapons control (30.12)",
+    "Reuters: Iraq says progress made at prime minister's crisis talks with Iran-backed militia (30.12)",
+    "https://www.al-monitor.com/originals/2026/12/iraq-says-progress-made-prime-ministers-crisis-talks-iran-backed-militia"
+   ],
+   "cikti": "posts/2026-12-30-gunun-dosyasi"
+  },
+  {
+   "id": "banglades-hasina-operasyon",
+   "class": "YEŞİL",
+   "risk": "siyaset",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.0,
+   "K": 1,
+   "onem": 0.0,
+   "turkiye_bagi": 0,
+   "etki": 1,
+   "event": "Bangladeş, Hasina'nın Hindistan'dan başarısız dönüş girişiminin ardından güvenlik operasyonu başlattı; Dakka ile Yeni Delhi karşılıklı suçlamada.",
+   "rationale": "Türkiye bağı 0, Δ 0; haber kapısı 4 → Peki Biz? yok, olasılıksız Dosya maddesi.",
+   "sources": [
+    "Reuters: Bangladesh launches security crackdown after Sheikh Hasina's failed return from India (30.12)",
+    "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return",
+    "https://www.dw.com/en/india-bangladesh-spar-over-hasina-s-bid-to-return/live-80318117"
+   ],
+   "cikti": "posts/2026-12-30-gunun-dosyasi"
   }
  ],
  "ogle": {
   "tarama": "30.12 04:00 → 12:30 TSİ",
   "not": "Kırmızı yok. Ana akış adayı S-400 (önem 6,3) editörde Dosya'ya indi, 2. turda REDDET; sabah onaylı Dosya korunuyor. Kuyruğa yeni öğe eklenmedi. Elenen: Hollanda bankaları (29.12, sabah penceresi; NIBC hizmeti açıldı), Claude Desktop veri toplama tartışması (çıkar çatışması), Finlandiya füzesi Putin kabulü (28.12, eski), Leverkusen bina çökmesi (yerel)."
+ },
+ "aksam": {
+  "tarama": "30.12 07:00 → 20:00 TSİ (akış son.json 17:01 UTC + WebSearch)",
+  "not": "Önemi ≥12 yeni olay yok; Δ değişen soru yok (sicil güncellemesi gerekmedi). Dosya 6 → 9 madde, 2 madde güncellendi. Elenen: Fransa siber dalgası (haber kapısı 3, zayıf sinyal), Etiyopya–Sudan (tek AP zinciri), Trump 'Putin barış istiyor' (lider beyanı), ihracat denetimi yasası (27.12, eski), Fed tutanakları (henüz yayımlanmadı), İsrail istihbaratı Küba–İran drone iddiası (iddia, kaynak istihbarat sızıntısı)."
  }
 }

@@ -23,6 +23,7 @@ _Doldurulacak._
 | 2026-12-29 | Küba hükümeti | ABD ile diplomatik ilişkileri kesti | tırmanma | yüksek (kanal kapandı) | orta | CKOM/CP, Big News Network |
 | 2026-12-29 | ABD Başkanı / FAA | 'İşimiz bitmedi' açıklaması; ABD uçaklarına Küba hava sahası yasağı, havayolu iptalleri | tırmanma | orta (sivil uçuş maliyeti) | orta | NPR, Bloomberg, Fox |
 | 2026-12-29 | BMGK / ABD / Küba | Güvenlik Konseyi acil toplantısında ABD eleştirildi, karar çıkmadı; ABD Başkanı Dışişleri Bakanı'nın Küba ile 'çok iyi görüşmeler' yaptığını söyledi | karışık | bedelsiz | zayıf | AP, Bloomberg, Guardian, Times of Israel |
+| 30.12 | Amerikalar Kalkanı 14 ülke + ABD | Küba ortak bildirisi; Papa diyalog çağrısı | baskı↑ / diplomasi↑ | düşük | orta | AA, Sinclair, Euronews |
 
 ## Denge
 28.12 (öğle taraması, üretici taslağı; akşam turunda ayrı Güç Okuma çalıştırması gözden geçirir): Uyarı yönündeki sinyal bedelli ve güçlü (fiilî saldırı), ancak ABD'nin 'sınırlı, yeni saldırı yok' beyanı ve Türkiye'nin Küba'daki vatandaş sayısının azlığı uyarıyı geciktirebilir. Denge: hafifçe olumlu, ikinci turun gelip gelmemesine bağlı. Sayı: Motor 55, Claude −15 → %40 (üç hesabın medyanı).
