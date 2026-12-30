@@ -1,12 +1,15 @@
 {
- "guncelleme": "2026-12-30T15:45+00:00",
+ "guncelleme": "2026-12-30T16:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2184,
+ "kume_sayisi": 2180,
  "hatali_akislar": {
-  "France 24": "HTTP Error 403: Forbidden",
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News TR": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 253,
+ "iki_kaynakli": 252,
  "kumeler": [
   {
    "baslik": "Russia and Ukraine begin final stage of their largest prisoner of war swap",
@@ -248,7 +251,7 @@
    "ilk": "2026-12-30T03:45+00:00",
    "son": "2026-12-30T09:45+00:00",
    "hikaye": [],
-   "puan": 31,
+   "puan": 30,
    "linkler": [
     {
      "kaynak": "timesandstar.co.uk",
@@ -320,7 +323,7 @@
    "ilk": "2026-12-30T09:15+00:00",
    "son": "2026-12-30T09:45+00:00",
    "hikaye": [],
-   "puan": 29,
+   "puan": 28,
    "linkler": [
     {
      "kaynak": "gazetteherald.co.uk",
@@ -464,7 +467,7 @@
    "ilk": "2026-12-30T09:15+00:00",
    "son": "2026-12-30T09:45+00:00",
    "hikaye": [],
-   "puan": 27,
+   "puan": 26,
    "linkler": [
     {
      "kaynak": "kste.iheart.com",
@@ -1156,7 +1159,7 @@
    "hikaye": [
     "rusya-ukrayna"
    ],
-   "puan": 16.5,
+   "puan": 15.5,
    "linkler": [
     {
      "kaynak": "AP News",
@@ -1453,7 +1456,7 @@
    "hikaye": [
     "kore-yarimadasi"
    ],
-   "puan": 14.5,
+   "puan": 13.5,
    "linkler": [
     {
      "kaynak": "texasguardian.com",
@@ -2180,49 +2183,6 @@
    ]
   },
   {
-   "baslik": "Hacker copied code for two Gemini AI models , Google says – Ghanamma . com",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Euronews",
-    "ghanamma.com",
-    "manilatimes.net",
-    "© Jeff Chiu, AP"
-   ],
-   "ilk": "2026-12-30T03:45+00:00",
-   "son": "2026-12-30T09:45+00:00",
-   "hikaye": [
-    "yz-ekonomisi",
-    "siber-saldirilar"
-   ],
-   "puan": 10.5,
-   "linkler": [
-    {
-     "kaynak": "manilatimes.net",
-     "baslik": "Google says hacker accessed code from two AI models",
-     "link": "https://www.manilatimes.net/2026/12/30/business/foreign-business/google-says-hacker-accessed-code-from-two-ai-models/2498890",
-     "zaman": "2026-12-30T03:45+00:00"
-    },
-    {
-     "kaynak": "Euronews",
-     "baslik": "Google says hacker stole code behind two of its Gemini AI models",
-     "link": "https://www.euronews.com/2026/12/30/google-says-hacker-stole-code-behind-two-of-its-gemini-ai-models",
-     "zaman": "2026-12-30T07:46+00:00"
-    },
-    {
-     "kaynak": "© Jeff Chiu, AP",
-     "baslik": "Hacker copied code for two Gemini AI models, Google says",
-     "link": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
-     "zaman": "2026-12-30T08:31+00:00"
-    },
-    {
-     "kaynak": "ghanamma.com",
-     "baslik": "Hacker copied code for two Gemini AI models , Google says – Ghanamma . com",
-     "link": "https://www.ghanamma.com/2026/12/30/hacker-copied-code-for-two-gemini-ai-models-google-says-2/",
-     "zaman": "2026-12-30T09:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "US envoy says there no date yet for next Syria - Israel talks as he pushes for constructive dialogue",
    "kaynak_sayisi": 5,
    "kaynaklar": [
@@ -2313,6 +2273,49 @@
      "baslik": "Brazil President Lula calls Cuba Diaz - Canel , expresses solidarity over US strikes ; criticises UN inaction",
      "link": "http://www.sierraleonetimes.com/news/279532569/brazil-president-lula-calls-cuba-diaz-canel-expresses-solidarity-over-us-strikes-criticises-un-inaction",
      "zaman": "2026-12-30T04:00+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Hacker copied code for two Gemini AI models , Google says – Ghanamma . com",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "Euronews",
+    "ghanamma.com",
+    "manilatimes.net",
+    "© Jeff Chiu, AP"
+   ],
+   "ilk": "2026-12-30T03:45+00:00",
+   "son": "2026-12-30T09:45+00:00",
+   "hikaye": [
+    "yz-ekonomisi",
+    "siber-saldirilar"
+   ],
+   "puan": 9.5,
+   "linkler": [
+    {
+     "kaynak": "manilatimes.net",
+     "baslik": "Google says hacker accessed code from two AI models",
+     "link": "https://www.manilatimes.net/2026/12/30/business/foreign-business/google-says-hacker-accessed-code-from-two-ai-models/2498890",
+     "zaman": "2026-12-30T03:45+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Google says hacker stole code behind two of its Gemini AI models",
+     "link": "https://www.euronews.com/2026/12/30/google-says-hacker-stole-code-behind-two-of-its-gemini-ai-models",
+     "zaman": "2026-12-30T07:46+00:00"
+    },
+    {
+     "kaynak": "© Jeff Chiu, AP",
+     "baslik": "Hacker copied code for two Gemini AI models, Google says",
+     "link": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
+     "zaman": "2026-12-30T08:31+00:00"
+    },
+    {
+     "kaynak": "ghanamma.com",
+     "baslik": "Hacker copied code for two Gemini AI models , Google says – Ghanamma . com",
+     "link": "https://www.ghanamma.com/2026/12/30/hacker-copied-code-for-two-gemini-ai-models-google-says-2/",
+     "zaman": "2026-12-30T09:45+00:00"
     }
    ]
   },
@@ -2577,6 +2580,41 @@
      "baslik": "World shares are mixed after a pullback in major tech stocks drags Wall St lower",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVmNhSHJmenl3YWFYYTJvcjRLRi1YbjBoU29Vc1dod1FWWFZQeXZjTnZqc09hOHJxTmVyRXJIOEkzbE56T3loU3p0RTd0aGZ2YXkwLVRIQldCSWlTSGVSY3NJaVVTWWZSaGk0TnFLVkxNYVYtRkk1a1E4SFRVVzduaTZHMkc5M001YWJpaUxYQUpmYWs?oc=5",
      "zaman": "2026-12-30T11:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Al Jazeera",
+    "BBC World",
+    "DW"
+   ],
+   "ilk": "2026-12-30T03:36+00:00",
+   "son": "2026-12-30T16:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "DW",
+     "baslik": "Russia attacks Kyiv ahead of New Year ceasefire",
+     "link": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2026-12-30T03:36+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-30T11:46+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
+     "zaman": "2026-12-30T16:01+00:00"
     }
    ]
   },
@@ -3156,76 +3194,6 @@
    ]
   },
   {
-   "baslik": "Saudi civil defence issues, then lifts emergency alert for Jazan",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Middle East Eye",
-    "Reuters",
-    "freemalaysiatoday.com"
-   ],
-   "ilk": "2026-12-30T02:46+00:00",
-   "son": "2026-12-30T11:01+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Saudi civil defence lifts danger warning in Jazan after Houthi threats",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
-     "zaman": "2026-12-30T02:46+00:00"
-    },
-    {
-     "kaynak": "freemalaysiatoday.com",
-     "baslik": "Saudi civil defence lifts danger warning in Jazan after Houthi threats",
-     "link": "https://www.freemalaysiatoday.com/category/world/2026/12/30/saudi-civil-defence-lifts-danger-warning-in-jazan-after-houthi-threats",
-     "zaman": "2026-12-30T04:00+00:00"
-    },
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Saudi civil defence issues, then lifts emergency alert for Jazan",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPam10V1AwQ1ZIYjZTdWViUndsdVhXQnEzMlRkMDhpWFVYZUFpRVExalFhWE9sX182WGhLdzE2bGZxVFNiQ0VHQmpZb0tqMzVCWVhKV2ZQMHFqMHdRVkhiMkp5LTJxSHVfbWJlcXBmWU1qcFFKUEdPSFpWYmZmRWtwUnRwTGRQSms0NHpmWW9NcGkxbzBqSzJZMkZFektEYVNIZHFydklzTTFNVS12cDBiSHkweHpDNkk?oc=5",
-     "zaman": "2026-12-30T11:01+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "UKMTO says projectile hit tanker near Saudi Aramco Jazan refinery",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Reuters",
-    "sana.sy"
-   ],
-   "ilk": "2026-12-30T04:46+00:00",
-   "son": "2026-12-30T09:45+00:00",
-   "hikaye": [
-    "tayvan-siyaset"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Tanker struck by unknown projectile at Saudi Arabia’s Jizan refinery: UKMTO",
-     "link": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-at-saudi-arabia-s-jizan-refinery-ukmto/4175190",
-     "zaman": "2026-12-30T04:46+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
-     "zaman": "2026-12-30T04:46+00:00"
-    },
-    {
-     "kaynak": "sana.sy",
-     "baslik": "UKMTO says projectile hit tanker near Saudi Aramco Jazan refinery",
-     "link": "https://sana.sy/en/international/2372544/",
-     "zaman": "2026-12-30T09:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Sağlık Bakanlığı 29 bin 61 sözleşmeli personel alacak",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -3262,6 +3230,41 @@
      "baslik": "Sağlık Bakanlığı 29 bin 61 sözleşmeli personel alacak",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONl9QYXdUaUstWDVfTXlrODREbkZLTl80Z1N3c1paTTBzOUJxNjIyTGk2aldvbl9rQWtGM09kNHJLSi1RVEFoUjZ6dnBUMUdsUGVEbGZDdEQ0aGNGeUszTnUtSmd5RjUybGtoZ1piNHhxOEdXRXlFVTF5a0pWZ2pwbzRyUHpSeVRhX1BpTEktTWR0anVNWDVTRW1mVmRQd9IBlwFBVV95cUxPUnU2QmxQN1Y3alhSQ2haUUl0NWllTkNvRHYxc3J4QkltbHdBbGhsbS1PRUFiWURWLTlPTGZaZ3pNOGcySk5fZldfcFo3cWNKaVFtSDh1ZDBlTDlzVFRSSGhpUWZvTTdzTzVaQkU4RXVCNUtub3RmdWJjbmVtdzd1eEtQM09yYi14SzlYeGIxbkQtQmJLTzZN?oc=5",
      "zaman": "2026-12-30T09:16+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "UKMTO says projectile hit tanker near Saudi Aramco Jazan refinery",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Reuters",
+    "sana.sy"
+   ],
+   "ilk": "2026-12-30T04:46+00:00",
+   "son": "2026-12-30T09:45+00:00",
+   "hikaye": [
+    "tayvan-siyaset"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Tanker struck by unknown projectile at Saudi Arabia’s Jizan refinery: UKMTO",
+     "link": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-at-saudi-arabia-s-jizan-refinery-ukmto/4175190",
+     "zaman": "2026-12-30T04:46+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
+     "zaman": "2026-12-30T04:46+00:00"
+    },
+    {
+     "kaynak": "sana.sy",
+     "baslik": "UKMTO says projectile hit tanker near Saudi Aramco Jazan refinery",
+     "link": "https://sana.sy/en/international/2372544/",
+     "zaman": "2026-12-30T09:45+00:00"
     }
    ]
   },
@@ -3835,68 +3838,106 @@
    ]
   },
   {
-   "baslik": "Tesla Door - Handle Probe Widens To Nearly Every Model",
-   "kaynak_sayisi": 3,
+   "baslik": "Watch Trump Says Iran May Be Source of ‘Powerful’ Cuban Weapons",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
     "Bloomberg.com",
-    "Electrek",
-    "motor1.com"
+    "wellandtribune.ca"
    ],
-   "ilk": "2026-12-30T05:01+00:00",
-   "son": "2026-12-30T09:45+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "ilk": "2026-12-30T13:01+00:00",
+   "son": "2026-12-30T16:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi",
+    "yz-ekonomisi",
+    "siber-saldirilar"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "Electrek",
-     "baslik": "NHTSA expands Tesla door handle probe to 3.7M cars, nearly every Tesla",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRHFfSWMtRGp6OTJKczRYcnVzXzk5N2JWNHFnQk1iXzIwenJvMl9zc3pYLVl0enF2THlTWFMwZ2pTSWs0NXZkeU1uZWRzX0tBZ2RDR1ZVcWxBVjJOOXA4TGNfX2x1c1B2cl91RkVwNnAzUkg3dmVmQUhUbnpOQjg3anRFXzc?oc=5",
-     "zaman": "2026-12-30T05:01+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Google AI Hack Stokes Fears, Trump Says Iran May Be Source of Cuban Weapons, More",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVzVadjEzYkNOdzBhTmR0azRqSTV5TWF2d3B2MVhLT1NpelZHTEZzNXpqaWdfLVlwUURZdDVBVVFWNUdfdHVORXpGMU9KRjBKcjdFTzhxSzZycFhfR2NSU2w4SDBtcXhuekVUN0ItWjFqVHBDeUlKQVZDX0RfQ0x3bmxkeFlGUllfWm5yc0VTSEdxYlZkQ3Z6dFZvYUI3ZFBTbHV5ZVFJMW5KOVNNSUx3?oc=5",
+     "zaman": "2026-12-30T13:01+00:00"
+    },
+    {
+     "kaynak": "wellandtribune.ca",
+     "baslik": "Trump suggests Iran may be source of  powerful  Cuban weapons",
+     "link": "https://www.wellandtribune.ca/news/world/trump-suggests-iran-may-be-source-of-powerful-cuban-weapons/article_a5377f54-9e95-53df-ac9a-50c1e67537b3.html",
+     "zaman": "2026-12-30T14:30+00:00"
     },
     {
      "kaynak": "Bloomberg.com",
-     "baslik": "Tesla Door Probe Expands to Cover Most US Cars Since 2013",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVUxwaFRiWjNDYTh1R0RoellrYWFQbmZmYTVxempkbnlTTnpJZTMxSVJrR0VLMWdUN2F2djN3ZTBLRTUzZGJhNzlXV2t1NkVaWkJxWUdURGlwdXRvUzczcnlNdHVQU0dJa1RsS0hzSkF6aml1dHVwVmQ1NGJtZHg4UGtWMDNRWmtBaTI2NWtkZGgxR1EtNTdyV0VjMTdldEJkLTRBYmY5eGs4UG9IV3NaZW16NA?oc=5",
-     "zaman": "2026-12-30T08:16+00:00"
-    },
-    {
-     "kaynak": "motor1.com",
-     "baslik": "Tesla Door - Handle Probe Widens To Nearly Every Model",
-     "link": "https://www.motor1.com/news/820390/tesla-door-handle-probe-models/",
-     "zaman": "2026-12-30T09:45+00:00"
+     "baslik": "Watch Trump Says Iran May Be Source of ‘Powerful’ Cuban Weapons",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVnlPbkZPbFpUZkpRWkM3d25xejBEZTlmTkJiVDE4c29yOVpXel9NY2pmS0kxR2hfaVdjVG5jSVctSlFqVWlKbTBSa0RtOENfMTAzLTFRU2hvNUkwb3Y2azJINHhfVTNkQmtlRmJvcTJQeVhLU090TXJhRTdud0otRXBtLU82QXkyUUhCWDRoM2d1OHB4NEVwb2RzSmhjTldsU1NrVGNEcWthVnRDZGc?oc=5",
+     "zaman": "2026-12-30T16:01+00:00"
     }
    ]
   },
   {
-   "baslik": "XPENG 100 , 000th Overseas Delivery of 2026 Sees a Returning Customer Take Home Norway First G9L",
-   "kaynak_sayisi": 3,
+   "baslik": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "intelligencer.ca",
-    "ottawasun.com",
-    "stratfordbeaconherald.com"
+    "AP News",
+    "Al Jazeera"
    ],
-   "ilk": "2026-12-30T09:15+00:00",
-   "son": "2026-12-30T09:45+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "ilk": "2026-12-30T14:46+00:00",
+   "son": "2026-12-30T16:01+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "stratfordbeaconherald.com",
-     "baslik": "XPENG 100 , 000th Overseas Delivery of 2026 Sees a Returning Customer Take Home Norway First G9L",
-     "link": "https://www.stratfordbeaconherald.com/press-releases/globe-newswire/xpengs-100000th-overseas-delivery-of-2026-sees-a-returning-customer-take-home-norways-first-g9l/",
-     "zaman": "2026-12-30T09:15+00:00"
+     "kaynak": "AP News",
+     "baslik": "Russia and Ukraine begin prisoner swap despite barrages and before brief ceasefire begins",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
+     "zaman": "2026-12-30T14:46+00:00"
     },
     {
-     "kaynak": "intelligencer.ca",
-     "baslik": "XPENG 100 , 000th Overseas Delivery of 2026 Sees a Returning Customer Take Home Norway First G9L",
-     "link": "https://www.intelligencer.ca/press-releases/globe-newswire/xpengs-100000th-overseas-delivery-of-2026-sees-a-returning-customer-take-home-norways-first-g9l/",
-     "zaman": "2026-12-30T09:15+00:00"
+     "kaynak": "Al Jazeera",
+     "baslik": "Russia and Ukraine begin prisoner swap, escalate attacks before ceasefire",
+     "link": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+     "zaman": "2026-12-30T15:31+00:00"
     },
     {
-     "kaynak": "ottawasun.com",
-     "baslik": "XPENG 100 , 000th Overseas Delivery of 2026 Sees a Returning Customer Take Home Norway First G9L",
-     "link": "https://ottawasun.com/press-releases/globe-newswire/xpengs-100000th-overseas-delivery-of-2026-sees-a-returning-customer-take-home-norways-first-g9l/",
-     "zaman": "2026-12-30T09:45+00:00"
+     "kaynak": "AP News",
+     "baslik": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
+     "zaman": "2026-12-30T16:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Guardian World",
+    "The Guardian"
+   ],
+   "ilk": "2026-12-30T12:12+00:00",
+   "son": "2026-12-30T15:46+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Ukraine hit by huge missile and drone attack on eve of new year ceasefire",
+     "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+     "zaman": "2026-12-30T12:12+00:00"
+    },
+    {
+     "kaynak": "The Guardian",
+     "baslik": "Ukraine hit by huge missile and drone attack on eve of new year ceasefire",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5",
+     "zaman": "2026-12-30T13:16+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
+     "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+     "zaman": "2026-12-30T15:46+00:00"
     }
    ]
   },
@@ -3952,34 +3993,6 @@
      "kaynak": "Reuters",
      "baslik": "Poland warns of Russian attempts to divide NATO over airspace incursions",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMWlYb1FZVVRQTWlVRGRhRDJQQnRCSE51S2xDQ0lfSExJeXN1emVwUU9MSW1WNUNQNUQ2RXh5eDVZNUhfaXNmTG9yNG5QMFltTGtyMjgzOXVfRXZpRTE2STZhajVrM1JQUWhXbzJncWgxUHRBaGRpejhURm5aNGFVTmFRNDg3akFQRWFEaHM4VUd2TVpBOGxkbHdLaS1HWjJwVk00THVYOFVrbnB6?oc=5",
-     "zaman": "2026-12-30T15:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Russia and Ukraine begin prisoner swap, escalate attacks before ceasefire",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "AP News",
-    "Al Jazeera"
-   ],
-   "ilk": "2026-12-30T14:46+00:00",
-   "son": "2026-12-30T15:31+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "Russia and Ukraine begin prisoner swap despite barrages and before brief ceasefire begins",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
-     "zaman": "2026-12-30T14:46+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Russia and Ukraine begin prisoner swap, escalate attacks before ceasefire",
-     "link": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
      "zaman": "2026-12-30T15:31+00:00"
     }
    ]
@@ -4121,36 +4134,6 @@
      "kaynak": "article.wn.com",
      "baslik": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centers",
      "link": "https://article.wn.com/view/2026/12/30/AI_raced_ahead_in_2026_despite_doomsday_warnings_and_opposit_c/",
-     "zaman": "2026-12-30T14:30+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trump suggests Iran may be source of  powerful  Cuban weapons",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "wellandtribune.ca"
-   ],
-   "ilk": "2026-12-30T13:01+00:00",
-   "son": "2026-12-30T14:30+00:00",
-   "hikaye": [
-    "abd-iran-savasi",
-    "yz-ekonomisi",
-    "siber-saldirilar"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Google AI Hack Stokes Fears, Trump Says Iran May Be Source of Cuban Weapons, More",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVzVadjEzYkNOdzBhTmR0azRqSTV5TWF2d3B2MVhLT1NpelZHTEZzNXpqaWdfLVlwUURZdDVBVVFWNUdfdHVORXpGMU9KRjBKcjdFTzhxSzZycFhfR2NSU2w4SDBtcXhuekVUN0ItWjFqVHBDeUlKQVZDX0RfQ0x3bmxkeFlGUllfWm5yc0VTSEdxYlZkQ3Z6dFZvYUI3ZFBTbHV5ZVFJMW5KOVNNSUx3?oc=5",
-     "zaman": "2026-12-30T13:01+00:00"
-    },
-    {
-     "kaynak": "wellandtribune.ca",
-     "baslik": "Trump suggests Iran may be source of  powerful  Cuban weapons",
-     "link": "https://www.wellandtribune.ca/news/world/trump-suggests-iran-may-be-source-of-powerful-cuban-weapons/article_a5377f54-9e95-53df-ac9a-50c1e67537b3.html",
      "zaman": "2026-12-30T14:30+00:00"
     }
    ]
@@ -4461,34 +4444,6 @@
      "kaynak": "Anadolu (EN)",
      "baslik": "10 killed in strike on Russia's Kursk region, governor says",
      "link": "https://www.aa.com.tr/en/russia-ukraine-war/10-killed-in-strike-on-russias-kursk-region-governor-says/4175872",
-     "zaman": "2026-12-30T13:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Ukraine hit by huge missile and drone attack on eve of new year ceasefire",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Guardian World",
-    "The Guardian"
-   ],
-   "ilk": "2026-12-30T12:12+00:00",
-   "son": "2026-12-30T13:16+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Ukraine hit by huge missile and drone attack on eve of new year ceasefire",
-     "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-     "zaman": "2026-12-30T12:12+00:00"
-    },
-    {
-     "kaynak": "The Guardian",
-     "baslik": "Ukraine hit by huge missile and drone attack on eve of new year ceasefire",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5",
      "zaman": "2026-12-30T13:16+00:00"
     }
    ]
@@ -4958,30 +4913,30 @@
    ]
   },
   {
-   "baslik": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "baslik": "Saudi civil defence issues, then lifts emergency alert for Jazan",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "BBC World",
-    "DW"
+    "Middle East Eye",
+    "freemalaysiatoday.com"
    ],
-   "ilk": "2026-12-30T03:36+00:00",
-   "son": "2026-12-30T11:46+00:00",
+   "ilk": "2026-12-30T04:00+00:00",
+   "son": "2026-12-30T11:01+00:00",
    "hikaye": [
-    "rusya-ukrayna"
+    "abd-iran-savasi"
    ],
    "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "DW",
-     "baslik": "Russia attacks Kyiv ahead of New Year ceasefire",
-     "link": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2026-12-30T03:36+00:00"
+     "kaynak": "freemalaysiatoday.com",
+     "baslik": "Saudi civil defence lifts danger warning in Jazan after Houthi threats",
+     "link": "https://www.freemalaysiatoday.com/category/world/2026/12/30/saudi-civil-defence-lifts-danger-warning-in-jazan-after-houthi-threats",
+     "zaman": "2026-12-30T04:00+00:00"
     },
     {
-     "kaynak": "BBC World",
-     "baslik": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-     "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-30T11:46+00:00"
+     "kaynak": "Middle East Eye",
+     "baslik": "Saudi civil defence issues, then lifts emergency alert for Jazan",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPam10V1AwQ1ZIYjZTdWViUndsdVhXQnEzMlRkMDhpWFVYZUFpRVExalFhWE9sX182WGhLdzE2bGZxVFNiQ0VHQmpZb0tqMzVCWVhKV2ZQMHFqMHdRVkhiMkp5LTJxSHVfbWJlcXBmWU1qcFFKUEdPSFpWYmZmRWtwUnRwTGRQSms0NHpmWW9NcGkxbzBqSzJZMkZFektEYVNIZHFydklzTTFNVS12cDBiSHkweHpDNkk?oc=5",
+     "zaman": "2026-12-30T11:01+00:00"
     }
    ]
   },
@@ -5116,170 +5071,67 @@
    ]
   },
   {
-   "baslik": "Chinese chip firms CVA Innovation, XTX Technology more than double in Hong Kong debuts",
-   "kaynak_sayisi": 2,
+   "baslik": "Tesla Door - Handle Probe Widens To Nearly Every Model",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
     "Bloomberg.com",
-    "Reuters"
+    "Electrek",
+    "motor1.com"
    ],
-   "ilk": "2026-12-30T04:01+00:00",
-   "son": "2026-12-30T09:46+00:00",
-   "hikaye": [
-    "abd-cin-teknoloji"
-   ],
-   "puan": 6.5,
+   "ilk": "2026-12-30T05:01+00:00",
+   "son": "2026-12-30T09:45+00:00",
+   "hikaye": [],
+   "puan": 6,
    "linkler": [
+    {
+     "kaynak": "Electrek",
+     "baslik": "NHTSA expands Tesla door handle probe to 3.7M cars, nearly every Tesla",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRHFfSWMtRGp6OTJKczRYcnVzXzk5N2JWNHFnQk1iXzIwenJvMl9zc3pYLVl0enF2THlTWFMwZ2pTSWs0NXZkeU1uZWRzX0tBZ2RDR1ZVcWxBVjJOOXA4TGNfX2x1c1B2cl91RkVwNnAzUkg3dmVmQUhUbnpOQjg3anRFXzc?oc=5",
+     "zaman": "2026-12-30T05:01+00:00"
+    },
     {
      "kaynak": "Bloomberg.com",
-     "baslik": "Chinese Chip Suppliers Pop More Than 100% in Hong Kong Debuts",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa2ZBRTQ3eGlTWXM3R3ZwQWtIRGNPTEVMa3ppRTQ5Sk9qWjM5RHpmNDBnVzBJcG1Zb05jZ1htRTVVTDJEOG95MTJ1ZUtPbWtOMjMyRHh4U2N4b0tsYllZN0R5aUJVS1J3enIydkJBSElveTViV1FXTU4wNzJ0NmltSUh3Rl9QOWxlaVNTcFR3N2E1Zkwtel9mOTNwSmFBcWJPSUpONW4xMkE5dDluTEFLZw?oc=5",
-     "zaman": "2026-12-30T04:01+00:00"
+     "baslik": "Tesla Door Probe Expands to Cover Most US Cars Since 2013",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVUxwaFRiWjNDYTh1R0RoellrYWFQbmZmYTVxempkbnlTTnpJZTMxSVJrR0VLMWdUN2F2djN3ZTBLRTUzZGJhNzlXV2t1NkVaWkJxWUdURGlwdXRvUzczcnlNdHVQU0dJa1RsS0hzSkF6aml1dHVwVmQ1NGJtZHg4UGtWMDNRWmtBaTI2NWtkZGgxR1EtNTdyV0VjMTdldEJkLTRBYmY5eGs4UG9IV3NaZW16NA?oc=5",
+     "zaman": "2026-12-30T08:16+00:00"
     },
     {
-     "kaynak": "Reuters",
-     "baslik": "Chinese chip firms CVA Innovation, XTX Technology more than double in Hong Kong debuts",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTTYzblB4TElvTjExUWRoV2FUdnNaNm1yLXdpdkpFbVpTNUhxTWpOdkpYam02aGx4MlJOTDF4YVEyMmtWRTZtazl2MmtKMUZUYmRnTzA0dTdfaWNpNndlOG9ORmZpWHRqdV9RQjVNSkF2cEM0cVhVemVZY0VIYmFORGtCdGI4NE8wbDNJTGNDQk8xZDhTWS03NFB4MVgwZTREV2ZaQ1c3Zm0yVW9yMUhqajlvaGZTMFZrQmFfSmRjUm5PR1M5RE9kcWdn?oc=5",
-     "zaman": "2026-12-30T09:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Dictator Putin Condemns His  Friend  Trump Attack On Cuba",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "huffingtonpost.co.uk",
-    "theintercept.com"
-   ],
-   "ilk": "2026-12-30T03:45+00:00",
-   "son": "2026-12-30T09:45+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "theintercept.com",
-     "baslik": "U . S . Official Condemns Trump Attack :  In No Universe Is Cuba a Threat",
-     "link": "https://theintercept.com/2026/12/28/trump-attack-cuba-airstrike/",
-     "zaman": "2026-12-30T03:45+00:00"
-    },
-    {
-     "kaynak": "huffingtonpost.co.uk",
-     "baslik": "Dictator Putin Condemns His  Friend  Trump Attack On Cuba",
-     "link": "https://www.huffingtonpost.co.uk/entry/vladimir-putin-donald-trump-cuba-ukraine_uk_6b34bcb3e4b0a1b65003a105",
+     "kaynak": "motor1.com",
+     "baslik": "Tesla Door - Handle Probe Widens To Nearly Every Model",
+     "link": "https://www.motor1.com/news/820390/tesla-door-handle-probe-models/",
      "zaman": "2026-12-30T09:45+00:00"
     }
    ]
   },
   {
-   "baslik": "North Korea Kim condemns US over Cuba , says nuclear weapons protect his country",
-   "kaynak_sayisi": 2,
+   "baslik": "XPENG 100 , 000th Overseas Delivery of 2026 Sees a Returning Customer Take Home Norway First G9L",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
-    "AP News",
-    "naharnet.com"
-   ],
-   "ilk": "2026-12-30T05:31+00:00",
-   "son": "2026-12-30T09:45+00:00",
-   "hikaye": [
-    "kore-yarimadasi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "North Korean leader condemns US over Cuba, says nuclear weapons expansion protects his country",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdzdZOEZRZktMNWpKaVpsWFVHSDRuSG9hejhDa1N6QkhjT1ZGM2oxei1hMTBJRU9Id3V6TldoSEZFU0ZUbU10MHVSeGVmVW9xcVZVYnRvdkp0TWZWbXBkUG9nLXkyR2pUMk81RlBCaVd3b0hfMGxjb2lVQm9EUk9Idk9GZFNwSEQyMTFSMG9lbHRZVDVZZkE?oc=5",
-     "zaman": "2026-12-30T05:31+00:00"
-    },
-    {
-     "kaynak": "naharnet.com",
-     "baslik": "North Korea Kim condemns US over Cuba , says nuclear weapons protect his country",
-     "link": "https://www.naharnet.com/stories/en/324742-north-korea-s-kim-condemns-us-over-cuba-says-nuclear-weapons-protect-his-country",
-     "zaman": "2026-12-30T09:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Meta AI chief apologises after leaked audio :  Humans are so stupid",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "South China Morning Post",
-    "thepinknews.com"
-   ],
-   "ilk": "2026-12-30T07:01+00:00",
-   "son": "2026-12-30T09:45+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "South China Morning Post",
-     "baslik": "Meta AI chief Wang apologises for language after ‘humans are so stupid’ leak",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ2ExYVp1Rzd5TFg5T1pIdm9lM0JWR3I2c2s2OFNwNjlERl9GM0R0VUUxYTNOdjVOSEhxbk1tNG1VYlU1Nkx5Ni1rU3haUW1HVE9BRHVFZU1FME5maWRnc3ZVbWUyd3VJbHJ3TVJZT2ZHT0FvR3pSM1J3ZGVONkdyeWpOVGhyal8zN0ViY2gtZ2tmdjJDMzNZVkdVR2NWSVVvX3ROU0JGR2hUZWY3dTRibVRkbGtBTWJrOEg0bFk5T3dhUVFwZElFNGM2SFhFcy0xWGh4ZlBn0gHWAUFVX3lxTE5ieTdBWXR2cjN3c29PWGJSdVdMOC1pRnloSldYaXlKN2ZtMWx5MEZ0cWYxLVdvS3VmaUJQSmgwQ29MdS0taVFSMDJwMEdMUUpNdkp2VlNnNG1RMUhDa3ZndHJ3RVh4QUNwTjd0TENrQ2ltQTV3dVo2SVNraDk0QUlwNGl0UFM0VlYyOGViZWZ1Y05VMGlFUU9PODNvNHRBaU5rSnNnZzUzQ051LThtalI3R2xEY3RqMW1rU3AyQ2JpQndkSWthWFp4OWYwOHI2RmMwQ1RRUUE?oc=5",
-     "zaman": "2026-12-30T07:01+00:00"
-    },
-    {
-     "kaynak": "thepinknews.com",
-     "baslik": "Meta AI chief apologises after leaked audio :  Humans are so stupid",
-     "link": "https://www.thepinknews.com/2026/12/30/meta-ai-chief-alexandr-wang-apology-leaked-audio/",
-     "zaman": "2026-12-30T09:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Chinese banks tighten payment controls after AI - powered cyberattacks",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Reuters",
-    "freemalaysiatoday.com"
-   ],
-   "ilk": "2026-12-30T08:46+00:00",
-   "son": "2026-12-30T09:45+00:00",
-   "hikaye": [
-    "yz-ekonomisi",
-    "siber-saldirilar"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0NmMFBDM1RTOXhBVzdDWF9tMXg4cUpyNEF5Z3ZyVnJxamt5TlRablhnbW5EZGU5SXNfWjg1OHJwTTF5eHNyVVdrY1VOa3JPNzZxUEVMTVhadzVvbnpDVWQwZlpnQWoxY2dLTkJVN1p1c3g5dDJ0bU5PRkM4TV9OQ3V4TDJxbG9KR0htVDNnejFzZ01iRzNRTVZFa2RvOHVaMjYtLTNSZjg5VHBzdEhuUnpGaWJMeE1uY3Jja250eC11cGNYLW04bFlXM0JaQQ?oc=5",
-     "zaman": "2026-12-30T08:46+00:00"
-    },
-    {
-     "kaynak": "freemalaysiatoday.com",
-     "baslik": "Chinese banks tighten payment controls after AI - powered cyberattacks",
-     "link": "https://www.freemalaysiatoday.com/category/world/2026/12/30/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks",
-     "zaman": "2026-12-30T09:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "US says it grounded flight of holidaying Iranian soldiers in Thailand",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "abc.net.au",
-    "cedarnews.net"
+    "intelligencer.ca",
+    "ottawasun.com",
+    "stratfordbeaconherald.com"
    ],
    "ilk": "2026-12-30T09:15+00:00",
    "son": "2026-12-30T09:45+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 6.5,
+   "hikaye": [],
+   "puan": 6,
    "linkler": [
     {
-     "kaynak": "cedarnews.net",
-     "baslik": "US says it grounded flight of holidaying Iranian soldiers in Thailand",
-     "link": "https://cedarnews.net/newstasks/1371431/us-it-grounded-says-flight-holidaying-iranian/",
+     "kaynak": "stratfordbeaconherald.com",
+     "baslik": "XPENG 100 , 000th Overseas Delivery of 2026 Sees a Returning Customer Take Home Norway First G9L",
+     "link": "https://www.stratfordbeaconherald.com/press-releases/globe-newswire/xpengs-100000th-overseas-delivery-of-2026-sees-a-returning-customer-take-home-norways-first-g9l/",
      "zaman": "2026-12-30T09:15+00:00"
     },
     {
-     "kaynak": "abc.net.au",
-     "baslik": "US says it grounded flight of holidaying Iranian soldiers in Thailand",
-     "link": "https://www.abc.net.au/news/2026-12-30/iran-linked-flights-grounded-in-phuket-us-says/107545732",
+     "kaynak": "intelligencer.ca",
+     "baslik": "XPENG 100 , 000th Overseas Delivery of 2026 Sees a Returning Customer Take Home Norway First G9L",
+     "link": "https://www.intelligencer.ca/press-releases/globe-newswire/xpengs-100000th-overseas-delivery-of-2026-sees-a-returning-customer-take-home-norways-first-g9l/",
+     "zaman": "2026-12-30T09:15+00:00"
+    },
+    {
+     "kaynak": "ottawasun.com",
+     "baslik": "XPENG 100 , 000th Overseas Delivery of 2026 Sees a Returning Customer Take Home Norway First G9L",
+     "link": "https://ottawasun.com/press-releases/globe-newswire/xpengs-100000th-overseas-delivery-of-2026-sees-a-returning-customer-take-home-norways-first-g9l/",
      "zaman": "2026-12-30T09:45+00:00"
     }
    ]
@@ -5419,6 +5271,175 @@
      "baslik": "Sieyuan Electric Marks One - Year Milestone for 550kV Clean - Air Current Transformer in Commercial Grid Operation",
      "link": "https://www.prnewswire.com/news-releases/sieyuan-electric-marks-one-year-milestone-for-550kv-clean-air-current-transformer-in-commercial-grid-operation-302976191.html",
      "zaman": "2026-12-30T04:00+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Chinese chip firms CVA Innovation, XTX Technology more than double in Hong Kong debuts",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg.com",
+    "Reuters"
+   ],
+   "ilk": "2026-12-30T04:01+00:00",
+   "son": "2026-12-30T09:46+00:00",
+   "hikaye": [
+    "abd-cin-teknoloji"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Chinese Chip Suppliers Pop More Than 100% in Hong Kong Debuts",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa2ZBRTQ3eGlTWXM3R3ZwQWtIRGNPTEVMa3ppRTQ5Sk9qWjM5RHpmNDBnVzBJcG1Zb05jZ1htRTVVTDJEOG95MTJ1ZUtPbWtOMjMyRHh4U2N4b0tsYllZN0R5aUJVS1J3enIydkJBSElveTViV1FXTU4wNzJ0NmltSUh3Rl9QOWxlaVNTcFR3N2E1Zkwtel9mOTNwSmFBcWJPSUpONW4xMkE5dDluTEFLZw?oc=5",
+     "zaman": "2026-12-30T04:01+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Chinese chip firms CVA Innovation, XTX Technology more than double in Hong Kong debuts",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTTYzblB4TElvTjExUWRoV2FUdnNaNm1yLXdpdkpFbVpTNUhxTWpOdkpYam02aGx4MlJOTDF4YVEyMmtWRTZtazl2MmtKMUZUYmRnTzA0dTdfaWNpNndlOG9ORmZpWHRqdV9RQjVNSkF2cEM0cVhVemVZY0VIYmFORGtCdGI4NE8wbDNJTGNDQk8xZDhTWS03NFB4MVgwZTREV2ZaQ1c3Zm0yVW9yMUhqajlvaGZTMFZrQmFfSmRjUm5PR1M5RE9kcWdn?oc=5",
+     "zaman": "2026-12-30T09:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Dictator Putin Condemns His  Friend  Trump Attack On Cuba",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "huffingtonpost.co.uk",
+    "theintercept.com"
+   ],
+   "ilk": "2026-12-30T03:45+00:00",
+   "son": "2026-12-30T09:45+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "theintercept.com",
+     "baslik": "U . S . Official Condemns Trump Attack :  In No Universe Is Cuba a Threat",
+     "link": "https://theintercept.com/2026/12/28/trump-attack-cuba-airstrike/",
+     "zaman": "2026-12-30T03:45+00:00"
+    },
+    {
+     "kaynak": "huffingtonpost.co.uk",
+     "baslik": "Dictator Putin Condemns His  Friend  Trump Attack On Cuba",
+     "link": "https://www.huffingtonpost.co.uk/entry/vladimir-putin-donald-trump-cuba-ukraine_uk_6b34bcb3e4b0a1b65003a105",
+     "zaman": "2026-12-30T09:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "North Korea Kim condemns US over Cuba , says nuclear weapons protect his country",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "naharnet.com"
+   ],
+   "ilk": "2026-12-30T05:31+00:00",
+   "son": "2026-12-30T09:45+00:00",
+   "hikaye": [
+    "kore-yarimadasi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "North Korean leader condemns US over Cuba, says nuclear weapons expansion protects his country",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdzdZOEZRZktMNWpKaVpsWFVHSDRuSG9hejhDa1N6QkhjT1ZGM2oxei1hMTBJRU9Id3V6TldoSEZFU0ZUbU10MHVSeGVmVW9xcVZVYnRvdkp0TWZWbXBkUG9nLXkyR2pUMk81RlBCaVd3b0hfMGxjb2lVQm9EUk9Idk9GZFNwSEQyMTFSMG9lbHRZVDVZZkE?oc=5",
+     "zaman": "2026-12-30T05:31+00:00"
+    },
+    {
+     "kaynak": "naharnet.com",
+     "baslik": "North Korea Kim condemns US over Cuba , says nuclear weapons protect his country",
+     "link": "https://www.naharnet.com/stories/en/324742-north-korea-s-kim-condemns-us-over-cuba-says-nuclear-weapons-protect-his-country",
+     "zaman": "2026-12-30T09:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Meta AI chief apologises after leaked audio :  Humans are so stupid",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "South China Morning Post",
+    "thepinknews.com"
+   ],
+   "ilk": "2026-12-30T07:01+00:00",
+   "son": "2026-12-30T09:45+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "South China Morning Post",
+     "baslik": "Meta AI chief Wang apologises for language after ‘humans are so stupid’ leak",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ2ExYVp1Rzd5TFg5T1pIdm9lM0JWR3I2c2s2OFNwNjlERl9GM0R0VUUxYTNOdjVOSEhxbk1tNG1VYlU1Nkx5Ni1rU3haUW1HVE9BRHVFZU1FME5maWRnc3ZVbWUyd3VJbHJ3TVJZT2ZHT0FvR3pSM1J3ZGVONkdyeWpOVGhyal8zN0ViY2gtZ2tmdjJDMzNZVkdVR2NWSVVvX3ROU0JGR2hUZWY3dTRibVRkbGtBTWJrOEg0bFk5T3dhUVFwZElFNGM2SFhFcy0xWGh4ZlBn0gHWAUFVX3lxTE5ieTdBWXR2cjN3c29PWGJSdVdMOC1pRnloSldYaXlKN2ZtMWx5MEZ0cWYxLVdvS3VmaUJQSmgwQ29MdS0taVFSMDJwMEdMUUpNdkp2VlNnNG1RMUhDa3ZndHJ3RVh4QUNwTjd0TENrQ2ltQTV3dVo2SVNraDk0QUlwNGl0UFM0VlYyOGViZWZ1Y05VMGlFUU9PODNvNHRBaU5rSnNnZzUzQ051LThtalI3R2xEY3RqMW1rU3AyQ2JpQndkSWthWFp4OWYwOHI2RmMwQ1RRUUE?oc=5",
+     "zaman": "2026-12-30T07:01+00:00"
+    },
+    {
+     "kaynak": "thepinknews.com",
+     "baslik": "Meta AI chief apologises after leaked audio :  Humans are so stupid",
+     "link": "https://www.thepinknews.com/2026/12/30/meta-ai-chief-alexandr-wang-apology-leaked-audio/",
+     "zaman": "2026-12-30T09:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Chinese banks tighten payment controls after AI - powered cyberattacks",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Reuters",
+    "freemalaysiatoday.com"
+   ],
+   "ilk": "2026-12-30T08:46+00:00",
+   "son": "2026-12-30T09:45+00:00",
+   "hikaye": [
+    "yz-ekonomisi",
+    "siber-saldirilar"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0NmMFBDM1RTOXhBVzdDWF9tMXg4cUpyNEF5Z3ZyVnJxamt5TlRablhnbW5EZGU5SXNfWjg1OHJwTTF5eHNyVVdrY1VOa3JPNzZxUEVMTVhadzVvbnpDVWQwZlpnQWoxY2dLTkJVN1p1c3g5dDJ0bU5PRkM4TV9OQ3V4TDJxbG9KR0htVDNnejFzZ01iRzNRTVZFa2RvOHVaMjYtLTNSZjg5VHBzdEhuUnpGaWJMeE1uY3Jja250eC11cGNYLW04bFlXM0JaQQ?oc=5",
+     "zaman": "2026-12-30T08:46+00:00"
+    },
+    {
+     "kaynak": "freemalaysiatoday.com",
+     "baslik": "Chinese banks tighten payment controls after AI - powered cyberattacks",
+     "link": "https://www.freemalaysiatoday.com/category/world/2026/12/30/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks",
+     "zaman": "2026-12-30T09:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "US says it grounded flight of holidaying Iranian soldiers in Thailand",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "abc.net.au",
+    "cedarnews.net"
+   ],
+   "ilk": "2026-12-30T09:15+00:00",
+   "son": "2026-12-30T09:45+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "cedarnews.net",
+     "baslik": "US says it grounded flight of holidaying Iranian soldiers in Thailand",
+     "link": "https://cedarnews.net/newstasks/1371431/us-it-grounded-says-flight-holidaying-iranian/",
+     "zaman": "2026-12-30T09:15+00:00"
+    },
+    {
+     "kaynak": "abc.net.au",
+     "baslik": "US says it grounded flight of holidaying Iranian soldiers in Thailand",
+     "link": "https://www.abc.net.au/news/2026-12-30/iran-linked-flights-grounded-in-phuket-us-says/107545732",
+     "zaman": "2026-12-30T09:45+00:00"
     }
    ]
   },
@@ -5740,34 +5761,6 @@
      "baslik": "Trump says US talking to Cuba 'on daily basis' after strikes",
      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-30T07:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Top India State Refiners Shift All Dollar Buying to Open Market",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg.com",
-    "Reuters"
-   ],
-   "ilk": "2026-12-30T02:46+00:00",
-   "son": "2026-12-30T07:01+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Indian state oil refiners shift bulk of dollar purchases back to open market, sources say",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYjY5WXdQaExjOEg3ZV8yOF9acFZmRm5mUUJHbkhmcGpHRGtRRTBBWVhOMzhEQ2pOanRaRkVnQlZBRU5JRVR3d212RkxwWmJYTGN6RTltdU9GR0dvM3BpaDh2SWVQTGdBblFidndtVUNDWXdZQUNjUXV3YkliM3RQdHRBbEhIZ0lTbU5ycEp0ZlMwVUYycDI2ZGhYNkRRd3BFNUpXME9BbUlJc214Y3BrV0U4aThHVDFXalV2alA3dTAtNEpnWFNjSGNn?oc=5",
-     "zaman": "2026-12-30T02:46+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Top India State Refiners Shift All Dollar Buying to Open Market",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQck5SZUhXdzEzZjRSd1RLZmNpWUR3Z0dCYWJqVDFMbTVBRzhaNVJmRi1Ycm40WWRTdWpHM2VzWW5HU3pMcktmUlBHaHJ2aFBBTjJmZnhQaXprb3dvQlB5bGY1ZnpmY2JhS0lhelR5NEFidnkxZUh2Y2x0NWNDRVpyREdhU0ViTE4wZjNyLXBJdl9nVFRBaU5lZWNFUm1rdVIzeTJhaTBURmVKVVZRV0ZkQi1EcnI?oc=5",
-     "zaman": "2026-12-30T07:01+00:00"
     }
    ]
   },
@@ -7246,6 +7239,32 @@
      "kaynak": "Reuters",
      "baslik": "UN experts condemn US military strikes on Cuba",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPanluZFhKcFF1WU5QRXQtNWJWV2lKeXVsRlhLcTZFQXVfUm1lUEhmdkZpZ2NERmFfalMzYTgwWEExTndKWW1mY2RIQ2tTRXVUR2E2cHlyXy1xOFBUWTRwS0czeEZyaElOZVhHWVRpc005algySHV4VkFNdmkwenNRWFcyX1dfTVhaTWhKUDBTYTd4dXVvVkR4YnhB?oc=5",
+     "zaman": "2026-12-30T12:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2026-12-30T12:01+00:00",
+   "son": "2026-12-30T12:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+     "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+     "zaman": "2026-12-30T12:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+     "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
      "zaman": "2026-12-30T12:31+00:00"
     }
    ]
