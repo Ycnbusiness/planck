@@ -66,6 +66,8 @@ Yayın turları (sabah 08:00, akşam 20:40) her çalışmada bu dosyayı okur, o
 
 - [x] 30.12 · INSTAGRAM-PLANLAMA.md'ye tek seferlik JS bloğu eklendi (açıklama yapıştırma + AI/FB/planla kutuları tek çağrıda); sabah Reel + carousel ~6 dakikada planlandı.
 
+- [x] 30.12 akşam · Reel ölçümü: 29.12 olay Reel'i 34 sa'te 81, 30.12 10 sa'te 60; olay avantajı konu sıcaklığına bağlı (28.12 Küba saldırısı 196). DENEY-KANCA tablosu güncellendi.
+
 ## Başarı ölçütleri
 | Ölçüt | Hedef | Tutmazsa |
 |---|---|---|

@@ -85,3 +85,12 @@ Okuma kuralı: önce 'erişilen' (Instagram kaç kişiye gösterdi), sonra 'geç
 | 26.12 yedek | olay | 151 |
 | 21–25.12 | sunucu | 48 · 49 · 74 · 53 |
 Olay Reel'leri dört gündür sunucu bandının (44–74) üstünde; 29.12 henüz erken. Karar Yusuf'ta.
+
+### 30.12 akşam okuması (20:50)
+| Reel | Biçim | Oynatma |
+|---|---|---|
+| 30.12 Husi limanlar | olay | 60 (~10 sa) |
+| 29.12 Küba kopuş | olay | 81 (~34 sa) |
+| 28.12 Küba–ABD | olay | 196 |
+| 27.12 Beyrut | olay | 123 |
+Not: 29.12 olay Reel'i 34 saatte 81'de kaldı — sunucu bandının (48–74) hemen üstü. Olay avantajı konuya bağlı görünüyor (Küba saldırısı günü 196). Tek biçim farkı değil, konu sıcaklığı da etkili.
