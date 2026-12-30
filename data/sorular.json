@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "sorular": [
   {
    "id": "risk-catisma",
@@ -1503,7 +1503,7 @@
    ],
    "on_otopsi": "Yanılırsak en olası sebep: yazılı anlaşma olmadan fiilî geçiş düzeninin (Umman koridoru) trafiği hızla yarıya taşıması.",
    "motor": 30.0,
-   "p": 11,
+   "p": 10,
    "ilk_p": 35,
    "durum": "acik",
    "sonuc": null,
@@ -1568,6 +1568,12 @@
      "p": 11,
      "motor": 30.0,
      "neden": "Akşam 23.12: IRGC, 23.12 sabahından bu yana üç-dört tankerin Hürmüz'de mayına çarpıp yandığını, ikisinin ABD uçaklarının eskortunda olduğunu iddia etti (Euronews, Al Jazeera, AA); CENTCOM ve UKMTO yorum yapmadı. Geçişi zorlaştırıcı, doğrulanmamış iddia; LR 0,8 (13→11)."
+    },
+    {
+     "t": "2026-12-30",
+     "p": 10,
+     "motor": 30.0,
+     "neden": "30.12: UKMTO, Hürmüz'de bir tankerin kimliği belirsiz bir cisimle vurulduğunu bildirdi (AA, MEE); İran tarafı 'kurallara uymayan' bir tankerin mayına çarpıp yandığını öne sürdü (AA). Geçişi zorlaştırıcı, LR 0,9: 11→10."
     }
    ],
    "bagli": "risk-enerji"
@@ -2354,8 +2360,8 @@
     "Askerî coğrafya: Husilerin boğazı gören kıyıya yerleşmesi her bayraktan gemi için kaza ve yanlış hedefleme riskini artırır, yukarı"
    ],
    "on_otopsi": "Yanılırsak en olası sebep: Husiler kampanyayı Suudi Arabistan'la ilişkili tüm ticarete genişletir ve Türk armatörlü bir gemi bu kapsamda vurulursa olasılığı düşük vermiş oluruz.",
-   "motor": 10,
-   "p": 12,
+   "motor": 10.0,
+   "p": 13,
    "ilk_p": 8,
    "durum": "acik",
    "sonuc": null,
@@ -2378,6 +2384,12 @@
      "p": 12,
      "motor": 10,
      "neden": "20.12 öğle: Husiler 19.12'de nakliye şirketlerine Suudi Kızıldeniz limanlarından gemi çekme çağrısı yaptı, 20.12 Cidde'de tesis vuruldu (Reuters, AA). Hedef kümesi Suudi limanlarına genişledi; Türk gemisine saldırı yok. LR 1,25 (zayıf)."
+    },
+    {
+     "t": "2026-12-30",
+     "p": 13,
+     "motor": 10.0,
+     "neden": "30.12: Husiler, Muha'da 37 kişinin öldüğünü söyledikleri Suudi hava saldırısının ardından bütün Suudi Kızıldeniz limanlarının boşaltılması çağrısı yaptı (MEE, Times of Israel, Al Jazeera; 37 rakamı Husi sağlık yetkililerine ait, Reuters/AAP). Hedef kümesi genişledi; Türk gemisine saldırı yok. LR 1,1: 12→13."
     }
    ],
    "bagli": "risk-enerji",
@@ -4152,8 +4164,8 @@
     "Havacılık güvenliği: Suudi otoritelerin geçmişte uçuşları açık tutma eğilimi — aşağı"
    ],
    "on_otopsi": "Yanılırsak en olası sebep: bir İHA ya da füze parçasının havalimanı çevresine düşmesiyle kısa süreli resmî durdurma.",
-   "motor": 10.0,
-   "p": 16,
+   "motor": 5.0,
+   "p": 8,
    "ilk_p": 23,
    "durum": "acik",
    "sonuc": null,
@@ -4218,6 +4230,12 @@
      "p": 16,
      "motor": 10.0,
      "neden": "28.12: Husiler 27.12'de bir Suudi elektrik santraline saldırı düzenlediklerini açıkladı (Reuters, AA, MEE); Riyad'da füze parçası iki kişiyi öldürdü (BBC, Reuters, AP). Havalimanında resmî durdurma yok. Olay LR 1,1 (zayıf, yukarı); pencere 3 güne indi (süre etkisi): 22→16."
+    },
+    {
+     "t": "2026-12-30",
+     "p": 8,
+     "motor": 5.0,
+     "neden": "30.12: Husiler 29.12'de Suudi enerji tesislerine ve Abha havalimanına dört saldırı düzenlediklerini öne sürdü, bütün Suudi Kızıldeniz limanları için tahliye çağrısı yaptı (AA, Al Jazeera, Reuters, Xinhua); Abha soru kapsamındaki üç havalimanından biri değil, Riyad/Cidde/Dammam'da resmî durdurma yok. Olay LR 1,1; pencere 1,5 güne indi (süre etkisi): 16→8."
     }
    ],
    "bagli": [
@@ -4249,8 +4267,8 @@
     "Havacılık güvenliği: Husilerin açık hava sahası uyarısı havayollarının risk değerlendirmesini tetikler — yukarı"
    ],
    "on_otopsi": "Yanılırsak en olası sebep: Riyad'a yönelik yeni bir dalgada uluslararası havayollarının toplu askıya alma kararı.",
-   "motor": 6.0,
-   "p": 10,
+   "motor": 3.0,
+   "p": 5,
    "ilk_p": 17,
    "durum": "acik",
    "sonuc": null,
@@ -4309,6 +4327,12 @@
      "p": 10,
      "motor": 6.0,
      "neden": "28.12: ana soruyla tutarlı (22→16). Husilerin Suudi santrali saldırısı iddiası (Reuters, AA, MEE); THY/AJet tarafında duyuru yok. Pencere 3 güne indi (süre etkisi): 14→10."
+    },
+    {
+     "t": "2026-12-30",
+     "p": 5,
+     "motor": 3.0,
+     "neden": "30.12: ana soruyla tutarlı (16→8). Husilerin Abha havalimanı iddiası; THY/AJet tarafında duyuru yok. Pencere 1,5 gün (süre etkisi): 10→5. Ocak penceresi için yeni soru: pb-2026-12-30-tr-havayolu-suudi."
     }
    ],
    "bagli": [
@@ -5124,6 +5148,39 @@
    ],
    "bagli": [
     "risk-avrupa"
+   ]
+  },
+  {
+   "id": "pb-2026-12-30-tr-havayolu-suudi",
+   "kanal": "news",
+   "tur": "surec",
+   "q": "THY, AJet ya da Pegasus 31 Ocak 2027'ye kadar Suudi Arabistan'daki bir noktaya seferlerini güvenlik gerekçesiyle en az bir gün iptal eder mi?",
+   "acilis": "2026-12-30",
+   "deadline": "2027-01-31",
+   "kriter": "30 Aralık 2026 – 31 Ocak 2027 (TSİ 23:59) arasında THY, AJet ya da Pegasus, Suudi Arabistan'daki herhangi bir havalimanına tarifeli seferlerinin en az bir gün için güvenlik, saldırı ya da hava sahası gerekçesiyle iptal edildiğini veya askıya alındığını resmî kanallarından duyurursa ya da bunu iki bağımsız kaynak haber yaparsa EVET. Tek sefer rötarı, yön değiştirme ve hava koşulu iptalleri sayılmaz.",
+   "kaynak_cozum": "THY/AJet/Pegasus resmî duyuruları + AA, Reuters, Hürriyet",
+   "taban": "Husilerin Suudi Arabistan'a yönelik saldırı dalgası Eylül 2026'dan beri sürüyor; bu dönemde Türk havayollarının Suudi hattında bilinen tek güvenlik iptali Ekim'de (yaklaşık 120 günde 1). 32 günlük pencerede Poisson tabanı ~%23. Claude +4: Husilerin bütün Suudi Kızıldeniz limanları için tahliye çağrısı ve Abha havalimanını hedef aldıklarını açıklamaları → %27.",
+   "mercekler": [
+    "Havacılık güvenliği: havayolları iptal kararını çoğunlukla resmî havalimanı kapanışı ya da hava sahası uyarısından sonra verir; Riyad ve Cidde'de bugüne dek böyle bir kapanış yok — aşağı",
+    "Çatışma analizi: Husilerin hedef listesine havalimanı eklemesi ve karşılıklı saldırıların sıklaşması batı kıyısındaki uçuş riskini artırıyor — yukarı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: Husi saldırılarının güney sınır bölgesiyle (Cizan, Abha, Necran) sınırlı kalması ve Türk havayollarının uçtuğu Riyad, Cidde, Medine, Dammam hatlarının etkilenmemesi.",
+   "motor": 23.0,
+   "p": 27,
+   "ilk_p": 27,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2026-12-30",
+     "p": 27,
+     "motor": 23.0,
+     "neden": "açılış"
+    }
+   ],
+   "bagli": [
+    "risk-catisma"
    ]
   }
  ]

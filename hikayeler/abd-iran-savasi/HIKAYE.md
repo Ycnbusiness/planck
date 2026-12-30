@@ -85,6 +85,7 @@ ABD ile İran arasındaki savaş Nisan 2026 ateşkesine rağmen düşük yoğunl
 | 2026-12-27 | UKMTO / ABD / İran | Hasab açığında bir tanker bilinmeyen cisimle vuruldu (Aralık'taki bir dizi olaydan biri); İranlı yetkili ABD'nin doğrudan görüşme istediğini söyledi | karışık | bedelsiz | zayıf | Reuters, AA, MEE, ToI |
 | 29.12 | Nakilat / IRGC / UANI | Bu Samra LNG gemisi Hürmüz'de vuruldu; Hint denizci drone saldırısında öldü; IRGC 3 tanker mayın iddiası; ABD eşlikli geçiş 35/gün | geçiş riski sürüyor, eşlikli trafik artıyor (net ≈0) | bedelli (saldırı) | zayıf | Arab Times, Anadolu, Reuters, Iran International |
 | 2026-12-29 | UKMTO | Irak'ın Fav açıklarında bir tanker yakınında mermi patladı; Reuters'a göre Hürmüz'de bir tanker daha saldırıya uğradı | + | — | zayıf (seri devam) | Anadolu, Reuters |
+| 2026-12-29 | UKMTO / İran | Hürmüz'de bir tanker kimliği belirsiz cisimle vuruldu; İran 'kurallara uymayan' tankerin mayına çarptığını öne sürdü | geçiş ↓ | bedelli | zayıf | AA, MEE |
 
 ## Denge
 Olumsuz sinyaller ağır basıyor: iki taraf da sahada bedelli adımlar atıyor (saldırılar), olumlu sinyaller yalnız sözlü (10 Kasım 'savaş bitti' beyanı). Ateşkes sorusu 18→10'a indi (03.12); iki taraf da sahada bedelli adımlar atıyor, arabuluculukta yeni tarih yok. Bu yön, arabulucudan tarih gelene kadar değişmez görünüyor.

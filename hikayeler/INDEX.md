@@ -6,8 +6,8 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 |---|---|---|---|---|
 | [ABD–Çin teknoloji ve ticaret rekabeti (çip, nadir toprak, Tayvan)](abd-cin-teknoloji/HIKAYE.md) | jeopolitik | 8 açık / 8 | 7 | 2026-12-29 |
 | [ABD ekonomisi ve Fed](abd-ekonomi-fed/HIKAYE.md) | şirketler/piyasa | 3 açık / 6 | 5 | 2026-12-23 |
-| [ABD–İran savaşı, Körfez ve Hürmüz](abd-iran-savasi/HIKAYE.md) | jeopolitik | 8 açık / 8 | 18 | 2026-12-29 |
-| [ABD–Küba: yakıt kısıtlamasından Havana saldırısına](abd-kuba/HIKAYE.md) | jeopolitik | 1 açık / 2 | 2 | 2026-12-29 |
+| [ABD–İran savaşı, Körfez ve Hürmüz](abd-iran-savasi/HIKAYE.md) | jeopolitik | 8 açık / 8 | 18 | 2026-12-30 |
+| [ABD–Küba: yakıt kısıtlamasından Havana saldırısına](abd-kuba/HIKAYE.md) | jeopolitik | 1 açık / 2 | 2 | 2026-12-30 |
 | [ABD'de demokratik kurumlar ve basın özgürlüğü](abd-kurumlar/HIKAYE.md) | göç ve toplum | 2 açık / 3 | 2 | 2026-12-18 |
 | [ABD tarifeleri ve küresel ticaret](abd-tarifeler/HIKAYE.md) | Ekonomi | 1 açık / 1 | 2 | 2026-12-13 |
 | [Afganistan–Pakistan sınır çatışması](afganistan-pakistan/HIKAYE.md) | catisma | 0 açık / 0 | 0 | 2026-12-25 |
@@ -21,7 +21,7 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 | [İspanya: 29 Kasım erken seçimi ve hükümet kurma](ispanya-siyaset/HIKAYE.md) | avrupa | 2 açık / 2 | 3 | 2026-12-29 |
 | [İsrail'de hükümet kurulması](israil-siyaset/HIKAYE.md) | jeopolitik | 1 açık / 2 | 4 | 2026-12-11 |
 | [ABD–Azerbaycan ve Güney Kafkasya](kafkasya-abd/HIKAYE.md) | jeopolitik | 1 açık / 1 | 1 | 2026-12-02 |
-| [Kore Yarımadası: Kuzey Kore, Çin ve ABD diplomasisi](kore-yarimadasi/HIKAYE.md) | jeopolitik | 2 açık / 3 | 2 | 2026-12-23 |
+| [Kore Yarımadası: Kuzey Kore, Çin ve ABD diplomasisi](kore-yarimadasi/HIKAYE.md) | jeopolitik | 2 açık / 3 | 2 | 2026-12-30 |
 | [Libya: doğu–batı bölünmesi ve Hafter ailesi](libya-siyaset/HIKAYE.md) | jeopolitik | 0 açık / 0 | 1 | 2026-12-21 |
 | [Lübnan: Hizbullah ve silahsızlandırma](lubnan-hizbullah/HIKAYE.md) | jeopolitik | 2 açık / 2 | 3 | 2026-12-27 |
 | [Malezya'da birlik hükümeti ve erken seçim](malezya-siyaset/HIKAYE.md) | jeopolitik ve çatışma | 1 açık / 1 | 1 | 2026-12-24 |
@@ -30,7 +30,7 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 | [Otonom silahlar için uluslararası kural süreci](otonom-silahlar/HIKAYE.md) | teknoloji | 0 açık / 0 | 1 | 2026-11-23 |
 | [Petrol fiyatı ve Türkiye'de akaryakıt](petrol-akaryakit/HIKAYE.md) | enerji | 7 açık / 9 | 12 | 2026-12-22 |
 | [Rusya–NATO deniz ve hava sınırı gerilimi (Baltık, Polonya, Akdeniz)](rusya-nato-deniz/HIKAYE.md) | jeopolitik | 2 açık / 2 | 5 | 2026-12-28 |
-| [Rusya–Ukrayna savaşı ve ateşkes arayışı](rusya-ukrayna/HIKAYE.md) | jeopolitik | 5 açık / 6 | 12 | 2026-12-29 |
+| [Rusya–Ukrayna savaşı ve ateşkes arayışı](rusya-ukrayna/HIKAYE.md) | jeopolitik | 5 açık / 6 | 12 | 2026-12-30 |
 | [Salgınlar ve küresel sağlık (kızamık, kuş gribi, DSÖ)](salgin-saglik/HIKAYE.md) | sağlık | 1 açık / 1 | 1 | 2026-12-24 |
 | [Kritik altyapıya siber saldırılar ve devlet atıfları](siber-saldirilar/HIKAYE.md) | teknoloji | 8 açık / 9 | 9 | 2026-12-29 |
 | [Sırbistan'da iktidar değişimi](sirbistan-siyaset/HIKAYE.md) | avrupa | 1 açık / 1 | 2 | 2026-12-28 |
@@ -41,5 +41,5 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 | [Türkiye–İran gaz sözleşmesi](turkiye-iran-gaz/HIKAYE.md) | enerji | 2 açık / 2 | 1 | 2026-11-28 |
 | [Türkiye iç siyaseti](turkiye-siyaset/HIKAYE.md) | kurumlar | 0 açık / 0 | 0 | 2026-12-09 |
 | [Uzay: Starship ve ay programı](uzay-starship/HIKAYE.md) | uzay | 1 açık / 2 | 0 | 2026-12-22 |
-| [Husi–Suudi cephesi](yemen-husi-suudi/HIKAYE.md) | catisma | 2 açık / 2 | 7 | 2026-12-28 |
-| [Yapay zekâ ekonomisi: yatırım dalgası, piyasa, istihdam](yz-ekonomisi/HIKAYE.md) | teknoloji | 5 açık / 5 | 4 | 2026-12-17 |
+| [Husi–Suudi cephesi](yemen-husi-suudi/HIKAYE.md) | catisma | 3 açık / 3 | 8 | 2026-12-30 |
+| [Yapay zekâ ekonomisi: yatırım dalgası, piyasa, istihdam](yz-ekonomisi/HIKAYE.md) | teknoloji | 5 açık / 5 | 4 | 2026-12-30 |

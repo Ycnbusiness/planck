@@ -32,6 +32,7 @@ Kasım'ın ikinci yarısında yapay zekâ yatırım dalgasına dair şüphe piya
 | 2026-12-10 | Nscale | Anthropic için kurduğu veri merkezinde çalışmayı finansman baskısı nedeniyle durdurdu | YZ yatırım temposu aleyhine | bedelli | orta | Guardian, Bloomberg |
 | 16.12.2026 | 4 ABD eyaleti | ABD'li ve Çinli yapay zekâ şirketlerine yüksek riskli modelleri durdurma davası açtı | denetim yönünde | orta (dava masrafı; sonuç belirsiz) | — | CBS, NPR, WaPo |
 | 2026-12-16 | KY, NH, NM, RI başsavcıları | Öncü YZ şirketlerine (Anthropic dahil, çıkar beyanı) yüksek riskli modelleri durdurma davası, RI federal mahkemesi | düzenleme sıkılaşması | yargı maliyeti, bedelli | orta | AP, CBS, Axios |
+| 2026-12-29 | ABD Temsilciler Meclisi | Büyük yapay zekâ şirketlerinin yöneticileri Şubat'ta güvenlik konulu oturumda ifade vermeye çağrıldı | düzenleme ↑ | orta (çağrı) | zayıf | AP, Reuters, Bloomberg, Guardian, NYT, AA |
 
 ## Denge
 Piyasa sinyalleri olumsuz, şirket sinyalleri henüz değil: büyük bulut şirketlerinden hiçbiri yatırım planını düşürmedi (bedelli sinyal yok). Bu yüzden bulut-capex-kesinti sorusu %13'te kalıyor; ilk resmî kesinti açıklaması dengeyi değiştirir.

@@ -68,6 +68,7 @@ Kasım'da iki hat birlikte ilerledi: masada ABD arabuluculuğunda Abu Dabi gör�
 | 2026-12-25 | Rusya | Noel ateşkesi biter bitmez Kiev'e füze saldırısı; iki ölü, karşılıklı ihlal suçlamaları | ateşkes ↓ | yüksek (saldırı) | orta | AP, Euronews, RFE/RL |
 | 2026-12-27 | Ukrayna / Rusya | Noel ateşkesi bitti; Rus saldırılarında en az 12 ölü; Ukrayna ilk kez yalnız yerli balistik ve seyir füzeleriyle Rusya'yı vurduğunu açıkladı | tırmanma | bedelli | orta | AP, Al Jazeera, Kyiv Independent, Reuters, DW, BBC, CNN |
 | 2026-12-29 | Putin | Finlandiya'ya giren füzenin Rus füzesi olduğunu, kasıtsız arıza olduğunu Stubb'a söyledi | yatışma | düşük-orta (kabul) | orta | AP, Anadolu, Washington Post |
+| 2026-12-29 | ABD Başkanı / Kremlin / Kiev | 30–31 Aralık'ta 1.400 esirin takas edileceği açıklandı; yılbaşı ateşkesi öncesi Rusya Kiev ve Zaporijya'yı vurdu, Zelenskiy büyük saldırı uyardı | karışık | bedelli (takas, saldırı) | zayıf | Reuters, Kyiv Independent, AP, France 24, Al Jazeera, Euronews |
 
 ## Denge
 Olumsuz ağır basıyor. Bedelli sinyallerin tamamı (büyük saldırılar, altyapı hedefleri, savaşın Baltık ve Akdeniz'e taşması) tırmanma yönünde; olumlu sinyaller (Abu Dabi, Şenzhen) düşük bedelli ve sonuçsuz. Esir takası tek somut adım.

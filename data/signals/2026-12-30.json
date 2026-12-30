@@ -1,0 +1,260 @@
+{
+ "date": "2026-12-30",
+ "scan_window": "29.12 07:00 → 30.12 07:00 TSİ",
+ "yontem": "Yöntem v2.2",
+ "hakem": {
+  "vadesi_gelen": [
+   "nv-4",
+   "pb-2026-W46-2",
+   "pk-2026-11-18-brent-90-yilsonu",
+   "pk-2026-11-18-brent-100-dokunma",
+   "pk-2026-11-27-iran-gaz-resmi",
+   "pk-2026-12-06-suudi-havalimani",
+   "pb-2026-12-06-thy-suudi",
+   "pk-2026-12-07-lges-uretim"
+  ],
+  "kapanan": [],
+  "not": "Hepsinin son tarihi 31.12; yarınki taramada kapatılacak. pb-2026-W46-2: yılbaşı tatil ateşkesi geçici olduğundan kriteri karşılamıyor."
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 1,
+  "yesil": 6,
+  "not": "2031 endekslerinde değişim yok. Ana akış: Husi–Suudi tahliye çağrısı (hikâye yemen-husi-suudi; son iki gün ana akışta değildi), yeni Peki Biz? sorusu pb-2026-12-30-tr-havayolu-suudi %27 (S×K 2,37) → Olay ve Cevap + Reel. Story yok (0,4–1,4 aralığında olay çıkmadı). Dosya: 6 madde. Sicil: kizildeniz-turk-gemi 12→13, suudi-havalimani 16→8 ve thy-suudi 10→5 (süre etkisi), hurmuz-gecis 11→10. Görev metni v1 (pekibiz.js) diyor; önceki günler gibi TARAMA.md güncel kuralları (olaycevap2.js, S×K) uygulandı. WebFetch yine PROVENANCE_REQUIRED; olgular akış kümelerinde (son.json 03:31 UTC) ve WebSearch sonuçlarında bağımsız yayıncı başlıklarıyla doğrulandı, metin başlık düzeyinde tutuldu. Elenen: Somali havale yasağı planı (tek dağıtım ağı), İran'a yeni askerî seçenek (Axios, tek kaynak zinciri), ABD büyükelçilikleri Körfez uyarısı (tek yayıncı AA), ABD'nin Hürmüz'de 'tam kontrol' açıklaması (tek yayıncı, lider beyanı), Kanada araç tarifesi (tek yayıncı), Truth Social mahkeme görüşü (lider/dava), Gazze ölü sayısı (soru yok, hassas; zayıf sinyal)."
+ },
+ "events": [
+  {
+   "id": "husi-suudi-limanlar-tahliye",
+   "class": "SARI",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-12-30-tr-havayolu-suudi": [
+     null,
+     27
+    ],
+    "pb-2026-11-15-kizildeniz-turk-gemi": [
+     12,
+     13
+    ],
+    "pk-2026-12-06-suudi-havalimani": [
+     16,
+     8
+    ],
+    "pb-2026-12-06-thy-suudi": [
+     10,
+     5
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.79,
+   "K": 3,
+   "onem": 2.37,
+   "turkiye_bagi": 2,
+   "etki": 3,
+   "event": "Husi sağlık yetkililerine göre Muha'ya Suudi hava saldırısında 37 ölü; Husiler Suudi enerji tesislerine ve Abha havalimanına dört saldırı iddia etti, bütün Suudi Kızıldeniz limanları için tahliye çağrısı yaptı; Suudi sivil savunması Cizan'da tehlike uyarısı verip kaldırdı.",
+   "rationale": "Hedef kümesi limanlardan havalimanına genişledi; Türk okuru için umre/iş seyahati ve Kızıldeniz ticareti. Yeni soru (Ocak penceresi) açıldı: Motor 23 (Eylül'den beri ~120 günde 1 Türk havayolu güvenlik iptali, 32 gün Poisson), Claude +4 → 27. S = açılış 0,69 + Kızıldeniz LR 1,1 (0,10) = 0,79; K 3 → 2,37 ana akış. Süresi dolan Aralık soruları süre etkisiyle düşürüldü.",
+   "sources": [
+    "Anadolu: Yemen's Houthis claim 4 attacks on Saudi energy facilities, airport (29.12) https://www.aa.com.tr/en/middle-east/yemen-s-houthis-claim-4-attacks-on-saudi-energy-facilities-airport/4175126",
+    "Al Jazeera: Yemen's Houthis claim attacks on Saudi energy sites, warn Red Sea ports (30.12) https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+    "Reuters: Yemen's Houthis say they attacked energy facilities across Saudi Arabia (29.12)",
+    "Middle East Eye: Yemen's Houthis call for evacuation of all Saudi Red Sea ports (29.12)",
+    "The Times of Israel: Houthis call for evacuation of all Saudi Red Sea ports after strike said to kill 37 (29.12)",
+    "Reuters (theprint.in): Yemen's Houthis say Saudi airstrike kills 37 in Mocha https://theprint.in/world/yemens-houthis-say-saudi-airstrike-kills-37-in-mocha/3139745/",
+    "AAP: At least 37 dead, 12 injured in Yemen air strike https://aapnews.aap.com.au/news/at-least-37-dead-12-injured-in-yemen-air-strike",
+    "Reuters + MEE: Saudi civil defence lifts danger warning in Jazan after Houthi threats (29–30.12)",
+    "Xinhua: Houthis claim attacks on energy facilities, airport in Saudi Arabia https://english.news.cn/20261230/d14c4079c3a4461b9e95cd94be22f49e/c.html",
+    "nationpress: Houthis claim 4 attacks on Saudi energy sites, Abha airport https://www.nationpress.com/international/houthis-claim-strikes-on-saudi-oil-sites-abha"
+   ],
+   "cikti": "posts/2026-12-30-husi-suudi-limanlar"
+  },
+  {
+   "id": "rusya-ukrayna-yilbasi-takas",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "on-catisma-rusya-ateskes": [
+     14,
+     14
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0.0,
+   "K": 1,
+   "onem": 0.0,
+   "turkiye_bagi": 1,
+   "etki": 2,
+   "event": "30–31 Aralık'ta 1.400 esir takası açıklandı; yılbaşı tatil ateşkesi öncesi Rusya Kiev ve Zaporijya'yı vurdu, Zelenskiy büyük saldırı uyardı.",
+   "rationale": "Takvimdeki ikinci tatil ateşkesi ve takas önceden biliniyordu; genel ateşkes sorusunu oynatmıyor (LR 1,0). Dosya maddesi (günlük taban + bağlam).",
+   "sources": [
+    "Reuters: Russia, Ukraine to exchange 1,400 prisoners of war on December 30 to 31",
+    "https://kyivindependent.com/ukraine-russia-to-exchange-1-400-pows-on-last-december-days-trump-says/",
+    "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
+    "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+    "AP: Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
+    "Al Jazeera / Euronews: Zelenskyy warns Russia planning massive attack before New Year truce"
+   ],
+   "cikti": "posts/2026-12-30-gunun-dosyasi"
+  },
+  {
+   "id": "yz-ceo-kongre",
+   "class": "YEŞİL",
+   "risk": "yz-issizlik",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0.0,
+   "K": 1,
+   "onem": 0.0,
+   "turkiye_bagi": 0,
+   "etki": 1,
+   "event": "ABD Temsilciler Meclisi komitesi büyük YZ şirketlerinin yöneticilerini Şubat'ta güvenlik oturumuna çağırdı.",
+   "rationale": "Haber kapısını geçiyor (4), sicilde soru yok; çıkar çatışması (Anthropic CEO'su çağrılanlar arasında) nedeniyle olasılık açılmadı, Dosya'da açıklamayla verildi.",
+   "sources": [
+    "AP (latimes.com): Leaders of top AI companies are set to testify before Congress in February",
+    "Reuters: Musk, Altman among AI bosses to face Congress",
+    "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+    "https://www.aa.com.tr/en/americas/us-congress-summons-altman-musk-zuckerberg-pichai-and-amodei-to-testify/4174975",
+    "Bloomberg, NYT, CNBC (Google News başlıkları)"
+   ],
+   "cikti": "posts/2026-12-30-gunun-dosyasi"
+  },
+  {
+   "id": "kuba-bmgk-gorusme",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-12-28-disisleri-kuba": [
+     50,
+     50
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0.0,
+   "K": 3,
+   "onem": 0.0,
+   "turkiye_bagi": 1,
+   "etki": 2,
+   "event": "BMGK acil toplantısında ABD eleştirildi, karar çıkmadı; ABD Başkanı Rubio'nun Küba ile 'çok iyi görüşmeler' yaptığını söyledi.",
+   "rationale": "Yatıştırıcı (görüşme) ve tırmandırıcı ('sabır sınırsız değil') açıklamalar dengeli; LR 1,0. Hikâye abd-kuba 3. gün → konu sınırı gereği Dosya.",
+   "sources": [
+    "AP: Top US and Cuban diplomats spar over airstrikes at emergency UN Security Council meeting",
+    "AP: US faces criticism at UN over Cuba strike but Security Council takes no action",
+    "Bloomberg: US isolated as UN security council members condemn attack on Cuba",
+    "Bloomberg + The Times of Israel: Trump says Rubio having 'extremely good talks' with Cuba",
+    "CNBC: Trump says patience with 'Cuban dictatorship is not unlimited'"
+   ],
+   "cikti": "posts/2026-12-30-gunun-dosyasi"
+  },
+  {
+   "id": "kuzey-kore-nukleer",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-01-trump-kim-gorusme": [
+     20,
+     20
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0.0,
+   "K": 1,
+   "onem": 0.0,
+   "turkiye_bagi": 0,
+   "etki": 1,
+   "event": "Kim nükleer cephaneliği genişletme sözü verdi, Küba saldırısını kınadı, Trump'a dair 'iyi' duygularını andı.",
+   "rationale": "İki yönlü sinyal; görüşme sorusunu oynatmıyor. Dosya maddesi.",
+   "sources": [
+    "AP: North Korean leader vows to expand nuclear arsenal and condemns US over Cuba strike",
+    "https://www.thehindu.com/news/international/north-korean-leader-vows-to-expand-nuclear-arsenal-and-condemns-us-over-cuba-strike/article71871108.ece",
+    "Bloomberg / Korea Herald: Kim cites 'good' Trump feelings, slams Cuba strike"
+   ],
+   "cikti": "posts/2026-12-30-gunun-dosyasi"
+  },
+  {
+   "id": "hurmuz-tanker-29-12",
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {
+    "on-enerji-hurmuz-gecis": [
+     11,
+     10
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0.11,
+   "K": 2,
+   "onem": 0.21,
+   "turkiye_bagi": 1,
+   "etki": 2,
+   "event": "UKMTO: Hürmüz'de bir tanker kimliği belirsiz cisimle vuruldu; İran 'kurallara uymayan' tankerin mayına çarptığını öne sürdü.",
+   "rationale": "Geçişi zorlaştırıcı süregelen eğilim, LR 0,9: 11→10.",
+   "sources": [
+    "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-in-strait-of-hormuz-ukmto/4175143",
+    "Middle East Eye: Tanker hit by projectile in Strait of Hormuz, UKMTO says",
+    "https://www.aa.com.tr/en/middle-east/-non-compliant-tanker-catches-fire-after-hitting-naval-mine-in-strait-of-hormuz-iran/4175006"
+   ],
+   "cikti": "posts/2026-12-30-gunun-dosyasi"
+  },
+  {
+   "id": "mogolistan-dini-lider",
+   "class": "YEŞİL",
+   "risk": null,
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0.0,
+   "K": 1,
+   "onem": 0.0,
+   "turkiye_bagi": 0,
+   "etki": 1,
+   "event": "Moğolistan 11 yaşındaki çocuğu Budist dinî lider olarak tahta çıkardı; Çin eleştirdi.",
+   "rationale": "Haber kapısı 4; soru açılmadı (din/kişi). Dosya maddesi, olasılıksız.",
+   "sources": [
+    "NPR: Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+    "https://wnyc.org/npr/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+    "PBS (akış kümesi)"
+   ],
+   "cikti": "posts/2026-12-30-gunun-dosyasi"
+  }
+ ]
+}
