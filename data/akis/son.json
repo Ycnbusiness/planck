@@ -1,8 +1,14 @@
 {
- "guncelleme": "2026-12-30T23:55+00:00",
+ "guncelleme": "2026-12-31T00:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 2109,
- "hatali_akislar": {},
+ "kume_sayisi": 2104,
+ "hatali_akislar": {
+  "Times of Israel": "HTTP Error 429: Too Many Requests",
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests"
+ },
  "iki_kaynakli": 256,
  "kumeler": [
   {
@@ -3398,47 +3404,6 @@
    ]
   },
   {
-   "baslik": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Middle East Eye",
-    "Reuters",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-30T12:46+00:00",
-   "son": "2026-12-30T22:31+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWXNRVFR5WDRnNWJXZFhOU2UydS1vbzlvV1pKVEpLQXVmci1IZ2hFTGRIMlpVRWVKSEpiRmJMSVA0WUJlc1VRYlQ0bkxKUkJTb2dLYW56d0dYeUVqU2k2Z01SV2VjUmE3NmxVclZkdTFvb3RfdDhKdHZQQVhTMXZmOUFsODNMaTBIdnVjX3k0N1J6ck5NbGFuOU9xTGlUaHJDRFhmU2xackYwai1qWTlPQ0ZUam9sYndKclhHVmNTNlNLTmlWWnc?oc=5",
-     "zaman": "2026-12-30T12:46+00:00"
-    },
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Houthis say they attacked four sites across Saudi Arabia",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1ZINU1MUmpwX2xoZGF3ekQ0a1ZackNYRm9MdW82eVFSdFk1a2JCWldUR0ktTkJQbS1QYTQ5c2ZpSVZ1cXctQ182d1lob05kTHEtcHhEajRORGZqdVVCV2ZkaU9qdmFDTVhVZzA4NzdBV2pOVlpiUGk2NTNVMUhzVmpWRXhuVmtsbElEUnluUWdES1VsR3dqZHUwNFByMjlpRjUzVXBOcmRpa1kwM0J3V2RZSQ?oc=5",
-     "zaman": "2026-12-30T17:31+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Yemen’s Houthis claim to have attacked four sites across Saudi Arabia",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV1JUSTc2b25HU1dBVzNHcmZmaTd5UVE0dXk5dm52bzhNZUJCV3MzeHdGcHVsMDlqNmtzMGtjOHdOel9sTTU4cVpWUDhqMzR5SmdxdktPX3liODRybVk5NGFEcHJfVzF0NVoyYlprNnA5WENkY2EyLTIzRlI1Y2szN21tTWphWWJFbnYxYi1STC1NNEp1aGwtb3F3ejZUTVlvb2NVRUpUb2prVFU0cFhpNHo5OXY?oc=5",
-     "zaman": "2026-12-30T19:45+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
-     "zaman": "2026-12-30T22:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -3469,6 +3434,41 @@
      "kaynak": "24/7 Wall St.",
      "baslik": "Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations",
      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcTJXWVkzdHhOSTZNV1NjeFVPa3JBcnZqU21FaHNDSWlmUjNBT294aURPQXRxZnV2WXprUGl1a0JOSDRtbXdPZmx6N2RSc0JMN2IweDluX1pDVFRDVHBiMnJrdnAtcWkyMkJFM1pQRTVOUW5SaXdZN1VYb1hfMnVwX1ZJVXYzcGM4eWpuWjgwaExtd2w5X1luTnEwYkdnNUlDSHJhSmREQVZ5LVlDQll3Um5sMkEtRkhXMi1LMTdFTDVhbkp4aEN2Z1NESQ?oc=5",
+     "zaman": "2026-12-30T22:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Middle East Eye",
+    "Reuters",
+    "The Times of Israel"
+   ],
+   "ilk": "2026-12-30T17:31+00:00",
+   "son": "2026-12-30T22:31+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Houthis say they attacked four sites across Saudi Arabia",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1ZINU1MUmpwX2xoZGF3ekQ0a1ZackNYRm9MdW82eVFSdFk1a2JCWldUR0ktTkJQbS1QYTQ5c2ZpSVZ1cXctQ182d1lob05kTHEtcHhEajRORGZqdVVCV2ZkaU9qdmFDTVhVZzA4NzdBV2pOVlpiUGk2NTNVMUhzVmpWRXhuVmtsbElEUnluUWdES1VsR3dqZHUwNFByMjlpRjUzVXBOcmRpa1kwM0J3V2RZSQ?oc=5",
+     "zaman": "2026-12-30T17:31+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Yemen’s Houthis claim to have attacked four sites across Saudi Arabia",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV1JUSTc2b25HU1dBVzNHcmZmaTd5UVE0dXk5dm52bzhNZUJCV3MzeHdGcHVsMDlqNmtzMGtjOHdOel9sTTU4cVpWUDhqMzR5SmdxdktPX3liODRybVk5NGFEcHJfVzF0NVoyYlprNnA5WENkY2EyLTIzRlI1Y2szN21tTWphWWJFbnYxYi1STC1NNEp1aGwtb3F3ejZUTVlvb2NVRUpUb2prVFU0cFhpNHo5OXY?oc=5",
+     "zaman": "2026-12-30T19:45+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
      "zaman": "2026-12-30T22:31+00:00"
     }
    ]
