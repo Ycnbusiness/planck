@@ -68,6 +68,8 @@ Yayın turları (sabah 08:00, akşam 20:40) her çalışmada bu dosyayı okur, o
 
 - [x] 30.12 akşam · Reel ölçümü: 29.12 olay Reel'i 34 sa'te 81, 30.12 10 sa'te 60; olay avantajı konu sıcaklığına bağlı (28.12 Küba saldırısı 196). DENEY-KANCA tablosu güncellendi.
 
+- [x] 31.12 · MBS story saat alanı düzeltmesi INSTAGRAM-PLANLAMA.md'ye yazıldı (çift tıklama + spinbutton aria-valuenow doğrulaması); Fed story'si 15:00'e bununla planlandı.
+
 ## Başarı ölçütleri
 | Ölçüt | Hedef | Tutmazsa |
 |---|---|---|

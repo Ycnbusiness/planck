@@ -26,3 +26,6 @@ Dosya sınırları: video ≤10 MB (aşarsa `-crf 25`), açıklama ≤2200 karak
 
 ## 30.12 · Tek seferlik JS bloğu (açıklama + kutular)
 İleri ×2'den sonra tek `javascript_exec` ile: base64 açıklamayı ClipboardEvent ile yapıştır → `c[0]` (AI) tıkla → `c[2]` tıkla → son `/paylaşma$/` öğesine tıkla → `c[1]` (planla) tıkla → sayaç ve `c().map(checked)` döndür. Beklenen: sayaç = caption uzunluğu, kutular `[true,true,false]`. Sonra `find "Hours and Minutes spinbuttons"` → saat/dakika yaz → `aria-valuenow` doğrula → Planla, `/planlandı/` bekle. Reel + carousel ikisi ~6 dk sürdü (30.12).
+
+## 31.12 · MBS story saat alanı
+Saat alanına bir kez tıklamak odak vermiyor; ok tuşları etkisiz kalıyor. İki kez tıkla (alan mavi çerçeveli olunca), sonra ArrowUp/Down → ArrowRight → dakika. Doğrulama: `[role=spinbutton]` öğelerinin `aria-label` "saat"/"dakika" ve `aria-valuenow` değerleri. Başarı: content_calendar?focus_time=… yönlendirmesi.
