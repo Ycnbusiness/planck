@@ -88,6 +88,8 @@ ABD ile İran arasındaki savaş Nisan 2026 ateşkesine rağmen düşük yoğunl
 | 2026-12-29 | UKMTO / İran | Hürmüz'de bir tanker kimliği belirsiz cisimle vuruldu; İran 'kurallara uymayan' tankerin mayına çarptığını öne sürdü | geçiş ↓ | bedelli | zayıf | AA, MEE |
 | 30.12 | İran | Güney Kore'yi Hürmüz deniz görevi genişlemesi için uyardı | gerilim↑ | düşük | düşük | Al Jazeera, MEE |
 | 30.12 | Irak hükümeti + İran destekli milis | silah denetimi krizinde ilerleme, gerilim yatıştı | gerilim↓ | düşük | orta | AP, Reuters, Al-Monitor |
+| 31.12 | ABD Başkanı (NYT/Axios'a göre) | İran'a büyük saldırılara dönmeyi değerlendiriyor, 30.12 üst düzey toplantı; karar yok | tırmanma | bedelsiz (haber, resmî adım yok) | orta | Reuters/Arab News, Al Jazeera |
+| 31.12 | İran ordusu | iki gecede 13 tankerin Hürmüz'de mayına çarpıp yandığını iddia etti; bağımsız teyit yok | tırmanma | bedelli değil (iddia) | düşük | IRNA/AA (Ensonhaber), Al Jazeera |
 
 ## Denge
 Olumsuz sinyaller ağır basıyor: iki taraf da sahada bedelli adımlar atıyor (saldırılar), olumlu sinyaller yalnız sözlü (10 Kasım 'savaş bitti' beyanı). Ateşkes sorusu 18→10'a indi (03.12); iki taraf da sahada bedelli adımlar atıyor, arabuluculukta yeni tarih yok. Bu yön, arabulucudan tarih gelene kadar değişmez görünüyor.

@@ -221,7 +221,114 @@
     "Al Jazeera (akış): Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba"
    ],
    "cikti": "posts/2026-12-31-gunun-dosyasi"
+  },
+  {
+   "id": "abd-iran-yeni-saldiri-degerlendirme",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "on-enerji-brent-80": [
+     40,
+     35
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.21,
+   "K": 2,
+   "onem": 0.42,
+   "turkiye_bagi": 1,
+   "etki": 2,
+   "event": "31.12 sabah: NYT ve Axios'a göre ABD Başkanı İran'a büyük saldırılara dönmeyi ciddi biçimde değerlendiriyor, 30.12'de üst düzey yetkililerle görüştü; karar ve Beyaz Saray açıklaması yok. İran ordusu (IRNA/AA) iki gecede 13 tankerin Hürmüz'de mayına çarpıp yandığını iddia etti; bağımsız teyit yok. Brent (Mart) +%3,7 (07:20 Suudi saati, 87,43 $) / +%4,5 üstü (07:30 GMT, 87,87 $).",
+   "rationale": "Kırmızı değil: saldırı olmadı, tanker iddiası Ekim'den beri tekrar eden örüntü ve doğrulanmadı. Sabah taraması Axios haberini tek zincir diye elemişti; şimdi NYT+Axios, Reuters ve Al Jazeera aktarıyor. Zayıf kanıt LR 0,8: on-enerji-brent-80 40→35. pb-2026-11-11-motorin-90 oynatılmadı (Brent dünkü −%3'ü geri aldı, seviye 29.12'ye döndü; LR<1,2 → zayıf sinyal). pk-2026-11-18-brent-90-yilsonu ve brent-100-dokunma bu akşam uzlaşmayla kapanacak; hakeme bırakıldı. S×K 0,42 → Dosya (Story yuvası Fed'de). Editör (ayrı alt çalıştırma): DÜZELT (4 madde) → uygulandı → YAYINLA.",
+   "sources": [
+    "https://www.arabnews.com/business/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes-3018372",
+    "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+    "https://www.ensonhaber.com/iran-ordusu-hurmuz-bogazinda-7-tanker-mayinlara-carparak-alev-aldi-h1595814",
+    "https://www.foreks.com/haber/detay/6b35f6a1d8174607027a0fdc/PICNEWS/tr/iran-dan-hurmuz-bogazi-aciklamasi-alev-alan-tanker-sayisi-13-e-yukseldi-31-12-26/"
+   ],
+   "cikti": "posts/2026-12-31-gunun-dosyasi-ogle"
+  },
+  {
+   "id": "erzurum-tur-otobusu-kazasi",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "-",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "event": "31.12 sabah: Erzurum'da Gürcistan'a giden yılbaşı turu otobüsü şarampole devrildi; devlet medyasına göre 23 ölü, 26 yaralı (AP, DW, Guardian).",
+   "rationale": "Haber kapısı 2 (<4): tekil kaza, açık analitik soru yok. Olasılık yok; zayıf sinyal defterine (karayolu güvenliği teması).",
+   "sources": [
+    "AP (akış): Bus crash on highway in eastern Turkey kills 23 people and injures 26",
+    "DW + Guardian (akış): Turkey bus crash kills more than 20 on New Year's tour to Georgia"
+   ]
+  },
+  {
+   "id": "abd-rafine-bakir-gumruk",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "abd-tarifeler",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "event": "ABD 1 Ocak'tan rafine bakır ithalatına %15 gümrük vergisi uyguluyor (Reuters, Bloomberg); New York (Comex) bakırı ~%18 sıçradı (mining.com).",
+   "rationale": "Takvimli adım (2025 Section 232 bakır kararındaki 2027 aşaması); yenilik 0. Sicil sorusu yok, zayıf sinyal.",
+   "sources": [
+    "Reuters (akış): Trump imposes 15% tariff on refined copper imports from January 1",
+    "Bloomberg (akış): US to Impose 15% Tariff on Refined Copper Imports Jan. 1"
+   ]
+  },
+  {
+   "id": "abd-cin-arac-yasagi-imza",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "event": "ABD Başkanı Çin araçlarını en az 2042'ye kadar yasaklayan yasayı imzaladı (Reuters, BBC, Guardian, Bloomberg).",
+   "rationale": "Kongre 17.12'de geçirmişti; imza beklenen adım (yenilik 0). pk-2026-12-26-cin-cip-karsilik (Çin karşı adımı) için LR<1,2 → zayıf sinyal.",
+   "sources": [
+    "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump",
+    "BBC + Guardian (akış, 31.12): US bans Chinese car sales until at least 2042, Trump signs bill"
+   ]
   }
  ],
- "editor": "Ayrı editör alt çalıştırması (31.12 sabah): üç aday DÜZELT → uygulandı (Fed 60→50, motorin fiyatı Avrupa Yakası tek değer, belirsizlik etiketi, siber soru metni sicille hizalandı, iddia/olgu dili)."
+ "editor": "Ayrı editör alt çalıştırması (31.12 sabah): üç aday DÜZELT → uygulandı (Fed 60→50, motorin fiyatı Avrupa Yakası tek değer, belirsizlik etiketi, siber soru metni sicille hizalandı, iddia/olgu dili).",
+ "ogle": {
+  "pencere": "31.12 09:40 → 12:30 TSİ (görev: 04:00 sonrası; sabahın işlediği 6 olay tekrar işlenmedi)",
+  "kirmizi": 0,
+  "not": "Ana akış adayı yok. ABD–İran saldırı değerlendirmesi Dosya'ya 1. madde olarak eklendi (posts/2026-12-31-gunun-dosyasi-ogle, 8 sayfa); sabahın onaylı sürümü posts/2026-12-31-gunun-dosyasi'nda yedek. Editör notu: on-enerji-brent-80 10.11'den (Brent 92 $) beri güncellenmemişti, Brent ~84 $'a inerken sayı sabit kaldı; sicil bu soruyu yeniden değerlendirmeli (Yusuf'a iletilecek)."
+ }
 }
