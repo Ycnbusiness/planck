@@ -1601,5 +1601,47 @@
   "motor": null,
   "kaynak_turu": null,
   "not": "hesaplanmadı: güncel işsizlik/2y getiri kaynaklı değil"
+ },
+ {
+  "tarih": "2026-12-31",
+  "soru": "q-brent-110",
+  "motor": 41,
+  "kaynak_turu": "oynaklik",
+  "not": "S=89,87 (28.12 BloombergHT), K=110, σ=gerçekleşen 30g %41,8 (OVX yok), T=128 gün"
+ },
+ {
+  "tarih": "2026-12-31",
+  "soru": "q-altin-4500",
+  "motor": 36,
+  "kaynak_turu": "oynaklik",
+  "not": "S=3589 (28.12), K=4500, σ=gerçekleşen 30g %26,7 (GVZ yok), T=312 gün"
+ },
+ {
+  "tarih": "2026-12-31",
+  "soru": "q-nasdaq-25",
+  "motor": 41,
+  "kaynak_turu": "oynaklik",
+  "not": "S=24936,33 (29.12), K=20433, σ=max(1,07×VIX 15,55 [doğrulanmamış]; 24)=%24.0, μ=0, T=1; zirve data/quant.json'dan"
+ },
+ {
+  "tarih": "2026-12-31",
+  "soru": "q-tr-tufe-30",
+  "motor": 62,
+  "kaynak_turu": "resmi-tahmin",
+  "not": "gereken Aralık aylık < %0,83, anket %0,70 (ForInvest medyan), TCMB anketi %0,79; sd %0,42; yeni anket yok, 30.12 değeri korundu"
+ },
+ {
+  "tarih": "2026-12-31",
+  "soru": "q-usdtry-60",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: ima edilen oynaklık ve güncel anket yok"
+ },
+ {
+  "tarih": "2026-12-31",
+  "soru": "q-abd-resesyon",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: güncel işsizlik/2y getiri kaynaklı değil"
  }
 ]
