@@ -70,6 +70,8 @@ Yayın turları (sabah 08:00, akşam 20:40) her çalışmada bu dosyayı okur, o
 
 - [x] 31.12 · MBS story saat alanı düzeltmesi INSTAGRAM-PLANLAMA.md'ye yazıldı (çift tıklama + spinbutton aria-valuenow doğrulaması); Fed story'si 15:00'e bununla planlandı.
 
+- [x] 31.12 akşam · Reel ölçümü: 30.12 Husi Reel'i 34 sa'te 121 (ikinci gün ×2), 29.12 ikinci gün büyümedi (82); 31.12 akaryakıt 10 sa'te 69. DENEY-KANCA tablosu güncellendi.
+
 ## Başarı ölçütleri
 | Ölçüt | Hedef | Tutmazsa |
 |---|---|---|

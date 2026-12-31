@@ -94,3 +94,12 @@ Olay Reel'leri dört gündür sunucu bandının (44–74) üstünde; 29.12 henü
 | 28.12 Küba–ABD | olay | 196 |
 | 27.12 Beyrut | olay | 123 |
 Not: 29.12 olay Reel'i 34 saatte 81'de kaldı — sunucu bandının (48–74) hemen üstü. Olay avantajı konuya bağlı görünüyor (Küba saldırısı günü 196). Tek biçim farkı değil, konu sıcaklığı da etkili.
+
+### 31.12 akşam okuması (20:45)
+| Reel | Biçim | Oynatma |
+|---|---|---|
+| 31.12 Akaryakıt ÖTV (Türkiye) | olay | 69 (~10 sa) |
+| 30.12 Husi limanlar | olay | 121 (~34 sa) |
+| 29.12 Küba kopuş | olay | 82 |
+| 28.12 Küba–ABD | olay | 196 |
+Not: 30.12 Reel'i 10 saatte 60 → 34 saatte 121 (ikinci gün iki katı). 29.12 ikinci gün büyümedi (72 → 82). İkinci gün büyümesi konuya göre değişiyor; 31.12 Türkiye konusu 10 saatte 69 — dünkü ile aynı hızda.
