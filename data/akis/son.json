@@ -1,11 +1,13 @@
 {
- "guncelleme": "2026-12-31T22:31+00:00",
+ "guncelleme": "2026-12-31T22:45+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 1991,
+ "kume_sayisi": 1993,
  "hatali_akislar": {
-  "Google News World": "HTTP Error 429: Too Many Requests"
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 272,
+ "iki_kaynakli": 273,
  "kumeler": [
   {
    "baslik": "Russia and Ukraine begin two - day ceasefire and swap hundreds more prisoners",
@@ -83,10 +85,11 @@
   },
   {
    "baslik": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
-   "kaynak_sayisi": 22,
+   "kaynak_sayisi": 23,
    "kaynaklar": [
     "1011now.com",
     "4029tv.com",
+    "ABC News - Breaking News, Latest News and Videos",
     "AP News",
     "abcnews.com",
     "applevalleynewsnow.com",
@@ -95,20 +98,13 @@
     "idahopress.com",
     "juneesoutherncross.com.au",
     "kfvs12.com",
-    "ksl.com",
-    "local3news.com"
+    "ksl.com"
    ],
    "ilk": "2026-12-31T15:45+00:00",
-   "son": "2026-12-31T21:01+00:00",
+   "son": "2026-12-31T22:45+00:00",
    "hikaye": [],
-   "puan": 45,
+   "puan": 47,
    "linkler": [
-    {
-     "kaynak": "1011now.com",
-     "baslik": "Trump signs bill banning Chinese autos from US for at least 15 years , handing a win to US automakers",
-     "link": "https://www.1011now.com/2026/12/31/trump-signs-bill-banning-chinese-vehicles-us-least-15-years/",
-     "zaman": "2026-12-31T18:00+00:00"
-    },
     {
      "kaynak": "applevalleynewsnow.com",
      "baslik": "Trump signs bill banning Chinese autos from US for at least 15 years , handing a win to US automakers",
@@ -150,6 +146,12 @@
      "baslik": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5",
      "zaman": "2026-12-31T21:01+00:00"
+    },
+    {
+     "kaynak": "ABC News - Breaking News, Latest News and Videos",
+     "baslik": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPekl6YWdxLXpzUjFlZVRpd0J2aXhjMURYQ2NvS3RraTF3eEZDN1V6WEplbmN1bEhQUnBXY0xXQUdqN1NyWGdEZDFkUHpPbGRNbTVYUEtXMVUxS2tKWTRLWHFCdE40NmY2MzlGanR2TXBSUUc1VmRKdmwwYm02Wjlnd3J6N1RiWnZjMlFVZnZ6Qk1YeUc5RHJTZ9IBngFBVV95cUxOLVBFRnFBT3hGOG1PempjamcwZmJEdmVYOUZZc0JkQVBVV0tZT2VVNmpwdC1XU0N1d0xSTjdWSmROUURodklSblRVVWNBVTdLSVNnUERUWFJGRXE5dVBtdklRTmRNN21HdUl3QzVRMU54R2JMX25oTlZkQzd6enBubFFESmh0ZHgxS21PUG5sZUxCZWhnOUc1bDB3Ykk5dw?oc=5",
+     "zaman": "2026-12-31T22:45+00:00"
     }
    ]
   },
@@ -1382,6 +1384,77 @@
    ]
   },
   {
+   "baslik": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan . 1",
+   "kaynak_sayisi": 9,
+   "kaynaklar": [
+    "Bloomberg",
+    "asia.nikkei.com",
+    "brandonsun.com",
+    "channelnewsasia.com",
+    "cheknews.ca",
+    "chroniclejournal.com",
+    "ckom.com",
+    "toronto.citynews.ca",
+    "winnipegfreepress.com"
+   ],
+   "ilk": "2026-12-31T14:15+00:00",
+   "son": "2026-12-31T20:15+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 20.5,
+   "linkler": [
+    {
+     "kaynak": "channelnewsasia.com",
+     "baslik": "Trump hits refined copper imports with 15 % tariff",
+     "link": "https://www.channelnewsasia.com/world/trump-15-cent-import-duty-refined-copper-jan-1-6744571",
+     "zaman": "2026-12-31T14:15+00:00"
+    },
+    {
+     "kaynak": "asia.nikkei.com",
+     "baslik": "Trump hits refined copper imports with 15 % tariff",
+     "link": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/trump-hits-refined-copper-imports-with-15-tariff",
+     "zaman": "2026-12-31T16:15+00:00"
+    },
+    {
+     "kaynak": "winnipegfreepress.com",
+     "baslik": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan . 1 – Winnipeg Free Press",
+     "link": "https://www.winnipegfreepress.com/business/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1",
+     "zaman": "2026-12-31T16:15+00:00"
+    },
+    {
+     "kaynak": "brandonsun.com",
+     "baslik": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan . 1 – Brandon Sun",
+     "link": "https://www.brandonsun.com/business/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1",
+     "zaman": "2026-12-31T16:30+00:00"
+    },
+    {
+     "kaynak": "toronto.citynews.ca",
+     "baslik": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan . 1",
+     "link": "https://toronto.citynews.ca/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/",
+     "zaman": "2026-12-31T20:15+00:00"
+    },
+    {
+     "kaynak": "chroniclejournal.com",
+     "baslik": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan . 1",
+     "link": "https://www.chroniclejournal.com/news/national/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/article_e48d4012-3262-569d-8354-a67e90009932.html",
+     "zaman": "2026-12-31T20:15+00:00"
+    },
+    {
+     "kaynak": "cheknews.ca",
+     "baslik": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan . 1",
+     "link": "https://cheknews.ca/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1-1371903/",
+     "zaman": "2026-12-31T20:15+00:00"
+    },
+    {
+     "kaynak": "ckom.com",
+     "baslik": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan . 1",
+     "link": "https://www.ckom.com/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/",
+     "zaman": "2026-12-31T20:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "RBI to launch dedicated help desks for forex and cross - border transactions from January 1",
    "kaynak_sayisi": 10,
    "kaynaklar": [
@@ -1590,72 +1663,70 @@
    ]
   },
   {
-   "baslik": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan . 1",
+   "baslik": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
    "kaynak_sayisi": 8,
    "kaynaklar": [
-    "bnnbloomberg.ca",
-    "brandonsun.com",
-    "cheknews.ca",
-    "chroniclejournal.com",
-    "ckom.com",
-    "cp24.com",
-    "toronto.citynews.ca",
-    "winnipegfreepress.com"
+    "AP News",
+    "Al Jazeera",
+    "Anadolu (EN)",
+    "Bloomberg",
+    "CNBC Top",
+    "CNBC World",
+    "Reuters",
+    "The Times of Israel"
    ],
-   "ilk": "2026-12-31T16:15+00:00",
-   "son": "2026-12-31T20:15+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 18.5,
+   "ilk": "2026-12-31T21:31+00:00",
+   "son": "2026-12-31T22:45+00:00",
+   "hikaye": [],
+   "puan": 17,
    "linkler": [
     {
-     "kaynak": "winnipegfreepress.com",
-     "baslik": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan . 1 – Winnipeg Free Press",
-     "link": "https://www.winnipegfreepress.com/business/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1",
-     "zaman": "2026-12-31T16:15+00:00"
+     "kaynak": "AP News",
+     "baslik": "Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjh0UlZkeFJ5TmhPOGd2ZEJGM25uNWpObmZ1OWo3OWVqdHBGNm1YRlpscWNNeXJja0tpNVpxelJJMW1ULTBPclJmeWNQRjItc0ZqZEpWdlR5SVptRmYwZURJMnl1T0VwMHFqal93alNlelhCTzRlSTRDMjlpa1ZYbDdNQlVmM2pibTNqOXlEMFF1V2NjZ2JMMkhmdDcwSkpoTGxTamVHRXdPdw?oc=5",
+     "zaman": "2026-12-31T21:31+00:00"
     },
     {
-     "kaynak": "bnnbloomberg.ca",
-     "baslik": "Donald Trump imposes new tariff on copper imports",
-     "link": "https://www.bnnbloomberg.ca/tariffs/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/",
-     "zaman": "2026-12-31T16:15+00:00"
+     "kaynak": "Bloomberg",
+     "baslik": "Trump Names EPA Chief Lee Zeldin as Acting US Ambassador to the UN",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaTdqcHBZMktaLW1TSDlBZDEtWXhta2pGWWhuclBJbk91ZzFuTW4wclRfTFM3WVFnUWVLNG5jQ2wzWmQ1QmlFSnV2WTZ2b3F3UTFuYVg0aUxzWU1iYjhfVklDN0dnMmp6dXhJR0NuajZkNmVVLUZ6SVZwZVRqd2djVWZzVnVzcHdSeHB6WHpvei1kS2FfWWVSZEt5RVVZSy11dTRWSWZnZHctaEF4NXNz?oc=5",
+     "zaman": "2026-12-31T21:31+00:00"
     },
     {
-     "kaynak": "brandonsun.com",
-     "baslik": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan . 1 – Brandon Sun",
-     "link": "https://www.brandonsun.com/business/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1",
-     "zaman": "2026-12-31T16:30+00:00"
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Trump names EPA chief Lee Zeldin acting US ambassador to UN",
+     "link": "https://www.aa.com.tr/en/americas/trump-names-epa-chief-lee-zeldin-acting-us-ambassador-to-un/4177537",
+     "zaman": "2026-12-31T21:45+00:00"
     },
     {
-     "kaynak": "cp24.com",
-     "baslik": "Donald Trump imposes new tariff on copper imports",
-     "link": "https://www.cp24.com/news/world/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/",
-     "zaman": "2026-12-31T18:15+00:00"
+     "kaynak": "Bloomberg",
+     "baslik": "Trump Names EPA Chief Zeldin as Acting Ambassador to the UN",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaTdqcHBZMktaLW1TSDlBZDEtWXhta2pGWWhuclBJbk91ZzFuTW4wclRfTFM3WVFnUWVLNG5jQ2wzWmQ1QmlFSnV2WTZ2b3F3UTFuYVg0aUxzWU1iYjhfVklDN0dnMmp6dXhJR0NuajZkNmVVLUZ6SVZwZVRqd2djVWZzVnVzcHdSeHB6WHpvei1kS2FfWWVSZEt5RVVZSy11dTRWSWZnZHctaEF4NXNz?oc=5",
+     "zaman": "2026-12-31T21:45+00:00"
     },
     {
-     "kaynak": "toronto.citynews.ca",
-     "baslik": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan . 1",
-     "link": "https://toronto.citynews.ca/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/",
-     "zaman": "2026-12-31T20:15+00:00"
+     "kaynak": "CNBC Top",
+     "baslik": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
+     "link": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
+     "zaman": "2026-12-31T22:01+00:00"
     },
     {
-     "kaynak": "chroniclejournal.com",
-     "baslik": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan . 1",
-     "link": "https://www.chroniclejournal.com/news/national/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/article_e48d4012-3262-569d-8354-a67e90009932.html",
-     "zaman": "2026-12-31T20:15+00:00"
+     "kaynak": "CNBC World",
+     "baslik": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
+     "link": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
+     "zaman": "2026-12-31T22:01+00:00"
     },
     {
-     "kaynak": "cheknews.ca",
-     "baslik": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan . 1",
-     "link": "https://cheknews.ca/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1-1371903/",
-     "zaman": "2026-12-31T20:15+00:00"
+     "kaynak": "The Times of Israel",
+     "baslik": "Trump names Lee Zeldin as acting US ambassador to UN",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRUNJRGtZOVVkY05oR05yc1FzU0EtSDZZOVhlSHFZZUlEYkRiSlo1dTZUSW5jdDc0eklmdk1KNW9vZGZmRi1hUnlRMGJtY2RkeTBZNmVKTG9iSGVOdmpyUTk2MlVrOVpfM19odmlPZWdtT1Y5RUVyTUZ4Q2FVc0dWYi1IS0xnZjM4dFcteVk5SEVNSVJrMHdVT20xN3NIcjg?oc=5",
+     "zaman": "2026-12-31T22:01+00:00"
     },
     {
-     "kaynak": "ckom.com",
-     "baslik": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan . 1",
-     "link": "https://www.ckom.com/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/",
-     "zaman": "2026-12-31T20:15+00:00"
+     "kaynak": "Al Jazeera",
+     "baslik": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+     "link": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+     "zaman": "2026-12-31T22:45+00:00"
     }
    ]
   },
@@ -1856,73 +1927,6 @@
    ]
   },
   {
-   "baslik": "Trump names Lee Zeldin as acting US ambassador to UN",
-   "kaynak_sayisi": 7,
-   "kaynaklar": [
-    "AP News",
-    "Anadolu (EN)",
-    "Bloomberg",
-    "CNBC Top",
-    "CNBC World",
-    "Reuters",
-    "The Times of Israel"
-   ],
-   "ilk": "2026-12-31T21:31+00:00",
-   "son": "2026-12-31T22:01+00:00",
-   "hikaye": [],
-   "puan": 15,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Trump announces Lee Zeldin as acting US ambassador to the UN",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa185OWduNG83VWFpNGRraURCMUdVVkFxRlJ6RDhlelZWbm83VDNBOUx3RlZ2RVlRMHlmRkwyX19uUTdGbk9jV19NMzg2SV9MeFoyeTlfWmxnWUZtV3A5RDlHNThQZ1dhc1hSM2k2LTY2Rjl4V3JicFFwRFUydURyQ0VubnRZQjdSLWRHN1AtX1VOQlAxWFZwTEg1cw?oc=5",
-     "zaman": "2026-12-31T21:31+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjh0UlZkeFJ5TmhPOGd2ZEJGM25uNWpObmZ1OWo3OWVqdHBGNm1YRlpscWNNeXJja0tpNVpxelJJMW1ULTBPclJmeWNQRjItc0ZqZEpWdlR5SVptRmYwZURJMnl1T0VwMHFqal93alNlelhCTzRlSTRDMjlpa1ZYbDdNQlVmM2pibTNqOXlEMFF1V2NjZ2JMMkhmdDcwSkpoTGxTamVHRXdPdw?oc=5",
-     "zaman": "2026-12-31T21:31+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Trump Names EPA Chief Lee Zeldin as Acting US Ambassador to the UN",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaTdqcHBZMktaLW1TSDlBZDEtWXhta2pGWWhuclBJbk91ZzFuTW4wclRfTFM3WVFnUWVLNG5jQ2wzWmQ1QmlFSnV2WTZ2b3F3UTFuYVg0aUxzWU1iYjhfVklDN0dnMmp6dXhJR0NuajZkNmVVLUZ6SVZwZVRqd2djVWZzVnVzcHdSeHB6WHpvei1kS2FfWWVSZEt5RVVZSy11dTRWSWZnZHctaEF4NXNz?oc=5",
-     "zaman": "2026-12-31T21:31+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Trump names EPA chief Lee Zeldin acting US ambassador to UN",
-     "link": "https://www.aa.com.tr/en/americas/trump-names-epa-chief-lee-zeldin-acting-us-ambassador-to-un/4177537",
-     "zaman": "2026-12-31T21:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Trump Names EPA Chief Zeldin as Acting Ambassador to the UN",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaTdqcHBZMktaLW1TSDlBZDEtWXhta2pGWWhuclBJbk91ZzFuTW4wclRfTFM3WVFnUWVLNG5jQ2wzWmQ1QmlFSnV2WTZ2b3F3UTFuYVg0aUxzWU1iYjhfVklDN0dnMmp6dXhJR0NuajZkNmVVLUZ6SVZwZVRqd2djVWZzVnVzcHdSeHB6WHpvei1kS2FfWWVSZEt5RVVZSy11dTRWSWZnZHctaEF4NXNz?oc=5",
-     "zaman": "2026-12-31T21:45+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
-     "link": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
-     "zaman": "2026-12-31T22:01+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
-     "link": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
-     "zaman": "2026-12-31T22:01+00:00"
-    },
-    {
-     "kaynak": "The Times of Israel",
-     "baslik": "Trump names Lee Zeldin as acting US ambassador to UN",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRUNJRGtZOVVkY05oR05yc1FzU0EtSDZZOVhlSHFZZUlEYkRiSlo1dTZUSW5jdDc0eklmdk1KNW9vZGZmRi1hUnlRMGJtY2RkeTBZNmVKTG9iSGVOdmpyUTk2MlVrOVpfM19odmlPZWdtT1Y5RUVyTUZ4Q2FVc0dWYi1IS0xnZjM4dFcteVk5SEVNSVJrMHdVT20xN3NIcjg?oc=5",
-     "zaman": "2026-12-31T22:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "LibertyStream Announces Closing of First Tranche of Non - Brokered Private Placement of Special Warrants",
    "kaynak_sayisi": 7,
    "kaynaklar": [
@@ -1984,111 +1988,6 @@
    ]
   },
   {
-   "baslik": "Trump hits refined copper imports with 15% tariff",
-   "kaynak_sayisi": 6,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Bloomberg",
-    "Reuters",
-    "asia.nikkei.com",
-    "channelnewsasia.com",
-    "cyprus-mail.com"
-   ],
-   "ilk": "2026-12-31T14:01+00:00",
-   "son": "2026-12-31T21:31+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 14.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Copper prices surge 8% as US announces 15% tariff on refined imports",
-     "link": "https://www.aa.com.tr/en/economy/copper-prices-surge-8-as-us-announces-15-tariff-on-refined-imports/4177134",
-     "zaman": "2026-12-31T14:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "US to Impose 15% Tariff on Refined Copper Imports Jan. 1",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0ZpTWY3V2FZTWFQbVh5LXZJbGloUWcwNjMzV1NQU2gzZWdYS1BwMVVHNXhJTElPelJlQVplN1laT3g4QVZjektMckRMY3Z2QlYxT3BwMkVKRlZ3Q0xjdUZiVHVoakItckZTZE9CYVY2TDdWYzB5dFBjV0dkQVRiYTB3LTRDSFIxblVoaEZ2S1pObjMzNl96bFpiUzU1alBScFJDX1pFLVo1SmtEZ3FB?oc=5",
-     "zaman": "2026-12-31T14:15+00:00"
-    },
-    {
-     "kaynak": "channelnewsasia.com",
-     "baslik": "Trump hits refined copper imports with 15 % tariff",
-     "link": "https://www.channelnewsasia.com/world/trump-15-cent-import-duty-refined-copper-jan-1-6744571",
-     "zaman": "2026-12-31T14:15+00:00"
-    },
-    {
-     "kaynak": "asia.nikkei.com",
-     "baslik": "Trump hits refined copper imports with 15 % tariff",
-     "link": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/trump-hits-refined-copper-imports-with-15-tariff",
-     "zaman": "2026-12-31T16:15+00:00"
-    },
-    {
-     "kaynak": "cyprus-mail.com",
-     "baslik": "Trump hits refined copper imports with 15 % tariff",
-     "link": "https://cyprus-mail.com/2026/12/31/trump-hits-refined-copper-imports-with-15-tariff",
-     "zaman": "2026-12-31T18:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Trump hits refined copper imports with 15% tariff",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
-     "zaman": "2026-12-31T21:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Bus crash on highway in eastern Turkey kills 23 people and injures 26, state media reports",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "AP News",
-    "France 24",
-    "The New York Times",
-    "thetimes-tribune.com",
-    "wpbf.com"
-   ],
-   "ilk": "2026-12-31T14:01+00:00",
-   "son": "2026-12-31T22:15+00:00",
-   "hikaye": [
-    "turkiye-ekonomi"
-   ],
-   "puan": 12.5,
-   "linkler": [
-    {
-     "kaynak": "France 24",
-     "baslik": "Bus crash on highway in northeast Turkey kills 23 people",
-     "link": "https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people",
-     "zaman": "2026-12-31T14:01+00:00"
-    },
-    {
-     "kaynak": "wpbf.com",
-     "baslik": "Tour bus crash kills 23 people and injures 26 in eastern Turkey",
-     "link": "https://www.wpbf.com/article/tour-bus-crash-kills-23-people-and-injures-26-in-eastern-turkey/74822456",
-     "zaman": "2026-12-31T14:30+00:00"
-    },
-    {
-     "kaynak": "thetimes-tribune.com",
-     "baslik": "Bus crash on highway in Turkey kills 23 people and injures 26",
-     "link": "https://www.thetimes-tribune.com/2026/12/31/turkey-bus-crash/",
-     "zaman": "2026-12-31T18:15+00:00"
-    },
-    {
-     "kaynak": "The New York Times",
-     "baslik": "Tour Bus Crash in Turkey Kills at Least 23",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92RmlxSVNJS2NfMUVUVFM1R2ZuMlpDZXJoOTZ2OFU0bWYwZ3I0SjdpM0I0eE0yX2xTc2JtNnpNc0VsSUMwaUF6NzdIUTJ2Yml3M09SbFZOcW5lYndkWTVDMG9qcnhKbklBUFNTSTV0ekt0YjVDc010Zw?oc=5",
-     "zaman": "2026-12-31T19:01+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "Bus crash on highway in eastern Turkey kills 23 people and injures 26, state media reports",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR0VxTnd1cHlqLTRJdWpmLVBqVVJJWUF0cXJxeXhJMlFORWVNaE5Kc0hHaXI3SDBXRlpaa3huNS0zSHh6TW9yTzJFR0FlUnVJMVQ0dzZLWGJGTDZWQy1lamlnUXU1XzlNSzM2bjFzeEZoTHV2RlNKTHVMUGVzbE9IOGtHNXZVUHlYenNYSg?oc=5",
-     "zaman": "2026-12-31T22:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
    "kaynak_sayisi": 5,
    "kaynaklar": [
@@ -2140,6 +2039,55 @@
      "kaynak": "CNBC Top",
      "baslik": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
      "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+     "zaman": "2026-12-31T21:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump hits refined copper imports with 15% tariff",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "Reuters",
+    "bnnbloomberg.ca",
+    "cp24.com",
+    "cyprus-mail.com",
+    "wdsu.com"
+   ],
+   "ilk": "2026-12-31T16:15+00:00",
+   "son": "2026-12-31T21:31+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 12.5,
+   "linkler": [
+    {
+     "kaynak": "bnnbloomberg.ca",
+     "baslik": "Donald Trump imposes new tariff on copper imports",
+     "link": "https://www.bnnbloomberg.ca/tariffs/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/",
+     "zaman": "2026-12-31T16:15+00:00"
+    },
+    {
+     "kaynak": "cyprus-mail.com",
+     "baslik": "Trump hits refined copper imports with 15 % tariff",
+     "link": "https://cyprus-mail.com/2026/12/31/trump-hits-refined-copper-imports-with-15-tariff",
+     "zaman": "2026-12-31T18:15+00:00"
+    },
+    {
+     "kaynak": "cp24.com",
+     "baslik": "Donald Trump imposes new tariff on copper imports",
+     "link": "https://www.cp24.com/news/world/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/",
+     "zaman": "2026-12-31T18:15+00:00"
+    },
+    {
+     "kaynak": "wdsu.com",
+     "baslik": "Trump hits copper with a 15 % tariff",
+     "link": "https://www.wdsu.com/article/trump-copper-tariff-inflationary-pressure-housing-tech/74824431",
+     "zaman": "2026-12-31T20:15+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "Trump hits refined copper imports with 15% tariff",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
      "zaman": "2026-12-31T21:31+00:00"
     }
    ]
@@ -2555,49 +2503,44 @@
    ]
   },
   {
-   "baslik": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-   "kaynak_sayisi": 5,
+   "baslik": "Bus crash on highway in eastern Turkey kills 23 people and injures 26, state media reports",
+   "kaynak_sayisi": 4,
    "kaynaklar": [
-    "Al Jazeera",
-    "BBC World",
-    "mankatofreepress.com",
-    "mymotherlode.com",
-    "news-gazette.com"
+    "AP News",
+    "The New York Times",
+    "thetimes-tribune.com",
+    "wpbf.com"
    ],
-   "ilk": "2026-12-31T14:15+00:00",
-   "son": "2026-12-31T16:31+00:00",
-   "hikaye": [],
-   "puan": 11,
+   "ilk": "2026-12-31T14:30+00:00",
+   "son": "2026-12-31T22:15+00:00",
+   "hikaye": [
+    "turkiye-ekonomi"
+   ],
+   "puan": 10.5,
    "linkler": [
     {
-     "kaynak": "news-gazette.com",
-     "baslik": "Al Jazeera cameraman killed in a drone strike , and other Mideast news",
-     "link": "https://www.news-gazette.com/news/nation-world/al-jazeera-cameraman-killed-in-a-drone-strike-and-other-mideast-news/article_1088dc27-fbe6-59fd-8f1c-3117ba8ad27f.html",
-     "zaman": "2026-12-31T14:15+00:00"
+     "kaynak": "wpbf.com",
+     "baslik": "Tour bus crash kills 23 people and injures 26 in eastern Turkey",
+     "link": "https://www.wpbf.com/article/tour-bus-crash-kills-23-people-and-injures-26-in-eastern-turkey/74822456",
+     "zaman": "2026-12-31T14:30+00:00"
     },
     {
-     "kaynak": "mankatofreepress.com",
-     "baslik": "Al Jazeera cameraman killed in a drone strike , and other Mideast news",
-     "link": "https://www.mankatofreepress.com/news/state_national_news/al-jazeera-cameraman-killed-in-a-drone-strike-and-other-mideast-news/article_b55fa8d5-e7ad-5f74-8dc6-9360fb0812f9.html",
-     "zaman": "2026-12-31T15:15+00:00"
+     "kaynak": "thetimes-tribune.com",
+     "baslik": "Bus crash on highway in Turkey kills 23 people and injures 26",
+     "link": "https://www.thetimes-tribune.com/2026/12/31/turkey-bus-crash/",
+     "zaman": "2026-12-31T18:15+00:00"
     },
     {
-     "kaynak": "BBC World",
-     "baslik": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-     "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-31T16:01+00:00"
+     "kaynak": "The New York Times",
+     "baslik": "Tour Bus Crash in Turkey Kills at Least 23",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92RmlxSVNJS2NfMUVUVFM1R2ZuMlpDZXJoOTZ2OFU0bWYwZ3I0SjdpM0I0eE0yX2xTc2JtNnpNc0VsSUMwaUF6NzdIUTJ2Yml3M09SbFZOcW5lYndkWTVDMG9qcnhKbklBUFNTSTV0ekt0YjVDc010Zw?oc=5",
+     "zaman": "2026-12-31T19:01+00:00"
     },
     {
-     "kaynak": "mymotherlode.com",
-     "baslik": "Al Jazeera cameraman killed in a drone strike , and other Mideast news",
-     "link": "https://mymotherlode.com/news/world/11424395/al-jazeera-cameraman-killed-in-a-drone-strike-and-other-mideast-news.html",
-     "zaman": "2026-12-31T16:30+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
-     "zaman": "2026-12-31T16:31+00:00"
+     "kaynak": "AP News",
+     "baslik": "Bus crash on highway in eastern Turkey kills 23 people and injures 26, state media reports",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR0VxTnd1cHlqLTRJdWpmLVBqVVJJWUF0cXJxeXhJMlFORWVNaE5Kc0hHaXI3SDBXRlpaa3huNS0zSHh6TW9yTzJFR0FlUnVJMVQ0dzZLWGJGTDZWQy1lamlnUXU1XzlNSzM2bjFzeEZoTHV2RlNKTHVMUGVzbE9IOGtHNXZVUHlYenNYSg?oc=5",
+     "zaman": "2026-12-31T22:15+00:00"
     }
    ]
   },
@@ -2856,6 +2799,53 @@
    ]
   },
   {
+   "baslik": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "Al Jazeera",
+    "BBC World",
+    "mankatofreepress.com",
+    "mymotherlode.com",
+    "news-gazette.com"
+   ],
+   "ilk": "2026-12-31T14:15+00:00",
+   "son": "2026-12-31T16:31+00:00",
+   "hikaye": [],
+   "puan": 10,
+   "linkler": [
+    {
+     "kaynak": "news-gazette.com",
+     "baslik": "Al Jazeera cameraman killed in a drone strike , and other Mideast news",
+     "link": "https://www.news-gazette.com/news/nation-world/al-jazeera-cameraman-killed-in-a-drone-strike-and-other-mideast-news/article_1088dc27-fbe6-59fd-8f1c-3117ba8ad27f.html",
+     "zaman": "2026-12-31T14:15+00:00"
+    },
+    {
+     "kaynak": "mankatofreepress.com",
+     "baslik": "Al Jazeera cameraman killed in a drone strike , and other Mideast news",
+     "link": "https://www.mankatofreepress.com/news/state_national_news/al-jazeera-cameraman-killed-in-a-drone-strike-and-other-mideast-news/article_b55fa8d5-e7ad-5f74-8dc6-9360fb0812f9.html",
+     "zaman": "2026-12-31T15:15+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+     "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-31T16:01+00:00"
+    },
+    {
+     "kaynak": "mymotherlode.com",
+     "baslik": "Al Jazeera cameraman killed in a drone strike , and other Mideast news",
+     "link": "https://mymotherlode.com/news/world/11424395/al-jazeera-cameraman-killed-in-a-drone-strike-and-other-mideast-news.html",
+     "zaman": "2026-12-31T16:30+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+     "zaman": "2026-12-31T16:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Xi says  historic  China - US - Russia summit boosted global stability in New Year address",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -2894,6 +2884,46 @@
      "baslik": "Xi says  historic  China - US - Russia summit boosted global stability in New Year address",
      "link": "http://www.shanghainews.net/news/279535611/xi-says-historic-china-us-russia-summit-boosted-global-stability-in-new-year-address",
      "zaman": "2026-12-31T16:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "BBC World",
+    "Guardian World",
+    "The Guardian",
+    "The New York Times"
+   ],
+   "ilk": "2026-12-31T14:31+00:00",
+   "son": "2026-12-31T22:01+00:00",
+   "hikaye": [],
+   "puan": 9,
+   "linkler": [
+    {
+     "kaynak": "The New York Times",
+     "baslik": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82TTR0M3hoay0wOXREWnduZk0yOUZTTzJFbjRLSmhWZHFDLWNfV2FYcGRXZzdPMnVrSDlqRmdHZ0NWMVhDWGdvdUVDMzc3SDBCbjczaGIxa0wwTWw5ZGhJSWF5cUJlN3NfOWQyU1UzTHVaR2NfWXRuSzVuMGVaS3c?oc=5",
+     "zaman": "2026-12-31T14:31+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+     "link": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+     "zaman": "2026-12-31T14:46+00:00"
+    },
+    {
+     "kaynak": "The Guardian",
+     "baslik": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRXBSVTNmOWQ5WWRGYnYzaHMyYjQ0RkwyZC1nTW53VWVuQTlOTTU4SkxEb3hjaXZqZ09KNjNrOE1oaWNkcHN6Q1hadXN5ZGlDR2thRkpVbVBIN0FmZm1feEQ1ZXFURGJfa2tkWDRvaHRkZ1h1dkc1YlR4N2hHa3dsV05OLW56V2pEaHJJU1E4UkFMRE9FQzA5bHR1TG9jRlpmYnVkUW82ektBc0thRi1BdTQ5aE1BVW82?oc=5",
+     "zaman": "2026-12-31T20:31+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+     "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-31T22:01+00:00"
     }
    ]
   },
@@ -3448,76 +3478,6 @@
    ]
   },
   {
-   "baslik": "Balance of Power: Trump Sets 15% Copper Tariff",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com",
-    "wdsu.com"
-   ],
-   "ilk": "2026-12-31T18:31+00:00",
-   "son": "2026-12-31T20:16+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "Balance of Power: Trump Sets 15% Copper Tariff",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSVd2NnkyZkZHUWZ4QTh2aHpMZUZlRXgxOEdraTJfUEo2bDFBa2kyMWNVRml6RTl0eEdPNjNPYjBXc0lZbXJKYUx5Zk1jb1lLcEphNzhGdmpSb3Z5djdzVlRIQ1FoRVc1VTNZc3g0SmFqekJoM2N0UFF6SE5rdmxxRUZSdmhFYTZmMG9hZi1kQjBKNG50cTMwWnFhNC1UNW1Hbnc?oc=5",
-     "zaman": "2026-12-31T18:31+00:00"
-    },
-    {
-     "kaynak": "wdsu.com",
-     "baslik": "Trump hits copper with a 15 % tariff",
-     "link": "https://www.wdsu.com/article/trump-copper-tariff-inflationary-pressure-housing-tech/74824431",
-     "zaman": "2026-12-31T20:15+00:00"
-    },
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "Balance of Power: Trump Sets 15% Copper Tariff",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSVd2NnkyZkZHUWZ4QTh2aHpMZUZlRXgxOEdraTJfUEo2bDFBa2kyMWNVRml6RTl0eEdPNjNPYjBXc0lZbXJKYUx5Zk1jb1lLcEphNzhGdmpSb3Z5djdzVlRIQ1FoRVc1VTNZc3g0SmFqekJoM2N0UFF6SE5rdmxxRUZSdmhFYTZmMG9hZi1kQjBKNG50cTMwWnFhNC1UNW1Hbnc?oc=5",
-     "zaman": "2026-12-31T20:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Russia , Ukraine trade accusations of breaking NY truce",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Reuters",
-    "irishtimes.com",
-    "northerndailyleader.com.au"
-   ],
-   "ilk": "2026-12-31T14:01+00:00",
-   "son": "2026-12-31T20:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
-     "zaman": "2026-12-31T14:01+00:00"
-    },
-    {
-     "kaynak": "irishtimes.com",
-     "baslik": "Russia and Ukraine trade accusations of breaking new year truce as 700 prisoners exchanged",
-     "link": "https://www.irishtimes.com/world/europe/2026/12/31/russia-and-ukraine-trade-accusations-of-breaking-new-year-truce-as-700-prisoners-exchanged/",
-     "zaman": "2026-12-31T18:00+00:00"
-    },
-    {
-     "kaynak": "northerndailyleader.com.au",
-     "baslik": "Russia , Ukraine trade accusations of breaking NY truce",
-     "link": "https://www.northerndailyleader.com.au/story/9415917/russia-ukraine-trade-accusations-of-breaking-ny-truce/",
-     "zaman": "2026-12-31T20:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Crude oil prices retreat from highs , India fuel price relief hinges on 2027 outlook",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -4056,39 +4016,6 @@
    ]
   },
   {
-   "baslik": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "Al Jazeera",
-    "BBC World"
-   ],
-   "ilk": "2026-12-31T14:01+00:00",
-   "son": "2026-12-31T22:01+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Dozens killed after avalanche buries village in Kashmir",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
-     "zaman": "2026-12-31T14:01+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "At least 65 killed after avalanche buries remote village in Indian-controlled Kashmir",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMlJEZjhybjl6MnQ5SHhmLTZ1cy12bVo0XzI1a0FRV2xSSzVaVldodW5yV0hsdnE0Yy1LZ01aNVc1M3JCNnFfSHlVX1FCdnotQlFoV0pfRlFlU1RSRzYySkpsZEhQVF93bkFYMUhob3pwYTRVY0RWYy1mcDRySlhCM2twWC1LS3NTM1BFWWFxYjVBSGJnUXhEcHRMdy1nTEF2bnpDN0JhU2pRbXNXbjM4OWhOa0xhUDBCbDlIYnVsbUEwUjNhR1RkcWo3UGZnRGZxT2QtODBpcDVNazA?oc=5",
-     "zaman": "2026-12-31T14:15+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-     "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-31T22:01+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Palestinian US citizen detained by Israel begins hunger strike, family says",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -4151,39 +4078,6 @@
      "baslik": "Trump signs US aviation safety bill after fatal air collision",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRHI1TzZ5YzdBdXh3ZnVEdnZQZ1NnMjJCY0VRdWloNWZNaWx5Z20wSUlqLWNVQWlUOVQ0Mmo5X0tKV2QxQnhFbVlnVEthRjhFRTZIa2VkYmI5Y1dsaE1sYm1jMzd0dlg1dUNZQUdELU1uLXlVd3p1SjRxVkQ2d2xaRUV6ZmZrWFBWNFRQODA4TEw0c3dKMU9Rdm5pOGdnb0IyVGdWZHBNV21vaGNsWUFyOUdaQ1g?oc=5",
      "zaman": "2026-12-31T20:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Guardian World",
-    "The Guardian",
-    "The New York Times"
-   ],
-   "ilk": "2026-12-31T14:31+00:00",
-   "son": "2026-12-31T20:31+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "The New York Times",
-     "baslik": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82TTR0M3hoay0wOXREWnduZk0yOUZTTzJFbjRLSmhWZHFDLWNfV2FYcGRXZzdPMnVrSDlqRmdHZ0NWMVhDWGdvdUVDMzc3SDBCbjczaGIxa0wwTWw5ZGhJSWF5cUJlN3NfOWQyU1UzTHVaR2NfWXRuSzVuMGVaS3c?oc=5",
-     "zaman": "2026-12-31T14:31+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
-     "link": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
-     "zaman": "2026-12-31T14:46+00:00"
-    },
-    {
-     "kaynak": "The Guardian",
-     "baslik": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRXBSVTNmOWQ5WWRGYnYzaHMyYjQ0RkwyZC1nTW53VWVuQTlOTTU4SkxEb3hjaXZqZ09KNjNrOE1oaWNkcHN6Q1hadXN5ZGlDR2thRkpVbVBIN0FmZm1feEQ1ZXFURGJfa2tkWDRvaHRkZ1h1dkc1YlR4N2hHa3dsV05OLW56V2pEaHJJU1E4UkFMRE9FQzA5bHR1TG9jRlpmYnVkUW82ektBc0thRi1BdTQ5aE1BVW82?oc=5",
-     "zaman": "2026-12-31T20:31+00:00"
     }
    ]
   },
@@ -4586,6 +4480,34 @@
      "baslik": "This tiny Asian country is set to be the first to fly tourists in air taxis",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTnlnYlNERWZXM2lzMEtEeGRwVDlYUkRqb2xjb2xpRmUyaG96OFRvUEV0YTdsYjkyRVJsbW1zb0NuMXNCWHp3MW1RS3RCOWJUcVZUWFI1VHZQUmFGcDJjOTdZcWpIREZRSE01aGxNVXp0LTR3dlFfWHF2V2JxdGVlUTZ30gGHAUFVX3lxTE5ZanNxR2pqUVE5LXVfRkRqTndXMlZlRE5YWThVaU0zdWQxUXFTVWFGMExKa3A4b0NCcmxsbHYxS0NJSDVNUHFQY0dCdHUtS3RWZ1cycm5YdWdGdXY4NUhXeUZFSmtJVE5mdjI1SnFmbmh1WU9pWFhkS0M0QndodFJad192ZU1mdw?oc=5",
      "zaman": "2026-12-31T16:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Saudi-led coalition says it intercepted Houthi cruise missile, two drones and explosive boat",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "Middle East Eye"
+   ],
+   "ilk": "2026-12-31T21:15+00:00",
+   "son": "2026-12-31T22:45+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "Saudi-led coalition says it intercepted Houthi missile, 2 drones targeting Saudi Arabia",
+     "link": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-houthi-missile-2-drones-targeting-saudi-arabia/4177513",
+     "zaman": "2026-12-31T21:15+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Saudi-led coalition says it intercepted Houthi cruise missile, two drones and explosive boat",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVVNKV2ZsN0t1UzU3UFBqSlpfc3JOam1VWnN4RVgzNHBPb1U3bVNVWVA2R3A1RFJGbXNZNDdmZWo0OWllYXRtNUZNRjhqemo0cnBaQlVBZDlib2x6QXg5alRwT3ZRdWtBdFhWQ0tqRjQ1RjhYdmVjS2w4WGVjSUhaLU51S2pkVXRKMXhsRnowTmZyTkVlWFh1ZTNvX1BZX0RKMmtJNjJ5c21xRXdpWDVmSVVQZnpJZnJWVnBha28tNHZUZFg5RlpkSQ?oc=5",
+     "zaman": "2026-12-31T22:45+00:00"
     }
    ]
   },
@@ -5293,6 +5215,34 @@
    ]
   },
   {
+   "baslik": "Balance of Power: Trump Sets 15% Copper Tariff",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-31T18:31+00:00",
+   "son": "2026-12-31T20:16+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Balance of Power: Trump Sets 15% Copper Tariff",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSVd2NnkyZkZHUWZ4QTh2aHpMZUZlRXgxOEdraTJfUEo2bDFBa2kyMWNVRml6RTl0eEdPNjNPYjBXc0lZbXJKYUx5Zk1jb1lLcEphNzhGdmpSb3Z5djdzVlRIQ1FoRVc1VTNZc3g0SmFqekJoM2N0UFF6SE5rdmxxRUZSdmhFYTZmMG9hZi1kQjBKNG50cTMwWnFhNC1UNW1Hbnc?oc=5",
+     "zaman": "2026-12-31T18:31+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "Balance of Power: Trump Sets 15% Copper Tariff",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSVd2NnkyZkZHUWZ4QTh2aHpMZUZlRXgxOEdraTJfUEo2bDFBa2kyMWNVRml6RTl0eEdPNjNPYjBXc0lZbXJKYUx5Zk1jb1lLcEphNzhGdmpSb3Z5djdzVlRIQ1FoRVc1VTNZc3g0SmFqekJoM2N0UFF6SE5rdmxxRUZSdmhFYTZmMG9hZi1kQjBKNG50cTMwWnFhNC1UNW1Hbnc?oc=5",
+     "zaman": "2026-12-31T20:16+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Stock Movers: Copper, Anthropic, Micron",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -5344,6 +5294,34 @@
      "kaynak": "kimt.com",
      "baslik": "The push is on for AI regulations and oversight . But who will it protect and who will it benefit ?",
      "link": "https://www.kimt.com/news/the-push-is-on-for-ai-regulations-and-oversight-but-who-will-it-protect-and/article_1e6d64dd-2a98-5380-b004-7f7d3b907bbd.html",
+     "zaman": "2026-12-31T20:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Russia , Ukraine trade accusations of breaking NY truce",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "irishtimes.com",
+    "northerndailyleader.com.au"
+   ],
+   "ilk": "2026-12-31T18:00+00:00",
+   "son": "2026-12-31T20:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "irishtimes.com",
+     "baslik": "Russia and Ukraine trade accusations of breaking new year truce as 700 prisoners exchanged",
+     "link": "https://www.irishtimes.com/world/europe/2026/12/31/russia-and-ukraine-trade-accusations-of-breaking-new-year-truce-as-700-prisoners-exchanged/",
+     "zaman": "2026-12-31T18:00+00:00"
+    },
+    {
+     "kaynak": "northerndailyleader.com.au",
+     "baslik": "Russia , Ukraine trade accusations of breaking NY truce",
+     "link": "https://www.northerndailyleader.com.au/story/9415917/russia-ukraine-trade-accusations-of-breaking-ny-truce/",
      "zaman": "2026-12-31T20:15+00:00"
     }
    ]
@@ -6181,120 +6159,6 @@
    ]
   },
   {
-   "baslik": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-31T15:45+00:00",
-   "son": "2026-12-31T16:31+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaEZWcEhCcElkZUtMczdsUHlLcjdLbTR5VVgyN0pKX3dGcUIydWxJLXktY0cyeEY2ekpLQWpUS1JQNVhLNFVKeFVkckJVcnVLWW8xRTg5R2tUWml3bmIwaC0yakdvY3NoQTFsQ2F2eHpuV051QzlUX3h4MHY4dWpTRTRaaXFKUDd3TXRqcDJSSzZzRkMyR2o3RFdWTnV0a3NCZ1EyODVUUXl1QWR1ZDlaZVp3?oc=5",
-     "zaman": "2026-12-31T15:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaEZWcEhCcElkZUtMczdsUHlLcjdLbTR5VVgyN0pKX3dGcUIydWxJLXktY0cyeEY2ekpLQWpUS1JQNVhLNFVKeFVkckJVcnVLWW8xRTg5R2tUWml3bmIwaC0yakdvY3NoQTFsQ2F2eHpuV051QzlUX3h4MHY4dWpTRTRaaXFKUDd3TXRqcDJSSzZzRkMyR2o3RFdWTnV0a3NCZ1EyODVUUXl1QWR1ZDlaZVp3?oc=5",
-     "zaman": "2026-12-31T16:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "France’s ID Card Agency Suspends Site After Cyberattack",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-31T15:45+00:00",
-   "son": "2026-12-31T16:31+00:00",
-   "hikaye": [
-    "siber-saldirilar",
-    "fransa-siyaset"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "France’s ID Card Agency Suspends Site After Cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMFBpQkc5Y3ZPSjRURmRWcUY3ZUNhTGRFWkxtNF9NTDdxYkxqMnVrV2E2ZTNZRkF1eXBSWVZTd3pZcDlyeFgxZ2I0VV9ZM1ZuamV2RGt5bGVEak5ERzBWc1phanpiU2tRVmw2a0tQeHV2ME5pWUdrbU1zSDE2dkZIblBVUC1TX0NEbEFPaV9DbHpiaV9fQ1hxWFdaRVR1aW5FTDlmUW5iZFFydw?oc=5",
-     "zaman": "2026-12-31T15:45+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "France’s ID Card Agency Suspends Site After Cyberattack",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMFBpQkc5Y3ZPSjRURmRWcUY3ZUNhTGRFWkxtNF9NTDdxYkxqMnVrV2E2ZTNZRkF1eXBSWVZTd3pZcDlyeFgxZ2I0VV9ZM1ZuamV2RGt5bGVEak5ERzBWc1phanpiU2tRVmw2a0tQeHV2ME5pWUdrbU1zSDE2dkZIblBVUC1TX0NEbEFPaV9DbHpiaV9fQ1hxWFdaRVR1aW5FTDlmUW5iZFFydw?oc=5",
-     "zaman": "2026-12-31T16:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "The AI Story Is Getting Weird",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Bloomberg",
-    "Bloomberg.com"
-   ],
-   "ilk": "2026-12-31T16:01+00:00",
-   "son": "2026-12-31T16:31+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "Bloomberg",
-     "baslik": "The AI Story Is Getting Weird",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUUtlcmFGd1pjMHBiVzhTOExoS05lVmpKTV9oZkVweW1iNUVwZXNBdldWVkRGeXlBdm5sU0dESlUxeWpsVGRGelNVQ09RWmNmX255SGVVZnBKVjFNUFhsVll1LVRYNEIxY0JFaTdKaFRjOU9ZRHNzdThEQUlzaXdaT3FTSmdGOXJTQ1Bn?oc=5",
-     "zaman": "2026-12-31T16:01+00:00"
-    },
-    {
-     "kaynak": "Bloomberg.com",
-     "baslik": "The AI Story Is Getting Weird",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUUtlcmFGd1pjMHBiVzhTOExoS05lVmpKTV9oZkVweW1iNUVwZXNBdldWVkRGeXlBdm5sU0dESlUxeWpsVGRGelNVQ09RWmNmX255SGVVZnBKVjFNUFhsVll1LVRYNEIxY0JFaTdKaFRjOU9ZRHNzdThEQUlzaXdaT3FTSmdGOXJTQ1Bn?oc=5",
-     "zaman": "2026-12-31T16:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Google says cutting-edge AI code stolen in Christmas hack",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BBC Business",
-    "BBC World"
-   ],
-   "ilk": "2026-12-31T16:31+00:00",
-   "son": "2026-12-31T16:31+00:00",
-   "hikaye": [
-    "yz-ekonomisi",
-    "siber-saldirilar"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "Google says cutting-edge AI code stolen in Christmas hack",
-     "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-31T16:31+00:00"
-    },
-    {
-     "kaynak": "BBC Business",
-     "baslik": "Google says cutting-edge AI code stolen in Christmas hack",
-     "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-31T16:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "15 casseroles you will be glad you made extra of on New Year Day | National News",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -6495,6 +6359,120 @@
      "baslik": "Trade pacts , export diversification to shape India trade growth in 2027 amid widening deficit",
      "link": "http://www.bignewsnetwork.com/news/279535643/trade-pacts-export-diversification-to-shape-india-trade-growth-in-2027-amid-widening-deficit",
      "zaman": "2026-12-31T16:00+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-31T15:45+00:00",
+   "son": "2026-12-31T16:31+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaEZWcEhCcElkZUtMczdsUHlLcjdLbTR5VVgyN0pKX3dGcUIydWxJLXktY0cyeEY2ekpLQWpUS1JQNVhLNFVKeFVkckJVcnVLWW8xRTg5R2tUWml3bmIwaC0yakdvY3NoQTFsQ2F2eHpuV051QzlUX3h4MHY4dWpTRTRaaXFKUDd3TXRqcDJSSzZzRkMyR2o3RFdWTnV0a3NCZ1EyODVUUXl1QWR1ZDlaZVp3?oc=5",
+     "zaman": "2026-12-31T15:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaEZWcEhCcElkZUtMczdsUHlLcjdLbTR5VVgyN0pKX3dGcUIydWxJLXktY0cyeEY2ekpLQWpUS1JQNVhLNFVKeFVkckJVcnVLWW8xRTg5R2tUWml3bmIwaC0yakdvY3NoQTFsQ2F2eHpuV051QzlUX3h4MHY4dWpTRTRaaXFKUDd3TXRqcDJSSzZzRkMyR2o3RFdWTnV0a3NCZ1EyODVUUXl1QWR1ZDlaZVp3?oc=5",
+     "zaman": "2026-12-31T16:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "France’s ID Card Agency Suspends Site After Cyberattack",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-31T15:45+00:00",
+   "son": "2026-12-31T16:31+00:00",
+   "hikaye": [
+    "siber-saldirilar",
+    "fransa-siyaset"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "France’s ID Card Agency Suspends Site After Cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMFBpQkc5Y3ZPSjRURmRWcUY3ZUNhTGRFWkxtNF9NTDdxYkxqMnVrV2E2ZTNZRkF1eXBSWVZTd3pZcDlyeFgxZ2I0VV9ZM1ZuamV2RGt5bGVEak5ERzBWc1phanpiU2tRVmw2a0tQeHV2ME5pWUdrbU1zSDE2dkZIblBVUC1TX0NEbEFPaV9DbHpiaV9fQ1hxWFdaRVR1aW5FTDlmUW5iZFFydw?oc=5",
+     "zaman": "2026-12-31T15:45+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "France’s ID Card Agency Suspends Site After Cyberattack",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMFBpQkc5Y3ZPSjRURmRWcUY3ZUNhTGRFWkxtNF9NTDdxYkxqMnVrV2E2ZTNZRkF1eXBSWVZTd3pZcDlyeFgxZ2I0VV9ZM1ZuamV2RGt5bGVEak5ERzBWc1phanpiU2tRVmw2a0tQeHV2ME5pWUdrbU1zSDE2dkZIblBVUC1TX0NEbEFPaV9DbHpiaV9fQ1hxWFdaRVR1aW5FTDlmUW5iZFFydw?oc=5",
+     "zaman": "2026-12-31T16:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "The AI Story Is Getting Weird",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com"
+   ],
+   "ilk": "2026-12-31T16:01+00:00",
+   "son": "2026-12-31T16:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "The AI Story Is Getting Weird",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUUtlcmFGd1pjMHBiVzhTOExoS05lVmpKTV9oZkVweW1iNUVwZXNBdldWVkRGeXlBdm5sU0dESlUxeWpsVGRGelNVQ09RWmNmX255SGVVZnBKVjFNUFhsVll1LVRYNEIxY0JFaTdKaFRjOU9ZRHNzdThEQUlzaXdaT3FTSmdGOXJTQ1Bn?oc=5",
+     "zaman": "2026-12-31T16:01+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "The AI Story Is Getting Weird",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUUtlcmFGd1pjMHBiVzhTOExoS05lVmpKTV9oZkVweW1iNUVwZXNBdldWVkRGeXlBdm5sU0dESlUxeWpsVGRGelNVQ09RWmNmX255SGVVZnBKVjFNUFhsVll1LVRYNEIxY0JFaTdKaFRjOU9ZRHNzdThEQUlzaXdaT3FTSmdGOXJTQ1Bn?oc=5",
+     "zaman": "2026-12-31T16:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Google says cutting-edge AI code stolen in Christmas hack",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BBC Business",
+    "BBC World"
+   ],
+   "ilk": "2026-12-31T16:31+00:00",
+   "son": "2026-12-31T16:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi",
+    "siber-saldirilar"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "BBC World",
+     "baslik": "Google says cutting-edge AI code stolen in Christmas hack",
+     "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-31T16:31+00:00"
+    },
+    {
+     "kaynak": "BBC Business",
+     "baslik": "Google says cutting-edge AI code stolen in Christmas hack",
+     "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-31T16:31+00:00"
     }
    ]
   },
@@ -6803,6 +6781,32 @@
      "baslik": "Mining shares rally as Trump copper tariffs send prices rising | Dumbarton and Vale of Leven Reporter",
      "link": "https://www.dumbartonreporter.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising/",
      "zaman": "2026-12-31T14:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Real Madrid forward Endrick has a left foot fracture and will undergo surgery",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "Reuters"
+   ],
+   "ilk": "2026-12-31T18:31+00:00",
+   "son": "2026-12-31T22:45+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Reuters",
+     "baslik": "Endrick has foot fracture and faces surgery, Real Madrid says",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRXUtME5kWDFObFdTYkRBNGJjZUpWeU4wMF9hQUptdmJjM3RTVnQtYzQ4amFCWUFmLWx2Zi1CbEhINWZBYWktMVFlbUJnRm1td2FodW9qWGJnYldzUVBqNldYX0JUb0syZFcwUHhEU1JtdWFCNzZSRDRSQ2ZheXpueTd6RlVBUmxsMmtFNkw2Snh4VjItb1FaQ2JibTJrRWlsNEVF?oc=5",
+     "zaman": "2026-12-31T18:31+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "Real Madrid forward Endrick has a left foot fracture and will undergo surgery",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdk5ZWG9CUlNObjZETDZuRzFibXZRMEEydkVRYXJfbDc1MlhzTWFyaDRDRC0wazV0WVVHZ1M1bXJKVnJ6WVFtdGVudkstRGg3cmQteUZvZEprLU5mUmxRb21kSkR6QVlSMzNDY3RhYmZ3b29ITjV3MC1UMW5rNlFqdWZCOUVfMTBQM2g5NkZtdw?oc=5",
+     "zaman": "2026-12-31T22:45+00:00"
     }
    ]
   },
@@ -7566,32 +7570,6 @@
      "kaynak": "stcatharinesstandard.ca",
      "baslik": "We got a copy of a scammer computer drive . This is what it revealed",
      "link": "https://www.stcatharinesstandard.ca/business/we-got-a-copy-of-a-scammer-s-computer-drive-this-is-what-it-revealed/article_15c1f93e-08c9-5817-b978-9878dc72cce4.html",
-     "zaman": "2026-12-31T20:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Column : China - Latin America cooperation this year : a chapter of mutual benefit across mountains and seas",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "caribbeanherald.com",
-    "shanghainews.net"
-   ],
-   "ilk": "2026-12-31T16:30+00:00",
-   "son": "2026-12-31T20:15+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "shanghainews.net",
-     "baslik": "Column : China - Latin America cooperation this year : a chapter of mutual benefit across mountains and seas",
-     "link": "http://www.shanghainews.net/news/279535718/column-china-latin-america-cooperation-this-year-a-chapter-of-mutual-benefit-across-mountains-and-seas",
-     "zaman": "2026-12-31T16:30+00:00"
-    },
-    {
-     "kaynak": "caribbeanherald.com",
-     "baslik": "Column : China - Latin America cooperation this year : a chapter of mutual benefit across mountains and seas",
-     "link": "http://www.caribbeanherald.com/news/279535718/column-china-latin-america-cooperation-this-year-a-chapter-of-mutual-benefit-across-mountains-and-seas",
      "zaman": "2026-12-31T20:15+00:00"
     }
    ]
