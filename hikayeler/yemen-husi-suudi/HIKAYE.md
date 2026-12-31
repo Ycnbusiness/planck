@@ -34,6 +34,7 @@ _Doldurulacak._
 | 2026-12-26 | Suudi makamları | Riyad bölgesinde önlenen, Husilere atfedilen füzenin parçaları iki kadını öldürdü; havalimanlarında resmî durdurma yok | − | yüksek | orta | AA, US News/AP, Reuters |
 | 2026-12-27 | Husiler / Suudi koalisyonu | Husiler bir Suudi santraline saldırı iddia etti; koalisyon üç İHA düşürdü; Husi TV Suudi saldırısında 18 ölü bildirdi | tırmanma | bedelli | orta | Reuters, AA, MEE |
 | 2026-12-29 | Suudi koalisyonu / Husiler | Husi sağlık yetkililerine göre Muha'ya Suudi hava saldırısında 37 ölü; ardından Husiler Suudi enerji tesislerine ve Abha havalimanına dört saldırı iddia etti, bütün Suudi Kızıldeniz limanları için tahliye çağrısı yaptı; Suudi sivil savunması Cizan'da tehlike uyarısı verip kaldırdı | tırmanma (hedef kümesi limanlar + havalimanı) | bedelli (saldırı) / bedelsiz (tahliye çağrısı) | orta | AA, Al Jazeera, Reuters, MEE, Times of Israel, Xinhua, AAP |
+| 31.12.2026 | Husiler / Suudi koalisyonu | Husiler Riyad'da Mecdul Kulesi için tahliye çağrısı yaptı; sivil savunma uyarı verip kaldırdı; koalisyon Riyad bölgesine atılan balistik füzeyi düşürdü; hasar/yaralı bildirilmedi | yukarı (başkent) | bedelli (füze) | orta | Anadolu, AFP (Newswav), Reuters, MEE |
 
 ## Denge
 (09.12, ayrı Güç Okuma) Durdurmama ağır basıyor: karar veren açık kalmaktan kazanıyor. Bunu bozabilecek olan, Husilerin kulelerden havalimanına dönmesi.

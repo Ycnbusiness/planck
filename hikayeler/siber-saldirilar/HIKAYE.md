@@ -45,6 +45,7 @@ Kasım'da Batı'da kamu ve ticari altyapıya peş peşe siber olaylar yaşandı:
 | 2026-12-29 | Vodafone | Dijital iş biriminin Noel öncesi siber saldırıya uğradığını açıkladı | yükseliş | — | zayıf | Reuters, AP/NY Daily News |
 | 2026-12-29 | Google | Bir saldırganın test ortamındaki ihlalde iki Gemini modelinin kodunu çaldığını açıkladı | + | yüksek (şirket kabulü) | orta | Reuters, CNBC, Bloomberg, Yahoo Finance |
 | 2026-12-29 | Hollanda'da üç banka | Siber güvenlik tehditleri nedeniyle çevrim içi hizmetlerini kısıtladı | + | orta | zayıf | Reuters, Anadolu |
+| 30–31.12.2026 | Fransa/İtalya hükümetleri, Wyoming | Fransa Başbakanı benzeri görülmemiş siber saldırı dalgası dedi; İtalya ile YZ destekli saldırı uyarısı; Wyoming olağanüstü hal ilan etti | yukarı | bedelli (olağanüstü hal) | orta | DW, Bloomberg, ABC News, BleepingComputer |
 
 ## Denge
 Atıf yönüne hafif eğilim: olay sıklığı artıyor ve gemi hack soruşturması İran'ı adıyla gündeme getirdi; ama resmî atıf süreçleri haftalar-aylar sürüyor ve son üç olayın hiçbirinde atıf yok.

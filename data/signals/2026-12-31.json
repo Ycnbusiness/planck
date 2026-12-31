@@ -1,0 +1,227 @@
+{
+ "date": "2026-12-31",
+ "scan_window": "30.12 07:00 → 31.12 09:40 TSİ",
+ "yontem": "Yöntem v2.2",
+ "hakem": {
+  "vadesi_gelen": [
+   "nv-4",
+   "pb-2026-W46-2",
+   "pk-2026-11-18-brent-90-yilsonu",
+   "pk-2026-11-18-brent-100-dokunma",
+   "pk-2026-11-27-iran-gaz-resmi",
+   "pk-2026-12-06-suudi-havalimani",
+   "pb-2026-12-06-thy-suudi",
+   "pk-2026-12-07-lges-uretim"
+  ],
+  "kapanan": [],
+  "not": "Hepsinin son tarihi bugün (31.12); pencere gün sonunda kapanıyor. Brent uzlaşması ve SOX kapanışı bu akşam belli olacak; 01.01 taramasında kapatılacak. Bu sabaha kadar: Riyad/Cidde/Dammam'da resmî uçuş durdurması ve THY Suudi iptali yok; Rusya–Ukrayna genel ateşkesi yok (yalnız yılbaşı tatil ateşkesi)."
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 2,
+  "yesil": 4,
+  "not": "2031 endekslerinde değişim yok. Ana akış: akaryakıt ÖTV dondurması + motorin indirimi (petrol-akaryakit hikâyesi; son iki gün ana akışta değildi), pb-2026-11-11-motorin-90 24→60 (S×K 4,67) → Olay ve Cevap + Reel. Story: Fed tutanakları, pk-2026-12-05-fed-ocak-artirim 38→50 (S×K 0,98). Dosya: 5 madde. Görev metni v1 (pekibiz.js, |Δ|×bağ×etki ≥12) diyor; önceki günler gibi TARAMA.md güncel kuralları (olaycevap2.js, S×K) uygulandı; görev formülüyle ÖTV olayı 216, Fed 88 — yönlendirme değişmiyor. Elenen: Google Gemini ihlali sonrası Anthropic'e başarısız saldırı girişimi (Reuters özel, tek kaynak zinciri; ayrıca çıkar çatışması — Planck'i Claude hazırlıyor), ABD'nin İran'a yeni saldırı ihtimali (Axios/Tucker Carlson, tek zincir), CIA Küba değerlendirmesi (tek dağıtım ağı), Pentagon Çin askerî gücü raporu (zayıf sinyal; Tayvan soruları oynamadı), NSA kırılgan şifreleme algoritmaları listesi (pk-2026-12-03-pqc-federal-talimat'a dokunuyor ama bağlayıcı talimat değil; zayıf sinyal), Çin imalat PMI üçüncü ay daralma (zayıf sinyal). Not: risks.json ile sicil arasında catisma (91/89) ve siber (49/48) farkı önceden var; bu taramada dokunulmadı, akşam turu eşitlemeli."
+ },
+ "events": [
+  {
+   "id": "akaryakit-otv-dondurma-motorin-indirim",
+   "class": "SARI",
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-11-11-motorin-90": [
+     24,
+     60
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 1.56,
+   "K": 3,
+   "onem": 4.67,
+   "turkiye_bagi": 2,
+   "etki": 3,
+   "onem_gorev_formulu": "|Δ| 36 × bağ 2 × etki 3 = 216 (sicil sorusunda)",
+   "event": "31.12 Resmî Gazete: 12186 sayılı Cumhurbaşkanı Kararı ile benzin, motorin ve LPG maktu ÖTV'sine Ocak–Haziran 2027 otomatik ÜFE artışı uygulanmayacak (4 Ocak yürürlük). Aynı gün motorine 3,26 TL indirim; İstanbul ≈85,66–85,94 TL.",
+   "rationale": "Fiyat 90 TL eşiğinin ≈%4,5 altına indi ve Ocak'taki vergi kaynaklı yukarı itiş kalktı. Motor 65 (aylık oynaklık ≈%7, kur kayması ≈%1,5), Claude −5 (Körfez tanker saldırıları) → 60. Eski 24 Brent–pompa eşlemesine dayanıyordu; pompa fiyatı Brent ≈90 $'da bile eşiğin altına indi. S=|logit .60 − logit .24|=1,56; K 3 → ana akış (Olay ve Cevap + Reel). 2031 enerji endeksi değişmedi (vergi kararı yapısal değil).",
+   "sources": [
+    "https://www.ntv.com.tr/ntvpara/sigara-ve-akaryakitta-otv-duzenlemesi-yeni-vergi-oranlari-belli-oldu-1758057",
+    "https://www.sozcu.com.tr/akaryakitta-otv-artisina-6-aylik-fren-p395059",
+    "https://www.patronlardunyasi.com/akaryakit-ve-sigaradaki-maktu-otvye-2027nin-ilk-yarisinda-uretici-enflasyonuna-bagli-otomatik-artis-yapilmayacak",
+    "https://www.sporx.com/ocak-2027-akaryakit-otv-zammi-yapilmayacak-karar-resmi-gazete-de-benzin-ve-motorine-zam-gelecek-mi-SXHBQ1189494SXQ",
+    "https://www.ntv.com.tr/ntvpara/motorine-3-lira-26-kurus-indirim-1758024",
+    "https://www.ekoturk.com/gundem/motorinde-beklenen-indirim-kesinlesti",
+    "https://www.milligazete.com.tr/depoyu-dolduracaklar-dikkat-motorine-yilin-son-indirimi-yapildi",
+    "https://www.referandom.com/ekonomi/akaryakit-otv-zammi",
+    "https://www.diken.com.tr/motorin-ve-benzine-indirim-yok-otv-zammi-var/"
+   ],
+   "cikti": "posts/2026-12-31-akaryakit-otv-motorin"
+  },
+  {
+   "id": "fed-tutanak-artirim",
+   "class": "SARI",
+   "risk": "abd-ekonomi",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-05-fed-ocak-artirim": [
+     38,
+     50
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.49,
+   "K": 2,
+   "onem": 0.98,
+   "turkiye_bagi": 1,
+   "etki": 2,
+   "event": "30.12 Fed Aralık tutanakları: katılımcıların neredeyse tamamı ek artırımı uygun gördü, birkaçı 50 bp'yi tartıştı; Dow −%0,98 (50.000 altı), S&P −%0,84, üçüncü düşüş günü; 10 yıllık ≈%5,06; dolar endeksi 22 ayın zirvesi (107,02). Sonraki FOMC 26–27 Ocak.",
+   "rationale": "Editör düzeltmesi: piyasa fiyatlaması (CME ~%85) yalnız tek C katmanı aktarımla doğrulandı; Motor yükseltilmedi. Motor 40 (taban ritim + tutanak), Claude +10 → 50 (LR ≈1,6). S 0,49 × K 2 = 0,98 → Story + Dosya.",
+   "sources": [
+    "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+    "https://thecompanychronicle.com/story/stocks-fall-fed-minutes-two-officials-half-point-hike-december-30-2026",
+    "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/",
+    "CNBC + Guardian (akış kümesi): Fed officials see further rate hikes amid US inflation concern, minutes show"
+   ],
+   "cikti": "posts/2026-12-31-fed-tutanak-story"
+  },
+  {
+   "id": "husi-riyad-kule-fuze",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-12-30-tr-havayolu-suudi": [
+     27,
+     31
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.19,
+   "K": 3,
+   "onem": 0.57,
+   "turkiye_bagi": 2,
+   "etki": 3,
+   "event": "31.12 sabah: Husiler Riyad'daki Mecdul Kulesi için tahliye çağrısı yaptı; Suudi sivil savunması Riyad'da uyarı verip kaldırdı; koalisyon Riyad bölgesine atılan balistik füzeyi düşürdü; AFP muhabiri patlama sesi duydu; hasar/yaralı bildirilmedi; Riyad havalimanında aksama haberi yok.",
+   "rationale": "Hedef başkente kaydı; LR 1,2: 27→31. Hikâye dün ana akıştaydı; Story eşiğinde ama Story Fed'e ayrıldı → Dosya.",
+   "sources": [
+    "https://www.aa.com.tr/en/middle-east/saudi-arabia-briefly-issues-warning-for-riyadh-amid-houthi-threat-to-strike-commercial-tower/4176349",
+    "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-ballistic-missile-targeting-riyadh-region/4176356",
+    "https://newswav.com/article/explosion-heard-in-saudi-capital-after-houthis-threaten-iconic-tower-A2612_3ZeeaX",
+    "Reuters + MEE (akış kümesi): Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile"
+   ],
+   "cikti": "posts/2026-12-31-gunun-dosyasi"
+  },
+  {
+   "id": "rusya-ukrayna-yilbasi-ateskes-bae",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-06-dortlu-muzakere": [
+     26,
+     30
+    ],
+    "on-catisma-rusya-ateskes": [
+     14,
+     14
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.17,
+   "K": 1,
+   "onem": 0.17,
+   "turkiye_bagi": 1,
+   "etki": 2,
+   "event": "Yılbaşı ateşkesi cephe boyunca yürürlüğe girdi; takasın son aşaması yapıldı; Kremlin Ocak'ta BAE'de yeni görüşme turu üzerinde ABD ile anlaşıldığını söyledi.",
+   "rationale": "Dörtlü tur sorusu LR 1,2 (Avrupa katılımı belirsiz). Genel ateşkes sorusu değişmedi. Dosya maddesi.",
+   "sources": [
+    "Anadolu, BBC, Euronews (akış): US-brokered New Year ceasefire between Russia and Ukraine comes into effect",
+    "Anadolu + Reuters (akış): Putin, Trump agreed on fresh round of Ukraine peace talks in UAE in January, Kremlin says",
+    "AP + Kyiv Independent (akış): third stage of large-scale swap"
+   ],
+   "cikti": "posts/2026-12-31-gunun-dosyasi"
+  },
+  {
+   "id": "avrupa-siber-dalga",
+   "class": "YEŞİL",
+   "risk": "siber",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-W46-1": [
+     40,
+     40
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.0,
+   "K": 2,
+   "onem": 0.0,
+   "turkiye_bagi": 1,
+   "etki": 2,
+   "event": "Fransa Başbakanı benzeri görülmemiş siber saldırı dalgası dedi; Fransa ve İtalya YZ destekli saldırı uyarısı; Wyoming olağanüstü hal; Woolworths saldırı maliyeti 647 milyon $.",
+   "rationale": "Eğilimi doğruluyor, Türkiye sorusunu oynatmıyor. Dosya (bağlam).",
+   "sources": [
+    "DW (akış): France under 'unprecedented' wave of cyberattacks: PM",
+    "Bloomberg (akış): France, Italy Warn of Unprecedented AI-Fueled Cyberattacks",
+    "ABC News + BleepingComputer (akış): Wyoming declares state of emergency"
+   ],
+   "cikti": "posts/2026-12-31-gunun-dosyasi"
+  },
+  {
+   "id": "kuba-istihbarat-tartisma",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-12-28-disisleri-kuba": [
+     50,
+     50
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.0,
+   "K": 1,
+   "onem": 0.0,
+   "turkiye_bagi": 1,
+   "etki": 1,
+   "event": "Reuters: ABD Başkanı Küba'dan İran yapımı İHA tehdidine işaret eden İsrail istihbaratıyla bilgilendirildi; İsrail Başbakanı haberi olmadığını söyledi.",
+   "rationale": "Gerekçe tartışması, yeni askerî adım yok. CIA değerlendirmesi iddiası tek dağıtım ağında, kullanılmadı.",
+   "sources": [
+    "Reuters + CNBC (akış): EXCLUSIVE: Trump was briefed on Israeli intelligence suggesting Cuba threat",
+    "France 24 (akış): Netanyahu denies knowledge of Israeli intelligence sharing",
+    "Al Jazeera (akış): Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba"
+   ],
+   "cikti": "posts/2026-12-31-gunun-dosyasi"
+  }
+ ],
+ "editor": "Ayrı editör alt çalıştırması (31.12 sabah): üç aday DÜZELT → uygulandı (Fed 60→50, motorin fiyatı Avrupa Yakası tek değer, belirsizlik etiketi, siber soru metni sicille hizalandı, iddia/olgu dili)."
+}

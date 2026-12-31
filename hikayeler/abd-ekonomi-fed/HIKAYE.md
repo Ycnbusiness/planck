@@ -39,6 +39,7 @@ Fed, enflasyon yeniden hızlanırken faiz artırımına yöneliyor. Ekim tutanak
 | 2026-12-18 | NY Fed (Williams) | YZ kaynaklı enflasyon nedeniyle faizin muhtemelen yükselmesi gerektiğini söyledi | şahin | düşük | orta | CNBC, Bloomberg |
 | 23.12 | ABD Ticaret Bakanlığı | Kasım PCE yıllık %3,8, beklentinin üstünde | artırım baskısı↑ | bedelli (resmî veri) | orta | CNBC, AA, Reuters |
 | 2026-12-23 | BEA / Conference Board | Kasım PCE yıllık %3,8'de kaldı (beklentinin üstünde); Aralık tüketici güveni 92,2'ye düştü (beklenti 102) | − | yüksek (resmî veri) | ağır | CNBC, AA, Bloomberg, Fast Company |
+| 30.12.2026 | FOMC tutanakları | Katılımcıların neredeyse tamamı ek artırımı uygun gördü; birkaçı 50 bp tartıştı; endeksler üçüncü gün düştü, 10 yıllık ≈%5,06, dolar endeksi 22 ayın zirvesi | yukarı (Ocak artırımı) | bedelsiz (söz) ama kurumsal | orta | Yahoo Finance/Reuters, Eurasia Business News/AP, The Company Chronicle |
 
 ## Denge
 05.12: 9 Aralık artırımı için denge değişmedi (artış yönü ağır). Ocak sorusu (%28) için denge aşağı: istihdam −6 bin ve −78 bin revizyon bedelli veri; karşı ağırlık PCE %3,8.
