@@ -41,5 +41,5 @@ Her haber bir hikâyeye bağlanır; yoksa yeni hikâye açılır (TARAMA §0a). 
 | [Türkiye–İran gaz sözleşmesi](turkiye-iran-gaz/HIKAYE.md) | enerji | 2 açık / 2 | 1 | 2026-11-28 |
 | [Türkiye iç siyaseti](turkiye-siyaset/HIKAYE.md) | kurumlar | 0 açık / 0 | 0 | 2026-12-09 |
 | [Uzay: Starship ve ay programı](uzay-starship/HIKAYE.md) | uzay | 1 açık / 2 | 0 | 2026-12-22 |
-| [Husi–Suudi cephesi](yemen-husi-suudi/HIKAYE.md) | catisma | 3 açık / 3 | 9 | 2026-12-31 |
+| [Husi–Suudi cephesi](yemen-husi-suudi/HIKAYE.md) | catisma | 4 açık / 4 | 10 | 2026-12-31 |
 | [Yapay zekâ ekonomisi: yatırım dalgası, piyasa, istihdam](yz-ekonomisi/HIKAYE.md) | teknoloji | 5 açık / 5 | 4 | 2026-12-30 |

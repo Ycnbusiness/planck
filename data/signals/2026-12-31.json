@@ -323,6 +323,39 @@
     "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump",
     "BBC + Guardian (akış, 31.12): US bans Chinese car sales until at least 2042, Trump signs bill"
    ]
+  },
+  {
+   "id": "husi-kizildeniz-mayin",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-11-15-kizildeniz-turk-gemi": [
+     13,
+     17
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.32,
+   "K": 3,
+   "onem": 0.95,
+   "turkiye_bagi": 2,
+   "etki": 3,
+   "onem_gorev_formulu": "|Δ| 4 × bağ 2 × etki 3 = 24 (v1 formülü ≥12 der; önceki turlar gibi TARAMA v2.2 S×K uygulandı → 0,95, Story/Dosya bandı)",
+   "event": "31.12 öğleden sonra: Suudi liderliğindeki koalisyon, Husilerin güney Kızıldeniz'e serbest sürüklenen deniz mayınları bırakmaya başladığını açıkladı. Koalisyon iddiası; bağımsız teyit yok.",
+   "rationale": "Sürüklenen mayın bayrak ayırt etmez, sorunun kriteri mayını kapsıyor; ticari gemiye isabet haberi yok. LR 1,4: 13→17. S=0,32 × K 3 = 0,95 → Dosya (Story saati geçti). 2031 çatışma endeksi değişmedi. Not: sayfalar WebFetch izni olmadığı için okunamadı; iki kaynak şartı akış kümesindeki üç farklı yayıncıyla (Anadolu, Reuters, Middle East Eye) karşılandı, metin yalnız başlıktaki iddiayla sınırlı tutuldu (mayın sayısı gibi ayrıntı yazılmadı).",
+   "sources": [
+    "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-houthis-deploying-drifting-naval-mines-in-southern-red-sea/4177178",
+    "Reuters (akış, 31.12 14:31 UTC): Saudi-led coalition says Yemen Houthis have begun laying naval mines in southern Red Sea",
+    "Middle East Eye (akış, 31.12 16:15 UTC)"
+   ],
+   "cikti": "posts/2026-12-31-gunun-dosyasi-aksam"
   }
  ],
  "editor": "Ayrı editör alt çalıştırması (31.12 sabah): üç aday DÜZELT → uygulandı (Fed 60→50, motorin fiyatı Avrupa Yakası tek değer, belirsizlik etiketi, siber soru metni sicille hizalandı, iddia/olgu dili).",
@@ -330,5 +363,10 @@
   "pencere": "31.12 09:40 → 12:30 TSİ (görev: 04:00 sonrası; sabahın işlediği 6 olay tekrar işlenmedi)",
   "kirmizi": 0,
   "not": "Ana akış adayı yok. ABD–İran saldırı değerlendirmesi Dosya'ya 1. madde olarak eklendi (posts/2026-12-31-gunun-dosyasi-ogle, 8 sayfa); sabahın onaylı sürümü posts/2026-12-31-gunun-dosyasi'nda yedek. Editör notu: on-enerji-brent-80 10.11'den (Brent 92 $) beri güncellenmemişti, Brent ~84 $'a inerken sayı sabit kaldı; sicil bu soruyu yeniden değerlendirmeli (Yusuf'a iletilecek)."
+ },
+ "aksam": {
+  "pencere": "31.12 12:30 → 20:05 TSİ",
+  "kirmizi": 0,
+  "not": "Tek yeni risk hareketi: Kızıldeniz mayın iddiası (pb-2026-11-15-kizildeniz-turk-gemi 13→17), Dosya'ya 3. madde olarak eklendi → posts/2026-12-31-gunun-dosyasi-aksam (9 sayfa); öğle sürümü yedek. Elenen (zayıf sinyal / haber kapısı <4): İran Dışişleri'nin 'savaşa hazırız' açıklaması (bedelsiz söylem; abd-iran hikâyesine rüzgâr), Xi'nin yılbaşı mesajında Tayvan çağrısı (rutin), S&P 500'ün 2011'den beri en uzun düşüş serisine yaklaşması, Hollanda Merkez Bankası'nın bankalarda siber olay artışı uyarısı, 2026 kripto hırsızlığının 10 milyar dolarla rekor olması (CNBC, tek yayıncı), Keşmir çığı (65 ölü), Sırbistan fabrika patlamaları. risks.json–sicil farkı (çatışma 91/89, siber 49/48) çözülmedi: hangisinin doğru olduğuna kayıttan karar verilemedi, Yusuf'a bırakıldı."
  }
 }
