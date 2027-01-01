@@ -91,6 +91,7 @@ ABD ile İran arasındaki savaş Nisan 2026 ateşkesine rağmen düşük yoğunl
 | 31.12 | ABD Başkanı (NYT/Axios'a göre) | İran'a büyük saldırılara dönmeyi değerlendiriyor, 30.12 üst düzey toplantı; karar yok | tırmanma | bedelsiz (haber, resmî adım yok) | orta | Reuters/Arab News, Al Jazeera |
 | 31.12 | İran ordusu | iki gecede 13 tankerin Hürmüz'de mayına çarpıp yandığını iddia etti; bağımsız teyit yok | tırmanma | bedelli değil (iddia) | düşük | IRNA/AA (Ensonhaber), Al Jazeera |
 | 31.12 | İran Dışişleri | ABD saldırıları yeniden başlatırsa savaşa hazır olduğunu söyledi | tırmanma | bedelsiz | zayıf | Reuters, AP (akış) |
+| 2026-12-31 | ABD Başkanı / İran DB | Trump 'yakın bir şey yok' dedi; İran 'savaşa hazırız' dedi; petrol günü %5–7 yukarı kapattı | gerilim ↑ | bedelsiz (söz) | orta | Bloomberg, Al Jazeera, Reuters, CNBC (akış) |
 
 ## Denge
 Olumsuz sinyaller ağır basıyor: iki taraf da sahada bedelli adımlar atıyor (saldırılar), olumlu sinyaller yalnız sözlü (10 Kasım 'savaş bitti' beyanı). Ateşkes sorusu 18→10'a indi (03.12); iki taraf da sahada bedelli adımlar atıyor, arabuluculukta yeni tarih yok. Bu yön, arabulucudan tarih gelene kadar değişmez görünüyor.

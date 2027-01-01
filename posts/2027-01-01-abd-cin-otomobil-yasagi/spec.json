@@ -1,0 +1,82 @@
+{
+ "date": "1 OCAK 2027",
+ "tag": "ABD · Çin · Ticaret",
+ "haber": {
+  "title": "ABD, Çin otomobillerini en az 15 yıl yasakladı",
+  "text": "ABD Başkanı 31 Aralık'ta Çin otomobillerinin ABD'ye girişini en az 15 yıl yasaklayan yasayı imzaladı. Aynı gün Kanada'dan gelen araç ve parçalara uygulanan tarifenin yüzde 35'e çıkarılacağını açıkladı; rafine bakır ithalatına 1 Ocak'tan geçerli yüzde 15 tarife getirildi.",
+  "kaynak": "AP · ABC NEWS · BBC · NEW YORK TIMES"
+ },
+ "neden": {
+  "text": "Yasa, ABD'nin Çin'le teknoloji ayrışmasını çipten otomobile taşıyor. Aynı gün gelen Kanada ve bakır kararlarıyla yönetim yeni yıla ticarette sertleşerek girdi.",
+  "taraflar": [
+   [
+    "ABD yönetimi",
+    "Yasayı yerli otomobil üreticilerini ve ulusal güvenliği koruyan bir adım olarak sunuyor; Kanada tarifesini süren ticaret anlaşmazlığına bağlıyor."
+   ],
+   [
+    "ABD otomobil üreticileri",
+    "Yasa Çinli rakipleri ABD pazarından uzun süre dışarıda tutuyor; bakır tarifesi ise üretim ve konut maliyetlerini artırabilir."
+   ],
+   [
+    "Çin ve Kanada",
+    "Çin'in resmî yanıtı tarama saatinde kaynaklarımızda yoktu; Kanada'nın yanıtı da henüz netleşmemişti."
+   ]
+  ]
+ },
+ "senaryolar": {
+  "baslik": "Çin Ocak sonuna kadar ne yapar?",
+  "dallar": [
+   {
+    "ad": "Karşı adım atar",
+    "p": 45,
+    "kosul": "Pekin yasayı ticaret ateşkesinin ihlali sayar ve ölçülü ama somut bir yanıt seçer.",
+    "olursa": "Ticaret Bakanlığı ABD'ye yönelik yeni bir ihracat kontrolü ya da ABD şirketlerine yaptırım açıklar; kritik mineral ve elektronik tedarikinde gerginlik artar.",
+    "emsal": "Aralık 2024'te ABD'nin çip kısıtlamalarından bir gün sonra Çin, ABD'ye galyum, germanyum ve antimon ihracatını yasakladı.",
+    "iz": "Çin Ticaret Bakanlığı'nın Ocak'taki duyuruları."
+   },
+   {
+    "ad": "Söylemde kalır",
+    "p": 55,
+    "kosul": "Pekin, yasanın ABD pazarında zaten sınırlı olan satışlarını etkilediğini düşünür ve ateşkesi korumayı seçer.",
+    "olursa": "Sert açıklama ve uluslararası ticaret kurallarına başvuru gelir; yeni bir kısıtlama Ocak'ta çıkmaz.",
+    "emsal": "Mayıs 2024'te ABD Çin elektrikli araçlarına yüzde 100 tarife koyduğunda Pekin sert tepki gösterdi ama hemen ABD'ye yönelik yeni bir ihracat kontrolü açıklamadı.",
+    "iz": "Ocak'taki ABD–Çin üst düzey ticaret temasları."
+   }
+  ]
+ },
+ "uzman": {
+  "baslik": "İki uzman bu yasayı nasıl okur?",
+  "mercekler": [
+   {
+    "kim": "Uluslararası ticaret ekonomisti",
+    "bakar": "Yasağın kapsadığı ticaret hacmine ve tedarik zincirlerinin yön değiştirmesine.",
+    "bekler": "Çin otomobillerinin ABD satışı zaten küçük olduğu için doğrudan etki sınırlı. Asıl etki, Çinli üreticilerin fazla kapasitesini Avrupa, Orta Doğu ve Latin Amerika'ya daha hızlı yönlendirmesi; bu da o pazarlarda fiyat rekabetini artırır ve halk için daha ucuz araç, yerli üretici için baskı demektir.",
+    "izler": "2027'nin ilk çeyreğinde Çin'in Avrupa'ya otomobil ihracat verileri."
+   },
+   {
+    "kim": "Uluslararası ilişkiler uzmanı",
+    "bakar": "Yasanın ABD–Çin ticaret ateşkesine ve Pekin'in misilleme hesabına.",
+    "bekler": "Kalıcı bir yasa, dönemsel tarifeden farklı olarak pazarlıkla geri alınamaz; Pekin bunu ateşkesi zayıflatan bir adım olarak okur. Yanıtın kritik mineraller gibi karşı tarafı en çok zorlayan alanda gelmesi beklenir, ama zamanlama üst düzey görüşmelere bağlı.",
+    "izler": "Ocak'ta iki ülke arasında planlanan üst düzey temasların yapılıp yapılmadığı."
+   }
+  ],
+  "ayrisma": "Ekonomist etkinin ABD dışındaki pazarlarda hissedileceğini, siyaset okuması ise asıl sonucun ateşkesin aşınması olacağını söylüyor. Ocak sonuna kadarki soruyu Pekin'in diplomatik hesabı belirleyecek."
+ },
+ "olasilik": {
+  "q": "Çin 31 Ocak 2027'ye kadar ABD'ye yönelik yeni bir ihracat kontrolü ya da şirket yaptırımı açıklar mı? (31.01.2027)",
+  "motor": 35,
+  "ayar": 10,
+  "ayar_neden": "Motor Çin'in son yıllarda ABD'nin kısıtlamalarına verdiği karşılıkların sıklığına bakıyor. Yasanın kalıcı olması ve aynı gün gelen yeni tarifeler nedeniyle yukarı çektik.",
+  "p": 45,
+  "frekans": "Bu soruyu 26 Aralık'ta açtık. Aralık 2024'te Çin, ABD'nin çip kısıtlamalarına bir gün içinde kritik mineral yasağıyla karşılık vermişti.",
+  "aralik": "dış 45 · iç 45 · karşı 40",
+  "motor_etiket": "MOTOR · TABAN ORANI"
+ },
+ "karne": {
+  "konu": "Bu soruyu 26 Aralık'ta %40 ile açtık; otomobil yasası ve yeni tarifelerle sayımız %45'e çıktı. ABD'nin 14 ekonomiye önerdiği aşırı kapasite ek tarifelerinden (Section 301) birini 31 Mart'a kadar uygulamaya koyması ise %35'ten %38'e yükseldi.",
+  "genel": "25 soru kapandı. Az örnek: 30 kapanışa kadar sayılarımıza temkinle bakın.",
+  "gosterge": "Soru kaydı: pk-2026-12-26-cin-cip-karsilik, pk-2026-11-25-abd-301-yururluk.",
+  "eylem": "ABD ya da Çin'le araç, yedek parça veya elektronik ticareti yapan işletmeler için Ocak'taki belirleyici haber Pekin'in yanıtı olacak. Tedarik sözleşmelerindeki menşe ve gecikme maddelerini şimdiden gözden geçirmek yeterli."
+ },
+ "question": "Sizce bu yasanın etkisini en çok ABD mi, yoksa Çin otomobillerinin yöneldiği diğer pazarlar mı hissedecek?"
+}

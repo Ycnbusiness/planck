@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "sorular": [
   {
    "id": "risk-catisma",
@@ -441,7 +441,7 @@
    ],
    "on_otopsi": "Yanılırsak en olası sebep: ticaret ateşkeslerinin yenilenmesi ve yasakların 12 aydan kısa sürede gevşetilmesi.",
    "motor": 50.0,
-   "p": 66,
+   "p": 67,
    "ilk_p": 58,
    "durum": "acik",
    "sonuc": null,
@@ -476,6 +476,12 @@
      "p": 66,
      "motor": 50.0,
      "neden": "26.12: ABD Başkanı oybirliğiyle geçen çip ihracat yasasını imzalayacağını söyledi; Çin karşı önlem uyarısı. Kalıcı ayrışma yönünde yasal adım (yeşil, +2; risks.json 64 ile hizalandı)."
+    },
+    {
+     "t": "2027-01-01",
+     "p": 67,
+     "motor": 50.0,
+     "neden": "31.12: Çin otomobillerine en az 15 yıllık ABD yasağı yasalaştı; ayrışma çip dışına, bağlantılı araçlara yayıldı. LR 1,05."
     }
    ]
   },
@@ -673,7 +679,7 @@
    "mercekler": [],
    "on_otopsi": "Arz kesintisi kısa sürer ya da talep zayıflığı fiyatı sınırlar.",
    "motor": 69.0,
-   "p": 54,
+   "p": 57,
    "ilk_p": 63,
    "durum": "acik",
    "sonuc": null,
@@ -690,6 +696,12 @@
      "p": 54,
      "motor": 69.0,
      "neden": "Brent %5,85 düşüşle 92,57 dolar, 31 Ağustos'tan beri en düşük; Trump İran'a yeni saldırı gerekli değil dedi; motor 69, Claude −15"
+    },
+    {
+     "t": "2027-01-01",
+     "p": 57,
+     "motor": 69.0,
+     "neden": "31.12 kapanışta petrol sert yükseldi, yılı son beş yılın en büyük yıllık artışıyla bitirdi; İran 'savaşa hazır' dedi, Trump 'yakın bir şey yok' dedi. LR 1,13."
     }
    ]
   },
@@ -1085,9 +1097,13 @@
    "motor": null,
    "p": 5,
    "ilk_p": 12,
-   "durum": "acik",
-   "sonuc": null,
-   "kapanis": null,
+   "durum": "kapandi",
+   "sonuc": 0,
+   "kapanis": {
+    "t": "2027-01-01",
+    "kaynak": "https://apnews.com/ (AP/Reuters/Euronews akış: 'New Year ceasefire begins as Russia, Ukraine swap POWs'; Guardian: 'ceasefire ends')",
+    "not": "31.12'ye kadar cephe genelinde kalıcı ateşkes ilan edilmedi; yalnız ABD arabuluculuğunda geçici yılbaşı ateşkesi (kriter gereği sayılmaz). Taraflar ihlal suçlaması yaptı."
+   },
    "gecmis": [
     {
      "t": "2026-11-10",
@@ -1900,7 +1916,7 @@
    ],
    "on_otopsi": "Yanılırsak en olası sebep: Ocak'ta ÖTV veya KDV ayarlaması ya da kurdaki sıçramanın petroldeki düşüşü silmesi; ya da tersine, ani bir İran anlaşmasının petrolü 75 doların altına indirmesi.",
    "motor": 65.0,
-   "p": 60,
+   "p": 55,
    "ilk_p": 25,
    "durum": "acik",
    "sonuc": null,
@@ -2013,6 +2029,12 @@
      "p": 60,
      "motor": 65.0,
      "neden": "31.12: Motorine 3,26 TL indirim, İstanbul 85,66–85,94 TL (NTV, Ekoturk, Milli Gazete); Ocak–Haziran 2027 otomatik ÜFE ÖTV artışı askıya alındı, RG 31.12, 12186 s. karar (NTV, Sözcü, Patronlar Dünyası). Fiyat eşiğin ≈%4,5 altında; bir ayda kur ve petrol yukarı itebilir. Motor 65 (aylık oynaklık ≈%7, kur kayması ≈%1,5), Claude −5 (Körfez'de tanker saldırıları). Motor yeniden hesabı (kesin girdi: pompa fiyatı ve vergi takvimi değişti)."
+    },
+    {
+     "t": "2027-01-01",
+     "p": 55,
+     "motor": 65.0,
+     "neden": "31.12: ABD'nin İran'a yeni saldırı değerlendirdiği haberiyle petrol yılın son gününde %5–7 yükseldi (Reuters, CNBC, Guardian, Euronews başlıkları); sabahki %4'lük artış dünkü 60'ta kısmen hesaptaydı. LR 0,8."
     }
    ],
    "bagli": "risk-enerji"
@@ -3538,7 +3560,7 @@
    ],
    "on_otopsi": "Yanılırsak: Yönetim 10 Ocak'ta biten ABD–Çin ateşkesini kaldıraç olarak kullanıp Çin kalemini hızla yürürlüğe koyar; ya da tersine anlaşmalar (AB, Japonya, Kore) tarifeyi süresiz askıya aldırır.",
    "motor": null,
-   "p": 35,
+   "p": 38,
    "ilk_p": 35,
    "durum": "acik",
    "sonuc": null,
@@ -3549,6 +3571,12 @@
      "p": 35,
      "motor": null,
      "neden": "açılış"
+    },
+    {
+     "t": "2027-01-01",
+     "p": 38,
+     "motor": null,
+     "neden": "31.12: ABD Kanada araç tarifesini %35'e çıkardı (BBC, NYT, Sinclair), rafine bakıra 1 Ocak'tan %15 tarife koydu (çok kaynak); tarife tırmanışı sürüyor. Section 301 süreci ayrı; LR 1,15."
     }
    ]
   },
@@ -4986,7 +5014,7 @@
    ],
    "on_otopsi": "Yanılırsak en olası sebep: Başkan'ın imzayı ertelemesi ya da Pekin'in yalnız soruşturma ve sözlü uyarıyla yetinip ateşkesi korumayı seçmesi.",
    "motor": 35.0,
-   "p": 40,
+   "p": 45,
    "ilk_p": 40,
    "durum": "acik",
    "sonuc": null,
@@ -4997,6 +5025,12 @@
      "p": 40,
      "motor": 35.0,
      "neden": "açılış"
+    },
+    {
+     "t": "2027-01-01",
+     "p": 45,
+     "motor": 35.0,
+     "neden": "31.12: ABD Çin otomobillerini en az 15 yıl yasaklayan yasayı imzaladı (AP, ABC, Fox); Çin'in karşı adım olasılığı arttı. LR 1,25."
     }
    ],
    "bagli": [

@@ -71,6 +71,7 @@ Kasım'da iki hat birlikte ilerledi: masada ABD arabuluculuğunda Abu Dabi gör�
 | 2026-12-29 | ABD Başkanı / Kremlin / Kiev | 30–31 Aralık'ta 1.400 esirin takas edileceği açıklandı; yılbaşı ateşkesi öncesi Rusya Kiev ve Zaporijya'yı vurdu, Zelenskiy büyük saldırı uyardı | karışık | bedelli (takas, saldırı) | zayıf | Reuters, Kyiv Independent, AP, France 24, Al Jazeera, Euronews |
 | 30.12 | Rusya, Ukrayna | takasın ilk aşaması 350'şer esir (ABD arabuluculuğu, Moskova) | diyalog kanalı↑ | düşük | düşük | Kyiv Independent, Arab News |
 | 31.12.2026 | Kremlin / ABD | Yılbaşı ateşkesi cephe boyunca yürürlüğe girdi; Kremlin Ocak'ta BAE'de yeni görüşme turu üzerinde anlaşıldığını söyledi; takasın son aşaması yapıldı | yatışma | bedelsiz | zayıf | Anadolu, Reuters, BBC, Euronews, Al Jazeera |
+| 2026-12-31 | Rusya, Ukrayna | Yılbaşı ateşkesi ilk gün esir takası; karşılıklı ihlal suçlaması; ateşkes süresi doldu | ateşkes ↓ | bedelli (takas) | orta | AP, Reuters, Euronews, Guardian (akış) |
 
 ## Denge
 Olumsuz ağır basıyor. Bedelli sinyallerin tamamı (büyük saldırılar, altyapı hedefleri, savaşın Baltık ve Akdeniz'e taşması) tırmanma yönünde; olumlu sinyaller (Abu Dabi, Şenzhen) düşük bedelli ve sonuçsuz. Esir takası tek somut adım.

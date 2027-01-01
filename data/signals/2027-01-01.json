@@ -1,0 +1,155 @@
+{
+ "date": "2027-01-01",
+ "scan_window": "31.12 ~06:00 → 01.01 06:40 TSİ",
+ "yontem": "Yöntem v2.2",
+ "hakem": {
+  "vadesi_gelen": [
+   "nv-4",
+   "pb-2026-W46-2",
+   "pk-2026-11-18-brent-90-yilsonu",
+   "pk-2026-11-18-brent-100-dokunma",
+   "pk-2026-11-27-iran-gaz-resmi",
+   "pk-2026-12-06-suudi-havalimani",
+   "pb-2026-12-06-thy-suudi",
+   "pk-2026-12-07-lges-uretim"
+  ],
+  "kapanan": [
+   "pb-2026-W46-2 (hayır)"
+  ],
+  "not": "WebFetch izin isteği yanıtsız kaldığı için sayfalar okunamadı. Brent 31.12 uzlaşma fiyatı, SOX, BOTAŞ/İran gaz açıklaması, LGES bildirimi ve Suudi havalimanı/THY durumu birincil kaynaktan teyit edilemedi; bu yedi soru açık bırakıldı, bir sonraki tur kapatmalı. Arama başlıkları Brent'in 88 doları aştığını söylüyor (NTV, BigGo) ama uzlaşma fiyatı okunmadı. Akışta 31.12 boyunca Suudi havalimanı durdurma ya da THY Suudi iptali başlığı yok."
+ },
+ "summary": {
+  "kirmizi": 0,
+  "sari": 0,
+  "yesil": 3,
+  "not": "2031 endeksleri: abd-cin-teknoloji 66→67; diğerleri değişmedi. Ana akış eşiğini (1,4) geçen olay yok; günlük taban: Çin otomobil yasağı Olay ve Cevap + Reel. Story: İran/petrol → motorin 60→55. Dosya: 3 madde. Görev metni v1 (pekibiz.js, |Δ|×bağ×etki ≥12) diyor; önceki günler gibi TARAMA.md güncel kuralları (olaycevap2.js, S×K) uygulandı; görev formülüyle petrol 30 (≥12), Çin 10. Elenen: Doğu Türkiye'de otobüs kazası (23 ölü; insani trajedi, risk sorusu değil), İran kripto el koyması 475 M$ (zayıf sinyal), Tayvan silah satışı yasası + Xi yılbaşı mesajı (Türkiye bağı 0, tayvan soruları oynamadı; zayıf sinyal), Kızıldeniz Husi mayını (31.12 Dosya'da işlendi), Anthropic saldırı girişimi haberi (çıkar çatışması).",
+  "dogrulama": "Tüm olgular yalnız akış başlıkları ve arama sonucu başlıklarıyla (çok yayıncılı) doğrulandı; sayfa okunamadı. Kuyruk öğeleri 'dogrulama-bekliyor' durumunda; yayın turu ana iddiaları sayfa düzeyinde yeniden doğrulamalı."
+ },
+ "events": [
+  {
+   "id": "abd-cin-otomobil-yasagi-tarifeler",
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 1,
+   "sorular": {
+    "pk-2026-12-26-cin-cip-karsilik": [
+     40,
+     45
+    ],
+    "pk-2026-11-25-abd-301-yururluk": [
+     35,
+     38
+    ],
+    "risk-abd-cin-teknoloji": [
+     66,
+     67
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 2,
+    "acik_uc": 1,
+    "puan": 5
+   },
+   "S": 0.33,
+   "K": 2,
+   "onem": 0.67,
+   "turkiye_bagi": 1,
+   "etki": 2,
+   "onem_gorev_formulu": "|Δ| 5 × bağ 1 × etki 2 = 10 (sicil sorusunda)",
+   "event": "31.12: ABD Başkanı Çin otomobillerinin ABD'ye girişini en az 15 yıl yasaklayan yasayı imzaladı; Kanada araç/parça tarifesinin %35'e çıkarılacağı açıklandı; rafine bakıra 1 Ocak'tan %15 tarife.",
+   "rationale": "Kalıcı yasa ayrışmayı çipten bağlantılı araçlara taşıyor; Çin karşılığı LR 1,25 (40→45, motor 35 + Claude 10), Section 301 LR 1,15 (35→38), 2031 endeksi LR 1,05 (66→67). S×K 0,67 Story/Dosya bandında; ana akış eşiğini geçen olay olmadığı için günlük taban kuralıyla Olay ve Cevap oldu (haber puanı 5; İran/petrolle eşit, yenilik 2 ve petrol haberinin 31.12 Dosya'da işlenmiş olması nedeniyle seçildi).",
+   "sources": [
+    "AP + ABC News (akış başlığı): Trump signs bill banning Chinese autos from US for at least 15 years",
+    "BBC (akış): Trump raises US auto tariffs on Canada in trade war escalation",
+    "NYT (akış): Trump to Raise Tariffs on Canadian Cars",
+    "Çoklu akış: 15% tariff on refined copper imports from January 1",
+    "https://www.adn.com/business-economy/2026/12/17/in-a-boon-for-us-automakers-congress-votes-to-ban-chinese-vehicles-for-at-least-15-years/",
+    "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2716736-trump-raises-some-canadian-tariffs-to-35pc"
+   ],
+   "dogrulama": "yalnız başlık düzeyinde (WebFetch izni engellendi)",
+   "cikti": "posts/2027-01-01-abd-cin-otomobil-yasagi"
+  },
+  {
+   "id": "iran-petrol-yilsonu-sicrama",
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-11-11-motorin-90": [
+     60,
+     55
+    ],
+    "q-brent-110": [
+     54,
+     57
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.33,
+   "K": 3,
+   "onem": 0.98,
+   "turkiye_bagi": 2,
+   "etki": 3,
+   "onem_gorev_formulu": "|Δ| 5 × bağ 2 × etki 3 = 30 (sicil sorusunda)",
+   "event": "31.12: ABD'nin İran'a yeni saldırıları değerlendirdiği haberiyle petrol gün içinde %7'ye varan oranda yükseldi, yılı son 5 yılın en büyük yıllık artışıyla kapattı; Trump 'yakın bir şey yok' dedi; İran DB savaşa hazır olduklarını söyledi; İran Hürmüz'de mayına çarpan tankerler olduğunu iddia etti (bağımsız teyit yok).",
+   "rationale": "Sabahki %4'lük artış 31.12 sayısında kısmen hesaptaydı; kapanıştaki ek yükseliş pompaya gecikmeli yansır. Motorin LR 0,8 (60→55; motor 65, Claude −10). Brent 110 LR 1,13 (Quant). 2031 enerji endeksi değişmedi. S×K 0,98 → Story.",
+   "sources": [
+    "Reuters (akış): Oil surges 7% as Trump weighs resuming Iran strikes",
+    "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+    "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+    "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years",
+    "Bloomberg + Al Jazeera (akış): Trump says nothing imminent on Iran",
+    "https://www.aa.com.tr/en/middle-east/iran-s-revolutionary-guards-say-4-tankers-caught-fire-in-strait-of-hormuz/4177350"
+   ],
+   "dogrulama": "yalnız başlık düzeyinde (WebFetch izni engellendi)",
+   "cikti": "posts/2027-01-01-iran-petrol-motorin-story"
+  },
+  {
+   "id": "rusya-ukrayna-yilbasi-ateskes-ihlal",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "pb-2026-W46-2": [
+     5,
+     "kapandı: hayır"
+    ],
+    "pb-2026-11-15-ukrayna-gorusme-turkiye": [
+     24,
+     24
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 4
+   },
+   "S": 0.0,
+   "K": 1,
+   "onem": 0.0,
+   "turkiye_bagi": 1,
+   "etki": 2,
+   "event": "Yılbaşı ateşkesinin ilk gününde yüzlerce esir takas edildi; taraflar birbirini ihlalle suçladı (Kharkiv'de bir çocuk öldü — Kyiv Independent).",
+   "rationale": "Geçici ateşkes kriter gereği sayılmadı; pb-2026-W46-2 HAYIR kapandı. Diğer sorular değişmedi. Dosya maddesi.",
+   "sources": [
+    "AP + Reuters + Euronews (akış): New Year ceasefire begins as Russia, Ukraine swap POWs",
+    "Reuters + Irish Times (akış): Russia, Ukraine mark the New Year after trading accusations of breaking their truce",
+    "Kyiv Independent (akış): Russia violates New Year's ceasefire",
+    "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391"
+   ],
+   "dogrulama": "yalnız başlık düzeyinde",
+   "cikti": "posts/2027-01-01-gunun-dosyasi"
+  }
+ ],
+ "editor": {
+  "hukum": "3 taslak DÜZELT → uygulandı (ayrı editör alt çalıştırması, 01.01 sabah)",
+  "not": "Motor/ayar sicille eşitlendi (35/+10, 65/−10); 'satış'→'giriş'; Kanada 'açıklandı'; '%5–7'→'%7'ye varan'; ateşkes 'bitti'→'gölgelendi'; Section 301 açıklandı; story.png sayı karesinden alındı. Kaynak doğrulaması başlık düzeyinde."
+ }
+}
