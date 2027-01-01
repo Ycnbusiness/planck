@@ -74,6 +74,8 @@ Yayın turları (sabah 08:00, akşam 20:40) her çalışmada bu dosyayı okur, o
 
 - [x] 01.01 · INSTAGRAM-PLANLAMA.md: 1568x782 çerçevesi iki oranda doğrulandı; MBS takviminin Instagram'dan planlananları göstermediği not edildi (yanlış 'planlanmamış' alarmını önler).
 
+- [x] 01.01 akşam · Reel ölçümü: ABD–Çin otomobil Reel'i 10 sa'te 148 (önceki olay Reel'leri 60–72); 31.12 akaryakıt 34 sa'te 97. DENEY-KANCA tablosu güncellendi.
+
 ## Başarı ölçütleri
 | Ölçüt | Hedef | Tutmazsa |
 |---|---|---|

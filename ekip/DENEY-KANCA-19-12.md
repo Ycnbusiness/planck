@@ -103,3 +103,12 @@ Not: 29.12 olay Reel'i 34 saatte 81'de kaldı — sunucu bandının (48–74) he
 | 29.12 Küba kopuş | olay | 82 |
 | 28.12 Küba–ABD | olay | 196 |
 Not: 30.12 Reel'i 10 saatte 60 → 34 saatte 121 (ikinci gün iki katı). 29.12 ikinci gün büyümedi (72 → 82). İkinci gün büyümesi konuya göre değişiyor; 31.12 Türkiye konusu 10 saatte 69 — dünkü ile aynı hızda.
+
+### 01.01 akşam okuması (20:45)
+| Reel | Konu | Oynatma |
+|---|---|---|
+| 01.01 ABD–Çin otomobil yasağı | olay | 148 (~10 sa) |
+| 31.12 Akaryakıt ÖTV | olay | 97 (~34 sa) |
+| 30.12 Husi limanlar | olay | 124 |
+| 28.12 Küba–ABD | olay | 201 |
+Not: 01.01 Reel'i 10 saatte 148 — olay Reel'lerinin en hızlı ilk 10 saati (önceki 60–72). Bayram günü düşük rekabet ve otomobil konusu etkili olabilir; tek veri.
