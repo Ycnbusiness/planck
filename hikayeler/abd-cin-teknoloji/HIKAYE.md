@@ -48,6 +48,18 @@ ABD, Kasım'da Çin'e uzaktan hesaplama erişimini kısıtlayan yeni bir çip ku
 | 28.12 | Singapur savcılığı | Megaspeed'e Nvidia sunucu aktarımı suçlaması | kontrolleri sıkılaştırma | bedelli | orta | BBC, CNBC, Reuters |
 | 2026-12-29 | Pentagon | CXMT'yi Çin askerî şirketler listesinden çıkardı | yumuşama | düşük | zayıf | Reuters, Yahoo Finance |
 | 2026-12-31 | ABD Başkanı | Çin otomobillerini en az 15 yıl yasaklayan yasayı imzaladı | ayrışma ↑ | bedelli (yasa) | güçlü | AP, ABC, Fox (akış) |
+| 01.01.2027 | Çin Ticaret Bakanlığı | ABD araç yasasına 'kararlı karşı önlem' sözü, ayrıntı yok | karşılık yönü ↑ | orta (kamu taahhüdü, somut adım yok) | zayıf | AFP/FMT, Global Times |
+| 31.12.2026 | Ulusal Halk Kongresi | ilk kapsamlı yapay zekâ yasası taslağı görüşe açıldı (29 Ocak'a kadar): güvenlik öz-değerlendirmesi, ihracat kontrolü yetkisi, yabancı kısıtlamalara karşı önlem | teknoloji ayrışması ↑ | düşük (taslak) | zayıf | Bloomberg/FMT, AP |
+
+### Güç Okuma · yz-yasası (öğle taraması 01.01.2027; akşam sentezinde yeniden yazılır)
+| Aktör | Rolü | Ne kazanır, ne kaybeder | Yön | Güç |
+|---|---|---|---|---|
+| UHK Daimi Komitesi | karar verir (okumalar, kabul) | hızlı kabul: düzen sinyali; acele: teknik boşluk | nötr | 3 |
+| Parti yönetimi | önceliği belirler (Mart genel kurulu gündemi) | teknoloji egemenliği mesajı | hafif ↑ | 3 |
+| Siber Alan İdaresi ve sektör | etkiler (görüş süreci) | uyum maliyetini geciktirmek ister | ↓ | 2 |
+| ABD tarafı | dolaylı etki (araç yasası, çip kısıtları) | karşı önlem maddesine gerekçe | hafif ↑ | 1 |
+
+Denge (yz-yasası): görüş süresi 29 Ocak'ta bitiyor ve Mart genel kurulu tek hızlı kapı; hızlandırma yönünde bedelli sinyal yok, ABD araç yasası yalnız bedelsiz bir gerekçe sunuyor → taban korunur (%15).
 
 ## Denge
 Kısıtlama yönü güçleniyor (bedelli kural + kaçakçılık bulgusu), ama Başkan'ın ticaret ateşkesine verdiği önem genel yasağı frenliyor: H200 askıya alma %29.

@@ -146,10 +146,99 @@
    ],
    "dogrulama": "yalnız başlık düzeyinde",
    "cikti": "posts/2027-01-01-gunun-dosyasi"
+  },
+  {
+   "id": "cin-ticaret-bakanligi-karsi-onlem-sozu",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "sorular": {
+    "pk-2026-12-26-cin-cip-karsilik": [
+     45,
+     47
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0.1,
+   "K": 2,
+   "onem": 0.19,
+   "event": "01.01: Çin Ticaret Bakanlığı sözcüsü ABD'nin Çin araç yasasına 'kararlı karşı önlem' alacaklarını, ayrıntıların zamanı gelince açıklanacağını söyledi; somut önlem yok.",
+   "rationale": "Sözlü uyarı kriterde sayılmaz ama bedelli kamu taahhüdü: LR 1,1 (45→47). Haber puanı 3 (sabahki olayın devamı). Ayrı içerik yok; 21:00 Dosya'nın 1. maddesine cümle olarak eklendi, zayıf sinyal defterine yazıldı. 13:00 gönderisi geçersizleşmedi.",
+   "sources": [
+    "https://www.freemalaysiatoday.com/category/business/2027/01/01/beijing-vows-countermeasures-after-us-bans-chinese-car-sales (AFP, okundu)",
+    "https://www.nbcnews.com/world/asia/china-vows-countermeasures-us-law-banning-chinese-cars-rcna617333 (başlık)",
+    "https://www.globaltimes.cn/page/202701/1377269.shtml (başlık)"
+   ],
+   "cikti": "posts/2027-01-01-gunun-dosyasi (madde 1)"
+  },
+  {
+   "id": "cin-yz-yasasi-taslagi",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "abd-cin-teknoloji",
+   "delta": 0,
+   "sorular": {
+    "pk-2027-01-01-cin-yz-yasasi": [
+     null,
+     15
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 2,
+    "puan": 5
+   },
+   "S": 0.69,
+   "K": 2,
+   "onem": 1.38,
+   "event": "31.12 akşamı: Ulusal Halk Kongresi ilk kapsamlı yapay zekâ yasası taslağını görüşe açtı (29 Ocak'a kadar): güvenlik öz-değerlendirmesi, olay bildirimi, insan denetimi, hassas YZ teknolojilerine ihracat kontrolü yetkisi, yabancı kısıtlamalara karşı önlem; 10 milyon yuana kadar ceza.",
+   "rationale": "Haber kapısı 5 → haber; sicilde soru yoktu → yeni soru açıldı (taban ve motor %15, ayar 0; Yabancı Yatırım ~3 ay, Özel Ekonomi ~6 ay emsali). Yeni soruda S = en az 0,69; K 2 → önem 1,38 → Dosya. Editör: DÜZELT → uygulandı → YAYINLA.",
+   "sources": [
+    "https://www.freemalaysiatoday.com/category/world/2027/01/01/china-stresses-safety-vows-to-counter-foreign-curbs-in-ai-bill (Bloomberg, okundu)",
+    "https://www.yahoo.com/news/world/articles/china-calls-strict-controls-ai-070345020.html (AP, başlık)"
+   ],
+   "cikti": "posts/2027-01-01-gunun-dosyasi (madde 2)"
+  },
+  {
+   "id": "iran-alti-ulke-db-toplantisi",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 3
+   },
+   "S": 0.0,
+   "K": 3,
+   "onem": 0.0,
+   "event": "01.01: İran Dışişleri kaynaklarına göre Pakistan, Katar, Mısır, Suudi Arabistan ve Türkiye dışişleri bakanları 3 Ocak Pazar günü Tahran'da bölgesel güvenlik görüşmesi yapacak; sözcü Bakai gelecek hafta bölgesel zirve açıkladı.",
+   "rationale": "Tarih 'kaynaklar' düzeyinde, resmî teyit yok; ABD–İran ateşkes/anlaşma sorularını oynatmıyor (LR ~1). Haber puanı 3 → zayıf sinyal. Toplantı gerçekleşir ve ortak metin çıkarsa 3 Ocak Dosya adayı.",
+   "sources": [
+    "https://www.geo.tv/latest/697261-iran-to-host-pakistan-qatar-egypt-saudi-arabia-and-turkiye-fms-on-sunday (okundu)",
+    "https://aa.com.tr/en/middle-east/iran-to-host-6-nation-meeting-of-foreign-ministers-on-regional-security/4177635 (başlık)",
+    "https://www.turkiyetoday.com/region/iran-to-host-turkiye-4-other-nations-for-security-talks-amid-us-tensions-3235654 (başlık)"
+   ],
+   "cikti": "data/zayif-sinyal.json"
   }
  ],
  "editor": {
   "hukum": "3 taslak DÜZELT → uygulandı (ayrı editör alt çalıştırması, 01.01 sabah)",
   "not": "Motor/ayar sicille eşitlendi (35/+10, 65/−10); 'satış'→'giriş'; Kanada 'açıklandı'; '%5–7'→'%7'ye varan'; ateşkes 'bitti'→'gölgelendi'; Section 301 açıklandı; story.png sayı karesinden alındı. Kaynak doğrulaması başlık düzeyinde."
+ },
+ "ogle": {
+  "scan_window": "01.01 06:40 → 12:30 TSİ",
+  "ozet": "Kırmızı yok. Ana akış eşiğini (1,4) geçen yok. Dosya'ya 1 yeni madde (Çin YZ yasası, yeni soru %15) + 1 cümle (Çin karşı önlem sözü). Zayıf sinyal: İran altı ülke DB toplantısı, Çin karşı önlem sözü. Elenen: Keşmir çığı (doğal afet, risk sorusu değil), Pakistan Belucistan saldırısı (kırmızı çizgi: terör — olasılık yok), İngiltere enerji tavanı %26 (önceden açıklanmış takvim adımı, yenilik 0), otoyol/köprü zammı (takvimli), Asya bankalarına siber saldırı 20 M$ (tek küme, ölçek düşük).",
+  "editor": "Dosya: DÜZELT → uygulandı → YAYINLA (ayrı editör alt çalıştırması)"
  }
 }

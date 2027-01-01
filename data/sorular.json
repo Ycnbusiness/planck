@@ -5018,7 +5018,7 @@
    ],
    "on_otopsi": "Yanılırsak en olası sebep: Başkan'ın imzayı ertelemesi ya da Pekin'in yalnız soruşturma ve sözlü uyarıyla yetinip ateşkesi korumayı seçmesi.",
    "motor": 35.0,
-   "p": 45,
+   "p": 47,
    "ilk_p": 40,
    "durum": "acik",
    "sonuc": null,
@@ -5035,6 +5035,12 @@
      "p": 45,
      "motor": 35.0,
      "neden": "31.12: ABD Çin otomobillerini en az 15 yıl yasaklayan yasayı imzaladı (AP, ABC, Fox); Çin'in karşı adım olasılığı arttı. LR 1,25."
+    },
+    {
+     "t": "2027-01-01",
+     "p": 47,
+     "motor": 35.0,
+     "neden": "01.01 öğle: Çin Ticaret Bakanlığı ABD'nin araç yasasına 'kararlı karşı önlem' alacağını, ayrıntıların 'zamanı gelince' açıklanacağını söyledi (AFP/FMT okundu; Global Times, NBC başlık). Somut önlem yok; sözlü uyarı kriterde sayılmaz ama bedelli kamu taahhüdü. LR 1,1."
     }
    ],
    "bagli": [
@@ -5337,6 +5343,39 @@
    ],
    "bagli": [
     "risk-siber"
+   ]
+  },
+  {
+   "id": "pk-2027-01-01-cin-yz-yasasi",
+   "kanal": "news",
+   "tur": "surec",
+   "q": "Çin, yapay zekâ yasası taslağını 31 Mart 2027'ye kadar yasalaştırır mı?",
+   "acilis": "2027-01-01",
+   "deadline": "2027-03-31",
+   "kriter": "31.12.2026'da Ulusal Halk Kongresi'nin kamuoyu görüşüne açtığı kapsamlı yapay zekâ yasası taslağı, 31.03.2027 (TSİ 23:59) dahil bu tarihe kadar UHK Daimi Komitesi ya da UHK genel kurulunda kabul edilirse EVET (yürürlük tarihi sonra olabilir). Yalnız yeni okuma, revize taslak ya da yönetmelik sayılmaz.",
+   "kaynak_cozum": "UHK resmî duyurusu / Xinhua + Reuters/Bloomberg/AP",
+   "taban": "Emsaller: Yabancı Yatırım Yasası taslağı Aralık 2018'de açıldı, Mart 2019 genel kurulunda kabul edildi (~3 ay); Özel Ekonomiyi Teşvik Yasası Ekim 2024 taslağından Nisan 2025'te kabul edildi (~6 ay); kapsamlı ve teknik yasalar çoğunlukla üç okuma ve bir yıldan uzun sürer. Görüş süresi 29 Ocak'ta bitiyor; Mart'taki genel kurul tek hızlı kapı. Taban %15. Motor 15, Claude ayarı 0.",
+   "mercekler": [
+    "Hukuk/kurum: UHK kapsamlı yasaları genelde üç okumada çıkarır; görüş süresinden sonra iki ay içinde kabul emsali nadir — aşağı",
+    "Uluslararası ilişkiler: ABD'nin araç yasasıyla sertleşen teknoloji rekabeti, karşı önlem maddesini hızlandırma gerekçesi verebilir — hafif yukarı"
+   ],
+   "on_otopsi": "Yanılırsak en olası sebep: Pekin'in yasayı Mart genel kuruluna siyasi öncelik olarak taşıması (Yabancı Yatırım Yasası emsali).",
+   "motor": 15.0,
+   "p": 15,
+   "ilk_p": 15,
+   "durum": "acik",
+   "sonuc": null,
+   "kapanis": null,
+   "gecmis": [
+    {
+     "t": "2027-01-01",
+     "p": 15,
+     "motor": 15.0,
+     "neden": "açılış (öğle taraması): taslak 31.12'de görüşe açıldı (Bloomberg/FMT okundu; AP başlık). Editör: bant %15–85, Claude ayarı 0."
+    }
+   ],
+   "bagli": [
+    "risk-abd-cin-teknoloji"
    ]
   }
  ]
