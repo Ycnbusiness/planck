@@ -1,8 +1,12 @@
 {
- "guncelleme": "2027-01-01T19:45+00:00",
+ "guncelleme": "2027-01-01T20:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 1998,
+ "kume_sayisi": 1996,
  "hatali_akislar": {
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News: AP": "HTTP Error 429: Too Many Requests",
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
  "iki_kaynakli": 278,
@@ -394,12 +398,6 @@
    "puan": 27,
    "linkler": [
     {
-     "kaynak": "bozemandailychronicle.com",
-     "baslik": "Israeli strikes kill 14 Palestinians , and other Mideast news",
-     "link": "http://www.bozemandailychronicle.com/wire/news/israeli-strikes-kill-14-palestinians-and-other-mideast-news/article_360bb614-d962-571c-8c3d-c6f7cf1d07dc.html",
-     "zaman": "2027-01-01T12:45+00:00"
-    },
-    {
      "kaynak": "rockymounttelegram.com",
      "baslik": "Israeli strikes kill 14 Palestinians , and other Mideast news",
      "link": "http://www.rockymounttelegram.com/news/national/israeli-strikes-kill-14-palestinians-and-other-mideast-news/article_addf62e4-1530-53d0-9cd0-f5b4a7c806ac.html",
@@ -420,6 +418,12 @@
     {
      "kaynak": "Guardian World",
      "baslik": "Israeli strikes in Gaza kill at least 18 Palestinians",
+     "link": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+     "zaman": "2027-01-01T15:56+00:00"
+    },
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Israeli strikes in Gaza kill at least 20 Palestinians",
      "link": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
      "zaman": "2027-01-01T15:56+00:00"
     },
@@ -1835,55 +1839,6 @@
    ]
   },
   {
-   "baslik": "Taiwan pushes back against Trump comments",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "NPR World",
-    "ksmu.org",
-    "publicradioeast.org",
-    "wqcs.org",
-    "ypradio.org"
-   ],
-   "ilk": "2027-01-01T09:31+00:00",
-   "son": "2027-01-01T13:45+00:00",
-   "hikaye": [
-    "tayvan-siyaset"
-   ],
-   "puan": 12.5,
-   "linkler": [
-    {
-     "kaynak": "NPR World",
-     "baslik": "Taiwan pushes back against Trump's comments",
-     "link": "https://www.npr.org/2027/01/01/nx-s1-6096466/taiwan-pushes-back-against-trumps-comments",
-     "zaman": "2027-01-01T09:31+00:00"
-    },
-    {
-     "kaynak": "ksmu.org",
-     "baslik": "Taiwan pushes back against Trump comments",
-     "link": "https://www.ksmu.org/2027-01-01/taiwan-pushes-back-against-trumps-comments",
-     "zaman": "2027-01-01T12:30+00:00"
-    },
-    {
-     "kaynak": "wqcs.org",
-     "baslik": "Taiwan pushes back against Trump comments",
-     "link": "https://www.wqcs.org/2027-01-01/taiwan-pushes-back-against-trumps-comments",
-     "zaman": "2027-01-01T12:45+00:00"
-    },
-    {
-     "kaynak": "ypradio.org",
-     "baslik": "Taiwan pushes back against Trump comments",
-     "link": "https://www.ypradio.org/2027-01-01/taiwan-pushes-back-against-trumps-comments",
-     "zaman": "2027-01-01T13:30+00:00"
-    },
-    {
-     "kaynak": "publicradioeast.org",
-     "baslik": "Taiwan pushes back against Trump comments",
-     "link": "https://www.publicradioeast.org/2027-01-01/taiwan-pushes-back-against-trumps-comments",
-     "zaman": "2027-01-01T13:45+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Morning news brief",
    "kaynak_sayisi": 6,
    "kaynaklar": [
@@ -1934,6 +1889,55 @@
      "baslik": "Morning news brief",
      "link": "https://www.wuwf.org/2027-01-01/morning-news-brief",
      "zaman": "2027-01-01T12:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Taiwan pushes back against Trump comments",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "NPR World",
+    "ksmu.org",
+    "publicradioeast.org",
+    "wqcs.org",
+    "ypradio.org"
+   ],
+   "ilk": "2027-01-01T09:31+00:00",
+   "son": "2027-01-01T13:45+00:00",
+   "hikaye": [
+    "tayvan-siyaset"
+   ],
+   "puan": 11.5,
+   "linkler": [
+    {
+     "kaynak": "NPR World",
+     "baslik": "Taiwan pushes back against Trump's comments",
+     "link": "https://www.npr.org/2027/01/01/nx-s1-6096466/taiwan-pushes-back-against-trumps-comments",
+     "zaman": "2027-01-01T09:31+00:00"
+    },
+    {
+     "kaynak": "ksmu.org",
+     "baslik": "Taiwan pushes back against Trump comments",
+     "link": "https://www.ksmu.org/2027-01-01/taiwan-pushes-back-against-trumps-comments",
+     "zaman": "2027-01-01T12:30+00:00"
+    },
+    {
+     "kaynak": "wqcs.org",
+     "baslik": "Taiwan pushes back against Trump comments",
+     "link": "https://www.wqcs.org/2027-01-01/taiwan-pushes-back-against-trumps-comments",
+     "zaman": "2027-01-01T12:45+00:00"
+    },
+    {
+     "kaynak": "ypradio.org",
+     "baslik": "Taiwan pushes back against Trump comments",
+     "link": "https://www.ypradio.org/2027-01-01/taiwan-pushes-back-against-trumps-comments",
+     "zaman": "2027-01-01T13:30+00:00"
+    },
+    {
+     "kaynak": "publicradioeast.org",
+     "baslik": "Taiwan pushes back against Trump comments",
+     "link": "https://www.publicradioeast.org/2027-01-01/taiwan-pushes-back-against-trumps-comments",
+     "zaman": "2027-01-01T13:45+00:00"
     }
    ]
   },
@@ -2128,59 +2132,6 @@
      "baslik": "Pope Leo calls for peace and salvation in New Year's message",
      "link": "https://www.dw.com/en/pope-leo-calls-for-peace-and-salvation-in-new-year-s-message/a-80332013?maca=en-rss-en-all-1573-rdf",
      "zaman": "2027-01-01T16:24+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Americans ring in 2027 amid worries about living costs , jobs",
-   "kaynak_sayisi": 5,
-   "kaynaklar": [
-    "bignewsnetwork.com",
-    "brazilsun.com",
-    "newyorktelegraph.com",
-    "trinidadtimes.com",
-    "venezuelastar.com"
-   ],
-   "ilk": "2027-01-01T12:15+00:00",
-   "son": "2027-01-01T13:45+00:00",
-   "hikaye": [],
-   "puan": 11,
-   "linkler": [
-    {
-     "kaynak": "bignewsnetwork.com",
-     "baslik": "Americans ring in 2027 amid worries about living costs , jobs",
-     "link": "http://www.bignewsnetwork.com/news/279537214/americans-ring-in-2027-amid-worries-about-living-costs-jobs",
-     "zaman": "2027-01-01T12:15+00:00"
-    },
-    {
-     "kaynak": "bignewsnetwork.com",
-     "baslik": "Feature : Americans ring in 2027 amid worries about living costs , jobs",
-     "link": "http://www.bignewsnetwork.com/news/279537274/feature-americans-ring-in-2027-amid-worries-about-living-costs-jobs",
-     "zaman": "2027-01-01T12:15+00:00"
-    },
-    {
-     "kaynak": "trinidadtimes.com",
-     "baslik": "Americans ring in 2027 amid worries about living costs , jobs",
-     "link": "http://www.trinidadtimes.com/news/279537214/americans-ring-in-2027-amid-worries-about-living-costs-jobs",
-     "zaman": "2027-01-01T12:30+00:00"
-    },
-    {
-     "kaynak": "newyorktelegraph.com",
-     "baslik": "Americans ring in 2027 amid worries about living costs , jobs",
-     "link": "http://www.newyorktelegraph.com/news/279537214/americans-ring-in-2027-amid-worries-about-living-costs-jobs",
-     "zaman": "2027-01-01T13:30+00:00"
-    },
-    {
-     "kaynak": "brazilsun.com",
-     "baslik": "Americans ring in 2027 amid worries about living costs , jobs",
-     "link": "http://www.brazilsun.com/news/279537214/americans-ring-in-2027-amid-worries-about-living-costs-jobs",
-     "zaman": "2027-01-01T13:45+00:00"
-    },
-    {
-     "kaynak": "venezuelastar.com",
-     "baslik": "Americans ring in 2027 amid worries about living costs , jobs",
-     "link": "http://www.venezuelastar.com/news/279537214/americans-ring-in-2027-amid-worries-about-living-costs-jobs",
-     "zaman": "2027-01-01T13:45+00:00"
     }
    ]
   },
@@ -2644,6 +2595,59 @@
      "baslik": "Sunshine Saturday : Briton holiday plans clouded by Iran war , AI and climate crisis | Travel & leisure",
      "link": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
      "zaman": "2027-01-01T16:00+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Americans ring in 2027 amid worries about living costs , jobs",
+   "kaynak_sayisi": 5,
+   "kaynaklar": [
+    "bignewsnetwork.com",
+    "brazilsun.com",
+    "newyorktelegraph.com",
+    "trinidadtimes.com",
+    "venezuelastar.com"
+   ],
+   "ilk": "2027-01-01T12:15+00:00",
+   "son": "2027-01-01T13:45+00:00",
+   "hikaye": [],
+   "puan": 10,
+   "linkler": [
+    {
+     "kaynak": "bignewsnetwork.com",
+     "baslik": "Americans ring in 2027 amid worries about living costs , jobs",
+     "link": "http://www.bignewsnetwork.com/news/279537214/americans-ring-in-2027-amid-worries-about-living-costs-jobs",
+     "zaman": "2027-01-01T12:15+00:00"
+    },
+    {
+     "kaynak": "bignewsnetwork.com",
+     "baslik": "Feature : Americans ring in 2027 amid worries about living costs , jobs",
+     "link": "http://www.bignewsnetwork.com/news/279537274/feature-americans-ring-in-2027-amid-worries-about-living-costs-jobs",
+     "zaman": "2027-01-01T12:15+00:00"
+    },
+    {
+     "kaynak": "trinidadtimes.com",
+     "baslik": "Americans ring in 2027 amid worries about living costs , jobs",
+     "link": "http://www.trinidadtimes.com/news/279537214/americans-ring-in-2027-amid-worries-about-living-costs-jobs",
+     "zaman": "2027-01-01T12:30+00:00"
+    },
+    {
+     "kaynak": "newyorktelegraph.com",
+     "baslik": "Americans ring in 2027 amid worries about living costs , jobs",
+     "link": "http://www.newyorktelegraph.com/news/279537214/americans-ring-in-2027-amid-worries-about-living-costs-jobs",
+     "zaman": "2027-01-01T13:30+00:00"
+    },
+    {
+     "kaynak": "brazilsun.com",
+     "baslik": "Americans ring in 2027 amid worries about living costs , jobs",
+     "link": "http://www.brazilsun.com/news/279537214/americans-ring-in-2027-amid-worries-about-living-costs-jobs",
+     "zaman": "2027-01-01T13:45+00:00"
+    },
+    {
+     "kaynak": "venezuelastar.com",
+     "baslik": "Americans ring in 2027 amid worries about living costs , jobs",
+     "link": "http://www.venezuelastar.com/news/279537214/americans-ring-in-2027-amid-worries-about-living-costs-jobs",
+     "zaman": "2027-01-01T13:45+00:00"
     }
    ]
   },
@@ -4192,74 +4196,30 @@
    ]
   },
   {
-   "baslik": "Beijing vows  countermeasure after Trump announces 15 - year ban on Chinese car sales – Ghanamma . com",
-   "kaynak_sayisi": 3,
+   "baslik": "Tanker reports explosion from unknown projectile off Oman, UKMTO says",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "geo.tv",
-    "ghanamma.com",
-    "© - / CN-STR/AFP"
+    "Middle East Eye",
+    "The Times of Israel"
    ],
-   "ilk": "2027-01-01T09:45+00:00",
-   "son": "2027-01-01T13:45+00:00",
-   "hikaye": [],
-   "puan": 7,
+   "ilk": "2027-01-01T12:45+00:00",
+   "son": "2027-01-01T20:01+00:00",
+   "hikaye": [
+    "tayvan-siyaset"
+   ],
+   "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "© - / CN-STR/AFP",
-     "baslik": "Beijing vows 'countermeasures' after US bans Chinese car sales",
-     "link": "https://www.france24.com/en/live-news/20270101-beijing-vows-countermeasures-after-us-bans-chinese-car-sales",
-     "zaman": "2027-01-01T09:45+00:00"
+     "kaynak": "The Times of Israel",
+     "baslik": "Tanker reports explosion caused by unknown projectile off Oman’s Sohar",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS0VIRTlhQzhWbHlwN0hRYnMtdTJYLTVTbGZjbFhfdjVNSi1TNGNFRGNvNDI4cHI1V0dGSTR5UFZQOUM4TjVTQ1Y3NF9IQ1ZOZjF3REZfd1BtWng5RUwwcUhvTkIwV1pBUkRiX003bUVzdTlGMVlvUkVqZG1ZZUZsNnBOdVpOYWZVLXRpay1aN1BZanhUbkdMbXFUbEdXUUMwZWpWanBvU3BsQzdqU21uZHY1LXZXUQ?oc=5",
+     "zaman": "2027-01-01T12:45+00:00"
     },
     {
-     "kaynak": "© - / CN-STR/AFP",
-     "baslik": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
-     "link": "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales",
-     "zaman": "2027-01-01T10:01+00:00"
-    },
-    {
-     "kaynak": "geo.tv",
-     "baslik": "Beijing vows  countermeasure after US bans Chinese car sales",
-     "link": "https://www.geo.tv/latest/697285-beijing-vows-countermeasures-after-us-bans-chinese-car-sales",
-     "zaman": "2027-01-01T12:15+00:00"
-    },
-    {
-     "kaynak": "ghanamma.com",
-     "baslik": "Beijing vows  countermeasure after Trump announces 15 - year ban on Chinese car sales – Ghanamma . com",
-     "link": "https://www.ghanamma.com/2027/01/01/beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales/",
-     "zaman": "2027-01-01T13:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Nuclear plant could be built in south Wales without united kingdom government signoff",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "Guardian Business",
-    "Guardian World",
-    "theguardian.com"
-   ],
-   "ilk": "2027-01-01T13:00+00:00",
-   "son": "2027-01-01T13:45+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Nuclear plant could be built in south Wales without UK government signoff",
-     "link": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
-     "zaman": "2027-01-01T13:00+00:00"
-    },
-    {
-     "kaynak": "Guardian Business",
-     "baslik": "Nuclear plant could be built in south Wales without UK government signoff",
-     "link": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
-     "zaman": "2027-01-01T13:00+00:00"
-    },
-    {
-     "kaynak": "theguardian.com",
-     "baslik": "Nuclear plant could be built in south Wales without united kingdom government signoff",
-     "link": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
-     "zaman": "2027-01-01T13:45+00:00"
+     "kaynak": "Middle East Eye",
+     "baslik": "Tanker reports explosion from unknown projectile off Oman, UKMTO says",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeTRVWFpmMDNYZmpzb2MzY0J0SEtITGZaaGVQZTcxSXpNUUZGY3NhYnFFaEgxc25XVXhZNFk1dUFFN0lYZGpqMzQyU2g5OVU4ZWZacmhwRWxZZkVjWkxFRzFTREkwSzdzOGZyazctX1pfSGRqd3d5NzlqTk5ucWtnRTF4aVAxcXBYTTF4M21JeXkwQW9iSzJmV2hKSmZXOHVxTnlKQXpmaFpVNmQzN3dZUWt2c19OS1U?oc=5",
+     "zaman": "2027-01-01T20:01+00:00"
     }
    ]
   },
@@ -5724,141 +5684,73 @@
    ]
   },
   {
-   "baslik": "Zelensky formally dismisses Zaluzhnyi from UK ambassador post",
-   "kaynak_sayisi": 2,
+   "baslik": "Beijing vows  countermeasure after Trump announces 15 - year ban on Chinese car sales – Ghanamma . com",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
-    "Kyiv Independent",
-    "The Kyiv Independent"
+    "geo.tv",
+    "ghanamma.com",
+    "© - / CN-STR/AFP"
    ],
-   "ilk": "2027-01-01T10:45+00:00",
-   "son": "2027-01-01T13:46+00:00",
-   "hikaye": [
-    "rusya-ukrayna"
-   ],
-   "puan": 6.5,
+   "ilk": "2027-01-01T09:45+00:00",
+   "son": "2027-01-01T13:45+00:00",
+   "hikaye": [],
+   "puan": 6,
    "linkler": [
     {
-     "kaynak": "The Kyiv Independent",
-     "baslik": "Zelensky formally dismisses Zaluzhnyi from UK ambassador post",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU2pldERXV3hkMjdyTURKWlZOakVwNVhyVTlmR1RLV1NKajlBVGFLNjJEa1E0aTRSOHgteXRNNkRqWEhZMlloTEg3a0RtNXdvQ0dGcjV2RTBXT3c0MjhvbU1qb0VKVldSU3NiNzA2MVpjbElhUGFTT3ctZnJmZElYN1V5N0hDek5KNE9qMS1YZ2p0cnNS?oc=5",
-     "zaman": "2027-01-01T10:45+00:00"
+     "kaynak": "© - / CN-STR/AFP",
+     "baslik": "Beijing vows 'countermeasures' after US bans Chinese car sales",
+     "link": "https://www.france24.com/en/live-news/20270101-beijing-vows-countermeasures-after-us-bans-chinese-car-sales",
+     "zaman": "2027-01-01T09:45+00:00"
     },
     {
-     "kaynak": "Kyiv Independent",
-     "baslik": "Zelensky formally dismisses Zaluzhnyi from UK ambassador post",
-     "link": "https://kyivindependent.com/zelensky-formally-dismisses-zaluzhnyi-from-uk-ambassador-post/",
-     "zaman": "2027-01-01T13:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "China EV industry faces safety scrutiny amid severe price competition : Report",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "ianslive.in",
-    "prokerala.com"
-   ],
-   "ilk": "2027-01-01T12:15+00:00",
-   "son": "2027-01-01T13:45+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 6.5,
-   "linkler": [
+     "kaynak": "© - / CN-STR/AFP",
+     "baslik": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
+     "link": "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales",
+     "zaman": "2027-01-01T10:01+00:00"
+    },
     {
-     "kaynak": "prokerala.com",
-     "baslik": "China EV industry faces safety scrutiny amid severe price competition : Report",
-     "link": "https://www.prokerala.com/news/articles/a1856173.html",
+     "kaynak": "geo.tv",
+     "baslik": "Beijing vows  countermeasure after US bans Chinese car sales",
+     "link": "https://www.geo.tv/latest/697285-beijing-vows-countermeasures-after-us-bans-chinese-car-sales",
      "zaman": "2027-01-01T12:15+00:00"
     },
     {
-     "kaynak": "ianslive.in",
-     "baslik": "China EV industry faces safety scrutiny amid severe price competition : Report",
-     "link": "https://ianslive.in/chinas-ev-industry-faces-safety-scrutiny-amid-severe-price-competition-report--20270101170352",
+     "kaynak": "ghanamma.com",
+     "baslik": "Beijing vows  countermeasure after Trump announces 15 - year ban on Chinese car sales – Ghanamma . com",
+     "link": "https://www.ghanamma.com/2027/01/01/beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales/",
      "zaman": "2027-01-01T13:45+00:00"
     }
    ]
   },
   {
-   "baslik": "Energy - driven inflation to moderate in 2027 , particularly in second half : S & P Global",
-   "kaynak_sayisi": 2,
+   "baslik": "Nuclear plant could be built in south Wales without united kingdom government signoff",
+   "kaynak_sayisi": 3,
    "kaynaklar": [
-    "arabherald.com",
-    "southeastasiapost.com"
+    "Guardian Business",
+    "Guardian World",
+    "theguardian.com"
    ],
-   "ilk": "2027-01-01T12:30+00:00",
+   "ilk": "2027-01-01T13:00+00:00",
    "son": "2027-01-01T13:45+00:00",
-   "hikaye": [
-    "abd-ekonomi-fed"
-   ],
-   "puan": 6.5,
+   "hikaye": [],
+   "puan": 6,
    "linkler": [
     {
-     "kaynak": "southeastasiapost.com",
-     "baslik": "Energy - driven inflation to moderate in 2027 , particularly in second half : S & P Global",
-     "link": "http://www.southeastasiapost.com/news/279537076/energy-driven-inflation-to-moderate-in-2027-particularly-in-second-half-sp-global",
-     "zaman": "2027-01-01T12:30+00:00"
+     "kaynak": "Guardian World",
+     "baslik": "Nuclear plant could be built in south Wales without UK government signoff",
+     "link": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+     "zaman": "2027-01-01T13:00+00:00"
     },
     {
-     "kaynak": "arabherald.com",
-     "baslik": "Energy - driven inflation to moderate in 2027 , particularly in second half : S & P Global",
-     "link": "http://www.arabherald.com/news/279537076/energy-driven-inflation-to-moderate-in-2027-particularly-in-second-half-sp-global",
-     "zaman": "2027-01-01T13:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Iran to host Pakistan , Saudi Arabia for security talks",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "pakobserver.net",
-    "samaa.tv"
-   ],
-   "ilk": "2027-01-01T12:30+00:00",
-   "son": "2027-01-01T13:45+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "pakobserver.net",
-     "baslik": "Iran to host regional FMs for security talks - Pakistan Observer",
-     "link": "https://pakobserver.net/iran-to-host-regional-fms-for-security-talks/",
-     "zaman": "2027-01-01T12:30+00:00"
+     "kaynak": "Guardian Business",
+     "baslik": "Nuclear plant could be built in south Wales without UK government signoff",
+     "link": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+     "zaman": "2027-01-01T13:00+00:00"
     },
     {
-     "kaynak": "samaa.tv",
-     "baslik": "Iran to host Pakistan , Saudi Arabia for security talks",
-     "link": "https://www.samaa.tv/2087363201-iran-to-host-pakistan-saudi-arabia-3-other-countries-for-security-talks",
-     "zaman": "2027-01-01T13:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Netanyahu says he urged Trump for months to strike Iran , topple regime",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "arabherald.com",
-    "heraldglobe.com"
-   ],
-   "ilk": "2027-01-01T13:45+00:00",
-   "son": "2027-01-01T13:45+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "heraldglobe.com",
-     "baslik": "Netanyahu says he urged Trump for months to strike Iran , topple regime",
-     "link": "http://www.heraldglobe.com/news/279537156/netanyahu-says-he-urged-trump-for-months-to-strike-iran-topple-regime",
-     "zaman": "2027-01-01T13:45+00:00"
-    },
-    {
-     "kaynak": "arabherald.com",
-     "baslik": "Netanyahu says he urged Trump for months to strike Iran , topple regime",
-     "link": "http://www.arabherald.com/news/279537156/netanyahu-says-he-urged-trump-for-months-to-strike-iran-topple-regime",
+     "kaynak": "theguardian.com",
+     "baslik": "Nuclear plant could be built in south Wales without united kingdom government signoff",
+     "link": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
      "zaman": "2027-01-01T13:45+00:00"
     }
    ]
@@ -6091,6 +5983,146 @@
      "baslik": "Uzbekistan riverside forests help bring Bukhara deer back from the brink of extinction",
      "link": "https://www.aol.co.uk/articles/uzbekistan-riverside-forests-help-bring-073250000.html",
      "zaman": "2027-01-01T08:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Zelensky formally dismisses Zaluzhnyi from UK ambassador post",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Kyiv Independent",
+    "The Kyiv Independent"
+   ],
+   "ilk": "2027-01-01T10:45+00:00",
+   "son": "2027-01-01T13:46+00:00",
+   "hikaye": [
+    "rusya-ukrayna"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "The Kyiv Independent",
+     "baslik": "Zelensky formally dismisses Zaluzhnyi from UK ambassador post",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU2pldERXV3hkMjdyTURKWlZOakVwNVhyVTlmR1RLV1NKajlBVGFLNjJEa1E0aTRSOHgteXRNNkRqWEhZMlloTEg3a0RtNXdvQ0dGcjV2RTBXT3c0MjhvbU1qb0VKVldSU3NiNzA2MVpjbElhUGFTT3ctZnJmZElYN1V5N0hDek5KNE9qMS1YZ2p0cnNS?oc=5",
+     "zaman": "2027-01-01T10:45+00:00"
+    },
+    {
+     "kaynak": "Kyiv Independent",
+     "baslik": "Zelensky formally dismisses Zaluzhnyi from UK ambassador post",
+     "link": "https://kyivindependent.com/zelensky-formally-dismisses-zaluzhnyi-from-uk-ambassador-post/",
+     "zaman": "2027-01-01T13:46+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "China EV industry faces safety scrutiny amid severe price competition : Report",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "ianslive.in",
+    "prokerala.com"
+   ],
+   "ilk": "2027-01-01T12:15+00:00",
+   "son": "2027-01-01T13:45+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "prokerala.com",
+     "baslik": "China EV industry faces safety scrutiny amid severe price competition : Report",
+     "link": "https://www.prokerala.com/news/articles/a1856173.html",
+     "zaman": "2027-01-01T12:15+00:00"
+    },
+    {
+     "kaynak": "ianslive.in",
+     "baslik": "China EV industry faces safety scrutiny amid severe price competition : Report",
+     "link": "https://ianslive.in/chinas-ev-industry-faces-safety-scrutiny-amid-severe-price-competition-report--20270101170352",
+     "zaman": "2027-01-01T13:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Energy - driven inflation to moderate in 2027 , particularly in second half : S & P Global",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "arabherald.com",
+    "southeastasiapost.com"
+   ],
+   "ilk": "2027-01-01T12:30+00:00",
+   "son": "2027-01-01T13:45+00:00",
+   "hikaye": [
+    "abd-ekonomi-fed"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "southeastasiapost.com",
+     "baslik": "Energy - driven inflation to moderate in 2027 , particularly in second half : S & P Global",
+     "link": "http://www.southeastasiapost.com/news/279537076/energy-driven-inflation-to-moderate-in-2027-particularly-in-second-half-sp-global",
+     "zaman": "2027-01-01T12:30+00:00"
+    },
+    {
+     "kaynak": "arabherald.com",
+     "baslik": "Energy - driven inflation to moderate in 2027 , particularly in second half : S & P Global",
+     "link": "http://www.arabherald.com/news/279537076/energy-driven-inflation-to-moderate-in-2027-particularly-in-second-half-sp-global",
+     "zaman": "2027-01-01T13:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Iran to host Pakistan , Saudi Arabia for security talks",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "pakobserver.net",
+    "samaa.tv"
+   ],
+   "ilk": "2027-01-01T12:30+00:00",
+   "son": "2027-01-01T13:45+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "pakobserver.net",
+     "baslik": "Iran to host regional FMs for security talks - Pakistan Observer",
+     "link": "https://pakobserver.net/iran-to-host-regional-fms-for-security-talks/",
+     "zaman": "2027-01-01T12:30+00:00"
+    },
+    {
+     "kaynak": "samaa.tv",
+     "baslik": "Iran to host Pakistan , Saudi Arabia for security talks",
+     "link": "https://www.samaa.tv/2087363201-iran-to-host-pakistan-saudi-arabia-3-other-countries-for-security-talks",
+     "zaman": "2027-01-01T13:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Netanyahu says he urged Trump for months to strike Iran , topple regime",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "arabherald.com",
+    "heraldglobe.com"
+   ],
+   "ilk": "2027-01-01T13:45+00:00",
+   "son": "2027-01-01T13:45+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "heraldglobe.com",
+     "baslik": "Netanyahu says he urged Trump for months to strike Iran , topple regime",
+     "link": "http://www.heraldglobe.com/news/279537156/netanyahu-says-he-urged-trump-for-months-to-strike-iran-topple-regime",
+     "zaman": "2027-01-01T13:45+00:00"
+    },
+    {
+     "kaynak": "arabherald.com",
+     "baslik": "Netanyahu says he urged Trump for months to strike Iran , topple regime",
+     "link": "http://www.arabherald.com/news/279537156/netanyahu-says-he-urged-trump-for-months-to-strike-iran-topple-regime",
+     "zaman": "2027-01-01T13:45+00:00"
     }
    ]
   },
@@ -7416,32 +7448,6 @@
      "kaynak": "The Times of Israel",
      "baslik": "Trump names Lee Zeldin acting US ambassador to UN",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRUNJRGtZOVVkY05oR05yc1FzU0EtSDZZOVhlSHFZZUlEYkRiSlo1dTZUSW5jdDc0eklmdk1KNW9vZGZmRi1hUnlRMGJtY2RkeTBZNmVKTG9iSGVOdmpyUTk2MlVrOVpfM19odmlPZWdtT1Y5RUVyTUZ4Q2FVc0dWYi1IS0xnZjM4dFcteVk5SEVNSVJrMHdVT20xN3NIcjg?oc=5",
-     "zaman": "2027-01-01T17:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Uk enforces \"smoke-free generation\" law",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "France 24"
-   ],
-   "ilk": "2027-01-01T10:16+00:00",
-   "son": "2027-01-01T17:31+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
-     "link": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
-     "zaman": "2027-01-01T10:16+00:00"
-    },
-    {
-     "kaynak": "France 24",
-     "baslik": "Uk enforces \"smoke-free generation\" law",
-     "link": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
      "zaman": "2027-01-01T17:31+00:00"
     }
    ]
