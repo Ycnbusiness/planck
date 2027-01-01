@@ -1,0 +1,177 @@
+{
+ "hafta": 18,
+ "sezon": "2026-27",
+ "hazirlandi": "2027-01-01",
+ "saat_dilimi": "TSİ",
+ "not": "Süper Lig devre arası (17. hafta 15-18 Ocak 2027); Bundesliga 8 Ocak'ta dönüyor. Seçilen 6 maç: Premier League 2, La Liga 2, Serie A 1, Ligue 1 1. motor: sports/motor.py çıktısı (toplam 100'e beraberlikten yuvarlandı); motor_ham: yuvarlanmamış; planck: Claude ayarlı yayın değeri. Chelsea–Newcastle tarihi: footballwebpages.co.uk ve footballdream.in 3 Ocak 14:00 GMT; newcastleunited.com maç sayfası 2 Ocak 15:00 diyor, maçtan önce doğrulanmalı. Sonuçlar maç bitince girilir.",
+ "maclar": [
+  {
+   "lig": "Premier League",
+   "tarih": "2027-01-03",
+   "saat": "17:00",
+   "ev": "Chelsea",
+   "dep": "Newcastle United",
+   "motor": [
+    49,
+    22,
+    29
+   ],
+   "motor_ham": [
+    49,
+    22,
+    29
+   ],
+   "planck": [
+    51,
+    22,
+    27
+   ],
+   "xg": [
+    2.06,
+    1.54
+   ],
+   "claude_notu": "Newcastle'da Burn cezalı (16 Ocak'a kadar), Livramento ve kaleci Jaouen sakat; Chelsea'de Reece James, Hato ve Anselmino yok, Welbeck şüpheli.",
+   "sonuc": null
+  },
+  {
+   "lig": "Premier League",
+   "tarih": "2027-01-03",
+   "saat": "19:30",
+   "ev": "Manchester City",
+   "dep": "Tottenham",
+   "motor": [
+    51,
+    26,
+    23
+   ],
+   "motor_ham": [
+    51,
+    26,
+    23
+   ],
+   "planck": [
+    55,
+    25,
+    20
+   ],
+   "xg": [
+    1.54,
+    0.94
+   ],
+   "claude_notu": "Tottenham'da Xavi Simons, Odobert, Sávio, Mudryk ve Adarabioyo sakat, Kudus ve Tonali şüpheli; Manchester City'de yalnız Kovačić eksik.",
+   "sonuc": null
+  },
+  {
+   "lig": "La Liga",
+   "tarih": "2027-01-02",
+   "saat": "23:00",
+   "ev": "Espanyol",
+   "dep": "Barcelona",
+   "motor": [
+    18,
+    21,
+    61
+   ],
+   "motor_ham": [
+    18,
+    21,
+    61
+   ],
+   "planck": [
+    18,
+    21,
+    61
+   ],
+   "xg": [
+    1.09,
+    2.15
+   ],
+   "claude_notu": null,
+   "sonuc": null
+  },
+  {
+   "lig": "La Liga",
+   "tarih": "2027-01-03",
+   "saat": "18:15",
+   "ev": "Real Madrid",
+   "dep": "Getafe",
+   "motor": [
+    83,
+    12,
+    5
+   ],
+   "motor_ham": [
+    83,
+    13,
+    5
+   ],
+   "planck": [
+    80,
+    14,
+    6
+   ],
+   "xg": [
+    2.62,
+    0.49
+   ],
+   "claude_notu": "Real Madrid'de Courtois ayak bileği sakatlığıyla yok, Huijsen ve Asencio da eksik; Getafe'de Terrats cezalı, Uche ve Juanmi sakat.",
+   "sonuc": null
+  },
+  {
+   "lig": "Serie A",
+   "tarih": "2027-01-03",
+   "saat": "22:45",
+   "ev": "Bologna",
+   "dep": "Juventus",
+   "motor": [
+    34,
+    30,
+    36
+   ],
+   "motor_ham": [
+    34,
+    30,
+    36
+   ],
+   "planck": [
+    34,
+    30,
+    36
+   ],
+   "xg": [
+    1.15,
+    1.19
+   ],
+   "claude_notu": null,
+   "sonuc": null
+  },
+  {
+   "lig": "Ligue 1",
+   "tarih": "2027-01-03",
+   "saat": "22:45",
+   "ev": "Lens",
+   "dep": "PSG",
+   "motor": [
+    31,
+    25,
+    44
+   ],
+   "motor_ham": [
+    31,
+    24,
+    44
+   ],
+   "planck": [
+    31,
+    25,
+    44
+   ],
+   "xg": [
+    1.39,
+    1.7
+   ],
+   "claude_notu": null,
+   "sonuc": null
+  }
+ ]
+}

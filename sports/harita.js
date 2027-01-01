@@ -33,6 +33,8 @@ const tlock = (h) => `<div style="display:flex;align-items:center;gap:${h*.3}px"
 const pages = []; const L = spec.launch ? 2 : 0; const per = 3;
 // Lig ayracı: maçlarda "grup" alanı varsa (ör. "Süper Lig", "Avrupa") sayfalar gruplara bölünür ve başlıkta grup adı yazar.
 const groups = []; for (const m of spec.matches) { const g = m.grup || ''; let G = groups.find(x => x.ad === g); if (!G) groups.push(G = { ad: g, maclar: [] }); G.maclar.push(m); }
+// Yabancı lig adları Türkçe büyük harfe çevrilmez (PREMİER değil PREMIER): Süper Lig dışındaki grup adları lang="en" ile sarılır.
+const yab = (t) => t && !/Süper Lig/.test(t) ? `<span lang="en">${t}</span>` : (t || '');
 const chunks = []; for (const G of groups) { const n = Math.ceil(G.maclar.length / per); for (let k = 0; k < n; k++) chunks.push({ ad: G.ad, k, n, maclar: G.maclar.slice(k*per, (k+1)*per) }); }
 const mp = chunks.length; const N = 1 + L + mp + 1;
 const pg = i => `${String(i).padStart(2,'0')}/${String(N).padStart(2,'0')}`;
@@ -42,7 +44,7 @@ const frame = (inner, i, kind) => `<div class="s"><div class="scan"></div><div c
 const bar3 = (p) => `<div style="display:flex;height:16px;gap:4px;margin-top:14px">${p.map((v,k)=>`<i style="display:block;flex:${v};background:${k===1?'#3a4357':(v===Math.max(p[0],p[2])&&k!==1?BLUE:'#2c3a66')}"></i>`).join('')}</div>`;
 const match = (m) => { const adj = m.motor ? m.p.map((v,k)=>v-m.motor[k]) : null;
   return `<div style="border-top:2px solid ${DIM};padding:28px 0">
-  <div style="display:flex;justify-content:space-between;align-items:baseline"><span class="mono" style="font-size:19px;color:${MUT}">${m.when||''}</span>${adj&&adj.some(x=>x)?`<span class="mono" style="font-size:18px;color:${MUT}">Claude ayarı ${adj[0]>=0?'+':''}${adj[0]} / ${adj[1]>=0?'+':''}${adj[1]} / ${adj[2]>=0?'+':''}${adj[2]}</span>`:''}</div>
+  <div style="display:flex;justify-content:space-between;align-items:baseline"><span class="mono" style="font-size:19px;color:${MUT}">${yab(m.when)}</span>${adj&&adj.some(x=>x)?`<span class="mono" style="font-size:18px;color:${MUT}">Claude ayarı ${adj[0]>=0?'+':''}${adj[0]} / ${adj[1]>=0?'+':''}${adj[1]} / ${adj[2]>=0?'+':''}${adj[2]}</span>`:''}</div>
   <div style="display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:20px;margin-top:12px">
    <div><div style="font-size:34px;font-weight:700;line-height:1.1">${m.ev}</div><div style="font-family:ML,MX,monospace;font-weight:500;font-size:64px;line-height:1;color:${m.p[0]>=m.p[2]?BLUE:'#eef1f6'};margin-top:8px">%${m.p[0]}</div></div>
    <div style="text-align:center"><div class="mono" style="font-size:18px;color:${MUT}">Beraberlik</div><div style="font-family:ML,MX,monospace;font-weight:500;font-size:44px;line-height:1;color:${MUT};margin-top:8px">%${m.p[1]}</div></div>
@@ -64,7 +66,7 @@ if (spec.launch) {
  <div style="margin-top:44px">${['Bahis oranı yayınlamıyoruz.','Bahis şirketlerinden reklam ve sponsorluk almıyoruz.','"Banko", "kupon", "kesin maç" demiyoruz.','Tutmayan tahmini silmiyoruz; her pazartesi karne yayınlıyoruz.'].map(t=>`<div style="border-top:2px solid ${DIM};padding:26px 0;font-size:34px;line-height:44px;font-weight:700">${t}</div>`).join('')}</div>
  <p class="b" style="margin-top:auto;font-size:28px;line-height:40px;color:${MUT}">Olasılık, bir sonucun ne sıklıkla gerçekleşeceğini söyler; hangisinin gerçekleşeceğini değil. %70 diyorsak, on maçın üçünü kaybetmeyi bekliyoruz.</p>`, i++, 'LANSMAN'));
 }
-for (const c of chunks) pages.push(frame(`<div class="eb mono">${c.ad ? c.ad + ' · ' : 'Maçlar · '}${c.k+1}/${c.n}<b></b></div><div style="margin-top:20px">${c.maclar.map(match).join('')}</div>`, i++, c.ad ? 'HARİTA · ' + c.ad.toLocaleUpperCase('tr') : 'HARİTA'));
+for (const c of chunks) pages.push(frame(`<div class="eb mono">${c.ad ? yab(c.ad) + ' · ' : 'Maçlar · '}${c.k+1}/${c.n}<b></b></div><div style="margin-top:20px">${c.maclar.map(match).join('')}</div>`, i++, c.ad ? 'HARİTA · ' + (/Süper Lig/.test(c.ad) ? c.ad.toLocaleUpperCase('tr') : yab(c.ad.toUpperCase())) : 'HARİTA'));
 pages.push(frame(`<div class="eb mono">Karne<b></b></div><h2 style="margin-top:28px">Pazartesi Hesap Verilir</h2>
 <p class="b" style="margin-top:32px">Hafta bitince her maç Brier skoru ile puanlanır: 0 kusursuz, 0,67 rastgele tahminin üç sonuçlu maçtaki karşılığı. Motor ve Claude ayrı puanlanır.</p>
 <div style="margin-top:auto;border-top:2px solid ${BLUE};padding-top:30px"><p style="margin:0;font-size:40px;line-height:50px;font-weight:700">${spec.question || 'Haftanın sürprizi sizce hangi maçta çıkar?'}</p>
