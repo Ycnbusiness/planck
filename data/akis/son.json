@@ -1,12 +1,13 @@
 {
- "guncelleme": "2027-01-01T16:31+00:00",
+ "guncelleme": "2027-01-01T16:45+00:00",
  "haber_sayisi": 3000,
  "kume_sayisi": 2097,
  "hatali_akislar": {
-  "Middle East Eye": "HTTP Error 429: Too Many Requests",
-  "Google News World": "HTTP Error 429: Too Many Requests"
+  "Google News World": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
+  "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 291,
+ "iki_kaynakli": 292,
  "kumeler": [
   {
    "baslik": "Ukraine accuses Russia of ceasefire violations after attacks kill 6",
@@ -229,6 +230,80 @@
    ]
   },
   {
+   "baslik": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "kaynak_sayisi": 13,
+   "kaynaklar": [
+    "Al Jazeera",
+    "BBC Business",
+    "BBC World",
+    "CBS News",
+    "DW",
+    "abc13.com",
+    "abc7.com",
+    "abc7chicago.com",
+    "abc7ny.com",
+    "northerndailyleader.com.au",
+    "pakobserver.net",
+    "wmur.com"
+   ],
+   "ilk": "2027-01-01T01:00+00:00",
+   "son": "2027-01-01T16:15+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 28.5,
+   "linkler": [
+    {
+     "kaynak": "pakobserver.net",
+     "baslik": "Trump raises tariffs on Canadian vehicles , auto parts to 35pc",
+     "link": "https://pakobserver.net/trump-raises-tariffs-on-canadian-vehicles-auto-parts-to-35pc/",
+     "zaman": "2027-01-01T08:15+00:00"
+    },
+    {
+     "kaynak": "DW",
+     "baslik": "US raises tariffs on Canadian vehicles, auto parts",
+     "link": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2027-01-01T08:37+00:00"
+    },
+    {
+     "kaynak": "abc7ny.com",
+     "baslik": "Trump raises tariffs on Canadian cars and auto parts to 35 %",
+     "link": "https://abc7ny.com/story/trump-raises-tariffs-canadian-cars-auto-parts-35/20217220/",
+     "zaman": "2027-01-01T12:30+00:00"
+    },
+    {
+     "kaynak": "abc13.com",
+     "baslik": "Trump raises tariffs on Canadian cars and auto parts to 35 %",
+     "link": "https://abc13.com/story/trump-raises-tariffs-canadian-cars-auto-parts-35/20217220/",
+     "zaman": "2027-01-01T13:30+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+     "link": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+     "zaman": "2027-01-01T14:31+00:00"
+    },
+    {
+     "kaynak": "abc7.com",
+     "baslik": "Trump raises tariffs on Canadian cars and auto parts to 35 %",
+     "link": "https://abc7.com/story/trump-raises-tariffs-canadian-cars-auto-parts-35/20217220/",
+     "zaman": "2027-01-01T15:30+00:00"
+    },
+    {
+     "kaynak": "abc7chicago.com",
+     "baslik": "Trump raises tariffs on Canadian cars and auto parts to 35 %",
+     "link": "https://abc7chicago.com/story/trump-raises-tariffs-canadian-cars-auto-parts-35/20217220/",
+     "zaman": "2027-01-01T15:45+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2027-01-01T16:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "26 % hike to household energy price cap comes into effect",
    "kaynak_sayisi": 14,
    "kaynaklar": [
@@ -297,80 +372,6 @@
      "baslik": "26 % hike to household energy price cap comes into effect",
      "link": "https://www.halsteadgazette.co.uk/news/national/26858873.26-hike-household-energy-price-cap-comes-effect/",
      "zaman": "2027-01-01T07:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trump raises tariffs on Canadian cars and auto parts to 35 %",
-   "kaynak_sayisi": 12,
-   "kaynaklar": [
-    "CBS News",
-    "DW",
-    "abc13.com",
-    "abc7.com",
-    "abc7chicago.com",
-    "abc7ny.com",
-    "lethbridgeherald.com",
-    "northerndailyleader.com.au",
-    "pakobserver.net",
-    "stcatharinesstandard.ca",
-    "wdsu.com",
-    "wuky.org"
-   ],
-   "ilk": "2027-01-01T01:00+00:00",
-   "son": "2027-01-01T15:45+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 26.5,
-   "linkler": [
-    {
-     "kaynak": "CBS News",
-     "baslik": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoQ3BtdWxvOGoxbkhpRXdWVElpeTlvZ2ptcVNFVFhWcUlxTXpIRm54MWstNV9LenpOT3V4eXBDYjUyWXh2T0NqT1RNQVJlc3FKdlp4bWM1aEptWkdVMXcxcV92M0hIejdkWVZCaE96X1pXa0c1YXc?oc=5",
-     "zaman": "2027-01-01T01:15+00:00"
-    },
-    {
-     "kaynak": "pakobserver.net",
-     "baslik": "Trump raises tariffs on Canadian vehicles , auto parts to 35pc",
-     "link": "https://pakobserver.net/trump-raises-tariffs-on-canadian-vehicles-auto-parts-to-35pc/",
-     "zaman": "2027-01-01T08:15+00:00"
-    },
-    {
-     "kaynak": "DW",
-     "baslik": "US raises tariffs on Canadian vehicles, auto parts",
-     "link": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2027-01-01T08:37+00:00"
-    },
-    {
-     "kaynak": "abc7ny.com",
-     "baslik": "Trump raises tariffs on Canadian cars and auto parts to 35 %",
-     "link": "https://abc7ny.com/story/trump-raises-tariffs-canadian-cars-auto-parts-35/20217220/",
-     "zaman": "2027-01-01T12:30+00:00"
-    },
-    {
-     "kaynak": "abc13.com",
-     "baslik": "Trump raises tariffs on Canadian cars and auto parts to 35 %",
-     "link": "https://abc13.com/story/trump-raises-tariffs-canadian-cars-auto-parts-35/20217220/",
-     "zaman": "2027-01-01T13:30+00:00"
-    },
-    {
-     "kaynak": "abc7.com",
-     "baslik": "Trump raises tariffs on Canadian cars and auto parts to 35 %",
-     "link": "https://abc7.com/story/trump-raises-tariffs-canadian-cars-auto-parts-35/20217220/",
-     "zaman": "2027-01-01T15:30+00:00"
-    },
-    {
-     "kaynak": "stcatharinesstandard.ca",
-     "baslik": "Trump to hit Canada with 35 per cent tariff on vehicles , auto parts",
-     "link": "https://www.stcatharinesstandard.ca/thestar/politics/federal/auto-sector-braces-for-impact-as-u-s-tariff-deadline-approaches/article_446af8e0-d2f5-56a8-b76f-bc9961a9590e.html",
-     "zaman": "2027-01-01T15:45+00:00"
-    },
-    {
-     "kaynak": "abc7chicago.com",
-     "baslik": "Trump raises tariffs on Canadian cars and auto parts to 35 %",
-     "link": "https://abc7chicago.com/story/trump-raises-tariffs-canadian-cars-auto-parts-35/20217220/",
-     "zaman": "2027-01-01T15:45+00:00"
     }
    ]
   },
@@ -521,7 +522,7 @@
    ]
   },
   {
-   "baslik": "Israeli strikes in Gaza kill at least 18 Palestinians",
+   "baslik": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
    "kaynak_sayisi": 11,
    "kaynaklar": [
     "AP News",
@@ -537,16 +538,10 @@
     "stcatharinesstandard.ca"
    ],
    "ilk": "2027-01-01T09:45+00:00",
-   "son": "2027-01-01T15:56+00:00",
+   "son": "2027-01-01T16:45+00:00",
    "hikaye": [],
    "puan": 23,
    "linkler": [
-    {
-     "kaynak": "stcatharinesstandard.ca",
-     "baslik": "Israeli strikes kill 14 Palestinians , and other Mideast news",
-     "link": "https://www.stcatharinesstandard.ca/news/world/israeli-strikes-kill-14-palestinians-and-other-mideast-news/article_87a09b50-920d-5b6b-b770-62700e19397c.html",
-     "zaman": "2027-01-01T12:30+00:00"
-    },
     {
      "kaynak": "dailyadvance.com",
      "baslik": "Israeli strikes kill 14 Palestinians , and other Mideast news",
@@ -588,6 +583,12 @@
      "baslik": "Israeli strikes in Gaza kill at least 18 Palestinians",
      "link": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
      "zaman": "2027-01-01T15:56+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
+     "zaman": "2027-01-01T16:45+00:00"
     }
    ]
   },
@@ -1066,62 +1067,6 @@
      "baslik": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
      "link": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
      "zaman": "2027-01-01T13:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "kaynak_sayisi": 6,
-   "kaynaklar": [
-    "Al Jazeera",
-    "BBC Business",
-    "BBC World",
-    "CNBC Top",
-    "CNBC World",
-    "wmur.com"
-   ],
-   "ilk": "2027-01-01T03:16+00:00",
-   "son": "2027-01-01T16:15+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 14.5,
-   "linkler": [
-    {
-     "kaynak": "BBC Business",
-     "baslik": "Trump raises US auto tariffs on Canada in trade war escalation",
-     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2027-01-01T03:16+00:00"
-    },
-    {
-     "kaynak": "wmur.com",
-     "baslik": "Trump raises Canada auto tariffs to 35 %",
-     "link": "https://www.wmur.com/article/trump-raises-canada-auto-tariffs-to-35-percent/74825162",
-     "zaman": "2027-01-01T08:00+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "Trump hikes Canada auto tariffs to 35%",
-     "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-     "zaman": "2027-01-01T13:46+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "Trump hikes Canada auto tariffs to 35%",
-     "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-     "zaman": "2027-01-01T13:46+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
-     "link": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
-     "zaman": "2027-01-01T14:31+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Trump raises US auto tariffs on Canada in trade war escalation",
-     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2027-01-01T16:15+00:00"
     }
    ]
   },
@@ -2036,50 +1981,6 @@
    ]
   },
   {
-   "baslik": "Dear IRGC Thieves , were never going to stop : US Treasury Secy Bessent on $475 million Iran crypto seizure",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "bignewsnetwork.com",
-    "caribbeanherald.com",
-    "jamaicantimes.com",
-    "nigeriasun.com"
-   ],
-   "ilk": "2027-01-01T01:00+00:00",
-   "son": "2027-01-01T05:30+00:00",
-   "hikaye": [
-    "abd-iran-savasi",
-    "abd-ekonomi-fed",
-    "kripto"
-   ],
-   "puan": 9.5,
-   "linkler": [
-    {
-     "kaynak": "jamaicantimes.com",
-     "baslik": "Dear IRGC Thieves , were never going to stop : US Treasury Secy Bessent on $475 million Iran crypto seizure",
-     "link": "http://www.jamaicantimes.com/news/279536420/dear-irgc-thieves-were-never-going-to-stop-us-treasury-secy-bessent-on-475-million-iran-crypto-seizure",
-     "zaman": "2027-01-01T01:00+00:00"
-    },
-    {
-     "kaynak": "bignewsnetwork.com",
-     "baslik": "Dear IRGC Thieves , were never going to stop : US Treasury Secy Bessent on $475 million Iran crypto seizure",
-     "link": "http://www.bignewsnetwork.com/news/279536420/dear-irgc-thieves-were-never-going-to-stop-us-treasury-secy-bessent-on-475-million-iran-crypto-seizure",
-     "zaman": "2027-01-01T01:00+00:00"
-    },
-    {
-     "kaynak": "nigeriasun.com",
-     "baslik": "Dear IRGC Thieves , were never going to stop : US Treasury Secy Bessent on $475 million Iran crypto seizure",
-     "link": "http://www.nigeriasun.com/news/279536420/dear-irgc-thieves-were-never-going-to-stop-us-treasury-secy-bessent-on-475-million-iran-crypto-seizure",
-     "zaman": "2027-01-01T05:30+00:00"
-    },
-    {
-     "kaynak": "caribbeanherald.com",
-     "baslik": "Dear IRGC Thieves , were never going to stop : US Treasury Secy Bessent on $475 million Iran crypto seizure",
-     "link": "http://www.caribbeanherald.com/news/279536420/dear-irgc-thieves-were-never-going-to-stop-us-treasury-secy-bessent-on-475-million-iran-crypto-seizure",
-     "zaman": "2027-01-01T05:30+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Chef Asma Khan serves Indian cuisine at Yale , highlights importance of self - reliance",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -2692,6 +2593,41 @@
    ]
   },
   {
+   "baslik": "Trump hikes Canada auto tariffs to 35%",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World",
+    "vocm.com"
+   ],
+   "ilk": "2027-01-01T12:45+00:00",
+   "son": "2027-01-01T13:46+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 8.5,
+   "linkler": [
+    {
+     "kaynak": "vocm.com",
+     "baslik": "Canada Weighing Options to Higher U - S Auto Tariffs",
+     "link": "https://vocm.com/2027/01/01/canada-weighing-options-to-higher-u-s-auto-tariffs/",
+     "zaman": "2027-01-01T12:45+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Trump hikes Canada auto tariffs to 35%",
+     "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+     "zaman": "2027-01-01T13:46+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Trump hikes Canada auto tariffs to 35%",
+     "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+     "zaman": "2027-01-01T13:46+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Iran to host Pakistan , Saudi Arabia for security talks",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -2759,41 +2695,6 @@
      "baslik": "South Korea record export boom puts 2027 growth in AI investment hands , say banking chiefs",
      "link": "http://www.shanghaisun.com/news/279536892/south-korea-record-export-boom-puts-2027-growth-in-ai-investment-hands-say-banking-chiefs",
      "zaman": "2027-01-01T13:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC Top",
-    "CNBC World",
-    "bostonglobe.com"
-   ],
-   "ilk": "2027-01-01T01:00+00:00",
-   "son": "2027-01-01T13:31+00:00",
-   "hikaye": [
-    "yz-ekonomisi"
-   ],
-   "puan": 8.5,
-   "linkler": [
-    {
-     "kaynak": "bostonglobe.com",
-     "baslik": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
-     "link": "https://www.bostonglobe.com/2026/12/31/business/faa-finalizes-deal-potential-stake-ai-startup-air-space-intelligence/",
-     "zaman": "2027-01-01T01:00+00:00"
-    },
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-     "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-     "zaman": "2027-01-01T13:31+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-     "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-     "zaman": "2027-01-01T13:31+00:00"
     }
    ]
   },
@@ -3164,6 +3065,39 @@
      "baslik": "Corporate earnings to drive Indian equities in 2027 as private capex recovery gathers pace : HSBC",
      "link": "http://www.mexicostar.com/news/279536635/corporate-earnings-to-drive-indian-equities-in-2027-as-private-capex-recovery-gathers-pace-hsbc",
      "zaman": "2027-01-01T07:15+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "China's factory activity contracts for a third straight month",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "CNBC",
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2027-01-01T06:46+00:00",
+   "son": "2027-01-01T16:45+00:00",
+   "hikaye": [],
+   "puan": 7,
+   "linkler": [
+    {
+     "kaynak": "CNBC",
+     "baslik": "China's factory activity contracts for a third straight month",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMXRWaUgteUM5OEN5Nm9YUndXTXBCaG41TVROOXhBODlTMjZyc2p4bnZfeWs4eGRGLTFOamUzbVR3QklZWGJWeFAyTWVMMjJ2ZHl1aUVCWjRWakZjSkNwREZ0WkpRX0VBdGl6VlBmeWJFclF0MmYxMEJfNW5BTlFxNW5HZVRocFVoT2dYM0ZQaVl1b0Zud1NxWm9jcUY1Z9IBowFBVV95cUxQSzdxTG5hYUVha01BeFN5YWVVYlo3VHFHTXFFVTVDRDVQeE5QMnRjWEdYNVR5ei0yMWxNSkpMV3prZHBNTW5IeERWWVdaUEFlaDFrS2hEZ0l2MGI3UFVUVklqSUVQdmNvVnpSSlk1bks3VlVsVVRXWHVybEYtTmt0VEFsWlp1ZXFIVzJqTlUtS1lTUUNxa01VOXY3STlBYzFSRHE4?oc=5",
+     "zaman": "2027-01-01T06:46+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "China's factory activity contracts for a third straight month",
+     "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+     "zaman": "2027-01-01T16:45+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "China's factory activity contracts for a third straight month",
+     "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+     "zaman": "2027-01-01T16:45+00:00"
     }
    ]
   },
@@ -3738,6 +3672,62 @@
    ]
   },
   {
+   "baslik": "Iran to host regional summit, with Egypt, Saudi Arabia among expected attendees",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Middle East Eye",
+    "The Times of Israel"
+   ],
+   "ilk": "2027-01-01T12:45+00:00",
+   "son": "2027-01-01T16:45+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "Iran to host regional summit, with Egypt, Saudi Arabia among expected attendees as Trump threatens to attack",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNY2dveDhzM09FSUpjWlhWOXVKRXAtZF9zTm1BbFZlQWdqQ2tWVGNCeDRWQUFfZ0ZMdGF3Y1Y2X2pna2VSeXh5TDEwR2RtSDlvXzNTUnc2WnNPZzV0OEw0ZkJTaEwtakR1UlZJOUxxWHFaNFlMeVhtRmJvbnNVcUhtQnMxRjhwZlNTbm1uWVFvX3NQc29qUnhJSGhiR0FoVmtrbTA4VnA1SjhKUVFaaWFOSVI3d2JmU3F6djhsdVRTNS01ZXRKU0U4NE9kb3FreVFjSWZYTHBwZkdLM2d3R3BPSUVfd0FPZTA?oc=5",
+     "zaman": "2027-01-01T12:45+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Iran to host regional summit, with Egypt, Saudi Arabia among expected attendees",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ1YyMnF0ZEIzVFFZOXBGSVByTjZIWVY4TW1mOHJuRTNPY2NidmhqSUdpdVdUZGhSN1BBMnZnNVMzWW1OZk9BSV9mM212VUlGMEpEZWxYUFhFVW9rai1RMXJaNTJlWWFza0tIa0dHZ09vSmU3Qk5uOFZEdFpQYlVCc2szR0R4Yzg4WTJ5VlRwM0ptYVhlazgtYVdzeUZfdTJZN1BHRDNmTndFdWF3Vm5qVWVPWGRibzJPdWNrQldRcXBQRDBF?oc=5",
+     "zaman": "2027-01-01T16:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "2paragraphs.com",
+    "Bloomberg.com"
+   ],
+   "ilk": "2027-01-01T16:00+00:00",
+   "son": "2027-01-01T16:45+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "2paragraphs.com",
+     "baslik": "Carney Says Trump 35 % Auto Tariffs Are Based on  Erroneous Facts",
+     "link": "https://2paragraphs.com/2027/01/carney-says-trumps-35-auto-tariffs-are-based-on-erroneous-facts/",
+     "zaman": "2027-01-01T16:00+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMDRXSDI1STY3OTVqa0NIaUxtSDU4UDRMWC1zRXZzTWc3bzQ2WDF2RG1LdEl3V3MzdUNxb1V2Vl83TG9sc3c4N1pSX0RIejFjX2N4eFh5WkFua0F1YUQxaGctN0ZPelRnRUpmb0FGOURmZUhCVXZnMWlJNXl5VlNBRG9XXzZsTlFFeHJ3eUljNHBqTWVZMnZERzg0Uy1TS1RtVktxanBVQWU1T3lSb3ZBN3dPTXZJdXQ3aHE3ZGEtbEItZlcweDBRSTN3?oc=5",
+     "zaman": "2027-01-01T16:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Trump says he was briefed on Israeli intel that Cuban drones could target Mar-a-Lago",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -4020,13 +4010,13 @@
    ]
   },
   {
-   "baslik": "Trump escalates trade war with Canada over vehicle tariffs",
+   "baslik": "Trump to increase tariff on Canadian autos to 35 per cent",
    "kaynak_sayisi": 2,
    "kaynaklar": [
-    "France 24",
-    "wjactv.com"
+    "Bloomberg.com",
+    "stcatharinesstandard.ca"
    ],
-   "ilk": "2027-01-01T01:00+00:00",
+   "ilk": "2027-01-01T04:01+00:00",
    "son": "2027-01-01T15:45+00:00",
    "hikaye": [
     "abd-tarifeler"
@@ -4034,15 +4024,21 @@
    "puan": 6.5,
    "linkler": [
     {
-     "kaynak": "wjactv.com",
-     "baslik": "Trump hikes tariffs on Canadian cars to 35 %, reigniting trade war",
-     "link": "https://wjactv.com/news/nation-world/trump-hikes-tariffs-on-canadian-cars-to-35-reigniting-trade-war",
-     "zaman": "2027-01-01T01:00+00:00"
+     "kaynak": "Bloomberg.com",
+     "baslik": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHF6Z1F3Q2ZhUk1NMHZHa2NPLWZ6RjRSSVdEd3FESmFHZlZOQlg0bTBiTThiYkZ0NTNhOXBROTM4V3ZKc3JhUDFIcnJMVGlZa3p0U0VudjBjWWhUdkxvWXVLLUtXQndRSDlnWjNXWDUyQk9IY0NmaFZmV2dJWGdoOVNPZnJaV2dsRlYwNTB4clc1cGtKbUwwY2dzTnZwcmo3M3FFTVR3?oc=5",
+     "zaman": "2027-01-01T04:01+00:00"
     },
     {
-     "kaynak": "France 24",
-     "baslik": "Trump escalates trade war with Canada over vehicle tariffs",
-     "link": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
+     "kaynak": "stcatharinesstandard.ca",
+     "baslik": "Trump to hit Canada with 35 per cent tariff on vehicles , auto parts",
+     "link": "https://www.stcatharinesstandard.ca/thestar/politics/federal/auto-sector-braces-for-impact-as-u-s-tariff-deadline-approaches/article_446af8e0-d2f5-56a8-b76f-bc9961a9590e.html",
+     "zaman": "2027-01-01T15:45+00:00"
+    },
+    {
+     "kaynak": "stcatharinesstandard.ca",
+     "baslik": "Trump to increase tariff on Canadian autos to 35 per cent",
+     "link": "https://www.stcatharinesstandard.ca/thestar/politics/federal/trump-to-increase-tariff-on-canadian-autos-to-35-per-cent-backs-down-from-50-per-cent-hike/article_71eb4c2b-5f7d-572a-a745-fe5eec096ce5.html",
      "zaman": "2027-01-01T15:45+00:00"
     }
    ]
@@ -4556,6 +4552,34 @@
      "kaynak": "BBC World",
      "baslik": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "zaman": "2027-01-01T13:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2027-01-01T13:31+00:00",
+   "son": "2027-01-01T13:31+00:00",
+   "hikaye": [
+    "yz-ekonomisi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+     "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+     "zaman": "2027-01-01T13:31+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+     "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
      "zaman": "2027-01-01T13:31+00:00"
     }
    ]
@@ -5079,62 +5103,6 @@
    ]
   },
   {
-   "baslik": "Rupee starts 2027 on the defensive, slips on oil and dollar worries",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Reuters",
-    "dailypioneer.com"
-   ],
-   "ilk": "2027-01-01T07:15+00:00",
-   "son": "2027-01-01T10:31+00:00",
-   "hikaye": [
-    "petrol-akaryakit"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "dailypioneer.com",
-     "baslik": "Rupee Starts 2027 Weak , Slips to 93 . 90 Amid Surging Crude Oil Prices",
-     "link": "https://dailypioneer.com/business/rupee-falls-44-paise-93-90-crude-oil-surge-2027",
-     "zaman": "2027-01-01T07:15+00:00"
-    },
-    {
-     "kaynak": "Reuters",
-     "baslik": "Rupee starts 2027 on the defensive, slips on oil and dollar worries",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFlLbzBYa2V1a25GSjNMR21EeXdaVHRkMkFnQnRfYTdWd1Z4YmZlWGlFWUtLemF4QXNrTFg2dmh5U08wNHljejd4eUw4aGhHRjBlQTRTZW94SlFqRGR4WUFqT0FKRmI1Z3FRRm0tcENQVUg2VF9HQ3c1a1JGX1ZCMlNGa1ltQlI2aDh3QTFiZ3kwV3BuZUdrSUg3dlJiLTFnZHFjNVlzdVZ2VUdzaE13akQ3ek8?oc=5",
-     "zaman": "2027-01-01T10:31+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "MSB: S-400'lerin devredildiği ülke şu aşamada açıklanmayacak",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "BirGün Gazetesi",
-    "Diken"
-   ],
-   "ilk": "2027-01-01T08:01+00:00",
-   "son": "2027-01-01T10:31+00:00",
-   "hikaye": [
-    "turkiye-abd-savunma"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "BirGün Gazetesi",
-     "baslik": "MSB: S-400'lerin devredildiği ülke şu aşamada açıklanmayacak",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYzJ0bEhkWk1LUVNLbHNTVFM4aUM0Z0xXVTNEMVdaVGhEVUM0YWxIOXhPMDBGWHFlVEdJdllUb21oZ0taVXdtSUhuR0dJOWZGX3Z0YkhrZjdrNExTd1NBS296WEVtSk4wdTN6OXhtbjdKTDJKQTNNald3ZnluYmRWMDNUaVUxZE5IdGl0UUVmdmZEc1JrVXFmOVVIOA?oc=5",
-     "zaman": "2027-01-01T08:01+00:00"
-    },
-    {
-     "kaynak": "Diken",
-     "baslik": "MSB: S-400'lerin devredildiği ülke şu aşamada açıklanmayacak",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcjdLR3BPdWVzelBpM05NcG1aVGk1WVlLaENWTHJ3clB5Zkp6amxSNnBycHU0MHIxanpQem9ILUxVazcyMGNUM2xBakl2d3JKc29FdGdEUktnWkFaOHNvZWRnNmxmeDhfQjEtSVc3Q2d5S1MtWjNySEdVQS0wX0tuelVpNjhMWHRtRExFMg?oc=5",
-     "zaman": "2027-01-01T10:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "The world ushers in 2027 with fireworks and festivities",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -5432,35 +5400,58 @@
    ]
   },
   {
-   "baslik": "Andy Burnham : Cost of living support a  key focu for 2027",
-   "kaynak_sayisi": 3,
+   "baslik": "Rupee starts 2027 on the defensive, slips on oil and dollar worries",
+   "kaynak_sayisi": 2,
    "kaynaklar": [
-    "glasgowtimes.co.uk",
-    "newsandstar.co.uk",
-    "wandsworthguardian.co.uk"
+    "Reuters",
+    "dailypioneer.com"
    ],
-   "ilk": "2027-01-01T01:00+00:00",
-   "son": "2027-01-01T01:00+00:00",
-   "hikaye": [],
-   "puan": 6,
+   "ilk": "2027-01-01T07:15+00:00",
+   "son": "2027-01-01T10:31+00:00",
+   "hikaye": [
+    "petrol-akaryakit"
+   ],
+   "puan": 5.5,
    "linkler": [
     {
-     "kaynak": "newsandstar.co.uk",
-     "baslik": "Andy Burnham : Cost of living support a  key focu for 2027",
-     "link": "https://www.newsandstar.co.uk/news/national/26858863.andy-burnham-cost-living-support-key-focus-2027/",
-     "zaman": "2027-01-01T01:00+00:00"
+     "kaynak": "dailypioneer.com",
+     "baslik": "Rupee Starts 2027 Weak , Slips to 93 . 90 Amid Surging Crude Oil Prices",
+     "link": "https://dailypioneer.com/business/rupee-falls-44-paise-93-90-crude-oil-surge-2027",
+     "zaman": "2027-01-01T07:15+00:00"
     },
     {
-     "kaynak": "wandsworthguardian.co.uk",
-     "baslik": "Andy Burnham : Cost of living support a  key focu for 2027",
-     "link": "https://www.wandsworthguardian.co.uk/news/national/26858863.andy-burnham-cost-living-support-key-focus-2027/",
-     "zaman": "2027-01-01T01:00+00:00"
+     "kaynak": "Reuters",
+     "baslik": "Rupee starts 2027 on the defensive, slips on oil and dollar worries",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFlLbzBYa2V1a25GSjNMR21EeXdaVHRkMkFnQnRfYTdWd1Z4YmZlWGlFWUtLemF4QXNrTFg2dmh5U08wNHljejd4eUw4aGhHRjBlQTRTZW94SlFqRGR4WUFqT0FKRmI1Z3FRRm0tcENQVUg2VF9HQ3c1a1JGX1ZCMlNGa1ltQlI2aDh3QTFiZ3kwV3BuZUdrSUg3dlJiLTFnZHFjNVlzdVZ2VUdzaE13akQ3ek8?oc=5",
+     "zaman": "2027-01-01T10:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "MSB: S-400'lerin devredildiği ülke şu aşamada açıklanmayacak",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "BirGün Gazetesi",
+    "Diken"
+   ],
+   "ilk": "2027-01-01T08:01+00:00",
+   "son": "2027-01-01T10:31+00:00",
+   "hikaye": [
+    "turkiye-abd-savunma"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "BirGün Gazetesi",
+     "baslik": "MSB: S-400'lerin devredildiği ülke şu aşamada açıklanmayacak",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYzJ0bEhkWk1LUVNLbHNTVFM4aUM0Z0xXVTNEMVdaVGhEVUM0YWxIOXhPMDBGWHFlVEdJdllUb21oZ0taVXdtSUhuR0dJOWZGX3Z0YkhrZjdrNExTd1NBS296WEVtSk4wdTN6OXhtbjdKTDJKQTNNald3ZnluYmRWMDNUaVUxZE5IdGl0UUVmdmZEc1JrVXFmOVVIOA?oc=5",
+     "zaman": "2027-01-01T08:01+00:00"
     },
     {
-     "kaynak": "glasgowtimes.co.uk",
-     "baslik": "Andy Burnham : Cost of living support a  key focu for 2027",
-     "link": "https://www.glasgowtimes.co.uk/news/national/26858863.andy-burnham-cost-living-support-key-focus-2027/",
-     "zaman": "2027-01-01T01:00+00:00"
+     "kaynak": "Diken",
+     "baslik": "MSB: S-400'lerin devredildiği ülke şu aşamada açıklanmayacak",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcjdLR3BPdWVzelBpM05NcG1aVGk1WVlLaENWTHJ3clB5Zkp6amxSNnBycHU0MHIxanpQem9ILUxVazcyMGNUM2xBakl2d3JKc29FdGdEUktnWkFaOHNvZWRnNmxmeDhfQjEtSVc3Q2d5S1MtWjNySEdVQS0wX0tuelVpNjhMWHRtRExFMg?oc=5",
+     "zaman": "2027-01-01T10:31+00:00"
     }
    ]
   },
@@ -5720,6 +5711,34 @@
      "baslik": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
      "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
      "zaman": "2027-01-01T08:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "2 Indian seafarers among 3 missing after tanker hit by projectile in Strait of Hormuz",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Anadolu (EN)",
+    "bignewsnetwork.com"
+   ],
+   "ilk": "2027-01-01T05:31+00:00",
+   "son": "2027-01-01T08:30+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "Anadolu (EN)",
+     "baslik": "2 Indian seafarers missing after Liberia-flagged tanker attacked near Strait of Hormuz",
+     "link": "https://www.aa.com.tr/en/asia-pacific/2-indian-seafarers-missing-after-liberia-flagged-tanker-attacked-near-strait-of-hormuz/4177633",
+     "zaman": "2027-01-01T05:31+00:00"
+    },
+    {
+     "kaynak": "bignewsnetwork.com",
+     "baslik": "2 Indian seafarers among 3 missing after tanker hit by projectile in Strait of Hormuz",
+     "link": "http://www.bignewsnetwork.com/news/279537019/2-indian-seafarers-among-3-missing-after-tanker-hit-by-projectile-in-strait-of-hormuz",
+     "zaman": "2027-01-01T08:30+00:00"
     }
    ]
   },
@@ -6098,35 +6117,6 @@
    ]
   },
   {
-   "baslik": "2 Indian seafarers missing after Liberia-flagged tanker attacked near Strait of Hormuz",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "middleeaststar.com"
-   ],
-   "ilk": "2027-01-01T01:00+00:00",
-   "son": "2027-01-01T05:31+00:00",
-   "hikaye": [
-    "abd-iran-savasi",
-    "petrol-akaryakit"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "middleeaststar.com",
-     "baslik": "Two Indian seafarers missing after Liberia - flagged oil tanker attacked near Strait of Hormuz : Shipping Minister Sonowal",
-     "link": "http://www.middleeaststar.com/news/279536184/two-indian-seafarers-missing-after-liberia-flagged-oil-tanker-attacked-near-strait-of-hormuz-shipping-minister-sonowal",
-     "zaman": "2027-01-01T01:00+00:00"
-    },
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "2 Indian seafarers missing after Liberia-flagged tanker attacked near Strait of Hormuz",
-     "link": "https://www.aa.com.tr/en/asia-pacific/2-indian-seafarers-missing-after-liberia-flagged-tanker-attacked-near-strait-of-hormuz/4177633",
-     "zaman": "2027-01-01T05:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Taiwan president says  Taiwan is Taiwan , China is China  after Trump remark",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -6178,6 +6168,36 @@
      "kaynak": "northernnews.ca",
      "baslik": "Statement by Prime Minister Carney on proposed U . S . auto tariffs",
      "link": "https://www.northernnews.ca/press-releases/pr-newswire/statement-by-prime-minister-carney-on-proposed-u-s-auto-tariffs/",
+     "zaman": "2027-01-01T05:30+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Dear IRGC Thieves , were never going to stop : US Treasury Secy Bessent on $475 million Iran crypto seizure",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "caribbeanherald.com",
+    "nigeriasun.com"
+   ],
+   "ilk": "2027-01-01T05:30+00:00",
+   "son": "2027-01-01T05:30+00:00",
+   "hikaye": [
+    "abd-iran-savasi",
+    "abd-ekonomi-fed",
+    "kripto"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "nigeriasun.com",
+     "baslik": "Dear IRGC Thieves , were never going to stop : US Treasury Secy Bessent on $475 million Iran crypto seizure",
+     "link": "http://www.nigeriasun.com/news/279536420/dear-irgc-thieves-were-never-going-to-stop-us-treasury-secy-bessent-on-475-million-iran-crypto-seizure",
+     "zaman": "2027-01-01T05:30+00:00"
+    },
+    {
+     "kaynak": "caribbeanherald.com",
+     "baslik": "Dear IRGC Thieves , were never going to stop : US Treasury Secy Bessent on $475 million Iran crypto seizure",
+     "link": "http://www.caribbeanherald.com/news/279536420/dear-irgc-thieves-were-never-going-to-stop-us-treasury-secy-bessent-on-475-million-iran-crypto-seizure",
      "zaman": "2027-01-01T05:30+00:00"
     }
    ]
@@ -6345,6 +6365,32 @@
      "baslik": "Oil Prices Surge Amid Rising Tensions With Iran | Talk Radio 98 . 3 WLAC",
      "link": "https://wlac.iheart.com/content/2026-12-31-oil-prices-surge-amid-rising-tensions-with-iran/",
      "zaman": "2027-01-01T01:00+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2027-01-01T01:41+00:00",
+   "son": "2027-01-01T16:45+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+     "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+     "zaman": "2027-01-01T01:41+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+     "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+     "zaman": "2027-01-01T16:45+00:00"
     }
    ]
   },
@@ -7109,84 +7155,6 @@
      "baslik": "The 17 Best EVs Coming in 2027",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tQWZXd2hMNi1BNHl4TWFHbVhFTkVjcFlHWkYwWl9tY3l6YUtMWjdQbWo0enBvRi0ycXAtRktkb0pKZ19GWHljU2pjOHptellGc0JEbUpXcEdHWlViby1vcjVB?oc=5",
      "zaman": "2027-01-01T13:46+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "ISI Exploits Global Campuses to Build Anti - India Narrative",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "avenuemail.in",
-    "prokerala.com"
-   ],
-   "ilk": "2027-01-01T08:30+00:00",
-   "son": "2027-01-01T13:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "prokerala.com",
-     "baslik": "ISI shifts focus to academia , targets Indian students to build anti - India narrative",
-     "link": "https://www.prokerala.com/news/articles/a1856069.html",
-     "zaman": "2027-01-01T08:30+00:00"
-    },
-    {
-     "kaynak": "avenuemail.in",
-     "baslik": "ISI Exploits Global Campuses to Build Anti - India Narrative",
-     "link": "https://avenuemail.in/isi-exploits-global-campuses-to-build-anti-india-narrative/",
-     "zaman": "2027-01-01T13:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Cheaper energy deals as millions face New Year bill shock",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "gazetteherald.co.uk",
-    "rhyljournal.co.uk"
-   ],
-   "ilk": "2027-01-01T12:00+00:00",
-   "son": "2027-01-01T13:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "gazetteherald.co.uk",
-     "baslik": "Cheaper energy deals as millions face New Year bill shock",
-     "link": "https://www.gazetteherald.co.uk/news/26858964.cheaper-energy-deals-millions-face-new-year-bill-shock/",
-     "zaman": "2027-01-01T12:00+00:00"
-    },
-    {
-     "kaynak": "rhyljournal.co.uk",
-     "baslik": "Cheaper energy deals as millions face New Year bill shock",
-     "link": "https://www.rhyljournal.co.uk/news/26859474.cheaper-energy-deals-millions-face-new-year-bill-shock/",
-     "zaman": "2027-01-01T13:45+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Brighter 2027 ahead for Canadians , but borrowing costs wont ease , expert predicts",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "ottawasun.com",
-    "torontosun.com"
-   ],
-   "ilk": "2027-01-01T12:15+00:00",
-   "son": "2027-01-01T13:45+00:00",
-   "hikaye": [],
-   "puan": 5,
-   "linkler": [
-    {
-     "kaynak": "torontosun.com",
-     "baslik": "Brighter 2027 awaits Canadians , but borrowing costs wont ease",
-     "link": "https://torontosun.com/news/canada/brighter-2027-for-canada-despite-borrowing-costs/",
-     "zaman": "2027-01-01T12:15+00:00"
-    },
-    {
-     "kaynak": "ottawasun.com",
-     "baslik": "Brighter 2027 ahead for Canadians , but borrowing costs wont ease , expert predicts",
-     "link": "https://ottawasun.com/news/canada/brighter-2027-for-canada-despite-borrowing-costs/",
-     "zaman": "2027-01-01T13:45+00:00"
     }
    ]
   }
