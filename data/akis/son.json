@@ -1,11 +1,14 @@
 {
- "guncelleme": "2027-01-01T00:16+00:00",
+ "guncelleme": "2027-01-01T00:31+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 1976,
+ "kume_sayisi": 1981,
  "hatali_akislar": {
+  "Google News: Reuters": "HTTP Error 429: Too Many Requests",
+  "Google News: Bloomberg": "HTTP Error 429: Too Many Requests",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 259,
+ "iki_kaynakli": 257,
  "kumeler": [
   {
    "baslik": "Russia and Ukraine begin two - day ceasefire and swap hundreds more prisoners",
@@ -734,6 +737,80 @@
    ]
   },
   {
+   "baslik": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "kaynak_sayisi": 13,
+   "kaynaklar": [
+    "BBC World",
+    "Guardian Business",
+    "Guardian World",
+    "The New York Times",
+    "cnycentral.com",
+    "fox11online.com",
+    "fox17.com",
+    "katu.com",
+    "kfdm.com",
+    "local21news.com",
+    "myfox28columbus.com",
+    "wset.com"
+   ],
+   "ilk": "2026-12-31T22:31+00:00",
+   "son": "2026-12-31T23:31+00:00",
+   "hikaye": [
+    "abd-tarifeler"
+   ],
+   "puan": 28.5,
+   "linkler": [
+    {
+     "kaynak": "Guardian World",
+     "baslik": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+     "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+     "zaman": "2026-12-31T23:20+00:00"
+    },
+    {
+     "kaynak": "Guardian Business",
+     "baslik": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+     "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+     "zaman": "2026-12-31T23:20+00:00"
+    },
+    {
+     "kaynak": "wtov9.com",
+     "baslik": "Trump hikes tariffs on Canadian cars to 35 %, reigniting trade war",
+     "link": "https://wtov9.com/news/nation-world/trump-hikes-tariffs-on-canadian-cars-to-35-reigniting-trade-war",
+     "zaman": "2026-12-31T23:30+00:00"
+    },
+    {
+     "kaynak": "katu.com",
+     "baslik": "Trump hikes tariffs on Canadian cars to 35 %, reigniting trade war",
+     "link": "https://katu.com/news/nation-world/trump-hikes-tariffs-on-canadian-cars-to-35-reigniting-trade-war",
+     "zaman": "2026-12-31T23:30+00:00"
+    },
+    {
+     "kaynak": "wset.com",
+     "baslik": "Trump hikes tariffs on Canadian cars to 35 %, reigniting trade war",
+     "link": "https://wset.com/news/nation-world/trump-hikes-tariffs-on-canadian-cars-to-35-reigniting-trade-war",
+     "zaman": "2026-12-31T23:30+00:00"
+    },
+    {
+     "kaynak": "fox11online.com",
+     "baslik": "Trump hikes tariffs on Canadian cars to 35 %, reigniting trade war",
+     "link": "https://fox11online.com/news/nation-world/trump-hikes-tariffs-on-canadian-cars-to-35-reigniting-trade-war",
+     "zaman": "2026-12-31T23:30+00:00"
+    },
+    {
+     "kaynak": "fox17.com",
+     "baslik": "Trump hikes tariffs on Canadian cars to 35 %, reigniting trade war",
+     "link": "https://fox17.com/news/nation-world/trump-hikes-tariffs-on-canadian-cars-to-35-reigniting-trade-war",
+     "zaman": "2026-12-31T23:30+00:00"
+    },
+    {
+     "kaynak": "BBC World",
+     "baslik": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "zaman": "2026-12-31T23:31+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Trump imposes 15 % tariff on refined copper imports from January 1 , plans 30 % hike in 2028",
    "kaynak_sayisi": 13,
    "kaynaklar": [
@@ -950,80 +1027,6 @@
      "baslik": "US initial jobless claims rise by 6 , 000 to 188 , 000 in week ended December 26",
      "link": "http://www.batonrougepost.com/news/279535816/us-initial-jobless-claims-rise-by-6000-to-188000-in-week-ended-december-26",
      "zaman": "2026-12-31T20:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "kaynak_sayisi": 12,
-   "kaynaklar": [
-    "BBC World",
-    "Guardian World",
-    "The New York Times",
-    "cnycentral.com",
-    "fox11online.com",
-    "fox17.com",
-    "katu.com",
-    "kfdm.com",
-    "local21news.com",
-    "myfox28columbus.com",
-    "wset.com",
-    "wtov9.com"
-   ],
-   "ilk": "2026-12-31T22:31+00:00",
-   "son": "2026-12-31T23:31+00:00",
-   "hikaye": [
-    "abd-tarifeler"
-   ],
-   "puan": 26.5,
-   "linkler": [
-    {
-     "kaynak": "cnycentral.com",
-     "baslik": "Trump hikes tariffs on Canadian cars to 35 %, reigniting trade war",
-     "link": "https://cnycentral.com/news/nation-world/trump-hikes-tariffs-on-canadian-cars-to-35-reigniting-trade-war",
-     "zaman": "2026-12-31T23:00+00:00"
-    },
-    {
-     "kaynak": "Guardian World",
-     "baslik": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-     "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-     "zaman": "2026-12-31T23:20+00:00"
-    },
-    {
-     "kaynak": "wtov9.com",
-     "baslik": "Trump hikes tariffs on Canadian cars to 35 %, reigniting trade war",
-     "link": "https://wtov9.com/news/nation-world/trump-hikes-tariffs-on-canadian-cars-to-35-reigniting-trade-war",
-     "zaman": "2026-12-31T23:30+00:00"
-    },
-    {
-     "kaynak": "katu.com",
-     "baslik": "Trump hikes tariffs on Canadian cars to 35 %, reigniting trade war",
-     "link": "https://katu.com/news/nation-world/trump-hikes-tariffs-on-canadian-cars-to-35-reigniting-trade-war",
-     "zaman": "2026-12-31T23:30+00:00"
-    },
-    {
-     "kaynak": "wset.com",
-     "baslik": "Trump hikes tariffs on Canadian cars to 35 %, reigniting trade war",
-     "link": "https://wset.com/news/nation-world/trump-hikes-tariffs-on-canadian-cars-to-35-reigniting-trade-war",
-     "zaman": "2026-12-31T23:30+00:00"
-    },
-    {
-     "kaynak": "fox11online.com",
-     "baslik": "Trump hikes tariffs on Canadian cars to 35 %, reigniting trade war",
-     "link": "https://fox11online.com/news/nation-world/trump-hikes-tariffs-on-canadian-cars-to-35-reigniting-trade-war",
-     "zaman": "2026-12-31T23:30+00:00"
-    },
-    {
-     "kaynak": "fox17.com",
-     "baslik": "Trump hikes tariffs on Canadian cars to 35 %, reigniting trade war",
-     "link": "https://fox17.com/news/nation-world/trump-hikes-tariffs-on-canadian-cars-to-35-reigniting-trade-war",
-     "zaman": "2026-12-31T23:30+00:00"
-    },
-    {
-     "kaynak": "BBC World",
-     "baslik": "Trump raises US auto tariffs on Canada in trade war escalation",
-     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2026-12-31T23:31+00:00"
     }
    ]
   },
@@ -3475,49 +3478,6 @@
    ]
   },
   {
-   "baslik": "Russia , Ukraine accuse each other of truce breaches , swap 700 prisoners",
-   "kaynak_sayisi": 4,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)",
-    "aljazeera.com",
-    "themoscowtimes.com"
-   ],
-   "ilk": "2026-12-31T15:15+00:00",
-   "son": "2026-12-31T18:15+00:00",
-   "hikaye": [
-    "rusya-ukrayna",
-    "siber-saldirilar"
-   ],
-   "puan": 9.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "1 killed as Russia, Ukraine accuse each other of violating New Year’s truce",
-     "link": "https://www.aa.com.tr/en/russia-ukraine-war/1-killed-as-russia-ukraine-accuse-each-other-of-violating-new-year-s-truce/4177008",
-     "zaman": "2026-12-31T15:15+00:00"
-    },
-    {
-     "kaynak": "themoscowtimes.com",
-     "baslik": "Russia and Ukraine Accuse Each Other of Violating New Year Ceasefire as Prisoner Swap Concludes The Moscow Times",
-     "link": "https://www.themoscowtimes.com/2026/12/31/russia-and-ukraine-accuse-each-other-of-violating-new-years-ceasefire-as-a812647",
-     "zaman": "2026-12-31T16:00+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-     "link": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-     "zaman": "2026-12-31T16:15+00:00"
-    },
-    {
-     "kaynak": "aljazeera.com",
-     "baslik": "Russia , Ukraine accuse each other of truce breaches , swap 700 prisoners",
-     "link": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners",
-     "zaman": "2026-12-31T18:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "States expand AI chatbot regulations heading into 2027",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -4372,6 +4332,42 @@
    ]
   },
   {
+   "baslik": "Russia , Ukraine accuse each other of truce breaches , swap 700 prisoners",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Al Jazeera",
+    "aljazeera.com",
+    "themoscowtimes.com"
+   ],
+   "ilk": "2026-12-31T16:00+00:00",
+   "son": "2026-12-31T18:15+00:00",
+   "hikaye": [
+    "rusya-ukrayna",
+    "siber-saldirilar"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "themoscowtimes.com",
+     "baslik": "Russia and Ukraine Accuse Each Other of Violating New Year Ceasefire as Prisoner Swap Concludes The Moscow Times",
+     "link": "https://www.themoscowtimes.com/2026/12/31/russia-and-ukraine-accuse-each-other-of-violating-new-years-ceasefire-as-a812647",
+     "zaman": "2026-12-31T16:00+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+     "link": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+     "zaman": "2026-12-31T16:15+00:00"
+    },
+    {
+     "kaynak": "aljazeera.com",
+     "baslik": "Russia , Ukraine accuse each other of truce breaches , swap 700 prisoners",
+     "link": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners",
+     "zaman": "2026-12-31T18:15+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Iran says seven tankers caught fire after hitting naval mines in Strait of Hormuz",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -4669,45 +4665,6 @@
      "baslik": "Trump says US working to get stranded Americans out of Cuba",
      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-31T22:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "UN peacekeepers’ nearly 50-year mandate in Lebanon is ending, and other Mideast news",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "France 24",
-    "capitalgazette.com"
-   ],
-   "ilk": "2026-12-31T15:15+00:00",
-   "son": "2026-12-31T20:31+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "France 24",
-     "baslik": "UN mandate in Lebanon ends: Peacekeeping forces to withdraw after nearly 50 years",
-     "link": "https://www.france24.com/en/video/20261231-un-mandate-in-lebanon-ends-peacekeeing-forces-to-withdraw-after-nearly-50-years",
-     "zaman": "2026-12-31T15:15+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "UN peacekeeping mandate in Lebanon ends, and other Mideast news",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3k3di14TkdvNXlzVF9WSThTMVA4eE81V0lGLVhqNkVLVGRCajFkaEdYRkhJb1QxZ1RJNEFROE5JZExTZ2VWVGFDSVlXbE1nU2tsZEd5VWd3Z05rRzlQZ1RpMGtjWVJEUDh6NnNiLWtQQVdRajlRQi1ucml2TW8wYm1tTDFrc241UmNueEloNjVBVjZHejlvZHlDYnIydzM1T3Zn?oc=5",
-     "zaman": "2026-12-31T16:46+00:00"
-    },
-    {
-     "kaynak": "capitalgazette.com",
-     "baslik": "UN peacekeeping mandate in Lebanon ends , and other Mideast news",
-     "link": "https://www.capitalgazette.com/2026/12/31/un-peacekeeping-mandate-in-lebanon-ends-and-other-mideast-news/",
-     "zaman": "2026-12-31T18:00+00:00"
-    },
-    {
-     "kaynak": "AP News",
-     "baslik": "UN peacekeepers’ nearly 50-year mandate in Lebanon is ending, and other Mideast news",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3k3di14TkdvNXlzVF9WSThTMVA4eE81V0lGLVhqNkVLVGRCajFkaEdYRkhJb1QxZ1RJNEFROE5JZExTZ2VWVGFDSVlXbE1nU2tsZEd5VWd3Z05rRzlQZ1RpMGtjWVJEUDh6NnNiLWtQQVdRajlRQi1ucml2TW8wYm1tTDFrc241UmNueEloNjVBVjZHejlvZHlDYnIydzM1T3Zn?oc=5",
-     "zaman": "2026-12-31T20:31+00:00"
     }
    ]
   },
@@ -6110,39 +6067,6 @@
      "baslik": "Not just for pandas : Sichuan bamboo powers county economies",
      "link": "http://www.hongkongherald.com/news/279535724/not-just-for-pandas-sichuan-bamboo-powers-county-economies",
      "zaman": "2026-12-31T18:00+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "China's factory activity contracts for a third straight month",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2026-12-31T15:15+00:00",
-   "son": "2026-12-31T17:01+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "China's factory activity contracts for a third straight month",
-     "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-     "zaman": "2026-12-31T15:15+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "China's factory activity contracts for a third straight month",
-     "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-     "zaman": "2026-12-31T15:15+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "China's factory activity contracts for a third straight month",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMXRWaUgteUM5OEN5Nm9YUndXTXBCaG41TVROOXhBODlTMjZyc2p4bnZfeWs4eGRGLTFOamUzbVR3QklZWGJWeFAyTWVMMjJ2ZHl1aUVCWjRWakZjSkNwREZ0WkpRX0VBdGl6VlBmeWJFclF0MmYxMEJfNW5BTlFxNW5HZVRocFVoT2dYM0ZQaVl1b0Zud1NxWm9jcUY1Z9IBowFBVV95cUxQSzdxTG5hYUVha01BeFN5YWVVYlo3VHFHTXFFVTVDRDVQeE5QMnRjWEdYNVR5ei0yMWxNSkpMV3prZHBNTW5IeERWWVdaUEFlaDFrS2hEZ0l2MGI3UFVUVklqSUVQdmNvVnpSSlk1bks3VlVsVVRXWHVybEYtTmt0VEFsWlp1ZXFIVzJqTlUtS1lTUUNxa01VOXY3STlBYzFSRHE4?oc=5",
-     "zaman": "2026-12-31T17:01+00:00"
     }
    ]
   },
@@ -7847,6 +7771,64 @@
      "baslik": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
      "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
      "zaman": "2026-12-31T20:45+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Somali pirates hijack fishing vessel amid resurgence in piracy off Horn of Africa",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Euronews",
+    "Newser"
+   ],
+   "ilk": "2026-12-31T15:45+00:00",
+   "son": "2026-12-31T20:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "Newser",
+     "baslik": "Somali Pirates Hijack Fishing Vessel",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTDVRMjBZVVVUbnpMdU1SVU9GVERaaXk3SG5kakE0N21Sa3JhaHFsOGg5YVlrdVdoMVNSVEEwSWtpQm4xajM2VUpnNjcxRVBCUldzUnhhZjJ1TlNfTGZ6R2JqcV9ZeENBamlOb1NFQjVtN2MyMmJUcDBtUUs2Z3RTaE1ucw?oc=5",
+     "zaman": "2026-12-31T15:45+00:00"
+    },
+    {
+     "kaynak": "Euronews",
+     "baslik": "Somali pirates hijack fishing vessel amid resurgence in piracy off Horn of Africa",
+     "link": "https://www.euronews.com/2026/12/30/somali-pirates-hijack-fishing-vessel-amid-resurgence-in-piracy-off-horn-of-africa",
+     "zaman": "2026-12-31T20:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "UN peacekeepers’ nearly 50-year mandate in Lebanon is ending, and other Mideast news",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "AP News",
+    "capitalgazette.com"
+   ],
+   "ilk": "2026-12-31T16:46+00:00",
+   "son": "2026-12-31T20:31+00:00",
+   "hikaye": [],
+   "puan": 5,
+   "linkler": [
+    {
+     "kaynak": "AP News",
+     "baslik": "UN peacekeeping mandate in Lebanon ends, and other Mideast news",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3k3di14TkdvNXlzVF9WSThTMVA4eE81V0lGLVhqNkVLVGRCajFkaEdYRkhJb1QxZ1RJNEFROE5JZExTZ2VWVGFDSVlXbE1nU2tsZEd5VWd3Z05rRzlQZ1RpMGtjWVJEUDh6NnNiLWtQQVdRajlRQi1ucml2TW8wYm1tTDFrc241UmNueEloNjVBVjZHejlvZHlDYnIydzM1T3Zn?oc=5",
+     "zaman": "2026-12-31T16:46+00:00"
+    },
+    {
+     "kaynak": "capitalgazette.com",
+     "baslik": "UN peacekeeping mandate in Lebanon ends , and other Mideast news",
+     "link": "https://www.capitalgazette.com/2026/12/31/un-peacekeeping-mandate-in-lebanon-ends-and-other-mideast-news/",
+     "zaman": "2026-12-31T18:00+00:00"
+    },
+    {
+     "kaynak": "AP News",
+     "baslik": "UN peacekeepers’ nearly 50-year mandate in Lebanon is ending, and other Mideast news",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3k3di14TkdvNXlzVF9WSThTMVA4eE81V0lGLVhqNkVLVGRCajFkaEdYRkhJb1QxZ1RJNEFROE5JZExTZ2VWVGFDSVlXbE1nU2tsZEd5VWd3Z05rRzlQZ1RpMGtjWVJEUDh6NnNiLWtQQVdRajlRQi1ucml2TW8wYm1tTDFrc241UmNueEloNjVBVjZHejlvZHlDYnIydzM1T3Zn?oc=5",
+     "zaman": "2026-12-31T20:31+00:00"
     }
    ]
   }
