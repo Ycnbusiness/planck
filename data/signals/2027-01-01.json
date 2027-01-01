@@ -230,6 +230,71 @@
     "https://www.turkiyetoday.com/region/iran-to-host-turkiye-4-other-nations-for-security-talks-amid-us-tensions-3235654 (başlık)"
    ],
    "cikti": "data/zayif-sinyal.json"
+  },
+  {
+   "id": "ab-rus-lng-yasagi-yururluk",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "enerji",
+   "delta": 0,
+   "sorular": {},
+   "haber_kapisi": {
+    "olcek": 2,
+    "yenilik": 1,
+    "acik_uc": 1,
+    "puan": 4
+   },
+   "S": 0.0,
+   "K": 2,
+   "onem": 0.0,
+   "turkiye_bagi": 0,
+   "etki": 2,
+   "kuresel_onem": 0,
+   "event": "01.01: AB'nin Rus LNG yasağı (Tüzük 2026/261) istisnalar dışında uzun vadeli sözleşmelere genişledi; kısa vadeli yasak 25.04.2026'dan beri; boru gazı 30.09.2027 (1.11.2027'ye uzatılabilir). AB depoları 27.12'de %54,84 (GIE, OilPrice).",
+   "rationale": "Takvimli adım, risk-enerji ve açık sorular oynamadı (LR 1). Haber kapısı 4 → haber; v2.2 §4 gereği Dosya maddesi, soru yok, Türkiye bağı 0 → 'Neden önemli'.",
+   "sources": [
+    "https://www.eunews.it/en/2026/12/30/eu-to-halt-russian-lng-imports-from-1-january-as-last-contract-with-moscow-ends/",
+    "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
+    "Hürriyet Daily News + The Local + Kyiv Independent (akış)"
+   ],
+   "dogrulama": "iki sayfa okundu",
+   "cikti": "posts/2027-01-01-gunun-dosyasi"
+  },
+  {
+   "id": "ukrayna-ateskes-6-olu",
+   "aksam": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "sorular": {
+    "on-catisma-rusya-ateskes": [
+     14,
+     14
+    ],
+    "pb-2026-11-15-ukrayna-gorusme-turkiye": [
+     24,
+     24
+    ]
+   },
+   "haber_kapisi": {
+    "olcek": 1,
+    "yenilik": 0,
+    "acik_uc": 1,
+    "puan": 2
+   },
+   "S": 0.0,
+   "K": 1,
+   "onem": 0.0,
+   "event": "01.01: Ukrayna, iki günlük yılbaşı ateşkesinde Rus saldırılarında 6 kişinin öldüğünü açıkladı; taraflar binlerce ihlal iddiasında bulundu; 700 esir takası.",
+   "rationale": "Sabahki ihlal suçlamalarının devamı; kalıcı ateşkes sorusu zaten düşük, LR ~1. Ayrı madde değil, Dosya 5. maddenin metni güncellendi.",
+   "sources": [
+    "Reuters + The Guardian + Politico Europe (akış): Russia kills six in violation of ceasefire, Ukraine says",
+    "AP (akış)",
+    "Al Jazeera + France 24 (akış): Six civilians killed in Ukraine truce",
+    "Reuters + Anadolu (akış): thousands of truce violations"
+   ],
+   "dogrulama": "başlık düzeyinde, çok yayıncılı",
+   "cikti": "posts/2027-01-01-gunun-dosyasi"
   }
  ],
  "editor": {
@@ -240,5 +305,10 @@
   "scan_window": "01.01 06:40 → 12:30 TSİ",
   "ozet": "Kırmızı yok. Ana akış eşiğini (1,4) geçen yok. Dosya'ya 1 yeni madde (Çin YZ yasası, yeni soru %15) + 1 cümle (Çin karşı önlem sözü). Zayıf sinyal: İran altı ülke DB toplantısı, Çin karşı önlem sözü. Elenen: Keşmir çığı (doğal afet, risk sorusu değil), Pakistan Belucistan saldırısı (kırmızı çizgi: terör — olasılık yok), İngiltere enerji tavanı %26 (önceden açıklanmış takvim adımı, yenilik 0), otoyol/köprü zammı (takvimli), Asya bankalarına siber saldırı 20 M$ (tek küme, ölçek düşük).",
   "editor": "Dosya: DÜZELT → uygulandı → YAYINLA (ayrı editör alt çalıştırması)"
+ },
+ "aksam": {
+  "scan_window": "01.01 12:30 → 20:05 TSİ",
+  "ozet": "Kırmızı yok, önemi ≥12 yeni olay yok, Olay ve Cevap üretilmedi. Dosya 5 maddeye çıktı (AB Rus LNG yasağı eklendi, ateşkes maddesi güncellendi). Yeni Peki Biz? sorusu yok. Elenen: Küba'da Castro'nun ilk konuşması ve İran'ın Küba'ya İHA inkârı (sayfalar okunamadı, sorular oynamadı), Lübnan'da yılbaşı protestolarında 24 güvenlik görevlisi yaralı (süren hikâye, haber puanı 2), Trump'ın Tayvan sözlerine itiraz (28–29.12, eski), BYD yurt dışı satışı 1,8 milyon (tek ajans, haber puanı 3), NASA yetki yasası. BOTAŞ Ocak tarifesi açıklaması bulunamadı (pk-2026-11-18-botas-ocak-zam 3 Ocak'ta hakeme).",
+  "not": "WebFetch izin istekleri yanıtsız kaldı; HDN, WDSU, Al Jazeera sayfaları okunamadı."
  }
 }
