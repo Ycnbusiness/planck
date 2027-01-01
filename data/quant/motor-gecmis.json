@@ -1643,5 +1643,61 @@
   "motor": null,
   "kaynak_turu": null,
   "not": "hesaplanmadı: güncel işsizlik/2y getiri kaynaklı değil"
+ },
+ {
+  "tarih": "2027-01-01",
+  "soru": "q-brent-110",
+  "motor": 43,
+  "kaynak_turu": "oynaklik",
+  "not": "S=90,36 (29.12 BloombergHT), K=110, σ=gerçekleşen 30g %41,8 (25.12'ye kadar; OVX yok), T=127 gün"
+ },
+ {
+  "tarih": "2027-01-01",
+  "soru": "q-altin-4500",
+  "motor": 36,
+  "kaynak_turu": "oynaklik",
+  "not": "S=3587,18 (29.12 tablo), K=4500, σ=gerçekleşen 30g %26,7 (GVZ yok), T=311 gün"
+ },
+ {
+  "tarih": "2027-01-01",
+  "soru": "q-nasdaq-25",
+  "motor": 41,
+  "kaynak_turu": "oynaklik",
+  "not": "S=24936,33 (29.12 AP), K=0,75×27244,28, σ=taban %24 (VIX 14,82 eski), T=1; zirve data/quant.json'dan"
+ },
+ {
+  "tarih": "2027-01-01",
+  "soru": "q-fed-artirim",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: FedWatch/Kalshi bugün okunamadı"
+ },
+ {
+  "tarih": "2027-01-01",
+  "soru": "q-tcmb-aralik",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: yeni anket yok"
+ },
+ {
+  "tarih": "2027-01-01",
+  "soru": "q-tr-tufe-30",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: yeni anket yok; 31.12 motor 62 korunmadı"
+ },
+ {
+  "tarih": "2027-01-01",
+  "soru": "q-usdtry-60",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: ima edilen oynaklık ve güncel anket yok"
+ },
+ {
+  "tarih": "2027-01-01",
+  "soru": "q-abd-resesyon",
+  "motor": null,
+  "kaynak_turu": null,
+  "not": "hesaplanmadı: Sahm/2y getiri kaynaklı değil"
  }
 ]

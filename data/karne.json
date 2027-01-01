@@ -1,63 +1,63 @@
 {
  "updated": "2027-01-01",
- "kapanan": 25,
- "acik": 91,
+ "kapanan": 26,
+ "acik": 90,
  "iptal": 1,
  "kanallar": {
   "toplam": {
    "planck": {
-    "n": 25,
-    "brier": 0.2048,
-    "log": 0.5934,
-    "beceri_50": 0.181
+    "n": 26,
+    "brier": 0.2017,
+    "log": 0.5871,
+    "beceri_50": 0.193
    },
    "motor": {
-    "n": 21,
-    "brier": 0.2124,
-    "log": 0.6029,
-    "beceri_50": 0.15
+    "n": 22,
+    "brier": 0.2141,
+    "log": 0.607,
+    "beceri_50": 0.143
    },
    "ilk": {
-    "n": 25,
-    "brier": 0.2999,
-    "log": 0.8308,
-    "beceri_50": -0.2
+    "n": 26,
+    "brier": 0.2945,
+    "log": 0.8185,
+    "beceri_50": -0.178
    },
-   "tuttu": 19,
-   "n": 25,
+   "tuttu": 20,
+   "n": 26,
    "planck_motorlu_sorularda": {
-    "n": 21,
-    "brier": 0.1835,
-    "log": 0.5231,
-    "beceri_50": 0.266
+    "n": 22,
+    "brier": 0.1807,
+    "log": 0.5189,
+    "beceri_50": 0.277
    }
   },
   "news": {
    "planck": {
-    "n": 19,
-    "brier": 0.1944,
-    "log": 0.5502,
-    "beceri_50": 0.222
+    "n": 20,
+    "brier": 0.1908,
+    "log": 0.5442,
+    "beceri_50": 0.237
    },
    "motor": {
-    "n": 18,
-    "brier": 0.2375,
-    "log": 0.6699,
-    "beceri_50": 0.05
+    "n": 19,
+    "brier": 0.2381,
+    "log": 0.6711,
+    "beceri_50": 0.047
    },
    "ilk": {
-    "n": 19,
-    "brier": 0.2899,
-    "log": 0.7863,
-    "beceri_50": -0.159
+    "n": 20,
+    "brier": 0.2834,
+    "log": 0.7726,
+    "beceri_50": -0.133
    },
-   "tuttu": 15,
-   "n": 19,
+   "tuttu": 16,
+   "n": 20,
    "planck_motorlu_sorularda": {
-    "n": 18,
-    "brier": 0.205,
-    "log": 0.5779,
-    "beceri_50": 0.18
+    "n": 19,
+    "brier": 0.2007,
+    "log": 0.5702,
+    "beceri_50": 0.197
    }
   },
   "quant": {
@@ -128,9 +128,9 @@
   },
   {
    "dilim": "60-69",
-   "n": 4,
-   "ort_tahmin": 62.2,
-   "gerceklesen": 75.0
+   "n": 5,
+   "ort_tahmin": 62.8,
+   "gerceklesen": 80.0
   },
   {
    "dilim": "80-89",
