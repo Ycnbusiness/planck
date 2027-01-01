@@ -29,3 +29,7 @@ Dosya sınırları: video ≤10 MB (aşarsa `-crf 25`), açıklama ≤2200 karak
 
 ## 31.12 · MBS story saat alanı
 Saat alanına bir kez tıklamak odak vermiyor; ok tuşları etkisiz kalıyor. İki kez tıkla (alan mavi çerçeveli olunca), sonra ArrowUp/Down → ArrowRight → dakika. Doğrulama: `[role=spinbutton]` öğelerinin `aria-label` "saat"/"dakika" ve `aria-valuenow` değerleri. Başarı: content_calendar?focus_time=… yönlendirmesi.
+
+## 01.01 · Yeni çerçeve + MBS takvim notu
+- Çerçeve 1568x782 ikinci kez görüldü: kırp (496,694), seçenek (515,616) — 9:16 ve 4:5 ikisi de tuttu.
+- MBS takviminde Instagram'dan planlanan Reel/carousel bugünün sütununda görünmüyor; yalnız MBS'ten planlanan story görünüyor. Instagram'daki "planlandı" yazısı tek doğrulama.
