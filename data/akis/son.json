@@ -1,19 +1,12 @@
 {
- "guncelleme": "2027-01-02T08:46+00:00",
+ "guncelleme": "2027-01-02T09:01+00:00",
  "haber_sayisi": 3000,
- "kume_sayisi": 1872,
+ "kume_sayisi": 1865,
  "hatali_akislar": {
-  "Times of Israel": "HTTP Error 503: Service Unavailable",
-  "Middle East Eye": "HTTP Error 503: Service Unavailable",
-  "Google News: Reuters": "HTTP Error 503: Service Unavailable",
-  "Google News: AP": "HTTP Error 503: Service Unavailable",
-  "Google News: Bloomberg": "HTTP Error 503: Service Unavailable",
-  "Google News TR": "HTTP Error 503: Service Unavailable",
-  "Google News World": "HTTP Error 503: Service Unavailable",
-  "Google News Business": "HTTP Error 503: Service Unavailable",
+  "Google News Business": "HTTP Error 429: Too Many Requests",
   "GDELT": "HTTP Error 429: Too Many Requests"
  },
- "iki_kaynakli": 309,
+ "iki_kaynakli": 307,
  "kumeler": [
   {
    "baslik": "The Most Stunning New Year Eve 2027 Celebrations Around The World : See The Photos",
@@ -1330,7 +1323,7 @@
    ]
   },
   {
-   "baslik": "US - Israel attack Iran : Questions raised over fate of Iran new supreme leader",
+   "baslik": "US-Israeli attacks raise question over fate of Iran’s new supreme leader",
    "kaynak_sayisi": 9,
    "kaynaklar": [
     "Reuters",
@@ -1344,18 +1337,12 @@
     "westernadvocate.com.au"
    ],
    "ilk": "2027-01-02T01:15+00:00",
-   "son": "2027-01-02T03:30+00:00",
+   "son": "2027-01-02T09:01+00:00",
    "hikaye": [
     "abd-iran-savasi"
    ],
    "puan": 20.5,
    "linkler": [
-    {
-     "kaynak": "airforcetimes.com",
-     "baslik": "US - Israel attacks raise question over fate of Iran new supreme leader",
-     "link": "https://www.airforcetimes.com/news/your-air-force/2027/01/01/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/",
-     "zaman": "2027-01-02T01:45+00:00"
-    },
     {
      "kaynak": "marinecorpstimes.com",
      "baslik": "US - Israel attacks raise question over fate of Iran new supreme leader",
@@ -1397,6 +1384,12 @@
      "baslik": "US - Israel attack Iran : Questions raised over fate of Iran new supreme leader",
      "link": "https://www.brisbanetimes.com.au/world/middle-east/us-israel-attacks-raise-question-over-fate-of-iran-s-new-supreme-leader-20270102-p61pqm.html",
      "zaman": "2027-01-02T03:30+00:00"
+    },
+    {
+     "kaynak": "Reuters",
+     "baslik": "US-Israeli attacks raise question over fate of Iran’s new supreme leader",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
+     "zaman": "2027-01-02T09:01+00:00"
     }
    ]
   },
@@ -3361,6 +3354,48 @@
    ]
   },
   {
+   "baslik": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+   "kaynak_sayisi": 4,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World",
+    "bnonews.com",
+    "kathmandupost.com"
+   ],
+   "ilk": "2027-01-02T06:00+00:00",
+   "son": "2027-01-02T09:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 10.5,
+   "linkler": [
+    {
+     "kaynak": "bnonews.com",
+     "baslik": "Iran parliament speaker threatens retaliation beyond Middle East after U . S . strikes",
+     "link": "https://bnonews.com/index.php/2027/01/irans-parliament-speaker-threatens-retaliation-beyond-middle-east-after-u-s-strikes/",
+     "zaman": "2027-01-02T06:00+00:00"
+    },
+    {
+     "kaynak": "kathmandupost.com",
+     "baslik": "US , Israel renew strikes on Iran as Tehran threatens retaliation across Middle East",
+     "link": "https://kathmandupost.com/world/2027/01/02/us-israel-renew-strikes-on-iran-as-tehran-threatens-retaliation-across-middle-east",
+     "zaman": "2027-01-02T07:15+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+     "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+     "zaman": "2027-01-02T09:01+00:00"
+    },
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+     "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+     "zaman": "2027-01-02T09:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Iran calls for ‘emergency meeting’ of UN Security Council over US-Israeli strikes",
    "kaynak_sayisi": 4,
    "kaynaklar": [
@@ -4861,6 +4896,41 @@
    ]
   },
   {
+   "baslik": "French Storm Cuts Power to 550,000 Homes, Disrupts Travel",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "Bloomberg",
+    "Bloomberg.com",
+    "DW"
+   ],
+   "ilk": "2027-01-01T20:04+00:00",
+   "son": "2027-01-02T01:01+00:00",
+   "hikaye": [
+    "fransa-siyaset"
+   ],
+   "puan": 7.5,
+   "linkler": [
+    {
+     "kaynak": "DW",
+     "baslik": "Storm Eric disrupts New Year travel, cuts power across France",
+     "link": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf",
+     "zaman": "2027-01-01T20:04+00:00"
+    },
+    {
+     "kaynak": "Bloomberg",
+     "baslik": "French Storm Cuts Power to 550,000 Homes, Disrupts Travel",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU29sZVBuY2JPY1MwWHJmaUJPTjhYSlZDelpFdzF2bHNZME5yaWhTN0ZFOVpDbFZrSnRmWXpyR1c4aHFXMWNnYlljMTRNc0I1VFhEejR4QW5HVTMyMmpKS2dCTkRXMXBwLWVzWS1DUFBSYkhOclQ0X0ZwNjN6Nk9vY1gwblJYT1NJY1pGc0RtQlVPcGFfalo3VXZxSEhaU3QxNXN5ZnRWWms0bnM?oc=5",
+     "zaman": "2027-01-02T00:15+00:00"
+    },
+    {
+     "kaynak": "Bloomberg.com",
+     "baslik": "French Storm Cuts Power to 550,000 Homes, Disrupts Travel",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU29sZVBuY2JPY1MwWHJmaUJPTjhYSlZDelpFdzF2bHNZME5yaWhTN0ZFOVpDbFZrSnRmWXpyR1c4aHFXMWNnYlljMTRNc0I1VFhEejR4QW5HVTMyMmpKS2dCTkRXMXBwLWVzWS1DUFBSYkhOclQ0X0ZwNjN6Nk9vY1gwblJYT1NJY1pGc0RtQlVPcGFfalo3VXZxSEhaU3QxNXN5ZnRWWms0bnM?oc=5",
+     "zaman": "2027-01-02T01:01+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "EU ban on Russian gas imports comes into effect",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -4931,39 +5001,6 @@
    ]
   },
   {
-   "baslik": "Israeli Strikes Kill at Least 18 in Gaza on New Year Day",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "AP News",
-    "hngn.com",
-    "yankton.net"
-   ],
-   "ilk": "2027-01-01T16:45+00:00",
-   "son": "2027-01-02T07:15+00:00",
-   "hikaye": [],
-   "puan": 7,
-   "linkler": [
-    {
-     "kaynak": "AP News",
-     "baslik": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
-     "zaman": "2027-01-01T16:45+00:00"
-    },
-    {
-     "kaynak": "yankton.net",
-     "baslik": "Israeli strikes kill 14 Palestinians , and other Mideast news",
-     "link": "https://www.yankton.net/news/national_ap/article_544efe22-a507-5567-a381-32d843bae6fd.html",
-     "zaman": "2027-01-01T17:30+00:00"
-    },
-    {
-     "kaynak": "hngn.com",
-     "baslik": "Israeli Strikes Kill at Least 18 in Gaza on New Year Day",
-     "link": "https://www.hngn.com/articles/274289/20270101/israeli-strikes-kill-least-18-gaza-new-years-day.htm",
-     "zaman": "2027-01-02T07:15+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Japan leads travel index as global tourism hits post - pandemic high : World Economic Forum",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -5004,17 +5041,11 @@
     "BBC World",
     "Middle East Eye"
    ],
-   "ilk": "2027-01-01T16:31+00:00",
+   "ilk": "2027-01-01T18:15+00:00",
    "son": "2027-01-02T06:15+00:00",
    "hikaye": [],
    "puan": 7,
    "linkler": [
-    {
-     "kaynak": "BBC World",
-     "baslik": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-     "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-     "zaman": "2027-01-01T16:31+00:00"
-    },
     {
      "kaynak": "Al Jazeera",
      "baslik": "Israeli attacks kill 20 Palestinians in deadly start to new year in Gaza",
@@ -5188,6 +5219,62 @@
      "baslik": "Pope urges salvation for world dominated by 'worship of power' in New Year's address",
      "link": "https://www.euronews.com/2027/01/01/pope-urges-salvation-for-world-dominated-by-worship-of-power-in-new-years-address",
      "zaman": "2027-01-02T04:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Iran's Pezeshkian vows 'crushing' response to US-Israeli attacks",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Middle East Eye",
+    "news.az"
+   ],
+   "ilk": "2027-01-02T07:15+00:00",
+   "son": "2027-01-02T09:01+00:00",
+   "hikaye": [
+    "abd-iran-savasi"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "news.az",
+     "baslik": "Pezeshkian vows  crushing  response to US - Israeli attacks",
+     "link": "https://news.az/news/pezeshkian-vows-crushing-response-to-us-israeli-attacks",
+     "zaman": "2027-01-02T07:15+00:00"
+    },
+    {
+     "kaynak": "Middle East Eye",
+     "baslik": "Iran's Pezeshkian vows 'crushing' response to US-Israeli attacks",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPekVWRFBVaFA4NmZZLVZMQmxQbERqdURfaTNsZ044VkpjMFpHOWJvclhsMFJhM3JkbjdLbE9xM3FBYjN3clVvTnlyQ3NwZzM3MTBTM2hDUVNnMXJZeEg3eFAyMGp4MktBQ0lFeEVwR25LZWRlck9OOFpPcWQ2WWZ3VkxwTzZ5WUVyVHNHVjV4TE5ZbVpYNldycg?oc=5",
+     "zaman": "2027-01-02T09:01+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "Bombshell court ruling takes down one of crypto’s hottest trades",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "CNBC Top",
+    "CNBC World"
+   ],
+   "ilk": "2027-01-02T08:46+00:00",
+   "son": "2027-01-02T09:01+00:00",
+   "hikaye": [
+    "kripto"
+   ],
+   "puan": 6.5,
+   "linkler": [
+    {
+     "kaynak": "CNBC World",
+     "baslik": "Bombshell court ruling takes down one of crypto’s hottest trades",
+     "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+     "zaman": "2027-01-02T08:46+00:00"
+    },
+    {
+     "kaynak": "CNBC Top",
+     "baslik": "Bombshell court ruling takes down one of crypto’s hottest trades",
+     "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+     "zaman": "2027-01-02T09:01+00:00"
     }
    ]
   },
@@ -5765,34 +5852,6 @@
      "kaynak": "aa.com.tr",
      "baslik": "Israel assessing whether Iran Supreme Leader Mojtaba Khamenei was killed in strikes : Reports",
      "link": "https://aa.com.tr/en/middle-east/israel-assessing-whether-iran-s-supreme-leader-mojtaba-khamenei-was-killed-in-strikes-reports/4178859",
-     "zaman": "2027-01-02T07:15+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "US , Israel renew strikes on Iran as Tehran threatens retaliation across Middle East",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "bnonews.com",
-    "kathmandupost.com"
-   ],
-   "ilk": "2027-01-02T06:00+00:00",
-   "son": "2027-01-02T07:15+00:00",
-   "hikaye": [
-    "abd-iran-savasi"
-   ],
-   "puan": 6.5,
-   "linkler": [
-    {
-     "kaynak": "bnonews.com",
-     "baslik": "Iran parliament speaker threatens retaliation beyond Middle East after U . S . strikes",
-     "link": "https://bnonews.com/index.php/2027/01/irans-parliament-speaker-threatens-retaliation-beyond-middle-east-after-u-s-strikes/",
-     "zaman": "2027-01-02T06:00+00:00"
-    },
-    {
-     "kaynak": "kathmandupost.com",
-     "baslik": "US , Israel renew strikes on Iran as Tehran threatens retaliation across Middle East",
-     "link": "https://kathmandupost.com/world/2027/01/02/us-israel-renew-strikes-on-iran-as-tehran-threatens-retaliation-across-middle-east",
      "zaman": "2027-01-02T07:15+00:00"
     }
    ]
@@ -7201,6 +7260,51 @@
    ]
   },
   {
+   "baslik": "Israeli strikes in Gaza kill at least 18, including two children, in grisly start to 2027",
+   "kaynak_sayisi": 3,
+   "kaynaklar": [
+    "The Times of Israel",
+    "© Abdel Kareem Hana, AP",
+    "© Eyad Baba, AFP"
+   ],
+   "ilk": "2027-01-01T18:45+00:00",
+   "son": "2027-01-01T20:45+00:00",
+   "hikaye": [],
+   "puan": 6,
+   "linkler": [
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "19 Palestinians said killed by IDF strikes in Gaza, including at least two children",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUVFRndFeHczWXNJR3pxT1BEV3pfdmt5T2gzVzJSMjNoeXpNdzRMMTYzcnFueVE5MFZaVEdzeXBmdFo3SW1mbWR4ZHZ0bnZmV2U0dTZtN3BlZlhRMkFtR21GWTR0anJqV1JGUENrNjdmbVFrUDM4UXFvWVJVYjBYcGhCNzcwbTV2N1JQLU1NWWY4WUl3SnV0UnZnRXVsYllKcDBSRFlMVGJxMFJDN19waFJZONIBuAFBVV95cUxONUFPZjlKVmZENnMtUVdCUXhCUFZ4YmNfSmxSRG5ZMG9zZ21FcHAtWHZOU3hvRXlIS0pqUUlRQm5RaHhQX1JoMVY5OUFvamtwWmlyQTd0WjJiaE9qSjBwaUdGMjJfT0hpRHhVVGVUSm1WWTVSbHFRZ0JLQmxzWVZTQVRXbjZGR1hCdm1SVUNvVFlGN0tOcGdnQjYwSnFFdVU2VnlZX19nbndQa0NINmdodUxMNlk1R3g4?oc=5",
+     "zaman": "2027-01-01T18:45+00:00"
+    },
+    {
+     "kaynak": "© Eyad Baba, AFP",
+     "baslik": "Israeli strikes in Gaza kill 20, including two children, in grisly start to 2027",
+     "link": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+     "zaman": "2027-01-01T19:01+00:00"
+    },
+    {
+     "kaynak": "© Abdel Kareem Hana, AP",
+     "baslik": "Israeli strikes in Gaza kill 20, including two children, in grisly start to 2027",
+     "link": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+     "zaman": "2027-01-01T19:16+00:00"
+    },
+    {
+     "kaynak": "The Times of Israel",
+     "baslik": "20 Palestinians said killed by IDF strikes in Gaza, including at least two children",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUVFRndFeHczWXNJR3pxT1BEV3pfdmt5T2gzVzJSMjNoeXpNdzRMMTYzcnFueVE5MFZaVEdzeXBmdFo3SW1mbWR4ZHZ0bnZmV2U0dTZtN3BlZlhRMkFtR21GWTR0anJqV1JGUENrNjdmbVFrUDM4UXFvWVJVYjBYcGhCNzcwbTV2N1JQLU1NWWY4WUl3SnV0UnZnRXVsYllKcDBSRFlMVGJxMFJDN19waFJZONIBuAFBVV95cUxONUFPZjlKVmZENnMtUVdCUXhCUFZ4YmNfSmxSRG5ZMG9zZ21FcHAtWHZOU3hvRXlIS0pqUUlRQm5RaHhQX1JoMVY5OUFvamtwWmlyQTd0WjJiaE9qSjBwaUdGMjJfT0hpRHhVVGVUSm1WWTVSbHFRZ0JLQmxzWVZTQVRXbjZGR1hCdm1SVUNvVFlGN0tOcGdnQjYwSnFFdVU2VnlZX19nbndQa0NINmdodUxMNlk1R3g4?oc=5",
+     "zaman": "2027-01-01T19:45+00:00"
+    },
+    {
+     "kaynak": "© Abdel Kareem Hana, AP",
+     "baslik": "Israeli strikes in Gaza kill at least 18, including two children, in grisly start to 2027",
+     "link": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+     "zaman": "2027-01-01T20:45+00:00"
+    }
+   ]
+  },
+  {
    "baslik": "Another year , another weird economy . Let unpack – Lowell Sun",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -7333,39 +7437,6 @@
    ]
   },
   {
-   "baslik": "China's factory activity contracts for a third straight month",
-   "kaynak_sayisi": 3,
-   "kaynaklar": [
-    "CNBC",
-    "CNBC Top",
-    "CNBC World"
-   ],
-   "ilk": "2027-01-01T16:45+00:00",
-   "son": "2027-01-01T19:16+00:00",
-   "hikaye": [],
-   "puan": 6,
-   "linkler": [
-    {
-     "kaynak": "CNBC Top",
-     "baslik": "China's factory activity contracts for a third straight month",
-     "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-     "zaman": "2027-01-01T16:45+00:00"
-    },
-    {
-     "kaynak": "CNBC World",
-     "baslik": "China's factory activity contracts for a third straight month",
-     "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-     "zaman": "2027-01-01T16:45+00:00"
-    },
-    {
-     "kaynak": "CNBC",
-     "baslik": "China's factory activity contracts for a third straight month",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMXRWaUgteUM5OEN5Nm9YUndXTXBCaG41TVROOXhBODlTMjZyc2p4bnZfeWs4eGRGLTFOamUzbVR3QklZWGJWeFAyTWVMMjJ2ZHl1aUVCWjRWakZjSkNwREZ0WkpRX0VBdGl6VlBmeWJFclF0MmYxMEJfNW5BTlFxNW5HZVRocFVoT2dYM0ZQaVl1b0Zud1NxWm9jcUY1Z9IBowFBVV95cUxQSzdxTG5hYUVha01BeFN5YWVVYlo3VHFHTXFFVTVDRDVQeE5QMnRjWEdYNVR5ei0yMWxNSkpMV3prZHBNTW5IeERWWVdaUEFlaDFrS2hEZ0l2MGI3UFVUVklqSUVQdmNvVnpSSlk1bks3VlVsVVRXWHVybEYtTmt0VEFsWlp1ZXFIVzJqTlUtS1lTUUNxa01VOXY3STlBYzFSRHE4?oc=5",
-     "zaman": "2027-01-01T19:16+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "Beginner guide to the keto diet – Santa Cruz Sentinel",
    "kaynak_sayisi": 3,
    "kaynaklar": [
@@ -7432,34 +7503,6 @@
    ]
   },
   {
-   "baslik": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Al Jazeera",
-    "Anadolu (EN)"
-   ],
-   "ilk": "2027-01-01T17:01+00:00",
-   "son": "2027-01-02T02:31+00:00",
-   "hikaye": [
-    "fransa-siyaset"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Storm Eric hits France, leaving 400,000 homes without power",
-     "link": "https://www.aa.com.tr/en/europe/storm-eric-hits-france-leaving-400-000-homes-without-power/4177940",
-     "zaman": "2027-01-01T17:01+00:00"
-    },
-    {
-     "kaynak": "Al Jazeera",
-     "baslik": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-     "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
-     "zaman": "2027-01-02T02:31+00:00"
-    }
-   ]
-  },
-  {
    "baslik": "'History will judge', Macron says in final New Year address",
    "kaynak_sayisi": 2,
    "kaynaklar": [
@@ -7483,6 +7526,34 @@
      "kaynak": "Euronews.com",
      "baslik": "'History will judge', Macron says in final New Year address",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNUVHcFRuWk1VcklPaDVOMkRxRk8tYlVCd0Q4REtwY05vbVVXMjNjRnBfSDdCR0YwaFNMVjlibHlURGRIYkxoblpHMHRQSDJ4MU5Wa21SQ0VfNkJDbU9RMjhMLW5DaWI5RTRxYy14MXRraUtBX2MzM2t2Y2xJUS01aGVuM05zODJ2Si11dkFPYnF2d0tHT3RaQ1pETG0wUDJaVGVEd0wwcGhQdTZJTnlQT1FGeUViTmpVZzQ2UnpvRmFzd2NQ?oc=5",
+     "zaman": "2027-01-02T02:31+00:00"
+    }
+   ]
+  },
+  {
+   "baslik": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+   "kaynak_sayisi": 2,
+   "kaynaklar": [
+    "Al Jazeera",
+    "© Vincent del Valle, Hans Lucas via AFP"
+   ],
+   "ilk": "2027-01-01T19:16+00:00",
+   "son": "2027-01-02T02:31+00:00",
+   "hikaye": [
+    "fransa-siyaset"
+   ],
+   "puan": 5.5,
+   "linkler": [
+    {
+     "kaynak": "© Vincent del Valle, Hans Lucas via AFP",
+     "baslik": "France hit with travel disruptions as Storm Eric leaves half a million without power",
+     "link": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
+     "zaman": "2027-01-01T19:16+00:00"
+    },
+    {
+     "kaynak": "Al Jazeera",
+     "baslik": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+     "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
      "zaman": "2027-01-02T02:31+00:00"
     }
    ]
@@ -8023,62 +8094,6 @@
      "baslik": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ1VGOUhuVVRZblhiLTJIRGx6ckRyRjZtTmxlQkhZSEtIck9hZUlEbzh2N0pBMFpZdmFtT2x1Wl9xd0FKalc1dUlFOU9PTlBLeDJGbkl1dTBDWEN1ZzVuTndTRi1saHdhYlFZTF9yOTBrM3dVUWlfQzd6YjFtamRGZGdOdTZ1bFJybkFfLWlfdzF2clQ0X0dTM2NjZ3BUWmxnaEJxS0tZbnM?oc=5",
      "zaman": "2027-01-01T20:16+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Storm Eric disrupts New Year travel, cuts power across France",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "DW",
-    "Reuters"
-   ],
-   "ilk": "2027-01-01T16:45+00:00",
-   "son": "2027-01-01T20:04+00:00",
-   "hikaye": [
-    "fransa-siyaset"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Reuters",
-     "baslik": "Storm Eric cuts power to hundreds of thousands in France, disrupts transport",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTjBxLWpZQlNiU0tSRHJFWDZuNnMyamdaWDBVWDNIejBtVERWMHNqNGZhakMyZDFpX092UG1na3hjVnpyS3BtMlhzMDBicEdZOEUwdU5JXzdueDItdFhjc0hPWEFaTVVRdC1KZk9zendYaVdsQmV1RTVjQ0FrcThLaE9sYnAwb202Y3Q0aHZMZ0Q3b052UEV0dy1fMWpaSE83d2x0cGFrSkJIVWRnZ1UzbURLWDZXSG1CUFY5bDFKYXc?oc=5",
-     "zaman": "2027-01-01T16:45+00:00"
-    },
-    {
-     "kaynak": "DW",
-     "baslik": "Storm Eric disrupts New Year travel, cuts power across France",
-     "link": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf",
-     "zaman": "2027-01-01T20:04+00:00"
-    }
-   ]
-  },
-  {
-   "baslik": "Tanker reports explosion from unknown projectile off Oman, UKMTO says",
-   "kaynak_sayisi": 2,
-   "kaynaklar": [
-    "Anadolu (EN)",
-    "Middle East Eye"
-   ],
-   "ilk": "2027-01-01T19:01+00:00",
-   "son": "2027-01-01T20:01+00:00",
-   "hikaye": [
-    "tayvan-siyaset"
-   ],
-   "puan": 5.5,
-   "linkler": [
-    {
-     "kaynak": "Anadolu (EN)",
-     "baslik": "Unidentified projectile lands near tanker off coast of Oman: UKMTO",
-     "link": "https://www.aa.com.tr/en/middle-east/unidentified-projectile-lands-near-tanker-off-coast-of-oman-ukmto/4178271",
-     "zaman": "2027-01-01T19:01+00:00"
-    },
-    {
-     "kaynak": "Middle East Eye",
-     "baslik": "Tanker reports explosion from unknown projectile off Oman, UKMTO says",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeTRVWFpmMDNYZmpzb2MzY0J0SEtITGZaaGVQZTcxSXpNUUZGY3NhYnFFaEgxc25XVXhZNFk1dUFFN0lYZGpqMzQyU2g5OVU4ZWZacmhwRWxZZkVjWkxFRzFTREkwSzdzOGZyazctX1pfSGRqd3d5NzlqTk5ucWtnRTF4aVAxcXBYTTF4M21JeXkwQW9iSzJmV2hKSmZXOHVxTnlKQXpmaFpVNmQzN3dZUWt2c19OS1U?oc=5",
-     "zaman": "2027-01-01T20:01+00:00"
     }
    ]
   }
