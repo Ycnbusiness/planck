@@ -15,8 +15,39 @@
    "risk": "catisma",
    "delta": 1,
    "haber_puani": 6,
-   "sorular": {"risk-catisma": [91, 92], "risk-enerji": [75, 76], "pb-2026-11-11-motorin-90": [55, 48], "pk-2026-11-18-abd-iran-ateskes": [4, 3], "on-catisma-abd-iran-anlasma": [17, 13], "pk-2026-11-18-hurmuz-acilis": [9, 6], "q-brent-110": [57, 63]},
-   "S": 1.49, "K": 3, "onem": 4.5,
+   "sorular": {
+    "risk-catisma": [
+     91,
+     92
+    ],
+    "risk-enerji": [
+     75,
+     76
+    ],
+    "pb-2026-11-11-motorin-90": [
+     55,
+     48
+    ],
+    "pk-2026-11-18-abd-iran-ateskes": [
+     4,
+     3
+    ],
+    "on-catisma-abd-iran-anlasma": [
+     17,
+     13
+    ],
+    "pk-2026-11-18-hurmuz-acilis": [
+     9,
+     6
+    ],
+    "q-brent-110": [
+     57,
+     63
+    ]
+   },
+   "S": 1.49,
+   "K": 3,
+   "onem": 4.5,
    "turkiye_bagi": 2,
    "event": "ABD ve İsrail 1 Ocak gecesi Tahran, Kum, İsfahan, Kerec dahil birçok İran kentini vurdu; IDF uzun kampanyaya hazır; İran'dan İsrail'e balistik füze (IDF). İran ve Irak hava sahası kapandı, Şam havalimanı 24 saat kapalı, İstanbul'dan Irak/Suriye uçuşları döndü.",
    "gerekce": "Savaşın yeniden yoğunlaşması ateşkes ve anlaşma zeminini daraltıyor, Hürmüz'ün açılmasını uzaklaştırıyor; petrol ve kur üzerinden Ocak içinde pompa zammı ihtimalini artırıyor. Petrol piyasası hafta sonu kapalı, ilk fiyat pazartesi.",
@@ -35,8 +66,15 @@
    "risk": "catisma",
    "delta": 0,
    "haber_puani": 4,
-   "sorular": {"pb-2026-12-28-disisleri-kuba": [50, 50]},
-   "S": 0, "K": 2, "onem": 0,
+   "sorular": {
+    "pb-2026-12-28-disisleri-kuba": [
+     50,
+     50
+    ]
+   },
+   "S": 0,
+   "K": 2,
+   "onem": 0,
    "turkiye_bagi": 1,
    "event": "ABD istihbarat kurumlarının Kongre'ye mektubu: Küba en az 2023'ten beri İHA geliştiriyor, ancak yakın bir tehdide işaret edilmedi. ABD 28 Aralık'ta Havana'daki tesisleri vurmuş, Küba diplomatik ilişkileri kesmişti.",
    "gerekce": "Saldırı gerekçesini Kongre'de gündeme taşıyor; yeni askeri adım yok. Dosya maddesi.",
@@ -45,6 +83,89 @@
     "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say",
     "https://abc7.com/live-updates/us-launches-strike-cuba-trump-says-targeted-cuban-drones-missiles-havana/20201529/"
    ]
+  },
+  {
+   "id": "iran-korfez-tanker-yasagi",
+   "ogle": true,
+   "class": "KIRMIZI",
+   "risk": "enerji",
+   "delta": 4,
+   "haber_puani": 6,
+   "sorular": {
+    "pb-2026-11-11-motorin-90": [
+     48,
+     33
+    ],
+    "on-enerji-brent-80": [
+     35,
+     21
+    ],
+    "q-brent-110": [
+     63,
+     77
+    ],
+    "risk-enerji": [
+     76,
+     80
+    ],
+    "on-enerji-hurmuz-gecis": [
+     10,
+     5,
+     10
+    ]
+   },
+   "S": 2.0,
+   "K": 3,
+   "onem": 6.0,
+   "turkiye_bagi": 2,
+   "event": "İran Devrim Muhafızları, 2 Ocak TSİ 16.30'dan itibaren Basra ve Umman körfezlerindeki petrol terminallerine tanker yanaşmasını yasakladığını, uymayan terminallerin hedef olacağını devlet TV'de açıkladı (ülke adı yok). Aynı gün İran Körfez'deki ABD hedeflerine saldırdığını açıkladı; Suudi Arabistan 5 balistik füze düşürdü, Katar'da İHA hasarı, Dubai'de önleme enkazı 1 ölü 12 yaralı.",
+   "gerekce": "Körfez ve Umman Körfezi ihracat terminallerine açık hedef tehdidi (uygulama belirsiz), eşzamanlı Körfez saldırılarıyla. LR 2 (orta): motorin 48→32, tek olay sınırıyla 33; Brent-80 35→21; Brent-110 63→77 (Quant sicili, yayın yok); risk-enerji 76→80 (LR 1,25). Hürmüz geçiş sorusu 10→5 yapıldı, editör uyarısıyla düzeltme kaydıyla 10'a geri alındı (Kpler akışı kriterle kontrol edilmeli).",
+   "yonlendirme": "KIRMIZI-hemen: posts/2027-01-02-iran-korfez-tanker-yasagi (flaş), editör 3. turda YAYINLA; flaş oturumu uyandırıldı.",
+   "kaynaklar": [
+    "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes",
+    "https://www.newsbreak.com/dpa-2102879/5103573818453-iran-warns-tankers-against-docking-at-gulf-state-ports",
+    "https://www.thenationalnews.com/business/energy/2027/01/02/iran-says-it-will-ban-oil-tankers-from-docking-at-arabian-gulf-and-gulf-of-oman-terminals/",
+    "https://english.alarabiya.net/News/gulf/2027/01/02/one-killed-12-injured-by-debris-from-air-defense-interception-in-dubai"
+   ]
+  },
+  {
+   "id": "iran-fordo-uaea",
+   "ogle": true,
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "haber_puani": 4,
+   "sorular": {},
+   "S": 0,
+   "K": 1,
+   "onem": 0,
+   "turkiye_bagi": 0,
+   "event": "İran, UAEA'ya Fordo nükleer tesisine hava ve füze saldırısı yapıldığını bildirdi; UAEA tesis dışı radyasyonda artış olmadığını açıkladı.",
+   "gerekce": "Radyasyon artışı yok; nükleer olay eşiği değil. Sicilde oynayan soru yok. Akşam Günün Dosyası 1. maddesine tek cümle olarak eklenebilir.",
+   "yonlendirme": "Dosya notu",
+   "kaynaklar": [
+    "https://www.al-monitor.com/originals/2027/01/un-watchdog-iaea-says-iran-confirms-attacks-fordow-nuclear-facility",
+    "https://english.alarabiya.net/News/middle-east/2027/01/02/iran-confirms-attacks-on-fordow-nuclear-facility-iaea"
+   ]
+  },
+  {
+   "id": "iran-yoneticiler-olum-iddiasi",
+   "ogle": true,
+   "class": "KIRMIZI ÇİZGİ",
+   "risk": "catisma",
+   "haber_puani": 0,
+   "sorular": {},
+   "event": "ABD Başkanı, İran'ın dini lideri ve bazı üst düzey yöneticilerin saldırılarda ölmüş olabileceğini söyledi; teyit yok.",
+   "gerekce": "kırmızı çizgi — olasılık yok (adı geçen kişinin ölümü/sağlığı, §9). Teyitsiz; içerikte olgu olarak geçmez.",
+   "kaynaklar": [
+    "https://www.iranintl.com/en/202701024408",
+    "https://edition.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+   ]
   }
- ]
+ ],
+ "ogle_taramasi": {
+  "pencere": "02.01 01:00 – 09:30 UTC (TSİ 04:00–12:30)",
+  "kirmizi": 1,
+  "not": "Tanker yasağı kırmızı-hemen; Fordo Dosya notu; lider ölüm iddiaları kırmızı çizgi."
+ }
 }

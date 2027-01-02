@@ -1,5 +1,47 @@
 [
- {"saat": "11:00", "tur": "olay-cevap-reel", "klasor": "posts/2027-01-02-abd-israil-iran-kampanya", "dosya": "reel.mp4", "baslik": "ABD ve İsrail, İran'a aylar sonra kapsamlı saldırı başlattı · Motorin 31 Ocak'ta 90 TL altı %55→%48 (Reel)", "onem": 4.5, "durum": "dogrulama-bekliyor", "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması, 02.01 sabah)", "not": "Deney kuralı (Reel önce). Yayın öncesi: can kaybı, İran'ın Körfez üslerine yanıtı ve hava sahası kapanış saatleri güncellenmeli. Yayın-log'a haber puanı 6, S 1,49 × K 3 yazılmalı."},
- {"saat": "13:00", "tur": "olay-cevap", "klasor": "posts/2027-01-02-abd-israil-iran-kampanya", "baslik": "ABD ve İsrail, İran'a aylar sonra kapsamlı saldırı başlattı · Peki biz? Motorin %48 · ateşkes %3", "onem": 4.5, "durum": "dogrulama-bekliyor", "editor": "DÜZELT → uygulandı", "not": "03:30 TSİ flaş kartı (posts/2027-01-02-abd-israil-iran-saldiri) ayrı; bu gönderi onun devamı."},
- {"saat": "21:00", "tur": "dosya", "klasor": "posts/2027-01-02-gunun-dosyasi", "spec": "posts/2027-01-02-gunun-dosyasi/spec.json", "baslik": "Günün Dosyası: İran saldırısı ve bölge hava sahaları · ABD istihbaratının Küba mektubu", "onem": 0, "durum": "dogrulama-bekliyor", "editor": "DÜZELT → uygulandı", "not": "İran hava sahası TSİ 11.30 kapanışı uzatıldı ya da kalktıysa 1. madde güncellenmeli."}
+ {
+  "saat": "hemen",
+  "tur": "flas",
+  "klasor": "posts/2027-01-02-iran-korfez-tanker-yasagi",
+  "dosya": "01.png",
+  "baslik": "İran, Körfez'deki petrol terminallerine tanker yanaşmasını yasakladığını açıkladı · Motorin %48→%33",
+  "onem": 6.0,
+  "onemli": true,
+  "durum": "hazir",
+  "kaynak": "ogle-taramasi",
+  "editor": "YAYINLA (ayrı editör alt çalıştırması, 3. tur; iki DÜZELT uygulandı)",
+  "not": "Editör hükmü YAYINLA: iki bağımsız kanal (devlet TV→Al Jazeera/AFP-Reuters; Tasnim→dpa; IRNA→The National), hesap doğrulandı, künye OK. Kırmızı gerekçesi: Körfez ve Umman Körfezi ihracat terminallerine açık hedef tehdidi (uygulama belirsiz), eşzamanlı saldırılarla. Yasak TSİ 16.30'da başlıyor; yayın öncesi uygulanıp uygulanmadığına ve armatör/sigortacı duyurusuna bak. 13:00 carousel ile aynı hikâye; en az 20 dk arayla planla."
+ },
+ {
+  "saat": "11:00",
+  "tur": "olay-cevap-reel",
+  "klasor": "posts/2027-01-02-abd-israil-iran-kampanya",
+  "dosya": "reel.mp4",
+  "baslik": "ABD ve İsrail, İran'a aylar sonra kapsamlı saldırı başlattı · Motorin 31 Ocak'ta 90 TL altı %55→%48 (Reel)",
+  "onem": 4.5,
+  "durum": "dogrulama-bekliyor",
+  "editor": "DÜZELT → uygulandı (ayrı editör alt çalıştırması, 02.01 sabah)",
+  "not": "Deney kuralı (Reel önce). Yayın öncesi: can kaybı, İran'ın Körfez üslerine yanıtı ve hava sahası kapanış saatleri güncellenmeli. Yayın-log'a haber puanı 6, S 1,49 × K 3 yazılmalı."
+ },
+ {
+  "saat": "13:00",
+  "tur": "olay-cevap",
+  "klasor": "posts/2027-01-02-abd-israil-iran-kampanya",
+  "baslik": "ABD ve İsrail, İran'a aylar sonra kapsamlı saldırı başlattı · Peki biz? Motorin %48 · ateşkes %3",
+  "onem": 4.5,
+  "durum": "dogrulama-bekliyor",
+  "editor": "DÜZELT → uygulandı",
+  "not": "03:30 TSİ flaş kartı (posts/2027-01-02-abd-israil-iran-saldiri) ayrı; bu gönderi onun devamı."
+ },
+ {
+  "saat": "21:00",
+  "tur": "dosya",
+  "klasor": "posts/2027-01-02-gunun-dosyasi",
+  "spec": "posts/2027-01-02-gunun-dosyasi/spec.json",
+  "baslik": "Günün Dosyası: İran saldırısı ve bölge hava sahaları · ABD istihbaratının Küba mektubu",
+  "onem": 0,
+  "durum": "dogrulama-bekliyor",
+  "editor": "DÜZELT → uygulandı",
+  "not": "İran hava sahası TSİ 11.30 kapanışı uzatıldı ya da kalktıysa 1. madde güncellenmeli. Öğle: Körfez tanker yasağı (TSİ 16.30) ve Fordo saldırısı (UAEA: radyasyon artışı yok) 1. maddeye eklenmeli; motorin sayısı artık %33."
+ }
 ]
