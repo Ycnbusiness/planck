@@ -1,35 +1,50 @@
 {
  "date": "2027-01-02",
- "scan_window": "02.01 00:19 UTC kırmızı alarm (2 saat)",
+ "scan_window": "01.01 03:30 – 02.01 06:45 UTC (günlük tarama; 00:19 UTC kırmızı alarm kaydını kapsar)",
  "yontem": "Yöntem v2.2",
  "summary": {
   "kirmizi": 1,
   "sari": 0,
-  "yesil": 0,
-  "not": "ABD-İsrail'in İran'a yeni saldırısı (Trump Truth Social + IDF teyidi; CBS News 23:57 UTC, NewsNation 22:56 UTC). catisma 91→92; pk-2026-11-18-abd-iran-ateskes 6→4."
+  "yesil": 1,
+  "not": "ABD–İsrail'in İran'a kapsamlı ortak saldırısı (Axios, Euronews/AP, Military Times/Reuters). catisma 91→92, enerji 75→76; motorin-90 55→48, ateşkes 4→3, anlaşma 17→13, Hürmüz açılış 9→6, Brent 110 57→63. Küba: ABD istihbarat mektubu yakın tehdide işaret etmedi (soru değişmedi). Rusya–Ukrayna ateşkes/esir takası dünkü Dosya'da; yeni olgu yok."
  },
  "events": [
   {
-   "id": "abd-israil-iran-saldiri",
+   "id": "abd-israil-iran-kampanya",
    "class": "KIRMIZI",
    "risk": "catisma",
    "delta": 1,
-   "sorular": {
-    "risk-catisma": [
-     91,
-     92
-    ],
-    "pk-2026-11-18-abd-iran-ateskes": [
-     6,
-     4
-    ]
-   },
-   "event": "1 Ocak akşamı ABD İran'a füze, hava ve İHA saldırısı yaptı; Trump açıkladı, IDF ortak operasyonu doğruladı; Tahran ve Meşhed'de patlama, İran'dan İsrail'e füze.",
+   "haber_puani": 6,
+   "sorular": {"risk-catisma": [91, 92], "risk-enerji": [75, 76], "pb-2026-11-11-motorin-90": [55, 48], "pk-2026-11-18-abd-iran-ateskes": [4, 3], "on-catisma-abd-iran-anlasma": [17, 13], "pk-2026-11-18-hurmuz-acilis": [9, 6], "q-brent-110": [57, 63]},
+   "S": 1.49, "K": 3, "onem": 4.5,
+   "turkiye_bagi": 2,
+   "event": "ABD ve İsrail 1 Ocak gecesi Tahran, Kum, İsfahan, Kerec dahil birçok İran kentini vurdu; IDF uzun kampanyaya hazır; İran'dan İsrail'e balistik füze (IDF). İran ve Irak hava sahası kapandı, Şam havalimanı 24 saat kapalı, İstanbul'dan Irak/Suriye uçuşları döndü.",
+   "gerekce": "Savaşın yeniden yoğunlaşması ateşkes ve anlaşma zeminini daraltıyor, Hürmüz'ün açılmasını uzaklaştırıyor; petrol ve kur üzerinden Ocak içinde pompa zammı ihtimalini artırıyor. Petrol piyasası hafta sonu kapalı, ilk fiyat pazartesi.",
    "kaynaklar": [
-    "https://www.yahoo.com/news/us/articles/u-launches-renewed-airstrikes-iran-234459651.html",
-    "https://www.newsnationnow.com/politics/explosions-iran-reports-us-strikes/"
+    "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+    "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+    "https://www.militarytimes.com/news/your-military/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/",
+    "https://www.endeks24.com/erbil-sam-ucuslari-irak-hava-sahasi-2-ocak-2027",
+    "https://www.habererk.com/haber/irak-ve-suriye-ucuslari-istanbul-a-geri-dondu_369695/"
    ],
-   "not": "Hasar, can kaybı, Hürmüz ve petrol tepkisi teyit edilmedi; enerji riski oynatılmadı."
+   "not": "Can kaybı ve İran dini liderinin durumu teyit edilmedi (yalnız spekülatif başlıklar). Hasar ve Körfez üslerine saldırı teyidi yok."
+  },
+  {
+   "id": "kuba-istihbarat-mektubu",
+   "class": "YEŞİL",
+   "risk": "catisma",
+   "delta": 0,
+   "haber_puani": 4,
+   "sorular": {"pb-2026-12-28-disisleri-kuba": [50, 50]},
+   "S": 0, "K": 2, "onem": 0,
+   "turkiye_bagi": 1,
+   "event": "ABD istihbarat kurumlarının Kongre'ye mektubu: Küba en az 2023'ten beri İHA geliştiriyor, ancak yakın bir tehdide işaret edilmedi. ABD 28 Aralık'ta Havana'daki tesisleri vurmuş, Küba diplomatik ilişkileri kesmişti.",
+   "gerekce": "Saldırı gerekçesini Kongre'de gündeme taşıyor; yeni askeri adım yok. Dosya maddesi.",
+   "kaynaklar": [
+    "https://www.pbs.org/newshour/politics/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike",
+    "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say",
+    "https://abc7.com/live-updates/us-launches-strike-cuba-trump-says-targeted-cuban-drones-missiles-havana/20201529/"
+   ]
   }
  ]
 }
