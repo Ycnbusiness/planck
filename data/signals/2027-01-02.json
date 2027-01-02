@@ -1,0 +1,35 @@
+{
+ "date": "2027-01-02",
+ "scan_window": "02.01 00:19 UTC kırmızı alarm (2 saat)",
+ "yontem": "Yöntem v2.2",
+ "summary": {
+  "kirmizi": 1,
+  "sari": 0,
+  "yesil": 0,
+  "not": "ABD-İsrail'in İran'a yeni saldırısı (Trump Truth Social + IDF teyidi; CBS News 23:57 UTC, NewsNation 22:56 UTC). catisma 91→92; pk-2026-11-18-abd-iran-ateskes 6→4."
+ },
+ "events": [
+  {
+   "id": "abd-israil-iran-saldiri",
+   "class": "KIRMIZI",
+   "risk": "catisma",
+   "delta": 1,
+   "sorular": {
+    "risk-catisma": [
+     91,
+     92
+    ],
+    "pk-2026-11-18-abd-iran-ateskes": [
+     6,
+     4
+    ]
+   },
+   "event": "1 Ocak akşamı ABD İran'a füze, hava ve İHA saldırısı yaptı; Trump açıkladı, IDF ortak operasyonu doğruladı; Tahran ve Meşhed'de patlama, İran'dan İsrail'e füze.",
+   "kaynaklar": [
+    "https://www.yahoo.com/news/us/articles/u-launches-renewed-airstrikes-iran-234459651.html",
+    "https://www.newsnationnow.com/politics/explosions-iran-reports-us-strikes/"
+   ],
+   "not": "Hasar, can kaybı, Hürmüz ve petrol tepkisi teyit edilmedi; enerji riski oynatılmadı."
+  }
+ ]
+}
