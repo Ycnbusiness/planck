@@ -3,32 +3,72 @@
  "tag": "İran · Savaş · Enerji",
  "haber": {
   "title": "ABD ve İsrail, İran'a aylar sonra kapsamlı saldırı başlattı",
-  "text": "ABD ve İsrail 1 Ocak gecesi Tahran, Kum, İsfahan ve Kerec dahil birçok İran kentini vurdu; Meşhed'de de patlama bildirildi. İsrail ordusu ortak operasyonun nükleer programı hedeflediğini ve uzun bir kampanyaya hazır olduğunu, ardından İran'dan balistik füze atıldığını açıkladı; İran ve Irak hava sahalarını kapattı, Şam havalimanı 24 saat kapatıldı; İstanbul'dan Irak ve Suriye'ye giden uçaklar geri döndü.",
-  "kaynak": "AXIOS · EURONEWS/AP · REUTERS · DHA · ENDEKS24"
+  "text": "ABD ve İsrail 1 Ocak gecesi Tahran, Kum, İsfahan ve Kerec dahil birçok İran kentini vurdu. İsrail ordusu ortak operasyonun nükleer programı hedeflediğini ve uzun bir kampanyaya hazır olduğunu açıkladı. İran İsrail'e füze attı; Suudi Arabistan İran'dan atılan beş balistik füzeyi düşürdüğünü, karşılık verme hakkını sakladığını açıkladı, Körfez'de alarm verildi. İran ve Irak hava sahalarını kapattı.",
+  "kaynak": "AXIOS · REUTERS · MEE · WAM · APA · DHA"
  },
  "neden": {
   "text": "Şubat 2026'da başlayan savaşta yoğun çatışma yaklaşık altı hafta sürmüş, Haziran 2026 ortasındaki ateşkes ise çökmüştü. Yeni dalga, Hürmüz çevresinde 1 Aralık'tan bu yana en az 22 geminin vurulduğu bildirilen bir dönemin ardından geldi.",
   "taraflar": [
-   ["ABD yönetimi", "İran'ın nükleer silaha sahip olmasına izin vermeyeceğini söylüyor; İran bölgedeki enerji tesislerini hedef alırsa İran'ın enerji altyapısının da vurulacağı uyarısını yaptı."],
-   ["İsrail", "Amacın nükleer programı geriletmek ve yeniden kurulmasını engellemek olduğunu, uzun sürecek bir kampanyaya hazır olduğunu açıkladı."],
-   ["İran ve diğerleri", "İranlı yetkililer saldırıdan önce yeni bir saldırı gücü ve küresel ekonomik kriz uyarısı yapmıştı; İsrail ordusu ardından İran'dan füze atıldığını açıkladı. Suudi Arabistan ve İngiltere saldırı öncesinde askeri seçenek dışındaki yolların denenmesi çağrısı yaptı, ABD Kongresi'ndeki Demokrat liderler savaşı durdurmak için bastıracaklarını söyledi."]
+   [
+    "ABD yönetimi",
+    "İran'ın nükleer silaha sahip olmasına izin vermeyeceğini söylüyor; İran bölgedeki enerji tesislerini hedef alırsa İran'ın enerji altyapısının da vurulacağı uyarısını yaptı."
+   ],
+   [
+    "İsrail",
+    "Amacın nükleer programı geriletmek ve yeniden kurulmasını engellemek olduğunu, uzun sürecek bir kampanyaya hazır olduğunu açıkladı."
+   ],
+   [
+    "İran ve diğerleri",
+    "İran İsrail'e ve Körfez'deki ABD tesislerine saldırdığını açıkladı; Suudi Arabistan beş füzeyi düşürdüğünü açıkladı. Suudi Arabistan ve İngiltere saldırı öncesinde diplomasi çağrısı yapmıştı, ABD Kongresi'ndeki Demokrat liderler savaşı durdurmak için bastıracaklarını söyledi."
+   ]
   ]
  },
  "senaryolar": {
   "baslik": "Savaş Ocak sonunda nerede olur?",
   "dallar": [
-   {"ad": "Yoğun dalga, sonra yavaşlama", "p": 45, "kosul": "Saldırılar birkaç gün içinde hedeflerini tamamlar, İran'ın yanıtı İsrail'le sınırlı kalır.", "olursa": "Çatışma yeniden düşük yoğunluğa iner ama ateşkes gelmez; Hürmüz'deki aksama sürer, petrol yüksek ama istikrarlı kalır.", "emsal": "Şubat 2026'da başlayan savaşta yoğun çatışma yaklaşık altı hafta sürmüş, sonra düşük yoğunluğa inmişti.", "iz": "İsrail ordusunun operasyon açıklamaları ve İran'ın füze atış sıklığı."},
-   {"ad": "Uzun kampanya", "p": 40, "kosul": "İsrail ve ABD hedef listesini genişletir, İran Körfez'deki ABD üslerine de yanıt verir; hedefler askeri ve nükleer tesislerle sınırlı kalır.", "olursa": "Haftalarca süren hava harekâtı; bölge hava sahalarındaki kapanmalar uzar, gemi ve sigorta maliyeti artar.", "emsal": "Haziran 2026 ateşkesi kısa sürede çöktü ve çatışma yeniden başladı.", "iz": "Irak ve Körfez hava sahası duyuruları, Körfez'deki ABD üslerine saldırı haberleri."},
-   {"ad": "Enerji altyapısına yayılır", "p": 15, "kosul": "İran Körfez enerji tesislerini hedef alır, ABD uyarısını uygular.", "olursa": "Petrol ve doğalgaz arzında doğrudan kayıp; akaryakıt fiyatları hızla yükselir.", "emsal": "Bir güvenlik merkezine göre 1 Aralık'tan bu yana Hürmüz çevresinde en az 22 gemi vuruldu.", "iz": "Körfez'deki rafineri ve LNG tesislerine saldırı haberleri."}
+   {
+    "ad": "Yoğun dalga, sonra yavaşlama",
+    "p": 35,
+    "kosul": "Saldırılar birkaç gün içinde hedeflerini tamamlar, İran'ın Körfez'e yanıtı birkaç dalgayla sınırlı kalır.",
+    "olursa": "Çatışma yeniden düşük yoğunluğa iner ama ateşkes gelmez; Hürmüz'deki aksama sürer, petrol yüksek ama istikrarlı kalır.",
+    "emsal": "Şubat 2026'da başlayan savaşta yoğun çatışma yaklaşık altı hafta sürmüş, sonra düşük yoğunluğa inmişti.",
+    "iz": "İsrail ordusunun operasyon açıklamaları ve İran'ın füze atış sıklığı."
+   },
+   {
+    "ad": "Uzun kampanya",
+    "p": 50,
+    "kosul": "İsrail ve ABD hedef listesini genişletir, İran Körfez'deki ABD üslerine saldırılarını sürdürür; hedefler askeri ve nükleer tesislerle sınırlı kalır.",
+    "olursa": "Haftalarca süren hava harekâtı; bölge hava sahalarındaki kapanmalar uzar, gemi ve sigorta maliyeti artar.",
+    "emsal": "Haziran 2026 ateşkesi kısa sürede çöktü ve çatışma yeniden başladı.",
+    "iz": "Irak ve Körfez hava sahası duyuruları, Körfez'deki ABD üslerine saldırı haberleri."
+   },
+   {
+    "ad": "Enerji altyapısına yayılır",
+    "p": 15,
+    "kosul": "İran Körfez enerji tesislerini hedef alır, ABD uyarısını uygular.",
+    "olursa": "Petrol ve doğalgaz arzında doğrudan kayıp; akaryakıt fiyatları hızla yükselir.",
+    "emsal": "Bir güvenlik merkezine göre 1 Aralık'tan bu yana Hürmüz çevresinde en az 22 gemi vuruldu.",
+    "iz": "Körfez'deki rafineri ve LNG tesislerine saldırı haberleri."
+   }
   ]
  },
  "uzman": {
   "baslik": "İki uzman bu saldırıyı nasıl okur?",
   "mercekler": [
-   {"kim": "Enerji ekonomisti", "bakar": "Hürmüz'deki gemi geçişine, Körfez tesislerinin güvenliğine ve petrolün hafta sonu kapalı piyasada biriken riskine.", "bekler": "Saldırının ilk etkisi pazartesi açılışında fiyata yansır. Karadaki enerji tesisleri vurulmazsa artış sınırlı kalabilir; vurulursa arz kaybı doğrudan pompaya ve halkın ulaşım maliyetine geçer.", "izler": "Pazartesi Brent açılışı ve Hürmüz'deki günlük geçiş sayısı."},
-   {"kim": "Uluslararası ilişkiler uzmanı", "bakar": "İran'ın yanıtının hedefine ve ABD içindeki siyasi desteğe.", "bekler": "İran'ın yanıtı İsrail'le sınırlı kalırsa taraflar yeniden kontrollü bir tırmanmaya döner. Körfez üsleri ya da enerji tesisleri hedef alınırsa savaş bölgeselleşir; Kongre'deki tepki ise harekâtın süresini kısaltabilir.", "izler": "İran'ın Körfez üslerine yanıt verip vermediği ve Kongre'de savaş yetkisi tartışması."}
+   {
+    "kim": "Enerji ekonomisti",
+    "bakar": "Hürmüz'deki gemi geçişine, Körfez tesislerinin güvenliğine ve petrolün hafta sonu kapalı piyasada biriken riskine.",
+    "bekler": "Saldırının ilk etkisi pazartesi açılışında fiyata yansır. Karadaki enerji tesisleri vurulmazsa artış sınırlı kalabilir; vurulursa arz kaybı doğrudan pompaya ve halkın ulaşım maliyetine geçer.",
+    "izler": "Pazartesi Brent açılışı ve Hürmüz'deki günlük geçiş sayısı."
+   },
+   {
+    "kim": "Uluslararası ilişkiler uzmanı",
+    "bakar": "İran'ın yanıtının hedefine ve ABD içindeki siyasi desteğe.",
+    "bekler": "İran, Körfez'deki ABD tesislerini de vurduğunu açıklayarak yanıtını bölgeye yaydı. Saldırılar askeri hedeflerde kalırsa taraflar kontrollü bir tırmanmaya döner; enerji tesisleri hedef alınırsa savaş yeni bir evreye geçer. Kongre'deki tepki harekâtın süresini kısaltabilir.",
+    "izler": "İran'ın Körfez'deki saldırılarının sürüp sürmediği ve Kongre'de savaş yetkisi tartışması."
+   }
   ],
-  "ayrisma": "Ekonomist sonucu enerji tesislerine, siyaset okuması İran'ın yanıtının hedefine bağlıyor. İkisi aynı noktada kesişiyor: Körfez'deki karadaki hedefler vurulursa Ocak sonundaki pompa fiyatını o belirler."
+  "ayrisma": "Ekonomist sonucu enerji tesislerine, siyaset okuması İran'ın yanıtının hedefine bağlıyor. İkisi aynı noktada kesişiyor: Körfez'de karadaki enerji tesisleri vurulursa Ocak sonundaki pompa fiyatını o belirler."
  },
  "olasilik": {
   "q": "İstanbul'da motorin litre fiyatı 31 Ocak 2027'de 90 TL'nin altında olur mu?",

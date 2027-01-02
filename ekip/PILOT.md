@@ -76,6 +76,8 @@ Yayın turları (sabah 08:00, akşam 20:40) her çalışmada bu dosyayı okur, o
 
 - [x] 01.01 akşam · Reel ölçümü: ABD–Çin otomobil Reel'i 10 sa'te 148 (önceki olay Reel'leri 60–72); 31.12 akaryakıt 34 sa'te 97. DENEY-KANCA tablosu güncellendi.
 
+- [x] 02.01 · Açık tespit edildi: kırmızı alarm flaş kartı (03:24, ABD–İsrail İran saldırısı) hazırlandı ama yayınlanmadı — bulut görevinin Instagram'a erişimi yok. Sabah turu kartı bayat bulup 11:00 Reel'ine Körfez yanıtını ekleyerek güncelledi. Çözüm önerisi Yusuf'a soruldu.
+
 ## Başarı ölçütleri
 | Ölçüt | Hedef | Tutmazsa |
 |---|---|---|

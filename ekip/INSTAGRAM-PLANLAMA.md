@@ -33,3 +33,6 @@ Saat alanına bir kez tıklamak odak vermiyor; ok tuşları etkisiz kalıyor. İ
 ## 01.01 · Yeni çerçeve + MBS takvim notu
 - Çerçeve 1568x782 ikinci kez görüldü: kırp (496,694), seçenek (515,616) — 9:16 ve 4:5 ikisi de tuttu.
 - MBS takviminde Instagram'dan planlanan Reel/carousel bugünün sütununda görünmüyor; yalnız MBS'ten planlanan story görünüyor. Instagram'daki "planlandı" yazısı tek doğrulama.
+
+## 02.01 · Çerçeve 1568x684
+Kırp düğmesi (546,595), seçenek 2 (9:16 / 4:5) (570,518). İkisi de tuttu.
